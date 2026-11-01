@@ -1,0 +1,87 @@
+/* Fungal DB design tokens — "Field journal".
+   Source of truth for the site theme (src/app/globals.css maps these into Tailwind)
+   and for the Claude Design project. Every component references tokens only. */
+
+@font-face { font-family: "Apercu"; src: url("fonts/apercu-pro-regular.woff2") format("woff2"); font-weight: 300 449; font-style: normal; font-display: swap; }
+@font-face { font-family: "Apercu"; src: url("fonts/apercu-pro-regular-italic.woff2") format("woff2"); font-weight: 300 449; font-style: italic; font-display: swap; }
+@font-face { font-family: "Apercu"; src: url("fonts/apercu-pro-medium.woff2") format("woff2"); font-weight: 450 599; font-style: normal; font-display: swap; }
+@font-face { font-family: "Apercu"; src: url("fonts/apercu-pro-medium-italic.woff2") format("woff2"); font-weight: 450 599; font-style: italic; font-display: swap; }
+@font-face { font-family: "Apercu"; src: url("fonts/apercu-pro-bold.woff2") format("woff2"); font-weight: 600 900; font-style: normal; font-display: swap; }
+@font-face { font-family: "Apercu"; src: url("fonts/apercu-pro-bold-italic.woff2") format("woff2"); font-weight: 600 900; font-style: italic; font-display: swap; }
+
+:root {
+  /* ── Ground and ink ─────────────────────────────────────────────
+     Paper is a near-neutral rag white, not cream. Ink is a green-black,
+     the colour of iron-gall ink gone slightly mossy. */
+  --paper: #f2f2ef;
+  --paper-2: #e6e5e0;   /* one tone step: panels, side notes, table heads */
+  --paper-3: #d6d5ce;   /* two steps: pressed states, bar tracks */
+  --ink: #18211c;
+  --ink-2: #48524b;     /* secondary notes only — 7.4:1 on paper */
+  --ink-on-dark: #f2f2ef;
+
+  /* ── The one accent ─────────────────────────────────────────────
+     Moss. Used for the primary action, links, and verified marks. */
+  --moss: #2d5a3b;
+  --moss-ink: #f2f2ef;
+  --moss-2: #dbe4d6;    /* selection, focus halo fill */
+
+  /* ── Evidence states (semantic, never decorative) ──────────────── */
+  --state-verified: var(--moss);
+  --state-single: #7a6a2c;   /* one source: lichen-ochre */
+  --state-draft: var(--ink-2);
+  --state-conflict: #9b3b22; /* sources disagree */
+
+  /* ── Spore-print fields ─────────────────────────────────────────
+     Each species page takes its field colour from its real spore print.
+     These are the only large colour fields on the site. */
+  --spore-white: #f1efe6;      --spore-white-ink: #18211c;
+  --spore-cream: #e4d7b5;      --spore-cream-ink: #18211c;
+  --spore-pink: #d8a79b;       --spore-pink-ink: #18211c;
+  --spore-ochre: #b98535;      --spore-ochre-ink: #18211c;
+  --spore-rust: #7e4527;       --spore-rust-ink: #f2f2ef;
+  --spore-green: #66703f;      --spore-green-ink: #f2f2ef;
+  --spore-purple: #4a3340;     --spore-purple-ink: #f2f2ef;
+  --spore-black: #1f1c1e;      --spore-black-ink: #f2f2ef;
+
+  /* ── Type: Apercu, one family ───────────────────────────────────
+     Five steps. Display is large and tight; text is generous. */
+  --font: "Apercu", "Helvetica Neue", Arial, sans-serif;
+  --step-small: 1rem;                                          /* 16 */
+  --step-body: clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem);     /* 17–19 */
+  --step-lead: clamp(1.25rem, 1.1rem + 0.7vw, 1.625rem);       /* 20–26 */
+  --step-head: clamp(2rem, 1.3rem + 3.2vw, 4rem);              /* 32–64 */
+  --step-display: clamp(3.5rem, 1.5rem + 8.3vw, 8rem);         /* 56–128 */
+  --track-display: -0.045em;
+  --track-head: -0.03em;
+  --lead-display: 0.92;
+  --lead-head: 1.02;
+  --lead-text: 1.55;
+  --measure: 38rem;   /* ~68ch at body size */
+
+  /* ── Space and frame ────────────────────────────────────────────
+     One pair of margins. The axis sits at 42%: headings and running
+     text start on it; the zone left of it holds margin notes. */
+  --margin: clamp(1rem, 0.6rem + 1.6vw, 2rem);
+  --axis: 42%;
+  --gap-1: 0.5rem;
+  --gap-2: 1rem;
+  --gap-3: 1.5rem;
+  --gap-4: 2.5rem;
+  --gap-5: 4rem;
+  --section: clamp(6rem, 4rem + 8vw, 12rem);
+
+  /* ── Shape ──────────────────────────────────────────────────────
+     Square corners everywhere; the dot is the one round thing. */
+  --radius: 0;
+  --dot: 0.625rem;
+  --hit: 2.75rem;
+
+  /* ── Motion ─────────────────────────────────────────────────── */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --t-fast: 140ms;
+  --t-base: 220ms;
+  --t-reveal: 900ms;
+}
+
+::selection { background: var(--moss-2); color: var(--ink); }

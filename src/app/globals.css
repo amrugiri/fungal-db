@@ -1,0 +1,40 @@
+@import "tailwindcss";
+@import "../../design-system/tokens.css";
+@import "../../design-system/components.css";
+
+/* Tailwind names for the design-system tokens (design-system/tokens.css is the source of truth). */
+@theme inline {
+  --color-paper: var(--paper);
+  --color-paper-2: var(--paper-2);
+  --color-paper-3: var(--paper-3);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-moss: var(--moss);
+  --color-moss-2: var(--moss-2);
+  --color-spore-white: var(--spore-white);
+  --color-spore-cream: var(--spore-cream);
+  --color-spore-pink: var(--spore-pink);
+  --color-spore-ochre: var(--spore-ochre);
+  --color-spore-rust: var(--spore-rust);
+  --color-spore-green: var(--spore-green);
+  --color-spore-purple: var(--spore-purple);
+  --color-spore-black: var(--spore-black);
+  --font-sans: var(--font);
+  --text-small: var(--step-small);
+  --text-body: var(--step-body);
+  --text-lead: var(--step-lead);
+  --text-head: var(--step-head);
+  --text-display: var(--step-display);
+}
+
+[data-spore] { --field: var(--paper-2); --field-ink: var(--ink); }
+[data-spore="white"]  { --field: var(--spore-white);  --field-ink: var(--spore-white-ink); }
+[data-spore="cream"]  { --field: var(--spore-cream);  --field-ink: var(--spore-cream-ink); }
+[data-spore="pink"]   { --field: var(--spore-pink);   --field-ink: var(--spore-pink-ink); }
+[data-spore="ochre"]  { --field: var(--spore-ochre);  --field-ink: var(--spore-ochre-ink); }
+[data-spore="rust"]   { --field: var(--spore-rust);   --field-ink: var(--spore-rust-ink); }
+[data-spore="green"]  { --field: var(--spore-green);  --field-ink: var(--spore-green-ink); }
+[data-spore="purple"] { --field: var(--spore-purple); --field-ink: var(--spore-purple-ink); }
+[data-spore="black"]  { --field: var(--spore-black);  --field-ink: var(--spore-black-ink); }
+.field { background: var(--field); color: var(--field-ink); }
+.sample-note { padding: 0.75rem var(--margin); background: var(--paper-2); font-size: var(--step-small); }

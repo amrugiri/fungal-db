@@ -1,0 +1,77 @@
+<!-- @dsCard group="Species" -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comparison table — Fungal DB</title>
+<link rel="preload" href="../fonts/apercu-pro-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/apercu-pro-medium.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../tokens.css">
+<link rel="stylesheet" href="../components.css">
+<script>document.documentElement.classList.add("js")</script>
+<style>
+  .swatches { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .swatch { aspect-ratio: 1 / 1; padding: var(--gap-3); display: flex; flex-direction: column; justify-content: space-between; background: var(--c); color: var(--ci); }
+  .swatch strong { font-weight: 500; font-size: var(--step-lead); letter-spacing: -0.015em; }
+  .swatch span { font-size: var(--step-small); font-variant-numeric: tabular-nums; }
+  .spores { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); margin-top: var(--gap-4); }
+  .spores .swatch { aspect-ratio: 3 / 4; padding: var(--gap-2); }
+  .spores .swatch strong { font-size: var(--step-body); }
+  .typescale { display: grid; gap: var(--gap-4); }
+  .typescale .t-small { margin-top: 0.4rem; }
+  .specimens { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gap-3); }
+  .marks { display: grid; gap: var(--gap-3); margin: 0; padding: 0; list-style: none; }
+  .marks li { display: grid; grid-template-columns: 11rem 1fr; gap: var(--gap-3); align-items: baseline; }
+  .marks p { margin: 0; }
+  .controls { display: flex; flex-wrap: wrap; gap: var(--gap-3); align-items: center; }
+  @media (max-width: 760px) {
+    .swatches { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .spores { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .specimens { grid-template-columns: minmax(0, 1fr); }
+    .marks li { grid-template-columns: 1fr; gap: 0.25rem; }
+  }
+</style>
+</head>
+<body class="fj">
+<section class="section frame" id="compare" aria-labelledby="cmp" data-card="Species|Comparison table">
+  <div class="axis-row section__head">
+    <p class="t-small in-margin">Bars are drawn at their true length before any script runs. A missing value is an empty track, never a zero.</p>
+    <h2 id="cmp" class="t-head on-axis reveal">Protein, side by side</h2>
+  </div>
+  <table class="compare reveal" style="--i:1">
+    <caption class="t-small">Protein in g per 100 g wet weight. Fruiting bodies from Reis et al. 2012, Table 2 (N × 4.38). Mycoprotein from Finnigan et al. 2019, Table 1.</caption>
+    <thead><tr><th scope="col">Species</th><th scope="col">Material</th><th scope="col">Protein</th><th scope="col">Evidence</th></tr></thead>
+    <tbody>
+      <tr><th scope="row" data-label="Species"><span class="binomial">Fusarium venenatum</span></th><td data-label="Material">Mycoprotein ingredient</td><td data-label="Protein"><div class="bar"><span class="bar__track"><span class="bar__fill" style="--v: 91.7%; --i:0"></span></span><span class="bar__val">11.0 g</span></div></td><td data-label="Evidence"><span class="vmark vmark--peer"><span class="vmark__dot"></span>Peer reviewed</span></td></tr>
+      <tr><th scope="row" data-label="Species"><span class="binomial">Agaricus bisporus</span></th><td data-label="Material">Fruiting body, white</td><td data-label="Protein"><div class="bar"><span class="bar__track"><span class="bar__fill" style="--v: 10.25%; --i:1"></span></span><span class="bar__val">1.23 g</span></div></td><td data-label="Evidence"><span class="vmark vmark--peer"><span class="vmark__dot"></span>Peer reviewed</span></td></tr>
+      <tr><th scope="row" data-label="Species"><span class="binomial">Lentinula edodes</span></th><td data-label="Material">Fruiting body</td><td data-label="Protein"><div class="bar"><span class="bar__track"><span class="bar__fill" style="--v: 7.42%; --i:2"></span></span><span class="bar__val">0.89 g</span></div></td><td data-label="Evidence"><span class="vmark vmark--peer"><span class="vmark__dot"></span>Peer reviewed</span></td></tr>
+      <tr><th scope="row" data-label="Species"><span class="binomial">Pleurotus ostreatus</span></th><td data-label="Material">Fruiting body</td><td data-label="Protein"><div class="bar"><span class="bar__track"><span class="bar__fill" style="--v: 6.33%; --i:3"></span></span><span class="bar__val">0.76 g</span></div></td><td data-label="Evidence"><span class="vmark vmark--peer"><span class="vmark__dot"></span>Peer reviewed</span></td></tr>
+      <tr><th scope="row" data-label="Species"><span class="binomial">Rhizopus oligosporus</span></th><td data-label="Material">Tempeh mould</td><td data-label="Protein"><div class="bar bar--none"><span class="bar__track"></span><span class="bar__val">No value yet</span></div></td><td data-label="Evidence"><span class="vmark vmark--draft"><span class="vmark__dot"></span>Awaiting a source</span></td></tr>
+    </tbody>
+  </table>
+</section>
+<script>
+  // Margin notes: a marker brings its note forward.
+  document.querySelectorAll("[data-claims]").forEach((root) => {
+    const cites = root.querySelectorAll(".cite");
+    cites.forEach((btn) => btn.addEventListener("click", () => {
+      const on = btn.getAttribute("aria-expanded") !== "true";
+      cites.forEach((b) => b.setAttribute("aria-expanded", "false"));
+      root.querySelectorAll(".note").forEach((n) => n.classList.remove("is-active"));
+      if (on) {
+        btn.setAttribute("aria-expanded", "true");
+        const note = document.getElementById(btn.getAttribute("aria-controls"));
+        note.classList.add("is-active");
+        if (window.matchMedia("(max-width: 760px)").matches) note.scrollIntoView({ block: "nearest", behavior: "smooth" });
+      }
+    }));
+  });
+  // Entrances, once per element; content stays visible without script.
+  const io = new IntersectionObserver((es) => es.forEach((e) => {
+    if (e.isIntersecting) { e.target.classList.add("is-in"); io.unobserve(e.target); }
+  }), { rootMargin: "0px 0px -8% 0px" });
+  document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
+</script>
+</body>
+</html>

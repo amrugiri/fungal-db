@@ -1,0 +1,90 @@
+<!-- @dsCard group="Evidence" -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claim with margin notes — Fungal DB</title>
+<link rel="preload" href="../fonts/apercu-pro-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/apercu-pro-medium.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../tokens.css">
+<link rel="stylesheet" href="../components.css">
+<script>document.documentElement.classList.add("js")</script>
+<style>
+  .swatches { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .swatch { aspect-ratio: 1 / 1; padding: var(--gap-3); display: flex; flex-direction: column; justify-content: space-between; background: var(--c); color: var(--ci); }
+  .swatch strong { font-weight: 500; font-size: var(--step-lead); letter-spacing: -0.015em; }
+  .swatch span { font-size: var(--step-small); font-variant-numeric: tabular-nums; }
+  .spores { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); margin-top: var(--gap-4); }
+  .spores .swatch { aspect-ratio: 3 / 4; padding: var(--gap-2); }
+  .spores .swatch strong { font-size: var(--step-body); }
+  .typescale { display: grid; gap: var(--gap-4); }
+  .typescale .t-small { margin-top: 0.4rem; }
+  .specimens { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gap-3); }
+  .marks { display: grid; gap: var(--gap-3); margin: 0; padding: 0; list-style: none; }
+  .marks li { display: grid; grid-template-columns: 11rem 1fr; gap: var(--gap-3); align-items: baseline; }
+  .marks p { margin: 0; }
+  .controls { display: flex; flex-wrap: wrap; gap: var(--gap-3); align-items: center; }
+  @media (max-width: 760px) {
+    .swatches { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .spores { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .specimens { grid-template-columns: minmax(0, 1fr); }
+    .marks li { grid-template-columns: 1fr; gap: 0.25rem; }
+  }
+</style>
+</head>
+<body class="fj">
+<section class="section frame" aria-labelledby="claim" data-card="Evidence|Claim with margin notes">
+  <div class="axis-row section__head">
+    <p class="t-small in-margin">The core pattern. Choose a marker and its note comes forward with the table, the basis and who checked it.</p>
+    <h2 id="claim" class="t-head on-axis reveal"><span class="binomial">Fusarium venenatum</span></h2>
+  </div>
+  <div class="axis-row" data-claims>
+    <ol class="notes in-margin" aria-label="Sources">
+      <li class="note reveal" id="n1">
+        <p class="note__meta"><span class="note__n">1</span>O'Donnell, Cigelnik &amp; Casper, 1998</p>
+        <p style="margin:0 0 .5rem">Fungal Genetics and Biology. Molecular, morphological and mycotoxin data.</p>
+        <span class="vmark vmark--peer"><span class="vmark__dot"></span>Peer reviewed</span>
+      </li>
+      <li class="note reveal" id="n2" style="--i:1">
+        <p class="note__meta"><span class="note__n">2</span>Finnigan et al., 2019 · Table 1</p>
+        <p style="margin:0 0 .5rem">Mycoprotein ingredient, g per 100 g wet weight.</p>
+        <span class="vmark vmark--peer"><span class="vmark__dot"></span>Peer reviewed</span>
+        <p style="margin:.5rem 0 0"><a class="link" href="https://doi.org/10.1093/cdn/nzz021">doi:10.1093/cdn/nzz021</a></p>
+      </li>
+      <li class="note reveal" id="n3" style="--i:2">
+        <p class="note__meta"><span class="note__n">3</span>Finnigan et al., 2019 · text</p>
+        <p style="margin:0 0 .5rem">About 45% protein and 25% fibre by dry weight, cited onward to Finnigan 2011. Kept apart from the wet-weight table.</p>
+        <span class="vmark vmark--single"><span class="vmark__dot"></span>Single source</span>
+      </li>
+    </ol>
+    <div class="claim on-axis">
+      <p class="t-lead reveal" style="max-width:34ch">The Quorn mould was reidentified as <span class="binomial">Fusarium venenatum</span> from DNA, form and toxin <span class="nowrap">evidence.<button class="cite" aria-controls="n1" aria-expanded="false" aria-label="Source 1">1</button></span></p>
+      <p class="reveal" style="--i:1">As sold, the mycoprotein ingredient holds 11.0 g of protein, 6.0 g of fibre and 2.9 g of fat per 100 g of wet <span class="nowrap">weight.<button class="cite" aria-controls="n2" aria-expanded="false" aria-label="Source 2">2</button></span> Measured dry, the same material is roughly 45% <span class="nowrap">protein.<button class="cite" aria-controls="n3" aria-expanded="false" aria-label="Source 3">3</button></span> The two figures describe one ingredient on two bases, so they are never shown in the same row.</p>
+    </div>
+  </div>
+</section>
+<script>
+  // Margin notes: a marker brings its note forward.
+  document.querySelectorAll("[data-claims]").forEach((root) => {
+    const cites = root.querySelectorAll(".cite");
+    cites.forEach((btn) => btn.addEventListener("click", () => {
+      const on = btn.getAttribute("aria-expanded") !== "true";
+      cites.forEach((b) => b.setAttribute("aria-expanded", "false"));
+      root.querySelectorAll(".note").forEach((n) => n.classList.remove("is-active"));
+      if (on) {
+        btn.setAttribute("aria-expanded", "true");
+        const note = document.getElementById(btn.getAttribute("aria-controls"));
+        note.classList.add("is-active");
+        if (window.matchMedia("(max-width: 760px)").matches) note.scrollIntoView({ block: "nearest", behavior: "smooth" });
+      }
+    }));
+  });
+  // Entrances, once per element; content stays visible without script.
+  const io = new IntersectionObserver((es) => es.forEach((e) => {
+    if (e.isIntersecting) { e.target.classList.add("is-in"); io.unobserve(e.target); }
+  }), { rootMargin: "0px 0px -8% 0px" });
+  document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
+</script>
+</body>
+</html>

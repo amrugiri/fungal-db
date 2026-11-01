@@ -1,0 +1,86 @@
+<!-- @dsCard group="Foundations" -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Colour — Fungal DB</title>
+<link rel="preload" href="../fonts/apercu-pro-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/apercu-pro-medium.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../tokens.css">
+<link rel="stylesheet" href="../components.css">
+<script>document.documentElement.classList.add("js")</script>
+<style>
+  .swatches { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .swatch { aspect-ratio: 1 / 1; padding: var(--gap-3); display: flex; flex-direction: column; justify-content: space-between; background: var(--c); color: var(--ci); }
+  .swatch strong { font-weight: 500; font-size: var(--step-lead); letter-spacing: -0.015em; }
+  .swatch span { font-size: var(--step-small); font-variant-numeric: tabular-nums; }
+  .spores { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); margin-top: var(--gap-4); }
+  .spores .swatch { aspect-ratio: 3 / 4; padding: var(--gap-2); }
+  .spores .swatch strong { font-size: var(--step-body); }
+  .typescale { display: grid; gap: var(--gap-4); }
+  .typescale .t-small { margin-top: 0.4rem; }
+  .specimens { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gap-3); }
+  .marks { display: grid; gap: var(--gap-3); margin: 0; padding: 0; list-style: none; }
+  .marks li { display: grid; grid-template-columns: 11rem 1fr; gap: var(--gap-3); align-items: baseline; }
+  .marks p { margin: 0; }
+  .controls { display: flex; flex-wrap: wrap; gap: var(--gap-3); align-items: center; }
+  @media (max-width: 760px) {
+    .swatches { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .spores { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .specimens { grid-template-columns: minmax(0, 1fr); }
+    .marks li { grid-template-columns: 1fr; gap: 0.25rem; }
+  }
+</style>
+</head>
+<body class="fj">
+<section class="section frame" aria-labelledby="colour" data-card="Foundations|Colour">
+  <div class="axis-row section__head">
+    <p class="t-small in-margin">Paper, ink and one accent. Moss marks the action, the link and the verified claim, nothing else.</p>
+    <h2 id="colour" class="t-head on-axis reveal">Paper, ink and moss</h2>
+  </div>
+  <div class="swatches reveal" style="--i:1">
+    <div class="swatch" style="--c: var(--paper); --ci: var(--ink);"><strong>Paper</strong><span>#F2F2EF · ground</span></div>
+    <div class="swatch" style="--c: var(--paper-2); --ci: var(--ink)"><strong>Paper 2</strong><span>#E6E5E0 · notes, panels</span></div>
+    <div class="swatch" style="--c: var(--ink); --ci: var(--ink-on-dark)"><strong>Ink</strong><span>#18211C · all running text</span></div>
+    <div class="swatch" style="--c: var(--moss); --ci: var(--moss-ink)"><strong>Moss</strong><span>#2D5A3B · action, link, verified</span></div>
+  </div>
+  <div class="axis-row" style="margin-top: var(--gap-5)">
+    <p class="t-small in-margin">A species page takes its field colour from its real spore print, the colour the spores leave when a cap is set gill-down on paper overnight.</p>
+    <h3 class="t-lead on-axis" style="max-width: 32ch">Spore-print fields</h3>
+  </div>
+  <div class="spores reveal" style="--i:2">
+    <div class="swatch" style="--c: var(--spore-white); --ci: var(--spore-white-ink);"><strong>White</strong><span>#F1EFE6</span></div>
+    <div class="swatch" style="--c: var(--spore-cream); --ci: var(--spore-cream-ink)"><strong>Cream</strong><span>#E4D7B5</span></div>
+    <div class="swatch" style="--c: var(--spore-pink); --ci: var(--spore-pink-ink)"><strong>Pink</strong><span>#D8A79B</span></div>
+    <div class="swatch" style="--c: var(--spore-ochre); --ci: var(--spore-ochre-ink)"><strong>Ochre</strong><span>#B98535</span></div>
+    <div class="swatch" style="--c: var(--spore-rust); --ci: var(--spore-rust-ink)"><strong>Rust</strong><span>#7E4527</span></div>
+    <div class="swatch" style="--c: var(--spore-green); --ci: var(--spore-green-ink)"><strong>Green</strong><span>#66703F</span></div>
+    <div class="swatch" style="--c: var(--spore-purple); --ci: var(--spore-purple-ink)"><strong>Purple-brown</strong><span>#4A3340</span></div>
+    <div class="swatch" style="--c: var(--spore-black); --ci: var(--spore-black-ink)"><strong>Black</strong><span>#1F1C1E</span></div>
+  </div>
+</section>
+<script>
+  // Margin notes: a marker brings its note forward.
+  document.querySelectorAll("[data-claims]").forEach((root) => {
+    const cites = root.querySelectorAll(".cite");
+    cites.forEach((btn) => btn.addEventListener("click", () => {
+      const on = btn.getAttribute("aria-expanded") !== "true";
+      cites.forEach((b) => b.setAttribute("aria-expanded", "false"));
+      root.querySelectorAll(".note").forEach((n) => n.classList.remove("is-active"));
+      if (on) {
+        btn.setAttribute("aria-expanded", "true");
+        const note = document.getElementById(btn.getAttribute("aria-controls"));
+        note.classList.add("is-active");
+        if (window.matchMedia("(max-width: 760px)").matches) note.scrollIntoView({ block: "nearest", behavior: "smooth" });
+      }
+    }));
+  });
+  // Entrances, once per element; content stays visible without script.
+  const io = new IntersectionObserver((es) => es.forEach((e) => {
+    if (e.isIntersecting) { e.target.classList.add("is-in"); io.unobserve(e.target); }
+  }), { rootMargin: "0px 0px -8% 0px" });
+  document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
+</script>
+</body>
+</html>
