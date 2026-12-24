@@ -1,0 +1,137 @@
+{
+  "reader": "source-verifier, blind second reading",
+  "read_at": "https://web.archive.org/web/20261220233239id_/https://iopscience.iop.org/article/10.1088/1755-1315/1377/1/012039/pdf",
+  "sets": {
+    "marcello-2024/hedonic-30-50": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Meat analog patty: 30% lion's mane mushroom, 50% texturized soy flour, 10% tapioca flour, 1% carrageenan, 3% sugar, 3% salt, 3% black pepper; steamed 15 min, then cooked to an inner temperature of 75 °C",
+        "panel_size": "20",
+        "panel_type": "semi-trained panelists",
+        "scale_min": "1",
+        "scale_max": "9",
+        "scale_words": "1= dislike extremely to 9 = like extremely",
+        "comparison_samples": "ratios 30:50, 40:40 and 50:30 of lion's mane mushroom to texturized soy flour"
+      },
+      "rows": {
+        "appearance": {
+          "value": 5.85,
+          "unit": "score",
+          "sd": 1.04,
+          "quote": "30:50 5.85 ±1.04 6.20±0.89 6.20±1.13 5.70±1.35 5.70±1.69 6.35±1.09a"
+        },
+        "color": {
+          "value": 6.2,
+          "unit": "score",
+          "sd": 0.89,
+          "quote": "30:50 5.85 ±1.04 6.20±0.89 6.20±1.13 5.70±1.35 5.70±1.69 6.35±1.09a"
+        },
+        "tenderness": {
+          "value": 6.2,
+          "unit": "score",
+          "sd": 1.13,
+          "quote": "30:50 5.85 ±1.04 6.20±0.89 6.20±1.13 5.70±1.35 5.70±1.69 6.35±1.09a"
+        },
+        "overall": {
+          "value": 6.35,
+          "unit": "score",
+          "sd": 1.09,
+          "quote": "30:50 5.85 ±1.04 6.20±0.89 6.20±1.13 5.70±1.35 5.70±1.69 6.35±1.09a"
+        }
+      }
+    },
+    "marcello-2024/hedonic-40-40": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Meat analog patty: 40% lion's mane mushroom, 40% texturized soy flour, 10% tapioca flour, 1% carrageenan, 3% sugar, 3% salt, 3% black pepper; steamed 15 min, then cooked to an inner temperature of 75 °C",
+        "panel_size": "20",
+        "panel_type": "semi-trained panelists",
+        "scale_min": "1",
+        "scale_max": "9",
+        "scale_words": "1= dislike extremely to 9 = like extremely",
+        "comparison_samples": "ratios 30:50, 40:40 and 50:30 of lion's mane mushroom to texturized soy flour"
+      },
+      "rows": {
+        "appearance": {
+          "value": 6.0,
+          "unit": "score",
+          "sd": 1.37,
+          "quote": "40:40 6.00±1.37 6.50±1.40 6.40±1.51 5.20±1.43 5.20±1.77 6.65±0.75ab"
+        },
+        "color": {
+          "value": 6.5,
+          "unit": "score",
+          "sd": 1.4,
+          "quote": "40:40 6.00±1.37 6.50±1.40 6.40±1.51 5.20±1.43 5.20±1.77 6.65±0.75ab"
+        },
+        "tenderness": {
+          "value": 6.4,
+          "unit": "score",
+          "sd": 1.51,
+          "quote": "40:40 6.00±1.37 6.50±1.40 6.40±1.51 5.20±1.43 5.20±1.77 6.65±0.75ab"
+        },
+        "overall": {
+          "value": 6.65,
+          "unit": "score",
+          "sd": 0.75,
+          "quote": "40:40 6.00±1.37 6.50±1.40 6.40±1.51 5.20±1.43 5.20±1.77 6.65±0.75ab"
+        }
+      }
+    },
+    "marcello-2024/hedonic-50-30": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Meat analog patty: 50% lion's mane mushroom, 30% texturized soy flour, 10% tapioca flour, 1% carrageenan, 3% sugar, 3% salt, 3% black pepper; steamed 15 min, then cooked to an inner temperature of 75 °C",
+        "panel_size": "20",
+        "panel_type": "semi-trained panelists",
+        "scale_min": "1",
+        "scale_max": "9",
+        "scale_words": "1= dislike extremely to 9 = like extremely",
+        "comparison_samples": "ratios 30:50, 40:40 and 50:30 of lion's mane mushroom to texturized soy flour"
+      },
+      "rows": {
+        "appearance": {
+          "value": 6.15,
+          "unit": "score",
+          "sd": 1.42,
+          "quote": "50:30 6.15±1.42 6.25±1.68 6.40±1.36 6.05±1.42 6.05±1.76 7.20±1.01b"
+        },
+        "color": {
+          "value": 6.25,
+          "unit": "score",
+          "sd": 1.68,
+          "quote": "50:30 6.15±1.42 6.25±1.68 6.40±1.36 6.05±1.42 6.05±1.76 7.20±1.01b"
+        },
+        "tenderness": {
+          "value": 6.4,
+          "unit": "score",
+          "sd": 1.36,
+          "quote": "50:30 6.15±1.42 6.25±1.68 6.40±1.36 6.05±1.42 6.05±1.76 7.20±1.01b"
+        },
+        "overall": {
+          "value": 7.2,
+          "unit": "score",
+          "sd": 1.01,
+          "quote": "50:30 6.15±1.42 6.25±1.68 6.40±1.36 6.05±1.42 6.05±1.76 7.20±1.01b"
+        }
+      }
+    }
+  },
+  "facts": {
+    "marcello-2024/patty": {
+      "found": true,
+      "value": "Patties with 30, 40 or 50% lion's mane and 50, 40 or 30% texturized soy flour; the mushroom was soaked, squeezed and cut; overall liking was highest at 50:30 (7.20)",
+      "quote": "The meat analog patty made with a 50:30 ratio of lion’s mane mushroom and texturized soy flour is best-rated by the panelists.",
+      "agrees": true
+    },
+    "marcello-2024/soaking": {
+      "found": true,
+      "value": "The mushroom was soaked in warm water to reduce its bitter flavour, put down to its age of about 12-18 months after planting; no test of the effect is reported",
+      "quote": "the lion’s mane mushroom was collected and soaked in warm water to reduce the bitter flavor. This is due to the age of the available lion’s mane mushrooms, which were about 12-18 months after planted.",
+      "agrees": true
+    }
+  }
+}

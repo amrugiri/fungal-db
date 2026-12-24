@@ -1,0 +1,246 @@
+{
+ "structures": [
+  {
+   "name": "mycelium, fermenter-grown (food ingredient)",
+   "description": "The main view, because this is what readers meet as food. Short, relatively branched filaments packed into a dense, compact mycelium. The authors suggest that constant stirring breaks the hyphae. The sample was also dried and milled. Draw no conidiophores, phialides or conidia here: the source describes none in this sample.",
+   "from": [
+    "nordlund-2024/structure",
+    "nordlund-2024/production"
+   ],
+   "illustrative": [
+    {
+     "what": "Length of the filaments",
+     "why": "The source says only rather short. Follow pekilo-biomass-confocal.jpg and do not label a length."
+    },
+    {
+     "what": "How tightly the filaments pack, and the gaps between clumps",
+     "why": "Dense and compact is a verified fact, but the spacing is not measured. The clumps and dark gaps follow pekilo-biomass-confocal.jpg, which shows milled biomass spread for the microscope."
+    },
+    {
+     "what": "Number of filaments shown",
+     "why": "Nothing supports a number. Show a small group and say it is a sample of a larger mass."
+    },
+    {
+     "what": "Colour",
+     "why": "No verified fact. The blue and red in pekilo-biomass-confocal.jpg are dyes. Use a pale, neutral colour."
+    }
+   ]
+  },
+  {
+   "name": "mycelium, spore-bearing form (agar plate)",
+   "description": "A second, separate view: hyphae that carry conidiophores, as seen in cultures on agar. Do not mix it with the fermenter-grown view or present it as the food ingredient.",
+   "from": [
+    "samson-2009/conidiophores",
+    "samson-2009/hyphae"
+   ],
+   "illustrative": [
+    {
+     "what": "Path and spacing of the hyphae",
+     "why": "Not measured. Long, gently bent threads follow conidiophores-stained.jpg and conidiophores-dic.jpg."
+    },
+    {
+     "what": "Colour of the whole culture",
+     "why": "colony-cbs101075.jpg shows a fawn plate. The conidia are often pale yellow-brown (samson-2009/conidiophores), so put the colour in the conidia and keep the hyphae pale."
+    }
+   ]
+  },
+  {
+   "name": "hyphae",
+   "description": "Tubes with a wall. Fresh isolates often have broad, thick-walled hyphae. That description comes from laboratory cultures, not from the fermenter-grown ingredient.",
+   "from": [
+    "samson-2009/hyphae"
+   ],
+   "illustrative": [
+    {
+     "what": "Width",
+     "why": "No open source gives a hypha width for P. variotii itself. Take the proportion from hypha-compartments-dic.jpg and hero-hyphae-septa-branches.jpg, say that it is illustrative, and do not print a number."
+    },
+    {
+     "what": "Slightly uneven outline, with bulges",
+     "why": "Visible in hero-hyphae-septa-branches.jpg, where some compartments are wider than others. No verified source measures it."
+    },
+    {
+     "what": "Wall thickness",
+     "why": "Thick-walled is a verified description, without a number. No open image of a cut wall was found. Draw a clear wall and do not label its thickness."
+    },
+    {
+     "what": "Rounded tip",
+     "why": "No verified source describes the tips. The upper end of the hypha in hypha-branch-dic.jpg looks rounded, but it may only pass out of focus. Keep the ends simple."
+    }
+   ]
+  },
+  {
+   "name": "septa",
+   "description": "Cross-walls that divide a hypha into a row of compartments. A case report describes them in infected human tissue; their look here follows the images of laboratory strains.",
+   "from": [
+    "lazarus-2020/septa"
+   ],
+   "illustrative": [
+    {
+     "what": "Presence",
+     "why": "Clearly visible in hero-hyphae-septa-branches.jpg, hypha-septa-close.jpg and hypha-compartments-dic.jpg, all from laboratory strains. The Pekilo image is too dense to count them."
+    },
+    {
+     "what": "Compartment length",
+     "why": "No source gives one. Make the compartments longer than wide and uneven, as in hero-hyphae-septa-branches.jpg, and do not print a number."
+    },
+    {
+     "what": "Position near a branch",
+     "why": "In hero-hyphae-septa-branches.jpg cross-walls sit close to the fork. This is one image, not a rule."
+    },
+    {
+     "what": "Thickness",
+     "why": "Not measured. Draw a thin plate, as in hypha-septa-close.jpg."
+    },
+    {
+     "what": "Pore in the middle",
+     "why": "Nothing in our sources or images shows one. Leave it out."
+    }
+   ]
+  },
+  {
+   "name": "branches",
+   "description": "Side hyphae that leave a parent hypha. The fermenter-grown filaments are relatively branched.",
+   "from": [
+    "nordlund-2024/structure"
+   ],
+   "illustrative": [
+    {
+     "what": "Position and angle",
+     "why": "Not measured. Follow hero-hyphae-septa-branches.jpg and hypha-branch-dic.jpg, which show both narrow and wide angles, and keep them uneven."
+    },
+    {
+     "what": "Number of branches",
+     "why": "The source says relatively branched and gives no count. Do not print one."
+    },
+    {
+     "what": "Width against the parent hypha",
+     "why": "Not measured. In hero-hyphae-septa-branches.jpg the branches are about as wide as the parent; in hypha-branch-dic.jpg the branch is thinner."
+    }
+   ]
+  },
+  {
+   "name": "inside of a compartment",
+   "description": "For the cut view only: a plain filling inside the wall, with mitochondria as an optional detail.",
+   "from": [],
+   "illustrative": [
+    {
+     "what": "Mitochondria as small, irregular threads and clumps",
+     "why": "Shown by fluorescent markers in hypha-septa-close.jpg, strain CBS 101075. Number and size are not measured. Their real colour is not red or green."
+    },
+    {
+     "what": "Nuclei and vacuoles",
+     "why": "No verified fact in our files describes them in the hyphae. Leave them out."
+    }
+   ]
+  },
+  {
+   "name": "conidiophores",
+   "description": "Spore-bearing form only. Irregularly branched stalks that rise from a hypha and carry the phialides.",
+   "from": [
+    "samson-2009/conidiophores",
+    "houbraken-2020/phialides"
+   ],
+   "illustrative": [
+    {
+     "what": "Height and width",
+     "why": "No source in our files gives either for P. variotii. Take the proportion from conidiophores-stained.jpg and do not print a number."
+    },
+    {
+     "what": "Branching pattern",
+     "why": "Irregular is a verified fact; the exact pattern is not described. Follow conidiophores-stained.jpg and avoid a neat, symmetrical brush."
+    },
+    {
+     "what": "Cross-walls in the stalk",
+     "why": "Not described in our verified facts. Lighter breaks along the stalks in conidiophores-stained.jpg look like cross-walls; that reading is ours."
+    }
+   ]
+  },
+  {
+   "name": "phialides",
+   "description": "Spore-bearing form only. The cells that make the conidia: club-shaped with a long neck, 8.5-20.5 µm long, with up to seven in a whorl, in isolate EML-DG33-1. For the genus, the base is inflated and narrows abruptly to a thin neck.",
+   "from": [
+    "nguyen-2016/phialides",
+    "houbraken-2020/phialides"
+   ],
+   "illustrative": [
+    {
+     "what": "Width of base and neck",
+     "why": "No source in our files gives either. The swollen base and thin neck are verified in words only. Do not print a number."
+    },
+    {
+     "what": "The length drawn",
+     "why": "The source gives a range, not a typical length. Vary it inside the range."
+    },
+    {
+     "what": "Number in each group",
+     "why": "Up to seven is verified. Use fewer in most groups, as in conidiophores-stained.jpg."
+    },
+    {
+     "what": "Angle between phialides",
+     "why": "Not measured. They spread like a loose fan in conidiophores-stained.jpg."
+    }
+   ]
+  },
+  {
+   "name": "chains of conidia",
+   "description": "Spore-bearing form only. Conidia joined end to end in chains at the tips of the phialides.",
+   "from": [
+    "nguyen-2016/chains",
+    "houbraken-2020/phialides"
+   ],
+   "illustrative": [
+    {
+     "what": "Number of conidia in a chain",
+     "why": "Nothing gives a count. Follow the short chains in conidiophores-stained.jpg and do not print a number."
+    },
+    {
+     "what": "Curve of the chain",
+     "why": "Not described. The chains in conidiophores-stained.jpg are straight to gently curved."
+    },
+    {
+     "what": "Youngest conidium next to the phialide",
+     "why": "No verified fact in our files says it. Do not label an age order."
+    }
+   ]
+  },
+  {
+   "name": "conidia",
+   "description": "Ellipsoidal to cylindrical spores with cut-off ends, often pale yellow-brown. Several isolates: 3.3-6.1 µm long and 1.5-4.4 µm wide (samson-2009). Isolate EML-DG33-1: 4.0-6.0 µm by 2.5-4.5 µm (nguyen-2016). Use one source at a time and do not average them. The sources word the colour differently: pale yellow-brown, yellow, or olive-brown for the genus.",
+   "from": [
+    "samson-2009/conidia#spore_length",
+    "samson-2009/conidia#spore_width",
+    "nguyen-2016/conidia#spore_length",
+    "nguyen-2016/conidia#spore_width",
+    "samson-2009/conidiophores",
+    "nguyen-2016/chains",
+    "houbraken-2020/phialides"
+   ],
+   "illustrative": [
+    {
+     "what": "The exact size drawn, and which width goes with which length",
+     "why": "The sources give ranges only. Choose sizes inside one source's ranges."
+    },
+    {
+     "what": "Mixed sizes side by side",
+     "why": "conidia-light.jpg shows small and large conidia together. Take the variety from it, not the size."
+    },
+    {
+     "what": "Smooth surface",
+     "why": "No verified fact. The outlines look smooth in conidia-light.jpg and conidiophores-dic.jpg."
+    }
+   ]
+  },
+  {
+   "name": "chlamydospores, ascomata and ascospores",
+   "description": "Left out of the model.",
+   "from": [],
+   "illustrative": [
+    {
+     "what": "Thick resting spores and the sexual form",
+     "why": "The paper behind samson-2009 mentions them, but they are not verified facts in our files and no open image of them was found. The sexual form appears only when two mating types meet."
+    }
+   ]
+  }
+ ]
+}

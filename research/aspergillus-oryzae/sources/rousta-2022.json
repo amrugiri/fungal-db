@@ -1,0 +1,456 @@
+{
+  "source": {
+    "id": "rousta-2022",
+    "kind": "journal",
+    "authors": "Rousta N, Larsson K, Fristedt R, Undeland I, Agnihotri S, Taherzadeh MJ",
+    "year": 2022,
+    "title": "Production of fungal biomass from oat flour for the use as a nutritious food source",
+    "venue": "NFS Journal 29: 8-15",
+    "doi": "10.1016/j.nfs.2022.09.001",
+    "url": "https://doi.org/10.1016/j.nfs.2022.09.001",
+    "access": "full_text",
+    "read_at": "https://research.chalmers.se/publication/532546/file/532546_Fulltext.pdf",
+    "funding": "Swedish Agency for Economic and Regional Growth, through a European Regional Development Fund"
+  },
+  "sets": [
+    {
+      "id": "rousta-2022/pure-composition",
+      "kind": "composition",
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "locator": "Table 1, column \"Pure fungal biomass\" (β-glucan unit from section 2.4.3)",
+      "record": {
+        "strain_or_product": "A. oryzae CBS 819.72, grown submerged on semi-synthetic medium (glucose and yeast extract), column \"Pure fungal biomass\"",
+        "protein_method": "sum of amino acids after acid hydrolysis (TAA)",
+        "nitrogen_factor": "none: protein is the sum of amino acids"
+      },
+      "rows": [
+        {
+          "key": "protein",
+          "value": 25.4,
+          "unit": "%",
+          "sd": 1.44,
+          "quote": "Protein as TAA% | Pure fungal biomass 25.4 ± 1.44"
+        },
+        {
+          "key": "fat",
+          "value": 8.4,
+          "unit": "%",
+          "sd": 0.15,
+          "quote": "Lipid % | Pure fungal biomass 8.4 ± 0.15"
+        },
+        {
+          "key": "fibre",
+          "value": 37.3,
+          "unit": "%",
+          "sd": 1.0,
+          "quote": "Dietary fiber % | Pure fungal biomass 37.3 ± 1.0"
+        },
+        {
+          "key": "beta_glucan",
+          "value": 13.9,
+          "unit": "%",
+          "sd": 0.02,
+          "quote": "β-glucan | Pure fungal biomass 13.9 ± 0.02"
+        },
+        {
+          "key": "ash",
+          "value": 5.17,
+          "unit": "%",
+          "sd": 0.07,
+          "quote": "Ash % | Pure fungal biomass 5.17 ± 0.07"
+        },
+        {
+          "key": "zinc",
+          "value": 98.5,
+          "unit": "mg/kg dw",
+          "sd": 3.4,
+          "quote": "Minerals (mg/kg dw) Zn | Pure fungal biomass 98.5 ± 3.4"
+        },
+        {
+          "key": "iron",
+          "value": 31.6,
+          "unit": "mg/kg dw",
+          "sd": 2.9,
+          "quote": "Minerals (mg/kg dw) Fe | Pure fungal biomass 31.6 ± 2.9"
+        },
+        {
+          "key": "vitamin_d2",
+          "value": 6.5,
+          "unit": "µg/100 g",
+          "sd": 0.4,
+          "quote": "Vitamins (μg/100 g) D2 | Pure fungal biomass 6.5 ± 0.4"
+        }
+      ]
+    },
+    {
+      "id": "rousta-2022/pure-amino",
+      "kind": "amino_acids",
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "locator": "Table 2, \"mg AA/g dw sample\", column \"Pure fungal biomass\"",
+      "record": {
+        "strain_or_product": "A. oryzae CBS 819.72, grown submerged on semi-synthetic medium (glucose and yeast extract), column \"Pure fungal biomass\"",
+        "hydrolysis_method": "6 M HCl, 110 °C, 22 h; anhydro-amino acid values; tryptophan not measured"
+      },
+      "rows": [
+        {
+          "key": "glycine",
+          "value": 12.1,
+          "unit": "mg AA/g dw sample",
+          "sd": 0.7,
+          "quote": "Glycine | Pure fungal biomass 12.1 ± 0.7 mg AA/g dw"
+        },
+        {
+          "key": "alanine",
+          "value": 16.6,
+          "unit": "mg AA/g dw sample",
+          "sd": 0.7,
+          "quote": "Alanine | Pure fungal biomass 16.6 ± 0.7 mg AA/g dw"
+        },
+        {
+          "key": "serine",
+          "value": 12.2,
+          "unit": "mg AA/g dw sample",
+          "sd": 0.0,
+          "quote": "Serine | Pure fungal biomass 12.2 ± 0.0 mg AA/g dw"
+        },
+        {
+          "key": "proline",
+          "value": 11.6,
+          "unit": "mg AA/g dw sample",
+          "sd": 0.5,
+          "quote": "Proline | Pure fungal biomass 11.6 ± 0.5 mg AA/g dw"
+        },
+        {
+          "key": "valine",
+          "value": 16.2,
+          "unit": "mg AA/g dw sample",
+          "sd": 0.9,
+          "quote": "Valine* | Pure fungal biomass 16.2 ± 0.9 mg AA/g dw"
+        },
+        {
+          "key": "threonine",
+          "value": 14.7,
+          "unit": "mg AA/g dw sample",
+          "sd": 0.5,
+          "quote": "Threonine* | Pure fungal biomass 14.7 ± 0.5 mg AA/g dw"
+        },
+        {
+          "key": "isoleucine",
+          "value": 12.7,
+          "unit": "mg AA/g dw sample",
+          "sd": 0.6,
+          "quote": "Isoleucine* | Pure fungal biomass 12.7 ± 0.6 mg AA/g dw"
+        },
+        {
+          "key": "leucine",
+          "value": 20.7,
+          "unit": "mg AA/g dw sample",
+          "sd": 0.9,
+          "quote": "Leucine* | Pure fungal biomass 20.7 ± 0.9 mg AA/g dw"
+        },
+        {
+          "key": "aspartic_acid",
+          "value": 25.8,
+          "unit": "mg AA/g dw sample",
+          "sd": 0.3,
+          "quote": "Aspartic acid | Pure fungal biomass 25.8 ± 0.3 mg AA/g dw"
+        },
+        {
+          "key": "lysine",
+          "value": 25.3,
+          "unit": "mg AA/g dw sample",
+          "sd": 1.2,
+          "quote": "Lysine* | Pure fungal biomass 25.3 ± 1.2 mg AA/g dw"
+        },
+        {
+          "key": "glutamic_acid",
+          "value": 32.6,
+          "unit": "mg AA/g dw sample",
+          "sd": 0.7,
+          "quote": "Glutamic acid | Pure fungal biomass 32.6 ± 0.7 mg AA/g dw"
+        },
+        {
+          "key": "methionine",
+          "value": 4.3,
+          "unit": "mg AA/g dw sample",
+          "sd": 0.1,
+          "quote": "Methionine* | Pure fungal biomass 4.3 ± 0.1 mg AA/g dw"
+        },
+        {
+          "key": "histidine",
+          "value": 5.8,
+          "unit": "mg AA/g dw sample",
+          "sd": 0.3,
+          "quote": "Histidine* | Pure fungal biomass 5.8 ± 0.3 mg AA/g dw"
+        },
+        {
+          "key": "phenylalanine",
+          "value": 12.4,
+          "unit": "mg AA/g dw sample",
+          "sd": 0.3,
+          "quote": "Phenylalanine* | Pure fungal biomass 12.4 ± 0.3 mg AA/g dw"
+        },
+        {
+          "key": "arginine",
+          "value": 16.0,
+          "unit": "mg AA/g dw sample",
+          "sd": 0.3,
+          "quote": "Arginine | Pure fungal biomass 16.0 ± 0.3 mg AA/g dw"
+        },
+        {
+          "key": "tyrosine",
+          "value": 13.6,
+          "unit": "mg AA/g dw sample",
+          "sd": 0.6,
+          "quote": "Tyrosine | Pure fungal biomass 13.6 ± 0.6 mg AA/g dw"
+        },
+        {
+          "key": "cysteine",
+          "value": 1.6,
+          "unit": "mg AA/g dw sample",
+          "sd": 0.0,
+          "quote": "Cystein | Pure fungal biomass 1.6 ± 0.0 mg AA/g dw"
+        },
+        {
+          "key": "total",
+          "value": 254.9,
+          "unit": "mg AA/g dw sample",
+          "sd": 1.4,
+          "quote": "TAA | Pure fungal biomass 254.9 ± 1.4 mg AA/g dw"
+        },
+        {
+          "key": "total_essential",
+          "value": 112.4,
+          "unit": "mg AA/g dw sample",
+          "sd": 4.9,
+          "quote": "TEAA | Pure fungal biomass 112.4 ± 4.9 mg AA/g dw"
+        }
+      ]
+    },
+    {
+      "id": "rousta-2022/oat-composition",
+      "kind": "composition",
+      "material": "test_product",
+      "basis": "dry_weight",
+      "locator": "Table 1, column \"Oat fungal biomass\" (small raised 2 marks significance; β-glucan unit from section 2.4.3)",
+      "record": {
+        "strain_or_product": "A. oryzae CBS 819.72 grown submerged on oat flour with vegetable oil added, column \"Oat fungal biomass\"; whether any oat was left in it is not stated",
+        "protein_method": "sum of amino acids after acid hydrolysis (TAA)",
+        "nitrogen_factor": "none: protein is the sum of amino acids"
+      },
+      "rows": [
+        {
+          "key": "protein",
+          "value": 23.5,
+          "unit": "%",
+          "sd": 1.9,
+          "quote": "Protein as TAA% | Oat fungal biomass 23.5 ± 1.9"
+        },
+        {
+          "key": "fat",
+          "value": 22.8,
+          "unit": "%",
+          "sd": 0.16,
+          "quote": "Lipid % | Oat fungal biomass 22.8 ± 0.16"
+        },
+        {
+          "key": "fibre",
+          "value": 34.7,
+          "unit": "%",
+          "sd": 1.2,
+          "quote": "Dietary fiber % | Oat fungal biomass 34.7 ± 1.2"
+        },
+        {
+          "key": "beta_glucan",
+          "value": 14,
+          "unit": "%",
+          "sd": 0.06,
+          "quote": "β-glucan | Oat fungal biomass 14 ± 0.06"
+        },
+        {
+          "key": "ash",
+          "value": 3.8,
+          "unit": "%",
+          "sd": 0.13,
+          "quote": "Ash % | Oat fungal biomass 3.8 ± 0.13"
+        },
+        {
+          "key": "zinc",
+          "value": 43.3,
+          "unit": "mg/kg dw",
+          "sd": 0.09,
+          "quote": "Minerals (mg/kg dw) Zn | Oat fungal biomass 43.3 ± 0.09"
+        },
+        {
+          "key": "iron",
+          "value": 57.3,
+          "unit": "mg/kg dw",
+          "sd": 0.07,
+          "quote": "Minerals (mg/kg dw) Fe | Oat fungal biomass 57.3 ± 0.07"
+        },
+        {
+          "key": "vitamin_d2",
+          "value": 3.8,
+          "unit": "µg/100 g",
+          "sd": 0.9,
+          "quote": "Vitamins (μg/100 g) D2 | Oat fungal biomass 3.8 ± 0.9"
+        }
+      ]
+    },
+    {
+      "id": "rousta-2022/oat-amino",
+      "kind": "amino_acids",
+      "material": "test_product",
+      "basis": "dry_weight",
+      "locator": "Table 2, \"mg AA/g dw sample\", column \"Oat fungal biomass\" (small raised 2 marks significance)",
+      "record": {
+        "strain_or_product": "A. oryzae CBS 819.72 grown submerged on oat flour with vegetable oil added, column \"Oat fungal biomass\"; whether any oat was left in it is not stated",
+        "hydrolysis_method": "6 M HCl, 110 °C, 22 h; anhydro-amino acid values; tryptophan not measured"
+      },
+      "rows": [
+        {
+          "key": "glycine",
+          "value": 11.2,
+          "unit": "mg AA/g dw sample",
+          "sd": 1.1,
+          "quote": "Glycine | Oat fungal biomass 11.2 ± 1.1 mg AA/g dw"
+        },
+        {
+          "key": "alanine",
+          "value": 14.6,
+          "unit": "mg AA/g dw sample",
+          "sd": 1.3,
+          "quote": "Alanine | Oat fungal biomass 14.6 ± 1.3 mg AA/g dw"
+        },
+        {
+          "key": "serine",
+          "value": 11.4,
+          "unit": "mg AA/g dw sample",
+          "sd": 0.8,
+          "quote": "Serine | Oat fungal biomass 11.4 ± 0.8 mg AA/g dw"
+        },
+        {
+          "key": "proline",
+          "value": 12.1,
+          "unit": "mg AA/g dw sample",
+          "sd": 0.7,
+          "quote": "Proline | Oat fungal biomass 12.1 ± 0.7 mg AA/g dw"
+        },
+        {
+          "key": "valine",
+          "value": 15.3,
+          "unit": "mg AA/g dw sample",
+          "sd": 1.4,
+          "quote": "Valine* | Oat fungal biomass 15.3 ± 1.4 mg AA/g dw"
+        },
+        {
+          "key": "threonine",
+          "value": 11.9,
+          "unit": "mg AA/g dw sample",
+          "sd": 0.5,
+          "quote": "Threonine* | Oat fungal biomass 11.9 ± 0.5 mg AA/g dw"
+        },
+        {
+          "key": "isoleucine",
+          "value": 11.4,
+          "unit": "mg AA/g dw sample",
+          "sd": 0.8,
+          "quote": "Isoleucine* | Oat fungal biomass 11.4 ± 0.8 mg AA/g dw"
+        },
+        {
+          "key": "leucine",
+          "value": 20.4,
+          "unit": "mg AA/g dw sample",
+          "sd": 1.4,
+          "quote": "Leucine* | Oat fungal biomass 20.4 ± 1.4 mg AA/g dw"
+        },
+        {
+          "key": "aspartic_acid",
+          "value": 23.2,
+          "unit": "mg AA/g dw sample",
+          "sd": 1.1,
+          "quote": "Aspartic acid | Oat fungal biomass 23.2 ± 1.1 mg AA/g dw"
+        },
+        {
+          "key": "lysine",
+          "value": 17.5,
+          "unit": "mg AA/g dw sample",
+          "sd": 1.3,
+          "quote": "Lysine* | Oat fungal biomass 17.5 ± 1.3 mg AA/g dw"
+        },
+        {
+          "key": "glutamic_acid",
+          "value": 38.1,
+          "unit": "mg AA/g dw sample",
+          "sd": 3.2,
+          "quote": "Glutamic acid | Oat fungal biomass 38.1 ± 3.2 mg AA/g dw"
+        },
+        {
+          "key": "methionine",
+          "value": 4.8,
+          "unit": "mg AA/g dw sample",
+          "sd": 0.1,
+          "quote": "Methionine* | Oat fungal biomass 4.8 ± 0.1 mg AA/g dw"
+        },
+        {
+          "key": "histidine",
+          "value": 5.3,
+          "unit": "mg AA/g dw sample",
+          "sd": 0.4,
+          "quote": "Histidine* | Oat fungal biomass 5.3 ± 0.4 mg AA/g dw"
+        },
+        {
+          "key": "phenylalanine",
+          "value": 12.3,
+          "unit": "mg AA/g dw sample",
+          "sd": 0.8,
+          "quote": "Phenylalanine* | Oat fungal biomass 12.3 ± 0.8 mg AA/g dw"
+        },
+        {
+          "key": "arginine",
+          "value": 13.1,
+          "unit": "mg AA/g dw sample",
+          "sd": 0.6,
+          "quote": "Arginine | Oat fungal biomass 13.1 ± 0.6 mg AA/g dw"
+        },
+        {
+          "key": "tyrosine",
+          "value": 10.5,
+          "unit": "mg AA/g dw sample",
+          "sd": 0.4,
+          "quote": "Tyrosine | Oat fungal biomass 10.5 ± 0.4 mg AA/g dw"
+        },
+        {
+          "key": "cysteine",
+          "value": 1.3,
+          "unit": "mg AA/g dw sample",
+          "sd": 0.04,
+          "quote": "Cystein | Oat fungal biomass 1.3 ± 0.04 mg AA/g dw"
+        },
+        {
+          "key": "total",
+          "value": 235.1,
+          "unit": "mg AA/g dw sample",
+          "sd": 1.9,
+          "quote": "TAA | Oat fungal biomass 235.1 ± 1.9 mg AA/g dw"
+        },
+        {
+          "key": "total_essential",
+          "value": 99.3,
+          "unit": "mg AA/g dw sample",
+          "sd": 6.6,
+          "quote": "TEAA | Oat fungal biomass 99.3 ± 6.6 mg AA/g dw"
+        }
+      ]
+    }
+  ],
+  "facts": [],
+  "rejected": [
+    {
+      "what": "Copper, manganese, vitamin E and fatty acids (Tables 1 and 3)",
+      "why": "No key in data/fields.json."
+    }
+  ]
+}

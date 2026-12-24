@@ -1,0 +1,905 @@
+{
+  "source": {
+    "id": "mau-2021",
+    "kind": "journal",
+    "authors": "Mau JL, Tseng J, Wu CR, Chen CH, Lin SD",
+    "year": 2021,
+    "title": "Chemical, nutritional, and bioactive compositions of fresh, washed, and blanched shiitake",
+    "venue": "Czech Journal of Food Sciences 39(6)",
+    "doi": "10.17221/214/2020-CJFS",
+    "url": "https://doi.org/10.17221/214/2020-CJFS",
+    "access": "full_text",
+    "read_at": "https://cjfs.agriculturejournals.cz/pdfs/cjf/2021/06/02.pdf",
+    "funding": "Ministry of Science and Technology (Taiwan) and Mei Tong Co. Ltd., Taiwan (projects MOST 107-2622-E-241-001-CC3 and HK106-023); one author works for Mei Tong"
+  },
+  "sets": [
+    {
+      "id": "mau-2021/fresh-cap-composition",
+      "kind": "composition",
+      "material": "cap",
+      "basis": "dry_weight",
+      "locator": "Table 1, caps, fresh",
+      "record": {
+        "strain_or_product": "Small fresh good-grade shiitake from a mushroom farm in Nantou, Taiwan; caps, fresh",
+        "protein_method": "AACC 46-11.02; carbohydrate by difference",
+        "nitrogen_factor": "4.38"
+      },
+      "rows": [
+        {
+          "key": "protein",
+          "value": 18.5,
+          "unit": "%",
+          "quote": "Protein 18.5 ± 0.2Ba 18.4 ± 0.3Ba 16.3 ± 0.9Bb 15.5 ± 0.4Bbc 15.5 ± 0.3Bbc 14.6 ± < 0.1Bc",
+          "sd": 0.2
+        },
+        {
+          "key": "fat",
+          "value": 3.0,
+          "unit": "%",
+          "quote": "Fat 3.0 ± 0.2Da 3.0 ± 0.2Da 2.6 ± < 0.1Cb 2.6 ± 0.1Db 2.6 ± 0.1Db 2.1 ± 0.1Dc",
+          "sd": 0.2
+        },
+        {
+          "key": "ash",
+          "value": 6.2,
+          "unit": "%",
+          "quote": "Ash 6.2 ± 0.2Ca 6.3 ± 0.3Ca 3.7 ± 0.2Cc 4.3 ± 0.1Cb 4.2 ± 0.1Cb 3.4 ± 0.2Cc",
+          "sd": 0.2
+        },
+        {
+          "key": "carbohydrate",
+          "value": 72.3,
+          "unit": "%",
+          "quote": "Carbohydrate 72.3 ± 0.3Ac 72.3 ± 0.5Ac 77.4 ± 0.7Ab 77.6 ± 0.5Ab 77.7 ± 0.3Ab 79.9 ± 0.1Aa",
+          "sd": 0.3
+        }
+      ]
+    },
+    {
+      "id": "mau-2021/fresh-cap-minerals",
+      "kind": "composition",
+      "material": "cap",
+      "basis": "dry_weight",
+      "locator": "Table 2, caps, fresh",
+      "record": {
+        "strain_or_product": "Small fresh good-grade shiitake from a mushroom farm in Nantou, Taiwan; caps, fresh",
+        "protein_method": "not applicable (minerals by ICP-MS)",
+        "nitrogen_factor": "not applicable (no protein in this set)"
+      },
+      "rows": [
+        {
+          "key": "calcium",
+          "value": 141.0,
+          "unit": "mg/kg",
+          "quote": "Ca 141.0 ± 5Cb 143.0 ± 6Cb 79.7 ± 3.3Cd 158.0 ± 6Ca 163.0 ± 8Ca 120.0 ± 5Cc",
+          "sd": 5
+        },
+        {
+          "key": "magnesium",
+          "value": 918.0,
+          "unit": "mg/kg",
+          "quote": "Mg 918.0 ± 5Ba 912.0 ± 8Ba 521.0 ± 4Bd 788.0 ± 31Bb 780.0 ± 43Bb 602.0 ± 27Bc",
+          "sd": 5
+        },
+        {
+          "key": "potassium",
+          "value": 15325.0,
+          "unit": "mg/kg",
+          "quote": "K 15 325.0 ± 123Aa 15 407.0 ± 168Aa 8 505.0 ± 69Acd 12 177.0 ± 456Ab 12 209.0 ± 502Ab 9 390.0 ± 353Ac",
+          "sd": 123
+        },
+        {
+          "key": "sodium",
+          "value": 89.0,
+          "unit": "mg/kg",
+          "quote": "Na 89.0 ± 4.4Da 84.3 ± 5.2Da 51.5 ± 2.9Dc 49.8 ± 2.5Cb 50.0 ± 4.6Cb 39.6 ± 2.3Cd",
+          "sd": 4.4
+        },
+        {
+          "key": "iron",
+          "value": 7.87,
+          "unit": "mg/kg",
+          "quote": "Fe 7.87 ± 0.19Ea 7.71 ± 0.24Ea 4.50 ± 0.11Ec 7.77 ± 0.37Ca 8.01 ± 0.52Ca 6.06 ± 0.36Cb",
+          "sd": 0.19
+        },
+        {
+          "key": "zinc",
+          "value": 66.7,
+          "unit": "mg/kg",
+          "quote": "Zn 66.70 ± 3.2Da 67.20 ± 4.4Da 37.50 ± 2.4Dd 56.00 ± 2.3Cb 58.70 ± 4.2Cb 44.00 ± 2.9Cc",
+          "sd": 3.2
+        }
+      ]
+    },
+    {
+      "id": "mau-2021/fresh-cap-free-amino-acids",
+      "kind": "taste_compounds",
+      "material": "cap",
+      "basis": "dry_weight",
+      "locator": "Table 4, caps, fresh",
+      "record": {
+        "method": "Free amino acids, method of Hou et al. (2018)",
+        "sample": "Small fresh good-grade shiitake from a mushroom farm in Nantou, Taiwan; caps, fresh"
+      },
+      "rows": [
+        {
+          "key": "histidine",
+          "value": 0.61,
+          "unit": "mg/g",
+          "quote": "Histidine 0.61 ± 0.06LMa 0.61 ± 0.06Ja 0.32 ± 0.02LMb 0.45 ± 0.02Jb 0.44 ± 0.04Kb 0.22 ± 0.012Od",
+          "sd": 0.06
+        },
+        {
+          "key": "isoleucine",
+          "value": 0.44,
+          "unit": "mg/g",
+          "quote": "Isoleucine 0.44 ± 0.03Nc 0.44 ± 0.04Kc 0.36 ± 0.01KLd 1.00 ± 0.03HIa 1.00 ± 0.02IJa 0.50 ± 0.02Lb",
+          "sd": 0.03
+        },
+        {
+          "key": "leucine",
+          "value": 0.64,
+          "unit": "mg/g",
+          "quote": "Leucine 0.64 ± 0.01Lc 0.62 ± 0.03Jc 0.43 ± < 0.01Jd 1.54 ± 0.07FGa 1.47 ± 0.03Hb 0.65 ± 0.02JKc",
+          "sd": 0.01
+        },
+        {
+          "key": "lysine",
+          "value": 1.77,
+          "unit": "mg/g",
+          "quote": "Lysine 1.77 ± 0.16Hab 1.88 ± 0.12Fa 1.53 ± 0.02Ecd 1.68 ± 0.01Fbc 1.66 ± 0.15Gbc 1.41 ± 0.07Ed",
+          "sd": 0.16
+        },
+        {
+          "key": "methionine",
+          "value": 5.14,
+          "unit": "mg/g",
+          "quote": "Methionine 5.14 ± 0.09Ba 5.18 ± 0.06Aa 3.27 ± 0.12Ab nd nd nd",
+          "sd": 0.09
+        },
+        {
+          "key": "phenylalanine",
+          "value": 0.49,
+          "unit": "mg/g",
+          "quote": "Phenylalanine 0.49 ± 0.05MNb 0.52 ± 0.02JKb 0.37 ± 0.04KLc 0.83 ± 0.03Ia 0.85 ± 0.01Ja 0.42 ± 0.01Mc",
+          "sd": 0.05
+        },
+        {
+          "key": "threonine",
+          "value": 2.47,
+          "unit": "mg/g",
+          "quote": "Treonine 2.47 ± 0.08Fa 2.42 ± 0.13Eab 1.50 ± 0.03Ed 2.21 ± 0.22Ec 2.23 ± 0.01Fbc 1.34 ± <0.01Fd",
+          "sd": 0.08
+        },
+        {
+          "key": "tryptophan",
+          "value": 0.27,
+          "unit": "mg/g",
+          "quote": "Tryptophan 0.27 ± 0.03Oc 0.25 ± 0.04Lc 0.19 ± 0.03Nc 3.48 ± 0.27Ba 3.39 ± 0.31Ca 2.74 ± 0.05Bb",
+          "sd": 0.03
+        },
+        {
+          "key": "valine",
+          "value": 2.06,
+          "unit": "mg/g",
+          "quote": "Valine 2.06 ± 0.04Ga 2.05 ± 0.15Fa 1.07 ± 0.02Gb 2.04 ± 0.07Ea 2.06 ± 0.02Fa 0.94 ± 0.02Hb",
+          "sd": 0.04
+        },
+        {
+          "key": "alanine",
+          "value": 3.55,
+          "unit": "mg/g",
+          "quote": "Alanine 3.55 ± 0.15Eab 3.49 ± 0.21Db 1.23 ± 0.01Fc 3.65 ± 0.08Bab 3.75 ± 0.05Ba 1.14 ± 0.02Gc",
+          "sd": 0.15
+        },
+        {
+          "key": "arginine",
+          "value": 4.09,
+          "unit": "mg/g",
+          "quote": "Arginine 4.09 ± 0.11Da 4.01 ± 0.20Ca 2.93 ± < 0.01Cb 3.09 ± 0.20Cb 3.07 ± 0.04Db 1.71 ± 0.03Dc",
+          "sd": 0.11
+        },
+        {
+          "key": "asparagine",
+          "value": 1.4,
+          "unit": "mg/g",
+          "quote": "Asparagine 1.40 ± 0.06IJa 1.36 ± 0.09GHa 0.75 ± 0.03Hc 1.15 ± 0.05Hb 1.13 ± < 0.01Ib 0.61 ± 0.01Kd",
+          "sd": 0.06
+        },
+        {
+          "key": "aspartic_acid",
+          "value": 0.66,
+          "unit": "mg/g",
+          "quote": "Aspartic acid 0.66 ± 0.01La 0.64 ± 0.03Ja 0.40 ± 0.01JKb 0.42 ± 0.03Jb 0.40 ± 0.01Kb 0.29 ± 0.01INc",
+          "sd": 0.01
+        },
+        {
+          "key": "cystine",
+          "value": null,
+          "text": "not detected",
+          "unit": "mg/g",
+          "quote": "Cystine nd nd nd nd nd nd"
+        },
+        {
+          "key": "glutamic_acid",
+          "value": 4.83,
+          "unit": "mg/g",
+          "quote": "Glutamic acid 4.83 ± 0.08Ca 4.86 ± 0.08Ba 2.47 ± 0.03Db 2.50 ± 0.09Db 2.42 ± 0.17Eb 2.09 ± 0.04Cc",
+          "sd": 0.08
+        },
+        {
+          "key": "glutamine",
+          "value": 5.3,
+          "unit": "mg/g",
+          "quote": "Glutamine 5.30 ± 0.13Ab 5.14 ± 0.28Ab 3.09 ± 0.03Bd 8.69 ± 0.14Aa 8.68 ± 0.13Aa 4.59 ± 0.09Ac",
+          "sd": 0.13
+        },
+        {
+          "key": "glycine",
+          "value": 1.33,
+          "unit": "mg/g",
+          "quote": "Glycine 1.33 ± 0.02Jb 1.27 ± 0.07Hb 0.67 ± 0.01Ic 1.70 ± 0.01Fa 1.72 ± 0.11Ga 0.70 ± 0.03IJc",
+          "sd": 0.02
+        },
+        {
+          "key": "proline",
+          "value": 0.58,
+          "unit": "mg/g",
+          "quote": "Proline 0.58 ± 0.01LMa 0.58 ± < 0.01Ja 0.28 ± < 0.01Md 0.42 ± 0.01Jb 0.42 ± < 0.01Kb 0.34 ± < 0.01Nc",
+          "sd": 0.01
+        },
+        {
+          "key": "serine",
+          "value": 1.46,
+          "unit": "mg/g",
+          "quote": "Serine 1.46 ± 0.04Ia 1.42 ± 0.08Ga 0.80 ± < 0.01Hb 1.42 ± 0.12Ga 1.41 ± 0.03Ha 0.73 ± < 0.01Ib",
+          "sd": 0.04
+        },
+        {
+          "key": "tyrosine",
+          "value": 0.8,
+          "unit": "mg/g",
+          "quote": "Tyrosine 0.80 ± 0.07Ka 0.79 ± 0.05Ia 0.43 ± 0.02JKb nd nd nd",
+          "sd": 0.07
+        }
+      ]
+    },
+    {
+      "id": "mau-2021/fresh-cap-nucleotides",
+      "kind": "taste_compounds",
+      "material": "cap",
+      "basis": "dry_weight",
+      "locator": "Table 5, caps, fresh",
+      "record": {
+        "method": "5'-nucleotides by the method of Tsai et al. (2007); equivalent umami concentration calculated with the equation of Yamaguchi et al. (1971), not tasted",
+        "sample": "Small fresh good-grade shiitake from a mushroom farm in Nantou, Taiwan; caps, fresh"
+      },
+      "rows": [
+        {
+          "key": "amp",
+          "value": 1.93,
+          "unit": "mg/g",
+          "quote": "5'-AMP 1.93 ± 0.13Aa 1.85 ± 0.02Aa 0.58 ± 0.01Bd 1.36 ± 0.14Ab 1.36 ± 0.03Ab 0.80 ± 0.05Ac",
+          "sd": 0.13
+        },
+        {
+          "key": "cmp",
+          "value": 1.78,
+          "unit": "mg/g",
+          "quote": "5-'CMP 1.78 ± 0.03Aa 1.74 ± 0.05ABa 1.21 ± 0.01Ab 1.18 ± 0.04Abc 1.16 ± 0.06Bc 0.62 ± 0.06Cd",
+          "sd": 0.03
+        },
+        {
+          "key": "gmp",
+          "value": 1.76,
+          "unit": "mg/g",
+          "quote": "5'-GMP 1.76 ± 0.24Aa 1.71 ± 0.03Ba 0.13 ± 0.01Fd 1.14 ± 0.15Ab 1.09 ± 0.03Bb 0.76 ± 0.09ABc",
+          "sd": 0.24
+        },
+        {
+          "key": "imp",
+          "value": 0.53,
+          "unit": "mg/g",
+          "quote": "5'-IMP 0.53 ± 0.05Ca 0.56 ± 0.06Da 0.44 ± 0.01Cb 0.31 ± 0.01Cc 0.32 ± 0.01Ec 0.18 ± < 0.01Dd",
+          "sd": 0.05
+        },
+        {
+          "key": "ump",
+          "value": 1.56,
+          "unit": "mg/g",
+          "quote": "5'-UMP 1.56 ± 0.08Ba 1.54 ± 0.08Ca 0.28 ± 0.02Dc 0.73 ± 0.19Bb 0.75 ± 0.10Cb 0.68 ± 0.01BCb",
+          "sd": 0.08
+        },
+        {
+          "key": "xmp",
+          "value": 0.6,
+          "unit": "mg/g",
+          "quote": "5'-XMP 0.60 ± 0.01Ca 0.59 ± 0.09Da 0.23 ± 0.01Ed 0.42 ± 0.02Cb 0.47 ± 0.06Db 0.16 ± 0.03Dc",
+          "sd": 0.01
+        },
+        {
+          "key": "equivalent_umami_concentration",
+          "value": 315,
+          "sd": 36,
+          "unit": "g MSG/100 g",
+          "quote": "EUC (g MSG 100 g–1 sample) 315 ± 36a 310 ± <1a 30.4 ± 0.7c 106 ± 6b 100 ± 7b 56.3 ± 4.2c"
+        }
+      ]
+    },
+    {
+      "id": "mau-2021/blanched-cap-composition",
+      "kind": "composition",
+      "material": "cap",
+      "basis": "dry_weight",
+      "locator": "Table 1, caps, blanched 5 min in boiling water",
+      "record": {
+        "strain_or_product": "Small fresh good-grade shiitake from a mushroom farm in Nantou, Taiwan; caps, blanched 5 min in boiling water",
+        "protein_method": "AACC 46-11.02; carbohydrate by difference",
+        "nitrogen_factor": "4.38"
+      },
+      "rows": [
+        {
+          "key": "protein",
+          "value": 16.3,
+          "unit": "%",
+          "quote": "Protein 18.5 ± 0.2Ba 18.4 ± 0.3Ba 16.3 ± 0.9Bb 15.5 ± 0.4Bbc 15.5 ± 0.3Bbc 14.6 ± < 0.1Bc",
+          "sd": 0.9
+        },
+        {
+          "key": "fat",
+          "value": 2.6,
+          "unit": "%",
+          "quote": "Fat 3.0 ± 0.2Da 3.0 ± 0.2Da 2.6 ± < 0.1Cb 2.6 ± 0.1Db 2.6 ± 0.1Db 2.1 ± 0.1Dc"
+        },
+        {
+          "key": "ash",
+          "value": 3.7,
+          "unit": "%",
+          "quote": "Ash 6.2 ± 0.2Ca 6.3 ± 0.3Ca 3.7 ± 0.2Cc 4.3 ± 0.1Cb 4.2 ± 0.1Cb 3.4 ± 0.2Cc",
+          "sd": 0.2
+        },
+        {
+          "key": "carbohydrate",
+          "value": 77.4,
+          "unit": "%",
+          "quote": "Carbohydrate 72.3 ± 0.3Ac 72.3 ± 0.5Ac 77.4 ± 0.7Ab 77.6 ± 0.5Ab 77.7 ± 0.3Ab 79.9 ± 0.1Aa",
+          "sd": 0.7
+        }
+      ]
+    },
+    {
+      "id": "mau-2021/blanched-cap-nucleotides",
+      "kind": "taste_compounds",
+      "material": "cap",
+      "basis": "dry_weight",
+      "locator": "Table 5, caps, blanched 5 min in boiling water",
+      "record": {
+        "method": "5'-nucleotides by the method of Tsai et al. (2007); equivalent umami concentration calculated with the equation of Yamaguchi et al. (1971), not tasted",
+        "sample": "Small fresh good-grade shiitake from a mushroom farm in Nantou, Taiwan; caps, blanched 5 min in boiling water"
+      },
+      "rows": [
+        {
+          "key": "amp",
+          "value": 0.58,
+          "unit": "mg/g",
+          "quote": "5'-AMP 1.93 ± 0.13Aa 1.85 ± 0.02Aa 0.58 ± 0.01Bd 1.36 ± 0.14Ab 1.36 ± 0.03Ab 0.80 ± 0.05Ac",
+          "sd": 0.01
+        },
+        {
+          "key": "cmp",
+          "value": 1.21,
+          "unit": "mg/g",
+          "quote": "5-'CMP 1.78 ± 0.03Aa 1.74 ± 0.05ABa 1.21 ± 0.01Ab 1.18 ± 0.04Abc 1.16 ± 0.06Bc 0.62 ± 0.06Cd",
+          "sd": 0.01
+        },
+        {
+          "key": "gmp",
+          "value": 0.13,
+          "unit": "mg/g",
+          "quote": "5'-GMP 1.76 ± 0.24Aa 1.71 ± 0.03Ba 0.13 ± 0.01Fd 1.14 ± 0.15Ab 1.09 ± 0.03Bb 0.76 ± 0.09ABc",
+          "sd": 0.01
+        },
+        {
+          "key": "imp",
+          "value": 0.44,
+          "unit": "mg/g",
+          "quote": "5'-IMP 0.53 ± 0.05Ca 0.56 ± 0.06Da 0.44 ± 0.01Cb 0.31 ± 0.01Cc 0.32 ± 0.01Ec 0.18 ± < 0.01Dd",
+          "sd": 0.01
+        },
+        {
+          "key": "ump",
+          "value": 0.28,
+          "unit": "mg/g",
+          "quote": "5'-UMP 1.56 ± 0.08Ba 1.54 ± 0.08Ca 0.28 ± 0.02Dc 0.73 ± 0.19Bb 0.75 ± 0.10Cb 0.68 ± 0.01BCb",
+          "sd": 0.02
+        },
+        {
+          "key": "xmp",
+          "value": 0.23,
+          "unit": "mg/g",
+          "quote": "5'-XMP 0.60 ± 0.01Ca 0.59 ± 0.09Da 0.23 ± 0.01Ed 0.42 ± 0.02Cb 0.47 ± 0.06Db 0.16 ± 0.03Dc",
+          "sd": 0.01
+        },
+        {
+          "key": "equivalent_umami_concentration",
+          "value": 30.4,
+          "sd": 0.7,
+          "unit": "g MSG/100 g",
+          "quote": "EUC (g MSG 100 g–1 sample) 315 ± 36a 310 ± <1a 30.4 ± 0.7c 106 ± 6b 100 ± 7b 56.3 ± 4.2c"
+        }
+      ]
+    },
+    {
+      "id": "mau-2021/fresh-stem-composition",
+      "kind": "composition",
+      "material": "stem",
+      "basis": "dry_weight",
+      "locator": "Table 1, stems (stipes), fresh",
+      "record": {
+        "strain_or_product": "Small fresh good-grade shiitake from a mushroom farm in Nantou, Taiwan; stems (stipes), fresh",
+        "protein_method": "AACC 46-11.02; carbohydrate by difference",
+        "nitrogen_factor": "4.38"
+      },
+      "rows": [
+        {
+          "key": "protein",
+          "value": 15.5,
+          "unit": "%",
+          "quote": "Protein 18.5 ± 0.2Ba 18.4 ± 0.3Ba 16.3 ± 0.9Bb 15.5 ± 0.4Bbc 15.5 ± 0.3Bbc 14.6 ± < 0.1Bc",
+          "sd": 0.4
+        },
+        {
+          "key": "fat",
+          "value": 2.6,
+          "unit": "%",
+          "quote": "Fat 3.0 ± 0.2Da 3.0 ± 0.2Da 2.6 ± < 0.1Cb 2.6 ± 0.1Db 2.6 ± 0.1Db 2.1 ± 0.1Dc",
+          "sd": 0.1
+        },
+        {
+          "key": "ash",
+          "value": 4.3,
+          "unit": "%",
+          "quote": "Ash 6.2 ± 0.2Ca 6.3 ± 0.3Ca 3.7 ± 0.2Cc 4.3 ± 0.1Cb 4.2 ± 0.1Cb 3.4 ± 0.2Cc",
+          "sd": 0.1
+        },
+        {
+          "key": "carbohydrate",
+          "value": 77.6,
+          "unit": "%",
+          "quote": "Carbohydrate 72.3 ± 0.3Ac 72.3 ± 0.5Ac 77.4 ± 0.7Ab 77.6 ± 0.5Ab 77.7 ± 0.3Ab 79.9 ± 0.1Aa",
+          "sd": 0.5
+        }
+      ]
+    },
+    {
+      "id": "mau-2021/fresh-stem-minerals",
+      "kind": "composition",
+      "material": "stem",
+      "basis": "dry_weight",
+      "locator": "Table 2, stems (stipes), fresh",
+      "record": {
+        "strain_or_product": "Small fresh good-grade shiitake from a mushroom farm in Nantou, Taiwan; stems (stipes), fresh",
+        "protein_method": "not applicable (minerals by ICP-MS)",
+        "nitrogen_factor": "not applicable (no protein in this set)"
+      },
+      "rows": [
+        {
+          "key": "calcium",
+          "value": 158.0,
+          "unit": "mg/kg",
+          "quote": "Ca 141.0 ± 5Cb 143.0 ± 6Cb 79.7 ± 3.3Cd 158.0 ± 6Ca 163.0 ± 8Ca 120.0 ± 5Cc",
+          "sd": 6
+        },
+        {
+          "key": "magnesium",
+          "value": 788.0,
+          "unit": "mg/kg",
+          "quote": "Mg 918.0 ± 5Ba 912.0 ± 8Ba 521.0 ± 4Bd 788.0 ± 31Bb 780.0 ± 43Bb 602.0 ± 27Bc",
+          "sd": 31
+        },
+        {
+          "key": "potassium",
+          "value": 12177.0,
+          "unit": "mg/kg",
+          "quote": "K 15 325.0 ± 123Aa 15 407.0 ± 168Aa 8 505.0 ± 69Acd 12 177.0 ± 456Ab 12 209.0 ± 502Ab 9 390.0 ± 353Ac",
+          "sd": 456
+        },
+        {
+          "key": "sodium",
+          "value": 49.8,
+          "unit": "mg/kg",
+          "quote": "Na 89.0 ± 4.4Da 84.3 ± 5.2Da 51.5 ± 2.9Dc 49.8 ± 2.5Cb 50.0 ± 4.6Cb 39.6 ± 2.3Cd",
+          "sd": 2.5
+        },
+        {
+          "key": "iron",
+          "value": 7.77,
+          "unit": "mg/kg",
+          "quote": "Fe 7.87 ± 0.19Ea 7.71 ± 0.24Ea 4.50 ± 0.11Ec 7.77 ± 0.37Ca 8.01 ± 0.52Ca 6.06 ± 0.36Cb",
+          "sd": 0.37
+        },
+        {
+          "key": "zinc",
+          "value": 56.0,
+          "unit": "mg/kg",
+          "quote": "Zn 66.70 ± 3.2Da 67.20 ± 4.4Da 37.50 ± 2.4Dd 56.00 ± 2.3Cb 58.70 ± 4.2Cb 44.00 ± 2.9Cc",
+          "sd": 2.3
+        }
+      ]
+    },
+    {
+      "id": "mau-2021/fresh-stem-free-amino-acids",
+      "kind": "taste_compounds",
+      "material": "stem",
+      "basis": "dry_weight",
+      "locator": "Table 4, stems (stipes), fresh",
+      "record": {
+        "method": "Free amino acids, method of Hou et al. (2018)",
+        "sample": "Small fresh good-grade shiitake from a mushroom farm in Nantou, Taiwan; stems (stipes), fresh"
+      },
+      "rows": [
+        {
+          "key": "histidine",
+          "value": 0.45,
+          "unit": "mg/g",
+          "quote": "Histidine 0.61 ± 0.06LMa 0.61 ± 0.06Ja 0.32 ± 0.02LMb 0.45 ± 0.02Jb 0.44 ± 0.04Kb 0.22 ± 0.012Od",
+          "sd": 0.02
+        },
+        {
+          "key": "isoleucine",
+          "value": 1.0,
+          "unit": "mg/g",
+          "quote": "Isoleucine 0.44 ± 0.03Nc 0.44 ± 0.04Kc 0.36 ± 0.01KLd 1.00 ± 0.03HIa 1.00 ± 0.02IJa 0.50 ± 0.02Lb",
+          "sd": 0.03
+        },
+        {
+          "key": "leucine",
+          "value": 1.54,
+          "unit": "mg/g",
+          "quote": "Leucine 0.64 ± 0.01Lc 0.62 ± 0.03Jc 0.43 ± < 0.01Jd 1.54 ± 0.07FGa 1.47 ± 0.03Hb 0.65 ± 0.02JKc",
+          "sd": 0.07
+        },
+        {
+          "key": "lysine",
+          "value": 1.68,
+          "unit": "mg/g",
+          "quote": "Lysine 1.77 ± 0.16Hab 1.88 ± 0.12Fa 1.53 ± 0.02Ecd 1.68 ± 0.01Fbc 1.66 ± 0.15Gbc 1.41 ± 0.07Ed",
+          "sd": 0.01
+        },
+        {
+          "key": "methionine",
+          "value": null,
+          "text": "not detected",
+          "unit": "mg/g",
+          "quote": "Methionine 5.14 ± 0.09Ba 5.18 ± 0.06Aa 3.27 ± 0.12Ab nd nd nd"
+        },
+        {
+          "key": "phenylalanine",
+          "value": 0.83,
+          "unit": "mg/g",
+          "quote": "Phenylalanine 0.49 ± 0.05MNb 0.52 ± 0.02JKb 0.37 ± 0.04KLc 0.83 ± 0.03Ia 0.85 ± 0.01Ja 0.42 ± 0.01Mc",
+          "sd": 0.03
+        },
+        {
+          "key": "threonine",
+          "value": 2.21,
+          "unit": "mg/g",
+          "quote": "Treonine 2.47 ± 0.08Fa 2.42 ± 0.13Eab 1.50 ± 0.03Ed 2.21 ± 0.22Ec 2.23 ± 0.01Fbc 1.34 ± <0.01Fd",
+          "sd": 0.22
+        },
+        {
+          "key": "tryptophan",
+          "value": 3.48,
+          "unit": "mg/g",
+          "quote": "Tryptophan 0.27 ± 0.03Oc 0.25 ± 0.04Lc 0.19 ± 0.03Nc 3.48 ± 0.27Ba 3.39 ± 0.31Ca 2.74 ± 0.05Bb",
+          "sd": 0.27
+        },
+        {
+          "key": "valine",
+          "value": 2.04,
+          "unit": "mg/g",
+          "quote": "Valine 2.06 ± 0.04Ga 2.05 ± 0.15Fa 1.07 ± 0.02Gb 2.04 ± 0.07Ea 2.06 ± 0.02Fa 0.94 ± 0.02Hb",
+          "sd": 0.07
+        },
+        {
+          "key": "alanine",
+          "value": 3.65,
+          "unit": "mg/g",
+          "quote": "Alanine 3.55 ± 0.15Eab 3.49 ± 0.21Db 1.23 ± 0.01Fc 3.65 ± 0.08Bab 3.75 ± 0.05Ba 1.14 ± 0.02Gc",
+          "sd": 0.08
+        },
+        {
+          "key": "arginine",
+          "value": 3.09,
+          "unit": "mg/g",
+          "quote": "Arginine 4.09 ± 0.11Da 4.01 ± 0.20Ca 2.93 ± < 0.01Cb 3.09 ± 0.20Cb 3.07 ± 0.04Db 1.71 ± 0.03Dc",
+          "sd": 0.2
+        },
+        {
+          "key": "asparagine",
+          "value": 1.15,
+          "unit": "mg/g",
+          "quote": "Asparagine 1.40 ± 0.06IJa 1.36 ± 0.09GHa 0.75 ± 0.03Hc 1.15 ± 0.05Hb 1.13 ± < 0.01Ib 0.61 ± 0.01Kd",
+          "sd": 0.05
+        },
+        {
+          "key": "aspartic_acid",
+          "value": 0.42,
+          "unit": "mg/g",
+          "quote": "Aspartic acid 0.66 ± 0.01La 0.64 ± 0.03Ja 0.40 ± 0.01JKb 0.42 ± 0.03Jb 0.40 ± 0.01Kb 0.29 ± 0.01INc",
+          "sd": 0.03
+        },
+        {
+          "key": "cystine",
+          "value": null,
+          "text": "not detected",
+          "unit": "mg/g",
+          "quote": "Cystine nd nd nd nd nd nd"
+        },
+        {
+          "key": "glutamic_acid",
+          "value": 2.5,
+          "unit": "mg/g",
+          "quote": "Glutamic acid 4.83 ± 0.08Ca 4.86 ± 0.08Ba 2.47 ± 0.03Db 2.50 ± 0.09Db 2.42 ± 0.17Eb 2.09 ± 0.04Cc",
+          "sd": 0.09
+        },
+        {
+          "key": "glutamine",
+          "value": 8.69,
+          "unit": "mg/g",
+          "quote": "Glutamine 5.30 ± 0.13Ab 5.14 ± 0.28Ab 3.09 ± 0.03Bd 8.69 ± 0.14Aa 8.68 ± 0.13Aa 4.59 ± 0.09Ac",
+          "sd": 0.14
+        },
+        {
+          "key": "glycine",
+          "value": 1.7,
+          "unit": "mg/g",
+          "quote": "Glycine 1.33 ± 0.02Jb 1.27 ± 0.07Hb 0.67 ± 0.01Ic 1.70 ± 0.01Fa 1.72 ± 0.11Ga 0.70 ± 0.03IJc",
+          "sd": 0.01
+        },
+        {
+          "key": "proline",
+          "value": 0.42,
+          "unit": "mg/g",
+          "quote": "Proline 0.58 ± 0.01LMa 0.58 ± < 0.01Ja 0.28 ± < 0.01Md 0.42 ± 0.01Jb 0.42 ± < 0.01Kb 0.34 ± < 0.01Nc",
+          "sd": 0.01
+        },
+        {
+          "key": "serine",
+          "value": 1.42,
+          "unit": "mg/g",
+          "quote": "Serine 1.46 ± 0.04Ia 1.42 ± 0.08Ga 0.80 ± < 0.01Hb 1.42 ± 0.12Ga 1.41 ± 0.03Ha 0.73 ± < 0.01Ib",
+          "sd": 0.12
+        },
+        {
+          "key": "tyrosine",
+          "value": null,
+          "text": "not detected",
+          "unit": "mg/g",
+          "quote": "Tyrosine 0.80 ± 0.07Ka 0.79 ± 0.05Ia 0.43 ± 0.02JKb nd nd nd"
+        }
+      ]
+    },
+    {
+      "id": "mau-2021/fresh-stem-nucleotides",
+      "kind": "taste_compounds",
+      "material": "stem",
+      "basis": "dry_weight",
+      "locator": "Table 5, stems (stipes), fresh",
+      "record": {
+        "method": "5'-nucleotides by the method of Tsai et al. (2007); equivalent umami concentration calculated with the equation of Yamaguchi et al. (1971), not tasted",
+        "sample": "Small fresh good-grade shiitake from a mushroom farm in Nantou, Taiwan; stems (stipes), fresh"
+      },
+      "rows": [
+        {
+          "key": "amp",
+          "value": 1.36,
+          "unit": "mg/g",
+          "quote": "5'-AMP 1.93 ± 0.13Aa 1.85 ± 0.02Aa 0.58 ± 0.01Bd 1.36 ± 0.14Ab 1.36 ± 0.03Ab 0.80 ± 0.05Ac",
+          "sd": 0.14
+        },
+        {
+          "key": "cmp",
+          "value": 1.18,
+          "unit": "mg/g",
+          "quote": "5-'CMP 1.78 ± 0.03Aa 1.74 ± 0.05ABa 1.21 ± 0.01Ab 1.18 ± 0.04Abc 1.16 ± 0.06Bc 0.62 ± 0.06Cd",
+          "sd": 0.04
+        },
+        {
+          "key": "gmp",
+          "value": 1.14,
+          "unit": "mg/g",
+          "quote": "5'-GMP 1.76 ± 0.24Aa 1.71 ± 0.03Ba 0.13 ± 0.01Fd 1.14 ± 0.15Ab 1.09 ± 0.03Bb 0.76 ± 0.09ABc",
+          "sd": 0.15
+        },
+        {
+          "key": "imp",
+          "value": 0.31,
+          "unit": "mg/g",
+          "quote": "5'-IMP 0.53 ± 0.05Ca 0.56 ± 0.06Da 0.44 ± 0.01Cb 0.31 ± 0.01Cc 0.32 ± 0.01Ec 0.18 ± < 0.01Dd",
+          "sd": 0.01
+        },
+        {
+          "key": "ump",
+          "value": 0.73,
+          "unit": "mg/g",
+          "quote": "5'-UMP 1.56 ± 0.08Ba 1.54 ± 0.08Ca 0.28 ± 0.02Dc 0.73 ± 0.19Bb 0.75 ± 0.10Cb 0.68 ± 0.01BCb",
+          "sd": 0.19
+        },
+        {
+          "key": "xmp",
+          "value": 0.42,
+          "unit": "mg/g",
+          "quote": "5'-XMP 0.60 ± 0.01Ca 0.59 ± 0.09Da 0.23 ± 0.01Ed 0.42 ± 0.02Cb 0.47 ± 0.06Db 0.16 ± 0.03Dc",
+          "sd": 0.02
+        },
+        {
+          "key": "equivalent_umami_concentration",
+          "value": 106,
+          "sd": 6,
+          "unit": "g MSG/100 g",
+          "quote": "EUC (g MSG 100 g–1 sample) 315 ± 36a 310 ± <1a 30.4 ± 0.7c 106 ± 6b 100 ± 7b 56.3 ± 4.2c"
+        }
+      ]
+    },
+    {
+      "id": "mau-2021/blanched-stem-composition",
+      "kind": "composition",
+      "material": "stem",
+      "basis": "dry_weight",
+      "locator": "Table 1, stems (stipes), blanched 5 min in boiling water",
+      "record": {
+        "strain_or_product": "Small fresh good-grade shiitake from a mushroom farm in Nantou, Taiwan; stems (stipes), blanched 5 min in boiling water",
+        "protein_method": "AACC 46-11.02; carbohydrate by difference",
+        "nitrogen_factor": "4.38"
+      },
+      "rows": [
+        {
+          "key": "protein",
+          "value": 14.6,
+          "unit": "%",
+          "quote": "Protein 18.5 ± 0.2Ba 18.4 ± 0.3Ba 16.3 ± 0.9Bb 15.5 ± 0.4Bbc 15.5 ± 0.3Bbc 14.6 ± < 0.1Bc"
+        },
+        {
+          "key": "fat",
+          "value": 2.1,
+          "unit": "%",
+          "quote": "Fat 3.0 ± 0.2Da 3.0 ± 0.2Da 2.6 ± < 0.1Cb 2.6 ± 0.1Db 2.6 ± 0.1Db 2.1 ± 0.1Dc",
+          "sd": 0.1
+        },
+        {
+          "key": "ash",
+          "value": 3.4,
+          "unit": "%",
+          "quote": "Ash 6.2 ± 0.2Ca 6.3 ± 0.3Ca 3.7 ± 0.2Cc 4.3 ± 0.1Cb 4.2 ± 0.1Cb 3.4 ± 0.2Cc",
+          "sd": 0.2
+        },
+        {
+          "key": "carbohydrate",
+          "value": 79.9,
+          "unit": "%",
+          "quote": "Carbohydrate 72.3 ± 0.3Ac 72.3 ± 0.5Ac 77.4 ± 0.7Ab 77.6 ± 0.5Ab 77.7 ± 0.3Ab 79.9 ± 0.1Aa",
+          "sd": 0.1
+        }
+      ]
+    },
+    {
+      "id": "mau-2021/blanched-stem-nucleotides",
+      "kind": "taste_compounds",
+      "material": "stem",
+      "basis": "dry_weight",
+      "locator": "Table 5, stems (stipes), blanched 5 min in boiling water",
+      "record": {
+        "method": "5'-nucleotides by the method of Tsai et al. (2007); equivalent umami concentration calculated with the equation of Yamaguchi et al. (1971), not tasted",
+        "sample": "Small fresh good-grade shiitake from a mushroom farm in Nantou, Taiwan; stems (stipes), blanched 5 min in boiling water"
+      },
+      "rows": [
+        {
+          "key": "amp",
+          "value": 0.8,
+          "unit": "mg/g",
+          "quote": "5'-AMP 1.93 ± 0.13Aa 1.85 ± 0.02Aa 0.58 ± 0.01Bd 1.36 ± 0.14Ab 1.36 ± 0.03Ab 0.80 ± 0.05Ac",
+          "sd": 0.05
+        },
+        {
+          "key": "cmp",
+          "value": 0.62,
+          "unit": "mg/g",
+          "quote": "5-'CMP 1.78 ± 0.03Aa 1.74 ± 0.05ABa 1.21 ± 0.01Ab 1.18 ± 0.04Abc 1.16 ± 0.06Bc 0.62 ± 0.06Cd",
+          "sd": 0.06
+        },
+        {
+          "key": "gmp",
+          "value": 0.76,
+          "unit": "mg/g",
+          "quote": "5'-GMP 1.76 ± 0.24Aa 1.71 ± 0.03Ba 0.13 ± 0.01Fd 1.14 ± 0.15Ab 1.09 ± 0.03Bb 0.76 ± 0.09ABc",
+          "sd": 0.09
+        },
+        {
+          "key": "imp",
+          "value": 0.18,
+          "unit": "mg/g",
+          "quote": "5'-IMP 0.53 ± 0.05Ca 0.56 ± 0.06Da 0.44 ± 0.01Cb 0.31 ± 0.01Cc 0.32 ± 0.01Ec 0.18 ± < 0.01Dd"
+        },
+        {
+          "key": "ump",
+          "value": 0.68,
+          "unit": "mg/g",
+          "quote": "5'-UMP 1.56 ± 0.08Ba 1.54 ± 0.08Ca 0.28 ± 0.02Dc 0.73 ± 0.19Bb 0.75 ± 0.10Cb 0.68 ± 0.01BCb",
+          "sd": 0.01
+        },
+        {
+          "key": "xmp",
+          "value": 0.16,
+          "unit": "mg/g",
+          "quote": "5'-XMP 0.60 ± 0.01Ca 0.59 ± 0.09Da 0.23 ± 0.01Ed 0.42 ± 0.02Cb 0.47 ± 0.06Db 0.16 ± 0.03Dc",
+          "sd": 0.03
+        },
+        {
+          "key": "equivalent_umami_concentration",
+          "value": 56.3,
+          "sd": 4.2,
+          "unit": "g MSG/100 g",
+          "quote": "EUC (g MSG 100 g–1 sample) 315 ± 36a 310 ± <1a 30.4 ± 0.7c 106 ± 6b 100 ± 7b 56.3 ± 4.2c"
+        }
+      ]
+    },
+    {
+      "id": "mau-2021/fresh-size",
+      "kind": "dimensions",
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "locator": "Results, \"Dimensions and weights of shiitake\", fresh caps (FC) and fresh stipes (FS), p. 3",
+      "record": {
+        "strain_or_product": "Small fresh good-grade shiitake from a mushroom farm in Nantou, Taiwan; caps and stems separated with scissors",
+        "conditions": "Fresh, before washing; farm grown, sold as good grade, small size (cap 3-5 cm)",
+        "method": "Calliper; averages of 326 mushrooms"
+      },
+      "rows": [
+        {
+          "key": "cap_diameter",
+          "value": 38.37,
+          "unit": "mm",
+          "quote": "The 96.62% of the FC (average 38.37 mm) falls within 30–50 mm diameter criteria (Figure 1). The thickness of FC (average 12.08 mm) accounts for 92.03% in the range of 8–16 mm."
+        },
+        {
+          "key": "cap_thickness",
+          "value": 12.08,
+          "unit": "mm",
+          "quote": "The 96.62% of the FC (average 38.37 mm) falls within 30–50 mm diameter criteria (Figure 1). The thickness of FC (average 12.08 mm) accounts for 92.03% in the range of 8–16 mm."
+        },
+        {
+          "key": "stem_diameter",
+          "value": 11.27,
+          "unit": "mm",
+          "quote": "The average diameter, length and weight of the FS are 11.27 mm, 21.19 mm, and 1.64 g, respectively (Figure 2)."
+        },
+        {
+          "key": "stem_length",
+          "value": 21.19,
+          "unit": "mm",
+          "quote": "The average diameter, length and weight of the FS are 11.27 mm, 21.19 mm, and 1.64 g, respectively (Figure 2)."
+        }
+      ]
+    }
+  ],
+  "facts": [],
+  "rejected": [
+    {
+      "what": "Moisture row of Table 1",
+      "why": "Printed on an 'air-dried matter basis', while the rest of the table is on dry matter; the two cannot share a set"
+    },
+    {
+      "what": "Phosphorus row of Table 2",
+      "why": "12.5 mg/kg dry matter is about a thousand times too low for a mushroom, so the unit is probably wrong"
+    },
+    {
+      "what": "Washed caps and stems",
+      "why": "Almost the same as fresh in every table"
+    },
+    {
+      "what": "Aluminium, chromium, manganese, selenium, cadmium, lead, sugars, polyols, ergothioneine, GABA, phenols",
+      "why": "No key in data/fields.json, or not asked for"
+    }
+  ]
+}

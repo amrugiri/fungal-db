@@ -1,0 +1,299 @@
+{
+  "reader": "verifier (final reading of the wording); earlier reading of the numbers: verifier (second reader, blind)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12965268/fullTextXML",
+  "sets": {
+    "oh-2025/mycelium-90-texture": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "C (–) sausage: 90% mycelium, 10% corn starch, 1.5% salt; in cellulose casing, heated 30 min in an 80°C chamber, cooled 30 min at room temperature; cut into 1 cm high slices",
+        "instrument": "texture analyzer (TA 1, Lloyd, London, UK), 20 mm cylinder probe",
+        "test_settings": "pre-test speed 2.0 mm/s, post-test speed 5.0 mm/s, maximum load 2 kg, head speed 2.0 mm/s, distance 8.0 mm, force 5 g",
+        "comparison_samples": "the seven formulas C (–), MM5, MM4, MM3, MM2, MM1 and C (+), the last with no mycelium"
+      },
+      "rows": {
+        "hardness": {
+          "value": 1.07,
+          "unit": "kgf",
+          "quote": "Hardness (kgf) | 1.07±0.07e | 1.68±0.24d | 2.33±0.16c | 2.35±0.31c | 3.10±0.36b | 3.21±0.10b | 3.50±0.11a",
+          "sd": 0.07
+        },
+        "springiness": {
+          "value": 0.35,
+          "unit": "%",
+          "quote": "Springiness (%) | 0.35±0.09ns | 0.33±0.05ns | 0.31±0.02ns | 0.32±0.07ns | 0.31±0.06ns | 0.34±0.04ns | 0.35±0.05ns",
+          "sd": 0.09
+        },
+        "gumminess": {
+          "value": 0.19,
+          "unit": "kgf",
+          "quote": "Gumminess (kgf) | 0.19±0.16b | 0.38±0.25b | 0.47±0.28b | 0.73±0.33b | 1.32±0.44a | 1.35±0.38a | 1.52±0.88a",
+          "sd": 0.16
+        },
+        "chewiness": {
+          "value": 0.08,
+          "unit": "kgf",
+          "quote": "Chewiness (kgf) | 0.08±0.08c | 0.13±0.10c | 0.14±0.09c | 0.25±0.14bc | 0.42±0.23ab | 0.46±0.18ab | 0.57±0.36a",
+          "sd": 0.08
+        },
+        "cohesiveness": {
+          "value": 0.18,
+          "unit": "%",
+          "quote": "Cohesiveness (%) | 0.18±0.16b | 0.25±0.17ab | 0.20±0.12ab | 0.33±0.18ab | 0.43±0.15a | 0.42±0.13ab | 0.44±0.26a",
+          "sd": 0.16
+        }
+      },
+      "record_agrees": true
+    },
+    "oh-2025/mycelium-90-sensory": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "C (–) sausage: 90% mycelium, 10% corn starch, 1.5% salt; in cellulose casing, heated 30 min in an 80°C chamber, cooled 30 min at room temperature",
+        "panel_size": "15",
+        "panel_type": "panelists familiarized with the evaluation criteria before the test",
+        "scale_min": "1",
+        "scale_max": "10",
+        "scale_words": "appearance/flavor/off-flavor: 10=positive, 1=negative; texture: 10=firm, 1=soft; juiciness: 10=much juicy, 1=less juicy; overall acceptability: not stated",
+        "comparison_samples": "the seven formulas C (–), MM5, MM4, MM3, MM2, MM1 and C (+), the last with no mycelium"
+      },
+      "rows": {
+        "appearance": {
+          "value": 7.63,
+          "unit": "score",
+          "quote": "Appearance | 7.63±0.94c | 7.96±0.75bc | 8.23±0.42ab | 8.55±0.54ab | 8.71±0.68a | 8.48±0.76ab | 8.44±0.86ab",
+          "sd": 0.94
+        },
+        "flavor": {
+          "value": 7.3,
+          "unit": "score",
+          "quote": "Flavor | 7.30±0.84c | 7.53±0.50bc | 7.99±0.49ab | 7.99±0.71ab | 8.38±0.84a | 8.20±0.96a | 8.30±0.93a",
+          "sd": 0.84
+        },
+        "off_flavor": {
+          "value": 7.38,
+          "unit": "score",
+          "quote": "Off-flavor | 7.38±0.80d | 7.69±0.61cd | 8.13±0.69bc | 8.20±0.72bc | 8.44±0.77ab | 8.60±0.87ab | 8.81±0.85a",
+          "sd": 0.8
+        },
+        "texture": {
+          "value": 7.13,
+          "unit": "score",
+          "quote": "Texture | 7.13±0.29d | 7.81±0.49c | 8.20±0.81bc | 8.60±0.66ab | 8.79±0.77a | 8.82±0.85a | 8.96±0.91a",
+          "sd": 0.29
+        },
+        "juiciness": {
+          "value": 9.02,
+          "unit": "score",
+          "quote": "Juiciness | 9.02±0.77a | 8.41±0.66b | 8.11±0.43bc | 7.65±0.43cd | 7.24±0.39d | 7.07±0.53d | 7.08±0.54d",
+          "sd": 0.77
+        },
+        "overall_acceptability": {
+          "value": 7.33,
+          "unit": "score",
+          "quote": "Overall acceptability | 7.33±0.52b | 7.89±0.59a | 8.23±0.56a | 8.07±0.74a | 8.33±0.69a | 8.31±0.65a | 8.39±0.76a",
+          "sd": 0.52
+        }
+      },
+      "record_agrees": true
+    },
+    "oh-2025/mycelium-50-texture": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "MM5 sausage: 50% mycelium, 40% wheat gluten, 10% corn starch, 1.5% salt; in cellulose casing, heated 30 min in an 80°C chamber, cooled 30 min at room temperature; cut into 1 cm high slices",
+        "instrument": "texture analyzer (TA 1, Lloyd, London, UK), 20 mm cylinder probe",
+        "test_settings": "pre-test speed 2.0 mm/s, post-test speed 5.0 mm/s, maximum load 2 kg, head speed 2.0 mm/s, distance 8.0 mm, force 5 g",
+        "comparison_samples": "the seven formulas C (–), MM5, MM4, MM3, MM2, MM1 and C (+), the last with no mycelium"
+      },
+      "rows": {
+        "hardness": {
+          "value": 1.68,
+          "unit": "kgf",
+          "quote": "Hardness (kgf) | 1.07±0.07e | 1.68±0.24d | 2.33±0.16c | 2.35±0.31c | 3.10±0.36b | 3.21±0.10b | 3.50±0.11a",
+          "sd": 0.24
+        },
+        "springiness": {
+          "value": 0.33,
+          "unit": "%",
+          "quote": "Springiness (%) | 0.35±0.09ns | 0.33±0.05ns | 0.31±0.02ns | 0.32±0.07ns | 0.31±0.06ns | 0.34±0.04ns | 0.35±0.05ns",
+          "sd": 0.05
+        },
+        "gumminess": {
+          "value": 0.38,
+          "unit": "kgf",
+          "quote": "Gumminess (kgf) | 0.19±0.16b | 0.38±0.25b | 0.47±0.28b | 0.73±0.33b | 1.32±0.44a | 1.35±0.38a | 1.52±0.88a",
+          "sd": 0.25
+        },
+        "chewiness": {
+          "value": 0.13,
+          "unit": "kgf",
+          "quote": "Chewiness (kgf) | 0.08±0.08c | 0.13±0.10c | 0.14±0.09c | 0.25±0.14bc | 0.42±0.23ab | 0.46±0.18ab | 0.57±0.36a",
+          "sd": 0.1
+        },
+        "cohesiveness": {
+          "value": 0.25,
+          "unit": "%",
+          "quote": "Cohesiveness (%) | 0.18±0.16b | 0.25±0.17ab | 0.20±0.12ab | 0.33±0.18ab | 0.43±0.15a | 0.42±0.13ab | 0.44±0.26a",
+          "sd": 0.17
+        }
+      },
+      "record_agrees": true
+    },
+    "oh-2025/mycelium-50-sensory": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "MM5 sausage: 50% mycelium, 40% wheat gluten, 10% corn starch, 1.5% salt; in cellulose casing, heated 30 min in an 80°C chamber, cooled 30 min at room temperature",
+        "panel_size": "15",
+        "panel_type": "panelists familiarized with the evaluation criteria before the test",
+        "scale_min": "1",
+        "scale_max": "10",
+        "scale_words": "appearance/flavor/off-flavor: 10=positive, 1=negative; texture: 10=firm, 1=soft; juiciness: 10=much juicy, 1=less juicy; overall acceptability: not stated",
+        "comparison_samples": "the seven formulas C (–), MM5, MM4, MM3, MM2, MM1 and C (+), the last with no mycelium"
+      },
+      "rows": {
+        "appearance": {
+          "value": 7.96,
+          "unit": "score",
+          "quote": "Appearance | 7.63±0.94c | 7.96±0.75bc | 8.23±0.42ab | 8.55±0.54ab | 8.71±0.68a | 8.48±0.76ab | 8.44±0.86ab",
+          "sd": 0.75
+        },
+        "flavor": {
+          "value": 7.53,
+          "unit": "score",
+          "quote": "Flavor | 7.30±0.84c | 7.53±0.50bc | 7.99±0.49ab | 7.99±0.71ab | 8.38±0.84a | 8.20±0.96a | 8.30±0.93a",
+          "sd": 0.5
+        },
+        "off_flavor": {
+          "value": 7.69,
+          "unit": "score",
+          "quote": "Off-flavor | 7.38±0.80d | 7.69±0.61cd | 8.13±0.69bc | 8.20±0.72bc | 8.44±0.77ab | 8.60±0.87ab | 8.81±0.85a",
+          "sd": 0.61
+        },
+        "texture": {
+          "value": 7.81,
+          "unit": "score",
+          "quote": "Texture | 7.13±0.29d | 7.81±0.49c | 8.20±0.81bc | 8.60±0.66ab | 8.79±0.77a | 8.82±0.85a | 8.96±0.91a",
+          "sd": 0.49
+        },
+        "juiciness": {
+          "value": 8.41,
+          "unit": "score",
+          "quote": "Juiciness | 9.02±0.77a | 8.41±0.66b | 8.11±0.43bc | 7.65±0.43cd | 7.24±0.39d | 7.07±0.53d | 7.08±0.54d",
+          "sd": 0.66
+        },
+        "overall_acceptability": {
+          "value": 7.89,
+          "unit": "score",
+          "quote": "Overall acceptability | 7.33±0.52b | 7.89±0.59a | 8.23±0.56a | 8.07±0.74a | 8.33±0.69a | 8.31±0.65a | 8.39±0.76a",
+          "sd": 0.59
+        }
+      },
+      "record_agrees": true
+    },
+    "oh-2025/mycelium-20-texture": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "MM2 sausage: 20% mycelium, 30% isolated soy protein, 40% wheat gluten, 10% corn starch, 1.5% salt; in cellulose casing, heated 30 min in an 80°C chamber, cooled 30 min at room temperature; cut into 1 cm high slices",
+        "instrument": "texture analyzer (TA 1, Lloyd, London, UK), 20 mm cylinder probe",
+        "test_settings": "pre-test speed 2.0 mm/s, post-test speed 5.0 mm/s, maximum load 2 kg, head speed 2.0 mm/s, distance 8.0 mm, force 5 g",
+        "comparison_samples": "the seven formulas C (–), MM5, MM4, MM3, MM2, MM1 and C (+), the last with no mycelium"
+      },
+      "rows": {
+        "hardness": {
+          "value": 3.1,
+          "unit": "kgf",
+          "quote": "Hardness (kgf) | 1.07±0.07e | 1.68±0.24d | 2.33±0.16c | 2.35±0.31c | 3.10±0.36b | 3.21±0.10b | 3.50±0.11a",
+          "sd": 0.36
+        },
+        "springiness": {
+          "value": 0.31,
+          "unit": "%",
+          "quote": "Springiness (%) | 0.35±0.09ns | 0.33±0.05ns | 0.31±0.02ns | 0.32±0.07ns | 0.31±0.06ns | 0.34±0.04ns | 0.35±0.05ns",
+          "sd": 0.06
+        },
+        "gumminess": {
+          "value": 1.32,
+          "unit": "kgf",
+          "quote": "Gumminess (kgf) | 0.19±0.16b | 0.38±0.25b | 0.47±0.28b | 0.73±0.33b | 1.32±0.44a | 1.35±0.38a | 1.52±0.88a",
+          "sd": 0.44
+        },
+        "chewiness": {
+          "value": 0.42,
+          "unit": "kgf",
+          "quote": "Chewiness (kgf) | 0.08±0.08c | 0.13±0.10c | 0.14±0.09c | 0.25±0.14bc | 0.42±0.23ab | 0.46±0.18ab | 0.57±0.36a",
+          "sd": 0.23
+        },
+        "cohesiveness": {
+          "value": 0.43,
+          "unit": "%",
+          "quote": "Cohesiveness (%) | 0.18±0.16b | 0.25±0.17ab | 0.20±0.12ab | 0.33±0.18ab | 0.43±0.15a | 0.42±0.13ab | 0.44±0.26a",
+          "sd": 0.15
+        }
+      },
+      "record_agrees": true
+    },
+    "oh-2025/mycelium-20-sensory": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "MM2 sausage: 20% mycelium, 30% isolated soy protein, 40% wheat gluten, 10% corn starch, 1.5% salt; in cellulose casing, heated 30 min in an 80°C chamber, cooled 30 min at room temperature",
+        "panel_size": "15",
+        "panel_type": "panelists familiarized with the evaluation criteria before the test",
+        "scale_min": "1",
+        "scale_max": "10",
+        "scale_words": "appearance/flavor/off-flavor: 10=positive, 1=negative; texture: 10=firm, 1=soft; juiciness: 10=much juicy, 1=less juicy; overall acceptability: not stated",
+        "comparison_samples": "the seven formulas C (–), MM5, MM4, MM3, MM2, MM1 and C (+), the last with no mycelium"
+      },
+      "rows": {
+        "appearance": {
+          "value": 8.71,
+          "unit": "score",
+          "quote": "Appearance | 7.63±0.94c | 7.96±0.75bc | 8.23±0.42ab | 8.55±0.54ab | 8.71±0.68a | 8.48±0.76ab | 8.44±0.86ab",
+          "sd": 0.68
+        },
+        "flavor": {
+          "value": 8.38,
+          "unit": "score",
+          "quote": "Flavor | 7.30±0.84c | 7.53±0.50bc | 7.99±0.49ab | 7.99±0.71ab | 8.38±0.84a | 8.20±0.96a | 8.30±0.93a",
+          "sd": 0.84
+        },
+        "off_flavor": {
+          "value": 8.44,
+          "unit": "score",
+          "quote": "Off-flavor | 7.38±0.80d | 7.69±0.61cd | 8.13±0.69bc | 8.20±0.72bc | 8.44±0.77ab | 8.60±0.87ab | 8.81±0.85a",
+          "sd": 0.77
+        },
+        "texture": {
+          "value": 8.79,
+          "unit": "score",
+          "quote": "Texture | 7.13±0.29d | 7.81±0.49c | 8.20±0.81bc | 8.60±0.66ab | 8.79±0.77a | 8.82±0.85a | 8.96±0.91a",
+          "sd": 0.77
+        },
+        "juiciness": {
+          "value": 7.24,
+          "unit": "score",
+          "quote": "Juiciness | 9.02±0.77a | 8.41±0.66b | 8.11±0.43bc | 7.65±0.43cd | 7.24±0.39d | 7.07±0.53d | 7.08±0.54d",
+          "sd": 0.39
+        },
+        "overall_acceptability": {
+          "value": 8.33,
+          "unit": "score",
+          "quote": "Overall acceptability | 7.33±0.52b | 7.89±0.59a | 8.23±0.56a | 8.07±0.74a | 8.33±0.69a | 8.31±0.65a | 8.39±0.76a",
+          "sd": 0.69
+        }
+      },
+      "record_agrees": true
+    }
+  },
+  "facts": {
+    "oh-2025/sausage": {
+      "found": true,
+      "value": "Plant-based sausages with 10, 20, 30, 40, 50 or 90% wet L. edodes mycelium, four of the six with both soy protein isolate and wheat gluten; hardness fell as mycelium rose, and the authors chose 20% mycelium, 30% soy protein isolate and 40% wheat gluten",
+      "quote": "Hardness increased with a reduction in the amount of added L. edodes mycelium … Thus, the optimal mixing ratio was determined as 20% L. edodes mycelium, 30% isolated soy protein, and 40% wheat gluten.",
+      "agrees": true
+    }
+  }
+}

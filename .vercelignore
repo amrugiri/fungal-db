@@ -1,0 +1,24 @@
+# Vercel reads this file instead of .gitignore, so everything private is listed again.
+.env*
+.vercel
+.git
+node_modules
+.next
+out
+*.tsbuildinfo
+.DS_Store
+*.pdf
+*.zip
+dev.db
+.img-venv
+.claude
+.taste-skill
+design-system
+
+# Working files the site does not serve
+/.agents
+/research
+/docs
+/supabase
+/scripts
+/public/proto-3d

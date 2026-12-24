@@ -1,0 +1,36 @@
+{
+ "source": {
+  "id": "atcc-46348",
+  "kind": "catalogue",
+  "authors": "American Type Culture Collection",
+  "year": 2026,
+  "title": "Rhizopus microsporus var. oligosporus (Saito) Schipper et Stalpers, 46348",
+  "venue": "ATCC online catalogue, read 2026-12-23",
+  "doi": null,
+  "url": "https://www.atcc.org/products/46348",
+  "access": "full_text",
+  "read_at": "https://www.atcc.org/products/46348",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "atcc-46348/strain",
+   "field": "strain",
+   "value": "ATCC 46348, the same strain as NRRL 514 and CBS 337.62, from tempeh in Indonesia",
+   "record": {
+    "collection": "ATCC",
+    "number": "46348",
+    "used_for": "not stated; catalogue comment: experimental infection in rabbits"
+   },
+   "quote": "Strain designation NRRL 514 [CBS 337.62, Scholer M 225] Type strain No Isolation source Tempeh Geographical isolation Indonesia … Comments Experimental infection in rabbits",
+   "locator": "Product details, strain designation, isolation source, geography and comments"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Classification line on the page (Basidiomycota, Boletales, Rhizopogon)",
+   "why": "An error on the catalogue page: it belongs to another genus. The strain's name and numbers are right."
+  }
+ ]
+}

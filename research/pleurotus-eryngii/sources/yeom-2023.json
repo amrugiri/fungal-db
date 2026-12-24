@@ -1,0 +1,107 @@
+{
+ "source": {
+  "id": "yeom-2023",
+  "kind": "journal",
+  "authors": "Yeom SJ, Lee GA, Kim SS, Yoon KN, Song BS, Park JH, Jung WJ, Kim YM, Kim JK",
+  "year": 2023,
+  "title": "Effect of gamma irradiation on post-harvest quality of king oyster mushrooms (Pleurotus eryngii)",
+  "venue": "Korean Journal of Food Preservation 30(5), 729-742",
+  "doi": "10.11002/kjfp.2023.30.5.729",
+  "url": "https://doi.org/10.11002/kjfp.2023.30.5.729",
+  "access": "full_text",
+  "read_at": "https://www.ekosfop.or.kr/download/download_pdf?pid=kjfp-30-5-729",
+  "funding": "Korea Atomic Energy Research Institute (KAERI) Institutional Program (523210-23)"
+ },
+ "sets": [
+  {
+   "id": "yeom-2023/stem-day-0",
+   "kind": "texture",
+   "material": "stem",
+   "basis": "not_applicable",
+   "locator": "Table 6, firmness, storage day 0, column 0 kGy",
+   "record": {
+    "preparation": "Raw stem, not irradiated, day 0",
+    "instrument": "TA-XT2i texture analyser, Stable Micro Systems",
+    "test_settings": "compression, 10 mm round probe, 30 mm/min, 10 mm distance; highest force recorded",
+    "comparison_samples": "0, 0.5, 1, 2 and 3 kGy gamma irradiation; 0 to 28 days at 4 °C"
+   },
+   "rows": [
+    {
+     "key": "firmness",
+     "value": 25.47,
+     "unit": "N",
+     "sd": 0.23,
+     "quote": "0 25.47±0.23aA 25.85±0.64aA 25.27±0.78aA 21.91±1.28bB 21.49±0.33bA"
+    }
+   ]
+  },
+  {
+   "id": "yeom-2023/stem-day-14",
+   "kind": "texture",
+   "material": "stem",
+   "basis": "not_applicable",
+   "locator": "Table 6, firmness, storage day 14, column 0 kGy",
+   "record": {
+    "preparation": "Raw stem, not irradiated, 14 days at 4 °C",
+    "instrument": "TA-XT2i texture analyser, Stable Micro Systems",
+    "test_settings": "compression, 10 mm round probe, 30 mm/min, 10 mm distance; highest force recorded",
+    "comparison_samples": "0, 0.5, 1, 2 and 3 kGy gamma irradiation; 0 to 28 days at 4 °C"
+   },
+   "rows": [
+    {
+     "key": "firmness",
+     "value": 17.76,
+     "unit": "N",
+     "sd": 0.37,
+     "quote": "14 17.76±0.37cC 18.58±0.19bC 19.15±0.50aC 18.69±0.10bC 17.53±0.26cC"
+    }
+   ]
+  },
+  {
+   "id": "yeom-2023/stem-day-28",
+   "kind": "texture",
+   "material": "stem",
+   "basis": "not_applicable",
+   "locator": "Table 6, firmness, storage day 28, column 0 kGy",
+   "record": {
+    "preparation": "Raw stem, not irradiated, 28 days at 4 °C",
+    "instrument": "TA-XT2i texture analyser, Stable Micro Systems",
+    "test_settings": "compression, 10 mm round probe, 30 mm/min, 10 mm distance; highest force recorded",
+    "comparison_samples": "0, 0.5, 1, 2 and 3 kGy gamma irradiation; 0 to 28 days at 4 °C"
+   },
+   "rows": [
+    {
+     "key": "firmness",
+     "value": 4.94,
+     "unit": "N",
+     "sd": 0.48,
+     "quote": "28 4.94±0.48eE 14.57±0.33dE 16.66±0.29bE 17.56±0.83aD 15.35±0.24cE"
+    }
+   ]
+  },
+  {
+   "id": "yeom-2023/stem-day-28-irradiated",
+   "kind": "texture",
+   "material": "stem",
+   "basis": "not_applicable",
+   "locator": "Table 6, firmness, storage day 28, column 2 kGy",
+   "record": {
+    "preparation": "Raw stem, 2 kGy gamma irradiation, 28 days at 4 °C",
+    "instrument": "TA-XT2i texture analyser, Stable Micro Systems",
+    "test_settings": "compression, 10 mm round probe, 30 mm/min, 10 mm distance; highest force recorded",
+    "comparison_samples": "0, 0.5, 1, 2 and 3 kGy gamma irradiation; 0 to 28 days at 4 °C"
+   },
+   "rows": [
+    {
+     "key": "firmness",
+     "value": 17.56,
+     "unit": "N",
+     "sd": 0.83,
+     "quote": "28 4.94±0.48eE 14.57±0.33dE 16.66±0.29bE 17.56±0.83aD 15.35±0.24cE"
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "rejected": []
+}

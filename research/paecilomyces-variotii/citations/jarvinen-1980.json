@@ -1,0 +1,17 @@
+{
+  "id": "jarvinen-1980",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2026-12-23",
+  "findings": [
+    "Crossref (10.23986/afsci.72026) and the journal.fi landing/issue page match title, first author and year. No correction or retraction in Crossref. Vol. 52 No. 1, pp. 14-23, 1980. Crossref lists the journal as 'Agricultural and Food Science' (successor title); the source's venue wording is consistent.",
+    "peer_reviewed set to false: no evidence of refereeing for 1980-1982 was found. Looked at: journal.fi/afs/about (current policy only: 'internationally peer reviewed', single-blind, at least two reviewers; gives no date for when review began and no 1980s policy), journal.fi/afs/information/authors (no review statement, no pre-2000 policy), the journal.fi issue archive pages for 1959-1984 (issue lists only, no editorial or instructions to authors listed), the Vol. 52 No. 1 (1980) issue page (one 'Articles' section, no front matter, no review statement; the issue pages for this paper's own volume were not opened), the Vol. 52 article landing page for jarvinen-1980 (no review statement, no received/accepted dates), and the Crossref journal record 1795-1895 (no peer-review assertion). The article PDFs are scans and I had no PDF or OCR tools, so any printed note such as 'received' or 'refereed' on the pages is unchecked. DOAJ returned HTTP 403 and was not pursued; it would describe the present title only. Present-day peer review of Agricultural and Food Science does not show it for 1980-1982. Could be changed to true if the printed issue or a library record shows refereeing then.",
+    "Original PDF read with pymupdf (all pages searched for referee, review, accept, approve, received, communicated, submitted, editor and the Finnish hyväksy/arvostel/toimitus/tarkast). The only printed acceptance-type note is 'Ms received August 30, 1979.'. No statement of refereeing, review, editorial acceptance or approval of the paper appears. The matches for 'review' and 'accepted' in the text are inside the discussion (an earlier symposium, 'should be accepted with some reservation'), not about this paper. peer_reviewed stays false: a manuscript-received date does not show review. Printed header 'Journal of the Scientific Agricultural Society of Finland / Maataloustieteellinen Aikakauskirja, Vol. 52, 1980' and title and first author match. The printed first page reads 'Vol. 52: 14-25' while the last page is numbered 23 and the landing page says pp. 14-23."
+  ]
+}

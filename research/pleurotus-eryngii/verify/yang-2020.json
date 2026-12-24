@@ -1,0 +1,167 @@
+{
+ "reader": "second reader (blind verification)",
+ "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6954260/fullTextXML",
+ "sets": {
+  "yang-2020/fresh-composition": {
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "record": {
+    "strain_or_product": "Fully mature fresh P. eryngii, called Xingbaogu in China, from Aokun Biological Agriculture Co. Ltd., Shanxi Province, China; fresh slices",
+    "protein_method": "AOAC procedures",
+    "nitrogen_factor": "4.38"
+   },
+   "rows": {
+    "protein": {
+     "value": 22.1,
+     "unit": "g/100 g",
+     "sd": 0.2,
+     "quote": "Fresh | | 22.1 ± 0.2b | 2.5 ± 0.2a | 6.5 ± 0.2a | 2.9 ± 0.3a | 63.4 ± 0.5e"
+    },
+    "fat": {
+     "value": 2.5,
+     "unit": "g/100 g",
+     "sd": 0.2,
+     "quote": "Fresh | | 22.1 ± 0.2b | 2.5 ± 0.2a | 6.5 ± 0.2a | 2.9 ± 0.3a | 63.4 ± 0.5e"
+    },
+    "ash": {
+     "value": 6.5,
+     "unit": "g/100 g",
+     "sd": 0.2,
+     "quote": "Fresh | | 22.1 ± 0.2b | 2.5 ± 0.2a | 6.5 ± 0.2a | 2.9 ± 0.3a | 63.4 ± 0.5e"
+    },
+    "carbohydrate": {
+     "value": 63.4,
+     "unit": "g/100 g",
+     "sd": 0.5,
+     "quote": "Fresh | | 22.1 ± 0.2b | 2.5 ± 0.2a | 6.5 ± 0.2a | 2.9 ± 0.3a | 63.4 ± 0.5e"
+    }
+   },
+   "record_agrees": true
+  },
+  "yang-2020/fresh-free-amino-acids": {
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "record": {
+    "method": "0.2 g powder extracted with 20 mL 75% ethanol, 150 rpm for 30 min at 70 °C; automatic amino-acid analyzer (Biochrom Ltd., England)"
+   },
+   "rows": {
+    "free_glycine": {
+     "value": 2.12,
+     "unit": "mg/g",
+     "sd": 0.15,
+     "quote": "Glycine | 2.12 ± 0.15"
+    },
+    "free_alanine": {
+     "value": 6.44,
+     "unit": "mg/g",
+     "sd": 0.36,
+     "quote": "Alanine | 6.44 ± 0.36"
+    },
+    "free_valine": {
+     "value": 0.74,
+     "unit": "mg/g",
+     "sd": 0.11,
+     "quote": "Valine | 0.74 ± 0.11"
+    },
+    "free_isoleucine": {
+     "value": 2.55,
+     "unit": "mg/g",
+     "sd": 0.24,
+     "quote": "Isoleucine | 2.55 ± 0.24"
+    },
+    "free_leucine": {
+     "value": 4.32,
+     "unit": "mg/g",
+     "sd": 0.2,
+     "quote": "Leucine | 4.32 ± 0.20"
+    },
+    "free_aspartic_acid": {
+     "value": 3.3,
+     "unit": "mg/g",
+     "sd": 0.25,
+     "quote": "Aspartic acid | 3.30 ± 0.25"
+    },
+    "free_glutamic_acid": {
+     "value": 8.25,
+     "unit": "mg/g",
+     "sd": 0.54,
+     "quote": "Glutamic acid | 8.25 ± 0.54"
+    },
+    "free_arginine": {
+     "value": 1.48,
+     "unit": "mg/g",
+     "sd": 0.26,
+     "quote": "Arginine | 1.48 ± 0.26"
+    },
+    "free_lysine": {
+     "value": 5.33,
+     "unit": "mg/g",
+     "sd": 0.52,
+     "quote": "Lysine | 5.33 ± 0.52"
+    },
+    "free_histidine": {
+     "value": 2.47,
+     "unit": "mg/g",
+     "sd": 0.35,
+     "quote": "Histidine | 2.47 ± 0.35"
+    },
+    "free_phenylalanine": {
+     "value": 4.96,
+     "unit": "mg/g",
+     "sd": 0.36,
+     "quote": "Phenylalanine | 4.96 ± 0.36"
+    },
+    "free_tyrosine": {
+     "value": 2.98,
+     "unit": "mg/g",
+     "sd": 0.21,
+     "quote": "Tyrosine | 2.98 ± 0.21"
+    },
+    "free_threonine": {
+     "value": 3.32,
+     "unit": "mg/g",
+     "sd": 0.31,
+     "quote": "Threonine | 3.32 ± 0.31"
+    },
+    "free_serine": {
+     "value": 1.93,
+     "unit": "mg/g",
+     "sd": 0.26,
+     "quote": "Serine | 1.93 ± 0.26"
+    },
+    "free_tryptophan": {
+     "value": 4.35,
+     "unit": "mg/g",
+     "sd": 0.41,
+     "quote": "Tryptophan | 4.35 ± 0.41"
+    },
+    "free_cysteine": {
+     "value": 0.85,
+     "unit": "mg/g",
+     "sd": 0.13,
+     "quote": "Cysteine | 0.85 ± 0.13"
+    },
+    "free_methionine": {
+     "value": 0.74,
+     "unit": "mg/g",
+     "sd": 0.1,
+     "quote": "Methionine | 0.74 ± 0.10"
+    },
+    "free_proline": {
+     "value": 2.93,
+     "unit": "mg/g",
+     "sd": 0.31,
+     "quote": "Proline | 2.93 ± 0.31"
+    },
+    "total_free_amino_acids": {
+     "value": 59.06,
+     "unit": "mg/g",
+     "sd": 3.23,
+     "quote": "TFAA | 59.06 ± 3.23; The content of total FAA (TFAA) in fresh sample was 59.06 mg/g dw"
+    }
+   },
+   "record_agrees": true
+  }
+ },
+ "facts": {}
+}

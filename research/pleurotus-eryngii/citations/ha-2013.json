@@ -1,0 +1,17 @@
+{
+  "id": "ha-2013",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": true,
+  "checked_at": "2026-12-23",
+  "findings": [
+    "Crossref record has no update-to or updated-by, and the filter=updates:<doi> query returned 0 items.",
+    "Venue now agrees: source file 'Journal of Mushroom 11(2), 82-86'; Crossref gives 'Journal of Mushroom', vol 11 issue 2, pages 82-86 (Korean Society of Mushroom Science). KoreaScience page shows Received 28 May 2013, Accepted 18 June 2013.",
+    "peer_reviewed: the journal's Instruction for Authors page (http://ksms5022.or.kr/ForContributors/01.php, read 2026-12-23) has a section 'PEER REVIEW PROCESS (Double-blind peer review)': 'Once manuscripts are submitted, they will be reviewed by three experts in the corresponding field. The Editorial Board may request that authors revise the manuscripts in light of the reviewers' suggestions.' Caveat: this is the current policy page, not a dated 2013 or 2014 policy. The two other pages named by the coordinator did not open: https://ksms.or.kr/html/sub4_02.html returned HTTP 404; the ksms5022 site over HTTPS fails certificate checking, so I read the plain-HTTP URL as given. The page names the journal 'Journal of Mushrooms' in its text and 'Journal of Mushroom' in its header."
+  ]
+}

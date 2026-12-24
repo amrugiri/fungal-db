@@ -1,0 +1,184 @@
+{
+  "reader": "verifier (second reader, blind)",
+  "read_at": "https://www.jstage.jst.go.jp/article/fstr/24/2/24_201/_html/-char/en",
+  "sets": {
+    "mau-2018-enoki/powder-composition": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "fresh F. velutipes from Taiwan Fresh Supermarket (Taichung, Taiwan), cut, freeze-dried, ground and sieved (powder)",
+        "protein_method": "AOAC (1990) methods, crude protein from nitrogen",
+        "nitrogen_factor": "4.38"
+      },
+      "rows": {
+        "carbohydrate": {
+          "value": 73.31,
+          "unit": "%",
+          "quote": "Carbohydrate |  74.66 ± 1.84a |  71.34 ± 1.13b |  73.31 ± 0.54b |"
+        },
+        "protein": {
+          "value": 16.43,
+          "unit": "%",
+          "quote": "Crude protein |  13.24 ± 1.66c |  18.25 ± 1.42a |  16.43 ± 0.43b |"
+        },
+        "fat": {
+          "value": 2.12,
+          "unit": "%",
+          "quote": "Crude fat |  0.77 ± 0.04b |  0.36 ± 0.04c |  2.12 ± 0.05a |"
+        },
+        "ash": {
+          "value": 8.14,
+          "unit": "%",
+          "quote": "Crude ash |  11.33 ± 0.08a |  10.05 ± 0.2b |  8.14 ± 0.02c |"
+        }
+      }
+    },
+    "mau-2018-enoki/powder-taste": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "method": "free amino acids and 5′-nucleotides quantified against calibration curves of authentic compounds by cited methods; EUC calculated with the equation of Yamaguchi et al. (1971)"
+      },
+      "rows": {
+        "free_alanine": {
+          "value": 3.65,
+          "unit": "mg/g",
+          "quote": "L-Alanine |  5.30 ± 0.13b^3 |  6.73 ± 0.94a |  7.41 ± 0.23a |  3.65 ± 0.25c |"
+        },
+        "free_arginine": {
+          "value": 3.83,
+          "unit": "mg/g",
+          "quote": "L-Arginine |  7.70 ± 0.79a |  8.92 ± 0.78a |  8.66 ± 0.88a |  3.83 ± 0.37b |"
+        },
+        "free_aspartic_acid": {
+          "value": 5.64,
+          "unit": "mg/g",
+          "quote": "L-Aspartic acid |  8.17 ± 1.07a |  6.80 ± 0.68b |  4.69 ± 0.50c |  5.64 ± 0.17bc |"
+        },
+        "free_glutamic_acid": {
+          "value": 17.65,
+          "unit": "mg/g",
+          "quote": "L-Glutamic acid |  14.95 ± 0.09b |  10.81 ± 0.57c |  7.92 ± 1.05d |  17.65 ± 1.33a |"
+        },
+        "free_glycine": {
+          "value": 5.51,
+          "unit": "mg/g",
+          "quote": "Glycine |  6.88 ± 0.31c |  8.09 ± 0.32b |  9.04 ± 0.60a |  5.51 ± 0.35d |"
+        },
+        "free_histidine": {
+          "value": 1.01,
+          "unit": "mg/g",
+          "quote": "L-Histidine |  3.23 ± 0.03c |  4.29 ± 0.58b |  5.68 ± 0.39a |  1.01 ± 0.05d |"
+        },
+        "free_isoleucine": {
+          "value": 1.8,
+          "unit": "mg/g",
+          "quote": "L-Isoleucine |  2.70 ± 0.33c |  4.11 ± 0.55b |  5.49 ± 0.48a |  1.80 ± 0.05d |"
+        },
+        "free_leucine": {
+          "value": 2.53,
+          "unit": "mg/g",
+          "quote": "L-Leucine |  3.56 ± 0.39c |  6.26 ± 0.83b |  8.22 ± 0.69a |  2.53 ± 0.04c |"
+        },
+        "free_lysine": {
+          "value": 7.7,
+          "unit": "mg/g",
+          "quote": "L-Lysine |  11.84 ± 0.46b |  16.44 ± 0.88a |  11.63 ± 0.99b |  7.70 ± 0.81c |"
+        },
+        "free_phenylalanine": {
+          "value": 7.66,
+          "unit": "mg/g",
+          "quote": "L-Phenylalanine |  7.07 ± 0.94b |  9.13 ± 1.31a |  8.36 ± 0.71ab |  7.66 ± 0.33ab |"
+        },
+        "free_serine": {
+          "value": 1.79,
+          "unit": "mg/g",
+          "quote": "L-Serine |  2.07 ± 0.06c |  3.21 ± 0.34a |  2.49 ± 0.14b |  1.79 ± 0.03c |"
+        },
+        "free_valine": {
+          "value": 2.51,
+          "unit": "mg/g",
+          "quote": "L-Valine |  4.59 ± 0.68b |  7.86 ± 1.05a |  8.71 ± 0.06a |  2.51 ± 0.36c |"
+        },
+        "amp_5": {
+          "value": 0.17,
+          "unit": "mg/g",
+          "quote": "5′-AMP |  0.23 ± 0.02a |  0.19 ± 0.01b |  0.05 ± 0.01d |  0.17 ± 0.01c |"
+        },
+        "cmp_5": {
+          "value": 2.58,
+          "unit": "mg/g",
+          "quote": "5′-CMP |  2.25 ± 0.02b |  1.98 ± 0.04c |  0.97 ± 0.06d |  2.58 ± 0.05a |"
+        },
+        "gmp_5": {
+          "value": 0.23,
+          "unit": "mg/g",
+          "quote": "5′-GMP |  0.32 ± 0.02a |  0.28 ± 0.04b |  0.08 ± 0.01d |  0.23 ± 0.02c |"
+        },
+        "imp_5": {
+          "value": 0.09,
+          "unit": "mg/g",
+          "quote": "5′-IMP |  0.21 ± 0.02c |  0.35 ± 0.01b |  0.45 ± 0.01a |  0.09 ± 0.01d |"
+        },
+        "ump_5": {
+          "value": 1.7,
+          "unit": "mg/g",
+          "quote": "5′-UMP |  1.13 ± 0.02c |  0.84 ± 0.02d |  1.21 ± 0.04b |  1.70 ± 0.04a |"
+        },
+        "xmp_5": {
+          "value": 0.28,
+          "unit": "mg/g",
+          "quote": "5′-XMP |  0.45 ± 0.11c |  0.53 ± 0.03b |  1.00 ± 0.06a |  0.28 ± 0.01d |"
+        },
+        "total_free_amino_acids": {
+          "value": 66.79,
+          "unit": "mg/g",
+          "quote": "Total |  84.94 ± 2.77b |  100.74 ± 5.40a |  97.34 ± 2.88a |  66.79 ± 0.87c |"
+        },
+        "total_nucleotides": {
+          "value": 5.05,
+          "unit": "mg/g",
+          "quote": "Total |  4.59 ± 0.07b |  4.17 ± 0.08c |  3.76 ± 0.06d |  5.05 ± 0.11a |"
+        },
+        "equivalent_umami_concentration": {
+          "value": 182.89,
+          "unit": "g MSG/100 g",
+          "quote": "EUC^2 |  241.29 ± 27.01a |  188.26 ± 10.85b |  127.80 ± 21.84c |  182.89 ± 4.77b |"
+        }
+      }
+    },
+    "mau-2018-enoki/powder-panel": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "0.3% (w/w) freeze-dried mushroom powder in water, served at 25 °C",
+        "panel_size": "7",
+        "panel_type": "trained",
+        "scale_min": "1",
+        "scale_max": "9",
+        "scale_words": "1 = extremely light umami or sweet, 9 = extremely strong umami or sweet; 0.3% MSG and 2% sucrose set at 5",
+        "comparison_samples": "A: 0.3% hot water extract; C: 0.3% powder + 0.1% 5′-IMP/5′-GMP; D: 0.3% MSG + 0.1% 5′-IMP/5′-GMP; E: 0.3% MSG (umami) and 2% sucrose (sweet)"
+      },
+      "rows": {
+        "umami_intensity": {
+          "value": 5.43,
+          "unit": "",
+          "quote": "Umami |  5.71 ± 1.25b^2 |  5.43 ± 0.98b |  8.14 ± 1.07a |  7.29 ± 0.76a |  5^3 |"
+        },
+        "sweet_intensity": {
+          "value": 3.14,
+          "unit": "",
+          "quote": "Sweet |  3.00 ± 0.82c |  3.14 ± 0.69c |  6.57 ± 1.51a |  5.00 ± 1.29b |  5^3 |"
+        }
+      }
+    }
+  },
+  "facts": {
+    "mau-2018-enoki/umami": {
+      "found": true,
+      "value": "0.3% freeze-dried powder in water was equivalent to 0.3% MSG in umami intensity but less sweet than 2% sucrose; seven trained panelists, nine-point intensity scale.",
+      "quote": "Sensory results showed that 0.3% WE or 0.3% powder was equivalent to 0.3% MSG in umami intensity but less sweet than 2% sucrose. … sensory evaluated by seven trained panelists",
+      "agrees": true
+    }
+  }
+}

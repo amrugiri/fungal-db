@@ -1,0 +1,146 @@
+{
+ "source": {
+  "id": "seetoh-2023",
+  "kind": "journal",
+  "authors": "See Toh CJY, Bi X, Lee HW, Yeo MTY, Henry CJ",
+  "year": 2023,
+  "title": "Is mushroom polysaccharide extract a better fat replacer than dried mushroom powder for food applications?",
+  "venue": "Frontiers in Nutrition 10, 1111955",
+  "doi": "10.3389/fnut.2023.1111955",
+  "url": "https://doi.org/10.3389/fnut.2023.1111955",
+  "access": "full_text",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9935597/",
+  "funding": "Singapore Institute of Food and Biotechnology Innovation (SSG20-12); IAF-PP Food Structure Engineering for Nutrition and Health Programme (H17/01/a0/A11, H18/01/a0/B11)"
+ },
+ "sets": [
+  {
+   "id": "seetoh-2023/beta-glucan",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 3, row Enoki, column \"β-glucan (g/100 g DM)\"",
+   "record": {
+    "strain_or_product": "Enoki (F. velutipes), Pasar brand, Malaysia, bought in Singapore; freeze-dried powder",
+    "protein_method": "not applicable: beta-glucan only, Megazyme K-YBGL kit",
+    "nitrogen_factor": "not applicable"
+   },
+   "rows": [
+    {
+     "key": "beta_glucan",
+     "value": 17.1,
+     "unit": "g/100 g",
+     "sd": 1.7,
+     "quote": "Enoki (E) | 88.2 ± 0.6 | 1.3 ± 0.4 | 12.1 ± 3.6 | 1.4 ± 0.4 | 17.1 ± 1.7 | 13.1 ± 0.1"
+    }
+   ]
+  },
+  {
+   "id": "seetoh-2023/control-texture",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 7, row CTRL_M",
+   "record": {
+    "preparation": "pan-cooked chicken patty, 80% chicken breast, 10% soybean oil, no mushroom",
+    "instrument": "TA.XT plus, Stable Micro Systems",
+    "test_settings": "1.5 × 1.5 × 1 cm, P/75 probe, 50% strain, 1 mm/s, two bites 5 s apart; means of duplicates",
+    "comparison_samples": "patties with 5% and 10% enoki powder in place of oil"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 85.5,
+     "unit": "N",
+     "sd": 11.7,
+     "quote": "CTRL_M | 7.9 × 8.0 × 0.9 | 7.5 × 7.7 × 0.8 | 18.8 | 85.5 ± 11.7 | 44.7 ± 6.9 | 62.5 ± 1.1 | 3.9 ± 0.7 | 24.1 ± 0.5 | NA"
+    },
+    {
+     "key": "chewiness",
+     "value": 44.7,
+     "unit": "N",
+     "sd": 6.9,
+     "quote": "CTRL_M | 7.9 × 8.0 × 0.9 | 7.5 × 7.7 × 0.8 | 18.8 | 85.5 ± 11.7 | 44.7 ± 6.9 | 62.5 ± 1.1 | 3.9 ± 0.7 | 24.1 ± 0.5 | NA"
+    }
+   ]
+  },
+  {
+   "id": "seetoh-2023/enoki-5pct-texture",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 7, row T1_EM",
+   "record": {
+    "preparation": "pan-cooked chicken patty, 80% chicken breast, 5% soybean oil, 5% enoki powder",
+    "instrument": "TA.XT plus, Stable Micro Systems",
+    "test_settings": "1.5 × 1.5 × 1 cm, P/75 probe, 50% strain, 1 mm/s, two bites 5 s apart; means of duplicates",
+    "comparison_samples": "patty with 10% oil and no mushroom: 85.5 N"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 80.4,
+     "unit": "N",
+     "sd": 6.3,
+     "quote": "T1_EM | 7.4 × 7.7 × 1.0 | 7.3 × 7.4 × 1.0 | 5.2 | 80.4 ± 6.3 | 46.3 ± 10.1 | 53.1 ± 5.9 | 7.1 ± 2.1 | 24.4 ± 1.7 | 10.0"
+    },
+    {
+     "key": "chewiness",
+     "value": 46.3,
+     "unit": "N",
+     "sd": 10.1,
+     "quote": "T1_EM | 7.4 × 7.7 × 1.0 | 7.3 × 7.4 × 1.0 | 5.2 | 80.4 ± 6.3 | 46.3 ± 10.1 | 53.1 ± 5.9 | 7.1 ± 2.1 | 24.4 ± 1.7 | 10.0"
+    }
+   ]
+  },
+  {
+   "id": "seetoh-2023/enoki-10pct-texture",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 7, row T2_EM",
+   "record": {
+    "preparation": "pan-cooked chicken patty, 80% chicken breast, no oil, 10% enoki powder",
+    "instrument": "TA.XT plus, Stable Micro Systems",
+    "test_settings": "1.5 × 1.5 × 1 cm, P/75 probe, 50% strain, 1 mm/s, two bites 5 s apart; means of duplicates",
+    "comparison_samples": "patty with 10% oil and no mushroom: 85.5 N"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 107.0,
+     "unit": "N",
+     "sd": 15.3,
+     "quote": "T2_EM | 7.4 × 7.4 × 0.9 | 7.1 × 7.1 × 1.0 | −2.3 | 107.0 ± 15.3 | 50.9 ± 16.3 | 49.3 ± 1.9 | 7.6 ± 0.9 | 24.5 ± 1.1 | 13.8"
+    },
+    {
+     "key": "chewiness",
+     "value": 50.9,
+     "unit": "N",
+     "sd": 16.3,
+     "quote": "T2_EM | 7.4 × 7.4 × 0.9 | 7.1 × 7.1 × 1.0 | −2.3 | 107.0 ± 15.3 | 50.9 ± 16.3 | 49.3 ± 1.9 | 7.6 ± 0.9 | 24.5 ± 1.1 | 13.8"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "seetoh-2023/study",
+   "field": "analogue_study",
+   "value": "Chicken patties with 5 or 10% enoki powder in place of the added oil lost less weight in cooking than patties with oil",
+   "record": {
+    "product_type": "chicken patty with less added fat",
+    "form_used": "freeze-dried, ground fruiting body",
+    "inclusion_level": "5 and 10%, replacing half or all of the 10% soybean oil; 80% chicken breast",
+    "main_result": "Cooking loss 13.7 ± 4.8% with oil, 5.5 ± 0.9% with 5% enoki and 5.3 ± 1.6% with 10%"
+   },
+   "quote": "Mushroom powder | 0 | 5 | 10 … [Table 5] CTRL_M | 60.7 ± 3.0 | 13.7 ± 4.8 | 54.3 ± 3.5 | 22.5 ± 3.9 … T1_EM | 61.2 ± 0.9 | 5.5 ± 0.9a | 54.3 ± 0.5 | 15.1 ± 1.4b … T2_EM | 62.4 ± 0.3 | 5.3 ± 1.6a | 56.1 ± 2.0 | 1.6 ± 0.3b,c",
+   "locator": "Tables 2 and 5"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Protein 13.1%, Table 3",
+   "why": "the column prints no basis"
+  }
+ ]
+}

@@ -1,0 +1,123 @@
+{
+  "reader": "blind second reader (Claude)",
+  "read_at": "https://hb.diva-portal.org/smash/get/diva2:2043306/FULLTEXT01",
+  "sets": {
+    "christy-2026/medium-a-minerals": {
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Rhizopus microsporus var. oligosporus CBS 112586, defined glucose medium, code A (highest yield in Table 1); ZnSO4.7H2O, CaCl2.2H2O, KH2PO4, FeSO4.7H2O in mg/L: 23.2, 1320, 7000, 20.5",
+        "protein_method": "not applicable, minerals only",
+        "nitrogen_factor": "not applicable"
+      },
+      "rows": {
+        "zinc": {
+          "value": 70.22,
+          "unit": "mg Zn/100 g dw",
+          "sd": 1.9,
+          "quote": "A 23.2 1320 7000 20.5 70.22 ± 1.9 68.33 ± 13.31 9624.5 ± 592 5855 ± 449.4"
+        },
+        "iron": {
+          "value": 68.33,
+          "unit": "mg Fe/100 g dw",
+          "sd": 13.31,
+          "quote": "A 23.2 1320 7000 20.5 70.22 ± 1.9 68.33 ± 13.31 9624.5 ± 592 5855 ± 449.4"
+        },
+        "phosphorus": {
+          "value": 9624.5,
+          "unit": "mg P/100 g dw",
+          "sd": 592.0,
+          "quote": "A 23.2 1320 7000 20.5 70.22 ± 1.9 68.33 ± 13.31 9624.5 ± 592 5855 ± 449.4"
+        },
+        "calcium": {
+          "value": 5855.0,
+          "unit": "mg Ca/100 g dw",
+          "sd": 449.4,
+          "quote": "A 23.2 1320 7000 20.5 70.22 ± 1.9 68.33 ± 13.31 9624.5 ± 592 5855 ± 449.4"
+        }
+      }
+    },
+    "christy-2026/medium-c-minerals": {
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Rhizopus microsporus var. oligosporus CBS 112586, defined glucose medium, code C (high zinc, iron and phosphorus, low calcium); ZnSO4.7H2O, CaCl2.2H2O, KH2PO4, FeSO4.7H2O in mg/L: 23.2, 37.7, 7000, 20.5",
+        "protein_method": "not applicable, minerals only",
+        "nitrogen_factor": "not applicable"
+      },
+      "rows": {
+        "zinc": {
+          "value": 60.75,
+          "unit": "mg Zn/100 g dw",
+          "sd": 8.48,
+          "quote": "C 23.2 37.7 7000 20.5 60.75 ± 8.48 77.31 ± 5.41 5690 ± 279.3 460.3 ± 73.6"
+        },
+        "iron": {
+          "value": 77.31,
+          "unit": "mg Fe/100 g dw",
+          "sd": 5.41,
+          "quote": "C 23.2 37.7 7000 20.5 60.75 ± 8.48 77.31 ± 5.41 5690 ± 279.3 460.3 ± 73.6"
+        },
+        "phosphorus": {
+          "value": 5690.0,
+          "unit": "mg P/100 g dw",
+          "sd": 279.3,
+          "quote": "C 23.2 37.7 7000 20.5 60.75 ± 8.48 77.31 ± 5.41 5690 ± 279.3 460.3 ± 73.6"
+        },
+        "calcium": {
+          "value": 460.3,
+          "unit": "mg Ca/100 g dw",
+          "sd": 73.6,
+          "quote": "C 23.2 37.7 7000 20.5 60.75 ± 8.48 77.31 ± 5.41 5690 ± 279.3 460.3 ± 73.6"
+        }
+      }
+    },
+    "christy-2026/medium-x-minerals": {
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Rhizopus microsporus var. oligosporus CBS 112586, defined glucose medium, code X (center point); ZnSO4.7H2O, CaCl2.2H2O, KH2PO4, FeSO4.7H2O in mg/L: 2.57, 188, 1000, 3.85",
+        "protein_method": "not applicable, minerals only",
+        "nitrogen_factor": "not applicable"
+      },
+      "rows": {
+        "zinc": {
+          "value": 6.45,
+          "unit": "mg Zn/100 g dw",
+          "sd": 0.29,
+          "quote": "X 2.57 188 1000 3.85 6.45 ± 0.29 2.67 ± 0.13 3202.1 ± 34.4 378.9 ± 32.8"
+        },
+        "iron": {
+          "value": 2.67,
+          "unit": "mg Fe/100 g dw",
+          "sd": 0.13,
+          "quote": "X 2.57 188 1000 3.85 6.45 ± 0.29 2.67 ± 0.13 3202.1 ± 34.4 378.9 ± 32.8"
+        },
+        "phosphorus": {
+          "value": 3202.1,
+          "unit": "mg P/100 g dw",
+          "sd": 34.4,
+          "quote": "X 2.57 188 1000 3.85 6.45 ± 0.29 2.67 ± 0.13 3202.1 ± 34.4 378.9 ± 32.8"
+        },
+        "calcium": {
+          "value": 378.9,
+          "unit": "mg Ca/100 g dw",
+          "sd": 32.8,
+          "quote": "X 2.57 188 1000 3.85 6.45 ± 0.29 2.67 ± 0.13 3202.1 ± 34.4 378.9 ± 32.8"
+        }
+      }
+    }
+  },
+  "facts": {
+    "christy-2026/minerals": {
+      "found": true,
+      "value": "Zinc and iron in the biomass were determined mainly by their concentration in the medium. The highest values, 118 mg zinc and 145 mg iron per 100 g dry weight, came from medium E, high in both zinc and iron.",
+      "quote": "Our results show that the filamentous fungi R.oligosporus was able to accumulate iron up to 145 mg Fe/100 g and zinc up to 118 mg Zn /100 g.",
+      "record": {
+        "form": "fungal biomass (mycelium), freeze-dried",
+        "process": "liquid cultivation in defined glucose media with varied Zn, Fe, P and Ca"
+      },
+      "agrees": true
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+ "source": {
+  "id": "liang-2024",
+  "kind": "journal",
+  "authors": "Liang Q, Wei L, Chen Y, Xu B, Zhang N",
+  "year": 2024,
+  "title": "Morphological and molecular identification of Schizophyllum commune causing storage bulb rot disease of Lanzhou edible lily in China and its biological characteristics",
+  "venue": "Frontiers in Microbiology 15, 1489999",
+  "doi": "10.3389/fmicb.2024.1489999",
+  "url": "https://doi.org/10.3389/fmicb.2024.1489999",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11653506/fullTextXML",
+  "funding": "Gansu Province college industry support plan project (2023CYZC-49); Major Science and Technology Project of Gansu Province (18ZD2NA010); Gansu Agricultural University (GAU-XKJS-2018-155); Gansu Provincial Department of Agriculture and Animal Husbandry (GNSW-2016-25); Lanzhou Science and Technology Bureau (2018-4-78)"
+ },
+ "sets": [
+  {
+   "id": "liang-2024/hyphae",
+   "kind": "dimensions",
+   "material": "mycelium",
+   "basis": "not_applicable",
+   "locator": "section 3.2, first paragraph",
+   "record": {
+    "strain_or_product": "strain L1, from a stored Lanzhou lily bulb, China",
+    "conditions": "culture on potato dextrose agar",
+    "method": "microscopy"
+   },
+   "rows": [
+    {
+     "key": "hypha_diameter",
+     "min": 1.03,
+     "max": 3.06,
+     "unit": "μm",
+     "quote": "uneven thickness ranging from 1.03 to 3.06 μm wide"
+    }
+   ]
+  },
+  {
+   "id": "liang-2024/spores",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "section 3.2, paragraph on the gills and spores",
+   "record": {
+    "strain_or_product": "strain L1, from a stored Lanzhou lily bulb, China",
+    "conditions": "fruited on potato dextrose agar",
+    "method": "microscopy"
+   },
+   "rows": [
+    {
+     "key": "spore_length",
+     "min": 4.6,
+     "max": 7.2,
+     "unit": "μm",
+     "quote": "a size of 4.6–7.2 μm × 2.2–2.7 μm (Figure 3O)"
+    },
+    {
+     "key": "spore_width",
+     "min": 2.2,
+     "max": 2.7,
+     "unit": "μm",
+     "quote": "a size of 4.6–7.2 μm × 2.2–2.7 μm (Figure 3O)"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "liang-2024/gills",
+   "field": "morphology",
+   "value": "The gills are narrow, unequal in length, spread out from the base, and are split lengthwise along the edge.",
+   "record": {
+    "structure": "gills"
+   },
+   "quote": "The gills were narrow, linear, non-uniform, white or grey-white, rewinding and radiating from the base with unequal length and longitudinally split along the edge.",
+   "locator": "section 3.2"
+  },
+  {
+   "id": "liang-2024/clamps",
+   "field": "morphology",
+   "value": "The threads have cross-walls, branches and clamp connections (the paper calls them lock-shaped joints).",
+   "record": {
+    "structure": "hyphae"
+   },
+   "quote": "with septate, branched, and acicular bodies, obvious lock-shaped joints",
+   "locator": "section 3.2"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "cap diameter of 3.43–10.29 mm",
+   "why": "Dwarf fruiting bodies four days old on an agar plate, not mushrooms as eaten."
+  }
+ ]
+}

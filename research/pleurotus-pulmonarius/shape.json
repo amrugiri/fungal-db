@@ -1,0 +1,241 @@
+{
+  "structures": [
+    {
+      "name": "whole mushroom",
+      "description": "Draw one cultivated mushroom of the Chinese cultivar 'Jinxiu' at market size. All main proportions come from song-2026, the only source with cap width, cap thickness, stem length and stem width for the same mushrooms. Do not blend in the others: yu-2026 is a harvest standard for the same cultivar, mazumder-2023 measured mushrooms from a Thai market, and wanrosli-2011 used fully grown caps of 9 to 11 cm. Gill depth, basidia, spores and gill threads come from putra-2024, one small wild specimen from Indonesia, because no source measures them in 'Jinxiu'. Label each of them as wild wherever it is shown.",
+      "from": [
+        "song-2026/jinxiu-size#cap_diameter",
+        "song-2026/jinxiu-size#cap_thickness",
+        "song-2026/jinxiu-size#stem_length",
+        "song-2026/jinxiu-size#stem_diameter",
+        "yu-2026/harvest-size#cap_diameter",
+        "yu-2026/harvest-size#stem_length",
+        "yu-2026/harvest-size#stem_diameter",
+        "mazumder-2023/size#cap_diameter",
+        "wanrosli-2011/cap#cap_diameter",
+        "jiang-2025/shape",
+        "mazumder-2023/shape",
+        "putra-2024/like-ostreatus"
+      ],
+      "illustrative": [
+        {
+          "what": "One mushroom or a cluster",
+          "why": "cultivated-jinxiu-cluster.jpg shows many mushrooms growing from one bag. A cluster may be drawn from copies of the measured one; the number and the mix of sizes are not measured."
+        },
+        {
+          "what": "Inside view taken from another strain",
+          "why": "section-lengthwise.jpg shows a kit-grown mushroom, not 'Jinxiu'. Use it for how the parts join, never for sizes."
+        },
+        {
+          "what": "Wild gill depth and cell sizes placed inside a cultivated mushroom",
+          "why": "putra-2024 measured one small wild specimen from Indonesia, smaller than 'Jinxiu'. No source shows that its sizes hold for the cultivar, so the label must say so."
+        }
+      ]
+    },
+    {
+      "name": "cap",
+      "description": "A smooth, rounded to shell-shaped cap, 48.99 mm wide and 10.99 mm thick (song-2026), attached to the stem near one edge. Deep grey at harvest in this cultivar; a wild strain from Tibet is white.",
+      "from": [
+        "song-2026/jinxiu-size#cap_diameter",
+        "song-2026/jinxiu-size#cap_thickness",
+        "jiang-2025/shape",
+        "mazumder-2023/shape",
+        "yu-2026/colour",
+        "jiang-2025/colour"
+      ],
+      "illustrative": [
+        {
+          "what": "Cap slightly shorter from front to back than from side to side",
+          "why": "The same row of song-2026 Table 2 prints a pileus length of 42.56 mm, but it is not a checked measurement row here. Follow the outline in cultivated-jinxiu-single.jpg and print no length."
+        },
+        {
+          "what": "Where the 10.99 mm is measured",
+          "why": "The source does not say where on the cap, or whether the gills are included. Use it as the greatest thickness of cap and gills together, and say this is our reading."
+        },
+        {
+          "what": "Curve of the cap, shallow dip near the stem and thin edge",
+          "why": "Not measured. Trace section-lengthwise.jpg for the side view and cultivated-jinxiu-cluster.jpg for the dip. jiang-2025/shape also describes a slightly sunken centre."
+        },
+        {
+          "what": "Exact colour, with a paler patch where the stem joins",
+          "why": "yu-2026/colour says deep grey, but both photographs of the cultivar look brown to grey-brown. Sample cultivated-jinxiu-single.jpg or cultivated-jinxiu-cluster.jpg and credit it."
+        }
+      ]
+    },
+    {
+      "name": "cap skin",
+      "description": "A thin coloured surface over the white flesh. The cap is smooth.",
+      "from": [
+        "jiang-2025/shape",
+        "yu-2026/colour"
+      ],
+      "illustrative": [
+        {
+          "what": "Thickness of the coloured layer",
+          "why": "Not measured. section-lengthwise.jpg shows it as a thin brown line. Draw it as a surface and print no thickness."
+        }
+      ]
+    },
+    {
+      "name": "flesh",
+      "description": "White, tough tissue between the cap skin and the gills, running into the stem.",
+      "from": [
+        "jiang-2025/shape"
+      ],
+      "illustrative": [
+        {
+          "what": "Flesh thickness and how it thins towards the edge",
+          "why": "No source measures flesh apart from the cap. Trace section-lengthwise.jpg: thick above the stem, thin at the edge."
+        },
+        {
+          "what": "No visible line between cap flesh and stem flesh",
+          "why": "section-lengthwise.jpg shows continuous white tissue."
+        }
+      ]
+    },
+    {
+      "name": "gills",
+      "description": "Crowded, cream to pale cream plates that run a short or long way down the stem, with shorter gills between the full ones. They are 2 to 2.5 mm deep in one small wild specimen from Indonesia (putra-2024); the cap and stem sizes come from the cultivated 'Jinxiu' (song-2026).",
+      "from": [
+        "putra-2024/wild-size#gill_depth",
+        "putra-2024/gills",
+        "jiang-2025/shape",
+        "mazumder-2023/shape"
+      ],
+      "illustrative": [
+        {
+          "what": "Gill depth in the cultivated model",
+          "why": "2 to 2.5 mm is a wild measurement. Draw it at that depth with the label \"wild specimen\", and do not scale it up to the larger cap. section-lengthwise.jpg shows the outline of a gill in a cultivated mushroom, but has no scale."
+        },
+        {
+          "what": "How far the gills run down the stem",
+          "why": "The fact says a short or long way and gives no share of the stem. Follow underside-cultivated.jpg and gills-on-stem-close.jpg."
+        },
+        {
+          "what": "Number, thickness and spacing of the gills",
+          "why": "Not measured. Match the crowding in underside-cultivated.jpg and never print the number."
+        },
+        {
+          "what": "Lengths and order of the shorter gills",
+          "why": "jiang-2025/shape says only that lengths vary. Follow underside-cultivated.jpg, where short gills start at the cap edge."
+        },
+        {
+          "what": "Slight waves and a few joined gills",
+          "why": "Seen in gills-underside-wild.jpg and gills-on-stem-close.jpg. Keep them slight: underside-cultivated.jpg is straighter."
+        },
+        {
+          "what": "Exact gill colour",
+          "why": "putra-2024/gills says cream to pale cream in a wild specimen. underside-cultivated.jpg looks pale beige. Sample one of them and credit it."
+        }
+      ]
+    },
+    {
+      "name": "stem",
+      "description": "A white stem, 45.79 mm long and 9.3 mm across in the main set, joined at or near the edge of the cap. It has no ring at any stage. In other strains it can be short, absent or central.",
+      "from": [
+        "song-2026/jinxiu-size#stem_length",
+        "song-2026/jinxiu-size#stem_diameter",
+        "yu-2026/colour",
+        "oruk-2021/no-ring",
+        "jiang-2025/shape",
+        "mazumder-2023/shape"
+      ],
+      "illustrative": [
+        {
+          "what": "Stem set to the side",
+          "why": "jiang-2025/shape and mazumder-2023/shape allow it, but song-2026 does not state the position. cultivated-jinxiu-single.jpg shows it for this cultivar."
+        },
+        {
+          "what": "Gentle curve, and widening into the cap",
+          "why": "Not measured. Follow cultivated-jinxiu-single.jpg for the curve and section-lengthwise.jpg for the widening."
+        },
+        {
+          "what": "Where the 9.3 mm is measured",
+          "why": "The source does not say. Use it for the middle of the stem."
+        },
+        {
+          "what": "Solid inside",
+          "why": "section-lengthwise.jpg shows a filled stem. No source here states it."
+        },
+        {
+          "what": "Flat, cut base",
+          "why": "cultivated-jinxiu-single.jpg shows a harvested stem with a cut end."
+        }
+      ]
+    },
+    {
+      "name": "hymenium and basidia",
+      "description": "The spore-bearing layer on the gills. Its basidia are club-shaped cells with four small stalks (sterigmata) that carry the spores, 10 to 18 μm long and 2 to 6 μm wide in one small wild specimen from Indonesia (putra-2024). Show it only at microscope zoom, labelled as wild.",
+      "from": [
+        "putra-2024/wild-size#basidium_length",
+        "putra-2024/wild-size#basidium_width",
+        "putra-2024/basidia"
+      ],
+      "illustrative": [
+        {
+          "what": "Cells packed side by side in one layer",
+          "why": "micro-basidia.jpg shows them. Their number and the thickness of the layer are not measured."
+        },
+        {
+          "what": "How many of the four stalks show in one view",
+          "why": "The fact gives four. micro-basidia.jpg does not show all four clearly, so the view and the spread of the stalks are a drawing choice."
+        },
+        {
+          "what": "Length of the stalks",
+          "why": "Not measured. Follow the thin horns in micro-basidia.jpg and print no length."
+        },
+        {
+          "what": "A few long sterile cells",
+          "why": "sem-gill-surface.jpg marks one, and the paper calls them rare. Leave them out of a small patch."
+        }
+      ]
+    },
+    {
+      "name": "spores",
+      "description": "Smooth, thin-walled, colourless, and cylindrical to ellipsoid. The model uses 6 to 8 μm long and 2.5 to 3.5 μm wide, from one small wild specimen from Indonesia (putra-2024), because the basidia and most of the micrographs come from that same specimen, so the cells fit each other. Note: oruk-2021 measured larger spores, 7.5 to 11 by 3 to 4.5 μm, in a cultivated commercial culture obtained as \"P. sajor-caju\" and identified as this species by DNA. Do not average the two.",
+      "from": [
+        "putra-2024/wild-size#spore_length",
+        "putra-2024/wild-size#spore_width",
+        "putra-2024/spores",
+        "oruk-2021/spores#spore_length",
+        "oruk-2021/spores#spore_width"
+      ],
+      "illustrative": [
+        {
+          "what": "Rounded ends, and a slight curve in some spores",
+          "why": "micro-spores.jpg and micro-spores-many.jpg show it. The fact gives only the general shape."
+        },
+        {
+          "what": "Number and position of loose spores",
+          "why": "Not counted. Scatter them as in micro-spores-many.jpg."
+        }
+      ]
+    },
+    {
+      "name": "hyphae",
+      "description": "The flesh is built from one kind of thread only (monomitic). Threads inside the gill are 6 to 11 μm wide in one small wild specimen from Indonesia (putra-2024); no source gives a width for cap or stem flesh. Show threads only at microscope zoom.",
+      "from": [
+        "oruk-2021/hyphae",
+        "putra-2024/wild-size#hypha_diameter"
+      ],
+      "illustrative": [
+        {
+          "what": "Thread width in cap and stem flesh",
+          "why": "Not measured. The 6 to 11 μm is for threads inside the gill only. Do not print it for the flesh."
+        },
+        {
+          "what": "Branching tubes with thin walls",
+          "why": "micro-hyphae-gill.jpg shows threads from inside a gill. No open image of cap or stem flesh was found, so using them there is an assumption."
+        },
+        {
+          "what": "Small bump (clamp connection) beside a cross-wall",
+          "why": "micro-clamp.jpg shows one. How often they occur is not measured."
+        },
+        {
+          "what": "Direction and packing of the threads",
+          "why": "Not measured. No kept image shows them in cap or stem flesh, so do not suggest a direction."
+        }
+      ]
+    }
+  ]
+}

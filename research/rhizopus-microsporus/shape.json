@@ -1,0 +1,317 @@
+{
+  "structures": [
+    {
+      "name": "mycelium",
+      "description": "A loose, woolly network of broad, irregularly branched hyphae, white at first and then pale brownish grey. The colony colour comes from the soil strain CBS 699.68. Stolons run through the network and carry the rhizoids and sporangiophores. Show the plain network as the main view, and the spore-bearing parts as a second view.",
+      "from": [
+        "dolatabadi-2013/colony",
+        "dolatabadi-2013/hyphae-shape",
+        "hartanti-2015/stolons"
+      ],
+      "illustrative": [
+        {
+          "what": "The path of each hypha and how the threads cross",
+          "why": "Follows hyphae-and-stolons.jpg and the background of rhizoids-and-hyphae-sem.jpg: gently bent threads crossing at many angles. No source measures curvature or spacing."
+        },
+        {
+          "what": "How many hyphae are shown",
+          "why": "Nothing supports a number. Show a small group and say it is a sample of a larger network."
+        },
+        {
+          "what": "Beans or other food around the hyphae",
+          "why": "No source measures how hyphae sit against beans. Leave the beans out of the model."
+        }
+      ]
+    },
+    {
+      "name": "hyphae",
+      "description": "Broad, colourless, ribbon-like tubes, 5-15 µm wide in the soil strain CBS 699.68. No verified source gives hypha width for a tempeh strain, so say that this size is from soil. Hyphae have no cross-walls or only a few: draw long open tubes, not a row of compartments.",
+      "from": [
+        "dolatabadi-2013/hyphae#hypha_diameter",
+        "dolatabadi-2013/hyphae-shape"
+      ],
+      "illustrative": [
+        {
+          "what": "Cross-section between round and slightly flattened",
+          "why": "The source says ribbon-like but gives only one width. In rhizoids-and-hyphae-sem.jpg some hyphae look full and others partly collapsed, which may come from preparation."
+        },
+        {
+          "what": "Width changing along a hypha",
+          "why": "The source gives a range, not a pattern. hyphae-and-stolons.jpg shows broad main threads and thinner side threads."
+        },
+        {
+          "what": "Rounded tip",
+          "why": "Blunt, rounded ends are visible in rhizoids-and-hyphae-sem.jpg. The curve is not measured."
+        },
+        {
+          "what": "Mostly smooth surface",
+          "why": "Between the wrinkles, the hyphae in rhizoids-and-hyphae-sem.jpg are smooth. Leave the wrinkles out."
+        }
+      ]
+    },
+    {
+      "name": "branches",
+      "description": "Side hyphae leave the parent hypha at irregular places. The description is of the soil strain CBS 699.68.",
+      "from": [
+        "dolatabadi-2013/hyphae-shape"
+      ],
+      "illustrative": [
+        {
+          "what": "Position and angle of each branch",
+          "why": "Not measured. Take them from hyphae-and-stolons.jpg and rhizoids-and-hyphae-sem.jpg, and keep them uneven."
+        },
+        {
+          "what": "Branches as wide as the parent hypha or thinner",
+          "why": "Not measured. Both are visible in hyphae-and-stolons.jpg."
+        },
+        {
+          "what": "Open joint between branch and parent",
+          "why": "Follows from the verified fact that cross-walls are absent or few. No image of a cut joint was found."
+        }
+      ]
+    },
+    {
+      "name": "septa",
+      "description": "Cross-walls are the exception here. Hyphae of the soil strain CBS 699.68 have none or only a few, and stolons of tempeh strains may or may not have them. Draw none by default. If one is shown, show a single one and say it is rare.",
+      "from": [
+        "dolatabadi-2013/hyphae-shape",
+        "hartanti-2015/stolons"
+      ],
+      "illustrative": [
+        {
+          "what": "Where a rare cross-wall sits, and the distance between two",
+          "why": "Nothing supports a place or a number. Do not print a distance or a compartment length."
+        },
+        {
+          "what": "Thickness, and any pore",
+          "why": "Nothing in our sources or images supports them. Leave the pore out."
+        }
+      ]
+    },
+    {
+      "name": "cell wall and contents of hyphae",
+      "description": "In a cut view, show a thin outer wall around one continuous, plain filling.",
+      "from": [],
+      "illustrative": [
+        {
+          "what": "Presence of a wall",
+          "why": "Both edges of the stalks show as dark lines in whole-structure.jpg, which is a clinical strain. No verified fact in our files describes the wall of a hypha."
+        },
+        {
+          "what": "Wall thickness",
+          "why": "No verified measurement and no open image of a cut hypha. Draw it thin, do not print a number, and do not copy the proportion of the spore wall in spore-section-tem.jpg."
+        },
+        {
+          "what": "Plain, unlabelled filling",
+          "why": "No image shows the inside of a hypha. Filling it without cross-walls follows dolatabadi-2013/hyphae-shape."
+        },
+        {
+          "what": "Nuclei, vacuoles and bacteria",
+          "why": "Leave them out. No verified source describes nuclei or vacuoles in the hyphae. Some strains of the species carry bacteria, but nothing supports drawing them in the tempeh mould."
+        }
+      ]
+    },
+    {
+      "name": "stolons",
+      "description": "Well-developed runners that link one group of rhizoids and sporangiophores to the next. In tempeh strains (35 strains, hartanti-2015) they are almost colourless to greyish brown, with or without cross-walls, and sometimes swollen where the rhizoids form.",
+      "from": [
+        "hartanti-2015/stolons",
+        "dolatabadi-2013/rhizoids"
+      ],
+      "illustrative": [
+        {
+          "what": "Width",
+          "why": "Not measured separately. Draw stolons within the hypha width of the soil strain (dolatabadi-2013/hyphae#hypha_diameter) and say so."
+        },
+        {
+          "what": "Length between two groups of rhizoids",
+          "why": "Nothing in our files gives a value. Do not label a length."
+        },
+        {
+          "what": "Low, gently arched path",
+          "why": "Not described in our sources. hyphae-and-stolons.jpg shows slightly curved main threads, seen flat."
+        },
+        {
+          "what": "Size of the swelling",
+          "why": "The swelling is a verified fact, but only for some stolons, and its size is not given. Keep it slight, following the junction in rhizoids-and-hyphae-sem.jpg."
+        }
+      ]
+    },
+    {
+      "name": "rhizoids",
+      "description": "Short, root-like outgrowths where stolons and sporangiophores meet. In tempeh strains (hartanti-2015) they are mostly simple, sometimes branched, uneven in length, and greyish brown with a paler tip. In the soil strain CBS 699.68 (dolatabadi-2013) they are simple and colourless to pale brown. The sources differ on colour and branching: for the tempeh mould, follow hartanti-2015.",
+      "from": [
+        "hartanti-2015/rhizoids",
+        "dolatabadi-2013/rhizoids"
+      ],
+      "illustrative": [
+        {
+          "what": "Length and width",
+          "why": "hartanti-2015 says very short to comparatively long and gives no number. Take the proportions from rhizoids-and-hyphae-sem.jpg (R. oligosporus) and whole-structure.jpg (a clinical strain), and do not label a size."
+        },
+        {
+          "what": "Number in a group",
+          "why": "Not measured. rhizoids-and-hyphae-sem.jpg shows a cluster of blunt outgrowths; whole-structure.jpg shows fewer and longer ones."
+        },
+        {
+          "what": "Blunt, finger-like ends",
+          "why": "Seen in rhizoids-and-hyphae-sem.jpg. Its source does not label the outgrowths; calling them rhizoids is our reading."
+        }
+      ]
+    },
+    {
+      "name": "sporangiophores",
+      "description": "Upright stalks that carry the sporangia. In tempeh strains (35 strains, hartanti-2015) they are 38.8-267.0 µm long and 3.9-17.0 µm wide, light brown and paler at the tip, straight to slightly curved. They stand alone or in groups of 2 to 3, opposite the rhizoids or straight on aerial hyphae. Any stalk drawn must stay within these ranges, which do not give a typical size. The soil strain CBS 699.68 (dolatabadi-2013) reaches 400 µm long and 10 µm wide, often in pairs: longer than any tempeh stalk, so do not mix it in.",
+      "from": [
+        "hartanti-2015/sizes#sporangiophore_length",
+        "hartanti-2015/sporangiophores",
+        "dolatabadi-2013/sporangiophores"
+      ],
+      "illustrative": [
+        {
+          "what": "The exact length and width drawn, and which width goes with which length",
+          "why": "The source gives only ranges. whole-structure.jpg shows a long and a short stalk side by side, but it is a clinical strain."
+        },
+        {
+          "what": "A group of two stalks on one base",
+          "why": "Within the verified 1 to 3. The arrangement follows whole-structure.jpg."
+        },
+        {
+          "what": "Slight S-curve and wider base",
+          "why": "Seen in whole-structure.jpg. The source says only straight to slightly curved."
+        },
+        {
+          "what": "Forked stalk",
+          "why": "Leave it out of the main model. forked-sporangiophore.jpg shows one in tempeh strain UICC 539, and the sentence quoted for hartanti-2015/sporangiophores calls forking rare."
+        }
+      ]
+    },
+    {
+      "name": "sporangia",
+      "description": "Round to flattened heads at the tips of the sporangiophores, yellowish when young and dark brown when mature, that soon break down and free the spores. In 35 tempeh strains they are 24-110 µm across (hartanti-2015). Three R. oligosporus sporangia pictured in jennessen-2008 measured 80, 120 and 40 µm, so one is larger than the hartanti-2015 maximum. Those three are single examples, not a range. Show one closed head, and one that has opened.",
+      "from": [
+        "hartanti-2015/sizes#sporangium_diameter",
+        "hartanti-2015/sporangia",
+        "jennessen-2008/sporangia"
+      ],
+      "illustrative": [
+        {
+          "what": "The exact diameter drawn",
+          "why": "The sources give a range and three examples, not an average. Choose one inside the 24-110 µm of the tempeh strains and say it is one possible size."
+        },
+        {
+          "what": "Surface of the closed head",
+          "why": "sporangium-intact.jpg (CBS 700.68) shows a dark, finely grainy ball. No source in our files describes the wall surface."
+        },
+        {
+          "what": "Wall thickness",
+          "why": "No measurement and no open image of a cut sporangium. Draw a thin skin and do not print a number."
+        },
+        {
+          "what": "The open head, with spores still clinging to the columella",
+          "why": "Breaking down is a verified fact. The look follows hero-sporangium-sem.jpg (R. oligosporus) and forked-sporangiophore.jpg (UICC 539)."
+        }
+      ]
+    },
+    {
+      "name": "columella",
+      "description": "The dome inside the sporangium on which the spores rest. It is the continuation of the stalk and stays behind when the spores have gone. In tempeh strains (hartanti-2015) it is mostly round to flattened, sometimes pear-shaped to oblong, 23.8-64.1 µm by 17.6-43.8 µm.",
+      "from": [
+        "hartanti-2015/columellae"
+      ],
+      "illustrative": [
+        {
+          "what": "Presence and position",
+          "why": "Seen as the dark dome under the spores in hero-sporangium-sem.jpg, and as the round body in each head in forked-sporangiophore.jpg, a tempeh strain."
+        },
+        {
+          "what": "Rounded, slightly flattened shape",
+          "why": "Follows the same two images. The umbrella shape of the empty heads in whole-structure.jpg is a collapsed state; do not use it for a closed sporangium."
+        },
+        {
+          "what": "Size against the sporangium",
+          "why": "The source gives ranges for columella and sporangium separately, not which goes with which. In forked-sporangiophore.jpg the columella fills much of the head and the spores form a layer over it. Take the proportion from there, stay inside both ranges, and label it as drawn from an image."
+        }
+      ]
+    },
+    {
+      "name": "apophysis",
+      "description": "The place just below the columella where the stalk widens into the head. Draw a short, smooth funnel and no separate swelling.",
+      "from": [],
+      "illustrative": [
+        {
+          "what": "Funnel-shaped widening",
+          "why": "Clearly visible in hero-sporangium-sem.jpg (R. oligosporus). No verified fact in our files describes it. One clinical paper says its var. oligosporus isolate has no apophysis (https://doi.org/10.1093/ofid/ofad527), so do not print the word as an established feature."
+        },
+        {
+          "what": "Size",
+          "why": "Nothing gives a value, and the hero image has no scale. Follow its proportion and do not label a size."
+        },
+        {
+          "what": "Collar, a thin rim left by the sporangium wall",
+          "why": "The sentence quoted for hartanti-2015/sporangia says a small collar may be present or absent. hero-sporangium-sem.jpg shows a fine line around the base of the head. Draw a faint rim or none."
+        }
+      ]
+    },
+    {
+      "name": "sporangiospores",
+      "description": "Spores packed around the columella. For the tempeh mould use jennessen-2008, which measured at least 150 spores per strain. Mean length by mean breadth: 8.9 by 6.3 µm in CBS 337.62, 7.0 by 5.6 µm in CBS 338.62, and 7.7 by 5.3 µm in CBS 112586. Draw one strain at a time and do not average them. hartanti-2015 disagrees: its 35 tempeh strains give 2.7-6.4 µm by 3.3-4.6 µm, so all three means lie above its largest values. Between 10 and 31 % of R. oligosporus spores are irregular in shape. The surface has ridges and valleys that do not run in parallel.",
+      "from": [
+        "jennessen-2008/spores-337-62#spore_length",
+        "jennessen-2008/spores-337-62#spore_width",
+        "jennessen-2008/spores-338-62#spore_length",
+        "jennessen-2008/spores-338-62#spore_width",
+        "jennessen-2008/spores-112586#spore_length",
+        "jennessen-2008/spores-112586#spore_width",
+        "hartanti-2015/sizes#spore_length",
+        "hartanti-2015/sizes#spore_width",
+        "jennessen-2008/irregular-spores",
+        "jennessen-2008/spore-surface"
+      ],
+      "illustrative": [
+        {
+          "what": "Shape of the regular and irregular spores",
+          "why": "hero-sporangium-sem.jpg shows rounded to oval spores with a few large, lopsided ones. spores-tempeh-strain.jpg shows the same mix in a tempeh strain. The share of irregular spores is measured; their outlines are not."
+        },
+        {
+          "what": "Depth and number of ridges",
+          "why": "Not measured in our files. Follow hero-sporangium-sem.jpg and keep them fine. Under the light microscope, as in spores-tempeh-strain.jpg, the spores look smooth."
+        },
+        {
+          "what": "Number of spores in a sporangium",
+          "why": "Nothing supports a number. Fill the space between columella and wall, and do not print a count."
+        },
+        {
+          "what": "Colour",
+          "why": "No verified fact. Loose spores look pale yellowish to grey-brown in whole-structure.jpg and spores-tempeh-strain.jpg, partly from the lighting and stain. Keep them pale and neutral."
+        }
+      ]
+    },
+    {
+      "name": "inside of a spore",
+      "description": "For the cut view only: a layered wall around a filled inside, with no cross-wall.",
+      "from": [],
+      "illustrative": [
+        {
+          "what": "Wall as a thin dark outer line and a paler inner layer",
+          "why": "Seen in spore-section-tem.jpg. That is a swollen spore of the clinical strain FP469-12, not a resting spore of a tempeh strain. Do not print a thickness."
+        },
+        {
+          "what": "Filled inside",
+          "why": "The same image shows a dense, grainy filling with paler areas. The panel does not name them, so leave them unlabelled or leave them out."
+        }
+      ]
+    },
+    {
+      "name": "zygospores and azygospores",
+      "description": "Left out of the model.",
+      "from": [],
+      "illustrative": [
+        {
+          "what": "Thick-walled resting spores",
+          "why": "An open figure shows azygospores of strain CBS 344.29 (https://doi.org/10.1534/g3.118.200235, Figure 1, panel C). No verified fact in our files describes them, and nothing links them to the tempeh mould."
+        }
+      ]
+    }
+  ]
+}

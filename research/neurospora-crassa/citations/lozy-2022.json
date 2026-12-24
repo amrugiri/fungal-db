@@ -1,0 +1,20 @@
+{
+  "id": "lozy-2022",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "corrected",
+  "peer_reviewed": true,
+  "checked_at": "2026-12-23",
+  "findings": [
+    "Crossref record matches title, first author (Lozy) and year (2022; online 2022-11-11, issue 2022-12-19). Peer-reviewed journal (Toxicology Research).",
+    "CORRECTION EXISTS: \"Correction to: Genotoxicity, acute, and subchronic toxicity evaluation of dried Neurospora crassa protein-rich biomass\", doi 10.1093/toxres/tfag070, Toxicology Research 15(5), print 2026-09-05, online 2026-09-10. Found by Crossref title search.",
+    "Crossref does not link the two: the original has no updated-by and filter=updates:10.1093/toxres/tfac069 returns 0. The correction record has no update-to. PubMed (PMID 36569482) shows no correction link, and the PMC copy (PMC9773060) has no correction note, so the sources named by the checker would not show it.",
+    "I could not read the correction: academic.oup.com returned a Cloudflare challenge page (HTTP 403) and I did not bypass it; the correction is not in Europe PMC. It is unknown which numbers or text it changes, so any value taken from the PMC copy may be affected.",
+    "Consistent with Health Canada footnote 11, which says the paper had several typos and the petitioner had them corrected by the author. Action: someone must read tfag070 before the verifier trusts figures from this paper; the verifier should compare against the corrected text.",
+    "Funding as recorded in the source file: Emergy Inc. (maker); not checked here."
+  ]
+}

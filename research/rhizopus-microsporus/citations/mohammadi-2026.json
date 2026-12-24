@@ -1,0 +1,19 @@
+{
+  "id": "mohammadi-2026",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": true,
+  "checked_at": "2026-12-23",
+  "findings": [
+    "Crossref: title and all four authors agree with the source (Mohammadi, Gisbert, Taherzadeh, Soufiani). Year agrees: published online 2026-12-08, issue date 2026-12.",
+    "Difference to report: the source's venue is 'Fish Physiology and Biochemistry' with no volume or page. Crossref has volume 52, issue 6, article number 216. Nothing in the source's title, authors or year is wrong.",
+    "Crossref has no update-to or updated-by on this DOI, and the query works?filter=updates:<doi> returns 0 records. No retraction, correction or expression of concern found.",
+    "read_at is Europe PMC full text PMC13848298; its title, DOI and four authors agree with Crossref.",
+    "Peer review: The publisher's journal page could not be read (403 or a redirect to an identity-provider URL; not bypassed), so peer review is not confirmed from the journal's own wording. It is set true because this is an established publisher journal and Crossref types the record journal-article."
+  ]
+}

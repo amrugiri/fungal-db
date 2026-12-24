@@ -1,0 +1,80 @@
+{
+  "reader": "verifier (second reader, blind)",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4108652/",
+  "sets": {
+    "gogavekar-2014/dry": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "P. sajor-caju; spawn from All India Coordinated Mushroom Improvement Project, College of Agriculture, Pune; no strain number stated",
+        "protein_method": "crude protein, by citation only (Shashirekha et al. 2002)",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "protein": {
+          "value": 29.3,
+          "unit": "g/100 g",
+          "sd": 1.03,
+          "quote": "Protein b | 29.3 ± 1.03"
+        },
+        "fat": {
+          "value": 0.9,
+          "unit": "g/100 g",
+          "sd": 0.06,
+          "quote": "Crude fat b | 0.9 ± 0.06"
+        },
+        "ash": {
+          "value": 6.8,
+          "unit": "g/100 g",
+          "sd": 0.48,
+          "quote": "Ash b | 6.8 ± 0.48"
+        },
+        "carbohydrate": {
+          "value": 62.9,
+          "unit": "g/100 g",
+          "sd": 2.56,
+          "quote": "Total carbohydrate b | 62.9 ± 2.56"
+        }
+      }
+    },
+    "gogavekar-2014/fresh": {
+      "material": "fruiting_body",
+      "basis": "fresh_weight",
+      "record": {
+        "strain_or_product": "P. sajor-caju; spawn from All India Coordinated Mushroom Improvement Project, College of Agriculture, Pune; no strain number stated",
+        "protein_method": "crude protein, by citation only (Shashirekha et al. 2002)",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "moisture": {
+          "value": 90.0,
+          "unit": "g/100 g",
+          "sd": 2.58,
+          "quote": "Moisture a | 90.0 ± 2.58"
+        }
+      }
+    }
+  },
+  "facts": {
+    "gogavekar-2014/octenol": {
+      "found": true,
+      "value": "1-Octen-3-ol, called the characteristic flavour component of mushroom; 42.18 ug/100 g by cold extraction and 5000 ug/100 g by hot extraction, in mushroom named P. sajor-caju",
+      "record": {
+        "material": "fruiting body, laboratory-grown on paddy straw",
+        "method": "GC-MS after cold (diethyl ether) and hot (steam distillation at 50 C, dichloromethane) extraction"
+      },
+      "quote": "The characteristic flavor component of mushroom i.e. 1-Octen-3-ol was better extracted by hot than the cold.",
+      "agrees": true
+    },
+    "gogavekar-2014/methional": {
+      "found": true,
+      "value": "Methional, 83.22 ug/100 g, found in the hot extract only, in mushroom named P. sajor-caju",
+      "record": {
+        "material": "fruiting body, laboratory-grown on paddy straw",
+        "method": "GC-MS after hot extraction (steam distillation at 50 C for 2 h, dichloromethane)"
+      },
+      "quote": "Hot extraction | 7 | Methional* | 33.058 | 1897 | 83.22",
+      "agrees": true
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "myforest-2026",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2026-12-23",
+  "findings": [
+    "Page https://myforestfoods.com/mybacon opens (HTTP 200). Page title is 'MyBacon | Farm-grown plant-based bacon'; the record title 'MyBacon' is the product name and matches. The record covers MyBacon only, which is correct after the split.",
+    "The record quote was found verbatim on the page: 'Package ingredient statement: Organic oyster mushroom mycelium, organic coconut oil, organic sugar, natural flavor, salt.'",
+    "The page prints no publication date. The footer says 'Copyright 2026', consistent with the record year 2026 (also the read year).",
+    "The page says 'oyster mushroom mycelium' and never names Pleurotus ostreatus. The species_note in the record attributes the species to EFSA-ID-2022-001240; that claim is not on this page and was not checked here.",
+    "Not peer reviewed: company product page. No DOI, so no Crossref check applies, and no retraction or correction notices apply."
+  ]
+}

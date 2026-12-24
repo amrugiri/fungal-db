@@ -1,0 +1,91 @@
+{
+  "source": {
+    "id": "rousta-2021",
+    "kind": "journal",
+    "authors": "Rousta N, Hellwig C, Wainaina S, Lukitawesa L, Agnihotri S, Rousta K, Taherzadeh MJ",
+    "year": 2021,
+    "title": "Filamentous Fungus Aspergillus oryzae for Food: From Submerged Cultivation to Fungal Burgers and Their Sensory Evaluation—A Pilot Study",
+    "venue": "Foods 10(11): 2774",
+    "doi": "10.3390/foods10112774",
+    "url": "https://doi.org/10.3390/foods10112774",
+    "access": "full_text",
+    "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8623592/fullTextXML",
+    "funding": "Swedish Agency for Economic and Regional Growth, through a European Regional Development Fund (20201656)"
+  },
+  "sets": [
+    {
+      "id": "rousta-2021/protein",
+      "kind": "composition",
+      "material": "test_product",
+      "basis": "dry_weight",
+      "locator": "Section 3.3, first sentence; factor in section 2.1.3",
+      "record": {
+        "strain_or_product": "A. oryzae var. oryzae CBS 819.72 grown submerged on oat flour with cooking oil added; unwashed biomass; whether any oat was left in it is not stated",
+        "protein_method": "Kjeldahl",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": [
+        {
+          "key": "protein",
+          "value": 37,
+          "unit": "%",
+          "quote": "the nutritional value in terms of protein content increased from 11% in the oat flour to 37% in the unwashed fungal biomass (on a dry weight basis)"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "rousta-2021/study",
+      "field": "analogue_study",
+      "value": "Two burger patties, one vegan and one with egg white, were made from the pressed biomass and tasted beside Beyond and Quorn burgers",
+      "record": {
+        "product_type": "burger patty",
+        "form_used": "A. oryzae CBS 819.72 biomass grown submerged on oat flour, pressed, frozen, thawed and rinsed",
+        "inclusion_level": "1 kg biomass with starches and binder at 20% of the total mass (vegan), or with 400 mL egg white (vegetarian)",
+        "main_result": "Of 15 untrained tasters, 2 liked the taste of the vegan patty and 6 liked or extremely liked the vegetarian one, against 11 for Beyond and 11 for Quorn. The tasters knew which burger was which"
+      },
+      "quote": "1—Like extremely | 0 | 2 | 5 | 4; 2—Like | 2 | 4 | 6 | 7",
+      "locator": "Table 2; section 2.2.1"
+    },
+    {
+      "id": "rousta-2021/flavour",
+      "field": "flavour",
+      "value": "Slightly salty, bitter and sour (vegan patty)",
+      "record": {
+        "material": "test_product (burger patty of A. oryzae biomass, starches, salt, spices and herbs)",
+        "how_judged": "comments from 15 untrained tasters"
+      },
+      "quote": "Participants remarked that the vegan fungi burger tasted slightly salty, bitter and sour.",
+      "locator": "Section 3.4.1"
+    },
+    {
+      "id": "rousta-2021/texture",
+      "field": "texture_note",
+      "value": "Some tasters found the vegan patty too soft and smooth, and wanted it juicier and harder",
+      "record": {
+        "material": "test_product (vegan burger patty of A. oryzae biomass, starches and binder)",
+        "how_judged": "comments from 15 untrained tasters"
+      },
+      "quote": "others stated that the texture was too soft and smooth, and that they desired juiciness and a harder texture",
+      "locator": "Section 3.4.2"
+    },
+    {
+      "id": "rousta-2021/production",
+      "field": "production",
+      "value": "Strain CBS 819.72, grown for 48 h in a 1200 L airlift bioreactor on oat flour with cooking oil added",
+      "record": {
+        "form": "submerged mycelium",
+        "process": "airlift bioreactor, 30 g/L oat flour, 35 °C, 0.45 vvm air, no pH adjustment, 48 h; then sieved and pressed"
+      },
+      "quote": "Prior to inoculation, 1.5 L of cooking oil and 100 mL of antifoam were added to the bioreactor. The aeration rate was 0.45 vvm and cultivation was performed at 35 °C without a pH adjustment. … The biomass was harvested after 48 h of cultivation",
+      "locator": "Section 2.1.2"
+    }
+  ],
+  "rejected": [
+    {
+      "what": "Tables 2 and 3 as sensory sets",
+      "why": "They count how many of 15 people chose each of five answers. The format holds a mean score on a scale, and working out a mean would be our own calculation. The counts are in the study fact instead."
+    }
+  ]
+}

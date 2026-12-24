@@ -1,0 +1,149 @@
+{
+ "source": {
+  "id": "henriques-2008",
+  "kind": "journal",
+  "authors": "Henriques GS, Simeone MLF, Amazonas MALA",
+  "year": 2008,
+  "title": "Avaliação in vivo da qualidade protéica do champignon do Brasil (Agaricus brasiliensis Wasser et al.)",
+  "venue": "Revista de Nutrição 21(5):535-543",
+  "doi": "10.1590/s1415-52732008000500006",
+  "url": "https://doi.org/10.1590/s1415-52732008000500006",
+  "access": "full_text",
+  "read_at": "https://www.scielo.br/j/rn/a/s4n7dW5xfLRfCnNCXZRKJ8v/?format=pdf&lang=pt",
+  "funding": "Fundação Araucária; mushroom samples from Grupo Agaricus Pilar (GAPI)"
+ },
+ "sets": [
+  {
+   "id": "henriques-2008/protein-quality",
+   "kind": "protein_quality",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 4 (row COG) and Table 5",
+   "record": {
+    "strain_or_product": "Dried, ground fruiting body, printed as Agaricus brasiliensis (Champignon do Brasil), supplied by Grupo Agaricus Pilar; protein counted with factor 3.99",
+    "reference_pattern": "FAO/WHO pattern as printed (mg/g protein): lysine 58, leucine 66, histidine 19, isoleucine 28, valine 35, threonine 34, tryptophan 11, methionine + cystine 25, phenylalanine + tyrosine 63; edition not stated",
+    "age_group": "not stated",
+    "digestibility_method": "True digestibility in rats, faecal nitrogen, corrected with a very low protein group",
+    "subjects": "24 weanling male Wistar rats, 8 per diet, 28 days",
+    "funding": "Fundação Araucária; samples from Grupo Agaricus Pilar (GAPI)"
+   },
+   "rows": [
+    {
+     "key": "pdcaas",
+     "value": 0.36,
+     "unit": "",
+     "quote": "Lisina 29,68 58 0,51* 0,36"
+    },
+    {
+     "key": "digestibility",
+     "value": 70.2,
+     "unit": "%",
+     "quote": "Dieta cogumelo (COG) 0,084 0,126b 0,92 0,08b 3,00 0,59b 70,2%b"
+    },
+    {
+     "key": "amino_acid_score",
+     "value": 0.51,
+     "unit": "",
+     "quote": "Lisina 29,68 58 0,51* 0,36"
+    },
+    {
+     "key": "protein_efficiency_ratio",
+     "value": 0.92,
+     "unit": "",
+     "sd": 0.08,
+     "quote": "Dieta cogumelo (COG) 0,084 0,126b 0,92 0,08b 3,00 0,59b 70,2%b"
+    }
+   ]
+  },
+  {
+   "id": "henriques-2008/amino-acids",
+   "kind": "amino_acids",
+   "material": "fruiting_body",
+   "basis": "per_g_protein",
+   "locator": "Table 5, column mg/g proteína",
+   "record": {
+    "strain_or_product": "Dried, ground fruiting body, printed as Agaricus brasiliensis (Champignon do Brasil), supplied by Grupo Agaricus Pilar; protein counted with factor 3.99",
+    "hydrolysis_method": "Extracted with 80% ethanol first, then hydrolysed with 6N HCl; PITC pre-column, reversed-phase C18 column, read at 254 nm. How tryptophan was measured is not stated"
+   },
+   "rows": [
+    {
+     "key": "phenylalanine_tyrosine",
+     "value": 46.55,
+     "unit": "mg/g proteína",
+     "quote": "Fenilalanina + tirosina 46,55 63 0,74 0,52"
+    },
+    {
+     "key": "histidine",
+     "value": 21.8,
+     "unit": "mg/g proteína",
+     "quote": "Histidina 21,80 19 1,15 0,81"
+    },
+    {
+     "key": "isoleucine",
+     "value": 20.48,
+     "unit": "mg/g proteína",
+     "quote": "Isoleucina 20,48 28 0,73 0,51"
+    },
+    {
+     "key": "leucine",
+     "value": 36.87,
+     "unit": "mg/g proteína",
+     "quote": "Leucina 36,87 66 0,56 0,39"
+    },
+    {
+     "key": "lysine",
+     "value": 29.68,
+     "unit": "mg/g proteína",
+     "quote": "Lisina 29,68 58 0,51* 0,36"
+    },
+    {
+     "key": "methionine_cysteine",
+     "value": 19.86,
+     "unit": "mg/g proteína",
+     "quote": "Metionina + cistina 19,86 25 0,79 0,55"
+    },
+    {
+     "key": "threonine",
+     "value": 29.76,
+     "unit": "mg/g proteína",
+     "quote": "Treonina 29,76 34 0,88 0,62"
+    },
+    {
+     "key": "tryptophan",
+     "value": 11.16,
+     "unit": "mg/g proteína",
+     "quote": "Triptofano 11,16 11 1,01 0,71"
+    },
+    {
+     "key": "valine",
+     "value": 27.45,
+     "unit": "mg/g proteína",
+     "quote": "Valina 27,45 35 0,78 0,55"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "henriques-2008/limiting",
+   "field": "limiting_amino_acid",
+   "value": "Lysine first, leucine second",
+   "record": {
+    "reference_pattern": "FAO/WHO pattern as printed (mg/g protein): lysine 58, leucine 66, histidine 19, isoleucine 28, valine 35, threonine 34, tryptophan 11, methionine + cystine 25, phenylalanine + tyrosine 63; edition not stated",
+    "material": "fruiting_body"
+   },
+   "quote": "Notadamente a limitação da proteína do cogumelo é significativa em se tratando dos aminoácidos essenciais lisina (1º limitante) e leucina (2º limitante)",
+   "locator": "p. 541, left column"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Net protein ratio 3.00 and food efficiency 0.084",
+   "why": "No key for them in data/fields.json. Casein controls in the same table: PER 3.05, digestibility 97.2%"
+  },
+  {
+   "what": "Protein content 71.8% of the mushroom ingredient",
+   "why": "Printed only in the diet table, and far above every other analysis of the whole mushroom"
+  }
+ ]
+}

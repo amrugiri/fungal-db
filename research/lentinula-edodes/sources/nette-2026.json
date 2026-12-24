@@ -1,0 +1,39 @@
+{
+ "source": {
+  "id": "nette-2026",
+  "kind": "journal",
+  "authors": "Nette D, Rogowska P, Sławińska M",
+  "year": 2026,
+  "title": "Flagellate Dermatitis Induced by Shiitake Mushrooms—Clinical Features of a Rare but Characteristic Entity",
+  "venue": "Diagnostics",
+  "doi": "10.3390/diagnostics16050692",
+  "url": "https://doi.org/10.3390/diagnostics16050692",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12984211/fullTextXML",
+  "funding": "none"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "nette-2026/dermatitis",
+   "field": "safety_note",
+   "value": "Undercooked shiitake can cause an itchy, whip-like skin rash (shiitake dermatitis) within 24 to 72 hours; lentinan is the suspected cause",
+   "record": {
+    "material": "fruiting_body"
+   },
+   "quote": "Further targeted history revealed the ingestion of undercooked shiitake mushrooms by the patient two days before the onset of symptoms, confirming the diagnosis. … One of the polysaccharides found in shiitake mushrooms is lentinan, speculated to induce a dose-dependent type IV hypersensitivity reaction described as flagellate dermatitis, flagellate erythema, or shiitake dermatitis … The symptoms arise within 24–72 h after exposure to lentinan and are usually limited to the skin, presenting as characteristic linear, papular, or papulovesicular erythematous lesions resembling “flagellation”, or whiplash marks",
+   "locator": "Text with Figure 1"
+  },
+  {
+   "id": "nette-2026/heat",
+   "field": "safety_note",
+   "value": "The authors advise avoiding shiitake or cooking it at high temperature: they say lentinan is deactivated above 145 °C",
+   "record": {
+    "material": "fruiting_body"
+   },
+   "quote": "education regarding the avoidance or high-temperature treatment of shiitake mushrooms is important, due to lentinan being a heat-labile compound deactivated above 145 °C",
+   "locator": "Text with Figure 1"
+  }
+ ],
+ "rejected": []
+}

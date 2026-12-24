@@ -1,0 +1,19 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.dsmz.de/collection/catalogue/details/culture/DSM-3056",
+  "sets": {},
+  "facts": {
+    "dsm-3056/strain": {
+      "found": true,
+      "value": "253; DSM 3056, Agaricus bisporus (Lange) Imbach; country of origin unknown; commercial mushroom; homokaryon",
+      "record": {
+        "collection": "DSMZ",
+        "number": "DSM 3056",
+        "used_for": "Commercial mushroom"
+      },
+      "quote": "<- R. Dickhardt, 253 (A. brunnescens) <- G. Fritsche. Commercial mushroom. Homokaryon (2869).",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    }
+  }
+}

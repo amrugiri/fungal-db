@@ -1,0 +1,42 @@
+{
+  "reader": "verifier (second reader, blind)",
+  "read_at": "https://www.gov.uk/government/publications/178th-acnfp-meeting-16-and-17-september-2026/acnfp-minutes-of-the-178th-meeting-held-on-the-16th-and-17th-of-september-2026",
+  "sets": {},
+  "facts": {
+    "acnfp-2026/pending": {
+      "found": true,
+      "value": "The UK committee considered the application for the first time in September 2026 and asked for more information from the applicant; the minutes record no approval",
+      "record": {
+        "jurisdiction": "United Kingdom",
+        "identifier": "RP2305; ACNFP/178/01",
+        "date": "16 and 17 September 2026",
+        "outcome_words": "Action: The Secretariat to seek further information from the applicant and update the draft Committee Advice Document.",
+        "strain_or_product": "Dried biomass of Paecilomyces variotii KCL-24"
+      },
+      "quote": "An application for dried biomass of Paecilomyces variotii KCL-24, manufactured using a continuous fermentation process and intended for use as an ingredient in a range of foods, was considered by the Committee for the first time. … Action: The Secretariat to seek further information from the applicant and update the draft Committee Advice Document.",
+      "agrees": true
+    },
+    "acnfp-2026/feedstock": {
+      "found": true,
+      "value": "The Committee noted compositional differences between products manufactured using different food-grade carbon sources, and questioned whether they indicate one novel food with variable composition or two distinct novel foods",
+      "record": {
+        "jurisdiction": "United Kingdom",
+        "identifier": "RP2305; ACNFP/178/01",
+        "date": "16 and 17 September 2026",
+        "outcome_words": "requested clarification on the representativeness of the supporting safety dataset",
+        "strain_or_product": "Dried biomass of Paecilomyces variotii KCL-24"
+      },
+      "quote": "The Committee noted uncertainty regarding the identity and characterisation of the novel food, given the compositional differences observed between products manufactured using different food-grade carbon sources. Members questioned whether these differences indicate the presence of a single novel food with variable composition, or whether they represent two distinct novel foods, and requested clarification on the representativeness of the supporting safety dataset.",
+      "agrees": true
+    },
+    "acnfp-2026/hazards": {
+      "found": true,
+      "value": "Members discussed the reported pathogenicity, allergenicity and mycotoxin-producing capacity of the organism and asked for more on how these hazards are monitored and controlled during manufacture",
+      "record": {
+        "material": "the production organism of dried biomass of P. variotii KCL-24"
+      },
+      "quote": "Members also discussed the reported pathogenicity, allergenicity and mycotoxin-producing capacity of the production organism and requested further information on the measures in place to monitor and control these hazards during manufacture.",
+      "agrees": true
+    }
+  }
+}

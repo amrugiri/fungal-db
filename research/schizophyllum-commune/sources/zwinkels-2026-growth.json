@@ -1,0 +1,48 @@
+{
+ "source": {
+  "id": "zwinkels-2026-growth",
+  "kind": "journal",
+  "authors": "Zwinkels J, van Oorschot S, van Mastrigt O, Smid EJ",
+  "year": 2026,
+  "title": "The potential of mycelium from mushroom-producing fungi in alternative protein production: a focus on fungal growth, metabolism, and nutrition",
+  "venue": "Current Research in Food Science 12, 101278",
+  "doi": "10.1016/j.crfs.2025.101278",
+  "url": "https://doi.org/10.1016/j.crfs.2025.101278",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12810349/fullTextXML",
+  "funding": "Good Food Institute, Alternative protein research grant 22-FM-NL-FCA-1-310"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "zwinkels-2026-growth/rice",
+   "field": "analogue_study",
+   "value": "Brown rice fermented with S. commune mycelium.",
+   "record": {
+    "product_type": "solid-state fermented brown rice",
+    "form_used": "mycelium, strain CBS 462.62",
+    "inclusion_level": "0.1 g dry mycelium suspension per 100 g substrate, fermented for 8 days",
+    "main_result": "mycelium cover was slightly less dense than in most other fermentations, and it had the lowest ergosterol-based fungal biomass of the brown rice products, 0.5 g/100 g DW"
+   },
+   "quote": "S. rugosoannulata and P. pulmonarius on BSG, and S. commune on brown rice produced a slightly less dense distribution of mycelium on the product",
+   "locator": "Results, visual inspection of the solid-state fermentations (Fig. 3), and the fungal biomass paragraph (Fig. 4B); inoculation in the methods, Solid-state fermentation"
+  },
+  {
+   "id": "zwinkels-2026-growth/liquid",
+   "field": "production",
+   "value": "In liquid malt extract culture, S. commune had the highest dry matter loss of the fungi tested, 68.4%.",
+   "record": {
+    "form": "mycelium",
+    "process": "shake-flask liquid culture in malt extract broth"
+   },
+   "quote": "Highest loss in dry matter was observed in S. commune, with 68.4 %.",
+   "locator": "Results, substrate use in liquid culture (Fig. 2)"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "fungal biomass and sugar values on brown rice as composition",
+   "why": "They describe a fermented rice, not the fungus, and most are given only as ranges or in figures."
+  }
+ ]
+}

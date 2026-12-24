@@ -1,0 +1,278 @@
+{
+ "source": {
+  "id": "wong-2019",
+  "kind": "journal",
+  "authors": "Wong KM, Corradini MG, Autio W, Kinchla AJ",
+  "year": 2019,
+  "title": "Sodium reduction strategies through use of meat extenders (white button mushrooms vs. textured soy) in beef patties",
+  "venue": "Food Science & Nutrition",
+  "doi": "10.1002/fsn3.824",
+  "url": "https://doi.org/10.1002/fsn3.824",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6392865/fullTextXML",
+  "funding": "U.S. Mushroom Council, Australian Mushroom Growers Association, USDA NIFA Hatch project MAS00493 and University of Massachusetts Amherst"
+ },
+ "sets": [
+  {
+   "id": "wong-2019/beef-10-mushroom",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 4, row '10% Mushroom'",
+   "record": {
+    "preparation": "Beef patty with 10% white button mushroom by weight, 1.5% salt, pan-cooked",
+    "panel_size": "55 (each person rated 4 of the 7 samples)",
+    "panel_type": "untrained consumers who eat beef patties",
+    "scale_min": 1,
+    "scale_max": 9,
+    "scale_words": "1 = extremely dislike, 5 = neutral, 9 = extremely like",
+    "comparison_samples": "100% ground beef; 10, 20 and 30% mushroom; 10, 20 and 30% textured soy"
+   },
+   "rows": [
+    {
+     "key": "overall",
+     "value": 6.19,
+     "unit": "score",
+     "quote": "10% Mushroom | 6.19 ± 1.74a | 6.08 ± 1.85a | 6.27 ± 1.91a | 6.27 ± 1.76a | 6.27 ± 1.66a | 5.69 ± 1.64a | 5.58 ± 2.21ab"
+    },
+    {
+     "key": "aroma",
+     "value": 6.08,
+     "unit": "score",
+     "quote": "10% Mushroom | 6.19 ± 1.74a | 6.08 ± 1.85a | 6.27 ± 1.91a | 6.27 ± 1.76a | 6.27 ± 1.66a | 5.69 ± 1.64a | 5.58 ± 2.21ab"
+    },
+    {
+     "key": "color",
+     "value": 6.27,
+     "unit": "score",
+     "quote": "10% Mushroom | 6.19 ± 1.74a | 6.08 ± 1.85a | 6.27 ± 1.91a | 6.27 ± 1.76a | 6.27 ± 1.66a | 5.69 ± 1.64a | 5.58 ± 2.21ab"
+    },
+    {
+     "key": "flavor",
+     "value": 6.27,
+     "unit": "score",
+     "quote": "10% Mushroom | 6.19 ± 1.74a | 6.08 ± 1.85a | 6.27 ± 1.91a | 6.27 ± 1.76a | 6.27 ± 1.66a | 5.69 ± 1.64a | 5.58 ± 2.21ab"
+    },
+    {
+     "key": "juiciness",
+     "value": 6.27,
+     "unit": "score",
+     "quote": "10% Mushroom | 6.19 ± 1.74a | 6.08 ± 1.85a | 6.27 ± 1.91a | 6.27 ± 1.76a | 6.27 ± 1.66a | 5.69 ± 1.64a | 5.58 ± 2.21ab"
+    },
+    {
+     "key": "saltiness",
+     "value": 5.69,
+     "unit": "score",
+     "quote": "10% Mushroom | 6.19 ± 1.74a | 6.08 ± 1.85a | 6.27 ± 1.91a | 6.27 ± 1.76a | 6.27 ± 1.66a | 5.69 ± 1.64a | 5.58 ± 2.21ab"
+    },
+    {
+     "key": "texture",
+     "value": 5.58,
+     "unit": "score",
+     "quote": "10% Mushroom | 6.19 ± 1.74a | 6.08 ± 1.85a | 6.27 ± 1.91a | 6.27 ± 1.76a | 6.27 ± 1.66a | 5.69 ± 1.64a | 5.58 ± 2.21ab"
+    }
+   ]
+  },
+  {
+   "id": "wong-2019/beef-20-mushroom",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 4, row '20% Mushroom'",
+   "record": {
+    "preparation": "Beef patty with 20% white button mushroom by weight, 1.5% salt, pan-cooked",
+    "panel_size": "55 (each person rated 4 of the 7 samples)",
+    "panel_type": "untrained consumers who eat beef patties",
+    "scale_min": 1,
+    "scale_max": 9,
+    "scale_words": "1 = extremely dislike, 5 = neutral, 9 = extremely like",
+    "comparison_samples": "100% ground beef; 10, 20 and 30% mushroom; 10, 20 and 30% textured soy"
+   },
+   "rows": [
+    {
+     "key": "overall",
+     "value": 5.61,
+     "unit": "score",
+     "quote": "20% Mushroom | 5.61 ± 1.81a | 5.04 ± 2.20a | 4.43 ± 2.12b | 5.68 ± 1.79a | 6.18 ± 1.68a | 5.68 ± 2.09a | 5.89 ± 2.02ab"
+    },
+    {
+     "key": "aroma",
+     "value": 5.04,
+     "unit": "score",
+     "quote": "20% Mushroom | 5.61 ± 1.81a | 5.04 ± 2.20a | 4.43 ± 2.12b | 5.68 ± 1.79a | 6.18 ± 1.68a | 5.68 ± 2.09a | 5.89 ± 2.02ab"
+    },
+    {
+     "key": "color",
+     "value": 4.43,
+     "unit": "score",
+     "quote": "20% Mushroom | 5.61 ± 1.81a | 5.04 ± 2.20a | 4.43 ± 2.12b | 5.68 ± 1.79a | 6.18 ± 1.68a | 5.68 ± 2.09a | 5.89 ± 2.02ab"
+    },
+    {
+     "key": "flavor",
+     "value": 5.68,
+     "unit": "score",
+     "quote": "20% Mushroom | 5.61 ± 1.81a | 5.04 ± 2.20a | 4.43 ± 2.12b | 5.68 ± 1.79a | 6.18 ± 1.68a | 5.68 ± 2.09a | 5.89 ± 2.02ab"
+    },
+    {
+     "key": "juiciness",
+     "value": 6.18,
+     "unit": "score",
+     "quote": "20% Mushroom | 5.61 ± 1.81a | 5.04 ± 2.20a | 4.43 ± 2.12b | 5.68 ± 1.79a | 6.18 ± 1.68a | 5.68 ± 2.09a | 5.89 ± 2.02ab"
+    },
+    {
+     "key": "saltiness",
+     "value": 5.68,
+     "unit": "score",
+     "quote": "20% Mushroom | 5.61 ± 1.81a | 5.04 ± 2.20a | 4.43 ± 2.12b | 5.68 ± 1.79a | 6.18 ± 1.68a | 5.68 ± 2.09a | 5.89 ± 2.02ab"
+    },
+    {
+     "key": "texture",
+     "value": 5.89,
+     "unit": "score",
+     "quote": "20% Mushroom | 5.61 ± 1.81a | 5.04 ± 2.20a | 4.43 ± 2.12b | 5.68 ± 1.79a | 6.18 ± 1.68a | 5.68 ± 2.09a | 5.89 ± 2.02ab"
+    }
+   ]
+  },
+  {
+   "id": "wong-2019/beef-30-mushroom",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 4, row '30% Mushroom'",
+   "record": {
+    "preparation": "Beef patty with 30% white button mushroom by weight, 1.5% salt, pan-cooked",
+    "panel_size": "55 (each person rated 4 of the 7 samples)",
+    "panel_type": "untrained consumers who eat beef patties",
+    "scale_min": 1,
+    "scale_max": 9,
+    "scale_words": "1 = extremely dislike, 5 = neutral, 9 = extremely like",
+    "comparison_samples": "100% ground beef; 10, 20 and 30% mushroom; 10, 20 and 30% textured soy"
+   },
+   "rows": [
+    {
+     "key": "overall",
+     "value": 5.08,
+     "unit": "score",
+     "quote": "30% Mushroom | 5.08 ± 2.43a | 5.54 ± 2.00a | 4.27 ± 2.07b | 5.62 ± 2.38a | 6.15 ± 1.83a | 5.23 ± 2.03a | 5.81 ± 2.02ab"
+    },
+    {
+     "key": "aroma",
+     "value": 5.54,
+     "unit": "score",
+     "quote": "30% Mushroom | 5.08 ± 2.43a | 5.54 ± 2.00a | 4.27 ± 2.07b | 5.62 ± 2.38a | 6.15 ± 1.83a | 5.23 ± 2.03a | 5.81 ± 2.02ab"
+    },
+    {
+     "key": "color",
+     "value": 4.27,
+     "unit": "score",
+     "quote": "30% Mushroom | 5.08 ± 2.43a | 5.54 ± 2.00a | 4.27 ± 2.07b | 5.62 ± 2.38a | 6.15 ± 1.83a | 5.23 ± 2.03a | 5.81 ± 2.02ab"
+    },
+    {
+     "key": "flavor",
+     "value": 5.62,
+     "unit": "score",
+     "quote": "30% Mushroom | 5.08 ± 2.43a | 5.54 ± 2.00a | 4.27 ± 2.07b | 5.62 ± 2.38a | 6.15 ± 1.83a | 5.23 ± 2.03a | 5.81 ± 2.02ab"
+    },
+    {
+     "key": "juiciness",
+     "value": 6.15,
+     "unit": "score",
+     "quote": "30% Mushroom | 5.08 ± 2.43a | 5.54 ± 2.00a | 4.27 ± 2.07b | 5.62 ± 2.38a | 6.15 ± 1.83a | 5.23 ± 2.03a | 5.81 ± 2.02ab"
+    },
+    {
+     "key": "saltiness",
+     "value": 5.23,
+     "unit": "score",
+     "quote": "30% Mushroom | 5.08 ± 2.43a | 5.54 ± 2.00a | 4.27 ± 2.07b | 5.62 ± 2.38a | 6.15 ± 1.83a | 5.23 ± 2.03a | 5.81 ± 2.02ab"
+    },
+    {
+     "key": "texture",
+     "value": 5.81,
+     "unit": "score",
+     "quote": "30% Mushroom | 5.08 ± 2.43a | 5.54 ± 2.00a | 4.27 ± 2.07b | 5.62 ± 2.38a | 6.15 ± 1.83a | 5.23 ± 2.03a | 5.81 ± 2.02ab"
+    }
+   ]
+  },
+  {
+   "id": "wong-2019/beef-20-mushroom-low-salt",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 5, row '20% Mushroom, 1.1% Salt'",
+   "record": {
+    "preparation": "Beef patty with 20% white button mushroom by weight, 1.1% salt, pan-cooked",
+    "panel_size": "56",
+    "panel_type": "untrained consumers who eat beef patties",
+    "scale_min": 1,
+    "scale_max": 9,
+    "scale_words": "1 = extremely dislike, 5 = neutral, 9 = extremely like",
+    "comparison_samples": "100% ground beef at 1.5% and 1.1% salt; 20% textured soy at 1.1% salt"
+   },
+   "rows": [
+    {
+     "key": "overall",
+     "value": 5.56,
+     "unit": "score",
+     "quote": "20% Mushroom, 1.1% Salt | 5.56 ±2.05ab | 5.30 ±1.64b | 4.41 ±2.14c | 5.67 ±1.93bc | 6.74 ±1.53a | 5.83 ±1.86a | 5.87 ±2.04a"
+    },
+    {
+     "key": "aroma",
+     "value": 5.3,
+     "unit": "score",
+     "quote": "20% Mushroom, 1.1% Salt | 5.56 ±2.05ab | 5.30 ±1.64b | 4.41 ±2.14c | 5.67 ±1.93bc | 6.74 ±1.53a | 5.83 ±1.86a | 5.87 ±2.04a"
+    },
+    {
+     "key": "color",
+     "value": 4.41,
+     "unit": "score",
+     "quote": "20% Mushroom, 1.1% Salt | 5.56 ±2.05ab | 5.30 ±1.64b | 4.41 ±2.14c | 5.67 ±1.93bc | 6.74 ±1.53a | 5.83 ±1.86a | 5.87 ±2.04a"
+    },
+    {
+     "key": "flavor",
+     "value": 5.67,
+     "unit": "score",
+     "quote": "20% Mushroom, 1.1% Salt | 5.56 ±2.05ab | 5.30 ±1.64b | 4.41 ±2.14c | 5.67 ±1.93bc | 6.74 ±1.53a | 5.83 ±1.86a | 5.87 ±2.04a"
+    },
+    {
+     "key": "juiciness",
+     "value": 6.74,
+     "unit": "score",
+     "quote": "20% Mushroom, 1.1% Salt | 5.56 ±2.05ab | 5.30 ±1.64b | 4.41 ±2.14c | 5.67 ±1.93bc | 6.74 ±1.53a | 5.83 ±1.86a | 5.87 ±2.04a"
+    },
+    {
+     "key": "saltiness",
+     "value": 5.83,
+     "unit": "score",
+     "quote": "20% Mushroom, 1.1% Salt | 5.56 ±2.05ab | 5.30 ±1.64b | 4.41 ±2.14c | 5.67 ±1.93bc | 6.74 ±1.53a | 5.83 ±1.86a | 5.87 ±2.04a"
+    },
+    {
+     "key": "texture",
+     "value": 5.87,
+     "unit": "score",
+     "quote": "20% Mushroom, 1.1% Salt | 5.56 ±2.05ab | 5.30 ±1.64b | 4.41 ±2.14c | 5.67 ±1.93bc | 6.74 ±1.53a | 5.83 ±1.86a | 5.87 ±2.04a"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "wong-2019/patty",
+   "field": "analogue_study",
+   "value": "Beef patty extended with 10 to 50% white button mushroom",
+   "record": {
+    "product_type": "beef patty (meat blend)",
+    "form_used": "frozen diced mushrooms, pulsed to 1 to 5 mm",
+    "inclusion_level": "10 to 50% by weight in physical tests; 10, 20 and 30% in taste tests",
+    "main_result": "In reduced-sodium patties, mushroom gave liking scores closer to all-beef than textured soy did"
+   },
+   "quote": "Hedonic sensory analysis showed meat extension using mushrooms yielded liking scores more similar to the all‐meat formulations than TSP in reduced sodium applications",
+   "locator": "Abstract; form and amounts from Sections 2.1 and 2.3 and Tables 1 and 2"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Physical measurements by formulation",
+   "why": "only p-values are tabulated; the values are in graphs"
+  }
+ ]
+}

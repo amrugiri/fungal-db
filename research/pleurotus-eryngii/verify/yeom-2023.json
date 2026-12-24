@@ -1,0 +1,83 @@
+{
+ "reader": "second reader (blind verification)",
+ "read_at": "https://www.ekosfop.or.kr/download/download_pdf?pid=kjfp-30-5-729",
+ "sets": {
+  "yeom-2023/stem-day-0": {
+   "material": "stem",
+   "basis": "not_applicable",
+   "record": {
+    "preparation": "stem of king oyster mushroom variety No. 2, 0 kGy gamma irradiation, packaged in BOPP film, storage day 0 at 4±1℃ and 80% relative humidity",
+    "instrument": "texture analyzer (TA-XT2i, Stable Micro Systems Ltd.)",
+    "test_settings": "compression test; circular probe of 10 mm diameter, pre-speed 120 mm/min, test-speed 30 mm/min, post-speed 120 mm/min, distance 10 mm; highest resistance value on the force-time curve",
+    "comparison_samples": "0, 0.5, 1, 2 and 3 kGy at storage days 0, 7, 14, 21 and 28"
+   },
+   "rows": {
+    "firmness": {
+     "value": 25.47,
+     "unit": "N",
+     "sd": 0.23,
+     "quote": "Firmness (N) | 0 | 25.47±0.23aA"
+    }
+   },
+   "record_agrees": true
+  },
+  "yeom-2023/stem-day-14": {
+   "material": "stem",
+   "basis": "not_applicable",
+   "record": {
+    "preparation": "stem of king oyster mushroom variety No. 2, 0 kGy gamma irradiation, packaged in BOPP film, storage day 14 at 4±1℃ and 80% relative humidity",
+    "instrument": "texture analyzer (TA-XT2i, Stable Micro Systems Ltd.)",
+    "test_settings": "compression test; circular probe of 10 mm diameter, pre-speed 120 mm/min, test-speed 30 mm/min, post-speed 120 mm/min, distance 10 mm; highest resistance value on the force-time curve",
+    "comparison_samples": "0, 0.5, 1, 2 and 3 kGy at storage days 0, 7, 14, 21 and 28"
+   },
+   "rows": {
+    "firmness": {
+     "value": 17.76,
+     "unit": "N",
+     "sd": 0.37,
+     "quote": "Firmness (N) | 14 | 17.76±0.37cC"
+    }
+   },
+   "record_agrees": true
+  },
+  "yeom-2023/stem-day-28": {
+   "material": "stem",
+   "basis": "not_applicable",
+   "record": {
+    "preparation": "stem of king oyster mushroom variety No. 2, 0 kGy gamma irradiation, packaged in BOPP film, storage day 28 at 4±1℃ and 80% relative humidity",
+    "instrument": "texture analyzer (TA-XT2i, Stable Micro Systems Ltd.)",
+    "test_settings": "compression test; circular probe of 10 mm diameter, pre-speed 120 mm/min, test-speed 30 mm/min, post-speed 120 mm/min, distance 10 mm; highest resistance value on the force-time curve",
+    "comparison_samples": "0, 0.5, 1, 2 and 3 kGy at storage days 0, 7, 14, 21 and 28"
+   },
+   "rows": {
+    "firmness": {
+     "value": 4.94,
+     "unit": "N",
+     "sd": 0.48,
+     "quote": "Firmness (N) | 28 | 4.94±0.48eE"
+    }
+   },
+   "record_agrees": true
+  },
+  "yeom-2023/stem-day-28-irradiated": {
+   "material": "stem",
+   "basis": "not_applicable",
+   "record": {
+    "preparation": "stem of king oyster mushroom variety No. 2, 2 kGy gamma irradiation, packaged in BOPP film, storage day 28 at 4±1℃ and 80% relative humidity",
+    "instrument": "texture analyzer (TA-XT2i, Stable Micro Systems Ltd.)",
+    "test_settings": "compression test; circular probe of 10 mm diameter, pre-speed 120 mm/min, test-speed 30 mm/min, post-speed 120 mm/min, distance 10 mm; highest resistance value on the force-time curve",
+    "comparison_samples": "0, 0.5, 1, 2 and 3 kGy at storage days 0, 7, 14, 21 and 28"
+   },
+   "rows": {
+    "firmness": {
+     "value": 17.56,
+     "unit": "N",
+     "sd": 0.83,
+     "quote": "Firmness (N) | 28 | 4.94±0.48eE | 14.57±0.33dE | 16.66±0.29bE | 17.56±0.83aD | 15.35±0.24cE"
+    }
+   },
+   "record_agrees": true
+  }
+ },
+ "facts": {}
+}

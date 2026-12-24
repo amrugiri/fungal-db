@@ -1,0 +1,17 @@
+{
+  "reader": "verifier, final reading",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5592922/fullTextXML",
+  "sets": {},
+  "facts": {
+    "carrillo-2017/macroconidia": {
+      "found": true,
+      "value": "Two types of asexual spores, microconidia and macroconidia. Macroconidia are multinucleated and produced profusely in wild-type cultures; microconidia are small, uninucleate and relatively nonabundant. Aerial hyphae branch and bud at the tip, and constrictions tighten to separate the mature conidia",
+      "quote": "In contrast, the multinucleated macroconidia are produced profusely in wild-type cultures (Springer and Yanofsky 1989).",
+      "record": {
+        "structure": "macroconidia"
+      },
+      "read_on": "2026-12-23-final",
+      "agrees": true
+    }
+  }
+}

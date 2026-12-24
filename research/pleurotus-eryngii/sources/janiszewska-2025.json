@@ -1,0 +1,46 @@
+{
+ "source": {
+  "id": "janiszewska-2025",
+  "kind": "journal",
+  "authors": "Janiszewska-Turak E, Kovalov D, Kucy A, Pobiega K, Rybak K",
+  "year": 2025,
+  "title": "Effects of thermal and pulsed electric field on processing on king oyster mushroom and summer black truffle",
+  "venue": "Translational Food Sciences 2, vxaf022",
+  "doi": "10.1093/trfood/vxaf022",
+  "url": "https://doi.org/10.1093/trfood/vxaf022",
+  "access": "full_text",
+  "read_at": "https://academic.oup.com/tfs/article/doi/10.1093/trfood/vxaf022/8324943",
+  "funding": "This research received no external funding"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "janiszewska-2025/cooked-hardness",
+   "field": "texture_note",
+   "value": "Hardness fell by about 60% with blanching (80 °C, 30 s), about 50% with steaming (25 min) and nearly 84% with sous-vide (60 °C, 60 min). The text does not name the sample these are compared with",
+   "record": {
+    "material": "fruiting body, 5 mm slices; cap or stem not stated",
+    "how_judged": "texture profile analysis, TA.XT2i, 75 mm flat probe, two compressions to 50% of height, 10 slices"
+   },
+   "quote": "Blanching reduced hardness by approximately 60%, steaming by around 50%, while sous-vide by nearly 84%.",
+   "locator": "Results and discussion, Texture"
+  },
+  {
+   "id": "janiszewska-2025/cooked-chewiness",
+   "field": "texture_note",
+   "value": "Chewiness fell by 44 to 53% with blanching and steaming, and by 72% with sous-vide. The text does not name the sample these are compared with",
+   "record": {
+    "material": "fruiting body, 5 mm slices; cap or stem not stated",
+    "how_judged": "texture profile analysis, TA.XT2i, 75 mm flat probe, two compressions to 50% of height, 10 slices"
+   },
+   "quote": "Blanching and steaming reduced chewiness by 44%–53%, while sous-vide methods decreased it by 72%",
+   "locator": "Results and discussion, Texture"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Hardness, chewiness, springiness and cohesion in newtons",
+   "why": "shown only in Figure 3; the text gives percentages"
+  }
+ ]
+}

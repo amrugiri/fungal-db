@@ -1,0 +1,17 @@
+{
+  "id": "silva-2025-pdcaas",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": true,
+  "checked_at": "2026-12-23",
+  "findings": [
+    "Crossref type journal-article, matches title, first author and year; update-to and updated-by absent, and the updates filter returned 0 records, so no retraction, correction or concern notice. Applied Food Research (Elsevier), volume 5, issue 2, article 101167, 12 authors, all matching the source file; Crossref print date 2025-12, open-access licence (CC BY 4.0) dated 2025-07-09.",
+    "The work is confirmed by DOI through Crossref. The read copy, an Internet Archive capture of the Massey University repository file, was not compared: the fetch tool refused web.archive.org (not worked around), the Massey link did not answer within 30 s, and ScienceDirect answered 403 (linkinghub only returned \"Redirecting\"). So the text read was not matched to the DOI by me. The source id says pdcaas but the title is about anti-inflammatory peptides; the source file mentions PDCAAS, so the id is a topic label.",
+    "peer_reviewed true on the basis of a journal article in an Elsevier journal; the journal policy page was not opened."
+  ]
+}

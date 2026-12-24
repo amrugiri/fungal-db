@@ -1,0 +1,44 @@
+{
+ "source": {
+  "id": "echauri-espinosa-2012",
+  "kind": "journal",
+  "authors": "Echauri-Espinosa RO, Callejas-Negrete OA, Roberson RW, Bartnicki-García S, Mouriño-Pérez RR",
+  "year": 2012,
+  "title": "Coronin Is a Component of the Endocytic Collar of Hyphae of Neurospora crassa and Is Necessary for Normal Growth and Morphogenesis",
+  "venue": "PLoS ONE",
+  "doi": "10.1371/journal.pone.0038237",
+  "url": "https://doi.org/10.1371/journal.pone.0038237",
+  "access": "full_text",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3365027/",
+  "funding": "Consejo Nacional de Ciencia y Tecnología (Mexico) and Arizona State University"
+ },
+ "sets": [
+  {
+   "id": "echauri-espinosa-2012/wild-type",
+   "kind": "dimensions",
+   "material": "mycelium",
+   "basis": "not_applicable",
+   "locator": "Table 1, row WT, column Branching rate",
+   "record": {
+    "strain_or_product": "wild type",
+    "conditions": "Vogel's minimal medium on agar, 28 °C, 24 h",
+    "method": "lateral branches counted in the first 100 µm from the tip of 30 leading hyphae; printed with its standard error"
+   },
+   "rows": [
+    {
+     "key": "branch_frequency",
+     "value": 0.3,
+     "unit": "Branches 100 µm−1",
+     "quote": "WT 13.5±0.6 43.5±5 1.5 0.3±0.03"
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "rejected": [
+  {
+   "what": "Δcrn-1 row",
+   "why": "A mutant."
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "fda-grn-1124",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2026-12-23",
+  "findings": [
+    "The letter PDF text is mostly unreadable to my extractor (font encoding), but it reads \"GRN 001124\" and is signed by Susan J. Carlson, Division of Food Ingredients. The FDA GRAS inventory record for GRN 1124 (hfpappexternal.fda.gov) gives substance \"β-glucans from Hericium erinaceus strain BCRC 35669\", notifier Super Beta Glucan, Inc., \"Date of closure: Sep 28, 2023\", status \"At the notifier's request, FDA ceased to evaluate this notice\". That agrees with the source file (request received 26 September 2023).",
+    "The letter date and the filing date of 22 May 2023 were not read directly from the letter text; they are consistent with the closure date, but only the closure date was confirmed.",
+    "peer_reviewed is false because this is a catalogue, regulatory or database record, not a publication that is refereed."
+  ]
+}

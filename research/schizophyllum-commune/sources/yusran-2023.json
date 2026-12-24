@@ -1,0 +1,47 @@
+{
+ "source": {
+  "id": "yusran-2023",
+  "kind": "journal",
+  "authors": "Yusran Y, Erniwati E, Khumaidi A, Pitopang R, Jati IRAP",
+  "year": 2023,
+  "title": "Diversity of substrate type, ethnomycology, mineral composition, proximate, and phytochemical compounds of the Schizopyllum commune Fr. in the area along Palu-Koro Fault, Central Sulawesi, Indonesia",
+  "venue": "Saudi Journal of Biological Sciences 30, 103593",
+  "doi": "10.1016/j.sjbs.2023.103593",
+  "url": "https://doi.org/10.1016/j.sjbs.2023.103593",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9985035/fullTextXML",
+  "funding": "Directorate General of Research and Development Strengthening, Ministry of Research, Technology and Higher Education, Indonesia (SP DIPA-042.06.1.401516/2019)"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "yusran-2023/market",
+   "field": "product",
+   "value": "Sold fresh in traditional markets in Central Sulawesi, and sometimes ready to eat, cooked with coconut milk (Utadada Tanggidi).",
+   "record": {
+    "company": "none named: traditional markets, Palu valley, Indonesia",
+    "product_type": "fresh mushroom and ready-to-eat dish",
+    "date_read": "2026-12-23"
+   },
+   "quote": "This fungus is sold in fresh condition and sometimes in a processed form that is ready to be consumed, especially processed mixed with coconut milk (Utadada Tanggidi), which is a favorite dish among the Kaili tribe along the Palu-Koro fault as shown in Fig. 4.",
+   "locator": "section 3.1"
+  },
+  {
+   "id": "yusran-2023/soaking",
+   "field": "texture_note",
+   "value": "Dried fruiting bodies are soaked in water for a few minutes to soften them before cooking.",
+   "record": {
+    "material": "dried fruiting body",
+    "how_judged": "interviews with villagers, not measured"
+   },
+   "quote": "When the harvest is abundant, people usually dry the fruit bodies of this fungus, store them for a certain period in jars and cook the fruit bodies again by soaking them in clean water for a few minutes to bloom and soften the texture.",
+   "locator": "section 3.1"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "proximate composition of 15 samples, Table 3",
+   "why": "The paper does not say whether the percentages are on dry or fresh weight, and gives no nitrogen factor ('a correction factor')."
+  }
+ ]
+}

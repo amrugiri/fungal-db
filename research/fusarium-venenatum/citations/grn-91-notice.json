@@ -1,0 +1,20 @@
+{
+  "id": "grn-91-notice",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2026-12-23",
+  "findings": [
+    "Opened the FDA inventory page in the record url (https://www.hfpappexternal.fda.gov/scripts/fdcc/index.cfm?set=GRASNotices&id=91), HTTP 200. It reads \"GRN No. 91 Mycoprotein\", notifier Marlow Foods Ltd., date of filing Dec 3, 2001, date of closure Jan 7, 2002, FDA's letter \"FDA has no questions\". Number and year agree with the record.",
+    "Read the archived copy named in read_at (web.archive.org snapshot 20121018222514 of accessdata.fda.gov grn000091.pdf), HTTP 200, 74-page scanned PDF, text extracted by OCR. It carries its own number: cover letter from Patton Boggs LLP (Stuart M. Pape) to Dr. Linda Kahl dated November 30, 2001, \"Re: Notification of GRAS Determination for Mycoprotein\", on behalf of Marlow Foods Ltd.; later pages are headed GRN 000091. Title, first author (Marlow Foods Ltd) and year 2001 match the record.",
+    "The archived PDF is the notice plus later correspondence: a revised Table 1 sent Dec 18, 2001, and a letter on adverse reactions that cites a letter of September 5, 2002. The record's own rejected entry notes the two protein versions (true protein 42-50 / 41-49 and crude protein 52-59); the OCR text shows \"Crude Protein (Total Nitrogen x 6.25) 52-59\", the PDCAAS sentence (\"The PDCAAS for myco-protein is 0.91 based on a digestibility factor of 78 percent\") and \"Chitin (poly-N-acetyl glucosamine) 12\" as quoted. Quotes themselves are the verifier's job and were not compared line by line.",
+    "The FDA page lists \"Additional correspondence\" dated Sep 28, 2023 (https://www.fda.gov/media/173801/download, read). It is an FDA letter to Polsinelli PC (Stuart M. Pape) giving more information about the Food Chemicals Codex 13th edition monograph for Mycoprotein from Fusarium venenatum, and recalling that the Jan 7, 2002 \"no questions\" response was conditional on no detectable trichothecene or fusarin mycotoxins. It does not correct, withdraw or raise a concern about the notice, so retraction is \"none\". It says the notice was submitted on December 1, 2001; the cover letter is dated November 30, 2001 and the inventory gives filing Dec 3, 2001. All fall in 2001.",
+    "The FDA page links its own PDF copy at wayback.archive-it.org (ucm266876.pdf), not the accessdata.fda.gov file that the record read; the record's read_at is the archived accessdata copy, as stated. Not compared with the archive-it copy.",
+    "Regulatory notice written by the notifier's counsel and filed with FDA, not peer reviewed (peer_reviewed false). Record funding \"Submitted by the maker of Quorn\" fits: Marlow Foods Ltd. was then a subsidiary of AstraZeneca, per the cover letter."
+  ]
+}

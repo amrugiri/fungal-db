@@ -1,0 +1,141 @@
+{
+  "reader": "blind second reader (Claude)",
+  "read_at": "https://hb.diva-portal.org/smash/get/diva2:1787635/FULLTEXT01",
+  "sets": {
+    "wang-2023-digestibility/total-amino-acids": {
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "R. microsporus var. oligosporus CBS 112586, 26-L bubble column bioreactor, 30 g/l glucose and 5 g/l yeast extract, freeze-dried and milled",
+        "hydrolysis_method": "4 ml of 12 M HCl added to about 50 mg sample, then 4 ml water, 110 °C for 24 h, LC/MS; tryptophan not quantified; asparagine and glutamine co-determined with aspartic and glutamic acid"
+      },
+      "rows": {
+        "total": {
+          "value": 37.61,
+          "unit": "g/100 g dry mass",
+          "sd": 0.59,
+          "quote": "101.9 ± 1.05a 49.03 ± 2.85d 78.23 ± 3.02b 59.98 ± 2.05c 37.90 ± 0.48f 45.13 ± 0.66e 43.60 ± 0.57g 32.10 ± 0.57g 37.61 ± 0.59g"
+        }
+      }
+    },
+    "wang-2023-digestibility/amino-acid-profile": {
+      "material": "mycelium",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "R. microsporus var. oligosporus CBS 112586, 26-L bubble column bioreactor, 30 g/l glucose and 5 g/l yeast extract, freeze-dried and milled",
+        "hydrolysis_method": "4 ml of 12 M HCl added to about 50 mg sample, then 4 ml water, 110 °C for 24 h, LC/MS; tryptophan not quantified; asparagine and glutamine co-determined with aspartic and glutamic acid"
+      },
+      "rows": {
+        "leucine": {
+          "value": 9.12,
+          "unit": "% of total amino acids",
+          "sd": 0.11,
+          "quote": "Leucine 8.92 ± 0.27ab 8.51 ± 0.09bc 8.5 ± 0.33bc 8.24 ± 0.11cd 7.54 ± 0.18e 7.23 ± 0.12e 7.81 ± 0.27de 8.4 ± 0.13bc 9.12 ± 0.11a"
+        },
+        "isoleucine": {
+          "value": 6.63,
+          "unit": "% of total amino acids",
+          "sd": 0.03,
+          "quote": "Isoleucine 4.99 ± 0.15c 5.24 ± 0.14c 5.32 ± 0.37c 4.93 ± 0.07c 4.92 ± 0.15c 4.96 ± 0.16c 5.12 ± 0.18c 5.91 ± 0.01b 6.63 ± 0.03a"
+        },
+        "lysine": {
+          "value": 10.18,
+          "unit": "% of total amino acids",
+          "sd": 0.03,
+          "quote": "Lysine 7.91 ± 0.01d 9.94 ± 0.55c 10.56 ± 0.39c 9.87 ± 0.22c 9.82 ± 0.09c 9.77 ± 0.01c 13.09 ± 0.19a 11.13 ± 0.15b 10.18 ± 0.03bc"
+        },
+        "methionine": {
+          "value": 1.54,
+          "unit": "% of total amino acids",
+          "sd": 0.07,
+          "quote": "Methionine 2.73 ± 0.01c 2.9 ± 0.10bc 2.54 ± 1.24ab 2.38 ± 0.04a 1.06 ± 0.26c 1.75 ± 0.27abc 0.82 ± 0.33bc 1.3 ± 0.12bc 1.54 ± 0.07bc"
+        },
+        "phenylalanine": {
+          "value": 5.23,
+          "unit": "% of total amino acids",
+          "sd": 0.03,
+          "quote": "Phenylalanine 4.9 ± 0.08ab 4.24 ± 0.05abc 4.31 ± 0.16a 4.05 ± 0.08abcd 4.08 ± 0.11d 4.25 ± 0.01abcd 4.11 ± 0.15cd 4.74 ± 0.03bcd 5.23 ± 0.03abcd"
+        },
+        "threonine": {
+          "value": 5.37,
+          "unit": "% of total amino acids",
+          "sd": 0.03,
+          "quote": "Threonine 4.28 ± 0.05b 4.86 ± 0.02c 5.18 ± 0.15c 5.03 ± 0.06c 5.53 ± 0.15c 5.19 ± 0.18c 5.37 ± 0.22c 5.66 ± 0.19b 5.37 ± 0.03a"
+        },
+        "valine": {
+          "value": 6.9,
+          "unit": "% of total amino acids",
+          "sd": 0.2,
+          "quote": "Valine 5.71 ± 0.05e 4.96 ± 0.16bcd 5.31 ± 0.11d 4.51 ± 0.10cd 5.29 ± 0.12ab 5.46 ± 0.15bcd 5.96 ± 0.10abc 6.51 ± 0.04a 6.9 ± 0.20abc"
+        },
+        "total_essential": {
+          "value": 48.04,
+          "unit": "% of total amino acids",
+          "sd": 0.58,
+          "quote": "%EAA 42.15 ± 0.80ef 44.62 ± 3.89c 44.03 ± 1.14de 42.82 ± 0.93de 41.07 ± 1.43f 41.90 ± 0.93ef 45.41 ± 1.57bc 46.65 ± 0.75b 48.04 ± 0.58a"
+        },
+        "alanine": {
+          "value": 6.39,
+          "unit": "% of total amino acids",
+          "sd": 0.19,
+          "quote": "Alanine 2.83 ± 0.03 5.88 ± 0.26 6.19 ± 0.37 5.85 ± 0.29 7.92 ± 0.36 7.79 ± 0.20 9.05 ± 0.08 6.9 ± 0.11 6.39 ± 0.19"
+        },
+        "arginine": {
+          "value": 5.29,
+          "unit": "% of total amino acids",
+          "sd": 0.14,
+          "quote": "Arginine 3.21 ± 0.37 6.34 ± 0.05 5.49 ± 0.33 6.23 ± 0.13 5.98 ± 0.22 6.96 ± 0.24 5.38 ± 0.12 5.06 ± 0.23 5.29 ± 0.14"
+        },
+        "cysteine": {
+          "value": 0.48,
+          "unit": "% of total amino acids",
+          "sd": 0.01,
+          "quote": "Cysteine 0.11 ± 0.01 0.51 ± 0.17 0.39 ± 0.22 0.38 ± 0.01 0.44 ± 0.35 0.5 ± 0.35 0.43 ± 0.04 0.5 ± 0.03 0.48 ± 0.01"
+        },
+        "glutamic_acid": {
+          "value": 10.93,
+          "unit": "% of total amino acids",
+          "sd": 0.05,
+          "quote": "Glutamic acid 21 ± 0.28 15.8 ± 0.38 14.49 ± 0.12 16.75 ± 0.46 14.3 ± 0.45 12.72 ± 0.21 11.32 ± 0.24 11.53 ± 0.14 10.93 ± 0.05"
+        },
+        "aspartic_acid": {
+          "value": 9.72,
+          "unit": "% of total amino acids",
+          "sd": 0.12,
+          "quote": "Aspartic acid 6.95 ± 0.08 10.07 ± 0.35 10.46 ± 0.23 9.49 ± 0.11 9.75 ± 0.29 9.89 ± 0.06 8.58 ± 0.01 10.24 ± 0.14 9.72 ± 0.12"
+        },
+        "proline": {
+          "value": 4.52,
+          "unit": "% of total amino acids",
+          "sd": 0.06,
+          "quote": "Proline 10.08 ± 0.58 3.99 ± 0.07 3.89 ± 0.21 4.32 ± 0.11 4.51 ± 0.18 4.4 ± 0.13 5.65 ± 0.14 4.45 ± 0.10 4.52 ± 0.06a"
+        },
+        "serine": {
+          "value": 4.86,
+          "unit": "% of total amino acids",
+          "sd": 0.05,
+          "quote": "Serine 5.56 ± 0.01 4.13 ± 0.08 4.3 ± 0.11 4.18 ± 0.13 5.27 ± 0.09 4.96 ± 0.11 4.77 ± 0.10 5.13 ± 0.07 4.86 ± 0.05"
+        },
+        "tyrosine": {
+          "value": 4.34,
+          "unit": "% of total amino acids",
+          "sd": 0.11,
+          "quote": "Tyrosine 6.34 ± 0.09 4.36 ± 0.37 4.93 ± 0.39 4.99 ± 0.36 5.33 ± 0.29 5.49 ± 0.40 3.58 ± 0.29 4.16 ± 0.18 4.34 ± 0.11"
+        },
+        "histidine": {
+          "value": 3.08,
+          "unit": "% of total amino acids",
+          "sd": 0.03,
+          "quote": "Essential amino acid (% of total AA) Histidine 2.71 ± 0.17a 3.38 ± 0.03d 2.92 ± 0.10b 3.8 ± 0.23c 2.84 ± 0.35f 3.29 ± 0.01e 3.14 ± 0.10g 2.99 ± 0.05g 3.08 ± 0.03g"
+        },
+        "glycine": {
+          "value": 5.43,
+          "unit": "% of total amino acids",
+          "sd": 0.07,
+          "quote": "Non-essential amino acids (% of total AA) Glycine 1.76 ± 0.03 4.88 ± 0.31 5.23 ± 0.36 4.98 ± 0.32 5.43 ± 0.28 5.38 ± 0.02 5.82 ± 0.08 5.38 ± 0.13 5.43 ± 0.07"
+        }
+      }
+    }
+  },
+  "facts": {}
+}

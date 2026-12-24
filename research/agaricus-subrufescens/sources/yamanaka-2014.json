@@ -1,0 +1,270 @@
+{
+ "source": {
+  "id": "yamanaka-2014",
+  "kind": "journal",
+  "authors": "Yamanaka D, Motoi M, Motoi A, Ohno N",
+  "year": 2014,
+  "title": "Differences in antioxidant activities of outdoor- and indoor-cultivated Agaricus brasiliensis, and protective effects against carbon tetrachloride-induced acute hepatic injury in mice",
+  "venue": "BMC Complementary and Alternative Medicine 14:454",
+  "doi": "10.1186/1472-6882-14-454",
+  "url": "https://doi.org/10.1186/1472-6882-14-454",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4258937/fullTextXML",
+  "funding": "BRAIN, Japan (H20-08-02)"
+ },
+ "sets": [
+  {
+   "id": "yamanaka-2014/ka21-outdoor",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 2, column KAOD",
+   "record": {
+    "strain_or_product": "KA21, printed as A. brasiliensis, grown outdoors in Brazil, dried at 60°C or lower",
+    "protein_method": "Japan Food Research Laboratories standard protocols",
+    "nitrogen_factor": "not stated"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 39.8,
+     "unit": "g/100 g",
+     "quote": "Protein | 39.8 | 43.3 | 41.6 | g"
+    },
+    {
+     "key": "fat",
+     "value": 2.9,
+     "unit": "g/100 g",
+     "quote": "Fat | 2.9 | 3.7 | 3.1 | g"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 24.2,
+     "unit": "g/100 g",
+     "quote": "Carbohydrate | 24.2 | 21.5 | 20.2 | g"
+    },
+    {
+     "key": "fibre",
+     "value": 18.9,
+     "unit": "g/100 g",
+     "quote": "Fiber | 18.9 | 19 | 22.7 | g"
+    },
+    {
+     "key": "energy",
+     "value": 179.0,
+     "unit": "kcal/100 g",
+     "quote": "Energy | 179 | 184 | 183 | kcal"
+    },
+    {
+     "key": "sodium",
+     "value": 3.4,
+     "unit": "mg/100 g",
+     "quote": "Sodium | 3.4 | 7.5 | 9.7 | mg"
+    },
+    {
+     "key": "potassium",
+     "value": 2.84,
+     "unit": "g/100 g",
+     "quote": "Potassium | 2.84 | 2.96 | 2.67 | g"
+    },
+    {
+     "key": "phosphorus",
+     "value": 994.0,
+     "unit": "mg/100 g",
+     "quote": "Phosphorus | 994 | 987 | 1110 | mg"
+    },
+    {
+     "key": "calcium",
+     "value": 42.5,
+     "unit": "mg/100 g",
+     "quote": "Calcium | 42.5 | 36.6 | 1.6 | mg"
+    },
+    {
+     "key": "magnesium",
+     "value": 98.9,
+     "unit": "mg/100 g",
+     "quote": "Magnesium | 98.9 | 105 | 114 | mg"
+    },
+    {
+     "key": "iron",
+     "value": 11.0,
+     "unit": "mg/100 g",
+     "quote": "Iron | 11 | 11.8 | 7.76 | mg"
+    },
+    {
+     "key": "zinc",
+     "value": 10.9,
+     "unit": "mg/100 g",
+     "quote": "Zinc | 10.9 | 19.7 | 16.4 | mg"
+    },
+    {
+     "key": "riboflavin",
+     "value": 3.5,
+     "unit": "mg/100 g",
+     "quote": "Vitamin B2 (Riboflavin) | 3.5 | 4.01 | 5.49 | mg"
+    },
+    {
+     "key": "niacin",
+     "value": 48.8,
+     "unit": "mg/100 g",
+     "quote": "Niacin | 48.8 | 47.7 | 53.4 | mg"
+    },
+    {
+     "key": "folate",
+     "value": 0.18,
+     "unit": "mg/100 g",
+     "quote": "Folic acid | 0.18 | 0.36 | 0.21 | mg"
+    },
+    {
+     "key": "vitamin_b12",
+     "value": 0.27,
+     "unit": "μg/100 g",
+     "quote": "Vitamin B12 | 0.27 | - | - | μg"
+    }
+   ]
+  },
+  {
+   "id": "yamanaka-2014/ka21-indoor",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 2, column KAID",
+   "record": {
+    "strain_or_product": "KA21, printed as A. brasiliensis, same compost, grown indoors away from sunlight",
+    "protein_method": "Japan Food Research Laboratories standard protocols",
+    "nitrogen_factor": "not stated"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 43.3,
+     "unit": "g/100 g",
+     "quote": "Protein | 39.8 | 43.3 | 41.6 | g"
+    },
+    {
+     "key": "fat",
+     "value": 3.7,
+     "unit": "g/100 g",
+     "quote": "Fat | 2.9 | 3.7 | 3.1 | g"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 21.5,
+     "unit": "g/100 g",
+     "quote": "Carbohydrate | 24.2 | 21.5 | 20.2 | g"
+    },
+    {
+     "key": "fibre",
+     "value": 19.0,
+     "unit": "g/100 g",
+     "quote": "Fiber | 18.9 | 19 | 22.7 | g"
+    },
+    {
+     "key": "energy",
+     "value": 184.0,
+     "unit": "kcal/100 g",
+     "quote": "Energy | 179 | 184 | 183 | kcal"
+    },
+    {
+     "key": "sodium",
+     "value": 7.5,
+     "unit": "mg/100 g",
+     "quote": "Sodium | 3.4 | 7.5 | 9.7 | mg"
+    },
+    {
+     "key": "potassium",
+     "value": 2.96,
+     "unit": "g/100 g",
+     "quote": "Potassium | 2.84 | 2.96 | 2.67 | g"
+    },
+    {
+     "key": "phosphorus",
+     "value": 987.0,
+     "unit": "mg/100 g",
+     "quote": "Phosphorus | 994 | 987 | 1110 | mg"
+    },
+    {
+     "key": "calcium",
+     "value": 36.6,
+     "unit": "mg/100 g",
+     "quote": "Calcium | 42.5 | 36.6 | 1.6 | mg"
+    },
+    {
+     "key": "magnesium",
+     "value": 105.0,
+     "unit": "mg/100 g",
+     "quote": "Magnesium | 98.9 | 105 | 114 | mg"
+    },
+    {
+     "key": "iron",
+     "value": 11.8,
+     "unit": "mg/100 g",
+     "quote": "Iron | 11 | 11.8 | 7.76 | mg"
+    },
+    {
+     "key": "zinc",
+     "value": 19.7,
+     "unit": "mg/100 g",
+     "quote": "Zinc | 10.9 | 19.7 | 16.4 | mg"
+    },
+    {
+     "key": "riboflavin",
+     "value": 4.01,
+     "unit": "mg/100 g",
+     "quote": "Vitamin B2 (Riboflavin) | 3.5 | 4.01 | 5.49 | mg"
+    },
+    {
+     "key": "niacin",
+     "value": 47.7,
+     "unit": "mg/100 g",
+     "quote": "Niacin | 48.8 | 47.7 | 53.4 | mg"
+    },
+    {
+     "key": "folate",
+     "value": 0.36,
+     "unit": "mg/100 g",
+     "quote": "Folic acid | 0.18 | 0.36 | 0.21 | mg"
+    },
+    {
+     "key": "vitamin_b12",
+     "value": null,
+     "text": "not detected",
+     "unit": "μg/100 g",
+     "quote": "Vitamin B12 | 0.27 | - | - | μg"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "yamanaka-2014/ka21",
+   "field": "strain",
+   "value": "KA21, deposited as FERM P-17695",
+   "record": {
+    "collection": "National Institute of Technology and Evaluation, Japan",
+    "number": "FERM P-17695",
+    "used_for": "Cultivated outdoors and indoors for this nutrition comparison"
+   },
+   "quote": "A. brasiliensis strain KA21, deposited at National Institute of Technology and Evaluation, Japan with deposition number: FERM P-17695 was cultivated outdoors with sunlight or indoors avoiding sunshine, using the same compost.",
+   "locator": "Methods, A. brasiliensis fruiting bodies"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Moisture 7.5 and 5.5 g",
+   "why": "Cannot belong to values given for 100 g dry weight"
+  },
+  {
+   "what": "Vitamin D 30.7 μg outdoors, not detected indoors",
+   "why": "The form, D2 or D3, is not stated"
+  },
+  {
+   "what": "Column JAID",
+   "why": "A shop-bought dried product of an unnamed strain"
+  },
+  {
+   "what": "Liver and antioxidant results",
+   "why": "Health effects are out of scope"
+  }
+ ]
+}

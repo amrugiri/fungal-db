@@ -1,0 +1,19 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.atcc.org/products/62454",
+  "sets": {},
+  "facts": {
+    "atcc-62454/strain": {
+      "found": true,
+      "value": "[53]; ATCC 62454, Agaricus bisporus (Lange) Imbach, teleomorph; comment: snow-white; not a type strain; from JT Peng, from Somycel 53, from DMSL",
+      "record": {
+        "collection": "ATCC",
+        "number": "62454",
+        "used_for": "not stated as an application; page says only 'intended for laboratory research use only'"
+      },
+      "quote": "Strain designation [53]",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    }
+  }
+}

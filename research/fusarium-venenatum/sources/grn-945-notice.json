@@ -1,0 +1,483 @@
+{
+  "source": {
+    "id": "grn-945-notice",
+    "kind": "regulatory",
+    "authors": "3F BIO Limited",
+    "year": 2020,
+    "title": "GRAS Notice (GRN) No. 945: Mycoprotein",
+    "venue": "US Food and Drug Administration, GRAS notice inventory",
+    "doi": null,
+    "url": "https://www.fda.gov/media/145554/download",
+    "access": "full_text",
+    "read_at": "https://www.fda.gov/media/145554/download",
+    "funding": "Submitted by the maker"
+  },
+  "sets": [
+    {
+      "id": "grn-945-notice/existing-dry",
+      "kind": "composition",
+      "material": "biomass_ingredient",
+      "basis": "dry_weight",
+      "locator": "p. 16, Table 5, column \"Existing Mycoprotein\"",
+      "record": {
+        "strain_or_product": "existing mycoprotein, values sourced from GRAS notice GRN 91",
+        "protein_method": "crude protein; method not stated in Table 5",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": [
+        {
+          "key": "protein",
+          "min": 52,
+          "max": 59,
+          "unit": "g/100 g",
+          "quote": "Crude protein 52-59 54.0"
+        },
+        {
+          "key": "ash",
+          "min": 3,
+          "max": 4,
+          "unit": "g/100 g",
+          "quote": "Ash 3-4 3.6"
+        },
+        {
+          "key": "fat",
+          "min": 12,
+          "max": 14,
+          "unit": "g/100 g",
+          "quote": "Total fat 12-14 6.2"
+        },
+        {
+          "key": "fibre",
+          "min": 22,
+          "max": 26,
+          "unit": "g/100 g",
+          "quote": "Total fibre 22-26 28.9"
+        },
+        {
+          "key": "energy",
+          "value": 340,
+          "unit": "kcal/100 g",
+          "quote": "Energy (kcal) 340 390"
+        }
+      ]
+    },
+    {
+      "id": "grn-945-notice/abunda-dry",
+      "kind": "composition",
+      "material": "biomass_ingredient",
+      "basis": "dry_weight",
+      "locator": "p. 16, Table 5, column \"ABUNDA\"",
+      "record": {
+        "strain_or_product": "ABUNDA mycoprotein (3F BIO), at least seven production runs",
+        "protein_method": "crude protein; method not stated in Table 5",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": [
+        {
+          "key": "protein",
+          "value": 54.0,
+          "unit": "g/100 g",
+          "quote": "Crude protein 52-59 54.0"
+        },
+        {
+          "key": "ash",
+          "value": 3.6,
+          "unit": "g/100 g",
+          "quote": "Ash 3-4 3.6"
+        },
+        {
+          "key": "fat",
+          "value": 6.2,
+          "unit": "g/100 g",
+          "quote": "Total fat 12-14 6.2"
+        },
+        {
+          "key": "fibre",
+          "value": 28.9,
+          "unit": "g/100 g",
+          "quote": "Total fibre 22-26 28.9"
+        },
+        {
+          "key": "energy",
+          "value": 390,
+          "unit": "kcal/100 g",
+          "quote": "Energy (kcal) 340 390"
+        }
+      ]
+    },
+    {
+      "id": "grn-945-notice/existing-amino",
+      "kind": "amino_acids",
+      "material": "biomass_ingredient",
+      "basis": "per_100g_protein",
+      "locator": "pp. 16-17, Table 6, column \"Existing Mycoprotein\"",
+      "record": {
+        "strain_or_product": "existing mycoprotein, values sourced from GRAS notice GRN 91",
+        "hydrolysis_method": "not stated"
+      },
+      "rows": [
+        {
+          "key": "alanine",
+          "value": 6.3,
+          "unit": "g/100 g",
+          "quote": "Alanine 6.3 6.5"
+        },
+        {
+          "key": "arginine",
+          "value": 7.3,
+          "unit": "g/100 g",
+          "quote": "Arginine 7.3 6.9"
+        },
+        {
+          "key": "aspartic_acid",
+          "value": 10.3,
+          "unit": "g/100 g",
+          "quote": "Aspartic acid 10.3 10.4"
+        },
+        {
+          "key": "glutamic_acid",
+          "value": 12.5,
+          "unit": "g/100 g",
+          "quote": "Glutamic acid 12.5 11.9"
+        },
+        {
+          "key": "glycine",
+          "value": 4.3,
+          "unit": "g/100 g",
+          "quote": "Glycine 4.3 4.7"
+        },
+        {
+          "key": "histidine",
+          "value": 3.5,
+          "unit": "g/100 g",
+          "quote": "Histidine 3.5 2.5"
+        },
+        {
+          "key": "isoleucine",
+          "value": 5.2,
+          "unit": "g/100 g",
+          "quote": "Isoleucine 5.2 4.9"
+        },
+        {
+          "key": "leucine",
+          "value": 8.5,
+          "unit": "g/100 g",
+          "quote": "Leucine 8.5 7.7"
+        },
+        {
+          "key": "lysine",
+          "value": 8.3,
+          "unit": "g/100 g",
+          "quote": "Lysine 8.3 7.7"
+        },
+        {
+          "key": "phenylalanine",
+          "value": 4.9,
+          "unit": "g/100 g",
+          "quote": "Phenylalanine 4.9 4.7"
+        },
+        {
+          "key": "proline",
+          "value": 4.5,
+          "unit": "g/100 g",
+          "quote": "Proline 4.5 5.0"
+        },
+        {
+          "key": "serine",
+          "value": 5.1,
+          "unit": "g/100 g",
+          "quote": "Serine 5.1 4.9"
+        },
+        {
+          "key": "threonine",
+          "value": 5.5,
+          "unit": "g/100 g",
+          "quote": "Threonine 5.5 5.2"
+        },
+        {
+          "key": "tyrosine",
+          "value": 4.0,
+          "unit": "g/100 g",
+          "quote": "Tyrosine 4.0 3.1"
+        },
+        {
+          "key": "valine",
+          "value": 6.2,
+          "unit": "g/100 g",
+          "quote": "Valine 6.2 5.9"
+        },
+        {
+          "key": "cysteine",
+          "value": 0.8,
+          "unit": "g/100 g",
+          "quote": "Cystein & Cystine 0.8 0.8"
+        },
+        {
+          "key": "methionine",
+          "value": 2.1,
+          "unit": "g/100 g",
+          "quote": "Methionine 2.1 2.0"
+        },
+        {
+          "key": "tryptophan",
+          "value": 1.6,
+          "unit": "g/100 g",
+          "quote": "Tryptophan 1.6 1.4"
+        }
+      ]
+    },
+    {
+      "id": "grn-945-notice/abunda-amino",
+      "kind": "amino_acids",
+      "material": "biomass_ingredient",
+      "basis": "per_100g_protein",
+      "locator": "pp. 16-17, Table 6, column \"ABUNDA\"",
+      "record": {
+        "strain_or_product": "ABUNDA mycoprotein (3F BIO), at least seven production runs",
+        "hydrolysis_method": "not stated"
+      },
+      "rows": [
+        {
+          "key": "alanine",
+          "value": 6.5,
+          "unit": "g/100 g",
+          "quote": "Alanine 6.3 6.5"
+        },
+        {
+          "key": "arginine",
+          "value": 6.9,
+          "unit": "g/100 g",
+          "quote": "Arginine 7.3 6.9"
+        },
+        {
+          "key": "aspartic_acid",
+          "value": 10.4,
+          "unit": "g/100 g",
+          "quote": "Aspartic acid 10.3 10.4"
+        },
+        {
+          "key": "glutamic_acid",
+          "value": 11.9,
+          "unit": "g/100 g",
+          "quote": "Glutamic acid 12.5 11.9"
+        },
+        {
+          "key": "glycine",
+          "value": 4.7,
+          "unit": "g/100 g",
+          "quote": "Glycine 4.3 4.7"
+        },
+        {
+          "key": "histidine",
+          "value": 2.5,
+          "unit": "g/100 g",
+          "quote": "Histidine 3.5 2.5"
+        },
+        {
+          "key": "isoleucine",
+          "value": 4.9,
+          "unit": "g/100 g",
+          "quote": "Isoleucine 5.2 4.9"
+        },
+        {
+          "key": "leucine",
+          "value": 7.7,
+          "unit": "g/100 g",
+          "quote": "Leucine 8.5 7.7"
+        },
+        {
+          "key": "lysine",
+          "value": 7.7,
+          "unit": "g/100 g",
+          "quote": "Lysine 8.3 7.7"
+        },
+        {
+          "key": "phenylalanine",
+          "value": 4.7,
+          "unit": "g/100 g",
+          "quote": "Phenylalanine 4.9 4.7"
+        },
+        {
+          "key": "proline",
+          "value": 5.0,
+          "unit": "g/100 g",
+          "quote": "Proline 4.5 5.0"
+        },
+        {
+          "key": "serine",
+          "value": 4.9,
+          "unit": "g/100 g",
+          "quote": "Serine 5.1 4.9"
+        },
+        {
+          "key": "threonine",
+          "value": 5.2,
+          "unit": "g/100 g",
+          "quote": "Threonine 5.5 5.2"
+        },
+        {
+          "key": "tyrosine",
+          "value": 3.1,
+          "unit": "g/100 g",
+          "quote": "Tyrosine 4.0 3.1"
+        },
+        {
+          "key": "valine",
+          "value": 5.9,
+          "unit": "g/100 g",
+          "quote": "Valine 6.2 5.9"
+        },
+        {
+          "key": "cysteine",
+          "value": 0.8,
+          "unit": "g/100 g",
+          "quote": "Cystein & Cystine 0.8 0.8"
+        },
+        {
+          "key": "methionine",
+          "value": 2.0,
+          "unit": "g/100 g",
+          "quote": "Methionine 2.1 2.0"
+        },
+        {
+          "key": "tryptophan",
+          "value": 1.4,
+          "unit": "g/100 g",
+          "quote": "Tryptophan 1.6 1.4"
+        }
+      ]
+    },
+    {
+      "id": "grn-945-notice/existing-minerals",
+      "kind": "composition",
+      "material": "biomass_ingredient",
+      "basis": "fresh_weight",
+      "locator": "p. 18, Table 8, column \"Existing Mycoprotein\"",
+      "record": {
+        "strain_or_product": "existing mycoprotein, values sourced from GRAS notice GRN 91",
+        "protein_method": "not applicable (minerals only)",
+        "nitrogen_factor": "not applicable (minerals only)"
+      },
+      "rows": [
+        {
+          "key": "iron",
+          "value": 0.5,
+          "unit": "mg/100 g",
+          "quote": "Iron 0.5 0.5"
+        },
+        {
+          "key": "phosphorus",
+          "value": 260,
+          "unit": "mg/100 g",
+          "quote": "Phosphorus 260 185"
+        },
+        {
+          "key": "potassium",
+          "value": 100,
+          "unit": "mg/100 g",
+          "quote": "Potassium 100 101"
+        },
+        {
+          "key": "sodium",
+          "value": 5.0,
+          "unit": "mg/100 g",
+          "quote": "Sodium 5.0 5.0"
+        },
+        {
+          "key": "zinc",
+          "value": 9,
+          "unit": "mg/100 g",
+          "quote": "Zinc 9 10.6"
+        }
+      ]
+    },
+    {
+      "id": "grn-945-notice/abunda-minerals",
+      "kind": "composition",
+      "material": "biomass_ingredient",
+      "basis": "fresh_weight",
+      "locator": "p. 18, Table 8, column \"ABUNDA\"",
+      "record": {
+        "strain_or_product": "ABUNDA mycoprotein (3F BIO), at least seven production runs",
+        "protein_method": "not applicable (minerals only)",
+        "nitrogen_factor": "not applicable (minerals only)"
+      },
+      "rows": [
+        {
+          "key": "iron",
+          "value": 0.5,
+          "unit": "mg/100 g",
+          "quote": "Iron 0.5 0.5"
+        },
+        {
+          "key": "phosphorus",
+          "value": 185,
+          "unit": "mg/100 g",
+          "quote": "Phosphorus 260 185"
+        },
+        {
+          "key": "potassium",
+          "value": 101,
+          "unit": "mg/100 g",
+          "quote": "Potassium 100 101"
+        },
+        {
+          "key": "sodium",
+          "value": 5.0,
+          "unit": "mg/100 g",
+          "quote": "Sodium 5.0 5.0"
+        },
+        {
+          "key": "zinc",
+          "value": 10.6,
+          "unit": "mg/100 g",
+          "quote": "Zinc 9 10.6"
+        }
+      ]
+    },
+    {
+      "id": "grn-945-notice/hyphal-length",
+      "kind": "dimensions",
+      "material": "biomass_ingredient",
+      "basis": "not_applicable",
+      "locator": "p. 21, section 2.D",
+      "record": {
+        "strain_or_product": "mycoprotein from F. venenatum IMI145425; confirmed by 3F BIO for ABUNDA",
+        "conditions": "not stated for this measurement",
+        "method": "mean main hyphal length: the longest hypha in each mycelium; range cited by the notifier from Finnigan and Blanchard 2014; the notifier says its own product falls within it"
+      },
+      "rows": [
+        {
+          "key": "hyphal_length",
+          "min": 400,
+          "max": 750,
+          "unit": "µm",
+          "quote": "The mean main hyphal length, meaning the length of the longest hyphae in the mycelium, is typically 400 to 750 µm"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "grn-945-notice/production",
+      "field": "production",
+      "value": "Mycelium grown axenically on food-grade carbohydrate, then processed to lower its RNA",
+      "record": {
+        "form": "RNA-reduced mycelium",
+        "process": "axenic fermentation on food-grade carbohydrate, then RNA reduction"
+      },
+      "quote": "The organism shall be grown axenically on a medium comprising food grade carbohydrate, together with other safe and suitable food grade or reagent grade ingredients using a process described in the “method of manufacture” section. The mycelium shall be processed to reduce the RNA content.",
+      "locator": "p. 20, \"Process\""
+    }
+  ],
+  "rejected": [
+    {
+      "what": "Table 7 vitamins, including riboflavin 0.23 and 0.16",
+      "why": "The table prints the unit as g/100 g wet weight, which cannot be right for vitamins; the true unit is not stated, so the value cannot be used."
+    },
+    {
+      "what": "Protein not less than 42%, RNA not more than 2%, ash not more than 5% (p. 20)",
+      "why": "Specification limits, not measurements."
+    }
+  ]
+}

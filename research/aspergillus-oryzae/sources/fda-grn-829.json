@@ -1,0 +1,59 @@
+{
+  "source": {
+    "id": "fda-grn-829",
+    "kind": "regulatory",
+    "authors": "US Food and Drug Administration",
+    "year": 2019,
+    "title": "Agency response letter, GRAS Notice No. GRN 000829: powdered Aspergillus oryzae with minerals",
+    "venue": "FDA Center for Food Safety and Applied Nutrition, 9 December 2019",
+    "doi": null,
+    "url": "https://www.fda.gov/media/135997/download",
+    "access": "full_text",
+    "read_at": "https://www.fda.gov/media/135997/download",
+    "funding": null
+  },
+  "sets": [],
+  "facts": [
+    {
+      "id": "fda-grn-829/approval",
+      "field": "approval",
+      "value": "FDA had no questions about dried, powdered A. oryzae biomass grown with added minerals, used in conventional foods to provide 25% of the Daily Value of each mineral, at up to 250 mg of powder per serving",
+      "record": {
+        "jurisdiction": "United States",
+        "identifier": "GRN 000829",
+        "date": "2019-12-09",
+        "outcome_words": "we have no questions at this time regarding Cura's conclusion that powdered A. oryzae with minerals are GRAS under their intended conditions of use",
+        "strain_or_product": "powdered A. oryzae (Koji strain) with minerals, Cura Global Health"
+      },
+      "quote": "for use in conventional foods at a level that provides 25% of the Daily Value (DV) for each mineral contained in the product, up to 250 mg powder per serving … we have no questions at this time regarding Cura’s conclusion that powdered A. oryzae with minerals are GRAS under their intended conditions of use.",
+      "locator": "p. 1, second paragraph; p. 5, \"Conclusions\""
+    },
+    {
+      "id": "fda-grn-829/production",
+      "field": "production",
+      "value": "Grown in liquid medium with added minerals, killed by heat, filtered, dried and ground",
+      "record": {
+        "form": "dried, ground biomass powder",
+        "process": "grown in a fermenter with liquid medium; at least 65 °C for about 20 minutes to kill the cells; filtering, breaking, drying and grinding"
+      },
+      "quote": "a germinated seed culture of A. oryzae (Koji strain) is grown in a fermenter with liquid medium … The medium is enriched with food- or US Pharmacopeia-grade minerals … At the end of fermentation, the temperature of the fermentation tank is raised to at least 65°C for approximately 20 minutes to kill the A. oryzae cells. … The culture is filtered to separate the liquid medium from the A. oryzae biomass, which is mechanically broken, dried, and ground to produce a powder with the desired particle size.",
+      "locator": "p. 2"
+    },
+    {
+      "id": "fda-grn-829/toxins",
+      "field": "safety_note",
+      "value": "The company's data for three batches showed no mycotoxins",
+      "record": {
+        "material": "biomass_ingredient (powdered A. oryzae with minerals)"
+      },
+      "quote": "Cura provides data for three non-consecutive batches to show that powdered A. oryzae with minerals can be produced according to the described method of manufacture and does not contain mycotoxins.",
+      "locator": "p. 2"
+    }
+  ],
+  "rejected": [
+    {
+      "what": "Composition in the notice itself (GRN 829, Tables 1, 3 and 4: about 39% protein in iron-rich powder)",
+      "why": "The notice does not print whether protein is of dry or as-is powder, gives no nitrogen factor, and its control was grown on rice."
+    }
+  ]
+}

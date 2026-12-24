@@ -1,0 +1,16 @@
+{
+  "id": "health-canada-2026",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2026-12-23",
+  "findings": [
+    "Fetched with --http1.1. Page title matches. dcterms.issued and dcterms.modified are 2026-09-14, matching the source file. Says Health Canada has no objection to the food use of Rhiza Mycoprotein; strain BSTR26.",
+    "The page prints no reference number of its own, only the date. Footnote 11 cites Lozy 2022 and says the paper had typos that the petitioner had the author correct; see the lozy-2022 citation file."
+  ]
+}

@@ -1,0 +1,43 @@
+{
+ "source": {
+  "id": "kim-2011",
+  "kind": "journal",
+  "authors": "Kim K, Choi B, Lee I, Lee H, Kwon S, Oh K, Kim AY",
+  "year": 2011,
+  "title": "Bioproduction of mushroom mycelium of Agaricus bisporus by commercial submerged fermentation for the production of meat analogue",
+  "venue": "Journal of the Science of Food and Agriculture",
+  "doi": "10.1002/jsfa.4348",
+  "url": "https://doi.org/10.1002/jsfa.4348",
+  "access": "abstract",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:%2210.1002/jsfa.4348%22&format=json&resultType=core",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "kim-2011/analogue",
+   "field": "analogue_study",
+   "value": "Meat analogue made with A. bisporus mycelium",
+   "record": {
+    "product_type": "meat analogue",
+    "form_used": "mycelium from submerged fermentation, strain Suksung",
+    "inclusion_level": "not stated in the abstract",
+    "main_result": "Harder, springier and chewier than the soy version; overall acceptance 5 (mycelium), 2 (soy) and 10 (ground beef patty)"
+   },
+   "quote": "Meat analogues with mushroom mycelium had better textural properties, being higher in hardness, springiness, and chewiness and with preferable umami characteristics compared to meat analogues utilizing soy protein. The overall acceptance of meat analogues prepared with mycelium and soy protein, and a ground beef patty, were 5, 2 and 10, respectively.",
+   "locator": "Abstract"
+  },
+  {
+   "id": "kim-2011/mycelium-production",
+   "field": "production",
+   "value": "Mycelium grown in submerged culture, up to 15.0 g/L dry weight within 4 days",
+   "record": {
+    "form": "mycelium",
+    "process": "submerged fermentation on sugar cane extract, sodium nitrate and yeast extract"
+   },
+   "quote": "The maximum mycelium production of 15.0 g L(-1) (dry weight) was reached within 4 days.",
+   "locator": "Abstract"
+  }
+ ],
+ "rejected": []
+}

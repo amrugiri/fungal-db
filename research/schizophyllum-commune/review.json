@@ -1,0 +1,166 @@
+{
+  "rejected": {
+    "mussa-2025/texture-0#chewiness": "The unit cannot be right: the paper prints N.cm, but its own gumminess times springiness gives about 33 N.mm, ten times less than 33.54 N.cm.",
+    "mussa-2025/texture-25#chewiness": "The unit cannot be right: the paper prints N.cm, but its own gumminess times springiness gives 17 N.mm, which matches 12.32 in neither unit.",
+    "mussa-2025/texture-50#chewiness": "The unit cannot be right: the paper prints N.cm, but its own gumminess times springiness gives about 7 N.mm, ten times less than 7.03 N.cm.",
+    "mussa-2025/texture-75#chewiness": "The unit cannot be right: the paper prints N.cm, but its own gumminess times springiness gives about 3 N.mm, ten times less than 3.14 N.cm.",
+    "mussa-2025/texture-25#gumminess": "It does not fit the paper's own numbers: hardness times cohesiveness gives about 1.43 N, not 1.95 N, while the other three gels fit much better, and the printed chewiness also points to about 1.4 N.",
+    "somsri-2025/panel-r4#texture": "The row is misprinted: a spread of 9.48 is impossible on a scale from 1 to 7, and the letters beside the scores rank this sausage below one that scored 3.10, which 3.33 does not fit.",
+    "chutimanukul-2025/control#carbohydrate": "It does not follow the paper's own formula: 100 minus the other five values gives 49.50%, not 46.37%, while all five other rows of the table add up.",
+    "chutimanukul-2025/control#energy": "It was worked out from the carbohydrate value that does not add up, and the paper does not say what weight of mushroom the kcal are for.",
+    "debnath-2020/cap-rice-bran": "The paper calls the measured part both cap and whole fruit body, and gives a length, not a diameter, so it does not fit one size on the page."
+  },
+  "cautions": {
+    "chutimanukul-2025/control": {
+      "note": "The paper calls this dry weight, but the powder still held 5.7% water, and crude fibre is a method that misses much of a mushroom's fibre."
+    },
+    "renthlei-2024/dry": {
+      "note": "The paper calls this dry weight, but the powder still held about 13% water, so fully dry mushroom would read higher, and crude fibre is a method that reads low."
+    },
+    "dasanayaka-2017/composition": {
+      "note": "Protein is nitrogen times 6.25, which reads higher for mushrooms than the smaller factors other papers use, so do not compare it directly with them."
+    },
+    "zwinkels-2026/protein": {
+      "note": "This is lab-grown mycelium, not the mushroom, and protein is nitrogen times 4.4, so it cannot be compared directly with values that use 5.71 or 6.25."
+    },
+    "zwinkels-2026/amino-acids-dry": {
+      "note": "This is mycelium grown in liquid in a lab, not the mushroom that people eat."
+    },
+    "zwinkels-2026/amino-acids-protein": {
+      "note": "This is mycelium grown in liquid in a lab, not the mushroom that people eat."
+    },
+    "zwinkels-2026/pdcaas": {
+      "note": "This score comes from a test-tube digestion of lab-grown mycelium, not from people or animals, and PDCAAS is normally cut off at 1.0, which the authors chose not to do."
+    },
+    "zwinkels-2026/digestibility": {
+      "note": "Measured in test tubes on lab-grown mycelium, not in people or animals, and not on the mushroom."
+    },
+    "zwinkels-2026/limiting": {
+      "note": "This is for lab-grown mycelium, not the mushroom, and the authors say the child pattern they used is not the right basis for official protein claims."
+    },
+    "zwinkels-2026/umami": {
+      "note": "This is calculated from a chemical analysis of mycelium and nobody tasted it, so it does not mean the mycelium contains this much MSG."
+    },
+    "zwinkels-2026-growth/liquid": {
+      "note": "This is food for the fungus that was used up and lost, mostly as gas, so a high number is a cost and not a benefit."
+    },
+    "zwinkels-2026-growth/rice": {
+      "note": "This is mostly rice with very little fungus in it, and no taste panel tried it.",
+      "ladder": false
+    },
+    "wang-2022-barley/barley": {
+      "note": "This is mostly barley, and the panel only smelled the powder and did not eat it.",
+      "ladder": false
+    },
+    "wang-2022-barley/odour": {
+      "note": "This is the smell of fermented barley, not of the fungus alone."
+    },
+    "laplamool-2023/extract-panel": {
+      "note": "This is a salty liquid pressed from the mushroom, not the mushroom itself."
+    },
+    "laplamool-2023/flavour": {
+      "note": "This is a salty liquid pressed from the mushroom, not the mushroom itself."
+    },
+    "laplamool-2023/extract-taste-compounds": {
+      "note": "These are for a pressed liquid, not the mushroom, and the umami figure is calculated: tasters found the liquid less umami than water with 0.35% MSG."
+    },
+    "laplamool-2023/soup-control": {
+      "note": "This is a chicken soup with no mushroom in it, shown for comparison."
+    },
+    "laplamool-2023/soup-less-salt": {
+      "note": "This is a chicken soup with no mushroom in it, shown for comparison."
+    },
+    "laplamool-2023/soup-less-salt-extract": {
+      "note": "The extract contains about 0.6% salt itself, so this soup holds more salt than the 0.22% that was added."
+    },
+    "laplamool-2023/salt-soup": {
+      "note": "This is a chicken soup flavoured with a mushroom liquid that is itself salty, not a protein food made from the mushroom.",
+      "ladder": false
+    },
+    "mussa-2025/texture-0": {
+      "note": "This is plain chicken gel with no mushroom in it, shown for comparison."
+    },
+    "mussa-2025/texture-25": {
+      "note": "This is chicken gel with dried mushroom powder, measured by a machine, and nobody tasted it."
+    },
+    "mussa-2025/texture-50": {
+      "note": "This is chicken gel with dried mushroom powder, measured by a machine, and nobody tasted it."
+    },
+    "mussa-2025/texture-75": {
+      "note": "This is chicken gel with dried mushroom powder, measured by a machine, and nobody tasted it."
+    },
+    "mussa-2025/hybrid-gel": {
+      "note": "This is a test gel that still contains chicken, and nobody tasted it."
+    },
+    "somsri-2025/panel-ct": {
+      "note": "This is the chicken sausage with no mushroom in it, shown for comparison."
+    },
+    "somsri-2025/panel-r1": {
+      "note": "This sausage is made from tempeh (fermented soybeans) with no mushroom in it, shown for comparison."
+    },
+    "somsri-2025/panel-r2": {
+      "note": "Three quarters of the meat replacement is tempeh (fermented soybeans), so the score is not mainly for the mushroom."
+    },
+    "somsri-2025/panel-r3": {
+      "note": "Half of the meat replacement is tempeh (fermented soybeans), so the score is not for the mushroom alone."
+    },
+    "somsri-2025/panel-r4": {
+      "note": "A quarter of the meat replacement is tempeh (fermented soybeans), so the score is not for the mushroom alone."
+    },
+    "somsri-2025/panel-r5": {
+      "note": "The paper does not say how many days the sausages were stored before tasting, or whether the mushroom was fresh or dried."
+    },
+    "somsri-2025/sausage": {
+      "note": "The best-liked sausage without chicken was three parts tempeh (fermented soybeans) to one part mushroom, it still scored below the chicken one, and all versions contain shrimp paste, so none is vegan."
+    },
+    "mfds-schizophyllum-2026/dried": {
+      "note": "This covers one company's culture in very small amounts in drinks, not the mushroom and not a protein food.",
+      "ladder": false
+    },
+    "mfds-schizophyllum-2026/liquid": {
+      "note": "This covers one company's liquid culture in drinks, with at most 0.1 g of mycelium powder per 100 g, not a protein food.",
+      "ladder": false
+    },
+    "yusran-2023/market": {
+      "note": "This is the plain mushroom and a home-style dish seen at local markets by researchers, not a packaged protein food.",
+      "ladder": false
+    },
+    "xue-2025/airways": {
+      "note": "This is about breathing in the spores, and the paper does not look at eating the mushroom."
+    },
+    "xue-2025/healthy-people": {
+      "note": "This is about breathing in the spores, and the paper does not look at eating the mushroom."
+    },
+    "chaimongkol-2026/microscopy": {
+      "note": "Papers disagree on the spore size of this species, from about 3 to nearly 9 μm long, so do not treat one paper's figure as typical."
+    },
+    "debnath-2020/microscopy": {
+      "note": "Papers disagree on the spore size of this species, from about 3 to nearly 9 μm long, so do not treat one paper's figure as typical."
+    },
+    "liang-2024/spores": {
+      "note": "These spores came from small mushrooms grown on a lab plate, and other papers report both shorter and longer ones."
+    },
+    "liang-2024/gills": {
+      "note": "Seen on small mushrooms grown on a lab plate, not on ones grown for food."
+    }
+  },
+  "notes": [
+    "Protein, fruiting body: 23.76% (factor 5.71, chutimanukul-2025), 23.35% (6.25, dasanayaka-2017), 19.26% (factor not stated, renthlei-2024). Mycelium: 33.2 g/100 g (4.4, zwinkels-2026). Factors, materials and leftover water all differ, so the numbers do not rank the samples. All stay.",
+    "chutimanukul-2025 Table S2: protein is supported by the nitrogen in Table S1 (4.16% times 5.71). Energy follows from the printed protein, fat and carbohydrate, so the slip is in the carbohydrate or in water, ash or fibre. Carbohydrate and energy are rejected; the others stay.",
+    "renthlei-2024: the row adds up to 100 only with the 12.98% water counted in, so it is powder as analysed. The paper says dry weight in both methods and results, so the basis stays as printed, with a caution.",
+    "dasanayaka-2017: the sentence puts 71.4% moisture on a dry weight basis. The methods weigh dried mushroom for ash and dry a separate sample for water, so the ash and protein fit dry weight and the water does not. The sample weighed for nitrogen is not described.",
+    "Water in the fresh mushroom: 71.58% (renthlei-2024), and 71.4% in dasanayaka-2017, which is not published because of its wording. They agree.",
+    "zwinkels-2026: supplementary table 4 gives a nitrogen factor of 4.6 for this mycelium from its amino acids, against the 4.4 used. A higher factor would raise protein and lower the PDCAAS a little. The PDCAAS checks out: tryptophan 9.2 over 8.5, times 98.9%.",
+    "zwinkels-2026 umami: the text gives 301.0 only as the top of the range. Fig. 1 shows the S. commune mycelium bar as the highest, at about 300, with the next one near 265, so the link to this species is safe.",
+    "zwinkels-2026 on EU status: the paper says only shiitake mycelium has been authorised as a novel food in the EU, under conditions. It does not discuss S. commune by name there, so no refusal or approval is recorded. The funder, the Good Food Institute, promotes alternative proteins and is in the record.",
+    "laplamool-2023: the calculated umami is 14.80 g MSG per 100 g of extract, but the panel scored it 4.14, between its reference solutions of 2 g/L MSG (2.5) and 3.5 g/L MSG (5.0). The extract holds 0.60-0.62% salt, and the authors say it made salt solutions saltier simply because it is salty.",
+    "mussa-2025: samples are described as 2.5 cm wide but were cooked in 2 cm casings. Gumminess is about hardness times cohesiveness for 0, 50 and 75% powder, but not for 25%.",
+    "somsri-2025: the abstract lists the ratios in an order that would give 5.33 to 1:3, then says 3:1 was liked best. Table 8 and the text agree on 3:1, so the table is used. Table 8's title covers days 0 to 9 but gives no day. The paper does not say whether tasters knew what they ate.",
+    "Spore length: mean 6.99 μm, range 5 to 8.75 (chaimongkol-2026); 4.6-7.2 (liang-2024); 3-5.5 (debnath-2020). Widths differ too: mean 3.01, 2.2-2.7 and 1-1.5. All three identified the fungus with DNA. All stay.",
+    "Stem: absent in debnath-2020; absent or short in chaimongkol-2026 and liang-2024. Spore print: white (chaimongkol-2026), white to light yellowish-white (debnath-2020), light yellow (liang-2024).",
+    "xue-2025 is one patient's case report. Its general statements rest on earlier papers. It does not discuss eating the mushroom.",
+    "essig-1922 is not peer-reviewed, so the script keeps it as draft. It is not rejected here, because its content was not found wrong.",
+    "Products: the site of the Thai brand More Meat (moremeat.asia), which used this mushroom, now redirects to a gambling page, and no other maker's page naming the species could be opened on 2026-12-23. No packaged product is recorded.",
+    "READER SPLIT: chaimongkol-2026/cap was filed as cap by the first reader and as fruiting body by the second; the third said cap, so cap stands, and the third reading replaced the second in verify/. debnath-2020/cap-rice-bran split two against two over four readings (cap twice, fruiting body twice), so it is rejected and not settled by choice."
+  ]
+}

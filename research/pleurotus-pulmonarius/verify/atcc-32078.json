@@ -1,0 +1,18 @@
+{
+  "reader": "verifier (second reader, blind)",
+  "read_at": "https://www.atcc.org/products/32078",
+  "sets": {},
+  "facts": {
+    "atcc-32078/strain": {
+      "found": true,
+      "value": "ATCC 32078 [IFO 30791], isolated from a dead stump of Euphorbia royleana, Delhi, India; deposited by G Rangaswami as Pleurotus sajor-caju; listed as a potential strain for mycoprotein production",
+      "record": {
+        "collection": "ATCC",
+        "number": "32078",
+        "used_for": "Potential strain for mycoprotein production; produces polymers (carbohydrate); potential bioremediation agent; applications: bioremediation, food production research"
+      },
+      "quote": "Potential strain for mycoprotein production",
+      "agrees": true
+    }
+  }
+}

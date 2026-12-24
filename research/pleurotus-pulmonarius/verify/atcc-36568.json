@@ -1,0 +1,18 @@
+{
+  "reader": "verifier (second reader, blind)",
+  "read_at": "https://www.atcc.org/products/36568",
+  "sets": {},
+  "facts": {
+    "atcc-36568/strain": {
+      "found": true,
+      "value": "ATCC 36568 [D729], from trembling aspen, Populus tremuloides, Minnesota, United States; deposited by RH Kurtzman as Pleurotus sapidus; dikaryotic, fruiting in culture, mating group II",
+      "record": {
+        "collection": "ATCC",
+        "number": "36568",
+        "used_for": "Potential bioremediation agent: crude oil, PCDD/Fs in contaminated soil"
+      },
+      "quote": "Dikaryotic, fruiting in culture",
+      "agrees": true
+    }
+  }
+}

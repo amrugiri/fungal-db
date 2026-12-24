@@ -1,0 +1,143 @@
+{
+  "reader": "verifier (second reader, blind)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13362493/fullTextXML",
+  "sets": {
+    "kalinowska-2026/sawdust-protein": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "dry_weight",
+        "strain_or_product": "Pleurotus pulmonarius, spawn from NasAgro farm, Selangor, Malaysia (strain not stated), grown on 100% rubberwood sawdust (control), sample PpS",
+        "protein_method": "Kjeldahl method",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "protein": {
+          "value": 173.77,
+          "unit": "mg/g",
+          "quote": "PpS | 173.77 ± 0.452 a",
+          "sd": 0.452
+        }
+      }
+    },
+    "kalinowska-2026/sawdust-minerals": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "dry_weight",
+        "strain_or_product": "Pleurotus pulmonarius, spawn from NasAgro farm, Selangor, Malaysia (strain not stated), grown on 100% rubberwood sawdust (control), sample PpS",
+        "protein_method": "not applicable to this table (minerals; FAAS for Mg, Ca, Na, K and ICP-MS for Fe, Zn)",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "magnesium": {
+          "value": 0.695,
+          "unit": "mg/g",
+          "quote": "Mg | mg/g | 0.695 ± 0.002 a | 0.714 ± 0.009 b | 0.642 ± 0.004 c | 0.653 ± 0.007 d",
+          "sd": 0.002
+        },
+        "calcium": {
+          "value": 0.691,
+          "unit": "mg/g",
+          "quote": "Ca | mg/g | 0.691 ± 0.003 a | 0.681 ± 0.001 b | 0.524 ± 0.002 c | 0.565 ± 0.001 d",
+          "sd": 0.003
+        },
+        "sodium": {
+          "value": 0.126,
+          "unit": "mg/g",
+          "quote": "Na | mg/g | 0.126 ± 0.001 a | 0.615 ± 0.002 b | 0.122 ± 0.002 c | 0.105 ± 0.001 d",
+          "sd": 0.001
+        },
+        "potassium": {
+          "value": 29.043,
+          "unit": "mg/g",
+          "quote": "K | mg/g | 29.043 ± 0.203 a | 23.103 ± 0.023 b | 24.398 ± 0.293 c | 19.790 ± 0.100 d",
+          "sd": 0.203
+        },
+        "iron": {
+          "value": 109.206,
+          "unit": "µg/g",
+          "quote": "Fe | µg/g | 109.206 ± 0.983 a | 127.917 ± 1.535 b | 120.620 ± 0.724 c | 85.503 ± 0.513 d",
+          "sd": 0.983
+        },
+        "zinc": {
+          "value": 40.426,
+          "unit": "µg/g",
+          "quote": "Zn | µg/g | 40.426 ± 0.283 a | 54.075 ± 0.270 b | 51.801 ± 0.259 c | 35.096 ± 0.632 d",
+          "sd": 0.283
+        }
+      }
+    },
+    "kalinowska-2026/coconut-protein": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "dry_weight",
+        "strain_or_product": "Pleurotus pulmonarius, spawn from NasAgro farm, Selangor, Malaysia (strain not stated), grown on 100% coconut waste, sample PpC",
+        "protein_method": "Kjeldahl method",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "protein": {
+          "value": 223.3,
+          "unit": "mg/g",
+          "quote": "PpC | 223.30 ± 1.541 b",
+          "sd": 1.541
+        }
+      }
+    },
+    "kalinowska-2026/coconut-minerals": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "dry_weight",
+        "strain_or_product": "Pleurotus pulmonarius, spawn from NasAgro farm, Selangor, Malaysia (strain not stated), grown on 100% coconut waste, sample PpC",
+        "protein_method": "not applicable to this table (minerals; FAAS for Mg, Ca, Na, K and ICP-MS for Fe, Zn)",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "magnesium": {
+          "value": 0.714,
+          "unit": "mg/g",
+          "quote": "Mg | mg/g | 0.695 ± 0.002 a | 0.714 ± 0.009 b | 0.642 ± 0.004 c | 0.653 ± 0.007 d",
+          "sd": 0.009
+        },
+        "calcium": {
+          "value": 0.681,
+          "unit": "mg/g",
+          "quote": "Ca | mg/g | 0.691 ± 0.003 a | 0.681 ± 0.001 b | 0.524 ± 0.002 c | 0.565 ± 0.001 d",
+          "sd": 0.001
+        },
+        "sodium": {
+          "value": 0.615,
+          "unit": "mg/g",
+          "quote": "Na | mg/g | 0.126 ± 0.001 a | 0.615 ± 0.002 b | 0.122 ± 0.002 c | 0.105 ± 0.001 d",
+          "sd": 0.002
+        },
+        "potassium": {
+          "value": 23.103,
+          "unit": "mg/g",
+          "quote": "K | mg/g | 29.043 ± 0.203 a | 23.103 ± 0.023 b | 24.398 ± 0.293 c | 19.790 ± 0.100 d",
+          "sd": 0.023
+        },
+        "iron": {
+          "value": 127.917,
+          "unit": "µg/g",
+          "quote": "Fe | µg/g | 109.206 ± 0.983 a | 127.917 ± 1.535 b | 120.620 ± 0.724 c | 85.503 ± 0.513 d",
+          "sd": 1.535
+        },
+        "zinc": {
+          "value": 54.075,
+          "unit": "µg/g",
+          "quote": "Zn | µg/g | 40.426 ± 0.283 a | 54.075 ± 0.270 b | 51.801 ± 0.259 c | 35.096 ± 0.632 d",
+          "sd": 0.27
+        }
+      }
+    }
+  },
+  "facts": {}
+}

@@ -1,0 +1,18 @@
+{
+  "id": "venturella-2015",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": true,
+  "checked_at": "2026-12-23",
+  "findings": [
+    "Crossref record has no update-to or updated-by, and the filter=updates:<doi> query returned 0 items.",
+    "Crossref has no author list for this record, so the first author could not be compared there. The PDF's first page reads 'G. Venturella, M. L. Gargano & R. Compagno, The genus Pleurotus in Italy', 'Fl. Medit. 25 (Special Issue): 143-156', 'Version of Record published online on 26 November 2015'. Matches the source file.",
+    "The source file's DOI is lower-case '...flmedit25si.143'; the PDF prints '10.7320/FlMedit25SI.143'. Same DOI (DOIs are case-insensitive).",
+    "peer_reviewed: the journal's home page calls it 'This peer-reviewed journal'. I could not confirm how Special Issue 25 was handled (the page text was truncated)."
+  ]
+}

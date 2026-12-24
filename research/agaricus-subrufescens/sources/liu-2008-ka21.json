@@ -1,0 +1,165 @@
+{
+ "source": {
+  "id": "liu-2008-ka21",
+  "kind": "journal",
+  "authors": "Liu Y, Fukuwatari Y, Okumura K, Takeda K, Ishibashi K, Furukawa M, Ohno N, Mori K, Gao M, Motoi M",
+  "year": 2008,
+  "title": "Immunomodulating Activity of Agaricus brasiliensis KA21 in Mice and in Human Volunteers",
+  "venue": "Evidence-based Complementary and Alternative Medicine 5(2):205-219",
+  "doi": "10.1093/ecam/nem016",
+  "url": "https://doi.org/10.1093/ecam/nem016",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC2396466/fullTextXML",
+  "funding": null
+ },
+ "sets": [
+  {
+   "id": "liu-2008-ka21/nutrition",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 1",
+   "record": {
+    "strain_or_product": "KA21, printed as A. brasiliensis, grown outdoors in Brazil, dried at 60°C or lower",
+    "protein_method": "Japan Food Research Laboratories standard protocols",
+    "nitrogen_factor": "not stated"
+   },
+   "rows": [
+    {
+     "key": "energy",
+     "value": 288.0,
+     "unit": "kcal/100 g",
+     "quote": "Energy | 288.00 kcal"
+    },
+    {
+     "key": "protein",
+     "value": 38.5,
+     "unit": "g/100 g",
+     "quote": "Protein | 38.50 g"
+    },
+    {
+     "key": "fat",
+     "value": 2.6,
+     "unit": "g/100 g",
+     "quote": "Fat | 2.60 g"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 27.7,
+     "unit": "g/100 g",
+     "quote": "Carbohydrate | 27.70 g"
+    },
+    {
+     "key": "beta_glucan",
+     "value": 12.4,
+     "unit": "g/100 g",
+     "quote": "β-glucan | 12.4 g"
+    },
+    {
+     "key": "fibre",
+     "value": 20.6,
+     "unit": "g/100 g",
+     "quote": "Fiber | 20.60 g"
+    },
+    {
+     "key": "sodium",
+     "value": 8.4,
+     "unit": "mg/100 g",
+     "quote": "Sodium | 8.40 mg"
+    },
+    {
+     "key": "calcium",
+     "value": 22.5,
+     "unit": "mg/100 g",
+     "quote": "Calcium | 22.50 mg"
+    },
+    {
+     "key": "iron",
+     "value": 10.1,
+     "unit": "mg/100 g",
+     "quote": "Iron | 10.10 mg"
+    },
+    {
+     "key": "potassium",
+     "value": 2920.0,
+     "unit": "mg/100 g",
+     "quote": "Potassium | 2920.00 mg"
+    },
+    {
+     "key": "phosphorus",
+     "value": 952.0,
+     "unit": "mg/100 g",
+     "quote": "Phosphorus | 952.00 mg"
+    },
+    {
+     "key": "magnesium",
+     "value": 96.5,
+     "unit": "mg/100 g",
+     "quote": "Magnesium | 96.50 mg"
+    },
+    {
+     "key": "zinc",
+     "value": 7.87,
+     "unit": "mg/100 g",
+     "quote": "Zinc | 7.87 mg"
+    },
+    {
+     "key": "riboflavin",
+     "value": 3.04,
+     "unit": "mg/100 g",
+     "quote": "Vitamin B2 (Riboflavin) | 3.04 mg"
+    },
+    {
+     "key": "vitamin_b12",
+     "value": 0.0,
+     "unit": "μg/100 g",
+     "quote": "Vitamin B12 | 0 μg"
+    },
+    {
+     "key": "niacin",
+     "value": 33.5,
+     "unit": "mg/100 g",
+     "quote": "Niacin | 33.50 mg"
+    },
+    {
+     "key": "folate",
+     "value": 230.0,
+     "unit": "μg/100 g",
+     "quote": "Folic acid | 230.00 μg"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "liu-2008-ka21/agaritine",
+   "field": "safety_note",
+   "value": "Agaritine: 15.3 ppm in dried KA21 mushrooms",
+   "record": {
+    "material": "fruiting_body"
+   },
+   "quote": "Agaritine | 15.3 ppm",
+   "locator": "Table 1, per 100 g dry weight note; HPLC"
+  },
+  {
+   "id": "liu-2008-ka21/cadmium",
+   "field": "safety_note",
+   "value": "Cadmium: 2.01 ppm in dried KA21 mushrooms",
+   "record": {
+    "material": "fruiting_body"
+   },
+   "quote": "Cadmium | 2.01 ppm",
+   "locator": "Table 1, note: in 100 g dry weight"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Vitamin D 56.7 μg",
+   "why": "The table does not say whether it is D2 or D3"
+  },
+  {
+   "what": "Effects in mice and people",
+   "why": "Health effects are out of scope"
+  }
+ ]
+}

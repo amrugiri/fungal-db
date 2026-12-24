@@ -1,0 +1,264 @@
+{
+  "structures": [
+    {
+      "name": "mycelium and clumps",
+      "description": "A network of branching hyphae. Use muller-2002 for size and branching: strain A1560, grown in stirred liquid. In that culture the hyphae tangle into clumps more than 150 µm across. Show the network and the spore-bearing stalks as two views, because no source measures them together.",
+      "from": [
+        "muller-2002/hyphae#hyphal_growth_unit",
+        "muller-2002/hyphae#hypha_diameter",
+        "muller-2002/clumps",
+        "muller-2002/branches"
+      ],
+      "illustrative": [
+        {
+          "what": "The path of each hypha and how the threads cross",
+          "why": "Follows network-growing.jpg (strain RIB40): gently curved threads spreading outward and crossing at many angles. No source measures curvature or spacing."
+        },
+        {
+          "what": "How many hyphae are shown",
+          "why": "Nothing supports a number. Show a small group and say it is a sample of a larger network."
+        },
+        {
+          "what": "Shape and density of a clump",
+          "why": "pellet-liquid-culture.jpg shows a rounded ball, dense in the middle with a loose edge. It is a different strain and culture from muller-2002, so do not take a size from it."
+        },
+        {
+          "what": "Colour",
+          "why": "hypha-septum.jpg (top) and conidiophores-light.jpg show colourless, see-through hyphae. The green and white in network-growing.jpg are labels."
+        }
+      ]
+    },
+    {
+      "name": "hyphae",
+      "description": "Long tubes with rounded tips. In strain A1560 in liquid they average 3.32 µm wide. In some strains, RIB40 among them, hyphae thicken with age, often to more than 10 µm. Draw the A1560 width as the default; a thick hypha may be shown beside it as a second, labelled case. Do not blend the two.",
+      "from": [
+        "muller-2002/hyphae#hypha_diameter",
+        "itani-2025/width",
+        "itani-2025/thick-hyphae"
+      ],
+      "illustrative": [
+        {
+          "what": "Round cross-section and even width",
+          "why": "The source gives one diameter, which implies a round tube. wall-section-tem.jpg shows curved outlines, and hypha-septum.jpg shows a nearly even width with slight swellings."
+        },
+        {
+          "what": "Rounded tip",
+          "why": "Visible on the branches in hyphae-branching.jpg. The exact curve is not measured."
+        },
+        {
+          "what": "Smooth surface",
+          "why": "hypha-surface-sem.jpg shows fine fibres on a dried hypha, too small to matter at this scale. Leave them out, or show them only in a close view that follows that image."
+        }
+      ]
+    },
+    {
+      "name": "branches",
+      "description": "Side hyphae growing from a parent hypha, mainly in the tip compartment: 0.26 branches per tip compartment against 0.06 per compartment further back. The hyphal growth unit, 97 µm per tip, sets how much hypha to draw for each tip. It is not the distance between two branches.",
+      "from": [
+        "muller-2002/hyphae#branch_frequency",
+        "muller-2002/subapical#branch_frequency",
+        "muller-2002/hyphae#hyphal_growth_unit",
+        "muller-2002/branches"
+      ],
+      "illustrative": [
+        {
+          "what": "Exact position of each branch",
+          "why": "The number per compartment is measured, but not a position within the tip compartment. For compartments further back, the sentence quoted in muller-2002/subapical#compartment_length also describes where a branch sits; that distance is not a recorded value, so do not label it."
+        },
+        {
+          "what": "Angle of each branch",
+          "why": "Not measured. Take angles from hyphae-branching.jpg and network-growing.jpg (strain RIB40)."
+        },
+        {
+          "what": "Width of each branch",
+          "why": "Not measured for A1560. In hyphae-branching.jpg a branch can be about as wide as its parent or clearly thinner. Draw the average hypha width."
+        }
+      ]
+    },
+    {
+      "name": "septa and compartments",
+      "description": "Cross-walls divide each hypha into compartments. Behind the tip compartment they average 30 µm long. The source gives this one figure for three strains together: A1560 and two engineered mutants.",
+      "from": [
+        "muller-2002/subapical#compartment_length",
+        "muller-2002/branches"
+      ],
+      "illustrative": [
+        {
+          "what": "Length of the tip compartment",
+          "why": "No recorded value. Draw it longer than the others and do not label a length: hyphae-branching.jpg and network-growing.jpg show long tips, but neither marks the septa."
+        },
+        {
+          "what": "Septum as a thin flat plate across the hypha",
+          "why": "hypha-septum.jpg shows one as a thin line straight across, at the arrowhead. Its thickness is not measured."
+        },
+        {
+          "what": "Central pore",
+          "why": "No verified fact or image in our files shows it. Leave it out."
+        }
+      ]
+    },
+    {
+      "name": "cell wall",
+      "description": "The outer layer of each hypha. In a cut view, show a thin, even layer around the contents.",
+      "from": [],
+      "illustrative": [
+        {
+          "what": "Presence and position of the wall",
+          "why": "Seen in wall-section-tem.jpg (strain RIB40). No verified fact in our files describes the wall."
+        },
+        {
+          "what": "Wall thickness",
+          "why": "No verified value. wall-section-tem.jpg prints a thickness for four single hyphae, but these have not been through checking. Follow the proportion in the thin-hypha panels and do not print a number."
+        },
+        {
+          "what": "Layers within the wall",
+          "why": "Nothing in our files supports naming layers. Leave them out."
+        }
+      ]
+    },
+    {
+      "name": "nuclei and contents",
+      "description": "Hyphae contain many nuclei. In aged, thick hyphae of some strains a cell can hold more than 200. In a cut view, show nuclei as small rounded bodies in plain filling.",
+      "from": [
+        "itani-2025/thick-hyphae"
+      ],
+      "illustrative": [
+        {
+          "what": "Number of nuclei in an ordinary, thin hypha",
+          "why": "No verified value. hyphae-branching.jpg (right) shows a spaced single row in thin hyphae. Draw a few and do not label a count."
+        },
+        {
+          "what": "Size and shape of nuclei",
+          "why": "No verified value. hypha-septum.jpg shows rounded to oval nuclei. Do not label a size."
+        },
+        {
+          "what": "Colour of nuclei",
+          "why": "The green and magenta in the images are labels. Any colour in the model is a drawing choice and must be said to be one."
+        },
+        {
+          "what": "Other organelles",
+          "why": "Left out. The images show microtubules, but no verified fact supports drawing the rest."
+        }
+      ]
+    },
+    {
+      "name": "conidiophore stipe",
+      "description": "The stalk that carries the spore head, rising from the mycelium. In strain PNM003 it is colourless. The same source calls it coarsely roughened in one sentence and its wall thin and smooth in another, so treat the surface as illustrative.",
+      "from": [
+        "li-2023-koji/stipe"
+      ],
+      "illustrative": [
+        {
+          "what": "Length",
+          "why": "No verified measurement. Shorten it to fit the view, and say so."
+        },
+        {
+          "what": "Width",
+          "why": "No verified measurement. Take the proportion to the vesicle from conidiophores-light.jpg, where stalks are wider than most hyphae and widen into the vesicle. Do not read a size from any scale bar."
+        },
+        {
+          "what": "Rough surface",
+          "why": "The description contradicts itself, so this follows the images: small, dense bumps in spore-chains-sem.jpg and phialides-sem.jpg (strain not stated), and only fine dots on the stalk in hero-spore-head-sem.jpg (strain W-20). Draw a light texture. Size and spacing are not measured."
+        },
+        {
+          "what": "How the stalk joins the hypha below",
+          "why": "No image in our set shows the base clearly. Let it rise from the mycelium without a special foot cell."
+        }
+      ]
+    },
+    {
+      "name": "vesicle",
+      "description": "The swollen tip of the stalk. It carries the phialides, either directly or on a layer of cells between.",
+      "from": [
+        "li-2023-koji/head"
+      ],
+      "illustrative": [
+        {
+          "what": "Round shape",
+          "why": "The nearly bare vesicle at the centre right of conidiophores-light.jpg is round and narrows into the stalk. No verified fact gives the shape."
+        },
+        {
+          "what": "Diameter",
+          "why": "No verified measurement. Take the proportion to the stalk from conidiophores-light.jpg and do not label a size."
+        },
+        {
+          "what": "How much of it is covered",
+          "why": "In phialides-sem.jpg and spore-head-stained.jpg the cells cover most of the surface. The share is not measured."
+        }
+      ]
+    },
+    {
+      "name": "phialides",
+      "description": "The cells that make the spores, radiating from the vesicle. In strain PNM003 heads are typically radiate or biseriate (two layers of cells); on some heads the phialides sit directly on the vesicle. Draw one arrangement and name it.",
+      "from": [
+        "li-2023-koji/head"
+      ],
+      "illustrative": [
+        {
+          "what": "Shape",
+          "why": "Narrow, finger-like cells packed side by side, as in phialides-sem.jpg and spore-head-stained.jpg."
+        },
+        {
+          "what": "Size and number",
+          "why": "No verified measurement. Follow the crowding in phialides-sem.jpg and do not label a count or size."
+        },
+        {
+          "what": "The lower layer of cells (metulae) in a two-layer head",
+          "why": "The two layers are a verified fact, but no image in our set separates them clearly. The simpler choice is the single-layer head, which the same source also reports."
+        }
+      ]
+    },
+    {
+      "name": "conidia",
+      "description": "Round or nearly round spores in chains at the tips of the phialides. The species is told apart from wild A. flavus by larger, smoother spores, browner in mass.",
+      "from": [
+        "li-2023-koji/conidia",
+        "frisvad-2019/domestic"
+      ],
+      "illustrative": [
+        {
+          "what": "Diameter",
+          "why": "No verified measurement. Take the proportion to the vesicle from conidiophores-light.jpg and do not label a size."
+        },
+        {
+          "what": "Chains, and how long they are",
+          "why": "The chains are visible in hero-spore-head-sem.jpg (strain W-20) and spore-chains-sem.jpg. No verified fact describes them or counts the spores."
+        },
+        {
+          "what": "Shape",
+          "why": "Round, from the verified description. Do not copy the flattened, dented spores in the hero image."
+        },
+        {
+          "what": "Smooth surface",
+          "why": "'Smoother' is a comparison with A. flavus, not a statement that they are perfectly smooth. At this scale draw them smooth."
+        },
+        {
+          "what": "Colour",
+          "why": "Yellow-green, from conidiophores-light.jpg and colony-pnm003.jpg. Colour changes with strain and age, and the verified description says browner than A. flavus in mass."
+        }
+      ]
+    },
+    {
+      "name": "colony",
+      "description": "The mould as seen by eye on agar. In strain PNM003 on potato dextrose agar it is yellowish-green with short mycelium. The species description calls colonies fluffier than those of wild A. flavus, with weaker spore formation. Use as a flat reference view, not as part of the microscopic model.",
+      "from": [
+        "li-2023-koji/colony",
+        "frisvad-2019/domestic"
+      ],
+      "illustrative": [
+        {
+          "what": "Outline and surface",
+          "why": "A round, powdery mat, as in colony-pnm003.jpg. One strain on one medium; others look different."
+        },
+        {
+          "what": "Diameter and height",
+          "why": "No verified measurement. Do not label a size."
+        },
+        {
+          "what": "Growth on rice",
+          "why": "koji-rice.jpg shows a white bloom on grains. The model should not include a grain, which is not the fungus."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "reader": "blind second reader",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10825316/fullTextXML",
+  "sets": {
+    "lv-2024-soup/soup-with-mushroom": {
+      "material": "test_product",
+      "basis": "fresh_weight",
+      "record": {
+        "method": "HPLC for 5′-nucleotides; amino acid analyzer (L-8900, Hitachi) for free amino acids; EUC calculated by formula from umami amino acids and 5′-nucleotides"
+      },
+      "rows": {
+        "gmp": {
+          "value": 2.27,
+          "unit": "mg/100 g",
+          "sd": 0.01,
+          "quote": "GMP | 2.27 ± 0.01d"
+        },
+        "imp": {
+          "value": 6.72,
+          "unit": "mg/100 g",
+          "sd": 0.0,
+          "quote": "IMP | 6.72 ± 0.00b"
+        },
+        "amp": {
+          "value": 1.33,
+          "unit": "mg/100 g",
+          "sd": 0.0,
+          "quote": "AMP | 1.33 ± 0.00c"
+        },
+        "aspartic_acid": {
+          "value": 5.68,
+          "unit": "mg/100 g",
+          "sd": 0.4,
+          "quote": "Asp | 5.68 ± 0.40ab"
+        },
+        "glutamic_acid": {
+          "value": 39.48,
+          "unit": "mg/100 g",
+          "sd": 1.36,
+          "quote": "Glu | 39.48 ± 1.36b"
+        },
+        "equivalent_umami_concentration": {
+          "value": 0.63,
+          "unit": "g MSG/100 g",
+          "sd": 0.04,
+          "quote": "EUC(g MSG/100 g) | 0.63 ± 0.04b"
+        }
+      }
+    },
+    "lv-2024-soup/plain-soup": {
+      "material": "test_product",
+      "basis": "fresh_weight",
+      "record": {
+        "method": "HPLC for 5′-nucleotides; amino acid analyzer (L-8900, Hitachi) for free amino acids; EUC calculated by formula from umami amino acids and 5′-nucleotides"
+      },
+      "rows": {
+        "gmp": {
+          "value": 2.88,
+          "unit": "mg/100 g",
+          "sd": 0.07,
+          "quote": "GMP | 2.88 ± 0.07c"
+        },
+        "imp": {
+          "value": 4.81,
+          "unit": "mg/100 g",
+          "sd": 0.01,
+          "quote": "IMP | 4.81 ± 0.01d"
+        },
+        "amp": {
+          "value": 1.16,
+          "unit": "mg/100 g",
+          "sd": 0.05,
+          "quote": "AMP | 1.16 ± 0.05e"
+        },
+        "aspartic_acid": {
+          "value": 2.44,
+          "unit": "mg/100 g",
+          "sd": 0.12,
+          "quote": "Asp | 2.44 ± 0.12c"
+        },
+        "glutamic_acid": {
+          "value": 19.24,
+          "unit": "mg/100 g",
+          "sd": 1.28,
+          "quote": "Glu | 19.24 ± 1.28d"
+        },
+        "equivalent_umami_concentration": {
+          "value": 0.3,
+          "unit": "g MSG/100 g",
+          "sd": 0.02,
+          "quote": "EUC(g MSG/100 g) | 0.30 ± 0.02d"
+        }
+      }
+    }
+  },
+  "facts": {
+    "lv-2024-soup/soup": {
+      "found": true,
+      "value": "Large yellow croaker soup with dried A. blazei at 4% of fish weight, 20 trained panelists, 10-point scale: the least satisfactory of all six soups, particularly for umami and smell",
+      "quote": "that of ABFS showed that it was the least satisfactory of all samples, particularly in terms of “umami” and “smell”.",
+      "agrees": true
+    },
+    "lv-2024-soup/benzaldehyde": {
+      "found": true,
+      "value": "Benzaldehyde, bitter almond flavour, a characteristic flavour compound of A. blazei (citing Stijve 2002); found in large amounts in the A. blazei fish soup by GC-IMS",
+      "quote": "Benzaldehyde, with its bitter almond flavor, is a characteristic flavor compound of Agaricus blazei",
+      "agrees": true
+    }
+  }
+}

@@ -1,0 +1,994 @@
+{
+ "atcc-32078/strain": {
+  "item": "49d85305bfb0b0c2",
+  "reading": "8ff1753848571683"
+ },
+ "atcc-36568/strain": {
+  "item": "176f9e6946fbe20a",
+  "reading": "90982e8bbe3f5063"
+ },
+ "atcc-62887/strain": {
+  "item": "f21f295f324e7d93",
+  "reading": "f0ea33f2aa687630"
+ },
+ "eu-de-pulmonarius-2025/mycelium-novel": {
+  "item": "2dfdec586398d78f",
+  "reading": "ee6ae638455eebf3"
+ },
+ "fda-grn-1220/ceased": {
+  "item": "566867ea418747cb",
+  "reading": "d0720fb8f199b420"
+ },
+ "gbif-2526548/name": {
+  "item": "d6ec0f147f790f1c",
+  "reading": "85505aff6c15d54a"
+ },
+ "gbif-2526548/basionym": {
+  "item": "273665c7e416d6e9",
+  "reading": "6c10b1595c176955"
+ },
+ "gbif-2526548/kingdom": {
+  "item": "030b7d0078b4c365",
+  "reading": "5bf921ce0f99b022"
+ },
+ "gbif-2526548/phylum": {
+  "item": "8372eda4a76680e4",
+  "reading": "447342ca25c2971b"
+ },
+ "gbif-2526548/class": {
+  "item": "92862ea09001cac6",
+  "reading": "d81f5c3f9652fe48"
+ },
+ "gbif-2526548/order": {
+  "item": "51de9c9c42ef39d4",
+  "reading": "6b1b238f0d1b73db"
+ },
+ "gbif-2526548/family": {
+  "item": "ac73787e59b79194",
+  "reading": "d468d747b8d14e07"
+ },
+ "gbif-2526548/genus": {
+  "item": "9d70b73bf1f98dc7",
+  "reading": "a1376d289a70796c"
+ },
+ "gogavekar-2014/dry#protein": {
+  "item": "5c74ffeffee943ef",
+  "reading": "30a3c94402a1ddac"
+ },
+ "gogavekar-2014/dry#fat": {
+  "item": "1585d12fd70a1691",
+  "reading": "5124c3ad4b801cef"
+ },
+ "gogavekar-2014/dry#ash": {
+  "item": "3ef80d09c7185dd8",
+  "reading": "f98b0a5fe34417ae"
+ },
+ "gogavekar-2014/dry#carbohydrate": {
+  "item": "1e46083103000ec2",
+  "reading": "4629a0ffcbc615a6"
+ },
+ "gogavekar-2014/fresh#moisture": {
+  "item": "f9198ce3972caa7d",
+  "reading": "5ed938617a885a8d"
+ },
+ "gogavekar-2014/octenol": {
+  "item": "b2a6962245b18feb",
+  "reading": "e3e5c39b37938fcc"
+ },
+ "gogavekar-2014/methional": {
+  "item": "029a9bfdc48c2df7",
+  "reading": "0761443310d8eb17"
+ },
+ "grn-1220-notice/composition#moisture": {
+  "item": "b130eb9da4e84ef6",
+  "reading": "9e44f4f482aadd13"
+ },
+ "grn-1220-notice/composition#protein": {
+  "item": "09cd16df0af6af06",
+  "reading": "01cbbd3d6d839f64"
+ },
+ "grn-1220-notice/composition#fat": {
+  "item": "bacc3264580e0f0c",
+  "reading": "98ffe8c803c97e65"
+ },
+ "grn-1220-notice/composition#ash": {
+  "item": "c7f2efa5b8df0751",
+  "reading": "c23c4855e3278262"
+ },
+ "grn-1220-notice/composition#carbohydrate": {
+  "item": "8894baa94ea51ec8",
+  "reading": "eb81f7d7b582816b"
+ },
+ "grn-1220-notice/composition#fibre": {
+  "item": "aba8c246fb98fd66",
+  "reading": "1c041cf638ae15af"
+ },
+ "grn-1220-notice/protein-range": {
+  "item": "306e2da737163192",
+  "reading": "59d9aa5f06bf9724"
+ },
+ "huang-2024/a1-control#aspartic_acid": {
+  "item": "4fe4616f13046070",
+  "reading": "bc415b30c7b02a37"
+ },
+ "huang-2024/a1-control#threonine": {
+  "item": "0d0f0179b1912d4c",
+  "reading": "ec963ca9846219ca"
+ },
+ "huang-2024/a1-control#serine": {
+  "item": "232c100ae703d686",
+  "reading": "3a65c07ac4e2a517"
+ },
+ "huang-2024/a1-control#glutamic_acid": {
+  "item": "ac1f56f1bea07eb1",
+  "reading": "2c4e63427ab24e74"
+ },
+ "huang-2024/a1-control#glycine": {
+  "item": "e9b120c71a0dec98",
+  "reading": "b7c5b9875528b697"
+ },
+ "huang-2024/a1-control#alanine": {
+  "item": "29c6e1a9e19cd293",
+  "reading": "b260f9b9da558f0b"
+ },
+ "huang-2024/a1-control#valine": {
+  "item": "8d2cf3ffc744a697",
+  "reading": "ee577ee66280ef2a"
+ },
+ "huang-2024/a1-control#methionine": {
+  "item": "ea9a78e60446b339",
+  "reading": "e215fdf3eedf527b"
+ },
+ "huang-2024/a1-control#isoleucine": {
+  "item": "e532e02265fe2b16",
+  "reading": "ab41bd918e41e12d"
+ },
+ "huang-2024/a1-control#leucine": {
+  "item": "d29f3b54a041f891",
+  "reading": "bf3000709955373e"
+ },
+ "huang-2024/a1-control#tyrosine": {
+  "item": "3dc7eb55efc16e98",
+  "reading": "4e6e22eaa9bea358"
+ },
+ "huang-2024/a1-control#phenylalanine": {
+  "item": "8f42e4bd3d2a480f",
+  "reading": "58db27b660334edd"
+ },
+ "huang-2024/a1-control#lysine": {
+  "item": "65b1e0e3259e7abd",
+  "reading": "165306e82e10881c"
+ },
+ "huang-2024/a1-control#histidine": {
+  "item": "78065578d4fedfe4",
+  "reading": "1d840483a2a75dbf"
+ },
+ "huang-2024/a1-control#arginine": {
+  "item": "de203f9cf3235589",
+  "reading": "391ddcbea94d1894"
+ },
+ "huang-2024/a1-control#proline": {
+  "item": "fbdf43fca523453c",
+  "reading": "9a6c14f960a0276f"
+ },
+ "huang-2024/a1-control#total": {
+  "item": "a5cb0a7a9c42f7fb",
+  "reading": "b672a46ebe19f241"
+ },
+ "huang-2024/a6-camellia#aspartic_acid": {
+  "item": "9c02f9e3c30ab7d1",
+  "reading": "feb8e91defcf89d1"
+ },
+ "huang-2024/a6-camellia#threonine": {
+  "item": "8428232505d86e6c",
+  "reading": "b0630dac45a08b9d"
+ },
+ "huang-2024/a6-camellia#serine": {
+  "item": "9c99f334cf50b030",
+  "reading": "ea8cc2d51008b6d5"
+ },
+ "huang-2024/a6-camellia#glutamic_acid": {
+  "item": "853a5842310a5ece",
+  "reading": "e807673210e7f5c5"
+ },
+ "huang-2024/a6-camellia#glycine": {
+  "item": "4c0fe556649d6282",
+  "reading": "9ba293df9adac952"
+ },
+ "huang-2024/a6-camellia#alanine": {
+  "item": "65a513e26e11bbe9",
+  "reading": "019b7ee95735a8f6"
+ },
+ "huang-2024/a6-camellia#valine": {
+  "item": "fb6d6afe44433007",
+  "reading": "64be671a0405177d"
+ },
+ "huang-2024/a6-camellia#methionine": {
+  "item": "9a5199f58de51a86",
+  "reading": "1506cd1e060d5d4e"
+ },
+ "huang-2024/a6-camellia#isoleucine": {
+  "item": "b38ee782241f05b9",
+  "reading": "29db0db1566a89b7"
+ },
+ "huang-2024/a6-camellia#leucine": {
+  "item": "28f39eac9b175e4e",
+  "reading": "c577520b79c3f33a"
+ },
+ "huang-2024/a6-camellia#tyrosine": {
+  "item": "8d1ec4cc0f1e5139",
+  "reading": "5f5955530339a0d0"
+ },
+ "huang-2024/a6-camellia#phenylalanine": {
+  "item": "ac37d07db3930c1d",
+  "reading": "ee6b5f8f0e199063"
+ },
+ "huang-2024/a6-camellia#lysine": {
+  "item": "a9e897a16ec559f4",
+  "reading": "099c2bd7fb1523a6"
+ },
+ "huang-2024/a6-camellia#histidine": {
+  "item": "5b301082555556ad",
+  "reading": "62986e52ea9bec08"
+ },
+ "huang-2024/a6-camellia#arginine": {
+  "item": "8ba515f758642ec4",
+  "reading": "52c47f0faaa32d33"
+ },
+ "huang-2024/a6-camellia#proline": {
+  "item": "406c9a5a9b2f1b44",
+  "reading": "e146687e858632b1"
+ },
+ "huang-2024/a6-camellia#total": {
+  "item": "cb7f502de335fb8f",
+  "reading": "a1fd235c0e459b15"
+ },
+ "husain-2020/control-texture#hardness": {
+  "item": "49d3c592b3341fa4",
+  "reading": "05cb9eb6bd826da3"
+ },
+ "husain-2020/control-texture#chewiness": {
+  "item": "ec9d6c412a671edc",
+  "reading": "9d030730a31b55d4"
+ },
+ "husain-2020/control-texture#springiness": {
+  "item": "ce8f7c5443ea7d18",
+  "reading": "f13d8e6218c8326e"
+ },
+ "husain-2020/control-texture#cohesiveness": {
+  "item": "bee3a02c89bed222",
+  "reading": "33778044388a5ad3"
+ },
+ "husain-2020/a-60-texture#hardness": {
+  "item": "3bbd7c22e04d8519",
+  "reading": "119dc5f4bc643be4"
+ },
+ "husain-2020/a-60-texture#chewiness": {
+  "item": "b8ba7a6fb361fe75",
+  "reading": "3f9e98846c93080e"
+ },
+ "husain-2020/a-60-texture#springiness": {
+  "item": "9ee8f6e146b86d00",
+  "reading": "1136b79864dea56b"
+ },
+ "husain-2020/a-60-texture#cohesiveness": {
+  "item": "51b1c6153e42b789",
+  "reading": "c24dc06455b71db5"
+ },
+ "husain-2020/b-55-texture#hardness": {
+  "item": "c948cf59f8df92d6",
+  "reading": "ad9616d35d2adf8e"
+ },
+ "husain-2020/b-55-texture#chewiness": {
+  "item": "c1af3c418ccf7ae2",
+  "reading": "4be0d08fdcc9b024"
+ },
+ "husain-2020/b-55-texture#springiness": {
+  "item": "c052ce8a4b6b2412",
+  "reading": "ab021b7238da75e6"
+ },
+ "husain-2020/b-55-texture#cohesiveness": {
+  "item": "a739c2a8cb8dab6e",
+  "reading": "6487b7edc537c1f6"
+ },
+ "husain-2020/c-50-texture#hardness": {
+  "item": "654e87d09dad3039",
+  "reading": "4bde2cd0f81b6900"
+ },
+ "husain-2020/c-50-texture#chewiness": {
+  "item": "2afcc3cd0243996f",
+  "reading": "825458a7abf5c4ce"
+ },
+ "husain-2020/c-50-texture#springiness": {
+  "item": "b4f8df9428d7f7a1",
+  "reading": "21d6c43be3fb1121"
+ },
+ "husain-2020/c-50-texture#cohesiveness": {
+  "item": "8470906c27b8a25e",
+  "reading": "b093713bf9f73dbb"
+ },
+ "husain-2020/d-45-texture#hardness": {
+  "item": "45dbc1f9fe332036",
+  "reading": "03e6058fff81efb2"
+ },
+ "husain-2020/d-45-texture#chewiness": {
+  "item": "8af28f09f0c45bbd",
+  "reading": "825458a7abf5c4ce"
+ },
+ "husain-2020/d-45-texture#springiness": {
+  "item": "3dbe913fca635933",
+  "reading": "d9fa5fe989a4e734"
+ },
+ "husain-2020/nugget": {
+  "item": "b863678c448f315f",
+  "reading": "959eb45942222446"
+ },
+ "jiang-2025/composition#moisture": {
+  "item": "c7c86f1b8b642f7c",
+  "reading": "8ef7bb799e046a19"
+ },
+ "jiang-2025/composition#protein": {
+  "item": "058bfcdfe2337575",
+  "reading": "d3f9b3cce6cbb428"
+ },
+ "jiang-2025/composition#fat": {
+  "item": "d84f4b8ce37c9ea9",
+  "reading": "d241d1a0aa5b48c0"
+ },
+ "jiang-2025/composition#fibre": {
+  "item": "4d11db03c1b8dfb4",
+  "reading": "ebbc3f6b622f4321"
+ },
+ "jiang-2025/composition#ash": {
+  "item": "1822e5a16bde2578",
+  "reading": "c146ff2d62ea4d26"
+ },
+ "jiang-2025/composition#sodium": {
+  "item": "95b6bbe7e578efa3",
+  "reading": "7d937c87db5d5e17"
+ },
+ "jiang-2025/amino-acids#isoleucine": {
+  "item": "b05cd8e38284c90c",
+  "reading": "46921c3abf769844"
+ },
+ "jiang-2025/amino-acids#valine": {
+  "item": "d91903cd14fdf7ec",
+  "reading": "d7dd2f00baa2b690"
+ },
+ "jiang-2025/amino-acids#lysine": {
+  "item": "59981b671ddd07dc",
+  "reading": "2b43b909772f962e"
+ },
+ "jiang-2025/amino-acids#leucine": {
+  "item": "91cc18c41b70c601",
+  "reading": "793047d1a23788a3"
+ },
+ "jiang-2025/amino-acids#phenylalanine": {
+  "item": "caa6b692b921852a",
+  "reading": "db059278c59e7829"
+ },
+ "jiang-2025/amino-acids#threonine": {
+  "item": "9fef4b3b85e18687",
+  "reading": "5dab171ad4ec2ed2"
+ },
+ "jiang-2025/amino-acids#arginine": {
+  "item": "dc691797c8b11c6c",
+  "reading": "90cb354715112a2b"
+ },
+ "jiang-2025/amino-acids#histidine": {
+  "item": "6f537ef5f22cbb83",
+  "reading": "c17a82c575d16757"
+ },
+ "jiang-2025/amino-acids#tyrosine": {
+  "item": "0305e32733eb71ca",
+  "reading": "5ea4c2a945c135c7"
+ },
+ "jiang-2025/amino-acids#alanine": {
+  "item": "2fa90ef5659e55f4",
+  "reading": "42f37cfa4f728b42"
+ },
+ "jiang-2025/amino-acids#proline": {
+  "item": "ddddbf2113163408",
+  "reading": "1303a3f509975265"
+ },
+ "jiang-2025/amino-acids#serine": {
+  "item": "19dabb01e6361cc5",
+  "reading": "1f85b7c67e13c566"
+ },
+ "jiang-2025/amino-acids#glutamic_acid": {
+  "item": "3a8fc774e6c5b436",
+  "reading": "3edab7e508f4bb24"
+ },
+ "jiang-2025/amino-acids#glycine": {
+  "item": "bbd9dc411154d952",
+  "reading": "f8b086dcc5ff6524"
+ },
+ "jiang-2025/amino-acids#aspartic_acid": {
+  "item": "e5be7a9cca9efc2a",
+  "reading": "b61063693d3da9f4"
+ },
+ "jiang-2025/amino-acids#total_essential": {
+  "item": "ccc2bd9f9a4deba0",
+  "reading": "e1229ac6d5e11961"
+ },
+ "jiang-2025/amino-acids#total": {
+  "item": "a0889336e59d31aa",
+  "reading": "ca190fed7f2bb5a2"
+ },
+ "jiang-2025/amino-acids#methionine": {
+  "item": "8cafcdbff801f1f5",
+  "reading": "d2461af0e48af70a"
+ },
+ "jiang-2025/amino-acids#tryptophan": {
+  "item": "a5172c0260bffbc2",
+  "reading": "40a75b3c36e76449"
+ },
+ "jiang-2025/amino-acids#cysteine": {
+  "item": "8701c92dc51d6af7",
+  "reading": "96ba12fbd0620237"
+ },
+ "jiang-2025/shape": {
+  "item": "c04741a43ae7c962",
+  "reading": "9f56f4d531460b66"
+ },
+ "jiang-2025/colour": {
+  "item": "c5a1117db8540fa0",
+  "reading": "6c7ab7bb19623742"
+ },
+ "kalinowska-2026/sawdust-protein#protein": {
+  "item": "3a80ea877e9f1582",
+  "reading": "88bf34773b7785e2"
+ },
+ "kalinowska-2026/sawdust-minerals#magnesium": {
+  "item": "4a27064701f9ed97",
+  "reading": "d670848bfe51928a"
+ },
+ "kalinowska-2026/sawdust-minerals#calcium": {
+  "item": "f96d43deb86ff7ea",
+  "reading": "887345b743fb9db8"
+ },
+ "kalinowska-2026/sawdust-minerals#sodium": {
+  "item": "36667299408f79b5",
+  "reading": "3dd8a01bb90a3f43"
+ },
+ "kalinowska-2026/sawdust-minerals#potassium": {
+  "item": "a38f80269a05ae87",
+  "reading": "387991ff89ecf180"
+ },
+ "kalinowska-2026/sawdust-minerals#iron": {
+  "item": "84154484e442b6b6",
+  "reading": "cb40709635d1ba1e"
+ },
+ "kalinowska-2026/sawdust-minerals#zinc": {
+  "item": "1e910e25a68ad181",
+  "reading": "6d32f590ae0734ea"
+ },
+ "kalinowska-2026/coconut-protein#protein": {
+  "item": "7ff2beb80368a38a",
+  "reading": "ad5ae318e77017ab"
+ },
+ "kalinowska-2026/coconut-minerals#magnesium": {
+  "item": "72d031707a0d3fbd",
+  "reading": "1ec11849da3ecdbd"
+ },
+ "kalinowska-2026/coconut-minerals#calcium": {
+  "item": "af2f261f35e5071f",
+  "reading": "4535abaa53b6b671"
+ },
+ "kalinowska-2026/coconut-minerals#sodium": {
+  "item": "7ae5005df3421a06",
+  "reading": "78b8ae3be0c06074"
+ },
+ "kalinowska-2026/coconut-minerals#potassium": {
+  "item": "b3b0e7094ddb18f0",
+  "reading": "cf85509578fe06aa"
+ },
+ "kalinowska-2026/coconut-minerals#iron": {
+  "item": "5eb8f109a78ad3cc",
+  "reading": "8a4427e5670410be"
+ },
+ "kalinowska-2026/coconut-minerals#zinc": {
+  "item": "0519f416dc276272",
+  "reading": "1f269148fc7709c3"
+ },
+ "mazumder-2023/mushroom-composition#ash": {
+  "item": "24454221507913a1",
+  "reading": "333e594b2fde08f8"
+ },
+ "mazumder-2023/mushroom-composition#protein": {
+  "item": "80f90864e002f9fe",
+  "reading": "4c3d162ce61229ec"
+ },
+ "mazumder-2023/mushroom-composition#fat": {
+  "item": "cfd859ac0fe3fefa",
+  "reading": "d505f4602867b457"
+ },
+ "mazumder-2023/mushroom-composition#fibre": {
+  "item": "d6d3fc2e3c5ba9be",
+  "reading": "d29626b7446d59c6"
+ },
+ "mazumder-2023/size#cap_diameter": {
+  "item": "5e408933c570a1f9",
+  "reading": "be0c2289e44624ec"
+ },
+ "mazumder-2023/size#stem_length": {
+  "item": "b7eb9193b6ec6f6f",
+  "reading": "784f72500995b2ee"
+ },
+ "mazumder-2023/size#stem_diameter": {
+  "item": "01279ff301a8fa3c",
+  "reading": "c9aafaef8c63647f"
+ },
+ "mazumder-2023/mince-sensory#overall_acceptability": {
+  "item": "2a6c16a48007fe1d",
+  "reading": "582dea5807958f9e"
+ },
+ "mazumder-2023/mince-sensory#texture": {
+  "item": "e3594d5225bb4e27",
+  "reading": "1b227241d8d0694e"
+ },
+ "mazumder-2023/mince-sensory#appearance": {
+  "item": "37f967cbe357a1b3",
+  "reading": "5be96b4a20c569ad"
+ },
+ "mazumder-2023/mince-sensory#aroma": {
+  "item": "747b27b48e520b1b",
+  "reading": "a73f925dbf4df689"
+ },
+ "mazumder-2023/mince-sensory#taste": {
+  "item": "8f51de2d3fce41e1",
+  "reading": "7b63d93f21d6c31b"
+ },
+ "mazumder-2023/mince-sensory#colour": {
+  "item": "bebbce8e39e1f2a6",
+  "reading": "c836466a6ae93b21"
+ },
+ "mazumder-2023/plant-mince-sensory#overall_acceptability": {
+  "item": "c09cdca26c835ec6",
+  "reading": "8d146cb77787ec52"
+ },
+ "mazumder-2023/plant-mince-sensory#texture": {
+  "item": "19cb1073f64ff0de",
+  "reading": "47cc546f704d7632"
+ },
+ "mazumder-2023/plant-mince-sensory#appearance": {
+  "item": "9ef0840d668b1d36",
+  "reading": "2ad56e0e56ab8a11"
+ },
+ "mazumder-2023/plant-mince-sensory#aroma": {
+  "item": "db69eba80c6f38b1",
+  "reading": "35c5974bf153e5b2"
+ },
+ "mazumder-2023/plant-mince-sensory#taste": {
+  "item": "372ef1f6b9717b33",
+  "reading": "cd502b05a4319948"
+ },
+ "mazumder-2023/plant-mince-sensory#colour": {
+  "item": "339764b726e85bba",
+  "reading": "4a2388915a4ddd62"
+ },
+ "mazumder-2023/pork-sensory#overall_acceptability": {
+  "item": "be42a5c509259f02",
+  "reading": "d6328267b8a61ced"
+ },
+ "mazumder-2023/pork-sensory#texture": {
+  "item": "9dc2d62a6558fcea",
+  "reading": "37f9db332fe0bfdb"
+ },
+ "mazumder-2023/pork-sensory#appearance": {
+  "item": "c8f18d3c2bb513dc",
+  "reading": "c88c0ca4404472de"
+ },
+ "mazumder-2023/pork-sensory#aroma": {
+  "item": "9984c6800ebecea6",
+  "reading": "3d13c4cf537af76d"
+ },
+ "mazumder-2023/pork-sensory#taste": {
+  "item": "b5f255bd251667d7",
+  "reading": "811a3355d50ae63c"
+ },
+ "mazumder-2023/pork-sensory#colour": {
+  "item": "91eb165f06f968d6",
+  "reading": "2ce0d0772640e48e"
+ },
+ "mazumder-2023/ratio-no-mushroom#overall_acceptability": {
+  "item": "c534748a6e8c639b",
+  "reading": "f095d37ea3fc3e03"
+ },
+ "mazumder-2023/ratio-no-mushroom#appearance": {
+  "item": "2c136e4081c3ebe5",
+  "reading": "ed1dd011299e79dd"
+ },
+ "mazumder-2023/ratio-no-mushroom#aroma": {
+  "item": "23a05b8fcafbef6d",
+  "reading": "3290698ce3a1c8de"
+ },
+ "mazumder-2023/ratio-no-mushroom#texture": {
+  "item": "86a3e23aca47d44f",
+  "reading": "8997313c4522cc98"
+ },
+ "mazumder-2023/ratio-best#overall_acceptability": {
+  "item": "8045b19278060cf3",
+  "reading": "9e6c8c4794489493"
+ },
+ "mazumder-2023/ratio-best#appearance": {
+  "item": "c5dc4ca856bad6f7",
+  "reading": "6c973040a53f158b"
+ },
+ "mazumder-2023/ratio-best#aroma": {
+  "item": "ff0ab4eb364f1db4",
+  "reading": "c4f8d6ccd06ab8d8"
+ },
+ "mazumder-2023/ratio-best#texture": {
+  "item": "e9a1945ec72bcdb3",
+  "reading": "e23c354c049fd98f"
+ },
+ "mazumder-2023/ratio-all-mushroom#overall_acceptability": {
+  "item": "28d95c9b38d29515",
+  "reading": "22e36e7bb234c2bd"
+ },
+ "mazumder-2023/ratio-all-mushroom#appearance": {
+  "item": "0f82063c132b6526",
+  "reading": "6acdb9cf59394392"
+ },
+ "mazumder-2023/ratio-all-mushroom#aroma": {
+  "item": "f74c35efabbdb8f8",
+  "reading": "4b93991c20842f89"
+ },
+ "mazumder-2023/ratio-all-mushroom#texture": {
+  "item": "06986956dc232d1a",
+  "reading": "930ebf7da3abfe80"
+ },
+ "mazumder-2023/mince": {
+  "item": "caf671e7ca183e9a",
+  "reading": "c56b667704392dc2"
+ },
+ "mazumder-2023/shape": {
+  "item": "54e7aa95f6da8c6c",
+  "reading": "19021c3b12704393"
+ },
+ "mendham-2026/dried": {
+  "item": "aa538df8a71b01a0",
+  "reading": "7e33a7e018a3e727"
+ },
+ "oruk-2021/spores#spore_length": {
+  "item": "8679cdd06fe38cfa",
+  "reading": "25020dbe53b16475"
+ },
+ "oruk-2021/spores#spore_width": {
+  "item": "e917d90c60259ba6",
+  "reading": "0131631bf0f7e09d"
+ },
+ "oruk-2021/misapplied-name": {
+  "item": "17e982986a072a7d",
+  "reading": "9b0f8116a4d72c58"
+ },
+ "oruk-2021/commercial-sample": {
+  "item": "c38b055f9de364d9",
+  "reading": "543a55b5c81faa94"
+ },
+ "oruk-2021/common-names": {
+  "item": "60988551c4000ea2",
+  "reading": "55c9a95d40d7553e"
+ },
+ "oruk-2021/no-ring": {
+  "item": "34b422e5700ae23f",
+  "reading": "b04bdbfd001cc93e"
+ },
+ "oruk-2021/hyphae": {
+  "item": "1675c578cb375371",
+  "reading": "48680c2fe9f509ba"
+ },
+ "oruk-2021/like-ostreatus": {
+  "item": "e709eceedfcbc8f5",
+  "reading": "385c47bba4b3fde9"
+ },
+ "putra-2024/wild-size#gill_depth": {
+  "item": "ae124aa82153c4f0",
+  "reading": "ae957c4a20fcc7e9"
+ },
+ "putra-2024/wild-size#spore_length": {
+  "item": "801a435201cf50c7",
+  "reading": "9bc0d1796db2c30c"
+ },
+ "putra-2024/wild-size#spore_width": {
+  "item": "37974f3a79799f91",
+  "reading": "0b4006752317af4e"
+ },
+ "putra-2024/wild-size#basidium_length": {
+  "item": "ff32dfdeb10aff0b",
+  "reading": "97e03bad94ed6688"
+ },
+ "putra-2024/wild-size#basidium_width": {
+  "item": "bfdd2bacd9664c70",
+  "reading": "e602248edfa3bf6c"
+ },
+ "putra-2024/wild-size#hypha_diameter": {
+  "item": "7a0fc5e43d343ceb",
+  "reading": "03b6d52747f9b93b"
+ },
+ "putra-2024/gills": {
+  "item": "b17b84f0bc44e469",
+  "reading": "81e11cfc8f2fe307"
+ },
+ "putra-2024/spores": {
+  "item": "91d60f467f2075e2",
+  "reading": "53cbd73603041a36"
+ },
+ "putra-2024/basidia": {
+  "item": "f3a8244df4e0c0a4",
+  "reading": "e1f8ec524ff6bce9"
+ },
+ "putra-2024/like-ostreatus": {
+  "item": "2e3782246046712c",
+  "reading": "2863d70ab36e70af"
+ },
+ "song-2026/jinxiu-size#cap_diameter": {
+  "item": "80b20aa0513f9c59",
+  "reading": "55b744328bbf623c"
+ },
+ "song-2026/jinxiu-size#stem_length": {
+  "item": "d91c71c79ae275fa",
+  "reading": "a96d17677d4f1f6f"
+ },
+ "song-2026/jinxiu-size#stem_diameter": {
+  "item": "03e2b0edb488679a",
+  "reading": "8cc10c21d2984e38"
+ },
+ "song-2026/jinxiu-size#cap_thickness": {
+  "item": "4a443e5fffe42d1d",
+  "reading": "1e0a16e1d7f0acd1"
+ },
+ "wanrosli-2011/control#hardness": {
+  "item": "68560d8110610722",
+  "reading": "2ac88e5c50fd9619"
+ },
+ "wanrosli-2011/control#cohesiveness": {
+  "item": "878663e0257c65ff",
+  "reading": "e4591592d9649153"
+ },
+ "wanrosli-2011/control#springiness": {
+  "item": "d3246e23ac35e40b",
+  "reading": "2ab4978ccd83f6ef"
+ },
+ "wanrosli-2011/patty-25#hardness": {
+  "item": "71d087a628170322",
+  "reading": "e7668b5d61a0d34d"
+ },
+ "wanrosli-2011/patty-25#cohesiveness": {
+  "item": "417981e7351fe27c",
+  "reading": "6d21bd4a9253cde3"
+ },
+ "wanrosli-2011/patty-25#springiness": {
+  "item": "a3a1c25867bc4f8e",
+  "reading": "4924fc8803d2118e"
+ },
+ "wanrosli-2011/patty-25#gumminess": {
+  "item": "271933f723257a46",
+  "reading": "136a4417edde454f"
+ },
+ "wanrosli-2011/patty-25#chewiness": {
+  "item": "5ce5fc5071b7b279",
+  "reading": "a5d639f100556d93"
+ },
+ "wanrosli-2011/patty-50#hardness": {
+  "item": "a6beb4ee25fd1e3e",
+  "reading": "cc0d8eaedebb65ee"
+ },
+ "wanrosli-2011/patty-50#cohesiveness": {
+  "item": "fe9595572ee8ee95",
+  "reading": "21fe4e22abffd7ed"
+ },
+ "wanrosli-2011/patty-50#springiness": {
+  "item": "cf3347b67a849a96",
+  "reading": "54fb1f0b46ccf76c"
+ },
+ "wanrosli-2011/cap#cap_diameter": {
+  "item": "c258013f94d900f1",
+  "reading": "87941e8a6529b565"
+ },
+ "wanrosli-2011/patty": {
+  "item": "b6d6657b41433b40",
+  "reading": "340f2d43e8854d39"
+ },
+ "wanrosli-2014/cmp#digestibility": {
+  "item": "b44cc749f5a5db26",
+  "reading": "7ed27d297e2dc498"
+ },
+ "wanrosli-2014/cp-control#digestibility": {
+  "item": "12dd22d63c84c7c9",
+  "reading": "0180d3f07bd169ba"
+ },
+ "yahya-2020/a-control-texture#hardness": {
+  "item": "e0ba31e76f7056ce",
+  "reading": "05cfe43bc921a72f"
+ },
+ "yahya-2020/a-control-texture#springiness": {
+  "item": "0abcb094973cc2df",
+  "reading": "a20292b309dcb05d"
+ },
+ "yahya-2020/a-control-texture#cohesiveness": {
+  "item": "2e90df8304016b26",
+  "reading": "e29717c1a3e3d8ae"
+ },
+ "yahya-2020/a-control-texture#gumminess": {
+  "item": "ef8c5e090b37f2dc",
+  "reading": "d505a02a4a709e19"
+ },
+ "yahya-2020/a-control-texture#chewiness": {
+  "item": "32319b0a25300b49",
+  "reading": "bfb62e63b1b153aa"
+ },
+ "yahya-2020/a-control-sensory#colour": {
+  "item": "156e56020f398583",
+  "reading": "22915c134a14d710"
+ },
+ "yahya-2020/a-control-sensory#odour": {
+  "item": "8004d3927c068375",
+  "reading": "218094dfb46f6e15"
+ },
+ "yahya-2020/a-control-sensory#texture": {
+  "item": "66b8351f8830e959",
+  "reading": "2976671414cb6c8b"
+ },
+ "yahya-2020/a-control-sensory#juiciness": {
+  "item": "b2e30ce84b3ac48f",
+  "reading": "941e9540afbadb90"
+ },
+ "yahya-2020/a-control-sensory#flavour": {
+  "item": "44ef903291cb1c25",
+  "reading": "bfe792285bf4cb9d"
+ },
+ "yahya-2020/a-control-sensory#mouthfeel": {
+  "item": "b75f506adc64fad9",
+  "reading": "478d58206e4b2cb7"
+ },
+ "yahya-2020/a-control-sensory#overall_acceptability": {
+  "item": "9d01c886345a1e84",
+  "reading": "bebb126e312855b1"
+ },
+ "yahya-2020/c-30-texture#hardness": {
+  "item": "dfd26afcce2e7815",
+  "reading": "d4419ccca666d5d6"
+ },
+ "yahya-2020/c-30-texture#springiness": {
+  "item": "ca7caa578bae9b1f",
+  "reading": "2f4cfe39e9e49baf"
+ },
+ "yahya-2020/c-30-texture#cohesiveness": {
+  "item": "fab5c8f3ab59bcfd",
+  "reading": "76bd3e6f23000979"
+ },
+ "yahya-2020/c-30-texture#gumminess": {
+  "item": "1fcec98e63a0e0d0",
+  "reading": "086c82dc803b8811"
+ },
+ "yahya-2020/c-30-texture#chewiness": {
+  "item": "10997d099fc84a01",
+  "reading": "9758c1cbbe76c65f"
+ },
+ "yahya-2020/d-45-texture#hardness": {
+  "item": "ea155808244886de",
+  "reading": "336b3b58ca23a8b5"
+ },
+ "yahya-2020/d-45-texture#springiness": {
+  "item": "6877d2e10206ab32",
+  "reading": "fe0ef8fddc436a72"
+ },
+ "yahya-2020/d-45-texture#cohesiveness": {
+  "item": "ff92495e84b0c9fe",
+  "reading": "8bf904441b915eb0"
+ },
+ "yahya-2020/d-45-texture#gumminess": {
+  "item": "f205a891e61ad3e7",
+  "reading": "32ce7bee98e25454"
+ },
+ "yahya-2020/d-45-texture#chewiness": {
+  "item": "812e1bcca53a81b5",
+  "reading": "134dc5a82e25a239"
+ },
+ "yahya-2020/d-45-sensory#colour": {
+  "item": "1075751169ffd4ba",
+  "reading": "ec5da2da5a3c6f31"
+ },
+ "yahya-2020/d-45-sensory#odour": {
+  "item": "f4abb657b7396323",
+  "reading": "1bc4b2d665417225"
+ },
+ "yahya-2020/d-45-sensory#texture": {
+  "item": "ea7a1f9cd6b52d3e",
+  "reading": "3f551c66eb2ef84c"
+ },
+ "yahya-2020/d-45-sensory#juiciness": {
+  "item": "c1c6168ca8957078",
+  "reading": "0cea6dd2c52fdbf5"
+ },
+ "yahya-2020/d-45-sensory#flavour": {
+  "item": "a166189f95c794df",
+  "reading": "b2739c7939960035"
+ },
+ "yahya-2020/d-45-sensory#mouthfeel": {
+  "item": "62a8cb8f00be664a",
+  "reading": "eefc032a2855cc7b"
+ },
+ "yahya-2020/d-45-sensory#overall_acceptability": {
+  "item": "d5876d88f5e2c2ca",
+  "reading": "0fed309eefd5aea7"
+ },
+ "yahya-2020/e-60-texture#hardness": {
+  "item": "8aa2ecc52d4d6a35",
+  "reading": "a030521eedf73b7d"
+ },
+ "yahya-2020/e-60-texture#springiness": {
+  "item": "a17b75af1f31690c",
+  "reading": "81cf803b3acd22ea"
+ },
+ "yahya-2020/e-60-texture#cohesiveness": {
+  "item": "b65efd28e37aa7c0",
+  "reading": "419a582de7f4c2c6"
+ },
+ "yahya-2020/e-60-texture#gumminess": {
+  "item": "f66179ad5f9f2ade",
+  "reading": "fe1f068e1d9d6ea8"
+ },
+ "yahya-2020/e-60-texture#chewiness": {
+  "item": "f720613ac65638ef",
+  "reading": "50d32976e2c17b05"
+ },
+ "yahya-2020/e-60-sensory#colour": {
+  "item": "1cff0cc19b6e32a0",
+  "reading": "cf87e4ade80649e5"
+ },
+ "yahya-2020/e-60-sensory#odour": {
+  "item": "b6ee306706cceaf0",
+  "reading": "339322f3d3846cc0"
+ },
+ "yahya-2020/e-60-sensory#texture": {
+  "item": "da9a4bb47680aec2",
+  "reading": "7844ff3a21c70377"
+ },
+ "yahya-2020/e-60-sensory#juiciness": {
+  "item": "57899d3a52eaaa61",
+  "reading": "4e21b3cfd013da75"
+ },
+ "yahya-2020/e-60-sensory#flavour": {
+  "item": "a9ca8035f6f5fa17",
+  "reading": "d279ef15d0dd4c02"
+ },
+ "yahya-2020/e-60-sensory#mouthfeel": {
+  "item": "00938b7c864ef94f",
+  "reading": "96123775a61190cb"
+ },
+ "yahya-2020/e-60-sensory#overall_acceptability": {
+  "item": "30fb8c0ad5fa4d49",
+  "reading": "e4e980c171a2be3f"
+ },
+ "yahya-2020/sausage": {
+  "item": "32fa0f614fb59e9a",
+  "reading": "b5e49e4bd21d2458"
+ },
+ "yu-2026/cap-texture#hardness": {
+  "item": "da7b34a623b18a3b",
+  "reading": "82dba1b256868461"
+ },
+ "yu-2026/cap-texture#chewiness": {
+  "item": "d3d2be11675f95f4",
+  "reading": "6a14970a274a9879"
+ },
+ "yu-2026/harvest-size#cap_diameter": {
+  "item": "e2e0544be6d005a1",
+  "reading": "4e80016627fcb628"
+ },
+ "yu-2026/harvest-size#stem_length": {
+  "item": "d44bdf81b968d958",
+  "reading": "5db2040086299376"
+ },
+ "yu-2026/harvest-size#stem_diameter": {
+  "item": "72def7578f15878f",
+  "reading": "2960451916440ca9"
+ },
+ "yu-2026/colour": {
+  "item": "4f3bc9667e575b63",
+  "reading": "a9b55182a505e5fe"
+ }
+}

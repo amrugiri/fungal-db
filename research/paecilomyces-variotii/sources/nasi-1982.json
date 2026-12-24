@@ -1,0 +1,196 @@
+{
+ "source": {
+  "id": "nasi-1982",
+  "kind": "journal",
+  "authors": "Näsi M",
+  "year": 1982,
+  "title": "Nutritive value of Eurolysine bacterial protein and Pekilo protein for growing pigs",
+  "venue": "Journal of the Scientific Agricultural Society of Finland (now Agricultural and Food Science)",
+  "doi": "10.23986/afsci.72105",
+  "url": "https://doi.org/10.23986/afsci.72105",
+  "access": "full_text",
+  "read_at": "https://journal.fi/afs/article/download/72105/33901",
+  "funding": "Berner Oy (acknowledged for financial support)"
+ },
+ "sets": [
+  {
+   "id": "nasi-1982/composition",
+   "kind": "composition",
+   "material": "biomass_ingredient",
+   "basis": "dry_weight",
+   "locator": "Table 2, Pekilo column",
+   "record": {
+    "strain_or_product": "Pekilo protein, Finnish feed product; strain and growth medium of this batch not stated",
+    "protein_method": "crude protein, official procedures",
+    "nitrogen_factor": "not stated"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 49.5,
+     "unit": "%",
+     "quote": "Crude protein 49.5"
+    },
+    {
+     "key": "fat",
+     "value": 4.1,
+     "unit": "%",
+     "quote": "Ether extract, HCl 4.1"
+    },
+    {
+     "key": "ash",
+     "value": 6.2,
+     "unit": "%",
+     "quote": "Ash 6.2"
+    }
+   ]
+  },
+  {
+   "id": "nasi-1982/amino-acids",
+   "kind": "amino_acids",
+   "material": "biomass_ingredient",
+   "basis": "per_100g_protein",
+   "locator": "Table 2, Pekilo column, amino acids g/16 g N",
+   "record": {
+    "strain_or_product": "Pekilo protein, Finnish feed product; strain and growth medium of this batch not stated",
+    "hydrolysis_method": "not stated here; gas chromatography"
+   },
+   "rows": [
+    {
+     "key": "alanine",
+     "value": 5.6,
+     "unit": "g/16 g N",
+     "quote": "Alanine 5.6"
+    },
+    {
+     "key": "arginine",
+     "value": 4.6,
+     "unit": "g/16 g N",
+     "quote": "Arginine 4.6"
+    },
+    {
+     "key": "aspartic_acid",
+     "value": 7.1,
+     "unit": "g/16 g N",
+     "quote": "Aspartic acid 7.1"
+    },
+    {
+     "key": "glutamic_acid",
+     "value": 11.5,
+     "unit": "g/16 g N",
+     "quote": "Glutamic acid 11.5"
+    },
+    {
+     "key": "glycine",
+     "value": 4.2,
+     "unit": "g/16 g N",
+     "quote": "Glycine 4.2"
+    },
+    {
+     "key": "histidine",
+     "value": 1.2,
+     "unit": "g/16 g N",
+     "quote": "Histidine 1.2"
+    },
+    {
+     "key": "isoleucine",
+     "value": 3.5,
+     "unit": "g/16 g N",
+     "quote": "Isoleucine 3.5"
+    },
+    {
+     "key": "leucine",
+     "value": 6.1,
+     "unit": "g/16 g N",
+     "quote": "Leucine 6.1"
+    },
+    {
+     "key": "lysine",
+     "value": 5.5,
+     "unit": "g/16 g N",
+     "quote": "Lysine 5.5"
+    },
+    {
+     "key": "methionine",
+     "value": 0.5,
+     "unit": "g/16 g N",
+     "quote": "Methionine 0.5"
+    },
+    {
+     "key": "phenylalanine",
+     "value": 3.3,
+     "unit": "g/16 g N",
+     "quote": "Phenylalanine 3.3"
+    },
+    {
+     "key": "proline",
+     "value": 3.5,
+     "unit": "g/16 g N",
+     "quote": "Proline 3.5"
+    },
+    {
+     "key": "serine",
+     "value": 3.7,
+     "unit": "g/16 g N",
+     "quote": "Serine 3.7"
+    },
+    {
+     "key": "threonine",
+     "value": 3.7,
+     "unit": "g/16 g N",
+     "quote": "Threonine 3.7"
+    },
+    {
+     "key": "tyrosine",
+     "value": 2.7,
+     "unit": "g/16 g N",
+     "quote": "Tyrosine 2.7"
+    },
+    {
+     "key": "valine",
+     "value": 4.3,
+     "unit": "g/16 g N",
+     "quote": "Valine 4.3"
+    }
+   ]
+  },
+  {
+   "id": "nasi-1982/digestibility-pigs",
+   "kind": "protein_quality",
+   "material": "biomass_ingredient",
+   "basis": "not_applicable",
+   "locator": "Results, p. 265, digestibilities for Pekilo",
+   "record": {
+    "strain_or_product": "Pekilo protein, Finnish feed product; strain and growth medium of this batch not stated",
+    "reference_pattern": "not applicable",
+    "age_group": "not applicable (animal feed trial)",
+    "digestibility_method": "crude protein digestibility calculated by regression from two levels of supplementation, total collection",
+    "subjects": "six growing pigs, a feed trial",
+    "funding": "Berner Oy"
+   },
+   "rows": [
+    {
+     "key": "digestibility",
+     "value": 74.8,
+     "unit": "%",
+     "quote": "The corresponding digestibilities for Pekilo were: crude protein 74.8 %, ether extract 28.5 % and NFE 79.4 %."
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "rejected": [
+  {
+   "what": "Biological value 65.8 (Table 4)",
+   "why": "It belongs to a pig diet of 86 % barley and 13 % Pekilo, not to Pekilo."
+  },
+  {
+   "what": "True protein 44.3 %, crude fibre 7.3 %, NFE 35.8 %",
+   "why": "No fields for them; crude fibre is not dietary fibre."
+  },
+  {
+   "what": "Ether extract without acid 1.2 %",
+   "why": "The table prints two fat values; the one after HCl hydrolysis is kept."
+  }
+ ]
+}

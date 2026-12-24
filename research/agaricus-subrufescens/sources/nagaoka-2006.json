@@ -1,0 +1,34 @@
+{
+ "source": {
+  "id": "nagaoka-2006",
+  "kind": "journal",
+  "authors": "Nagaoka MH, Nagaoka H, Kondo K, Akiyama H, Maitani T",
+  "year": 2006,
+  "title": "Measurement of a Genotoxic Hydrazine, Agaritine, and Its Derivatives by HPLC with Fluorescence Derivatization in the Agaricus Mushroom and Its Products",
+  "venue": "Chemical and Pharmaceutical Bulletin 54(6):922-924",
+  "doi": "10.1248/cpb.54.922",
+  "url": "https://doi.org/10.1248/cpb.54.922",
+  "access": "full_text",
+  "read_at": "https://www.jstage.jst.go.jp/article/cpb/54/6/54_6_922/_pdf",
+  "funding": "Ministry of Health, Labour and Welfare of Japan"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "nagaoka-2006/agaritine",
+   "field": "safety_note",
+   "value": "Agaritine: 685, 112 and 731 μg/g dry weight in three samples of A. blazei; the same test found 1836 μg/g in the button mushroom",
+   "record": {
+    "material": "fruiting_body, freeze-dried powder"
+   },
+   "quote": "Sample A of A. blazei MURRILL N.D.a) 685±46 N.D. N.D. … Sample B of A. blazei MURRILL N.D. 112±10 N.D. N.D. … Sample C of A. blazei MURRILL N.D. 731±21 N.D. N.D. … A. bisporus N.D. 1836±157 N.D. N.D.",
+   "locator": "Table 1, column AGT; dry weight stated in the text below it"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Products A, B and C",
+   "why": "Health food products, not the mushroom"
+  }
+ ]
+}

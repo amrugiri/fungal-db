@@ -1,0 +1,286 @@
+{
+ "source": {
+  "id": "tokarczyk-2023",
+  "kind": "journal",
+  "authors": "Grzegorz Tokarczyk et al.",
+  "year": 2023,
+  "title": "Effect of Oyster Mushroom Addition on Improving the Sensory Properties, Nutritional Value and Increasing the Antioxidant Potential of Carp Meat Burgers",
+  "venue": "Molecules",
+  "doi": "10.3390/molecules28196975",
+  "url": "https://doi.org/10.3390/molecules28196975",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10574427/fullTextXML",
+  "funding": "European Union, European Maritime and Fisheries Fund, Fisheries and the Sea 2014-2020"
+ },
+ "sets": [
+  {
+   "id": "tokarczyk-2023/sensory-p5",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 10, column P5",
+   "record": {
+    "preparation": "Fried carp burger in which 5% of the mix is steamed, crushed P. ostreatus in place of fish; carp is the main ingredient (80%)",
+    "columns": "P0, P5, P10, P15, P20",
+    "panel_size": "7",
+    "panel_type": "trained",
+    "scale_min": "1",
+    "scale_max": "5",
+    "scale_words": "1 very undesirable, 2 undesirable, 3 neither undesirable nor desirable, 4 desirable, 5 very desirable (table title); the methods give 1 poor to 5 very good for all but overall acceptability",
+    "comparison_samples": "the same burger with 0, 5, 10, 15 and 20% mushroom"
+   },
+   "rows": [
+    {
+     "key": "general_appearance",
+     "value": 4.57,
+     "unit": "score",
+     "sd": 0.53,
+     "quote": "General appearance | 4.00 ± 0.82 a | 4.57 ± 0.53 b | 4.86 ± 0.38 c | 5.00 ± 0.00 c | 4.14 ± 0.90 a"
+    },
+    {
+     "key": "color",
+     "value": 3.86,
+     "unit": "score",
+     "sd": 0.69,
+     "quote": "Color | 4.00 ± 0.82 a | 3.86 ± 0.69 a | 4.57 ± 0.53 b | 5.00 ± 0.00 c | 3.86 ± 0.90 a"
+    },
+    {
+     "key": "taste",
+     "value": 4.28,
+     "unit": "score",
+     "sd": 0.65,
+     "quote": "Taste | 4.14 ± 0.38 b | 4.28 ± 0.65 b | 4.71 ± 0.49 c | 4.86 ± 0.38 c | 3.86 ± 0.69 a"
+    },
+    {
+     "key": "smell",
+     "value": 4.57,
+     "unit": "score",
+     "sd": 0.53,
+     "quote": "Smell | 4.28 ± 0.49 a | 4.57 ± 0.53 a | 5.00 ± 0.00 b | 5.00 ± 0.00 b | 4.43 ± 0.53 a"
+    },
+    {
+     "key": "texture",
+     "value": 4.07,
+     "unit": "score",
+     "sd": 0.61,
+     "quote": "Texture | 3.86 ± 0.69 a | 4.07 ± 0.61 a | 4.71 ± 0.42 b | 4.86 ± 0.38 b | 3.85 ± 0.69 a"
+    },
+    {
+     "key": "overall_acceptability",
+     "value": 4.14,
+     "unit": "score",
+     "sd": 0.38,
+     "quote": "Overall acceptability | 4.00 ± 0.58 b | 4.14 ± 0.38 b | 4.86 ± 0.38 c | 5.00 ± 0.00 c | 3.57 ± 0.53 a"
+    }
+   ]
+  },
+  {
+   "id": "tokarczyk-2023/sensory-p10",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 10, column P10",
+   "record": {
+    "preparation": "Fried carp burger in which 10% of the mix is steamed, crushed P. ostreatus in place of fish; carp is the main ingredient (75%)",
+    "columns": "P0, P5, P10, P15, P20",
+    "panel_size": "7",
+    "panel_type": "trained",
+    "scale_min": "1",
+    "scale_max": "5",
+    "scale_words": "1 very undesirable, 2 undesirable, 3 neither undesirable nor desirable, 4 desirable, 5 very desirable (table title); the methods give 1 poor to 5 very good for all but overall acceptability",
+    "comparison_samples": "the same burger with 0, 5, 10, 15 and 20% mushroom"
+   },
+   "rows": [
+    {
+     "key": "general_appearance",
+     "value": 4.86,
+     "unit": "score",
+     "sd": 0.38,
+     "quote": "General appearance | 4.00 ± 0.82 a | 4.57 ± 0.53 b | 4.86 ± 0.38 c | 5.00 ± 0.00 c | 4.14 ± 0.90 a"
+    },
+    {
+     "key": "color",
+     "value": 4.57,
+     "unit": "score",
+     "sd": 0.53,
+     "quote": "Color | 4.00 ± 0.82 a | 3.86 ± 0.69 a | 4.57 ± 0.53 b | 5.00 ± 0.00 c | 3.86 ± 0.90 a"
+    },
+    {
+     "key": "taste",
+     "value": 4.71,
+     "unit": "score",
+     "sd": 0.49,
+     "quote": "Taste | 4.14 ± 0.38 b | 4.28 ± 0.65 b | 4.71 ± 0.49 c | 4.86 ± 0.38 c | 3.86 ± 0.69 a"
+    },
+    {
+     "key": "smell",
+     "value": 5,
+     "unit": "score",
+     "sd": 0,
+     "quote": "Smell | 4.28 ± 0.49 a | 4.57 ± 0.53 a | 5.00 ± 0.00 b | 5.00 ± 0.00 b | 4.43 ± 0.53 a"
+    },
+    {
+     "key": "texture",
+     "value": 4.71,
+     "unit": "score",
+     "sd": 0.42,
+     "quote": "Texture | 3.86 ± 0.69 a | 4.07 ± 0.61 a | 4.71 ± 0.42 b | 4.86 ± 0.38 b | 3.85 ± 0.69 a"
+    },
+    {
+     "key": "overall_acceptability",
+     "value": 4.86,
+     "unit": "score",
+     "sd": 0.38,
+     "quote": "Overall acceptability | 4.00 ± 0.58 b | 4.14 ± 0.38 b | 4.86 ± 0.38 c | 5.00 ± 0.00 c | 3.57 ± 0.53 a"
+    }
+   ]
+  },
+  {
+   "id": "tokarczyk-2023/sensory-p15",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 10, column P15",
+   "record": {
+    "preparation": "Fried carp burger in which 15% of the mix is steamed, crushed P. ostreatus in place of fish; carp is the main ingredient (70%)",
+    "columns": "P0, P5, P10, P15, P20",
+    "panel_size": "7",
+    "panel_type": "trained",
+    "scale_min": "1",
+    "scale_max": "5",
+    "scale_words": "1 very undesirable, 2 undesirable, 3 neither undesirable nor desirable, 4 desirable, 5 very desirable (table title); the methods give 1 poor to 5 very good for all but overall acceptability",
+    "comparison_samples": "the same burger with 0, 5, 10, 15 and 20% mushroom"
+   },
+   "rows": [
+    {
+     "key": "general_appearance",
+     "value": 5,
+     "unit": "score",
+     "sd": 0,
+     "quote": "General appearance | 4.00 ± 0.82 a | 4.57 ± 0.53 b | 4.86 ± 0.38 c | 5.00 ± 0.00 c | 4.14 ± 0.90 a"
+    },
+    {
+     "key": "color",
+     "value": 5,
+     "unit": "score",
+     "sd": 0,
+     "quote": "Color | 4.00 ± 0.82 a | 3.86 ± 0.69 a | 4.57 ± 0.53 b | 5.00 ± 0.00 c | 3.86 ± 0.90 a"
+    },
+    {
+     "key": "taste",
+     "value": 4.86,
+     "unit": "score",
+     "sd": 0.38,
+     "quote": "Taste | 4.14 ± 0.38 b | 4.28 ± 0.65 b | 4.71 ± 0.49 c | 4.86 ± 0.38 c | 3.86 ± 0.69 a"
+    },
+    {
+     "key": "smell",
+     "value": 5,
+     "unit": "score",
+     "sd": 0,
+     "quote": "Smell | 4.28 ± 0.49 a | 4.57 ± 0.53 a | 5.00 ± 0.00 b | 5.00 ± 0.00 b | 4.43 ± 0.53 a"
+    },
+    {
+     "key": "texture",
+     "value": 4.86,
+     "unit": "score",
+     "sd": 0.38,
+     "quote": "Texture | 3.86 ± 0.69 a | 4.07 ± 0.61 a | 4.71 ± 0.42 b | 4.86 ± 0.38 b | 3.85 ± 0.69 a"
+    },
+    {
+     "key": "overall_acceptability",
+     "value": 5,
+     "unit": "score",
+     "sd": 0,
+     "quote": "Overall acceptability | 4.00 ± 0.58 b | 4.14 ± 0.38 b | 4.86 ± 0.38 c | 5.00 ± 0.00 c | 3.57 ± 0.53 a"
+    }
+   ]
+  },
+  {
+   "id": "tokarczyk-2023/sensory-p20",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 10, column P20",
+   "record": {
+    "preparation": "Fried carp burger in which 20% of the mix is steamed, crushed P. ostreatus in place of fish; carp is the main ingredient (65%)",
+    "columns": "P0, P5, P10, P15, P20",
+    "panel_size": "7",
+    "panel_type": "trained",
+    "scale_min": "1",
+    "scale_max": "5",
+    "scale_words": "1 very undesirable, 2 undesirable, 3 neither undesirable nor desirable, 4 desirable, 5 very desirable (table title); the methods give 1 poor to 5 very good for all but overall acceptability",
+    "comparison_samples": "the same burger with 0, 5, 10, 15 and 20% mushroom"
+   },
+   "rows": [
+    {
+     "key": "general_appearance",
+     "value": 4.14,
+     "unit": "score",
+     "sd": 0.9,
+     "quote": "General appearance | 4.00 ± 0.82 a | 4.57 ± 0.53 b | 4.86 ± 0.38 c | 5.00 ± 0.00 c | 4.14 ± 0.90 a"
+    },
+    {
+     "key": "color",
+     "value": 3.86,
+     "unit": "score",
+     "sd": 0.9,
+     "quote": "Color | 4.00 ± 0.82 a | 3.86 ± 0.69 a | 4.57 ± 0.53 b | 5.00 ± 0.00 c | 3.86 ± 0.90 a"
+    },
+    {
+     "key": "taste",
+     "value": 3.86,
+     "unit": "score",
+     "sd": 0.69,
+     "quote": "Taste | 4.14 ± 0.38 b | 4.28 ± 0.65 b | 4.71 ± 0.49 c | 4.86 ± 0.38 c | 3.86 ± 0.69 a"
+    },
+    {
+     "key": "smell",
+     "value": 4.43,
+     "unit": "score",
+     "sd": 0.53,
+     "quote": "Smell | 4.28 ± 0.49 a | 4.57 ± 0.53 a | 5.00 ± 0.00 b | 5.00 ± 0.00 b | 4.43 ± 0.53 a"
+    },
+    {
+     "key": "texture",
+     "value": 3.85,
+     "unit": "score",
+     "sd": 0.69,
+     "quote": "Texture | 3.86 ± 0.69 a | 4.07 ± 0.61 a | 4.71 ± 0.42 b | 4.86 ± 0.38 b | 3.85 ± 0.69 a"
+    },
+    {
+     "key": "overall_acceptability",
+     "value": 3.57,
+     "unit": "score",
+     "sd": 0.53,
+     "quote": "Overall acceptability | 4.00 ± 0.58 b | 4.14 ± 0.38 b | 4.86 ± 0.38 c | 5.00 ± 0.00 c | 3.57 ± 0.53 a"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "tokarczyk-2023/carp-burger",
+   "field": "analogue_study",
+   "value": "Fried carp burgers with 5 to 20% steamed P. ostreatus in place of fish",
+   "record": {
+    "product_type": "fish burger, part of the fish replaced",
+    "form_used": "steamed and crushed fruiting bodies",
+    "inclusion_level": "5, 10, 15 and 20%",
+    "main_result": "The 15% burger had the best panel scores; at 20% the scores fell"
+   },
+   "quote": "The sample comprising the one-piece set in quadrant II is P15, which had the best sensory ratings and FRAP activity.",
+   "locator": "Section on principal component analysis; Table 10"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Taste, smell and texture profiles, Figures 6-8",
+   "why": "Shown only as graphs"
+  },
+  {
+   "what": "P0 burger",
+   "why": "Holds no mushroom"
+  }
+ ]
+}

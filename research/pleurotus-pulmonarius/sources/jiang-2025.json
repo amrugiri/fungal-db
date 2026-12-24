@@ -1,0 +1,240 @@
+{
+ "source": {
+  "id": "jiang-2025",
+  "kind": "journal",
+  "authors": "Hao Jiang, Lei Gao, Xin Hu, Junsheng Fu, Junli Zhang",
+  "year": 2025,
+  "title": "Identification and Nutrient Composition of a Wild Pleurotus pulmonarius Strain from Tibet, and the Antioxidant and Cytotoxic Activities of Polysaccharides from This Fungus",
+  "venue": "Foods 14(7): 1198",
+  "doi": "10.3390/foods14071198",
+  "url": "https://doi.org/10.3390/foods14071198",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11989227/fullTextXML",
+  "access": "full_text",
+  "funding": "Key Development Project of the Science and Technology Department of Tibet, XZ202301ZY0013N and XZ202001ZY0041N"
+ },
+ "sets": [
+  {
+   "id": "jiang-2025/composition",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 1, column P. pulmonarius, from the row \"Moisture (g) (dry)\" down; unit from the column heading \"Content (g/100 g)\"",
+   "record": {
+    "strain_or_product": "P. pulmonarius strain X21185, isolated in the wild in Tibet and identified by ITS sequence; cultivated fruiting bodies",
+    "protein_method": "Kjeldahl, AOAC",
+    "nitrogen_factor": "not stated",
+    "note": "Dried fruiting bodies; the row \"Moisture (g) (dry)\" shows the powder still held 9.50 g water per 100 g"
+   },
+   "rows": [
+    {
+     "key": "moisture",
+     "value": 9.5,
+     "unit": "g/100 g",
+     "quote": "Moisture (g) (dry) 9.50 6.46 9.16 11.40 -"
+    },
+    {
+     "key": "protein",
+     "value": 26.3,
+     "unit": "g/100 g",
+     "quote": "Crude protein (g) 26.30 17.06 19.15 28.50 12.04"
+    },
+    {
+     "key": "fat",
+     "value": 1.3,
+     "unit": "g/100 g",
+     "quote": "Fat(g) 1.30 1.21 0.56 1.40 8.60"
+    },
+    {
+     "key": "fibre",
+     "value": 41.8,
+     "unit": "g/100 g",
+     "quote": "Dietary fiber (g) 41.80 23.63 27.50 34.00 0"
+    },
+    {
+     "key": "ash",
+     "value": 8.0,
+     "unit": "g/100 g",
+     "quote": "Ash (g) 8.00 7.82 6.40 10.20 0.90"
+    },
+    {
+     "key": "sodium",
+     "value": 16.1,
+     "unit": "mg/100 g",
+     "quote": "Na (mg) 16.10 - - 13.00 131.50"
+    }
+   ]
+  },
+  {
+   "id": "jiang-2025/amino-acids",
+   "kind": "amino_acids",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 2, column P. pulmonarius (dried fruiting bodies, as in Table 1)",
+   "record": {
+    "strain_or_product": "P. pulmonarius strain X21185, isolated in the wild in Tibet and identified by ITS sequence; cultivated fruiting bodies",
+    "hydrolysis_method": "6 mol/L HCl with 5 mg/mL phenol, 110 °C, 22 h; analyzer L-8900 (section 2.5)"
+   },
+   "rows": [
+    {
+     "key": "isoleucine",
+     "value": 0.57,
+     "unit": "g/100 g",
+     "quote": "EAAs (essential amino acids) Ile 0.57 0.53 0.49 0.65"
+    },
+    {
+     "key": "valine",
+     "value": 0.98,
+     "unit": "g/100 g",
+     "quote": "Val 0.98 0.83 0.93 0.64"
+    },
+    {
+     "key": "lysine",
+     "value": 1.29,
+     "unit": "g/100 g",
+     "quote": "Lys 1.29 0.10 1.16 0.85"
+    },
+    {
+     "key": "leucine",
+     "value": 1.17,
+     "unit": "g/100 g",
+     "quote": "Leu 1.17 1.23 1.02 1.05"
+    },
+    {
+     "key": "phenylalanine",
+     "value": 0.82,
+     "unit": "g/100 g",
+     "quote": "Phe 0.82 0.61 0.69 0.65"
+    },
+    {
+     "key": "threonine",
+     "value": 1.03,
+     "unit": "g/100 g",
+     "quote": "Thr 1.03 0.78 0.93 0.59"
+    },
+    {
+     "key": "arginine",
+     "value": 1.33,
+     "unit": "g/100 g",
+     "quote": "NEAA (nonessential amino acid) Arg 1.33 0.11 0.89 0.74"
+    },
+    {
+     "key": "histidine",
+     "value": 0.5,
+     "unit": "g/100 g",
+     "quote": "His 0.50 0.35 0.41 0.27"
+    },
+    {
+     "key": "tyrosine",
+     "value": 0.43,
+     "unit": "g/100 g",
+     "quote": "Tyr 0.43 0.58 0.4 0.50"
+    },
+    {
+     "key": "alanine",
+     "value": 1.24,
+     "unit": "g/100 g",
+     "quote": "Ala 1.24 0.14 1.14 0.66"
+    },
+    {
+     "key": "proline",
+     "value": 0.86,
+     "unit": "g/100 g",
+     "quote": "Pro 0.86 0.71 0.78 0.34"
+    },
+    {
+     "key": "serine",
+     "value": 1.15,
+     "unit": "g/100 g",
+     "quote": "Ser 1.15 0.75 1.08 0.91"
+    },
+    {
+     "key": "glutamic_acid",
+     "value": 4.68,
+     "unit": "g/100 g",
+     "quote": "Glu 4.68 2.31 3.81 1.59"
+    },
+    {
+     "key": "glycine",
+     "value": 0.98,
+     "unit": "g/100 g",
+     "quote": "Gly 0.98 0.87 0.99 0.39"
+    },
+    {
+     "key": "aspartic_acid",
+     "value": 2.17,
+     "unit": "g/100 g",
+     "quote": "Asp 2.17 1.47 1.72 1.21"
+    },
+    {
+     "key": "total_essential",
+     "value": 5.86,
+     "unit": "g/100 g",
+     "quote": "EAAs (essential amino acids) 5.86 4.08 5.22 4.93"
+    },
+    {
+     "key": "total",
+     "value": 19.2,
+     "unit": "g/100 g",
+     "quote": "TAA (total amino acid) 19.20 11.37 16.4 12.04"
+    },
+    {
+     "key": "methionine",
+     "value": null,
+     "text": "not detected",
+     "unit": "g/100 g",
+     "quote": "Met - - - 0.33 … -: Not detected."
+    },
+    {
+     "key": "tryptophan",
+     "value": null,
+     "text": "not detected",
+     "unit": "g/100 g",
+     "quote": "Trp - - - 0.19 … -: Not detected."
+    },
+    {
+     "key": "cysteine",
+     "value": null,
+     "text": "not detected",
+     "unit": "g/100 g",
+     "quote": "Cys - - - 0.50 … -: Not detected."
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "jiang-2025/shape",
+   "field": "morphology",
+   "value": "Cap half-round, scalloped, kidney-shaped, shell-shaped or round, white and smooth in this strain; gills fairly dense and of different lengths; stem short or absent, often at the side; flesh tough and white",
+   "record": {
+    "structure": "whole mushroom"
+   },
+   "quote": "The pileus was semi-circular, scalloped, kidney-shaped, shell-shaped, or round. The edges of the lamellae initially curled inward, but later flattened out. The center was slightly depressed or had a slightly stipe appearance, was white, and had a smooth surface. The gills were somewhat dense, short, extended, and varied in length. The stem was short or absent, and often found on the side. The flesh was tough and white to milky white (Figure 1a).",
+   "locator": "Section 3.1"
+  },
+  {
+   "id": "jiang-2025/colour",
+   "field": "morphology",
+   "value": "P. pulmonarius is generally not white; this wild strain is",
+   "record": {
+    "structure": "whole mushroom"
+   },
+   "quote": "The appearance of traditional P. pulmonarius is generally displayed as a non-white color.",
+   "locator": "Section 3.1"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Other columns of Tables 1 and 2",
+   "why": "Other species and egg, copied from other papers"
+  },
+  {
+   "what": "Moisture (%) (fresh) 94.40",
+   "why": "Fresh basis; does not belong in the dried set"
+  },
+  {
+   "what": "Total sugar 7.10 g",
+   "why": "No matching key: \"sugars\" would read as free sugars"
+  }
+ ]
+}

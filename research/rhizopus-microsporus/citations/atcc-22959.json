@@ -1,0 +1,17 @@
+{
+  "id": "atcc-22959",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2026-12-23",
+  "findings": [
+    "Opened the page itself (https://www.atcc.org/products/22959, HTTP 200). Page title: 'Rhizopus microsporus var. oligosporus (Saito) Schipper et Stalpers - 22959 | ATCC'. It is the exact strain: catalogue number 22959. Strain designation on the page: NRRL 2710 [CBS 338.62, IFO 8631, IMI 174457, Scholer M 140], Type strain No.",
+    "The page's classification line reads 'Fungi, Dikarya, Basidiomycota, Agaricomycotina, Agaricomycetes, Agaricomycetidae, Boletales, Rhizopogonaceae, Rhizopogon', which is wrong for this organism. The source file already lists this under 'rejected'; confirmed it is on the page.",
+    "A catalogue page carries no publication date. 'Year 2026' in the source is the date it was read, 2026-12-23. No DOI, retraction check not applicable. Not peer reviewed (catalogue)."
+  ]
+}

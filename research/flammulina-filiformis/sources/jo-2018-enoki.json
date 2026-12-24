@@ -1,0 +1,285 @@
+{
+ "source": {
+  "id": "jo-2018-enoki",
+  "kind": "journal",
+  "authors": "Jo K, Lee J, Jung S",
+  "year": 2018,
+  "title": "Quality characteristics of low-salt chicken sausage supplemented with a winter mushroom powder",
+  "venue": "Korean Journal for Food Science of Animal Resources 38(4), 768-779",
+  "doi": "10.5851/kosfa.2018.e15",
+  "url": "https://doi.org/10.5851/kosfa.2018.e15",
+  "access": "full_text",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6131377/",
+  "funding": "Rural Development Administration, Korea (PJ01225401)"
+ },
+ "sets": [
+  {
+   "id": "jo-2018-enoki/control-texture",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 3, row WMP 0",
+   "record": {
+    "preparation": "low-salt chicken sausage, no phosphate, no enoki",
+    "instrument": "A-XT2, Stable Micro Systems",
+    "test_settings": "2 × 2 × 1.5 cm, 70 mm probe, two cycles of 70% compression at 2 mm/s; one standard error per property, shared by all four sausages: hardness 1.850, springiness 0.011, cohesiveness 0.006",
+    "comparison_samples": "sausage with phosphate and no enoki; sausages with 0.5% or 1% enoki powder and no phosphate"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 75.98,
+     "unit": "N",
+     "quote": "WMP 0 | 75.98a | 0.74a | 0.30a | 22.38a | 16.64a"
+    },
+    {
+     "key": "springiness",
+     "value": 0.74,
+     "unit": "",
+     "quote": "WMP 0 | 75.98a | 0.74a | 0.30a | 22.38a | 16.64a"
+    },
+    {
+     "key": "cohesiveness",
+     "value": 0.3,
+     "unit": "",
+     "quote": "WMP 0 | 75.98a | 0.74a | 0.30a | 22.38a | 16.64a"
+    }
+   ]
+  },
+  {
+   "id": "jo-2018-enoki/control-panel",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 4, row WMP 0",
+   "record": {
+    "preparation": "low-salt chicken sausage, reheated at 180 °C for 3 min, no phosphate, no enoki",
+    "panel_size": "20",
+    "panel_type": "not stated",
+    "scale_min": "1",
+    "scale_max": "9",
+    "scale_words": "1 strongly dislike, 9 strongly like",
+    "comparison_samples": "sausages with phosphate, with neither, and with 0.5% or 1% enoki powder"
+   },
+   "rows": [
+    {
+     "key": "colour",
+     "value": 5.26,
+     "unit": "",
+     "quote": "WMP 0 | 5.26 | 6.00 | 6.04 | 6.00 | 5.96"
+    },
+    {
+     "key": "flavour",
+     "value": 6.0,
+     "unit": "",
+     "quote": "WMP 0 | 5.26 | 6.00 | 6.04 | 6.00 | 5.96"
+    },
+    {
+     "key": "taste",
+     "value": 6.04,
+     "unit": "",
+     "quote": "WMP 0 | 5.26 | 6.00 | 6.04 | 6.00 | 5.96"
+    },
+    {
+     "key": "texture",
+     "value": 6.0,
+     "unit": "",
+     "quote": "WMP 0 | 5.26 | 6.00 | 6.04 | 6.00 | 5.96"
+    },
+    {
+     "key": "overall_acceptability",
+     "value": 5.96,
+     "unit": "",
+     "quote": "WMP 0 | 5.26 | 6.00 | 6.04 | 6.00 | 5.96"
+    }
+   ]
+  },
+  {
+   "id": "jo-2018-enoki/phosphate-texture",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 3, row PC",
+   "record": {
+    "preparation": "low-salt chicken sausage, 0.3% sodium pyrophosphate, no enoki",
+    "instrument": "A-XT2, Stable Micro Systems",
+    "test_settings": "2 × 2 × 1.5 cm, 70 mm probe, two cycles of 70% compression at 2 mm/s; one standard error per property, shared by all four sausages: hardness 1.850, springiness 0.011, cohesiveness 0.006",
+    "comparison_samples": "sausage without phosphate or enoki: 75.98 N"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 73.93,
+     "unit": "N",
+     "quote": "PC | 73.93ab | 0.68b | 0.26b | 19.38b | 13.23b"
+    },
+    {
+     "key": "springiness",
+     "value": 0.68,
+     "unit": "",
+     "quote": "PC | 73.93ab | 0.68b | 0.26b | 19.38b | 13.23b"
+    },
+    {
+     "key": "cohesiveness",
+     "value": 0.26,
+     "unit": "",
+     "quote": "PC | 73.93ab | 0.68b | 0.26b | 19.38b | 13.23b"
+    }
+   ]
+  },
+  {
+   "id": "jo-2018-enoki/phosphate-panel",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 4, row PC",
+   "record": {
+    "preparation": "low-salt chicken sausage, reheated at 180 °C for 3 min, 0.3% sodium pyrophosphate, no enoki",
+    "panel_size": "20",
+    "panel_type": "not stated",
+    "scale_min": "1",
+    "scale_max": "9",
+    "scale_words": "1 strongly dislike, 9 strongly like",
+    "comparison_samples": "sausages with phosphate, with neither, and with 0.5% or 1% enoki powder"
+   },
+   "rows": [
+    {
+     "key": "colour",
+     "value": 5.3,
+     "unit": "",
+     "quote": "PC | 5.30 | 6.56 | 6.48 | 6.11 | 6.44"
+    },
+    {
+     "key": "flavour",
+     "value": 6.56,
+     "unit": "",
+     "quote": "PC | 5.30 | 6.56 | 6.48 | 6.11 | 6.44"
+    },
+    {
+     "key": "taste",
+     "value": 6.48,
+     "unit": "",
+     "quote": "PC | 5.30 | 6.56 | 6.48 | 6.11 | 6.44"
+    },
+    {
+     "key": "texture",
+     "value": 6.11,
+     "unit": "",
+     "quote": "PC | 5.30 | 6.56 | 6.48 | 6.11 | 6.44"
+    },
+    {
+     "key": "overall_acceptability",
+     "value": 6.44,
+     "unit": "",
+     "quote": "PC | 5.30 | 6.56 | 6.48 | 6.11 | 6.44"
+    }
+   ]
+  },
+  {
+   "id": "jo-2018-enoki/enoki-1pct-texture",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 3, row WMP 1.0",
+   "record": {
+    "preparation": "low-salt chicken sausage, 1% freeze-dried enoki powder",
+    "instrument": "A-XT2, Stable Micro Systems",
+    "test_settings": "2 × 2 × 1.5 cm, 70 mm probe, two cycles of 70% compression at 2 mm/s; one standard error per property, shared by all four sausages: hardness 1.850, springiness 0.011, cohesiveness 0.006",
+    "comparison_samples": "sausage without phosphate or enoki: 75.98 N"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 68.48,
+     "unit": "N",
+     "quote": "WMP 1.0 | 68.48b | 0.67b | 0.28ab | 19.34b | 13.04b"
+    },
+    {
+     "key": "springiness",
+     "value": 0.67,
+     "unit": "",
+     "quote": "WMP 1.0 | 68.48b | 0.67b | 0.28ab | 19.34b | 13.04b"
+    },
+    {
+     "key": "cohesiveness",
+     "value": 0.28,
+     "unit": "",
+     "quote": "WMP 1.0 | 68.48b | 0.67b | 0.28ab | 19.34b | 13.04b"
+    }
+   ]
+  },
+  {
+   "id": "jo-2018-enoki/enoki-1pct-panel",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 4, row WMP 1.0",
+   "record": {
+    "preparation": "low-salt chicken sausage, reheated at 180 °C for 3 min, 1% freeze-dried enoki powder",
+    "panel_size": "20",
+    "panel_type": "not stated",
+    "scale_min": "1",
+    "scale_max": "9",
+    "scale_words": "1 strongly dislike, 9 strongly like",
+    "comparison_samples": "sausages with phosphate, with neither, and with 0.5% or 1% enoki powder"
+   },
+   "rows": [
+    {
+     "key": "colour",
+     "value": 5.22,
+     "unit": "",
+     "quote": "WMP 1.0 | 5.22 | 5.48 | 5.41 | 6.15 | 5.59"
+    },
+    {
+     "key": "flavour",
+     "value": 5.48,
+     "unit": "",
+     "quote": "WMP 1.0 | 5.22 | 5.48 | 5.41 | 6.15 | 5.59"
+    },
+    {
+     "key": "taste",
+     "value": 5.41,
+     "unit": "",
+     "quote": "WMP 1.0 | 5.22 | 5.48 | 5.41 | 6.15 | 5.59"
+    },
+    {
+     "key": "texture",
+     "value": 6.15,
+     "unit": "",
+     "quote": "WMP 1.0 | 5.22 | 5.48 | 5.41 | 6.15 | 5.59"
+    },
+    {
+     "key": "overall_acceptability",
+     "value": 5.59,
+     "unit": "",
+     "quote": "WMP 1.0 | 5.22 | 5.48 | 5.41 | 6.15 | 5.59"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "jo-2018-enoki/study",
+   "field": "analogue_study",
+   "value": "Low-salt chicken sausages with 0.5 or 1% enoki powder: at 1% the sausage was softer than one with neither phosphate nor enoki",
+   "record": {
+    "product_type": "low-salt chicken sausage",
+    "form_used": "freeze-dried, ground fruiting body",
+    "inclusion_level": "0.5 and 1%",
+    "main_result": "Hardness 75.98 N without phosphate or enoki and 68.48 N with 1% enoki powder"
+   },
+   "quote": "Hardness, springiness, and chewiness significantly decreased with the increasing amount of WMP added (p<0.05). … WMP 0 | 75.98a | 0.74a | 0.30a | 22.38a | 16.64a … WMP 1.0 | 68.48b | 0.67b | 0.28ab | 19.34b | 13.04b",
+   "locator": "Text on Table 3; Table 3"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Table 1, composition of the powder",
+   "why": "the paper does not print whether the percentages are of dry weight; moisture (8.13%) is counted in the total"
+  },
+  {
+   "what": "Gumminess and chewiness, Table 3",
+   "why": "no unit is printed"
+  }
+ ]
+}

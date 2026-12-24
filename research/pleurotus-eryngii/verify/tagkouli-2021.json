@@ -1,0 +1,19 @@
+{
+ "reader": "verifier (blind second reader)",
+ "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8226524/fullTextXML",
+ "sets": {},
+ "facts": {
+  "tagkouli-2021/octenol-raw": {
+   "found": true,
+   "value": "P. eryngii strain CS3 on wheat straw: 1-octen-3-ol 491.6 ± 208.5 raw and 178.3 ± 29.1 roasted (180 °C, 10 min), μg/g fresh weight, equivalents of 4-methyl-2-pentanol (Table 3 heading)",
+   "quote": "1-octen-3-ol | 9.27 | 491.6 ± 208.5 | 178.3 ± 29.1 * | 341.4 ± 131.5 | 90.19 ± 16.59",
+   "agrees": true
+  },
+  "tagkouli-2021/roasted-3-methylbutanal": {
+   "found": true,
+   "value": "P. eryngii strain CS3 on wheat straw: 3-methylbutanal not detected raw, 14.94 ± 2.35 roasted (180 °C, 10 min), μg/g fresh weight, equivalents of 4-methyl-2-pentanol (Table 3 heading)",
+   "quote": "3-methylbutanal | 3.29 | n.d. | 14.94 ± 2.35 | n.d. | 7.10 ± 1.55",
+   "agrees": true
+  }
+ }
+}

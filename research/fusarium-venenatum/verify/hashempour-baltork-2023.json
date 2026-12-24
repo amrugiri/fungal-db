@@ -1,0 +1,183 @@
+{
+  "reader": "verifier (blind second reader)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10345705/fullTextXML",
+  "sets": {
+    "hashempour-baltork-2023/texture-plain": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Star-shaped nuggets of around 25 g, battered and breaded, fried at 180°C; coating removed before the test",
+        "instrument": "Stable Microsystems Texture Analyzer, Model TA.XT plus",
+        "test_settings": "Texture profile analysis; test cell 50 mm × 50 mm; crosshead speed 2 mm/s; 50% strain; distance 50 mm; return speed 2 mm/s; contact force 20 g",
+        "comparison_samples": "Chicken nugget (control): hardness 1.41 ± 0.14 kg, springiness 0.73 ± 0.12 mm, cohesiveness 0.58 ± 0.11, chewiness 0.59 ± 0.20 kg.mm"
+      },
+      "rows": {
+        "hardness": {
+          "value": 1.15,
+          "unit": "kg",
+          "sd": 0.08,
+          "quote": "Mycoprotein nugget | 1.15 ± 0.08b | 0.61 ± 0.09b | 0.42 ± 0.14b | 0.30 ± 0.17c"
+        },
+        "springiness": {
+          "value": 0.61,
+          "unit": "mm",
+          "sd": 0.09,
+          "quote": "Mycoprotein nugget | 1.15 ± 0.08b | 0.61 ± 0.09b | 0.42 ± 0.14b | 0.30 ± 0.17c"
+        },
+        "cohesiveness": {
+          "value": 0.42,
+          "unit": "",
+          "sd": 0.14,
+          "quote": "Mycoprotein nugget | 1.15 ± 0.08b | 0.61 ± 0.09b | 0.42 ± 0.14b | 0.30 ± 0.17c"
+        },
+        "chewiness": {
+          "value": 0.3,
+          "unit": "kg.mm",
+          "sd": 0.17,
+          "quote": "Mycoprotein nugget | 1.15 ± 0.08b | 0.61 ± 0.09b | 0.42 ± 0.14b | 0.30 ± 0.17c"
+        }
+      }
+    },
+    "hashempour-baltork-2023/nugget-plain": {
+      "material": "test_product",
+      "basis": "fresh_weight",
+      "record": {
+        "strain_or_product": "Mycoprotein nugget",
+        "protein_method": "official methods (AOCS, 2017)",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "moisture": {
+          "value": 56.1,
+          "unit": "%",
+          "sd": 1.8,
+          "quote": "Mycoprotein nugget | 56.1 ± 1.8b | 24.5 ± 0.8b | 13.00 ± 1.08b | 2.02 ± 0.8c | 3.70 ± 1.02b"
+        },
+        "protein": {
+          "value": 24.5,
+          "unit": "%",
+          "sd": 0.8,
+          "quote": "Mycoprotein nugget | 56.1 ± 1.8b | 24.5 ± 0.8b | 13.00 ± 1.08b | 2.02 ± 0.8c | 3.70 ± 1.02b"
+        },
+        "fat": {
+          "value": 13.0,
+          "unit": "%",
+          "sd": 1.08,
+          "quote": "Mycoprotein nugget | 56.1 ± 1.8b | 24.5 ± 0.8b | 13.00 ± 1.08b | 2.02 ± 0.8c | 3.70 ± 1.02b"
+        },
+        "ash": {
+          "value": 2.02,
+          "unit": "%",
+          "sd": 0.8,
+          "quote": "Mycoprotein nugget | 56.1 ± 1.8b | 24.5 ± 0.8b | 13.00 ± 1.08b | 2.02 ± 0.8c | 3.70 ± 1.02b"
+        }
+      }
+    },
+    "hashempour-baltork-2023/texture-carrageenan": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Star-shaped nuggets of around 25 g, battered and breaded, fried at 180°C; coating removed before the test",
+        "instrument": "Stable Microsystems Texture Analyzer, Model TA.XT plus",
+        "test_settings": "Texture profile analysis; test cell 50 mm × 50 mm; crosshead speed 2 mm/s; 50% strain; distance 50 mm; return speed 2 mm/s; contact force 20 g",
+        "comparison_samples": "Chicken nugget (control): hardness 1.41 ± 0.14 kg, springiness 0.73 ± 0.12 mm, cohesiveness 0.58 ± 0.11, chewiness 0.59 ± 0.20 kg.mm"
+      },
+      "rows": {
+        "hardness": {
+          "value": 1.37,
+          "unit": "kg",
+          "sd": 0.12,
+          "quote": "Optimized sample** | 1.37 ± 0.12a | 0.70 ± 0.19a | 0.56 ± 0.12a | 0.53 ± 0.21a"
+        },
+        "springiness": {
+          "value": 0.7,
+          "unit": "mm",
+          "sd": 0.19,
+          "quote": "Optimized sample** | 1.37 ± 0.12a | 0.70 ± 0.19a | 0.56 ± 0.12a | 0.53 ± 0.21a"
+        },
+        "cohesiveness": {
+          "value": 0.56,
+          "unit": "",
+          "sd": 0.12,
+          "quote": "Optimized sample** | 1.37 ± 0.12a | 0.70 ± 0.19a | 0.56 ± 0.12a | 0.53 ± 0.21a"
+        },
+        "chewiness": {
+          "value": 0.53,
+          "unit": "kg.mm",
+          "sd": 0.21,
+          "quote": "Optimized sample** | 1.37 ± 0.12a | 0.70 ± 0.19a | 0.56 ± 0.12a | 0.53 ± 0.21a"
+        }
+      }
+    },
+    "hashempour-baltork-2023/nugget-carrageenan": {
+      "material": "test_product",
+      "basis": "fresh_weight",
+      "record": {
+        "strain_or_product": "Optimized sample (mycoprotein nugget + 0.5% carrageenan)",
+        "protein_method": "official methods (AOCS, 2017)",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "moisture": {
+          "value": 57.9,
+          "unit": "%",
+          "sd": 1.9,
+          "quote": "Optimized sample** | 57.9 ± 1.9a, * | 24.1 ± 1.0b | 13.2 ± 1.2b | 2.1 ± 0.5b | 3.00 ± 1.05c"
+        },
+        "protein": {
+          "value": 24.1,
+          "unit": "%",
+          "sd": 1.0,
+          "quote": "Optimized sample** | 57.9 ± 1.9a, * | 24.1 ± 1.0b | 13.2 ± 1.2b | 2.1 ± 0.5b | 3.00 ± 1.05c"
+        },
+        "fat": {
+          "value": 13.2,
+          "unit": "%",
+          "sd": 1.2,
+          "quote": "Optimized sample** | 57.9 ± 1.9a, * | 24.1 ± 1.0b | 13.2 ± 1.2b | 2.1 ± 0.5b | 3.00 ± 1.05c"
+        },
+        "ash": {
+          "value": 2.1,
+          "unit": "%",
+          "sd": 0.5,
+          "quote": "Optimized sample** | 57.9 ± 1.9a, * | 24.1 ± 1.0b | 13.2 ± 1.2b | 2.1 ± 0.5b | 3.00 ± 1.05c"
+        }
+      }
+    },
+    "hashempour-baltork-2023/panel-optimum": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Star-shaped nuggets of around 25 g, battered and breaded, fried at 180°C; cut into 2 cm3 portions and served warm",
+        "panel_size": "11",
+        "panel_type": "trained consumers (males and females between 30 and 40 years)",
+        "scale_min": "1",
+        "scale_max": "7",
+        "scale_words": "1 (disliked much) to 7 (liked much)",
+        "comparison_samples": "the 13 other mycoprotein nugget formulas in Table 2 (scores 3 to 5); no chicken nugget score is given"
+      },
+      "rows": {
+        "overall_acceptability": {
+          "value": 5.1,
+          "unit": "",
+          "quote": "12 | 0 | 0.5 | 0 | 5.1"
+        }
+      }
+    }
+  },
+  "facts": {
+    "hashempour-baltork-2023/study": {
+      "found": true,
+      "value": "Mycoprotein from Fusarium venenatum replaced chicken breast in fried nuggets; the optimized nugget (mycoprotein nugget + 0.5% carrageenan) did not differ from the chicken nugget control in hardness, springiness, cohesiveness or chewiness (p > .05), while the mycoprotein nugget without carrageenan was lowest in all four.",
+      "record": {
+        "product_type": "nugget (chicken nugget substitute), battered, breaded and fried at 180°C",
+        "form_used": "mycoprotein mass produced from Fusarium venenatum: stirred tank fermentation, heat treated (65°C, 15 min) to reduce ribonucleic acid, recovered by centrifugation",
+        "inclusion_level": "70% w/w of the nugget mass in place of chicken breast (Table 1); the binding agents were taken out of the mycoprotein content (0.5% carrageenan in the optimized sample)",
+        "main_result": "Optimized sample 1.37 kg hardness, 0.70 mm springiness, 0.56 cohesiveness, 0.53 kg.mm chewiness, no significant difference (p > .05) from control; lower lightness and yellowness; 33% lower cooking loss for the mycoprotein nugget according to the abstract (Table 6: 4.50 control, 3.70 mycoprotein nugget, 3.00 optimized)"
+      },
+      "quote": "The texture attributes including hardness, springiness, cohesiveness, and chewiness of the optimized sample (1.37 kg, 0.70 mm, 0.56, and 0.53 kg.mm) had no significant difference (p > .05) compared to control.",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    }
+  }
+}

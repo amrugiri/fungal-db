@@ -1,0 +1,19 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.atcc.org/products/mya-4626",
+  "sets": {},
+  "facts": {
+    "atcc-mya4626/strain": {
+      "found": true,
+      "value": "FGSC 10389 [H97]; ATCC MYA-4626, Agaricus bisporus (Lange) Imbach var. bisporus; mating type A1; genome sequencing strain",
+      "record": {
+        "collection": "ATCC",
+        "number": "MYA-4626",
+        "used_for": "Genome sequencing (Joint Genome Institute, US Department of Energy)"
+      },
+      "quote": "Genome sequencing strain (the Joint Genome Institute at the Department of Energy, USA).",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    }
+  }
+}

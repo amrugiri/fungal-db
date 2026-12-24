@@ -1,0 +1,103 @@
+{
+ "source": {
+  "id": "gbif-rhizopus-2026",
+  "kind": "taxonomy_db",
+  "authors": "GBIF Secretariat",
+  "year": 2026,
+  "title": "Rhizopus microsporus Tiegh., taxon 3386522",
+  "venue": "GBIF Backbone Taxonomy, read 2026-12-23",
+  "doi": null,
+  "url": "https://www.gbif.org/species/3386522",
+  "access": "full_text",
+  "read_at": "https://api.gbif.org/v1/species/3386522",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "gbif-rhizopus-2026/accepted-name",
+   "field": "accepted_name",
+   "value": "Rhizopus microsporus Tiegh.",
+   "record": {
+    "authority": "Tiegh."
+   },
+   "quote": "\"scientificName\":\"Rhizopus microsporus Tiegh.\" … \"taxonomicStatus\":\"ACCEPTED\"",
+   "locator": "fields scientificName and taxonomicStatus"
+  },
+  {
+   "id": "gbif-rhizopus-2026/synonym-oligosporus",
+   "field": "synonym",
+   "value": "Rhizopus oligosporus Saito",
+   "quote": "\"scientificName\":\"Rhizopus oligosporus Saito\" … \"taxonomicStatus\":\"SYNONYM\"",
+   "locator": "https://api.gbif.org/v1/species/3386534, fields scientificName, taxonomicStatus and accepted"
+  },
+  {
+   "id": "gbif-rhizopus-2026/synonym-variety",
+   "field": "synonym",
+   "value": "Rhizopus microsporus var. oligosporus (Saito) Schipper & Stalpers",
+   "quote": "\"scientificName\":\"Rhizopus microsporus var. oligosporus (Saito) Schipper & Stalpers\" … \"taxonomicStatus\":\"SYNONYM\"",
+   "locator": "https://api.gbif.org/v1/species/3386533, fields scientificName, taxonomicStatus and accepted"
+  },
+  {
+   "id": "gbif-rhizopus-2026/kingdom",
+   "field": "lineage",
+   "value": "Fungi",
+   "record": {
+    "rank": "kingdom"
+   },
+   "quote": "\"kingdom\":\"Fungi\"",
+   "locator": "field kingdom"
+  },
+  {
+   "id": "gbif-rhizopus-2026/phylum",
+   "field": "lineage",
+   "value": "Mucoromycota",
+   "record": {
+    "rank": "phylum"
+   },
+   "quote": "\"phylum\":\"Mucoromycota\"",
+   "locator": "field phylum"
+  },
+  {
+   "id": "gbif-rhizopus-2026/class",
+   "field": "lineage",
+   "value": "Mucoromycetes",
+   "record": {
+    "rank": "class"
+   },
+   "quote": "\"class\":\"Mucoromycetes\"",
+   "locator": "field class"
+  },
+  {
+   "id": "gbif-rhizopus-2026/order",
+   "field": "lineage",
+   "value": "Mucorales",
+   "record": {
+    "rank": "order"
+   },
+   "quote": "\"order\":\"Mucorales\"",
+   "locator": "field order"
+  },
+  {
+   "id": "gbif-rhizopus-2026/family",
+   "field": "lineage",
+   "value": "Rhizopodaceae",
+   "record": {
+    "rank": "family"
+   },
+   "quote": "\"family\":\"Rhizopodaceae\"",
+   "locator": "field family"
+  },
+  {
+   "id": "gbif-rhizopus-2026/genus",
+   "field": "lineage",
+   "value": "Rhizopus",
+   "record": {
+    "rank": "genus"
+   },
+   "quote": "\"genus\":\"Rhizopus\"",
+   "locator": "field genus"
+  }
+ ],
+ "rejected": []
+}

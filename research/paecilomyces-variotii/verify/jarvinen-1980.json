@@ -1,0 +1,29 @@
+{
+  "reader": "verifier (second reader, blind; Claude agent)",
+  "read_at": "https://journal.fi/afs/article/download/72026/33822",
+  "sets": {},
+  "facts": {
+    "jarvinen-1980/sows": {
+      "found": true,
+      "value": "Diets with 13 % Pekilo until farrowing and 15 % during lactation, over almost one year of growth, gestation and lactation, had no detrimental effects on the parameters assessed",
+      "record": {
+        "material": "Pekilo biomass grown in sulphite spent liquor, fed to pigs"
+      },
+      "quote": "The use of Pekilo biomass as protein supplement in the diet of breeding sows was found to have no detrimental effects as assessed on the basis of weight gain, feed consumption, feed efficiency, reproductive performance and certain blood and urine parameters.",
+      "agrees": true
+    },
+    "jarvinen-1980/feed-1971": {
+      "found": true,
+      "value": "Adding Pekilo to livestock feed was approved in Finland in 1971; acceptability for human consumption still required much research",
+      "record": {
+        "jurisdiction": "Finland",
+        "identifier": "not stated",
+        "date": "1971",
+        "outcome_words": "The addition of Pekilo to livestock feed was approved in Finland in 1971",
+        "strain_or_product": "Pekilo"
+      },
+      "quote": "The addition of Pekilo to livestock feed was approved in Finland in 1971 (cf. Forss 1974). Its acceptability for human concumption still requires much research work, particularly as regards its long term effects.",
+      "agrees": true
+    }
+  }
+}

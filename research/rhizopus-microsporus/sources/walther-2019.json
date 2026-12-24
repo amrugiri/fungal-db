@@ -1,0 +1,39 @@
+{
+ "source": {
+  "id": "walther-2019",
+  "kind": "review",
+  "authors": "Walther G, Wagner L, Kurzai O",
+  "year": 2019,
+  "title": "Updates on the Taxonomy of Mucorales with an Emphasis on Clinically Important Taxa",
+  "venue": "Journal of Fungi 5(4), 106",
+  "doi": "10.3390/jof5040106",
+  "url": "https://doi.org/10.3390/jof5040106",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6958464/fullTextXML",
+  "funding": "Deutsche Forschungsgemeinschaft WA 3518/1-1; Robert Koch Institut 1369-240"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "walther-2019/infection",
+   "field": "safety_note",
+   "value": "The species can cause mucormycosis: after R. arrhizus it is the second most frequent Rhizopus species in cases",
+   "record": {
+    "material": "the species as a whole; not specific to tempeh strains"
+   },
+   "quote": "The majority of cases are caused by two species: most frequently by R. arrhizus (syn. R. oryaze), followed by R. microsporus",
+   "locator": "Section 4.7, Rhizopus"
+  },
+  {
+   "id": "walther-2019/strain-types",
+   "field": "safety_note",
+   "value": "Typically, food strains with poor sporulation were assigned to var. oligosporus and most clinical strains to var. rhizopodiformis, but DNA-based studies do not find these varieties",
+   "record": {
+    "material": "the species as a whole"
+   },
+   "quote": "Typically, domesticated foodborne strains with reduced and irregular sporulation were assigned to the variety oligosporus, while clinical strains were mostly attributed to var. rhizopodiformis. However, in sequence based approaches [22,42,44,96] these varieties were not detected.",
+   "locator": "Section 4.7.1, Rhizopus microsporus"
+  }
+ ],
+ "rejected": []
+}

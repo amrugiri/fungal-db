@@ -1,0 +1,25 @@
+{
+  "reader": "verifier, final reading",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3416862/fullTextXML",
+  "sets": {
+    "lichius-2012/trunk-hypha": {
+      "material": "mycelium",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "wild type; Table 3 gives no strain number (Table 2 lists wild types FGSC2489 and FGSC4200)",
+        "conditions": "2–6 day old wild type cultures grown on LSA (low-sucrose agar, 0.2% sucrose in dH2O); temperature not stated for Table 3",
+        "method": "Minimum and maximum diameter; the table note says mean diameters were calculated from 100 individual measurements. Table 3 does not name the microscopy used for the measurements"
+      },
+      "rows": {
+        "hypha_diameter": {
+          "min": 5,
+          "max": 10,
+          "unit": "µm",
+          "quote": "Trunk hypha | 5 µm | 10 µm | 6 µm"
+        }
+      },
+      "read_on": "2026-12-23-final"
+    }
+  },
+  "facts": {}
+}

@@ -1,0 +1,17 @@
+{
+  "id": "atcc-32783",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2026-12-23",
+  "findings": [
+    "Page loaded first try with a browser user agent (HTTP 200, no retries needed). Heading: 'Pleurotus ostreatus (Jacquin : Fries) Kummer - 32783 | ATCC'. It is strain 32783.",
+    "The page prints no publication year; 2026 in the record is the read year (2026-12-23), so year is marked true on that basis.",
+    "The page shows a 'notify me when available' sign-up form, so the item may not be currently stocked. This does not affect the record."
+  ]
+}

@@ -1,0 +1,52 @@
+{
+ "source": {
+  "id": "fda-grn-1124",
+  "kind": "regulatory",
+  "authors": "U.S. Food and Drug Administration",
+  "year": 2023,
+  "title": "Agency Response Letter, GRAS Notice No. GRN 001124: β-glucans from Hericium erinaceus strain BCRC 35669",
+  "venue": "FDA GRAS Notice Inventory",
+  "doi": null,
+  "url": "https://www.fda.gov/media/173804/download",
+  "access": "full_text",
+  "read_at": "https://www.fda.gov/media/173804/download",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "fda-grn-1124/grn-1124",
+   "field": "regulatory_note",
+   "value": "β-Glucans from H. erinaceus strain BCRC 35669: FDA stopped evaluating the notice at the company's request",
+   "record": {
+    "jurisdiction": "United States",
+    "identifier": "GRN 001124",
+    "date": "2023-09-27",
+    "outcome_words": "granting the request to cease our evaluation of GRN 001124",
+    "strain_or_product": "β-glucans from Hericium erinaceus strain BCRC 35669, Super Beta Glucan, Inc."
+   },
+   "quote": "The Food and Drug Administration (FDA, we) is granting the request to cease our evaluation of GRN 001124, which we filed on May 22, 2023. We received this request on September 26, 2023.",
+   "locator": "Page 1; signature date on page 2"
+  },
+  {
+   "id": "fda-grn-1124/grn-1124-reason",
+   "field": "regulatory_note",
+   "value": "FDA said the company had not sufficiently described the identity and safety of the production strain",
+   "record": {
+    "jurisdiction": "United States",
+    "identifier": "GRN 001124",
+    "date": "2023-09-27",
+    "outcome_words": "did not sufficiently characterize the identity and safety of the production strain",
+    "strain_or_product": "β-glucans from Hericium erinaceus strain BCRC 35669, Super Beta Glucan, Inc."
+   },
+   "quote": "SBG provided an amendment received on August 4, 2023, that did not sufficiently characterize the identity and safety of the production strain.",
+   "locator": "Page 1"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Any other FDA GRAS notice for Hericium",
+   "why": "the FDA inventory returned only GRN 1124 for “hericium” on 2026-12-23"
+  }
+ ]
+}

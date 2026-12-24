@@ -1,0 +1,16 @@
+{
+  "id": "ncbi-taxonomy-56646",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2026-12-23",
+  "findings": [
+    "Opened https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=taxonomy&id=56646 (the read_at URL; HTTP 200). TaxId 56646, ScientificName Fusarium venenatum, Rank species, authority \"Fusarium venenatum Nirenberg, 1995\", UpdateDate 2020/07/15, matching \"last updated 2020-07-15\".",
+    "The record was read from the E-utilities XML, not the Taxonomy Browser page named in url; both are the same NCBI record. The six lineage ranks in the facts (kingdom to genus) are present in the XML."
+  ]
+}

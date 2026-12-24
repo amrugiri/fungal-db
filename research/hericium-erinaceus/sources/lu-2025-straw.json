@@ -1,0 +1,71 @@
+{
+ "source": {
+  "id": "lu-2025-straw",
+  "kind": "journal",
+  "authors": "Lu Z, Yang Y, Hu S, Ma YK, Ren ZM, Wang Y, Yang YK, Ji SJ, Wang H, Huang X",
+  "year": 2025,
+  "title": "The Agronomic Traits Differences in Hericium erinaceus Cultivated with Different Straw Formulations by Replacing Wood with Straw",
+  "venue": "Horticulturae",
+  "doi": "10.3390/horticulturae11101220",
+  "url": "https://doi.org/10.3390/horticulturae11101220",
+  "access": "full_text",
+  "read_at": "https://www.mdpi.com/2311-7524/11/10/1220",
+  "funding": "Cross-Regional Cooperation Science and Technology Innovation Project (YDZJ202402013CXJD); JLARS (JLARS-2025-060301); Science and Technology Development Program Project of Jilin Province (YDZJ202301ZYTS509)"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "lu-2025-straw/size",
+   "field": "morphology",
+   "value": "Fruiting bodies grown on the standard sawdust mix were 6–12 cm long and 8–13 cm wide and weighed 210–275 g each",
+   "record": {
+    "structure": "fruiting_body"
+   },
+   "quote": "CK | 7 ± 1 | 6–12 | 8–13 | Firm | High resistance | 90.91 ± 0.33 b* | 210–275 | 250.00 ± 0.38 c",
+   "locator": "Table 3, row CK"
+  },
+  {
+   "id": "lu-2025-straw/colour",
+   "field": "morphology",
+   "value": "Fruiting bodies were white on every growing mix tested",
+   "record": {
+    "structure": "fruiting_body"
+   },
+   "quote": "the fruiting bodies of H. erinaceus cultivated with different formulations were all white",
+   "locator": "Section 3.3, agronomic traits"
+  },
+  {
+   "id": "lu-2025-straw/firmness",
+   "field": "texture_note",
+   "value": "Fruiting bodies went from firm to loose as more straw replaced wood chips",
+   "record": {
+    "material": "fruiting_body",
+    "how_judged": "pinched by hand: firm, moderate or loose"
+   },
+   "quote": "as the amount of straw added increased, the firmness of fruiting bodies gradually changed from firm to loose, and the fruiting bodies became smaller gradually",
+   "locator": "Section 3.3, agronomic traits; method in section 2"
+  },
+  {
+   "id": "lu-2025-straw/strain-20190111",
+   "field": "strain",
+   "value": "Strain 20190111",
+   "record": {
+    "collection": "Edible Fungus Research Center, Jilin Province Vegetable and Flower Research Institute",
+    "number": "20190111",
+    "used_for": "cultivation on straw mixes"
+   },
+   "quote": "Hericium erinaceus (Strain 20190111) was provided by the Edible Fungus Research Center of Jilin Province Vegetable and Flower Research Institute, China.",
+   "locator": "Section 2.1"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Protein, fat, fibre, ash and minerals",
+   "why": "shown only in charts"
+  },
+  {
+   "what": "Spine length",
+   "why": "measured with a ruler, but no value is printed"
+  }
+ ]
+}

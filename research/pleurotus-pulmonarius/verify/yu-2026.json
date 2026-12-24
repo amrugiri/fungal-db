@@ -1,0 +1,68 @@
+{
+  "reader": "verifier (third independent reader)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13301140/fullTextXML",
+  "sets": {
+    "yu-2026/cap-texture": {
+      "material": "cap",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "caps of Pleurotus pulmonarius 'Jinxiu' grown under W8Bc (8 h white light, then continuous blue light until harvest); sample preparation for the test not stated",
+        "instrument": "Texture analyser (FTC tms-plus, Zhejiang TopCloud Agricultural Technology Co., Ltd., Hangzhou, China)",
+        "test_settings": "not stated (determined with reference to the previous literature [23])",
+        "comparison_samples": "seven other dynamic light regimes and a continuous white-light control (CK)"
+      },
+      "rows": {
+        "hardness": {
+          "value": 8.55,
+          "unit": "N",
+          "quote": "W8Bc’s overall advantage derives from superior values for yield (331.07 g·bag−1), cap chewiness (21.65 N·mm), cap hardness (8.55 N), protein content (338.99 g·kg−1), and free amino acids (3110.44 μg·g−1)."
+        },
+        "chewiness": {
+          "value": 21.65,
+          "unit": "N·mm",
+          "quote": "W8Bc’s overall advantage derives from superior values for yield (331.07 g·bag−1), cap chewiness (21.65 N·mm), cap hardness (8.55 N), protein content (338.99 g·kg−1), and free amino acids (3110.44 μg·g−1)."
+        }
+      }
+    },
+    "yu-2026/harvest-size": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "Pleurotus pulmonarius 'Jinxiu', a major cultivar in Zhejiang Province",
+        "conditions": "mature fruiting bodies, ready for harvest; indoor fruiting chamber at 23 ± 1 °C, relative humidity 85–90%, CO2 800–1200 ppm",
+        "method": "stated as the harvest criterion; no measuring method given for these ranges"
+      },
+      "rows": {
+        "cap_diameter": {
+          "min": 3,
+          "max": 5,
+          "unit": "cm",
+          "quote": "Fruiting bodies are ready for harvest when mature, characterized by a deep-gray cap (3–5 cm in diameter) and a pure-white stem (3–6 cm long, 1–2 cm in diameter)."
+        },
+        "stem_length": {
+          "min": 3,
+          "max": 6,
+          "unit": "cm",
+          "quote": "Fruiting bodies are ready for harvest when mature, characterized by a deep-gray cap (3–5 cm in diameter) and a pure-white stem (3–6 cm long, 1–2 cm in diameter)."
+        },
+        "stem_diameter": {
+          "min": 1,
+          "max": 2,
+          "unit": "cm",
+          "quote": "Fruiting bodies are ready for harvest when mature, characterized by a deep-gray cap (3–5 cm in diameter) and a pure-white stem (3–6 cm long, 1–2 cm in diameter)."
+        }
+      }
+    }
+  },
+  "facts": {
+    "yu-2026/colour": {
+      "found": true,
+      "value": "Mature fruiting bodies of the cultivar 'Jinxiu' have a deep-gray cap and a pure-white stem",
+      "record": {
+        "structure": "cap and stem of the mature fruiting body"
+      },
+      "quote": "Fruiting bodies are ready for harvest when mature, characterized by a deep-gray cap (3–5 cm in diameter) and a pure-white stem (3–6 cm long, 1–2 cm in diameter).",
+      "agrees": true
+    }
+  }
+}

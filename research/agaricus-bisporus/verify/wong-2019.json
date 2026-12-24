@@ -1,0 +1,215 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6392865/fullTextXML",
+  "sets": {
+    "wong-2019/beef-10-mushroom": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Beef patty (80/20 ground beef) with 10% white button mushroom (individually quick frozen, diced, then processed to 1 to 5 mm) and 1.5% salt by weight; pan-cooked from frozen 7 min per side to 74 °C",
+        "panel_size": "55",
+        "panel_type": "untrained consumer panelists; each evaluated four of the seven formulations",
+        "scale_min": "1",
+        "scale_max": "9",
+        "scale_words": "1 = extremely dislike, 5 = neutral, and 9 = extremely like",
+        "comparison_samples": "100% ground beef control; 10%, 20% and 30% mushroom; 10%, 20% and 30% textured soy (all 1.5% salt)"
+      },
+      "rows": {
+        "overall": {
+          "value": 6.19,
+          "unit": "score",
+          "quote": "10% Mushroom | 6.19 ± 1.74a | 6.08 ± 1.85a | 6.27 ± 1.91a | 6.27 ± 1.76a | 6.27 ± 1.66a | 5.69 ± 1.64a | 5.58 ± 2.21ab"
+        },
+        "aroma": {
+          "value": 6.08,
+          "unit": "score",
+          "quote": "10% Mushroom | 6.19 ± 1.74a | 6.08 ± 1.85a | 6.27 ± 1.91a | 6.27 ± 1.76a | 6.27 ± 1.66a | 5.69 ± 1.64a | 5.58 ± 2.21ab"
+        },
+        "color": {
+          "value": 6.27,
+          "unit": "score",
+          "quote": "10% Mushroom | 6.19 ± 1.74a | 6.08 ± 1.85a | 6.27 ± 1.91a | 6.27 ± 1.76a | 6.27 ± 1.66a | 5.69 ± 1.64a | 5.58 ± 2.21ab"
+        },
+        "flavor": {
+          "value": 6.27,
+          "unit": "score",
+          "quote": "10% Mushroom | 6.19 ± 1.74a | 6.08 ± 1.85a | 6.27 ± 1.91a | 6.27 ± 1.76a | 6.27 ± 1.66a | 5.69 ± 1.64a | 5.58 ± 2.21ab"
+        },
+        "juiciness": {
+          "value": 6.27,
+          "unit": "score",
+          "quote": "10% Mushroom | 6.19 ± 1.74a | 6.08 ± 1.85a | 6.27 ± 1.91a | 6.27 ± 1.76a | 6.27 ± 1.66a | 5.69 ± 1.64a | 5.58 ± 2.21ab"
+        },
+        "saltiness": {
+          "value": 5.69,
+          "unit": "score",
+          "quote": "10% Mushroom | 6.19 ± 1.74a | 6.08 ± 1.85a | 6.27 ± 1.91a | 6.27 ± 1.76a | 6.27 ± 1.66a | 5.69 ± 1.64a | 5.58 ± 2.21ab"
+        },
+        "texture": {
+          "value": 5.58,
+          "unit": "score",
+          "quote": "10% Mushroom | 6.19 ± 1.74a | 6.08 ± 1.85a | 6.27 ± 1.91a | 6.27 ± 1.76a | 6.27 ± 1.66a | 5.69 ± 1.64a | 5.58 ± 2.21ab"
+        }
+      }
+    },
+    "wong-2019/beef-20-mushroom": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Beef patty (80/20 ground beef) with 20% white button mushroom (individually quick frozen, diced, then processed to 1 to 5 mm) and 1.5% salt by weight; pan-cooked from frozen 7 min per side to 74 °C",
+        "panel_size": "55",
+        "panel_type": "untrained consumer panelists; each evaluated four of the seven formulations",
+        "scale_min": "1",
+        "scale_max": "9",
+        "scale_words": "1 = extremely dislike, 5 = neutral, and 9 = extremely like",
+        "comparison_samples": "100% ground beef control; 10%, 20% and 30% mushroom; 10%, 20% and 30% textured soy (all 1.5% salt)"
+      },
+      "rows": {
+        "overall": {
+          "value": 5.61,
+          "unit": "score",
+          "quote": "20% Mushroom | 5.61 ± 1.81a | 5.04 ± 2.20a | 4.43 ± 2.12b | 5.68 ± 1.79a | 6.18 ± 1.68a | 5.68 ± 2.09a | 5.89 ± 2.02ab"
+        },
+        "aroma": {
+          "value": 5.04,
+          "unit": "score",
+          "quote": "20% Mushroom | 5.61 ± 1.81a | 5.04 ± 2.20a | 4.43 ± 2.12b | 5.68 ± 1.79a | 6.18 ± 1.68a | 5.68 ± 2.09a | 5.89 ± 2.02ab"
+        },
+        "color": {
+          "value": 4.43,
+          "unit": "score",
+          "quote": "20% Mushroom | 5.61 ± 1.81a | 5.04 ± 2.20a | 4.43 ± 2.12b | 5.68 ± 1.79a | 6.18 ± 1.68a | 5.68 ± 2.09a | 5.89 ± 2.02ab"
+        },
+        "flavor": {
+          "value": 5.68,
+          "unit": "score",
+          "quote": "20% Mushroom | 5.61 ± 1.81a | 5.04 ± 2.20a | 4.43 ± 2.12b | 5.68 ± 1.79a | 6.18 ± 1.68a | 5.68 ± 2.09a | 5.89 ± 2.02ab"
+        },
+        "juiciness": {
+          "value": 6.18,
+          "unit": "score",
+          "quote": "20% Mushroom | 5.61 ± 1.81a | 5.04 ± 2.20a | 4.43 ± 2.12b | 5.68 ± 1.79a | 6.18 ± 1.68a | 5.68 ± 2.09a | 5.89 ± 2.02ab"
+        },
+        "saltiness": {
+          "value": 5.68,
+          "unit": "score",
+          "quote": "20% Mushroom | 5.61 ± 1.81a | 5.04 ± 2.20a | 4.43 ± 2.12b | 5.68 ± 1.79a | 6.18 ± 1.68a | 5.68 ± 2.09a | 5.89 ± 2.02ab"
+        },
+        "texture": {
+          "value": 5.89,
+          "unit": "score",
+          "quote": "20% Mushroom | 5.61 ± 1.81a | 5.04 ± 2.20a | 4.43 ± 2.12b | 5.68 ± 1.79a | 6.18 ± 1.68a | 5.68 ± 2.09a | 5.89 ± 2.02ab"
+        }
+      }
+    },
+    "wong-2019/beef-30-mushroom": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Beef patty (80/20 ground beef) with 30% white button mushroom (individually quick frozen, diced, then processed to 1 to 5 mm) and 1.5% salt by weight; pan-cooked from frozen 7 min per side to 74 °C",
+        "panel_size": "55",
+        "panel_type": "untrained consumer panelists; each evaluated four of the seven formulations",
+        "scale_min": "1",
+        "scale_max": "9",
+        "scale_words": "1 = extremely dislike, 5 = neutral, and 9 = extremely like",
+        "comparison_samples": "100% ground beef control; 10%, 20% and 30% mushroom; 10%, 20% and 30% textured soy (all 1.5% salt)"
+      },
+      "rows": {
+        "overall": {
+          "value": 5.08,
+          "unit": "score",
+          "quote": "30% Mushroom | 5.08 ± 2.43a | 5.54 ± 2.00a | 4.27 ± 2.07b | 5.62 ± 2.38a | 6.15 ± 1.83a | 5.23 ± 2.03a | 5.81 ± 2.02ab"
+        },
+        "aroma": {
+          "value": 5.54,
+          "unit": "score",
+          "quote": "30% Mushroom | 5.08 ± 2.43a | 5.54 ± 2.00a | 4.27 ± 2.07b | 5.62 ± 2.38a | 6.15 ± 1.83a | 5.23 ± 2.03a | 5.81 ± 2.02ab"
+        },
+        "color": {
+          "value": 4.27,
+          "unit": "score",
+          "quote": "30% Mushroom | 5.08 ± 2.43a | 5.54 ± 2.00a | 4.27 ± 2.07b | 5.62 ± 2.38a | 6.15 ± 1.83a | 5.23 ± 2.03a | 5.81 ± 2.02ab"
+        },
+        "flavor": {
+          "value": 5.62,
+          "unit": "score",
+          "quote": "30% Mushroom | 5.08 ± 2.43a | 5.54 ± 2.00a | 4.27 ± 2.07b | 5.62 ± 2.38a | 6.15 ± 1.83a | 5.23 ± 2.03a | 5.81 ± 2.02ab"
+        },
+        "juiciness": {
+          "value": 6.15,
+          "unit": "score",
+          "quote": "30% Mushroom | 5.08 ± 2.43a | 5.54 ± 2.00a | 4.27 ± 2.07b | 5.62 ± 2.38a | 6.15 ± 1.83a | 5.23 ± 2.03a | 5.81 ± 2.02ab"
+        },
+        "saltiness": {
+          "value": 5.23,
+          "unit": "score",
+          "quote": "30% Mushroom | 5.08 ± 2.43a | 5.54 ± 2.00a | 4.27 ± 2.07b | 5.62 ± 2.38a | 6.15 ± 1.83a | 5.23 ± 2.03a | 5.81 ± 2.02ab"
+        },
+        "texture": {
+          "value": 5.81,
+          "unit": "score",
+          "quote": "30% Mushroom | 5.08 ± 2.43a | 5.54 ± 2.00a | 4.27 ± 2.07b | 5.62 ± 2.38a | 6.15 ± 1.83a | 5.23 ± 2.03a | 5.81 ± 2.02ab"
+        }
+      }
+    },
+    "wong-2019/beef-20-mushroom-low-salt": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Beef patty (80/20 ground beef) with 20% white button mushroom (individually quick frozen, diced, then processed to 1 to 5 mm) and 1.1% salt by weight; pan-cooked from frozen 7 min per side to 74 °C",
+        "panel_size": "56",
+        "panel_type": "untrained consumer panelists; each evaluated all four formulations",
+        "scale_min": "1",
+        "scale_max": "9",
+        "scale_words": "1 = extremely dislike, 5 = neutral, and 9 = extremely like",
+        "comparison_samples": "100% ground beef with 1.5% salt (control); 100% ground beef with 1.1% salt; 20% textured soy with 1.1% salt"
+      },
+      "rows": {
+        "overall": {
+          "value": 5.56,
+          "unit": "score",
+          "quote": "20% Mushroom, 1.1% Salt | 5.56 ±2.05ab | 5.30 ±1.64b | 4.41 ±2.14c | 5.67 ±1.93bc | 6.74 ±1.53a | 5.83 ±1.86a | 5.87 ±2.04a"
+        },
+        "aroma": {
+          "value": 5.3,
+          "unit": "score",
+          "quote": "20% Mushroom, 1.1% Salt | 5.56 ±2.05ab | 5.30 ±1.64b | 4.41 ±2.14c | 5.67 ±1.93bc | 6.74 ±1.53a | 5.83 ±1.86a | 5.87 ±2.04a"
+        },
+        "color": {
+          "value": 4.41,
+          "unit": "score",
+          "quote": "20% Mushroom, 1.1% Salt | 5.56 ±2.05ab | 5.30 ±1.64b | 4.41 ±2.14c | 5.67 ±1.93bc | 6.74 ±1.53a | 5.83 ±1.86a | 5.87 ±2.04a"
+        },
+        "flavor": {
+          "value": 5.67,
+          "unit": "score",
+          "quote": "20% Mushroom, 1.1% Salt | 5.56 ±2.05ab | 5.30 ±1.64b | 4.41 ±2.14c | 5.67 ±1.93bc | 6.74 ±1.53a | 5.83 ±1.86a | 5.87 ±2.04a"
+        },
+        "juiciness": {
+          "value": 6.74,
+          "unit": "score",
+          "quote": "20% Mushroom, 1.1% Salt | 5.56 ±2.05ab | 5.30 ±1.64b | 4.41 ±2.14c | 5.67 ±1.93bc | 6.74 ±1.53a | 5.83 ±1.86a | 5.87 ±2.04a"
+        },
+        "saltiness": {
+          "value": 5.83,
+          "unit": "score",
+          "quote": "20% Mushroom, 1.1% Salt | 5.56 ±2.05ab | 5.30 ±1.64b | 4.41 ±2.14c | 5.67 ±1.93bc | 6.74 ±1.53a | 5.83 ±1.86a | 5.87 ±2.04a"
+        },
+        "texture": {
+          "value": 5.87,
+          "unit": "score",
+          "quote": "20% Mushroom, 1.1% Salt | 5.56 ±2.05ab | 5.30 ±1.64b | 4.41 ±2.14c | 5.67 ±1.93bc | 6.74 ±1.53a | 5.83 ±1.86a | 5.87 ±2.04a"
+        }
+      }
+    }
+  },
+  "facts": {
+    "wong-2019/patty": {
+      "found": true,
+      "value": "Beef patties (80/20 ground beef) extended with white button mushroom; in the consumer tests 10, 20 and 30% mushroom at 1.5% salt had overall liking similar to all-beef, and 20% mushroom at 1.1% salt had overall liking similar to the full-salt all-beef control, but its colour, aroma and flavour were liked less",
+      "quote": "Hedonic sensory analysis showed meat extension using mushrooms yielded liking scores more similar to the all‐meat formulations than TSP in reduced sodium applications.",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    }
+  }
+}

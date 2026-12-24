@@ -1,0 +1,49 @@
+{
+  "reader": "verifier (second reader, blind)",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5287157/ (publisher XML copy)",
+  "sets": {
+    "nguyen-2016/conidia": {
+      "material": "mycelium",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "EML-DG33-1",
+        "conditions": "malt extract agar (MEA), 7 days at 25℃ for the colony description; dark",
+        "method": "light microscope, mounted in lactophenol solution"
+      },
+      "rows": {
+        "spore_length": {
+          "min": 4.0,
+          "max": 6.0,
+          "unit": "µm",
+          "quote": "Conidia were ellipsoidal to cylindrical in chains, yellow in color, and measured 4.0~6.0 × 2.5~4.5 µm (Fig. 4K)."
+        },
+        "spore_width": {
+          "min": 2.5,
+          "max": 4.5,
+          "unit": "µm",
+          "quote": "Conidia were ellipsoidal to cylindrical in chains, yellow in color, and measured 4.0~6.0 × 2.5~4.5 µm (Fig. 4K)."
+        }
+      }
+    }
+  },
+  "facts": {
+    "nguyen-2016/phialides": {
+      "found": true,
+      "value": "Phialides club-shaped with a long neck, up to seven in a whorl, 8.5~20.5 µm long",
+      "record": {
+        "structure": "phialides"
+      },
+      "quote": "Phialides were club-shaped with a long neck, with up to seven in a whorl, and measured 8.5~20.5 µm in length (Fig. 3H).",
+      "agrees": true
+    },
+    "nguyen-2016/chains": {
+      "found": true,
+      "value": "Conidia ellipsoidal to cylindrical, in chains, yellow",
+      "record": {
+        "structure": "conidia in chains"
+      },
+      "quote": "Conidia were ellipsoidal to cylindrical in chains, yellow in color, and measured 4.0~6.0 × 2.5~4.5 µm (Fig. 4K).",
+      "agrees": true
+    }
+  }
+}

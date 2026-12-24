@@ -1,0 +1,73 @@
+{
+  "reader": "verifier (final reading of the wording); numbers read blind by an earlier verifier",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10345669/fullTextXML",
+  "sets": {
+    "yu-2023/strain-18-amino-acids": {
+      "material": "mycelium",
+      "basis": "per_g_protein",
+      "record": {
+        "strain_or_product": "strain 18, the main cultivated strain in Pingquan, Hebei Province; mycelia grown in PDB liquid medium at 25°C, 150 rpm, 14 days",
+        "hydrolysis_method": "6 mol/L hydrochloric acid with phenol under nitrogen, 22–24 h (tryptophan destroyed, not determined)"
+      },
+      "rows": {
+        "threonine": {
+          "value": 46.53,
+          "unit": "mg/g protein",
+          "sd": 0.13,
+          "quote": "Table 4 (mg/g pro), column 18: Thr 46.53 ± 0.13"
+        },
+        "lysine": {
+          "value": 88.2,
+          "unit": "mg/g protein",
+          "sd": 0.43,
+          "quote": "Table 4 (mg/g pro), column 18: Lys 88.20 ± 0.43"
+        },
+        "leucine": {
+          "value": 59.6,
+          "unit": "mg/g protein",
+          "sd": 0.09,
+          "quote": "Table 4 (mg/g pro), column 18: Leu 59.60 ± 0.09"
+        },
+        "isoleucine": {
+          "value": 28.88,
+          "unit": "mg/g protein",
+          "sd": 0.11,
+          "quote": "Table 4 (mg/g pro), column 18: Ile 28.88 ± 0.11"
+        },
+        "methionine_cysteine": {
+          "value": 22.84,
+          "unit": "mg/g protein",
+          "sd": 0.61,
+          "quote": "Table 4 (mg/g pro), column 18: Met + Cys 22.84 ± 0.61"
+        },
+        "phenylalanine_tyrosine": {
+          "value": 63.27,
+          "unit": "mg/g protein",
+          "sd": 0.26,
+          "quote": "Table 4 (mg/g pro), column 18: Phe+Tyr 63.27 ± 0.26"
+        },
+        "valine": {
+          "value": 48.6,
+          "unit": "mg/g protein",
+          "sd": 0.04,
+          "quote": "Table 4 (mg/g pro), column 18: Val 48.60 ± 0.04"
+        },
+        "total_essential": {
+          "value": 357.92,
+          "unit": "mg/g protein",
+          "sd": 0.42,
+          "quote": "Table 4 (mg/g pro), column 18: Total 357.92 ± 0.42"
+        }
+      },
+      "record_agrees": true
+    }
+  },
+  "facts": {
+    "yu-2023/limiting": {
+      "found": true,
+      "value": "Methionine + cysteine is first limiting in the mycelium of strain 18, scored against the WHO/FAO pattern in Table 4; tryptophan was not detected because the acid hydrolysis could destroy it",
+      "quote": "According to the AAS values, Met + Cys was the first‐limiting amino acid in strain 18, while Leu was the first‐limiting amino acid in strain 18N44 (Table 5).",
+      "agrees": true
+    }
+  }
+}

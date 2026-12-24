@@ -1,0 +1,19 @@
+{
+  "id": "itani-2025",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": true,
+  "checked_at": "2026-12-23",
+  "findings": [
+    "Crossref DOI record found; title, first author, year, journal, volume and pages or article number agree with the source file; author list agrees (same names, same order).",
+    "Crossref: no update-to, no updated-by, and filter=updates:<doi> returns 0 items. Europe PMC lists no correction or retraction link.",
+    "Crossref has the eLife article number RP107043, online 2025-09-23, volume 14; no pages. Matches.",
+    "Crossref and Europe PMC both link a bioRxiv preprint, 10.1101/2025.04.06.647446. The source file cites the eLife article, not the preprint, which is correct.",
+    "The RP prefix marks an eLife Reviewed Preprint / version of record under eLife's public peer review model. peer_reviewed is true on that basis; I did not open the eLife assessment page to see which version stage this is."
+  ]
+}

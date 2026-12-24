@@ -1,0 +1,264 @@
+{
+ "source": {
+  "id": "gao-2025-extrusion",
+  "kind": "journal",
+  "authors": "Gao Y, Yan S, Chen K, Chen Q, Li B, Li J",
+  "year": 2025,
+  "title": "Application Potential of Lion’s Mane Mushroom in Soy-Based Meat Analogues by High Moisture Extrusion: Physicochemical, Structural and Flavor Characteristics",
+  "venue": "Foods",
+  "doi": "10.3390/foods14193402",
+  "url": "https://doi.org/10.3390/foods14193402",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12523884/fullTextXML",
+  "funding": "Research Funding for Scientific Research Institutes in Heilongjiang Province (CZKYF2024-1-B008, CZKYF2024-1-C022); Agricultural Products Processing Collaborative Innovation System of Heilongjiang Province"
+ },
+ "sets": [
+  {
+   "id": "gao-2025-extrusion/extrudate-0",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 1, row 0 % LMM",
+   "record": {
+    "preparation": "High-moisture extrudate of soy protein isolate with 0% lion's mane powder (w/w of the dry mix); twin-screw extruder, up to 140 °C, 30 °C cooling die; tested fresh",
+    "instrument": "TA-XT Plus texture analyser (Stable Micro Systems)",
+    "test_settings": "P/36R probe, two compressions to 75% of the original height, 1.0 mm/s; fibrous degree is a ratio of cutting forces along and across the extrusion direction (HDP/BS blade), and the paper defines it both ways round",
+    "comparison_samples": "the same extrudate with 0, 10, 20, 30 and 40% lion's mane powder"
+   },
+   "rows": [
+    {
+     "key": "fibrousness",
+     "value": 1.05,
+     "unit": "none",
+     "sd": 0.03,
+     "quote": "0 | 1.05 ± 0.03 d | 7044.55 ± 144.10 a | 0.96 ± 0.02 a | 5394.12 ± 298.25 a"
+    },
+    {
+     "key": "hardness",
+     "value": 7044.55,
+     "unit": "g",
+     "sd": 144.1,
+     "quote": "0 | 1.05 ± 0.03 d | 7044.55 ± 144.10 a | 0.96 ± 0.02 a | 5394.12 ± 298.25 a"
+    },
+    {
+     "key": "springiness",
+     "value": 0.96,
+     "unit": "none",
+     "sd": 0.02,
+     "quote": "0 | 1.05 ± 0.03 d | 7044.55 ± 144.10 a | 0.96 ± 0.02 a | 5394.12 ± 298.25 a"
+    },
+    {
+     "key": "chewiness",
+     "value": 5394.12,
+     "unit": "g",
+     "sd": 298.25,
+     "quote": "0 | 1.05 ± 0.03 d | 7044.55 ± 144.10 a | 0.96 ± 0.02 a | 5394.12 ± 298.25 a"
+    }
+   ]
+  },
+  {
+   "id": "gao-2025-extrusion/extrudate-10",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 1, row 10 % LMM",
+   "record": {
+    "preparation": "High-moisture extrudate of soy protein isolate with 10% lion's mane powder (w/w of the dry mix); twin-screw extruder, up to 140 °C, 30 °C cooling die; tested fresh",
+    "instrument": "TA-XT Plus texture analyser (Stable Micro Systems)",
+    "test_settings": "P/36R probe, two compressions to 75% of the original height, 1.0 mm/s; fibrous degree is a ratio of cutting forces along and across the extrusion direction (HDP/BS blade), and the paper defines it both ways round",
+    "comparison_samples": "the same extrudate with 0, 10, 20, 30 and 40% lion's mane powder"
+   },
+   "rows": [
+    {
+     "key": "fibrousness",
+     "value": 1.28,
+     "unit": "none",
+     "sd": 0.01,
+     "quote": "10 | 1.28 ± 0.01 b | 6501.09 ± 314.92 b | 0.94 ± 0.01 a | 4750.47 ± 211.31 b"
+    },
+    {
+     "key": "hardness",
+     "value": 6501.09,
+     "unit": "g",
+     "sd": 314.92,
+     "quote": "10 | 1.28 ± 0.01 b | 6501.09 ± 314.92 b | 0.94 ± 0.01 a | 4750.47 ± 211.31 b"
+    },
+    {
+     "key": "springiness",
+     "value": 0.94,
+     "unit": "none",
+     "sd": 0.01,
+     "quote": "10 | 1.28 ± 0.01 b | 6501.09 ± 314.92 b | 0.94 ± 0.01 a | 4750.47 ± 211.31 b"
+    },
+    {
+     "key": "chewiness",
+     "value": 4750.47,
+     "unit": "g",
+     "sd": 211.31,
+     "quote": "10 | 1.28 ± 0.01 b | 6501.09 ± 314.92 b | 0.94 ± 0.01 a | 4750.47 ± 211.31 b"
+    }
+   ]
+  },
+  {
+   "id": "gao-2025-extrusion/extrudate-20",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 1, row 20 % LMM",
+   "record": {
+    "preparation": "High-moisture extrudate of soy protein isolate with 20% lion's mane powder (w/w of the dry mix); twin-screw extruder, up to 140 °C, 30 °C cooling die; tested fresh",
+    "instrument": "TA-XT Plus texture analyser (Stable Micro Systems)",
+    "test_settings": "P/36R probe, two compressions to 75% of the original height, 1.0 mm/s; fibrous degree is a ratio of cutting forces along and across the extrusion direction (HDP/BS blade), and the paper defines it both ways round",
+    "comparison_samples": "the same extrudate with 0, 10, 20, 30 and 40% lion's mane powder"
+   },
+   "rows": [
+    {
+     "key": "fibrousness",
+     "value": 1.54,
+     "unit": "none",
+     "sd": 0.01,
+     "quote": "20 | 1.54 ± 0.01 a | 5574.34 ± 506.08 c | 0.95 ± 0.03 a | 4092.60 ± 294.57 c"
+    },
+    {
+     "key": "hardness",
+     "value": 5574.34,
+     "unit": "g",
+     "sd": 506.08,
+     "quote": "20 | 1.54 ± 0.01 a | 5574.34 ± 506.08 c | 0.95 ± 0.03 a | 4092.60 ± 294.57 c"
+    },
+    {
+     "key": "springiness",
+     "value": 0.95,
+     "unit": "none",
+     "sd": 0.03,
+     "quote": "20 | 1.54 ± 0.01 a | 5574.34 ± 506.08 c | 0.95 ± 0.03 a | 4092.60 ± 294.57 c"
+    },
+    {
+     "key": "chewiness",
+     "value": 4092.6,
+     "unit": "g",
+     "sd": 294.57,
+     "quote": "20 | 1.54 ± 0.01 a | 5574.34 ± 506.08 c | 0.95 ± 0.03 a | 4092.60 ± 294.57 c"
+    }
+   ]
+  },
+  {
+   "id": "gao-2025-extrusion/extrudate-30",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 1, row 30 % LMM",
+   "record": {
+    "preparation": "High-moisture extrudate of soy protein isolate with 30% lion's mane powder (w/w of the dry mix); twin-screw extruder, up to 140 °C, 30 °C cooling die; tested fresh",
+    "instrument": "TA-XT Plus texture analyser (Stable Micro Systems)",
+    "test_settings": "P/36R probe, two compressions to 75% of the original height, 1.0 mm/s; fibrous degree is a ratio of cutting forces along and across the extrusion direction (HDP/BS blade), and the paper defines it both ways round",
+    "comparison_samples": "the same extrudate with 0, 10, 20, 30 and 40% lion's mane powder"
+   },
+   "rows": [
+    {
+     "key": "fibrousness",
+     "value": 1.26,
+     "unit": "none",
+     "sd": 0.05,
+     "quote": "30 | 1.26 ± 0.05 b | 4691.55 ± 383.83 d | 0.92 ± 0.04 a | 3192.07 ± 242.24 d"
+    },
+    {
+     "key": "hardness",
+     "value": 4691.55,
+     "unit": "g",
+     "sd": 383.83,
+     "quote": "30 | 1.26 ± 0.05 b | 4691.55 ± 383.83 d | 0.92 ± 0.04 a | 3192.07 ± 242.24 d"
+    },
+    {
+     "key": "springiness",
+     "value": 0.92,
+     "unit": "none",
+     "sd": 0.04,
+     "quote": "30 | 1.26 ± 0.05 b | 4691.55 ± 383.83 d | 0.92 ± 0.04 a | 3192.07 ± 242.24 d"
+    },
+    {
+     "key": "chewiness",
+     "value": 3192.07,
+     "unit": "g",
+     "sd": 242.24,
+     "quote": "30 | 1.26 ± 0.05 b | 4691.55 ± 383.83 d | 0.92 ± 0.04 a | 3192.07 ± 242.24 d"
+    }
+   ]
+  },
+  {
+   "id": "gao-2025-extrusion/extrudate-40",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 1, row 40 % LMM",
+   "record": {
+    "preparation": "High-moisture extrudate of soy protein isolate with 40% lion's mane powder (w/w of the dry mix); twin-screw extruder, up to 140 °C, 30 °C cooling die; tested fresh",
+    "instrument": "TA-XT Plus texture analyser (Stable Micro Systems)",
+    "test_settings": "P/36R probe, two compressions to 75% of the original height, 1.0 mm/s; fibrous degree is a ratio of cutting forces along and across the extrusion direction (HDP/BS blade), and the paper defines it both ways round",
+    "comparison_samples": "the same extrudate with 0, 10, 20, 30 and 40% lion's mane powder"
+   },
+   "rows": [
+    {
+     "key": "fibrousness",
+     "value": 1.19,
+     "unit": "none",
+     "sd": 0.02,
+     "quote": "40 | 1.19 ± 0.02 c | 3665.08 ± 417.57 e | 0.94 ± 0.06 a | 2536.08 ± 395.64 e"
+    },
+    {
+     "key": "hardness",
+     "value": 3665.08,
+     "unit": "g",
+     "sd": 417.57,
+     "quote": "40 | 1.19 ± 0.02 c | 3665.08 ± 417.57 e | 0.94 ± 0.06 a | 2536.08 ± 395.64 e"
+    },
+    {
+     "key": "springiness",
+     "value": 0.94,
+     "unit": "none",
+     "sd": 0.06,
+     "quote": "40 | 1.19 ± 0.02 c | 3665.08 ± 417.57 e | 0.94 ± 0.06 a | 2536.08 ± 395.64 e"
+    },
+    {
+     "key": "chewiness",
+     "value": 2536.08,
+     "unit": "g",
+     "sd": 395.64,
+     "quote": "40 | 1.19 ± 0.02 c | 3665.08 ± 417.57 e | 0.94 ± 0.06 a | 2536.08 ± 395.64 e"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "gao-2025-extrusion/extruded-analogue",
+   "field": "analogue_study",
+   "value": "High-moisture extruded meat analogue of soy protein isolate and lion's mane powder",
+   "record": {
+    "product_type": "extruded meat analogue",
+    "form_used": "purchased lion's mane mushroom powder",
+    "inclusion_level": "0, 10, 20, 30 and 40% of the dry mix",
+    "main_result": "20% gave the highest fibrous degree, 1.54, against 1.05 without mushroom; 30% and more compromised the structure"
+   },
+   "quote": "Optimal incorporation of 20% LMM significantly enhanced product quality by acting as a secondary phase that inhibited lateral protein aggregation while promoting longitudinal alignment, achieving a peak fibrous degree of 1.54 with dense, ordered fibers confirmed by scanning electron microscopy. … excessive addition (≥30%) compromised structural integrity",
+   "locator": "Abstract; Table 1"
+  },
+  {
+   "id": "gao-2025-extrusion/octenol",
+   "field": "aroma_compound",
+   "value": "1-Octen-3-ol, mushroom flavour, made up a larger share of the smell in the extrudate with 20% lion's mane powder than in the one without: relative odour activity value 18.043 against 2.874, where the strongest compound in each sample is set to 100",
+   "record": {
+    "material": "test_product",
+    "method": "HS-SPME-GC-MS; relative odour activity value"
+   },
+   "quote": "3 | 1-Octen-3-ol | 0.007 | mushroom flavor | 18.043 ** | 2.874 **",
+   "locator": "Table 2, row 3"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Rheology, colour and thermal data",
+   "why": "not among the recorded fields"
+  }
+ ]
+}

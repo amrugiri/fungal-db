@@ -1,0 +1,31 @@
+{
+  "reader": "citation verifier, second reader (blind)",
+  "read_at": "https://www.mdpi.com/2311-7524/11/10/1220",
+  "sets": {},
+  "facts": {
+    "lu-2025-straw/size": {
+      "found": true,
+      "value": "On the control mix (CK, 79% sawdust) fruiting bodies were 6–12 cm long, 8–13 cm wide and 210–275 g fresh weight per mushroom",
+      "quote": "CK | 7 ± 1 | 6–12 | 8–13 | Firm | High resistance | 90.91 ± 0.33 b* | 210–275 | 250.00 ± 0.38 c",
+      "agrees": true
+    },
+    "lu-2025-straw/colour": {
+      "found": true,
+      "value": "Fruiting bodies were all white on the different formulations",
+      "quote": "the fruiting bodies of H. erinaceus cultivated with different formulations were all white",
+      "agrees": true
+    },
+    "lu-2025-straw/firmness": {
+      "found": true,
+      "value": "Above 20% straw, firmness went gradually from firm to loose as straw increased; judged by the feel when pinching, as firm, moderate or loose",
+      "quote": "as the amount of straw added increased, the firmness of fruiting bodies gradually changed from firm to loose",
+      "agrees": true
+    },
+    "lu-2025-straw/strain-20190111": {
+      "found": true,
+      "value": "Strain 20190111, from the Edible Fungus Research Center of the Jilin Province Vegetable and Flower Research Institute, used in the straw cultivation trials",
+      "quote": "Hericium erinaceus (Strain 20190111) was provided by the Edible Fungus Research Center of Jilin Province Vegetable and Flower Research Institute, China.",
+      "agrees": true
+    }
+  }
+}

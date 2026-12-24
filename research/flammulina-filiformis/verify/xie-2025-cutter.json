@@ -1,0 +1,19 @@
+{
+  "reader": "verifier (blind second reading)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12552425/fullTextXML",
+  "sets": {},
+  "facts": {
+    "xie-2025-cutter/bunch": {
+      "found": true,
+      "value": "A two-dimensional coordinate model of an entire cluster, based on measured average diameters: single mushroom 2.14 mm, 1377 mushrooms, whole cluster 92.45 mm across.",
+      "quote": "this study establishes a two-dimensional planar coordinate model for an entire cluster of golden needle mushrooms … the diameter of a single golden needle mushroom is 2.14 mm, there are 1377 mushrooms in a cluster, and the diameter of the whole cluster of golden needle mushrooms is 92.45 mm.",
+      "agrees": true
+    },
+    "xie-2025-cutter/stems": {
+      "found": true,
+      "value": "Grow in dense clusters with extremely slender stems of high flexibility and fragility.",
+      "quote": "golden needle mushroom grow in dense clusters, featuring extremely slender stems (approximately 2 mm in diameter) with high flexibility and fragility",
+      "agrees": true
+    }
+  }
+}

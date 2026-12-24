@@ -1,0 +1,29 @@
+{
+  "reader": "third-reader (independent blind reading)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13417061/fullTextXML",
+  "sets": {
+    "ding-2026/mature-cap": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "not stated",
+        "conditions": "mature mushrooms, factory cultivation",
+        "method": "cap diameter: not stated (given as typical); cap thickness: average measured from 500 randomly sampled mushrooms, instrument not stated"
+      },
+      "rows": {
+        "cap_diameter": {
+          "min": 30,
+          "max": 60,
+          "unit": "mm",
+          "quote": "The cap diameter of mature Agaricus bisporus is typically 30–60 mm."
+        },
+        "cap_thickness": {
+          "value": 24.2,
+          "unit": "mm",
+          "quote": "A critical empirical threshold is set at ΔL′=24.2 mm, corresponding to the average cap thickness of mature Agaricus bisporus measured from 500 randomly sampled mushrooms."
+        }
+      }
+    }
+  },
+  "facts": {}
+}

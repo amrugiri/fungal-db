@@ -1,0 +1,240 @@
+{
+ "source": {
+  "id": "guzmandecasa-2026",
+  "kind": "journal",
+  "authors": "Guzmán-de-Casa A, Valencia-Avilés E, García-Saucedo PA, Sierra-Campos E, del Carmen Ávila-Val T, Gómez-Reyes V, Olalde-Portugal V",
+  "year": 2026,
+  "title": "Blue-Light Exposure Enhances Productivity, Total Phenolic Content, and Sensory Attributes in Edible Mushrooms: A Multispecies Study",
+  "venue": "Plant Foods for Human Nutrition",
+  "doi": "10.1007/s11130-026-01555-4",
+  "url": "https://doi.org/10.1007/s11130-026-01555-4",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13447471/fullTextXML",
+  "funding": "CONAHCYT"
+ },
+ "sets": [
+  {
+   "id": "guzmandecasa-2026/cata-darkness",
+   "kind": "sensory_panel",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 3, H. erinaceus, column 'Darkness'",
+   "record": {
+    "preparation": "Fruiting bodies grown in darkness, dried at 45 °C for 16 h, then rehydrated; cooking not stated",
+    "panel_size": 27,
+    "panel_type": "semi-trained, chosen for sensitivity to bitterness (PROP)",
+    "scale_min": "not stated",
+    "scale_max": "not stated",
+    "scale_words": "check-all-that-apply; the paper does not explain the numbers, but each one equals a whole number of people out of 27, so it is the share of tasters who ticked the word, not a strength",
+    "comparison_samples": "Pleurotus ostreatus, Neolentinus ponderosus, Pleurotus djamor, Lentinula edodes"
+   },
+   "rows": [
+    {
+     "key": "sweetness",
+     "value": 0.074,
+     "unit": "score",
+     "quote": "Sweetness | 0.222 a | 0.111 a | 0.259 a | 0.296 a | 0.074 a | 0.037 a | 0.185 a | 0.259 a | 0.185 a"
+    },
+    {
+     "key": "salty",
+     "value": 0.519,
+     "unit": "score",
+     "quote": "Salty | 0.444 ab | 0.630 ab | 0.296 a | 0.481 ab | 0.519 ab | 0.370 ab | 0.667 b | 0.630 ab | 0.667 b"
+    },
+    {
+     "key": "bitterness",
+     "value": 0.852,
+     "unit": "score",
+     "quote": "Bitterness | 0.074 a | 0.296 a | 0.370 a | 0.296 a | 0.852 b | 0.926 b | 0.296 a | 0.259 a | 0.370 a"
+    },
+    {
+     "key": "sourness",
+     "value": 0.37,
+     "unit": "score",
+     "quote": "Sourness | 0.074 a | 0.148 ab | 0.111 a | 0.185 ab | 0.370 ab | 0.444 b | 0.111 a | 0.296 ab | 0.111 a"
+    },
+    {
+     "key": "cereal_like_flavor",
+     "value": 0.259,
+     "unit": "score",
+     "quote": "Cereal-like flavor | 0.630 b | 0.556 b | 0.593 b | 0.481 b | 0.259 ab | 0.074 a | 0.370 ab | 0.370 ab | 0.444 ab"
+    },
+    {
+     "key": "mushroom",
+     "value": 0.333,
+     "unit": "score",
+     "quote": "Mushroom | 0.667 bc | 0.481 abc | 0.556 abc | 0.481 abc | 0.333 ab | 0.259 a | 0.704 c | 0.630 bc | 0.630 bc"
+    },
+    {
+     "key": "brown_color",
+     "value": 0.889,
+     "unit": "score",
+     "quote": "Brown color | 0.963 c | 0.963 c | 0.963 c | 0.926 bc | 0.889 bc | 0.667 abc | 0.630 ab | 0.741 bc | 0.407 a"
+    },
+    {
+     "key": "astringency",
+     "value": 0.778,
+     "unit": "score",
+     "quote": "Astringency | 0.333 a | 0.370 a | 0.370 a | 0.481 ab | 0.778 b | 0.704 ab | 0.333 a | 0.333 a | 0.481 ab"
+    },
+    {
+     "key": "pungency",
+     "value": 0.148,
+     "unit": "score",
+     "quote": "Pungency | 0 a | 0.074 a | 0.037 a | 0.074 a | 0.148 a | 0.185 a | 0 a | 0.037 a | 0.074 a"
+    },
+    {
+     "key": "hardness",
+     "value": 0.222,
+     "unit": "score",
+     "quote": "Hardness | 0.370 a | 0.333 a | 0.593 a | 0.444 a | 0.222 a | 0.407 a | 0.333 a | 0.593 a | 0.296 a"
+    },
+    {
+     "key": "fibrousness",
+     "value": 0.815,
+     "unit": "score",
+     "quote": "Fibrousness | 0.370 a | 0.407 ab | 0.333 a | 0.296 a | 0.815 b | 0.815 b | 0.148 a | 0.333 a | 0.333 a"
+    },
+    {
+     "key": "elasticity",
+     "value": 0.333,
+     "unit": "score",
+     "quote": "Elasticity | 0.519 a | 0.407 a | 0.519 a | 0.481 a | 0.333 a | 0.296 a | 0.630 a | 0.407 a | 0.519 a"
+    },
+    {
+     "key": "chewiness",
+     "value": 0.185,
+     "unit": "score",
+     "quote": "Chewiness | 0.593 b | 0.519 ab | 0.370 ab | 0.370 ab | 0.185 a | 0.148 a | 0.593 b | 0.630 b | 0.593 b"
+    }
+   ]
+  },
+  {
+   "id": "guzmandecasa-2026/cata-blue-light",
+   "kind": "sensory_panel",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 3, H. erinaceus, column 'Blue light'",
+   "record": {
+    "preparation": "Fruiting bodies grown under blue light, dried at 45 °C for 16 h, then rehydrated; cooking not stated",
+    "panel_size": 27,
+    "panel_type": "semi-trained, chosen for sensitivity to bitterness (PROP)",
+    "scale_min": "not stated",
+    "scale_max": "not stated",
+    "scale_words": "check-all-that-apply; the paper does not explain the numbers, but each one equals a whole number of people out of 27, so it is the share of tasters who ticked the word, not a strength",
+    "comparison_samples": "Pleurotus ostreatus, Neolentinus ponderosus, Pleurotus djamor, Lentinula edodes"
+   },
+   "rows": [
+    {
+     "key": "sweetness",
+     "value": 0.037,
+     "unit": "score",
+     "quote": "Sweetness | 0.222 a | 0.111 a | 0.259 a | 0.296 a | 0.074 a | 0.037 a | 0.185 a | 0.259 a | 0.185 a"
+    },
+    {
+     "key": "salty",
+     "value": 0.37,
+     "unit": "score",
+     "quote": "Salty | 0.444 ab | 0.630 ab | 0.296 a | 0.481 ab | 0.519 ab | 0.370 ab | 0.667 b | 0.630 ab | 0.667 b"
+    },
+    {
+     "key": "bitterness",
+     "value": 0.926,
+     "unit": "score",
+     "quote": "Bitterness | 0.074 a | 0.296 a | 0.370 a | 0.296 a | 0.852 b | 0.926 b | 0.296 a | 0.259 a | 0.370 a"
+    },
+    {
+     "key": "sourness",
+     "value": 0.444,
+     "unit": "score",
+     "quote": "Sourness | 0.074 a | 0.148 ab | 0.111 a | 0.185 ab | 0.370 ab | 0.444 b | 0.111 a | 0.296 ab | 0.111 a"
+    },
+    {
+     "key": "cereal_like_flavor",
+     "value": 0.074,
+     "unit": "score",
+     "quote": "Cereal-like flavor | 0.630 b | 0.556 b | 0.593 b | 0.481 b | 0.259 ab | 0.074 a | 0.370 ab | 0.370 ab | 0.444 ab"
+    },
+    {
+     "key": "mushroom",
+     "value": 0.259,
+     "unit": "score",
+     "quote": "Mushroom | 0.667 bc | 0.481 abc | 0.556 abc | 0.481 abc | 0.333 ab | 0.259 a | 0.704 c | 0.630 bc | 0.630 bc"
+    },
+    {
+     "key": "brown_color",
+     "value": 0.667,
+     "unit": "score",
+     "quote": "Brown color | 0.963 c | 0.963 c | 0.963 c | 0.926 bc | 0.889 bc | 0.667 abc | 0.630 ab | 0.741 bc | 0.407 a"
+    },
+    {
+     "key": "astringency",
+     "value": 0.704,
+     "unit": "score",
+     "quote": "Astringency | 0.333 a | 0.370 a | 0.370 a | 0.481 ab | 0.778 b | 0.704 ab | 0.333 a | 0.333 a | 0.481 ab"
+    },
+    {
+     "key": "pungency",
+     "value": 0.185,
+     "unit": "score",
+     "quote": "Pungency | 0 a | 0.074 a | 0.037 a | 0.074 a | 0.148 a | 0.185 a | 0 a | 0.037 a | 0.074 a"
+    },
+    {
+     "key": "hardness",
+     "value": 0.407,
+     "unit": "score",
+     "quote": "Hardness | 0.370 a | 0.333 a | 0.593 a | 0.444 a | 0.222 a | 0.407 a | 0.333 a | 0.593 a | 0.296 a"
+    },
+    {
+     "key": "fibrousness",
+     "value": 0.815,
+     "unit": "score",
+     "quote": "Fibrousness | 0.370 a | 0.407 ab | 0.333 a | 0.296 a | 0.815 b | 0.815 b | 0.148 a | 0.333 a | 0.333 a"
+    },
+    {
+     "key": "elasticity",
+     "value": 0.296,
+     "unit": "score",
+     "quote": "Elasticity | 0.519 a | 0.407 a | 0.519 a | 0.481 a | 0.333 a | 0.296 a | 0.630 a | 0.407 a | 0.519 a"
+    },
+    {
+     "key": "chewiness",
+     "value": 0.148,
+     "unit": "score",
+     "quote": "Chewiness | 0.593 b | 0.519 ab | 0.370 ab | 0.370 ab | 0.185 a | 0.148 a | 0.593 b | 0.630 b | 0.593 b"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "guzmandecasa-2026/bitter",
+   "field": "flavour",
+   "value": "Bitter, astringent and sour, which lowered overall liking",
+   "record": {
+    "material": "fruiting_body",
+    "how_judged": "27 semi-trained panellists chosen for sensitivity to bitterness, check-all-that-apply, dried and rehydrated mushrooms"
+   },
+   "quote": "In contrast, H. erinaceus was characterized by bitterness, astringency, and sourness, which negatively affected overall liking.",
+   "locator": "Sensory Characterization and Consumer Acceptance, after Table 3"
+  },
+  {
+   "id": "guzmandecasa-2026/strain-ebum",
+   "field": "strain",
+   "value": "EBUM-F 01412, from a wild fruiting body collected in Michoacán, Mexico",
+   "record": {
+    "collection": "Herbarium of the Universidad Michoacana de San Nicolás de Hidalgo",
+    "number": "EBUM-F 01412",
+    "used_for": "cultivation under blue light and darkness, and sensory testing"
+   },
+   "quote": "Dikaryotic strains of N. ponderosus and H. erinaceus were isolated from wild fruiting bodies collected in Michoacán, Mexico … H. erinaceus EBUM-F 01412",
+   "locator": "Materials and methods, biological material"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Overall liking on the 9-point scale",
+   "why": "shown only in a chart; its caption says n = 21 while the methods say 27 panellists"
+  }
+ ]
+}

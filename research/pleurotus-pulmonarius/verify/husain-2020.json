@@ -1,0 +1,298 @@
+{
+  "reader": "verifier (second reader, blind)",
+  "read_at": "https://web.archive.org/web/2022id_/https://www.myfoodresearch.com/uploads/8/4/8/5/84855864/_23__fr-2019-s18_husain_3.pdf",
+  "sets": {
+    "husain-2020/control-texture": {
+      "material": "commercial_product",
+      "basis": "not_applicable",
+      "record": {
+        "material": "commercial_product",
+        "basis": "not_applicable",
+        "preparation": "Commercial brand of chicken nugget (control; brand not named): chicken, corn starch, breadcrumb (contains wheat), vegetable protein (contains soy), spices, salt, chicken seasoning, monosodium glutamate; thawed at 4 °C for an hour, then deep fried in the pan for three minutes in 50 mL palm oil; cut into cubes (1 cm × 1 cm × 0.5 cm)",
+        "instrument": "Texture analyser (TA-XT Plus Model, Stable Micro System)",
+        "test_settings": "Texture profile analysis; compression with a 36 mm diameter cylindrical probe 75 (P.75); the text also says \"The 4 mm probe\"; speed and strain not stated",
+        "comparison_samples": "Fried commercial chicken nugget (control) and four imitation chicken nuggets with 60, 55, 50 and 45% grey oyster mushroom stems"
+      },
+      "rows": {
+        "hardness": {
+          "value": 6.14,
+          "unit": "N",
+          "quote": "Hardness (N) | 6.14a | 6.12a | 5.88a | 5.81a | 5.62b (columns Control, A, B, C, D)"
+        },
+        "chewiness": {
+          "value": 2.05,
+          "unit": "N/cm",
+          "quote": "Chewiness (N/cm) | 2.05b | 3.06a | 2.49a | 2.38a | 2.38a (columns Control, A, B, C, D)"
+        },
+        "springiness": {
+          "value": 0.76,
+          "unit": "cm",
+          "quote": "Springiness (cm) | 0.76b | 0.94a | 0.92a | 0.90a | 0.88a (columns Control, A, B, C, D)"
+        },
+        "cohesiveness": {
+          "value": 0.45,
+          "unit": "ratio",
+          "quote": "Cohesiveness (ratio) | 0.45ab | 0.53a | 0.49ab | 0.46ab | 0.38b (columns Control, A, B, C, D)"
+        }
+      }
+    },
+    "husain-2020/control-composition": {
+      "material": "commercial_product",
+      "basis": "fresh_weight",
+      "record": {
+        "material": "commercial_product",
+        "basis": "fresh_weight",
+        "strain_or_product": "Commercial brand of chicken nugget (control; brand not named): chicken, corn starch, breadcrumb (contains wheat), vegetable protein (contains soy), spices, salt, chicken seasoning, monosodium glutamate; fried",
+        "protein_method": "Kjeldahl method (AOAC, 2005) Method 928.08",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": {
+        "moisture": {
+          "value": 43.33,
+          "unit": "%",
+          "quote": "Moisture | 43.33c | 62.90a | 57.56b | 55.22b | 55.42b (columns Control, A, B, C, D; Proximate composition (%))"
+        },
+        "ash": {
+          "value": 2.95,
+          "unit": "%",
+          "quote": "Ash | 2.95b | 2.96b | 2.95b | 2.93b | 3.03a (columns Control, A, B, C, D; Proximate composition (%))"
+        },
+        "protein": {
+          "value": 9.84,
+          "unit": "%",
+          "quote": "Protein | 9.84a | 6.99b | 7.78ab | 8.63ab | 8.74ab (columns Control, A, B, C, D; Proximate composition (%))"
+        },
+        "fat": {
+          "value": 1.3,
+          "unit": "%",
+          "quote": "Fat | 1.30a | 0.62b | 0.60b | 0.52b | 0.47b (columns Control, A, B, C, D; Proximate composition (%))"
+        },
+        "carbohydrate": {
+          "value": 42.59,
+          "unit": "%",
+          "quote": "Carbohydrate | 42.59a | 26.52b | 31.12ab | 32.71ab | 32.34ab (columns Control, A, B, C, D; Proximate composition (%))"
+        }
+      }
+    },
+    "husain-2020/a-60-texture": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "material": "test_product",
+        "basis": "not_applicable",
+        "preparation": "Imitation chicken nugget A: 60% grey oyster mushroom stems (Pleurotus sajor-caju) and 10% chickpea flour; thawed at 4 °C for an hour, then deep fried in the pan for three minutes in 50 mL palm oil; cut into cubes (1 cm × 1 cm × 0.5 cm)",
+        "instrument": "Texture analyser (TA-XT Plus Model, Stable Micro System)",
+        "test_settings": "Texture profile analysis; compression with a 36 mm diameter cylindrical probe 75 (P.75); the text also says \"The 4 mm probe\"; speed and strain not stated",
+        "comparison_samples": "Fried commercial chicken nugget (control) and four imitation chicken nuggets with 60, 55, 50 and 45% grey oyster mushroom stems"
+      },
+      "rows": {
+        "hardness": {
+          "value": 6.12,
+          "unit": "N",
+          "quote": "Hardness (N) | 6.14a | 6.12a | 5.88a | 5.81a | 5.62b (columns Control, A, B, C, D)"
+        },
+        "chewiness": {
+          "value": 3.06,
+          "unit": "N/cm",
+          "quote": "Chewiness (N/cm) | 2.05b | 3.06a | 2.49a | 2.38a | 2.38a (columns Control, A, B, C, D)"
+        },
+        "springiness": {
+          "value": 0.94,
+          "unit": "cm",
+          "quote": "Springiness (cm) | 0.76b | 0.94a | 0.92a | 0.90a | 0.88a (columns Control, A, B, C, D)"
+        },
+        "cohesiveness": {
+          "value": 0.53,
+          "unit": "ratio",
+          "quote": "Cohesiveness (ratio) | 0.45ab | 0.53a | 0.49ab | 0.46ab | 0.38b (columns Control, A, B, C, D)"
+        }
+      }
+    },
+    "husain-2020/a-60-composition": {
+      "material": "test_product",
+      "basis": "fresh_weight",
+      "record": {
+        "material": "test_product",
+        "basis": "fresh_weight",
+        "strain_or_product": "Imitation chicken nugget A: 60% grey oyster mushroom stems (Pleurotus sajor-caju) and 10% chickpea flour; fried",
+        "protein_method": "Kjeldahl method (AOAC, 2005) Method 928.08",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": {
+        "moisture": {
+          "value": 62.9,
+          "unit": "%",
+          "quote": "Moisture | 43.33c | 62.90a | 57.56b | 55.22b | 55.42b (columns Control, A, B, C, D; Proximate composition (%))"
+        },
+        "ash": {
+          "value": 2.96,
+          "unit": "%",
+          "quote": "Ash | 2.95b | 2.96b | 2.95b | 2.93b | 3.03a (columns Control, A, B, C, D; Proximate composition (%))"
+        },
+        "protein": {
+          "value": 6.99,
+          "unit": "%",
+          "quote": "Protein | 9.84a | 6.99b | 7.78ab | 8.63ab | 8.74ab (columns Control, A, B, C, D; Proximate composition (%))"
+        },
+        "fat": {
+          "value": 0.62,
+          "unit": "%",
+          "quote": "Fat | 1.30a | 0.62b | 0.60b | 0.52b | 0.47b (columns Control, A, B, C, D; Proximate composition (%))"
+        },
+        "carbohydrate": {
+          "value": 26.52,
+          "unit": "%",
+          "quote": "Carbohydrate | 42.59a | 26.52b | 31.12ab | 32.71ab | 32.34ab (columns Control, A, B, C, D; Proximate composition (%))"
+        }
+      }
+    },
+    "husain-2020/b-55-texture": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "material": "test_product",
+        "basis": "not_applicable",
+        "preparation": "Imitation chicken nugget B: 55% grey oyster mushroom stems (Pleurotus sajor-caju) and 15% chickpea flour; thawed at 4 °C for an hour, then deep fried in the pan for three minutes in 50 mL palm oil; cut into cubes (1 cm × 1 cm × 0.5 cm)",
+        "instrument": "Texture analyser (TA-XT Plus Model, Stable Micro System)",
+        "test_settings": "Texture profile analysis; compression with a 36 mm diameter cylindrical probe 75 (P.75); the text also says \"The 4 mm probe\"; speed and strain not stated",
+        "comparison_samples": "Fried commercial chicken nugget (control) and four imitation chicken nuggets with 60, 55, 50 and 45% grey oyster mushroom stems"
+      },
+      "rows": {
+        "hardness": {
+          "value": 5.88,
+          "unit": "N",
+          "quote": "Hardness (N) | 6.14a | 6.12a | 5.88a | 5.81a | 5.62b (columns Control, A, B, C, D)"
+        },
+        "chewiness": {
+          "value": 2.49,
+          "unit": "N/cm",
+          "quote": "Chewiness (N/cm) | 2.05b | 3.06a | 2.49a | 2.38a | 2.38a (columns Control, A, B, C, D)"
+        },
+        "springiness": {
+          "value": 0.92,
+          "unit": "cm",
+          "quote": "Springiness (cm) | 0.76b | 0.94a | 0.92a | 0.90a | 0.88a (columns Control, A, B, C, D)"
+        },
+        "cohesiveness": {
+          "value": 0.49,
+          "unit": "ratio",
+          "quote": "Cohesiveness (ratio) | 0.45ab | 0.53a | 0.49ab | 0.46ab | 0.38b (columns Control, A, B, C, D)"
+        }
+      }
+    },
+    "husain-2020/c-50-texture": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "material": "test_product",
+        "basis": "not_applicable",
+        "preparation": "Imitation chicken nugget C: 50% grey oyster mushroom stems (Pleurotus sajor-caju) and 20% chickpea flour; thawed at 4 °C for an hour, then deep fried in the pan for three minutes in 50 mL palm oil; cut into cubes (1 cm × 1 cm × 0.5 cm)",
+        "instrument": "Texture analyser (TA-XT Plus Model, Stable Micro System)",
+        "test_settings": "Texture profile analysis; compression with a 36 mm diameter cylindrical probe 75 (P.75); the text also says \"The 4 mm probe\"; speed and strain not stated",
+        "comparison_samples": "Fried commercial chicken nugget (control) and four imitation chicken nuggets with 60, 55, 50 and 45% grey oyster mushroom stems"
+      },
+      "rows": {
+        "hardness": {
+          "value": 5.81,
+          "unit": "N",
+          "quote": "Hardness (N) | 6.14a | 6.12a | 5.88a | 5.81a | 5.62b (columns Control, A, B, C, D)"
+        },
+        "chewiness": {
+          "value": 2.38,
+          "unit": "N/cm",
+          "quote": "Chewiness (N/cm) | 2.05b | 3.06a | 2.49a | 2.38a | 2.38a (columns Control, A, B, C, D)"
+        },
+        "springiness": {
+          "value": 0.9,
+          "unit": "cm",
+          "quote": "Springiness (cm) | 0.76b | 0.94a | 0.92a | 0.90a | 0.88a (columns Control, A, B, C, D)"
+        },
+        "cohesiveness": {
+          "value": 0.46,
+          "unit": "ratio",
+          "quote": "Cohesiveness (ratio) | 0.45ab | 0.53a | 0.49ab | 0.46ab | 0.38b (columns Control, A, B, C, D)"
+        }
+      }
+    },
+    "husain-2020/d-45-texture": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "material": "test_product",
+        "basis": "not_applicable",
+        "preparation": "Imitation chicken nugget D: 45% grey oyster mushroom stems (Pleurotus sajor-caju) and 25% chickpea flour; thawed at 4 °C for an hour, then deep fried in the pan for three minutes in 50 mL palm oil; cut into cubes (1 cm × 1 cm × 0.5 cm)",
+        "instrument": "Texture analyser (TA-XT Plus Model, Stable Micro System)",
+        "test_settings": "Texture profile analysis; compression with a 36 mm diameter cylindrical probe 75 (P.75); the text also says \"The 4 mm probe\"; speed and strain not stated",
+        "comparison_samples": "Fried commercial chicken nugget (control) and four imitation chicken nuggets with 60, 55, 50 and 45% grey oyster mushroom stems"
+      },
+      "rows": {
+        "hardness": {
+          "value": 5.62,
+          "unit": "N",
+          "quote": "Hardness (N) | 6.14a | 6.12a | 5.88a | 5.81a | 5.62b (columns Control, A, B, C, D)"
+        },
+        "chewiness": {
+          "value": 2.38,
+          "unit": "N/cm",
+          "quote": "Chewiness (N/cm) | 2.05b | 3.06a | 2.49a | 2.38a | 2.38a (columns Control, A, B, C, D)"
+        },
+        "springiness": {
+          "value": 0.88,
+          "unit": "cm",
+          "quote": "Springiness (cm) | 0.76b | 0.94a | 0.92a | 0.90a | 0.88a (columns Control, A, B, C, D)"
+        },
+        "cohesiveness": {
+          "value": 0.38,
+          "unit": "ratio",
+          "quote": "Cohesiveness (ratio) | 0.45ab | 0.53a | 0.49ab | 0.46ab | 0.38b (columns Control, A, B, C, D)"
+        }
+      }
+    },
+    "husain-2020/d-45-composition": {
+      "material": "test_product",
+      "basis": "fresh_weight",
+      "record": {
+        "material": "test_product",
+        "basis": "fresh_weight",
+        "strain_or_product": "Imitation chicken nugget D: 45% grey oyster mushroom stems (Pleurotus sajor-caju) and 25% chickpea flour; fried",
+        "protein_method": "Kjeldahl method (AOAC, 2005) Method 928.08",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": {
+        "moisture": {
+          "value": 55.42,
+          "unit": "%",
+          "quote": "Moisture | 43.33c | 62.90a | 57.56b | 55.22b | 55.42b (columns Control, A, B, C, D; Proximate composition (%))"
+        },
+        "ash": {
+          "value": 3.03,
+          "unit": "%",
+          "quote": "Ash | 2.95b | 2.96b | 2.95b | 2.93b | 3.03a (columns Control, A, B, C, D; Proximate composition (%))"
+        },
+        "protein": {
+          "value": 8.74,
+          "unit": "%",
+          "quote": "Protein | 9.84a | 6.99b | 7.78ab | 8.63ab | 8.74ab (columns Control, A, B, C, D; Proximate composition (%))"
+        },
+        "fat": {
+          "value": 0.47,
+          "unit": "%",
+          "quote": "Fat | 1.30a | 0.62b | 0.60b | 0.52b | 0.47b (columns Control, A, B, C, D; Proximate composition (%))"
+        },
+        "carbohydrate": {
+          "value": 32.34,
+          "unit": "%",
+          "quote": "Carbohydrate | 42.59a | 26.52b | 31.12ab | 32.71ab | 32.34ab (columns Control, A, B, C, D; Proximate composition (%))"
+        }
+      }
+    }
+  },
+  "facts": {
+    "husain-2020/nugget": {
+      "found": true,
+      "value": "Imitation chicken nuggets with 60, 55, 50 or 45% ground grey oyster mushroom stems and 10, 15, 20 or 25% chickpea flour, against a commercial chicken nugget. The abstract says hardness, cohesiveness and pH were similar to the control; chewiness, springiness, water activity and moisture were higher; protein, fat and carbohydrate lower. (Table 2 letters mark D, 45%, as softer than the control.)",
+      "quote": "the hardness, cohesiveness, and pH of all ICNs were found similar (P>0.05) to control nugget.",
+      "agrees": true
+    }
+  }
+}

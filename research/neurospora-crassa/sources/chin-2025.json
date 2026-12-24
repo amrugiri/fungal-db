@@ -1,0 +1,59 @@
+{
+ "source": {
+  "id": "chin-2025",
+  "kind": "journal",
+  "authors": "Chin XH, Soh R, Chan G, Ng P, Thong A, Elhalis H, Yoganathan K, Chow Y, Liu SQ",
+  "year": 2025,
+  "title": "Modulating the aroma and taste profile of soybean using novel strains for fermentation",
+  "venue": "Current Research in Food Science",
+  "doi": "10.1016/j.crfs.2024.100933",
+  "url": "https://doi.org/10.1016/j.crfs.2024.100933",
+  "access": "full_text",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11683219/",
+  "funding": "Agency for Science, Technology and Research (A*STAR), Singapore"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "chin-2025/fatty-aroma",
+   "field": "aroma_compound",
+   "value": "Fatty and oily compounds, among them 2-octenal and 2,4-decadienal, were at higher concentrations in soybeans fermented with N. crassa",
+   "record": {
+    "material": "soybeans fermented with N. crassa ATCC 44320 for 72 h",
+    "method": "GC-MS with headspace solid-phase microextraction"
+   },
+   "quote": "Some fermented samples, particularly those with NC, exhibited higher concentrations of fatty and oily aroma compounds, including n-hexedecanoic acid, 2-octenal, 2,4-decadienal (E,E)-, 2,4-heptadienal (E,E)- and ethyl ester hexadecenoic acid",
+   "locator": "Section on aroma compounds, text beside Fig. 7"
+  },
+  {
+   "id": "chin-2025/meaty-aroma",
+   "field": "aroma_compound",
+   "value": "3-(methylthio)-1-propanol, described as meaty and onion-like, was found in soybeans fermented with N. crassa",
+   "record": {
+    "material": "soybeans fermented with N. crassa ATCC 44320 for 72 h",
+    "method": "GC-MS with headspace solid-phase microextraction"
+   },
+   "quote": "NC-fermented samples also contained 3-(methylthio)-1-propanol derived from methionine, contributing meaty and onion-like aromas",
+   "locator": "Section on aroma compounds, text beside Fig. 7"
+  },
+  {
+   "id": "chin-2025/soybean",
+   "field": "analogue_study",
+   "value": "Soaked and dehulled soybeans were fermented with N. crassa and their amino acids, taste by electronic tongue and aroma were measured",
+   "record": {
+    "product_type": "fermented soybeans, laboratory scale; not a meat analogue",
+    "form_used": "spores of ATCC 44320, grown on the beans",
+    "inclusion_level": "6.0 log spores per g of rehydrated soybeans",
+    "main_result": "Methionine and cysteine, which are low in raw soybean, increased"
+   },
+   "quote": "Samples fermented with Neurospora crassa also demonstrated an increase in methionine and cysteine, sulfur-containing amino acids that are deficient in raw soybean.",
+   "locator": "Abstract; strains and fermentation in Methods 2.1 to 2.4"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Free amino acids and umami intensity of soybean fermented with N. crassa",
+   "why": "Shown only as heat maps and charts, and the sample is mostly soybean."
+  }
+ ]
+}

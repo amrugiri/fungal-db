@@ -1,0 +1,82 @@
+{
+ "source": {
+  "id": "reis-2012",
+  "kind": "journal",
+  "authors": "Reis FS, Barros L, Martins A, Ferreira ICFR",
+  "year": 2012,
+  "title": "Chemical composition and nutritional value of the most widely appreciated cultivated mushrooms: An inter-species comparative study",
+  "venue": "Food and Chemical Toxicology 50(2), 191-197",
+  "doi": "10.1016/j.fct.2011.10.056",
+  "url": "https://hdl.handle.net/10198/7341",
+  "access": "full_text",
+  "read_at": "https://bibliotecadigital.unipb.pt/server/api/core/bitstreams/eed8043e-3340-410a-9ac0-064bf557885e/content",
+  "funding": "Fundação para a Ciência e a Tecnologia (Portugal) and COMPETE/QREN/EU, project PTDC/AGR-ALI/110062/2009"
+ },
+ "sets": [
+  {
+   "id": "reis-2012/enoki-fresh",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "fresh_weight",
+   "locator": "Table 2, column 'Golden needle mushroom'; sugars from Table 3, same column (accepted manuscript, last pages)",
+   "record": {
+    "strain_or_product": "Golden needle mushroom/Enoki (Flammulina velutipes), retail, Portugal",
+    "protein_method": "macro-Kjeldahl; carbohydrate by difference",
+    "nitrogen_factor": "4.38"
+   },
+   "rows": [
+    {
+     "key": "moisture",
+     "value": 87.87,
+     "unit": "g/100 g",
+     "sd": 1.33,
+     "quote": "Moisture (g/100 g fw) 91.27± 0.45 ba 91.64 ± 0.99 a 89.17 ± 2.12 ba 89.00 ± 1.39 ba 79.78 ± 1.31 c 87.87 ± 1.33 b"
+    },
+    {
+     "key": "ash",
+     "value": 0.88,
+     "unit": "g/100 g",
+     "sd": 0.13,
+     "quote": "Ash (g/100 g fw) 0.85 ± 0.17 cb 0.95 ± 0.02 b 0.62 ± 0.08 d 0.68 ± 0.06 dc 1.36 ± 0.05 a 0.88 ± 0.13 b"
+    },
+    {
+     "key": "protein",
+     "value": 0.47,
+     "unit": "g/100 g",
+     "sd": 0.0,
+     "quote": "Proteins (g/100 g fw) 1.23 ± 0.02 a 1.29 ± 0.04 a 0.76 ± 0.06 b 1.21 ± 0.02 a 0.89 ± 0.09 b 0.47 ± 0.00 c"
+    },
+    {
+     "key": "fat",
+     "value": 0.21,
+     "unit": "g/100 g",
+     "sd": 0.04,
+     "quote": "Fat (g/100 g fw) 0.19 ± 0.03 cb 0.14 ± 0.02 d 0.15 ± 0.02 dc 0.16 ± 0.03 dcb 0.35 ± 0.02 a 0.21 ± 0.04 b"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 10.57,
+     "unit": "g/100 g",
+     "sd": 1.26,
+     "quote": "Carbohydrates (g/100 g fw) 6.46 ± 0.57 c 5.98 ± 1.03 c 9.30 ± 2.08 cb 8.95 ± 1.04 cb 17.62 ± 1.29 a 10.57 ± 1.26 b"
+    },
+    {
+     "key": "energy",
+     "value": 43.41,
+     "unit": "kcal/100 g",
+     "sd": 4.49,
+     "quote": "Energy(kcal/100 g fw) 30.86 ± 1.98 cb 28.85 ± 3.71 c 39.27 ± 7.76 cb 39.84 ± 3.74 cb 72.79 ± 4.98 a 43.41 ± 4.49 b"
+    },
+    {
+     "key": "sugars",
+     "value": 8.29,
+     "unit": "g/100 g",
+     "sd": 0.68,
+     "quote": "Total Sugars (g/100 g fw) 5.79 ± 0.21 c 4.27 ± 0.20 c 4.97 ± 0.02 c 8.67 ± 0.19 b 14.08 ± 1.76 a 8.29 ± 0.68 b"
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "rejected": []
+}

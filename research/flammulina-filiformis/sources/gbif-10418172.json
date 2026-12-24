@@ -1,0 +1,97 @@
+{
+ "source": {
+  "id": "gbif-10418172",
+  "kind": "taxonomy_db",
+  "authors": "GBIF Secretariat",
+  "year": 2023,
+  "title": "Flammulina filiformis, GBIF Backbone Taxonomy, taxon 10418172",
+  "venue": "GBIF Backbone Taxonomy",
+  "doi": null,
+  "url": "https://www.gbif.org/species/10418172",
+  "access": "full_text",
+  "read_at": "https://api.gbif.org/v1/species/10418172",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "gbif-10418172/name",
+   "field": "accepted_name",
+   "value": "Flammulina filiformis",
+   "record": {
+    "authority": "(Z.W.Ge, X.B.Liu & Zhu L.Yang) P.M.Wang, Y.C.Dai, E.Horak & Zhu L.Yang, 2018"
+   },
+   "quote": "\"scientificName\":\"Flammulina filiformis (Z.W.Ge, X.B.Liu & Zhu L.Yang) P.M.Wang, Y.C.Dai, E.Horak & Zhu L.Yang\" … \"taxonomicStatus\":\"ACCEPTED\" … \"publishedIn\":\"(2018). In Wang, Liu, Dai, Horak, Steffen & Yang, Mycol. Progr. 17(9): 1021.\"",
+   "locator": "fields scientificName, taxonomicStatus, publishedIn"
+  },
+  {
+   "id": "gbif-10418172/basionym",
+   "field": "synonym",
+   "value": "Flammulina velutipes var. filiformis",
+   "record": {},
+   "quote": "\"basionym\":\"Flammulina velutipes var. filiformis Z.W.Ge, X.B.Liu & Zhu L.Yang\"",
+   "locator": "field basionym"
+  },
+  {
+   "id": "gbif-10418172/kingdom",
+   "field": "lineage",
+   "value": "Fungi",
+   "record": {
+    "rank": "kingdom"
+   },
+   "quote": "\"kingdom\":\"Fungi\"",
+   "locator": "field kingdom"
+  },
+  {
+   "id": "gbif-10418172/phylum",
+   "field": "lineage",
+   "value": "Basidiomycota",
+   "record": {
+    "rank": "phylum"
+   },
+   "quote": "\"phylum\":\"Basidiomycota\"",
+   "locator": "field phylum"
+  },
+  {
+   "id": "gbif-10418172/class",
+   "field": "lineage",
+   "value": "Agaricomycetes",
+   "record": {
+    "rank": "class"
+   },
+   "quote": "\"class\":\"Agaricomycetes\"",
+   "locator": "field class"
+  },
+  {
+   "id": "gbif-10418172/order",
+   "field": "lineage",
+   "value": "Agaricales",
+   "record": {
+    "rank": "order"
+   },
+   "quote": "\"order\":\"Agaricales\"",
+   "locator": "field order"
+  },
+  {
+   "id": "gbif-10418172/family",
+   "field": "lineage",
+   "value": "Physalacriaceae",
+   "record": {
+    "rank": "family"
+   },
+   "quote": "\"family\":\"Physalacriaceae\"",
+   "locator": "field family"
+  },
+  {
+   "id": "gbif-10418172/genus",
+   "field": "lineage",
+   "value": "Flammulina",
+   "record": {
+    "rank": "genus"
+   },
+   "quote": "\"genus\":\"Flammulina\"",
+   "locator": "field genus"
+  }
+ ],
+ "rejected": []
+}

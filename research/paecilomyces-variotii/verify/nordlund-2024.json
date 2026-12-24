@@ -1,0 +1,244 @@
+{
+  "reader": "verifier (second reader, blind; Claude agent)",
+  "read_at": "https://cris.vtt.fi/ws/portalfiles/portal/106668591/j.foodres.2024.114146.pdf",
+  "sets": {
+    "nordlund-2024/composition": {
+      "material": "biomass_ingredient",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Paecilomyces variotii (Myco-Pekilo), grown by the authors on sugar beet vinasse; strain number not stated",
+        "protein_method": "sum of the determined amino acids",
+        "nitrogen_factor": "not applicable (protein is the sum of amino acids)"
+      },
+      "rows": {
+        "protein": {
+          "value": 46.1,
+          "unit": "%",
+          "quote": "Protein content of the microbial biomass samples varied from 20.2 % in Myco-Rhizopus (inactivated) to 46.1 % in Myco-Pekilo sample (Table 1)."
+        },
+        "fibre": {
+          "value": 31.1,
+          "unit": "%",
+          "quote": "Table 2, Myco-Pekilo: Total DF (% DW) 31.1"
+        },
+        "fat": {
+          "value": 3.6,
+          "unit": "%",
+          "sd": 0.0,
+          "quote": "Table 2, Myco-Pekilo: Lipids by fatty acid sum (% DW) 3.6 ± 0.0"
+        }
+      }
+    },
+    "nordlund-2024/amino-acids": {
+      "material": "biomass_ingredient",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Paecilomyces variotii (Myco-Pekilo), grown by the authors on sugar beet vinasse; strain number not stated",
+        "hydrolysis_method": "Performic acid oxidation, then 6 N HCl with 0.1 % phenol at 110 °C for 20 h; tryptophan by alkaline hydrolysis with 4 M LiOH at 110 °C for 16 h; AccQ-Tag UPLC; corrected with a BSA control"
+      },
+      "rows": {
+        "histidine": {
+          "value": 1.4,
+          "unit": "%",
+          "sd": 0.2,
+          "quote": "Table 1, Myco-Pekilo, AA (% DW): His 1.4 ± 0.2"
+        },
+        "threonine": {
+          "value": 2.4,
+          "unit": "%",
+          "sd": 0.4,
+          "quote": "Table 1, Myco-Pekilo, AA (% DW): Thr 2.4 ± 0.4"
+        },
+        "cysteine": {
+          "value": 0.5,
+          "unit": "%",
+          "sd": 0.1,
+          "quote": "Table 1, Myco-Pekilo, AA (% DW): Cys* 0.5 ± 0.1"
+        },
+        "lysine": {
+          "value": 3.7,
+          "unit": "%",
+          "sd": 0.5,
+          "quote": "Table 1, Myco-Pekilo, AA (% DW): Lys 3.7 ± 0.5"
+        },
+        "tyrosine": {
+          "value": 1.6,
+          "unit": "%",
+          "sd": 0.0,
+          "quote": "Table 1, Myco-Pekilo, AA (% DW): Tyr** 1.6 ± 0.0"
+        },
+        "valine": {
+          "value": 2.7,
+          "unit": "%",
+          "sd": 0.4,
+          "quote": "Table 1, Myco-Pekilo, AA (% DW): Val 2.7 ± 0.4"
+        },
+        "isoleucine": {
+          "value": 2.3,
+          "unit": "%",
+          "sd": 0.3,
+          "quote": "Table 1, Myco-Pekilo, AA (% DW): Ile 2.3 ± 0.3"
+        },
+        "leucine": {
+          "value": 3.8,
+          "unit": "%",
+          "sd": 0.6,
+          "quote": "Table 1, Myco-Pekilo, AA (% DW): Leu 3.8 ± 0.6"
+        },
+        "tryptophan": {
+          "value": 0.6,
+          "unit": "%",
+          "sd": 0.0,
+          "quote": "Table 1, Myco-Pekilo, AA (% DW): Trp 0.6 ± 0.0"
+        },
+        "serine": {
+          "value": 2.6,
+          "unit": "%",
+          "sd": 0.3,
+          "quote": "Table 1, Myco-Pekilo, AA (% DW): Ser 2.6 ± 0.3"
+        },
+        "arginine": {
+          "value": 3.5,
+          "unit": "%",
+          "sd": 0.7,
+          "quote": "Table 1, Myco-Pekilo, AA (% DW): Arg 3.5 ± 0.7"
+        },
+        "glycine": {
+          "value": 2.1,
+          "unit": "%",
+          "sd": 0.3,
+          "quote": "Table 1, Myco-Pekilo, AA (% DW): Gly 2.1 ± 0.3"
+        },
+        "aspartic_acid": {
+          "value": 4.6,
+          "unit": "%",
+          "sd": 0.7,
+          "quote": "Table 1, Myco-Pekilo, AA (% DW): Asp 4.6 ± 0.7"
+        },
+        "glutamic_acid": {
+          "value": 5.8,
+          "unit": "%",
+          "sd": 0.8,
+          "quote": "Table 1, Myco-Pekilo, AA (% DW): Glu 5.8 ± 0.8"
+        },
+        "alanine": {
+          "value": 2.8,
+          "unit": "%",
+          "sd": 0.4,
+          "quote": "Table 1, Myco-Pekilo, AA (% DW): Ala 2.8 ± 0.4"
+        },
+        "proline": {
+          "value": 2.2,
+          "unit": "%",
+          "sd": 0.3,
+          "quote": "Table 1, Myco-Pekilo, AA (% DW): Pro 2.2 ± 0.3"
+        },
+        "methionine": {
+          "value": 1.1,
+          "unit": "%",
+          "sd": 0.1,
+          "quote": "Table 1, Myco-Pekilo, AA (% DW): Met* 1.1 ± 0.1"
+        },
+        "phenylalanine": {
+          "value": 2.5,
+          "unit": "%",
+          "sd": 0.7,
+          "quote": "Table 1, Myco-Pekilo, AA (% DW): Phe** 2.5 ± 0.7"
+        },
+        "total": {
+          "value": 46.1,
+          "unit": "%",
+          "quote": "Table 1, Myco-Pekilo, AA (% DW): SUM 46.1"
+        }
+      }
+    },
+    "nordlund-2024/digestibility": {
+      "material": "biomass_ingredient",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "Paecilomyces variotii (Myco-Pekilo), dried and milled, no added heat treatment",
+        "reference_pattern": "not applicable",
+        "age_group": "not applicable (in vitro)",
+        "digestibility_method": "INFOGEST 2.0 in vitro upper intestinal model, no salivary amylase; degree of protein hydrolysis after the intestinal phase from released amino groups (OPA), relative to total amino acid content",
+        "subjects": "none (in vitro, three replicates)",
+        "funding": "MMM Food without Fields project (VN/28558/2020), Ministry of Agriculture and Forestry of Finland; Academy of Finland (Decision No. 321723); Jane and Aatos Erkko Foundation (210050)"
+      },
+      "rows": {
+        "digestibility": {
+          "value": 77,
+          "unit": "%",
+          "quote": "The decrease in protein digestibility of Myco-Pekilo by heat treatment and autoclaving was also observed (from 77 % down to 56 % and 33 %, respectively)"
+        }
+      }
+    },
+    "nordlund-2024/digestibility-heated": {
+      "material": "biomass_ingredient",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "Paecilomyces variotii (Myco-Pekilo), suspended in water (10 % dry matter) and heated 10 min at 90 °C",
+        "reference_pattern": "not applicable",
+        "age_group": "not applicable (in vitro)",
+        "digestibility_method": "INFOGEST 2.0 in vitro upper intestinal model, no salivary amylase; degree of protein hydrolysis after the intestinal phase from released amino groups (OPA), relative to total amino acid content",
+        "subjects": "none (in vitro, three replicates)",
+        "funding": "MMM Food without Fields project (VN/28558/2020), Ministry of Agriculture and Forestry of Finland; Academy of Finland (Decision No. 321723); Jane and Aatos Erkko Foundation (210050)"
+      },
+      "rows": {
+        "digestibility": {
+          "value": 56,
+          "unit": "%",
+          "quote": "The decrease in protein digestibility of Myco-Pekilo by heat treatment and autoclaving was also observed (from 77 % down to 56 % and 33 %, respectively)"
+        }
+      }
+    },
+    "nordlund-2024/digestibility-autoclaved": {
+      "material": "biomass_ingredient",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "Paecilomyces variotii (Myco-Pekilo), autoclaved (121 °C, 20 min)",
+        "reference_pattern": "not applicable",
+        "age_group": "not applicable (in vitro)",
+        "digestibility_method": "INFOGEST 2.0 in vitro upper intestinal model, no salivary amylase; degree of protein hydrolysis after the intestinal phase from released amino groups (OPA), relative to total amino acid content",
+        "subjects": "none (in vitro, three replicates)",
+        "funding": "MMM Food without Fields project (VN/28558/2020), Ministry of Agriculture and Forestry of Finland; Academy of Finland (Decision No. 321723); Jane and Aatos Erkko Foundation (210050)"
+      },
+      "rows": {
+        "digestibility": {
+          "value": 33,
+          "unit": "%",
+          "quote": "The decrease in protein digestibility of Myco-Pekilo by heat treatment and autoclaving was also observed (from 77 % down to 56 % and 33 %, respectively)"
+        }
+      }
+    }
+  },
+  "facts": {
+    "nordlund-2024/limiting": {
+      "found": true,
+      "value": "No limiting amino acid: all essential amino acid scores printed for Myco-Pekilo in Table 1 are above 1 (lowest 1.4, leucine)",
+      "record": {
+        "reference_pattern": "requirement pattern of FAO, 2011; age group not stated",
+        "material": "Myco-Pekilo, dried and milled P. variotii biomass"
+      },
+      "quote": "Considering that these samples had good AA scores (>1, except for Trp in Myco-Rhizopus)",
+      "agrees": true
+    },
+    "nordlund-2024/structure": {
+      "found": true,
+      "value": "Filamentous; mycelium denser and more compact than Myco-Rhizopus; filaments rather short, suggesting breakage by continuous mixing, and relatively branched",
+      "record": {
+        "structure": "mycelium, filaments (hyphae)"
+      },
+      "quote": "the mycelium of Myco-Pekilo and Myco-Quorn was denser and more compact than that of Myco-Rhizopus. The filaments appeared rather short, suggesting that the continuous mixing during cultivation has been breaking the hyphae. The filaments were relatively branched as well.",
+      "agrees": true
+    },
+    "nordlund-2024/production": {
+      "found": true,
+      "value": "Continuous fermentation on sugar beet vinasse in a stirred tank fermenter at 300 L working volume; filter-pressed, dried in a fluid bed dryer to about 94 % dry matter, milled",
+      "record": {
+        "form": "dried, milled biomass; called mycelium in Section 3.2",
+        "process": "continuous fermentation, stirred tank"
+      },
+      "quote": "The continuous fermentation was carried out in a New Brunswick stirred tank fermenter at 300 L working volume and a dilution rate of approximately 0.3 h−1. The biomass was harvested from the reactor outflow by mechanical filtration using a Larox filter press. The filtered biomass cake was dried in a fluid bed dryer to a dry matter content of about 94 %.",
+      "agrees": true
+    }
+  }
+}

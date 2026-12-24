@@ -1,0 +1,55 @@
+{
+ "source": {
+  "id": "gbif-schizophyllum-2026",
+  "kind": "taxonomy_db",
+  "authors": "GBIF Secretariat",
+  "year": 2026,
+  "title": "Schizophyllum commune Fr., GBIF Backbone Taxonomy",
+  "venue": "GBIF",
+  "doi": null,
+  "url": "https://www.gbif.org/species/5241128",
+  "access": "full_text",
+  "read_at": "https://api.gbif.org/v1/species/5241128",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "gbif-schizophyllum-2026/name",
+   "field": "accepted_name",
+   "value": "Schizophyllum commune Fr.",
+   "record": {
+    "authority": "Fr."
+   },
+   "quote": "\"scientificName\":\"Schizophyllum commune Fr.\"",
+   "locator": "record 5241128, scientificName and taxonomicStatus"
+  },
+  {
+   "id": "gbif-schizophyllum-2026/lineage",
+   "field": "lineage",
+   "value": "Fungi, Basidiomycota, Agaricomycetes, Agaricales, Schizophyllaceae, Schizophyllum",
+   "record": {
+    "rank": "species"
+   },
+   "quote": "\"kingdom\":\"Fungi\",\"phylum\":\"Basidiomycota\",\"order\":\"Agaricales\",\"family\":\"Schizophyllaceae\",\"genus\":\"Schizophyllum\" [...] \"class\":\"Agaricomycetes\"",
+   "locator": "record 5241128, kingdom to genus, and class"
+  },
+  {
+   "id": "gbif-schizophyllum-2026/common",
+   "field": "common_name",
+   "value": "Split gill fungus",
+   "record": {},
+   "quote": "\"vernacularName\":\"Common Porecrust, Split gill fungus\"",
+   "locator": "record 5241128, vernacularName"
+  },
+  {
+   "id": "gbif-schizophyllum-2026/synonym",
+   "field": "synonym",
+   "value": "Schizophyllum alneum (L.) J.Schröt.",
+   "record": {},
+   "quote": "\"scientificName\":\"Schizophyllum alneum (L.) J.Schröt.\" [...] \"taxonomicStatus\":\"SYNONYM\"",
+   "locator": "https://api.gbif.org/v1/species/5241128/synonyms"
+  }
+ ],
+ "rejected": []
+}

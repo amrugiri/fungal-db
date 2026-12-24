@@ -1,0 +1,118 @@
+{
+ "source": {
+  "id": "gogavekar-2014",
+  "kind": "journal",
+  "authors": "S. S. Gogavekar, S. A. Rokade, R. C. Ranveer, J. S. Ghosh, D. C. Kalyani, A. K. Sahoo",
+  "year": 2014,
+  "title": "Important nutritional constituents, flavour components, antioxidant and antibacterial properties of Pleurotus sajor-caju",
+  "venue": "Journal of Food Science and Technology 51(8): 1483-1491",
+  "doi": "10.1007/s13197-012-0656-5",
+  "url": "https://doi.org/10.1007/s13197-012-0656-5",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4108652/",
+  "access": "full_text",
+  "funding": null
+ },
+ "sets": [
+  {
+   "id": "gogavekar-2014/dry",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 1, rows marked b (dry weight basis, g/100 g)",
+   "record": {
+    "strain_or_product": "Pleurotus sajor-caju, spawn from the All India Coordinated Mushroom Improvement Project, Pune; grown on paddy straw",
+    "protein_method": "crude protein, Shashirekha et al. (2002)",
+    "nitrogen_factor": "not stated"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 29.3,
+     "unit": "g/100 g",
+     "sd": 1.03,
+     "quote": "Protein b 29.3 ± 1.03"
+    },
+    {
+     "key": "fat",
+     "value": 0.9,
+     "unit": "g/100 g",
+     "sd": 0.06,
+     "quote": "Crude fat b 0.9 ± 0.06"
+    },
+    {
+     "key": "ash",
+     "value": 6.8,
+     "unit": "g/100 g",
+     "sd": 0.48,
+     "quote": "Ash b 6.8 ± 0.48"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 62.9,
+     "unit": "g/100 g",
+     "sd": 2.56,
+     "quote": "Total carbohydrate b 62.9 ± 2.56"
+    }
+   ]
+  },
+  {
+   "id": "gogavekar-2014/fresh",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "fresh_weight",
+   "locator": "Table 1, row Moisture (fresh weight basis)",
+   "record": {
+    "strain_or_product": "Pleurotus sajor-caju, spawn from the All India Coordinated Mushroom Improvement Project, Pune; grown on paddy straw",
+    "protein_method": "not applicable, moisture only",
+    "nitrogen_factor": "not stated"
+   },
+   "rows": [
+    {
+     "key": "moisture",
+     "value": 90.0,
+     "unit": "g/100 g",
+     "sd": 2.58,
+     "quote": "Moisture a 90.0 ± 2.58"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "gogavekar-2014/octenol",
+   "field": "aroma_compound",
+   "value": "1-octen-3-ol, a characteristic mushroom aroma, was found in both cold and hot extracts",
+   "record": {
+    "material": "fruiting_body",
+    "method": "solvent extraction, cold or after steam distillation, then GC-MS"
+   },
+   "quote": "The study was focused on the standardization of the extraction of the 1-octen-3-ol which is a characteristic aroma compound of mushrooms",
+   "locator": "Section Volatile components; Table 4, cold and hot extraction"
+  },
+  {
+   "id": "gogavekar-2014/methional",
+   "field": "aroma_compound",
+   "value": "Methional was found in the hot extract",
+   "record": {
+    "material": "fruiting_body",
+    "method": "steam distillation at 50 °C for 2 h, dichloromethane, GC-MS"
+   },
+   "quote": "Methional* 33.058 1897 83.22",
+   "locator": "Table 4, hot extraction, peak 7"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Crude fibre 12.3 g/100 g",
+   "why": "Printed beside total carbohydrate that already contains it, and by an old crude-fibre method; dietary fibre in the other papers is about 42 to 44"
+  },
+  {
+   "what": "Minerals in Table 1",
+   "why": "Potassium (40 mg/100 g) and phosphorus (32.8 mg/100 g) are printed lower than calcium and iron, while the text calls K and P the main elements of the ash"
+  },
+  {
+   "what": "Energy",
+   "why": "Table 1 prints 297.5 kcal/100 g, the text 325.85"
+  }
+ ]
+}

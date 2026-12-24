@@ -1,0 +1,35 @@
+{
+  "reader": "verifier, final reading",
+  "read_at": "https://www.canada.ca/en/health-canada/services/food-nutrition/genetically-modified-foods-other-novel-foods/approved-products/rhiza-mycoprotein/document.html",
+  "sets": {},
+  "facts": {
+    "health-canada-2026/approval": {
+      "found": true,
+      "value": "Health Canada has no objection to the food use of Rhiza Mycoprotein from The Better Meat Co.",
+      "quote": "Health Canada has notified The Better Meat Co. that it has no objection to the food use of Rhiza Mycoprotein.",
+      "record": {
+        "jurisdiction": "Canada",
+        "identifier": "not stated",
+        "date": "page dated 2026-09-14; date of the notification not stated",
+        "outcome_words": "no objection to the food use",
+        "strain_or_product": "Rhiza Mycoprotein, non-viable dehydrated mycelium biomass of N. crassa strain BSTR26, The Better Meat Co."
+      },
+      "read_on": "2026-12-23-final",
+      "agrees": true
+    },
+    "health-canada-2026/novel": {
+      "found": true,
+      "value": "Rhiza Mycoprotein is considered a novel food because it is a substance that does not have a history of safe use as a food",
+      "quote": "Rhiza Mycoprotein is considered a novel food under the following part of the definition of novel foods: \"a) a substance, including a microorganism, that does not have a history of safe use as a food\".",
+      "record": {
+        "jurisdiction": "Canada",
+        "identifier": "Division 28 of Part B of the Food and Drug Regulations (Novel Foods)",
+        "date": "page dated 2026-09-14; date of the notification not stated",
+        "outcome_words": "considered a novel food",
+        "strain_or_product": "Rhiza Mycoprotein, non-viable dehydrated mycelium biomass of N. crassa strain BSTR26, The Better Meat Co."
+      },
+      "read_on": "2026-12-23-final",
+      "agrees": true
+    }
+  }
+}

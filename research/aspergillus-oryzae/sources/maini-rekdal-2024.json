@@ -1,0 +1,62 @@
+{
+  "source": {
+    "id": "maini-rekdal-2024",
+    "kind": "journal",
+    "authors": "Maini Rekdal V, van der Luijt CRB, Chen Y, Kakumanu R, Baidoo EEK, Petzold CJ, Cruz-Morales P, Keasling JD",
+    "year": 2024,
+    "title": "Edible mycelium bioengineered for enhanced nutritional value and sensory appeal using a modular synthetic biology toolkit",
+    "venue": "Nature Communications 15: 2099",
+    "doi": "10.1038/s41467-024-46314-8",
+    "url": "https://doi.org/10.1038/s41467-024-46314-8",
+    "access": "full_text",
+    "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10940619/fullTextXML",
+    "funding": "Miller Institute, University of California, Berkeley; Novo Nordisk Foundation; US Department of Energy. Two authors are inventors on a provisional patent for the heme strain"
+  },
+  "sets": [
+    {
+      "id": "maini-rekdal-2024/heme-protein",
+      "kind": "composition",
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "locator": "Results, heme section, sentence on growth yield and protein content; method in \"Protein and amino acid analysis in fungal mycelium\"",
+      "record": {
+        "strain_or_product": "A. oryzae VMR-HEM_v1, a genetically engineered heme strain made from RIB40",
+        "protein_method": "combustion (Method 990.03)",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": [
+        {
+          "key": "protein",
+          "value": 46,
+          "unit": "%",
+          "quote": "There was no decrease in the growth yield or protein content (46%, on a dry weight basis) in the engineered heme strain relative to the background strain"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "maini-rekdal-2024/patty",
+      "field": "analogue_study",
+      "value": "A red strain engineered to make more heme was drained, ground and cooked into an imitation meat patty",
+      "record": {
+        "product_type": "imitation red meat patty",
+        "form_used": "mycelium of the engineered strain VMR-HEM_v1, excess liquid removed",
+        "inclusion_level": "not stated; the only processing named is removing excess liquid, grinding and cooking",
+        "main_result": "The red colour set it apart from the unmodified strain before and after cooking; the authors say sensory attributes and consumer acceptability still need assessment"
+      },
+      "quote": "The only processing needed was removing excess liquid from the biomass prior to grinding and cooking. The color difference between the background and engineered strains remained after cooking",
+      "locator": "Results, text on Fig. 4D; Discussion"
+    }
+  ],
+  "rejected": [
+    {
+      "what": "Amino acids of RIB40 and the heme strain (Supplementary Fig. 17C and source data)",
+      "why": "Only three separate replicates are printed, with no mean, and the source file gives no unit. Averaging them would be our own calculation."
+    },
+    {
+      "what": "Protein of the unmodified strain RIB40 (source data: 44.1, 44 and 44.1%)",
+      "why": "Only replicates are printed; the figure legend says about 45% for both strains."
+    }
+  ]
+}

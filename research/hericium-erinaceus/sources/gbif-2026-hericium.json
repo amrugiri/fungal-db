@@ -1,0 +1,94 @@
+{
+ "source": {
+  "id": "gbif-2026-hericium",
+  "kind": "taxonomy_db",
+  "authors": "GBIF Secretariat",
+  "year": 2026,
+  "title": "Hericium erinaceus (Bull.) Pers., taxon 5248508",
+  "venue": "GBIF Backbone Taxonomy, read 2026-12-23",
+  "doi": null,
+  "url": "https://www.gbif.org/species/5248508",
+  "access": "full_text",
+  "read_at": "https://api.gbif.org/v1/species/5248508",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "gbif-2026-hericium/accepted-name",
+   "field": "accepted_name",
+   "value": "Hericium erinaceus (Bull.) Pers.",
+   "record": {
+    "authority": "(Bull.) Pers."
+   },
+   "quote": "\"scientificName\":\"Hericium erinaceus (Bull.) Pers.\" … \"taxonomicStatus\":\"ACCEPTED\"",
+   "locator": "fields scientificName and taxonomicStatus"
+  },
+  {
+   "id": "gbif-2026-hericium/kingdom",
+   "field": "lineage",
+   "value": "Fungi",
+   "record": {
+    "rank": "kingdom"
+   },
+   "quote": "\"kingdom\":\"Fungi\"",
+   "locator": "field kingdom"
+  },
+  {
+   "id": "gbif-2026-hericium/phylum",
+   "field": "lineage",
+   "value": "Basidiomycota",
+   "record": {
+    "rank": "phylum"
+   },
+   "quote": "\"phylum\":\"Basidiomycota\"",
+   "locator": "field phylum"
+  },
+  {
+   "id": "gbif-2026-hericium/class",
+   "field": "lineage",
+   "value": "Agaricomycetes",
+   "record": {
+    "rank": "class"
+   },
+   "quote": "\"class\":\"Agaricomycetes\"",
+   "locator": "field class"
+  },
+  {
+   "id": "gbif-2026-hericium/order",
+   "field": "lineage",
+   "value": "Russulales",
+   "record": {
+    "rank": "order"
+   },
+   "quote": "\"order\":\"Russulales\"",
+   "locator": "field order"
+  },
+  {
+   "id": "gbif-2026-hericium/family",
+   "field": "lineage",
+   "value": "Hericiaceae",
+   "record": {
+    "rank": "family"
+   },
+   "quote": "\"family\":\"Hericiaceae\"",
+   "locator": "field family"
+  },
+  {
+   "id": "gbif-2026-hericium/genus",
+   "field": "lineage",
+   "value": "Hericium",
+   "record": {
+    "rank": "genus"
+   },
+   "quote": "\"genus\":\"Hericium\"",
+   "locator": "field genus"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "The common name “Bearded Tooth”",
+   "why": "the food trade uses lion's mane; the papers here give that name"
+  }
+ ]
+}

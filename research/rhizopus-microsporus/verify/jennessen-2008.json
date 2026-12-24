@@ -1,0 +1,122 @@
+{
+  "reader": "blind second reader (Claude)",
+  "read_at": "https://wi.knaw.nl/images/ResearchGroups/Publications/2008Jennessen0001.pdf",
+  "sets": {
+    "jennessen-2008/spores-337-62": {
+      "material": "mycelium",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "R. oligosporus CBS 337.62",
+        "conditions": "2 % malt extract agar (MEA), 30 °C, 3–5 d",
+        "method": "DIC light microscopy, at least 150 spores per strain (164 counted for this strain)"
+      },
+      "rows": {
+        "spore_width": {
+          "value": 6.3,
+          "sd": 1.3,
+          "unit": "µm",
+          "quote": "R. oligosporus CBS 337.62 ... LM images: Spores counted 164; Mean breadth in µm (S.D.) 6.3 (1.3)"
+        },
+        "spore_length": {
+          "value": 8.9,
+          "sd": 4,
+          "unit": "µm",
+          "quote": "R. oligosporus CBS 337.62 ... LM images: Spores counted 164; Mean length in µm (S.D.) 8.9 (4)"
+        }
+      }
+    },
+    "jennessen-2008/spores-338-62": {
+      "material": "mycelium",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "R. oligosporus CBS 338.62",
+        "conditions": "2 % malt extract agar (MEA), 30 °C, 3–5 d",
+        "method": "DIC light microscopy, at least 150 spores per strain (153 counted for this strain)"
+      },
+      "rows": {
+        "spore_width": {
+          "value": 5.6,
+          "sd": 0.87,
+          "unit": "µm",
+          "quote": "R. oligosporus CBS 338.62 ... LM images: Spores counted 153; Mean breadth in µm (S.D.) 5.6 (0.87)"
+        },
+        "spore_length": {
+          "value": 7.0,
+          "sd": 2.3,
+          "unit": "µm",
+          "quote": "R. oligosporus CBS 338.62 ... LM images: Spores counted 153; Mean length in µm (S.D.) 7.0 (2.3)"
+        }
+      }
+    },
+    "jennessen-2008/spores-112586": {
+      "material": "mycelium",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "R. oligosporus CBS 112586",
+        "conditions": "2 % malt extract agar (MEA), 30 °C, 3–5 d",
+        "method": "DIC light microscopy, at least 150 spores per strain (159 counted for this strain)"
+      },
+      "rows": {
+        "spore_width": {
+          "value": 5.3,
+          "sd": 0.66,
+          "unit": "µm",
+          "quote": "R. oligosporus CBS 112586 ... LM images: Spores counted 159; Mean breadth in µm (S.D.) 5.3 (0.66)"
+        },
+        "spore_length": {
+          "value": 7.7,
+          "sd": 3,
+          "unit": "µm",
+          "quote": "R. oligosporus CBS 112586 ... LM images: Spores counted 159; Mean length in µm (S.D.) 7.7 (3)"
+        }
+      }
+    }
+  },
+  "facts": {
+    "jennessen-2008/irregular-spores": {
+      "found": true,
+      "value": "R. oligosporus strains had between 10 and 31 % irregular spores; most Rhizopus taxa had less than 5 %",
+      "record": {
+        "structure": "sporangiospores"
+      },
+      "quote": "Most Rhizopus taxa had less than 5 % irregular spores, whereas R. oligosporus strains had between 10 and 31 % irregular spores (Table 2).",
+      "agrees": true
+    },
+    "jennessen-2008/spore-surface": {
+      "found": true,
+      "value": "R. oligosporus spores have non-parallel valleys and ridges, and plateaus that sometimes were granular",
+      "record": {
+        "structure": "sporangiospore surface"
+      },
+      "quote": "R. oligosporus also differed by having spores with non-parallel valleys and ridges, and plateaus that sometimes were granular.",
+      "agrees": true
+    },
+    "jennessen-2008/sporangia": {
+      "found": true,
+      "value": "The three R. oligosporus sporangia in Fig 1 had diameters of 80, 120 and 40 µm",
+      "record": {
+        "structure": "sporangia"
+      },
+      "quote": "The sporangia of R. oligosporus in Fig 1 had diameters of 80, 120, and 40 µm",
+      "agrees": true
+    },
+    "jennessen-2008/common-name": {
+      "found": true,
+      "value": "tempe fungus",
+      "record": {},
+      "quote": "Morphological characteristics of sporangiospores of the tempe fungus Rhizopus oligosporus",
+      "agrees": true
+    },
+    "jennessen-2008/strain-112586": {
+      "found": true,
+      "value": "R. oligosporus CBS 112586, other strain numbers ATCC 60826, NRRL 5905 and NRRL A-11129, source tempe, Indonesia",
+      "quote": "R. oligosporus CBS 112586 ATCC 60826, NRRL 5905, NRRL A-11129 Tempe, Indonesia",
+      "record": {
+        "collection": "CBS, Centraalbureau voor Schimmelcultures, Utrecht",
+        "number": "112586",
+        "used_for": "commonly used in various solid-state fermentations (p. 560)"
+      },
+      "agrees": true
+    }
+  }
+}

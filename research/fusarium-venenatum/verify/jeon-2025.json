@@ -1,0 +1,29 @@
+{
+  "reader": "second reader (blind), claude-opus-5-6",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12063167/fullTextXML",
+  "sets": {},
+  "facts": {
+    "jeon-2025/conidia": {
+      "found": true,
+      "value": "Wild type formed normal phialides from the hyphae, with conidia of 2-6 cells emerging from mature phialides",
+      "record": {
+        "structure": "conidia and phialides"
+      },
+      "quote": "Microscopic images revealed that the wild-type strain formed normal phialides from the hyphae, with conidia (2–6 cells) continuously emerging from mature phialides (Figure 2F).",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    },
+    "jeon-2025/strain": {
+      "found": true,
+      "value": "Wild-type strain KACC 49797, used for generating knockout mutants",
+      "record": {
+        "collection": "KACC (acronym not expanded in the paper)",
+        "number": "KACC 49797",
+        "used_for": "wild-type parent for generating knockout mutants"
+      },
+      "quote": "The F. venenatum wild-type strain KACC 49797 was used for generating knockout mutants.",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    }
+  }
+}

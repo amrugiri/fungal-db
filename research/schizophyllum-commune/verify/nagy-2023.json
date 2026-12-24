@@ -1,0 +1,16 @@
+{
+  "reader": "verifier (second reader, blind)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10282164/fullTextXML",
+  "sets": {},
+  "facts": {
+    "nagy-2023/cups": {
+      "found": true,
+      "value": "The fruiting bodies consist of an assemblage of cyphelloid fruiting bodies; cyphelloid means simplified, pendant, cup-shaped",
+      "record": {
+        "structure": "fruiting body"
+      },
+      "quote": "Simpler species include cyphelloid ones, which are simplified, pendant cup-shaped fruiting bodies, that are considered to have evolved by secondary simplification [...] In S. commune, this may be explained by the highly derived morphology of the fruiting bodies, consisting of an assemblage of cyphelloid fruiting bodies.",
+      "agrees": true
+    }
+  }
+}

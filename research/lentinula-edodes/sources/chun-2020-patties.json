@@ -1,0 +1,170 @@
+{
+ "source": {
+  "id": "chun-2020-patties",
+  "kind": "journal",
+  "authors": "Chun S, Chambers E, Chambers DH",
+  "year": 2020,
+  "title": "Effects of Shiitake (Lentinus edodes P.) Mushroom Powder and Sodium Tripolyphosphate on Texture and Flavor of Pork Patties",
+  "venue": "Foods",
+  "doi": "10.3390/foods9050611",
+  "url": "https://doi.org/10.3390/foods9050611",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7278668/fullTextXML",
+  "funding": "U.S. Department of Agriculture, National Institute of Food and Agriculture (Hatch 1016242); Sunchon National University"
+ },
+ "sets": [
+  {
+   "id": "chun-2020-patties/patty-4",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 3, no phosphate (STP 0%), shiitake 4%",
+   "record": {
+    "preparation": "Cooked pork patty with 4% shiitake powder, seasoned with onion, salt, black pepper and garlic powder, no phosphate, freshly cooked",
+    "panel_size": "5",
+    "panel_type": "professionally trained descriptive panel, consensus scores",
+    "scale_min": "0",
+    "scale_max": "15",
+    "scale_words": "0 = none, 15 = extremely strong",
+    "comparison_samples": "0, 2, 4 and 6% shiitake powder, with and without 0.5% phosphate. The patty with no shiitake and no phosphate scored juiciness 6.5, toughness 9.0, rubbery 5.0, meatiness 9.0, mushroom 0.0"
+   },
+   "rows": [
+    {
+     "key": "juiciness",
+     "value": 8.0,
+     "unit": "score",
+     "quote": "Juiciness | 6.5 | 7.0 | 8.0 | 7.5 | 7.0 | 8.0 | 6.0 | 6.5"
+    },
+    {
+     "key": "toughness",
+     "value": 6.0,
+     "unit": "score",
+     "quote": "Toughness | 9.0 | 5.0 | 6.0 | 3.5 | 6.0 | 8.0 | 5.5 | 6.5"
+    },
+    {
+     "key": "rubbery",
+     "value": 4.0,
+     "unit": "score",
+     "quote": "Rubbery | 5.0 | 2.0 | 4.0 | 0.0 | 6.5 | 6.0 | 5.5 | 5.0"
+    },
+    {
+     "key": "mealy",
+     "value": 3.0,
+     "unit": "score",
+     "quote": "Mealy | 0.0 | 3.0 | 3.0 | 4.0 | 0.0 | 0.0 | 0.0 | 0.0"
+    },
+    {
+     "key": "pork_id",
+     "value": 5.0,
+     "unit": "score",
+     "quote": "Pork ID | 7.0 | 5.5 | 5.0 | 3.0 | 4.5 | 5.5 | 4.0 | 3.5"
+    },
+    {
+     "key": "meatiness",
+     "value": 8.0,
+     "unit": "score",
+     "quote": "Meatiness | 9.0 | 8.0 | 8.0 | 4.5 | 7.5 | 9.0 | 8.0 | 6.5"
+    },
+    {
+     "key": "mushroom",
+     "value": 5.0,
+     "unit": "score",
+     "quote": "Mushroom | 0.0 | 2.0 | 5.0 | 4.0 | 2.0 | 2.5 | 4.0 | 5.0"
+    },
+    {
+     "key": "onion",
+     "value": 3.5,
+     "unit": "score",
+     "quote": "Onion | 5.0 | 3.0 | 3.5 | 2.5 | 2.0 | 2.5 | 2.0 | 1.0"
+    },
+    {
+     "key": "garlic",
+     "value": 2.5,
+     "unit": "score",
+     "quote": "Garlic | 2.5 | 1.5 | 2.5 | 0.0 | 1.0 | 2.0 | 1.5 | 1.0"
+    },
+    {
+     "key": "black_pepper",
+     "value": 4.0,
+     "unit": "score",
+     "quote": "Black Pepper | 3.5 | 2.5 | 4.0 | 2.0 | 2.0 | 3.5 | 2.5 | 3.0"
+    },
+    {
+     "key": "heat_burn",
+     "value": 1.5,
+     "unit": "score",
+     "quote": "Heat Burn | 0.0 | 1.5 | 1.5 | 0.0 | 1.5 | 2.0 | 0.0 | 1.5"
+    },
+    {
+     "key": "soapy",
+     "value": 2.0,
+     "unit": "score",
+     "quote": "Soapy | 0.0 | 0.0 | 2.0 | 0.0 | 2.0 | 2.0 | 2.5 | 3.0"
+    },
+    {
+     "key": "chemical",
+     "value": 0.0,
+     "unit": "score",
+     "quote": "Chemical | 0.0 | 2.0 | 0.0 | 2.0 | 0.0 | 0.0 | 0.0 | 4.0"
+    },
+    {
+     "key": "fat",
+     "value": 4.0,
+     "unit": "score",
+     "quote": "Fat | 5.0 | 5.0 | 4.0 | 4.5 | 4.0 | 4.0 | 4.0 | 4.0"
+    },
+    {
+     "key": "salty",
+     "value": 2.5,
+     "unit": "score",
+     "quote": "Salty | 3.0 | 3.0 | 2.5 | 3.0 | 3.0 | 3.5 | 3.0 | 3.5"
+    },
+    {
+     "key": "sour",
+     "value": 1.5,
+     "unit": "score",
+     "quote": "Sour | 1.5 | 1.5 | 1.5 | 2.0 | 2.5 | 2.0 | 2.0 | 2.5"
+    },
+    {
+     "key": "bitter",
+     "value": 2.0,
+     "unit": "score",
+     "quote": "Bitter | 2.0 | 2.0 | 2.0 | 2.0 | 2.0 | 2.0 | 2.0 | 3.0"
+    },
+    {
+     "key": "slick",
+     "value": 1.5,
+     "unit": "score",
+     "quote": "Slick | 0.0 | 0.0 | 1.5 | 2.0 | 0.0 | 0.0 | 0.0 | 0.0"
+    },
+    {
+     "key": "astringent",
+     "value": 0.0,
+     "unit": "score",
+     "quote": "Astringent | 0.0 | 1.5 | 0.0 | 1.5 | 1.5 | 2.0 | 2.0 | 2.0"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "chun-2020-patties/patty",
+   "field": "analogue_study",
+   "value": "Pork patties with 2, 4 or 6% shiitake powder (a meat product, not a meat-free analogue)",
+   "record": {
+    "product_type": "pork patty",
+    "form_used": "shiitake powder",
+    "inclusion_level": "2, 4 and 6%, with and without 0.5% sodium tripolyphosphate",
+    "main_result": "Without phosphate, the powder made patties juicier, less tough and less rubbery; meatiness fell and mushroom flavour rose"
+   },
+   "quote": "Shiitake mushroom powder alone (i.e., without added phosphate) increased the juiciness and decreased the toughness and rubberiness of the pork. There was no change in pork ID with added SM, although overall meatiness decreased with a concomitant increase in mushroom flavor.",
+   "locator": "Section 4, Conclusions"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Stored patties, Tables 4 and 5, and the 0, 2, 6% and phosphate columns",
+   "why": "Same trial; one set shows the profile, and the patty with no shiitake is quoted as a comparison"
+  }
+ ]
+}

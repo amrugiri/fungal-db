@@ -1,0 +1,18 @@
+{
+  "id": "meati-cutlet-2026",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2026-12-23",
+  "findings": [
+    "Opened https://www.meati.com/products/classic-cutlet with one plain curl request (HTTP 200, no bot-check page); worked from the saved copy. The earlier 403 did not recur.",
+    "Page title is \"Classic Cutlet – Meati Foods\", the same as the record. The author is the maker, Meati Foods. The page carries no date, so the year 2026 matches only the read date. There is no DOI.",
+    "Product Ingredients text in the page: \"Mycelium (N. Crassa), Salt.\" The page data has \"available\":false. Both agree with the record's fact.",
+    "Maker's product page, not peer reviewed. No retraction, correction or concern applies to a web page."
+  ]
+}

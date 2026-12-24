@@ -1,0 +1,139 @@
+{
+ "reader": "second reader (blind verification)",
+ "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13806296/fullTextXML",
+ "sets": {
+  "crescenzi-2026/commercial-portion": {
+   "material": "fruiting_body",
+   "basis": "fresh_weight",
+   "record": {
+    "strain_or_product": "Pleurotus eryngii strain Bio 175/Pe, Bioagritest Research Center, Pignola, Italy; commercial portion (CP-Pe), comprising stem and cap",
+    "protein_method": "macro-Kjeldahl",
+    "nitrogen_factor": "4.38"
+   },
+   "rows": {
+    "moisture": {
+     "value": 89.14,
+     "unit": "g/100 g",
+     "sd": 0.68,
+     "quote": "CP-Pe | 89.14 ± 0.68 | 2.66 ± 0.13 * | 0.67 ± 0.02 * | 0.71 ± 0.03 | 6.82 ± 0.33 * | 43.95 ± 2.17 *; Values (g/100 fresh weight) represent the mean ± SD; # kCal/100 g fresh weight"
+    },
+    "protein": {
+     "value": 2.66,
+     "unit": "g/100 g",
+     "sd": 0.13,
+     "quote": "CP-Pe | 89.14 ± 0.68 | 2.66 ± 0.13 * | 0.67 ± 0.02 * | 0.71 ± 0.03 | 6.82 ± 0.33 * | 43.95 ± 2.17 *; Values (g/100 fresh weight) represent the mean ± SD; # kCal/100 g fresh weight"
+    },
+    "fat": {
+     "value": 0.67,
+     "unit": "g/100 g",
+     "sd": 0.02,
+     "quote": "CP-Pe | 89.14 ± 0.68 | 2.66 ± 0.13 * | 0.67 ± 0.02 * | 0.71 ± 0.03 | 6.82 ± 0.33 * | 43.95 ± 2.17 *; Values (g/100 fresh weight) represent the mean ± SD; # kCal/100 g fresh weight"
+    },
+    "ash": {
+     "value": 0.71,
+     "unit": "g/100 g",
+     "sd": 0.03,
+     "quote": "CP-Pe | 89.14 ± 0.68 | 2.66 ± 0.13 * | 0.67 ± 0.02 * | 0.71 ± 0.03 | 6.82 ± 0.33 * | 43.95 ± 2.17 *; Values (g/100 fresh weight) represent the mean ± SD; # kCal/100 g fresh weight"
+    },
+    "carbohydrate": {
+     "value": 6.82,
+     "unit": "g/100 g",
+     "sd": 0.33,
+     "quote": "CP-Pe | 89.14 ± 0.68 | 2.66 ± 0.13 * | 0.67 ± 0.02 * | 0.71 ± 0.03 | 6.82 ± 0.33 * | 43.95 ± 2.17 *; Values (g/100 fresh weight) represent the mean ± SD; # kCal/100 g fresh weight"
+    },
+    "energy": {
+     "value": 43.95,
+     "unit": "kCal/100 g",
+     "sd": 2.17,
+     "quote": "CP-Pe | 89.14 ± 0.68 | 2.66 ± 0.13 * | 0.67 ± 0.02 * | 0.71 ± 0.03 | 6.82 ± 0.33 * | 43.95 ± 2.17 *; Values (g/100 fresh weight) represent the mean ± SD; # kCal/100 g fresh weight"
+    }
+   },
+   "record_agrees": true
+  },
+  "crescenzi-2026/stem-base": {
+   "material": "stem",
+   "basis": "fresh_weight",
+   "record": {
+    "strain_or_product": "Pleurotus eryngii strain Bio 175/Pe, Bioagritest Research Center, Pignola, Italy; stem base (SB-Pe), non-commercial portion",
+    "protein_method": "macro-Kjeldahl",
+    "nitrogen_factor": "4.38"
+   },
+   "rows": {
+    "moisture": {
+     "value": 87.58,
+     "unit": "g/100 g",
+     "sd": 0.95,
+     "quote": "SB-Pe | 87.58 ± 0.95 | 2.21 ± 0.08 | 0.41 ± 0.01 | 0.75 ± 0.04 | 8.91 ± 0.41 | 48.17 ± 2.42; Values (g/100 fresh weight) represent the mean ± SD; # kCal/100 g fresh weight"
+    },
+    "protein": {
+     "value": 2.21,
+     "unit": "g/100 g",
+     "sd": 0.08,
+     "quote": "SB-Pe | 87.58 ± 0.95 | 2.21 ± 0.08 | 0.41 ± 0.01 | 0.75 ± 0.04 | 8.91 ± 0.41 | 48.17 ± 2.42; Values (g/100 fresh weight) represent the mean ± SD; # kCal/100 g fresh weight"
+    },
+    "fat": {
+     "value": 0.41,
+     "unit": "g/100 g",
+     "sd": 0.01,
+     "quote": "SB-Pe | 87.58 ± 0.95 | 2.21 ± 0.08 | 0.41 ± 0.01 | 0.75 ± 0.04 | 8.91 ± 0.41 | 48.17 ± 2.42; Values (g/100 fresh weight) represent the mean ± SD; # kCal/100 g fresh weight"
+    },
+    "ash": {
+     "value": 0.75,
+     "unit": "g/100 g",
+     "sd": 0.04,
+     "quote": "SB-Pe | 87.58 ± 0.95 | 2.21 ± 0.08 | 0.41 ± 0.01 | 0.75 ± 0.04 | 8.91 ± 0.41 | 48.17 ± 2.42; Values (g/100 fresh weight) represent the mean ± SD; # kCal/100 g fresh weight"
+    },
+    "carbohydrate": {
+     "value": 8.91,
+     "unit": "g/100 g",
+     "sd": 0.41,
+     "quote": "SB-Pe | 87.58 ± 0.95 | 2.21 ± 0.08 | 0.41 ± 0.01 | 0.75 ± 0.04 | 8.91 ± 0.41 | 48.17 ± 2.42; Values (g/100 fresh weight) represent the mean ± SD; # kCal/100 g fresh weight"
+    },
+    "energy": {
+     "value": 48.17,
+     "unit": "kCal/100 g",
+     "sd": 2.42,
+     "quote": "SB-Pe | 87.58 ± 0.95 | 2.21 ± 0.08 | 0.41 ± 0.01 | 0.75 ± 0.04 | 8.91 ± 0.41 | 48.17 ± 2.42; Values (g/100 fresh weight) represent the mean ± SD; # kCal/100 g fresh weight"
+    }
+   },
+   "record_agrees": true
+  },
+  "crescenzi-2026/commercial-portion-glucan": {
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "record": {
+    "strain_or_product": "Pleurotus eryngii strain Bio 175/Pe, Bioagritest Research Center, Pignola, Italy; commercial portion (CP-Pe), comprising stem and cap",
+    "protein_method": "not stated",
+    "nitrogen_factor": "not stated"
+   },
+   "rows": {
+    "beta_glucan": {
+     "value": 32.07,
+     "unit": "g/100 g",
+     "sd": 0.73,
+     "quote": "CP-Pe | 35.21 ± 0.67 (100%) * | 3.14 ± 0.11 (8.92) * | 32.07 ± 0.73 (91.08%) *"
+    }
+   },
+   "record_agrees": true
+  },
+  "crescenzi-2026/stem-base-glucan": {
+   "material": "stem",
+   "basis": "dry_weight",
+   "record": {
+    "strain_or_product": "Pleurotus eryngii strain Bio 175/Pe, Bioagritest Research Center, Pignola, Italy; stem base (SB-Pe), non-commercial portion",
+    "protein_method": "not stated",
+    "nitrogen_factor": "not stated"
+   },
+   "rows": {
+    "beta_glucan": {
+     "value": 39.69,
+     "unit": "g/100 g",
+     "sd": 0.88,
+     "quote": "SB-Pe | 43.92 ± 1.13 (100%) | 4.23 ± 0.15 (9.63%) | 39.69 ± 0.88 (90.37%)"
+    }
+   },
+   "record_agrees": true
+  }
+ },
+ "facts": {}
+}

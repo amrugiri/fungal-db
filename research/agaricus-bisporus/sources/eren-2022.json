@@ -1,0 +1,77 @@
+{
+ "source": {
+  "id": "eren-2022",
+  "kind": "journal",
+  "authors": "Eren E",
+  "year": 2022,
+  "title": "The Effect of Plant Growth Promoting Rhizobacteria (PGPRs) on Yield and Some Quality Parameters during Shelf Life in White Button Mushroom (Agaricus bisporus L.)",
+  "venue": "Journal of Fungi",
+  "doi": "10.3390/jof8101016",
+  "url": "https://doi.org/10.3390/jof8101016",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9604975/fullTextXML",
+  "funding": "No external funding"
+ },
+ "sets": [
+  {
+   "id": "eren-2022/control-size",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 1, row Control (cap diameter, cap height, stem diameter)",
+   "record": {
+    "strain_or_product": "White button mushroom, commercial Sypra spawn, control treated with only water",
+    "conditions": "harvested on reaching the desired size, before storage",
+    "method": "digital caliper at the widest part of cap and stem; cap_thickness is the printed 'cap height', measured on the cap without its stem"
+   },
+   "rows": [
+    {
+     "key": "cap_diameter",
+     "value": 48.6,
+     "unit": "mm",
+     "quote": "Mushroom Weight(g) | No. Caps | Total Yield | Yield(%) | CapDiameter(mm) | CapHeight(mm) | StemDiameter(mm); Control | 16.46 ± 0.65 ns 2 | 158.90 ± 24.70 ab 3 | 2604.00 ± 391.00 ab | 18.60 ± 2.79 ab | 48.60 ± 2.10 ns | 23.53 ± 1.75 ns | 18.68 ± 0.82 ns"
+    },
+    {
+     "key": "cap_thickness",
+     "value": 23.53,
+     "unit": "mm",
+     "quote": "Mushroom Weight(g) | No. Caps | Total Yield | Yield(%) | CapDiameter(mm) | CapHeight(mm) | StemDiameter(mm); Control | 16.46 ± 0.65 ns 2 | 158.90 ± 24.70 ab 3 | 2604.00 ± 391.00 ab | 18.60 ± 2.79 ab | 48.60 ± 2.10 ns | 23.53 ± 1.75 ns | 18.68 ± 0.82 ns"
+    },
+    {
+     "key": "stem_diameter",
+     "value": 18.68,
+     "unit": "mm",
+     "quote": "Mushroom Weight(g) | No. Caps | Total Yield | Yield(%) | CapDiameter(mm) | CapHeight(mm) | StemDiameter(mm); Control | 16.46 ± 0.65 ns 2 | 158.90 ± 24.70 ab 3 | 2604.00 ± 391.00 ab | 18.60 ± 2.79 ab | 48.60 ± 2.10 ns | 23.53 ± 1.75 ns | 18.68 ± 0.82 ns"
+    }
+   ]
+  },
+  {
+   "id": "eren-2022/control-firmness",
+   "kind": "texture",
+   "material": "cap",
+   "basis": "not_applicable",
+   "locator": "Table 4, Firmness (N), row Control, storage column '0 + 2'",
+   "record": {
+    "preparation": "raw white button mushroom cap, thin surface layer removed; control treated with only water, 0 days cold storage plus 2 days shelf life",
+    "instrument": "GÜSS GS-15 Fruit Texture Analyzer",
+    "test_settings": "7.9 mm probe",
+    "comparison_samples": "mushrooms grown with four plant-growth-promoting bacteria"
+   },
+   "rows": [
+    {
+     "key": "firmness",
+     "value": 26.95,
+     "unit": "N",
+     "quote": "Control | 26.95 ± 0.81 BC,a 2 | 28.01 ± 0.42 C,a | 22.23 ± 0.63 B,b | 22.69 ± 0.51 A,b | 24.97 ± 0.81 BC 3"
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "rejected": [
+  {
+   "what": "Rows AL, BM, FA and TT",
+   "why": "mushrooms grown on compost treated with bacteria; the untreated control describes the species best"
+  }
+ ]
+}

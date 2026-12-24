@@ -1,0 +1,64 @@
+{
+  "source": {
+    "id": "li-2023-koji",
+    "kind": "journal",
+    "authors": "Li H, Lu ZM, Deng WQ, Zhang QS, Chen G, Li Q, Xu ZH, Ma YH",
+    "year": 2023,
+    "title": "The differences between broad bean koji fermented in laboratory and factory conditions by an efficient Aspergillus oryzae",
+    "venue": "Frontiers in Microbiology 14: 1139406",
+    "doi": "10.3389/fmicb.2023.1139406",
+    "url": "https://doi.org/10.3389/fmicb.2023.1139406",
+    "access": "full_text",
+    "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10074850/fullTextXML",
+    "funding": "National Key Research and Development Program, China; four authors are employed by a fermentation company"
+  },
+  "sets": [],
+  "facts": [
+    {
+      "id": "li-2023-koji/head",
+      "field": "morphology",
+      "value": "In strain PNM003, spore heads are typically radiate or carry two layers of cells (biseriate); on some, the phialides sit directly on the vesicle",
+      "record": {
+        "structure": "conidial head and vesicle"
+      },
+      "quote": "Conidial heads were typically radiate or biseriate, with some heads having phialides borne directly on the vesicle (uniseriate).",
+      "locator": "Section 3.1 (strain PNM003)"
+    },
+    {
+      "id": "li-2023-koji/stipe",
+      "field": "morphology",
+      "value": "In strain PNM003 the stalk is colourless",
+      "record": {
+        "structure": "conidiophore stipe"
+      },
+      "quote": "Conidiophore stipes were hyaline and coarsely roughened.",
+      "locator": "Section 3.1 (strain PNM003)"
+    },
+    {
+      "id": "li-2023-koji/conidia",
+      "field": "morphology",
+      "value": "In strain PNM003 the spores are round or nearly round",
+      "record": {
+        "structure": "conidia"
+      },
+      "quote": "Conidia were subglobose to globose.",
+      "locator": "Section 3.1 (strain PNM003)"
+    },
+    {
+      "id": "li-2023-koji/colony",
+      "field": "morphology",
+      "value": "In strain PNM003, on potato dextrose agar, the colony is yellowish-green with short mycelium",
+      "record": {
+        "structure": "colony"
+      },
+      "quote": "Strain PN has yellowish-green, short mycelium after being cultured on a PDA plate.",
+      "locator": "Section 3.1 (strain PNM003)"
+    }
+  ],
+  "rejected": [
+    {
+      "what": "Amino acids, acids and flavour compounds of the koji",
+      "why": "Measured on broad beans with the mould growing on them, so they are mostly the bean."
+    }
+  ]
+}

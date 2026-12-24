@@ -1,0 +1,236 @@
+{
+  "reader": "verifier (blind second reading)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7231162/fullTextXML",
+  "sets": {
+    "banerjee-2020/stem-waste": {
+      "material": "stem",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Enoki mushroom (Flammulina velutipes) stem waste powder; strain not stated",
+        "protein_method": "Methods of the Association of Official Analytical Chemists; specific method not stated",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "protein": {
+          "value": 13.5,
+          "unit": "g/100 g",
+          "quote": "Protein 13.5 ± 0.7"
+        },
+        "fat": {
+          "value": 1.47,
+          "unit": "g/100 g",
+          "quote": "Fat 1.47 ± 0.04"
+        },
+        "ash": {
+          "value": 8.24,
+          "unit": "g/100 g",
+          "quote": "Ash 8.24 ± 0.05"
+        },
+        "fibre": {
+          "value": 32.3,
+          "unit": "g/100 g",
+          "quote": "Total dietary fiber 32.3 ± 0.9"
+        }
+      }
+    },
+    "banerjee-2020/control-texture": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Goat meat nuggets without mushroom stem waste powder (71% goat meat), steam-cooked for 40 min",
+        "instrument": "Texture analyzer (Stable Micro System Model TA.XT 2i/25, Surrey, UK), compression probe (P 75)",
+        "test_settings": "Central cores 2 cm × 2 cm × 2 cm, compressed twice (80% of the original height and 2 mm/s crosshead speed)",
+        "comparison_samples": "Control (no MSW powder), T2 (2.0%), T4 (4.0%) and T6 (6.0% MSW powder) goat meat nuggets"
+      },
+      "rows": {
+        "hardness": {
+          "value": 42.42,
+          "unit": "N/cm2",
+          "quote": "Hardness (N/cm2) 42.42 ± 1.86 38.40 ± 1.92 36.33 ± 2.08 34.33 ± 2.12"
+        },
+        "springiness": {
+          "value": 0.86,
+          "unit": "cm",
+          "quote": "Springiness (cm) 0.86 ± 0.01 0.84 ± 0.02 0.83 ± 0.02 0.83 ± 0.02"
+        },
+        "cohesiveness": {
+          "value": 0.48,
+          "unit": "",
+          "quote": "Cohesiveness 0.48 ± 0.02 0.47 ± 0.01 0.45 ± 0.01 0.44 ± 0.01"
+        },
+        "gumminess": {
+          "value": 14.79,
+          "unit": "N/cm2",
+          "quote": "Gumminess (N/cm2) 14.79 ± 1.04 13.42 ± 1.22 12.83 ± 1.34 12.08 ± 1.57"
+        },
+        "chewiness": {
+          "value": 14.05,
+          "unit": "N/cm",
+          "quote": "Chewiness (N/cm) 14.05 ± 0.82 a 13.14 ± 0.78 ab 11.75 ± 0.91 b 9.46 ± 0.84 b"
+        }
+      }
+    },
+    "banerjee-2020/nugget-4pct-texture": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Goat meat nuggets with 4.0% enoki mushroom stem waste powder replacing an equal percent of goat meat, steam-cooked for 40 min",
+        "instrument": "Texture analyzer (Stable Micro System Model TA.XT 2i/25, Surrey, UK), compression probe (P 75)",
+        "test_settings": "Central cores 2 cm × 2 cm × 2 cm, compressed twice (80% of the original height and 2 mm/s crosshead speed)",
+        "comparison_samples": "Control (no MSW powder), T2 (2.0%), T4 (4.0%) and T6 (6.0% MSW powder) goat meat nuggets"
+      },
+      "rows": {
+        "hardness": {
+          "value": 36.33,
+          "unit": "N/cm2",
+          "quote": "Hardness (N/cm2) 42.42 ± 1.86 38.40 ± 1.92 36.33 ± 2.08 34.33 ± 2.12"
+        },
+        "springiness": {
+          "value": 0.83,
+          "unit": "cm",
+          "quote": "Springiness (cm) 0.86 ± 0.01 0.84 ± 0.02 0.83 ± 0.02 0.83 ± 0.02"
+        },
+        "cohesiveness": {
+          "value": 0.45,
+          "unit": "",
+          "quote": "Cohesiveness 0.48 ± 0.02 0.47 ± 0.01 0.45 ± 0.01 0.44 ± 0.01"
+        },
+        "gumminess": {
+          "value": 12.83,
+          "unit": "N/cm2",
+          "quote": "Gumminess (N/cm2) 14.79 ± 1.04 13.42 ± 1.22 12.83 ± 1.34 12.08 ± 1.57"
+        },
+        "chewiness": {
+          "value": 11.75,
+          "unit": "N/cm",
+          "quote": "Chewiness (N/cm) 14.05 ± 0.82 a 13.14 ± 0.78 ab 11.75 ± 0.91 b 9.46 ± 0.84 b"
+        }
+      }
+    },
+    "banerjee-2020/nugget-6pct-texture": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Goat meat nuggets with 6.0% enoki mushroom stem waste powder replacing an equal percent of goat meat, steam-cooked for 40 min",
+        "instrument": "Texture analyzer (Stable Micro System Model TA.XT 2i/25, Surrey, UK), compression probe (P 75)",
+        "test_settings": "Central cores 2 cm × 2 cm × 2 cm, compressed twice (80% of the original height and 2 mm/s crosshead speed)",
+        "comparison_samples": "Control (no MSW powder), T2 (2.0%), T4 (4.0%) and T6 (6.0% MSW powder) goat meat nuggets"
+      },
+      "rows": {
+        "hardness": {
+          "value": 34.33,
+          "unit": "N/cm2",
+          "quote": "Hardness (N/cm2) 42.42 ± 1.86 38.40 ± 1.92 36.33 ± 2.08 34.33 ± 2.12"
+        },
+        "springiness": {
+          "value": 0.83,
+          "unit": "cm",
+          "quote": "Springiness (cm) 0.86 ± 0.01 0.84 ± 0.02 0.83 ± 0.02 0.83 ± 0.02"
+        },
+        "cohesiveness": {
+          "value": 0.44,
+          "unit": "",
+          "quote": "Cohesiveness 0.48 ± 0.02 0.47 ± 0.01 0.45 ± 0.01 0.44 ± 0.01"
+        },
+        "gumminess": {
+          "value": 12.08,
+          "unit": "N/cm2",
+          "quote": "Gumminess (N/cm2) 14.79 ± 1.04 13.42 ± 1.22 12.83 ± 1.34 12.08 ± 1.57"
+        },
+        "chewiness": {
+          "value": 9.46,
+          "unit": "N/cm",
+          "quote": "Chewiness (N/cm) 14.05 ± 0.82 a 13.14 ± 0.78 ab 11.75 ± 0.91 b 9.46 ± 0.84 b"
+        }
+      }
+    },
+    "banerjee-2020/control-panel": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Goat meat nuggets without mushroom stem waste powder (71% goat meat), steam-cooked for 40 min; warmed in a microwave oven for 1 min",
+        "panel_size": "not stated as a number of panelists; Table 4 gives n = 30",
+        "panel_type": "not stated",
+        "scale_min": 1,
+        "scale_max": 8,
+        "scale_words": "eight-point descriptive scale, where 8 = excellent and 1 = extremely poor",
+        "comparison_samples": "Control (no MSW powder), T2 (2.0%), T4 (4.0%) and T6 (6.0% MSW powder) goat meat nuggets"
+      },
+      "rows": {
+        "appearance": {
+          "value": 7.03,
+          "unit": "",
+          "quote": "Appearance 7.03 ± 0.12 7.07 ± 0.10 7.00 ± 0.14 6.94 ± 0.12"
+        },
+        "texture": {
+          "value": 6.88,
+          "unit": "",
+          "quote": "Texture 6.88 ± 0.13 6.92 ± 0.16 7.01 ± 0.10 6.96 ± 0.14"
+        },
+        "flavour": {
+          "value": 6.84,
+          "unit": "",
+          "quote": "Flavor 6.84 ± 0.10 6.90 ± 0.18 6.86 ± 0.16 6.80 ± 0.14"
+        },
+        "juiciness": {
+          "value": 6.74,
+          "unit": "",
+          "quote": "Juiciness 6.74 ± 0.11 6.89 ± 0.13 6.98 ± 0.12 6.95 ± 0.12"
+        },
+        "overall_acceptability": {
+          "value": 6.87,
+          "unit": "",
+          "quote": "Overall acceptability 6.87 ± 0.14 6.90 ± 0.16 6.98 ± 0.18 6.84 ± 0.20"
+        }
+      }
+    },
+    "banerjee-2020/nugget-4pct-panel": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Goat meat nuggets with 4.0% enoki mushroom stem waste powder replacing an equal percent of goat meat, steam-cooked for 40 min; warmed in a microwave oven for 1 min",
+        "panel_size": "not stated as a number of panelists; Table 4 gives n = 30",
+        "panel_type": "not stated",
+        "scale_min": 1,
+        "scale_max": 8,
+        "scale_words": "eight-point descriptive scale, where 8 = excellent and 1 = extremely poor",
+        "comparison_samples": "Control (no MSW powder), T2 (2.0%), T4 (4.0%) and T6 (6.0% MSW powder) goat meat nuggets"
+      },
+      "rows": {
+        "appearance": {
+          "value": 7,
+          "unit": "",
+          "quote": "Appearance 7.03 ± 0.12 7.07 ± 0.10 7.00 ± 0.14 6.94 ± 0.12"
+        },
+        "texture": {
+          "value": 7.01,
+          "unit": "",
+          "quote": "Texture 6.88 ± 0.13 6.92 ± 0.16 7.01 ± 0.10 6.96 ± 0.14"
+        },
+        "flavour": {
+          "value": 6.86,
+          "unit": "",
+          "quote": "Flavor 6.84 ± 0.10 6.90 ± 0.18 6.86 ± 0.16 6.80 ± 0.14"
+        },
+        "juiciness": {
+          "value": 6.98,
+          "unit": "",
+          "quote": "Juiciness 6.74 ± 0.11 6.89 ± 0.13 6.98 ± 0.12 6.95 ± 0.12"
+        },
+        "overall_acceptability": {
+          "value": 6.98,
+          "unit": "",
+          "quote": "Overall acceptability 6.87 ± 0.14 6.90 ± 0.16 6.98 ± 0.18 6.84 ± 0.20"
+        }
+      }
+    }
+  },
+  "facts": {
+    "banerjee-2020/study": {
+      "found": true,
+      "value": "Four goat meat nugget formulations: control and 2.0, 4.0 and 6.0% enoki mushroom stem waste powder (oven dried, ground, from an enoki facility) replacing an equal percent of goat meat (71, 69, 67, 65%). Hardness 42.42 (control) to 34.33 N/cm2 (6%), reduction not statistically significant; chewiness 14.05 to 9.46 N/cm, significant decrease. No significant difference in any sensory attribute.",
+      "quote": "However, the chewiness of treated nuggets decreased significantly (p < 0.05) with an increased level of mushroom powder addition. … There was no significant difference (p > 0.05) in the individual sensory attributes of the meat nuggets regardless of the level of mushroom waste used.",
+      "agrees": true
+    }
+  }
+}

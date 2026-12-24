@@ -1,0 +1,167 @@
+{
+  "reader": "second reader (blind verifier agent, claude-opus-5-6)",
+  "read_at": "https://li01.tci-thaijo.org/index.php/anres/article/download/244974/167466",
+  "sets": {
+    "cuptapun-2010/composition": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Pao Heo mushroom (Pleurotus ostreatus), bought at Saphan Mai market, Bangkok; strain not stated",
+        "protein_method": "standard methods of AOAC (2000)",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "moisture": {
+          "value": 7.58,
+          "unit": "%",
+          "quote": "Table 1 Chemical composition (%): Pao Heo mushroom | Moisture 7.58 | Protein 19.59 | Fat 0.62 | Fiber 18.52 | Ash 3.66 | Carbohydrate 50.03"
+        },
+        "protein": {
+          "value": 19.59,
+          "unit": "%",
+          "quote": "Table 1 Chemical composition (%): Pao Heo mushroom | Moisture 7.58 | Protein 19.59 | Fat 0.62 | Fiber 18.52 | Ash 3.66 | Carbohydrate 50.03"
+        },
+        "fat": {
+          "value": 0.62,
+          "unit": "%",
+          "quote": "Table 1 Chemical composition (%): Pao Heo mushroom | Moisture 7.58 | Protein 19.59 | Fat 0.62 | Fiber 18.52 | Ash 3.66 | Carbohydrate 50.03"
+        },
+        "fibre": {
+          "value": 18.52,
+          "unit": "%",
+          "quote": "Table 1 Chemical composition (%): Pao Heo mushroom | Moisture 7.58 | Protein 19.59 | Fat 0.62 | Fiber 18.52 | Ash 3.66 | Carbohydrate 50.03"
+        },
+        "ash": {
+          "value": 3.66,
+          "unit": "%",
+          "quote": "Table 1 Chemical composition (%): Pao Heo mushroom | Moisture 7.58 | Protein 19.59 | Fat 0.62 | Fiber 18.52 | Ash 3.66 | Carbohydrate 50.03"
+        },
+        "carbohydrate": {
+          "value": 50.03,
+          "unit": "%",
+          "quote": "Table 1 Chemical composition (%): Pao Heo mushroom | Moisture 7.58 | Protein 19.59 | Fat 0.62 | Fiber 18.52 | Ash 3.66 | Carbohydrate 50.03"
+        }
+      }
+    },
+    "cuptapun-2010/amino-acids": {
+      "material": "fruiting_body",
+      "basis": "per_g_protein",
+      "record": {
+        "strain_or_product": "Pao Heo mushroom (Pleurotus ostreatus), bought at Saphan Mai market, Bangkok; strain not stated",
+        "hydrolysis_method": "not stated (HPLC, method described by Petritis et al. 2002)"
+      },
+      "rows": {
+        "isoleucine": {
+          "value": 36,
+          "unit": "mg/g protein",
+          "quote": "Table 2, Amino acid mg/gm of protein, Pao Heo mushroom: Isoleucine 36"
+        },
+        "leucine": {
+          "value": 56,
+          "unit": "mg/g protein",
+          "quote": "Table 2, Amino acid mg/gm of protein, Pao Heo mushroom: Leucine 56"
+        },
+        "lysine": {
+          "value": 38,
+          "unit": "mg/g protein",
+          "quote": "Table 2, Amino acid mg/gm of protein, Pao Heo mushroom: Lysine 38"
+        },
+        "methionine_cysteine": {
+          "value": 50,
+          "unit": "mg/g protein",
+          "quote": "Table 2, Amino acid mg/gm of protein, Pao Heo mushroom: Methionine+Cystine 50"
+        },
+        "phenylalanine_tyrosine": {
+          "value": 59,
+          "unit": "mg/g protein",
+          "quote": "Table 2, Amino acid mg/gm of protein, Pao Heo mushroom: Phenylalanine+Tyrosine 59"
+        },
+        "threonine": {
+          "value": 48,
+          "unit": "mg/g protein",
+          "quote": "Table 2, Amino acid mg/gm of protein, Pao Heo mushroom: Threonine 48"
+        },
+        "tryptophan": {
+          "value": 7,
+          "unit": "mg/g protein",
+          "quote": "Table 2, Amino acid mg/gm of protein, Pao Heo mushroom: Tryptophan 7 *(70)"
+        },
+        "valine": {
+          "value": 66,
+          "unit": "mg/g protein",
+          "quote": "Table 2, Amino acid mg/gm of protein, Pao Heo mushroom: Valine 66"
+        }
+      }
+    },
+    "cuptapun-2010/pdcaas": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "Pao Heo mushroom (Pleurotus ostreatus), bought at Saphan Mai market, Bangkok; strain not stated",
+        "reference_pattern": "Methods: FAO/WHO/UNU (1985) pattern for 2-5 year old child; Table 2 prints the FAO/WHO 1972 standard, which the scores match",
+        "age_group": "2-5 year old child",
+        "digestibility_method": "in vitro, multienzyme pH-drop technique modified from Hsu et al. (1977) and Satterlee et al. (1979)",
+        "subjects": "none (in vitro)",
+        "funding": "Kasetsart University Research and Development Institute (KURDI)"
+      },
+      "rows": {
+        "pdcaas": {
+          "value": 0.44,
+          "unit": "none",
+          "quote": "Table 7: Pao Heo mushroom | In-vitro digestibility (%) 62.41 ± 2.05b | Lowest uncorrected amino acid score 0.70 | PDCAAS 0.44b"
+        },
+        "amino_acid_score": {
+          "value": 0.7,
+          "unit": "none",
+          "quote": "Table 7: Pao Heo mushroom | In-vitro digestibility (%) 62.41 ± 2.05b | Lowest uncorrected amino acid score 0.70 | PDCAAS 0.44b"
+        },
+        "digestibility": {
+          "value": 62.41,
+          "unit": "%",
+          "quote": "Table 7: Pao Heo mushroom | In-vitro digestibility (%) 62.41 ± 2.05b | Lowest uncorrected amino acid score 0.70 | PDCAAS 0.44b"
+        }
+      }
+    },
+    "cuptapun-2010/rat-assay": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "Pao Heo mushroom (Pleurotus ostreatus), bought at Saphan Mai market, Bangkok; strain not stated",
+        "reference_pattern": "none; casein was the reference protein",
+        "age_group": "three-week-old weanling rats",
+        "digestibility_method": "true digestibility = (absorbed nitrogen/intake nitrogen) 100; nitrogen balance, AOAC (2000)",
+        "subjects": "male Sprague-Dawley rats, eight per group",
+        "funding": "Kasetsart University Research and Development Institute (KURDI)"
+      },
+      "rows": {
+        "net_protein_utilisation": {
+          "value": 35.34,
+          "unit": "%",
+          "quote": "Table 4 (%): Pao Heo mushroom | C-PER 1.02 ± 0.15b | NPU 35.34 ± 2.33b | BV 74.82 ± 3.14ab | TD 47.21 ± 1.31b"
+        },
+        "biological_value": {
+          "value": 74.82,
+          "unit": "%",
+          "quote": "Table 4 (%): Pao Heo mushroom | C-PER 1.02 ± 0.15b | NPU 35.34 ± 2.33b | BV 74.82 ± 3.14ab | TD 47.21 ± 1.31b"
+        },
+        "digestibility": {
+          "value": 47.21,
+          "unit": "%",
+          "quote": "Table 4 (%): Pao Heo mushroom | C-PER 1.02 ± 0.15b | NPU 35.34 ± 2.33b | BV 74.82 ± 3.14ab | TD 47.21 ± 1.31b"
+        }
+      }
+    }
+  },
+  "facts": {
+    "cuptapun-2010/limiting": {
+      "found": true,
+      "value": "Tryptophan",
+      "quote": "The amino acid results showed that the protein contained nutritionally useful quantities of most of the essential amino acids, while tryptophan was the limiting amino acid in all the samples.",
+      "record": {
+        "reference_pattern": "FAO/WHO 1972 in Table 2; Methods cite FAO/WHO/UNU (1985), 2-5 year old child",
+        "material": "fruiting_body"
+      },
+      "agrees": true
+    }
+  }
+}

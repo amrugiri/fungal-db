@@ -1,0 +1,70 @@
+{
+  "rejected": {
+    "moku-2026/jerky": "Does not prove a king oyster product is on sale: the maker's home page says jerky production is postponed, the jerky ingredient lists say only 'Mushrooms', and the ingredients page gives no Latin name.",
+    "chen-2026/fibre-direction": "Not the texture of a food: these are 0.3 mm medical membranes, treated with chemicals and enzymes to strip out protein and DNA, so their strength says nothing safe about raw or cooked stem.",
+    "jeon-2025-eryngii/mycelium-texture#springiness": "The unit cannot be right: the paper prints mm, but its chewiness only works out from gumminess if this number is a plain ratio (for example 1,972 times 0.79 gives the 1,553 g printed for P. ostreatus).",
+    "jeon-2025-eryngii/mycelium-texture#cohesiveness": "The unit cannot be right: the paper prints g/s, but its gumminess is hardness times this number (5,668 times 0.32 is about 1,814, against 1,889 printed), so it is a plain ratio.",
+    "jeon-2025-eryngii/mycelium-texture#gumminess": "The unit cannot be right: the paper prints g/s, but gumminess is worked out from hardness in g and a plain ratio, so it should be a force.",
+    "jeon-2025-eryngii/mycelium-texture#resilience": "The unit cannot be right: the paper prints g, but resilience is a ratio between two parts of the same compression, and 0.1 g makes no sense beside a hardness of 5,668 g.",
+    "yang-2020/fresh-free-amino-acids#free_tryptophan": "Not believable: 4.35 mg/g of free tryptophan is more than all the tryptophan ketnawa-2023 finds in dried king oyster (261.18 mg/100 g), and the paper does not explain it."
+  },
+  "cautions": {
+    "florence-2026/frozen-king-oyster": {
+      "note": "This is plain frozen mushroom sold as an ingredient, not a finished protein food such as a meat analogue.",
+      "ladder": false
+    },
+    "abdollahzadeh-2007/wild-iran-size": {
+      "note": "These are wild mushrooms from several host plants with no variety named, so the sizes do not describe the cultivated king oyster."
+    },
+    "jeon-2025-eryngii/mycelium-texture": {
+      "note": "This is a pressed, baked block of mycelium, not a mushroom, and the results varied widely (hardness 5,668 ± 3,109 g)."
+    },
+    "jeon-2025-eryngii/mycelium-digestibility": {
+      "note": "This is a test-tube result with one enzyme, pepsin, and cannot be used to work out a PDCAAS or DIAAS."
+    },
+    "ketnawa-2023/sai-aua-acceptability": {
+      "note": "The score is for a spiced sausage that also contains soy, not for king oyster alone, and its spread (0.93) is larger than its lead over the commercial plant-based sausage (5.65)."
+    },
+    "yang-2020/fresh-free-amino-acids": {
+      "note": "The printed total still includes a tryptophan value (4.35 mg/g) that we rejected as not believable."
+    },
+    "ha-2013/gonji-8-stem": {
+      "note": "The same cultivar, Keunneutari No. 2, measured 4,122 g/cm² in one paper and 7,081 in the other, and neither gives its test settings, so compare hardness only within one paper."
+    },
+    "ha-2013/keunneutari-2-stem": {
+      "note": "The same cultivar, Keunneutari No. 2, measured 4,122 g/cm² in one paper and 7,081 in the other, and neither gives its test settings, so compare hardness only within one paper."
+    },
+    "ha-2014/saegonji-stem": {
+      "note": "The same cultivar, Keunneutari No. 2, measured 4,122 g/cm² in one paper and 7,081 in the other, and neither gives its test settings, so compare hardness only within one paper."
+    },
+    "ha-2014/keunneutari-2-stem": {
+      "note": "The same cultivar, Keunneutari No. 2, measured 4,122 g/cm² in one paper and 7,081 in the other, and neither gives its test settings, so compare hardness only within one paper."
+    }
+  },
+  "notes": [
+    "LADDER: composition has proof (reis-2012, crescenzi-2026, yang-2020, yue-2022, ketnawa-2023). Tested has proof: mandliya-2022 and ketnawa-2023 both made and measured a meat analogue; mandliya-2022 carries the step alone while ketnawa-2023/extruded-tvp waits for its new reading. Approved has no proof. On sale is limited: it rests only on florence-2026, a plain frozen ingredient.",
+    "ON SALE: florence-2026 names the species and offers whole, sliced or diced frozen mushroom. It shows no price; the page says 'Contact us for competitive pricing'. It is the seller's own claim, for a plain frozen ingredient, so it counts only as limited proof. It does not show that a meat analogue made with king oyster can be bought.",
+    "REGULATION: aesan-2019-eryngii is not an approval. Dried mycelium powder is a novel food in the EU. The line on the fruiting body is a remark on past use. This matters for mandliya-2022, whose analogue uses mycelium.",
+    "yue-2022/white-light-amino-acids: kept, but the protein behind it is not the 15.96 g in Table 5. The 16 amino acids add up to 58.07%, while Table 5 gives 13.27 g of amino acids in 15.96 g of protein, about 83%. The two tables agree to within about one point under all five lights if Table 6 used nitrogen times 6.25 instead of the stated 4.38. That is our inference; the paper does not say it. Never multiply these values by the 15.96 g.",
+    "yue-2022/white-light-eaai: kept. We get the printed 80.16 from the seven essential amino acids in Table 6, so it depends on the same unexplained protein figure. It leaves out tryptophan and cysteine, counts methionine and phenylalanine alone, and has no digestibility. It is not a PDCAAS.",
+    "yue-2022/limiting: kept. The order does not depend on the protein factor. It holds for white, blue, far-red and sunlike light. Under red light the paper's own numbers put isoleucine (83.75) just below leucine (83.95). Table 7's row names are shifted, as the source file says. With tryptophan and cysteine missing, a lower score could have been missed.",
+    "ketnawa-2023/amino-acids: kept as dry weight because the methods, the text and the Table 3 heading all say dry basis, and an outside laboratory reported it. The paper also calls Table 2 values dry basis although they count 8.16% moisture, so these values could be per 100 g of powder as it was, which would make them about 8% low. Cystine 'not detected' may come from the method; it is not proof that there is none.",
+    "DISAGREEMENT, fresh protein: reis-2012 has 1.21 and crescenzi-2026 has 2.66 g/100 g, both with factor 4.38 and about 89% moisture. We found no copying or basis error. The samples differ (shop mushrooms in Portugal; one Italian strain after trimming). Both stay.",
+    "DISAGREEMENT, dry protein: yang-2020 has 22.1 and yue-2022 has 15.96 g/100 g, both with factor 4.38. In yue-2022 light alone moved it from 10.53 to 15.96. Both stay.",
+    "DISAGREEMENT, fresh fat and carbohydrate: reis-2012 has fat 0.16 and carbohydrate 8.95; crescenzi-2026 has 0.67 and 6.82 g/100 g. reis-2012 counts carbohydrate at 3.75 kcal/g, so its energy value is not worked out the same way.",
+    "reis-2012 sugars: 8.67 of the 8.95 g carbohydrate, mostly trehalose (8.01) with 0.60 g of mannitol, a sugar alcohol. That leaves almost no room for fibre, while crescenzi-2026 finds 32.07 g/100 g dry of beta-glucan. The two do not fit together well; do not work out fibre from them.",
+    "DISAGREEMENT, stem hardness: Keunneutari No. 2 is 4,122 g/cm2 in ha-2013 and 7,081 in ha-2014, with the same instrument model. Neither paper gives probe, speed or depth. Compare cultivars only inside one paper: Gonji No. 8 was harder than the control, Saegonji softer.",
+    "Texture units: ha-2013 and ha-2014 (g/cm2), yeom-2023 (N) and jeon-2025-eryngii (g) must not share an axis.",
+    "jeon-2025-eryngii/mycelium-texture: hardness and chewiness stay because grams fit them, but the spreads are very large (5,668 plus or minus 3,109 and 1,089 plus or minus 827). The sample is a pressed, baked block of mycelium, not a mushroom.",
+    "jeon-2025-eryngii/mycelium-digestibility: a test-tube result with pepsin only. It is not the digestibility needed for PDCAAS or DIAAS, and the differences between the four mushrooms were not significant.",
+    "yang-2020 free amino acids: the total (59.06 mg/g) still includes the rejected tryptophan. The authors say it is much higher than an earlier report of 18.07 mg/g. These are free amino acids, for taste, not the full profile.",
+    "abdollahzadeh-2007: kept. Mating tests led the authors to place all isolates in P. eryngii, and varieties belong to the species. But one size range covers mushrooms from Ferula, Prangos and Pimpinella, and no variety is named. Do not present it as var. eryngii or as the cultivated king oyster.",
+    "DISAGREEMENT, size: wild stems are short (2 to 4 cm in venturella-2015, 4 to 7 cm in abdollahzadeh-2007); cultivated ones are 8.0 cm in moonmoon-2010 and 124.6 to 135.8 mm in ha-2014. This fits wild against bottle or bag growing. A model of the shop mushroom should use the cultivated sizes.",
+    "DISAGREEMENT, cap thickness: 6.1 and 6.9 mm in ha-2014, 1.83 and 1.43 cm in moonmoon-2010. Neither says where on the cap it was measured. Strain, growing method and harvest stage also differ. Both stay; do not mix them in one model.",
+    "janiszewska-2025: kept because both statements say that the baseline is not named. Raw mushroom is likely, since the paper has a raw sample, but the texture text does not say so. Use them for direction, not as exact losses.",
+    "chen-2026/stem-structure: kept. It describes the natural stem, and the paper's own microscope images show the tube-like threads.",
+    "boin-2016: 8 semi-trained judges for description and 20 untrained for liking. The cooked samples hold oil and salt, so they are rightly filed as test products. The two scales must not share a chart.",
+    "ketnawa-2023/sai-aua-acceptability: 5.95 is for a spiced sausage that also holds soy and wheat protein, not for king oyster alone. The spread (0.93) is larger than the gap to the commercial plant-based sausage (5.65).",
+    "tagkouli-2021: amounts are relative to one standard and per fresh weight before and after roasting, which also removes water. Read them as a direction, not as exact amounts."
+  ]
+}

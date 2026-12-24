@@ -1,0 +1,21 @@
+{
+  "reader": "verifier (blind second reader)",
+  "read_at": "https://www.fda.gov/media/173801/download",
+  "sets": {},
+  "facts": {
+    "fda-grn-91/approval": {
+      "found": true,
+      "value": "FDA had no questions about Marlow's GRAS conclusion for mycoprotein, provided no trichothecene or fusarin mycotoxins are detectable",
+      "record": {
+        "jurisdiction": "United States",
+        "identifier": "GRN 000091",
+        "date": "January 7, 2002",
+        "outcome_words": "we had no questions at that time",
+        "strain_or_product": "mycoprotein from Fusarium venenatum, Marlow Foods Ltd; no strain given"
+      },
+      "quote": "In a letter dated January 7, 2002, we informed you that we had no questions at that time regarding Marlow’s conclusion that mycoprotein is GRAS under the intended conditions of use",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    }
+  }
+}

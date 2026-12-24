@@ -1,0 +1,68 @@
+{
+ "source": {
+  "id": "zhang-2024-prunings",
+  "kind": "journal",
+  "authors": "Zhang Y, Li Q, Duan L, Ding J, Li Y, Wang Y, Xu H, Qin B",
+  "year": 2024,
+  "title": "Effects of different orchard tree pruning residues on the yield and nutrient composition of Lentinus edodes",
+  "venue": "Frontiers in Nutrition",
+  "doi": "10.3389/fnut.2024.1477586",
+  "url": "https://doi.org/10.3389/fnut.2024.1477586",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11637878/fullTextXML",
+  "funding": "Agricultural Collaborative Innovation and Extension Alliance Project of Shaanxi Province; Ankang City science and technology programme; Qinghai Provincial Natural Science Youth Fund"
+ },
+ "sets": [
+  {
+   "id": "zhang-2024-prunings/control-score",
+   "kind": "protein_quality",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 9, row CK (control, 80% oak sawdust), column Met+Cys, AAS",
+   "record": {
+    "strain_or_product": "Lentinus edodes strain Anxiang-2 (CGMCC 23883), grown on 80% oak sawdust (control, CK)",
+    "reference_pattern": "FAO/WHO 1973, as printed in Table 7: Val 50, Ile 40, Leu 70, Lys 55, Met+Cys 35, Tyr+Phe 60, Thr 40",
+    "age_group": "not stated",
+    "digestibility_method": "none: a chemical score, not corrected for digestibility",
+    "subjects": "none",
+    "funding": "public agricultural programmes, Shaanxi, Ankang and Qinghai, China",
+    "note": "The lowest score, for methionine + cysteine, worked out per gram of total amino acids, not crude protein. Tryptophan was not measured. This is not a PDCAAS."
+   },
+   "rows": [
+    {
+     "key": "amino_acid_score",
+     "value": 0.715,
+     "unit": "none",
+     "quote": "CK | 1.138 | 0.779 | 1.434 | 0.869 | 0.923 | 0.735 | 0.803 | 0.999 | 0.715 | 0.455 | 0.933 | 0.560 | 1.229 | 0.964 | 99.88 | 70.23 | 97.17 | 64.85"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "zhang-2024-prunings/limiting",
+   "field": "limiting_amino_acid",
+   "value": "Methionine + cysteine first, lysine second, in all treatments; tryptophan was not measured",
+   "record": {
+    "reference_pattern": "FAO/WHO model as printed in Table 7 (Met+Cys 35, Lys 55)",
+    "material": "fruiting_body"
+   },
+   "quote": "According to the AAS, Met-Cys was the primary limiting amino acid across all treatments, ranging from 66.1 to 75.7%, while lysine was the second most limiting amino acid, ranging from 77.6 to 84%.",
+   "locator": "Results, text on Table 9"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Composition, Table 4",
+   "why": "Crude fat of 15.67 to 21.82% and crude fibre of 0.26 to 1.72% are not believable for shiitake (other papers find about 3% fat); the basis is not printed either"
+  },
+  {
+   "what": "Amino acids, Table 6",
+   "why": "No basis printed: the powder held about 9% moisture and the table does not say whether the values are on dry matter"
+  },
+  {
+   "what": "Essential amino acid index and biological value, Table 9",
+   "why": "Calculated numbers with several misprints in the same columns; the biological value was not measured in anyone"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+  "reader": "verifier (second reader, blind)",
+  "read_at": "https://www.atcc.org/products/mya-4819",
+  "sets": {},
+  "facts": {
+    "atcc-mya4819/strain": {
+      "found": true,
+      "value": "ATCC MYA-4819, strain designation H4-8, genome sequenced strain, not a type strain; listed application biofuel production",
+      "record": {
+        "collection": "ATCC",
+        "number": "MYA-4819",
+        "used_for": "Genome sequencing strain (Joint Genome Institute); listed application: biofuel production"
+      },
+      "quote": "Strain designation H4-8 Type strain No Genome sequenced strain Yes",
+      "agrees": true
+    }
+  }
+}

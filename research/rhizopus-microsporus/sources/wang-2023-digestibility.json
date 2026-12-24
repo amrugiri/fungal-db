@@ -1,0 +1,187 @@
+{
+ "source": {
+  "id": "wang-2023-digestibility",
+  "kind": "journal",
+  "authors": "Wang R, Sar T, Mahboubi A, Fristedt R, Taherzadeh MJ, Undeland I",
+  "year": 2023,
+  "title": "In vitro protein digestibility of edible filamentous fungi compared to common food protein sources",
+  "venue": "Food Bioscience 54, 102862",
+  "doi": "10.1016/j.fbio.2023.102862",
+  "url": "https://doi.org/10.1016/j.fbio.2023.102862",
+  "access": "full_text",
+  "read_at": "https://hb.diva-portal.org/smash/get/diva2:1787635/FULLTEXT01",
+  "funding": "FORMAS Swedish Research Council, project 2021-02458"
+ },
+ "sets": [
+  {
+   "id": "wang-2023-digestibility/total-amino-acids",
+   "kind": "amino_acids",
+   "material": "mycelium",
+   "basis": "dry_weight",
+   "locator": "Table 1, last column (Rhizopus oligosporus), row Total amino acid (g/100 g dry mass)",
+   "record": {
+    "strain_or_product": "R. microsporus var. oligosporus CBS 112586, 26 L bubble column, glucose and yeast extract medium, freeze-dried",
+    "hydrolysis_method": "4 ml of 12 M HCl plus 4 ml water, 110 °C, 24 h, LC/MS; tryptophan not quantified; asparagine and glutamine counted with aspartic and glutamic acid"
+   },
+   "rows": [
+    {
+     "key": "total",
+     "value": 37.61,
+     "unit": "g/100 g dry mass",
+     "sd": 0.59,
+     "quote": "Total amino acid (g/100 g dry mass): Rhizopus oligosporus 37.61 ± 0.59"
+    }
+   ]
+  },
+  {
+   "id": "wang-2023-digestibility/amino-acid-profile",
+   "kind": "amino_acids",
+   "material": "mycelium",
+   "basis": "not_applicable",
+   "locator": "Table 1, last column (Rhizopus oligosporus; do not confuse with R. delemar beside it), rows given as % of total AA; total_essential is %EAA (neither a weight nor a protein basis: file as not_applicable, unit % of total amino acids)",
+   "record": {
+    "strain_or_product": "R. microsporus var. oligosporus CBS 112586, 26 L bubble column, glucose and yeast extract medium, freeze-dried",
+    "hydrolysis_method": "4 ml of 12 M HCl plus 4 ml water, 110 °C, 24 h, LC/MS; tryptophan not quantified; asparagine and glutamine counted with aspartic and glutamic acid"
+   },
+   "rows": [
+    {
+     "key": "histidine",
+     "value": 3.08,
+     "unit": "% of total amino acids",
+     "sd": 0.03,
+     "quote": "Histidine: Rhizopus oligosporus 3.08 ± 0.03"
+    },
+    {
+     "key": "leucine",
+     "value": 9.12,
+     "unit": "% of total amino acids",
+     "sd": 0.11,
+     "quote": "Leucine: Rhizopus oligosporus 9.12 ± 0.11"
+    },
+    {
+     "key": "isoleucine",
+     "value": 6.63,
+     "unit": "% of total amino acids",
+     "sd": 0.03,
+     "quote": "Isoleucine: Rhizopus oligosporus 6.63 ± 0.03"
+    },
+    {
+     "key": "lysine",
+     "value": 10.18,
+     "unit": "% of total amino acids",
+     "sd": 0.03,
+     "quote": "Lysine: Rhizopus oligosporus 10.18 ± 0.03"
+    },
+    {
+     "key": "methionine",
+     "value": 1.54,
+     "unit": "% of total amino acids",
+     "sd": 0.07,
+     "quote": "Methionine: Rhizopus oligosporus 1.54 ± 0.07"
+    },
+    {
+     "key": "phenylalanine",
+     "value": 5.23,
+     "unit": "% of total amino acids",
+     "sd": 0.03,
+     "quote": "Phenylalanine: Rhizopus oligosporus 5.23 ± 0.03"
+    },
+    {
+     "key": "threonine",
+     "value": 5.37,
+     "unit": "% of total amino acids",
+     "sd": 0.03,
+     "quote": "Threonine: Rhizopus oligosporus 5.37 ± 0.03"
+    },
+    {
+     "key": "valine",
+     "value": 6.9,
+     "unit": "% of total amino acids",
+     "sd": 0.2,
+     "quote": "Valine: Rhizopus oligosporus 6.9 ± 0.20"
+    },
+    {
+     "key": "total_essential",
+     "value": 48.04,
+     "unit": "% of total amino acids",
+     "sd": 0.58,
+     "quote": "Total essential: Rhizopus oligosporus 48.04 ± 0.58"
+    },
+    {
+     "key": "glycine",
+     "value": 5.43,
+     "unit": "% of total amino acids",
+     "sd": 0.07,
+     "quote": "Glycine: Rhizopus oligosporus 5.43 ± 0.07"
+    },
+    {
+     "key": "alanine",
+     "value": 6.39,
+     "unit": "% of total amino acids",
+     "sd": 0.19,
+     "quote": "Alanine: Rhizopus oligosporus 6.39 ± 0.19"
+    },
+    {
+     "key": "arginine",
+     "value": 5.29,
+     "unit": "% of total amino acids",
+     "sd": 0.14,
+     "quote": "Arginine: Rhizopus oligosporus 5.29 ± 0.14"
+    },
+    {
+     "key": "cysteine",
+     "value": 0.48,
+     "unit": "% of total amino acids",
+     "sd": 0.01,
+     "quote": "Cysteine: Rhizopus oligosporus 0.48 ± 0.01"
+    },
+    {
+     "key": "glutamic_acid",
+     "value": 10.93,
+     "unit": "% of total amino acids",
+     "sd": 0.05,
+     "quote": "Glutamic acid: Rhizopus oligosporus 10.93 ± 0.05"
+    },
+    {
+     "key": "aspartic_acid",
+     "value": 9.72,
+     "unit": "% of total amino acids",
+     "sd": 0.12,
+     "quote": "Aspartic acid: Rhizopus oligosporus 9.72 ± 0.12"
+    },
+    {
+     "key": "proline",
+     "value": 4.52,
+     "unit": "% of total amino acids",
+     "sd": 0.06,
+     "quote": "Proline: Rhizopus oligosporus 4.52 ± 0.06"
+    },
+    {
+     "key": "serine",
+     "value": 4.86,
+     "unit": "% of total amino acids",
+     "sd": 0.05,
+     "quote": "Serine: Rhizopus oligosporus 4.86 ± 0.05"
+    },
+    {
+     "key": "tyrosine",
+     "value": 4.34,
+     "unit": "% of total amino acids",
+     "sd": 0.11,
+     "quote": "Tyrosine: Rhizopus oligosporus 4.34 ± 0.11"
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "rejected": [
+  {
+   "what": "Total degree of hydrolysis 62 % after gastrointestinal digestion",
+   "why": "A count of cut bonds that includes free amines present before digestion; not protein digestibility. No key for it."
+  },
+  {
+   "what": "Rhizopus delemar CBS 145940 column (total amino acids 32.10 g/100 g dry mass)",
+   "why": "Another species, close to R. arrhizus."
+  }
+ ]
+}

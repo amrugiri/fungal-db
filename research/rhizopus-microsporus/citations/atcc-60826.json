@@ -1,0 +1,17 @@
+{
+  "id": "atcc-60826",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2026-12-23",
+  "findings": [
+    "Opened the page itself (https://www.atcc.org/products/60826, HTTP 200). Page title: 'Rhizopus microsporus var. oligosporus (Saito) Schipper et Stalpers - 60826 | ATCC'. It is the exact strain: catalogue number 60826. Strain designation on the page: NRRL 5905, Type strain No, isolation source Tempeh, geographical isolation Indonesia.",
+    "The page's classification line reads 'Fungi, Dikarya, Basidiomycota, Agaricomycotina, Agaricomycetes, Agaricomycetidae, Boletales, Rhizopogonaceae, Rhizopogon', which is wrong for this organism. The source file already lists this under 'rejected'; confirmed it is on the page.",
+    "A catalogue page carries no publication date. 'Year 2026' in the source is the date it was read, 2026-12-23. No DOI, retraction check not applicable. Not peer reviewed (catalogue)."
+  ]
+}

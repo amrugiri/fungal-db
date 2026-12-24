@@ -1,0 +1,39 @@
+{
+  "source": {
+    "id": "lim-2026",
+    "kind": "journal",
+    "authors": "Lim SK, Lee YJ, Jung YH, Lee SY, Jung HY",
+    "year": 2026,
+    "title": "Screening of Crude Protein Content in Fusarium Species for Mycoprotein Production",
+    "venue": "Mycobiology 54(5), 665-672",
+    "doi": "10.1080/12298093.2026.2763979",
+    "url": "https://doi.org/10.1080/12298093.2026.2763979",
+    "access": "full_text",
+    "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13836554/fullTextXML",
+    "funding": "not stated"
+  },
+  "sets": [
+    {
+      "id": "lim-2026/protein",
+      "kind": "composition",
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "locator": "Table 2, row 18 (Fusarium venenatum KACC 49784); method in \"Determination of crude protein content\"",
+      "record": {
+        "strain_or_product": "F. venenatum KACC 49784, potato dextrose broth shaken at 150 rpm, 14 days",
+        "protein_method": "Kjeldahl (AOAC)",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": [
+        {
+          "key": "protein",
+          "value": 49.32,
+          "unit": "%",
+          "quote": "18 | Fusarium venenatum | KACC 49784 | 49.32 ± 0.47"
+        }
+      ]
+    }
+  ],
+  "facts": [],
+  "rejected": []
+}

@@ -1,0 +1,197 @@
+{
+  "reader": "second reader (blind verification)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4258937/fullTextXML",
+  "sets": {
+    "yamanaka-2014/ka21-outdoor": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "A. brasiliensis KA21, cultivated outdoors with sunlight (KAOD), dried at 60°C or lower",
+        "protein_method": "not stated (Japan Food Research Laboratories, standard protocols recommended by the Resources Council, Science and Technology Agency of Japan)",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "protein": {
+          "unit": "g/100 g",
+          "quote": "Protein | 39.8 | 43.3 | 41.6 | g",
+          "value": 39.8
+        },
+        "fat": {
+          "unit": "g/100 g",
+          "quote": "Fat | 2.9 | 3.7 | 3.1 | g",
+          "value": 2.9
+        },
+        "carbohydrate": {
+          "unit": "g/100 g",
+          "quote": "Carbohydrate | 24.2 | 21.5 | 20.2 | g",
+          "value": 24.2
+        },
+        "fibre": {
+          "unit": "g/100 g",
+          "quote": "Fiber | 18.9 | 19 | 22.7 | g",
+          "value": 18.9
+        },
+        "energy": {
+          "unit": "kcal/100 g",
+          "quote": "Energy | 179 | 184 | 183 | kcal",
+          "value": 179
+        },
+        "sodium": {
+          "unit": "mg/100 g",
+          "quote": "Sodium | 3.4 | 7.5 | 9.7 | mg",
+          "value": 3.4
+        },
+        "potassium": {
+          "unit": "g/100 g",
+          "quote": "Potassium | 2.84 | 2.96 | 2.67 | g",
+          "value": 2.84
+        },
+        "phosphorus": {
+          "unit": "mg/100 g",
+          "quote": "Phosphorus | 994 | 987 | 1110 | mg",
+          "value": 994
+        },
+        "calcium": {
+          "unit": "mg/100 g",
+          "quote": "Calcium | 42.5 | 36.6 | 1.6 | mg",
+          "value": 42.5
+        },
+        "magnesium": {
+          "unit": "mg/100 g",
+          "quote": "Magnesium | 98.9 | 105 | 114 | mg",
+          "value": 98.9
+        },
+        "iron": {
+          "unit": "mg/100 g",
+          "quote": "Iron | 11 | 11.8 | 7.76 | mg",
+          "value": 11
+        },
+        "zinc": {
+          "unit": "mg/100 g",
+          "quote": "Zinc | 10.9 | 19.7 | 16.4 | mg",
+          "value": 10.9
+        },
+        "riboflavin": {
+          "unit": "mg/100 g",
+          "quote": "Vitamin B2 (Riboflavin) | 3.5 | 4.01 | 5.49 | mg",
+          "value": 3.5
+        },
+        "niacin": {
+          "unit": "mg/100 g",
+          "quote": "Niacin | 48.8 | 47.7 | 53.4 | mg",
+          "value": 48.8
+        },
+        "folate": {
+          "unit": "mg/100 g",
+          "quote": "Folic acid | 0.18 | 0.36 | 0.21 | mg",
+          "value": 0.18
+        },
+        "vitamin_b12": {
+          "unit": "μg/100 g",
+          "quote": "Vitamin B12 | 0.27 | - | - | μg",
+          "value": 0.27
+        }
+      }
+    },
+    "yamanaka-2014/ka21-indoor": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "A. brasiliensis KA21, cultivated indoors avoiding sunshine (KAID), dried at 60°C or lower",
+        "protein_method": "not stated (Japan Food Research Laboratories, standard protocols recommended by the Resources Council, Science and Technology Agency of Japan)",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "protein": {
+          "unit": "g/100 g",
+          "quote": "Protein | 39.8 | 43.3 | 41.6 | g",
+          "value": 43.3
+        },
+        "fat": {
+          "unit": "g/100 g",
+          "quote": "Fat | 2.9 | 3.7 | 3.1 | g",
+          "value": 3.7
+        },
+        "carbohydrate": {
+          "unit": "g/100 g",
+          "quote": "Carbohydrate | 24.2 | 21.5 | 20.2 | g",
+          "value": 21.5
+        },
+        "fibre": {
+          "unit": "g/100 g",
+          "quote": "Fiber | 18.9 | 19 | 22.7 | g",
+          "value": 19
+        },
+        "energy": {
+          "unit": "kcal/100 g",
+          "quote": "Energy | 179 | 184 | 183 | kcal",
+          "value": 184
+        },
+        "sodium": {
+          "unit": "mg/100 g",
+          "quote": "Sodium | 3.4 | 7.5 | 9.7 | mg",
+          "value": 7.5
+        },
+        "potassium": {
+          "unit": "g/100 g",
+          "quote": "Potassium | 2.84 | 2.96 | 2.67 | g",
+          "value": 2.96
+        },
+        "phosphorus": {
+          "unit": "mg/100 g",
+          "quote": "Phosphorus | 994 | 987 | 1110 | mg",
+          "value": 987
+        },
+        "calcium": {
+          "unit": "mg/100 g",
+          "quote": "Calcium | 42.5 | 36.6 | 1.6 | mg",
+          "value": 36.6
+        },
+        "magnesium": {
+          "unit": "mg/100 g",
+          "quote": "Magnesium | 98.9 | 105 | 114 | mg",
+          "value": 105
+        },
+        "iron": {
+          "unit": "mg/100 g",
+          "quote": "Iron | 11 | 11.8 | 7.76 | mg",
+          "value": 11.8
+        },
+        "zinc": {
+          "unit": "mg/100 g",
+          "quote": "Zinc | 10.9 | 19.7 | 16.4 | mg",
+          "value": 19.7
+        },
+        "riboflavin": {
+          "unit": "mg/100 g",
+          "quote": "Vitamin B2 (Riboflavin) | 3.5 | 4.01 | 5.49 | mg",
+          "value": 4.01
+        },
+        "niacin": {
+          "unit": "mg/100 g",
+          "quote": "Niacin | 48.8 | 47.7 | 53.4 | mg",
+          "value": 47.7
+        },
+        "folate": {
+          "unit": "mg/100 g",
+          "quote": "Folic acid | 0.18 | 0.36 | 0.21 | mg",
+          "value": 0.36
+        },
+        "vitamin_b12": {
+          "unit": "μg/100 g",
+          "quote": "Vitamin B12 | 0.27 | - | - | μg",
+          "value": null,
+          "text": "not detected"
+        }
+      }
+    }
+  },
+  "facts": {
+    "yamanaka-2014/ka21": {
+      "found": true,
+      "value": "Strain KA21, deposited at the National Institute of Technology and Evaluation, Japan, as FERM P-17695; grown outdoors and indoors on the same compost, harvested in Brazil, dried, tested in mouse feed",
+      "quote": "A. brasiliensis strain KA21, deposited at National Institute of Technology and Evaluation, Japan with deposition number: FERM P-17695",
+      "agrees": true
+    }
+  }
+}

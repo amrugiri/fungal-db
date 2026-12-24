@@ -1,0 +1,25 @@
+{
+  "reader": "blind second reader",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12846066/fullTextXML",
+  "sets": {},
+  "facts": {
+    "liu-2026-cadmium/cadmium": {
+      "found": true,
+      "value": "Total cadmium 3.84 mg/kg in fruiting body powder, the highest of six mushroom species; next M. esculenta 1.31 mg/kg",
+      "quote": "Notably, A. blazei exhibited the highest cadmium concentration (3.84 mg/kg), which was significantly greater than that found in M. esculenta (1.31 mg/kg).",
+      "agrees": true
+    },
+    "liu-2026-cadmium/cap-stem": {
+      "found": true,
+      "value": "Cap 7.65 mg/kg cadmium, stipe 2.58 mg/kg, nearly three times more in the cap",
+      "quote": "with the cap (7.65 mg/kg) accumulating nearly three times more cadmium than the stipe (2.58 mg/kg)",
+      "agrees": true
+    },
+    "liu-2026-cadmium/bioaccessible": {
+      "found": true,
+      "value": "5.73 ± 0.04% of the cadmium bioaccessible after simulated (in vitro) mouth, stomach and gut digestion of fruiting body powder",
+      "quote": "A. blazei | 5.73 ± 0.04",
+      "agrees": true
+    }
+  }
+}

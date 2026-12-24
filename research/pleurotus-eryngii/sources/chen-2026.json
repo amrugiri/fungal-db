@@ -1,0 +1,40 @@
+{
+ "source": {
+  "id": "chen-2026",
+  "kind": "journal",
+  "authors": "Chen X, Dong N, Hou H, Li Y, He H, Huang J, Li H, Chen J, Li Q",
+  "year": 2026,
+  "title": "Native hyphal alignment enables spatially anisotropic functions in Pleurotus eryngii-derived membranes for guided bone regeneration",
+  "venue": "Frontiers in Cell and Developmental Biology 14, 1997731",
+  "doi": "10.3389/fcell.2026.1997731",
+  "url": "https://doi.org/10.3389/fcell.2026.1997731",
+  "access": "full_text",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13739813/",
+  "funding": "Sichuan Science and Technology Program (2026YFHZ0255); Shenzhen Science and Technology Program (JCYJ20250604123403004, JCYJ20240813111501003); Shenzhen Longgang District (LGWJ2024-118)"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "chen-2026/fibre-direction",
+   "field": "texture_note",
+   "value": "Thin membranes cut lengthwise from the stem were much stronger along the fibres (about 1.48 MPa) than across them (about 0.19 MPa). They had been treated with chemicals and enzymes for medical use, so this is not the strength of the raw or cooked mushroom",
+   "record": {
+    "material": "stem, chemically and enzymatically treated membrane, 0.3 mm thick, tested wet",
+    "how_judged": "tensile test, 1 mm/min, pulled parallel or perpendicular to the main direction of the threads"
+   },
+   "quote": "the tensile strength of Tr-L (II) was approximately 1.48 MPa, markedly higher than those of Tr-L(T) (∼0.19 MPa) and Tr-C (∼0.15 MPa) (Figure 2C)",
+   "locator": "Wet-state mechanics, text on Figure 2C"
+  },
+  {
+   "id": "chen-2026/stem-structure",
+   "field": "morphology",
+   "value": "The stem is built of tube-like threads (hyphae) that run mainly along its length",
+   "record": {
+    "structure": "stem"
+   },
+   "quote": "its fruiting-body stipe exhibits a pronounced longitudinal organization … Its tissue is composed of interconnected tubular hyphal units",
+   "locator": "Abstract, and Introduction, paragraph on the stipe"
+  }
+ ],
+ "rejected": []
+}

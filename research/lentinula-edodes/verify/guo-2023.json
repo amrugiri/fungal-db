@@ -1,0 +1,25 @@
+{
+  "reader": "verifier (final reading of the wording); numbers read blind by an earlier verifier",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10778291/fullTextXML",
+  "sets": {},
+  "facts": {
+    "guo-2023/lenthionine-stem": {
+      "found": true,
+      "value": "Lenthionine was not detected in the stipe of strain 0912, but was the largest part of the sulfur compounds in the stipe of strain T2 (SPME and GC-MS, fresh homogenised tissue at 55 °C for 1 h)",
+      "quote": "The most important sulfur flavor compound, lenthionine, was not detected in the stipe of strain 0912, whereas it constituted the largest proportion of the total sulfur compounds in the stipe of strain T2.",
+      "agrees": true
+    },
+    "guo-2023/octenol": {
+      "found": true,
+      "value": "1-Octen-3-ol, the mushroom alcohol, was the predominant C8 compound in all tissues of both strains except the stipe of strain 0912",
+      "quote": "The mushroom alcohol, 1-octen-3-ol, was predominant in all tissues of both strains, except for the stipe of strain 0912.",
+      "agrees": true
+    },
+    "guo-2023/other-sulphur": {
+      "found": true,
+      "value": "Apart from lenthionine, dimethyl disulfide, dimethyl trisulfide and 1,2,4-trithiolane dominated the sulfur profiles across tissues of both strains, in ratios that varied by tissue and strain",
+      "quote": "Except for lenthionine, the two straight-chain sulfur compounds dimethyl disulfide and dimethyl trisulfide, together with the cyclic sulfur compound 1,2,4-trithiolane, dominated the sulfur flavor profiles across different tissues for both strains, though their ratio varied depending on the tissue and strain",
+      "agrees": true
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "reader": "verifier (third reader, blind)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12387923/fullTextXML",
+  "sets": {
+    "lee-2025-enoki/high-co2": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "F. velutipes strain CBMFV-72",
+        "conditions": "elevated CO2 condition (10,000 ppm) during the fruiting phase; substrate of 80% sawdust and 20% rice bran; 14–16 °C under 80% humidity, light (approximately 300 lux) for 8 h per day; collected at the stage of morphological maturity",
+        "method": "pileus diameter was measured from at least 30 fruiting bodies per treatment group using digital calipers; the source does not say what the ± value is"
+      },
+      "rows": {
+        "cap_diameter": {
+          "value": 4.82,
+          "unit": "mm",
+          "sd": 1.11,
+          "quote": "Quantitative measurements confirmed that the mean pileus diameter under elevated CO2 was 4.82 ± 1.11 mm, significantly smaller than the 10.23 ± 2.55 mm observed under low CO2 conditions (p < 0.001, t-test) (Figure 1b)."
+        }
+      }
+    },
+    "lee-2025-enoki/low-co2": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "F. velutipes strain CBMFV-72",
+        "conditions": "low CO2 condition (1000 ppm, simulating ambient atmospheric levels) during the fruiting phase; substrate of 80% sawdust and 20% rice bran; 14–16 °C under 80% humidity, light (approximately 300 lux) for 8 h per day; collected at the stage of morphological maturity",
+        "method": "pileus diameter was measured from at least 30 fruiting bodies per treatment group using digital calipers; the source does not say what the ± value is"
+      },
+      "rows": {
+        "cap_diameter": {
+          "value": 10.23,
+          "unit": "mm",
+          "sd": 2.55,
+          "quote": "Quantitative measurements confirmed that the mean pileus diameter under elevated CO2 was 4.82 ± 1.11 mm, significantly smaller than the 10.23 ± 2.55 mm observed under low CO2 conditions (p < 0.001, t-test) (Figure 1b)."
+        }
+      }
+    }
+  },
+  "facts": {
+    "lee-2025-enoki/production": {
+      "found": true,
+      "value": "Mean pileus diameter 4.82 ± 1.11 mm at 10,000 ppm CO2 against 10.23 ± 2.55 mm at 1000 ppm; stipe length not significantly different. Indoor cultivation on 80% sawdust and 20% rice bran.",
+      "quote": "However, the stipe length did not show a statistically significant difference between CO2 treatments. Quantitative measurements confirmed that the mean pileus diameter under elevated CO2 was 4.82 ± 1.11 mm, significantly smaller than the 10.23 ± 2.55 mm observed under low CO2 conditions … a solid fruiting substrate composed of 80% sawdust and 20% rice bran",
+      "agrees": true
+    },
+    "lee-2025-enoki/outline": {
+      "found": true,
+      "value": "A long stipe and a compact, hemispherical pileus.",
+      "quote": "distinct morphology characterized by a long stipe and a compact, hemispherical pileus.",
+      "agrees": true
+    }
+  }
+}

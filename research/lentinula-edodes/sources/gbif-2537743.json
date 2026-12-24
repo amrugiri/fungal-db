@@ -1,0 +1,105 @@
+{
+ "source": {
+  "id": "gbif-2537743",
+  "kind": "taxonomy_db",
+  "authors": "GBIF Secretariat",
+  "year": 2026,
+  "title": "Lentinula edodes (Berk.) Pegler, taxon 2537743",
+  "venue": "GBIF Backbone Taxonomy, read 2026-12-23",
+  "doi": null,
+  "url": "https://www.gbif.org/species/2537743",
+  "access": "full_text",
+  "read_at": "https://api.gbif.org/v1/species/2537743",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "gbif-2537743/accepted-name",
+   "field": "accepted_name",
+   "value": "Lentinula edodes (Berk.) Pegler",
+   "record": {
+    "authority": "(Berk.) Pegler"
+   },
+   "quote": "\"scientificName\":\"Lentinula edodes (Berk.) Pegler\" … \"taxonomicStatus\":\"ACCEPTED\"",
+   "locator": "fields scientificName and taxonomicStatus"
+  },
+  {
+   "id": "gbif-2537743/common-name",
+   "field": "common_name",
+   "value": "Shiitake",
+   "record": {},
+   "quote": "\"vernacularName\":\"Shiitake\"",
+   "locator": "field vernacularName"
+  },
+  {
+   "id": "gbif-2537743/basionym",
+   "field": "synonym",
+   "value": "Agaricus edodes Berk. (the original name)",
+   "record": {},
+   "quote": "\"basionym\":\"Agaricus edodes Berk.\"",
+   "locator": "field basionym"
+  },
+  {
+   "id": "gbif-2537743/kingdom",
+   "field": "lineage",
+   "value": "Fungi",
+   "record": {
+    "rank": "kingdom"
+   },
+   "quote": "\"kingdom\":\"Fungi\"",
+   "locator": "field kingdom"
+  },
+  {
+   "id": "gbif-2537743/phylum",
+   "field": "lineage",
+   "value": "Basidiomycota",
+   "record": {
+    "rank": "phylum"
+   },
+   "quote": "\"phylum\":\"Basidiomycota\"",
+   "locator": "field phylum"
+  },
+  {
+   "id": "gbif-2537743/class",
+   "field": "lineage",
+   "value": "Agaricomycetes",
+   "record": {
+    "rank": "class"
+   },
+   "quote": "\"class\":\"Agaricomycetes\"",
+   "locator": "field class"
+  },
+  {
+   "id": "gbif-2537743/order",
+   "field": "lineage",
+   "value": "Agaricales",
+   "record": {
+    "rank": "order"
+   },
+   "quote": "\"order\":\"Agaricales\"",
+   "locator": "field order"
+  },
+  {
+   "id": "gbif-2537743/family",
+   "field": "lineage",
+   "value": "Omphalotaceae",
+   "record": {
+    "rank": "family"
+   },
+   "quote": "\"family\":\"Omphalotaceae\"",
+   "locator": "field family"
+  },
+  {
+   "id": "gbif-2537743/genus",
+   "field": "lineage",
+   "value": "Lentinula",
+   "record": {
+    "rank": "genus"
+   },
+   "quote": "\"genus\":\"Lentinula\"",
+   "locator": "field genus"
+  }
+ ],
+ "rejected": []
+}

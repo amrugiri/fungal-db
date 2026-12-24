@@ -1,0 +1,37 @@
+{
+ "source": {
+  "id": "wang-2024-noodles",
+  "kind": "journal",
+  "authors": "Wang W, Yang S, Wang L, Hou F, Song S, Wang Y, Gong Z, Jia F",
+  "year": 2024,
+  "title": "Effect of Flammulina velutipes soluble dietary fiber on dough processing characteristics and micro-fermented dried noodles quality properties",
+  "venue": "Foods 13(17), 2764",
+  "doi": "10.3390/foods13172764",
+  "url": "https://doi.org/10.3390/foods13172764",
+  "access": "full_text",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11395393/",
+  "funding": "Natural Science Foundation of Shandong Province (ZR2022MC096, ZR2022QC239); Shandong Province Modern Agricultural Industry Technology System (SDAIT-07-09)"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "wang-2024-noodles/study",
+   "field": "analogue_study",
+   "value": "Dried wheat noodles with 5 to 15% soluble fibre extracted from enoki: the noodles with 10% got the highest taste-panel score, 92",
+   "record": {
+    "product_type": "dried wheat noodles",
+    "form_used": "soluble dietary fibre extracted from enoki, not the mushroom",
+    "inclusion_level": "5, 7.5, 10, 12.5 and 15%",
+    "main_result": "At 10%, the highest sensory score (92, from twelve trained tasters) and the highest water absorption (148%)"
+   },
+   "quote": "Notably, at a 10% Fv-SDF addition, the noodles achieved the highest sensory score (92) and water absorption rate (148%)",
+   "locator": "Abstract; section 2.9 for the panel"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Figures 4 and 5, cooking and taste scores",
+   "why": "shown only as graphs"
+  }
+ ]
+}

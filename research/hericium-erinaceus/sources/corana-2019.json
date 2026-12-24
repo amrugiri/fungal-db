@@ -1,0 +1,56 @@
+{
+ "source": {
+  "id": "corana-2019",
+  "kind": "journal",
+  "authors": "Corana F, Cesaroni V, Mannucci B, Baiguera RM, Picco AM, Savino E, Ratto D, Perini C, Kawagishi H, Girometta CE, Rossi P",
+  "year": 2019,
+  "title": "Array of Metabolites in Italian Hericium erinaceus Mycelium, Primordium, and Sporophore",
+  "venue": "Molecules",
+  "doi": "10.3390/molecules24193511",
+  "url": "https://doi.org/10.3390/molecules24193511",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6803874/fullTextXML",
+  "funding": "Department of Earth and Environmental Sciences, University of Pavia; Italian Ministry of Education, University and Research"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "corana-2019/wild-size",
+   "field": "morphology",
+   "value": "A wild Italian fruiting body on a living holm oak was about 20 cm across and weighed 620 g fresh",
+   "record": {
+    "structure": "fruiting_body"
+   },
+   "quote": "fresh weight (g) | 620 … diameter (cm) | about 20",
+   "locator": "Table 1; collection details in section 2.1"
+  },
+  {
+   "id": "corana-2019/cultivated-size",
+   "field": "morphology",
+   "value": "44 cultivated Italian fruiting bodies were 6–15 cm across",
+   "record": {
+    "structure": "fruiting_body"
+   },
+   "quote": "led to the collection of 44 sporophores, total weight 1344.2 g. The diameter of the collected samples was 6–15 cm.",
+   "locator": "Section 2.1"
+  },
+  {
+   "id": "corana-2019/he2",
+   "field": "strain",
+   "value": "H.e.2, isolated from a wild fruiting body near Siena, Italy",
+   "record": {
+    "collection": "Fungal Research Culture Collection of Pavia University (MicUNIPV)",
+    "number": "H.e.2",
+    "used_for": "growing mycelium, primordia and fruiting bodies for chemical analysis"
+   },
+   "quote": "The strain obtained from the WT was confirmed to belong to H. erinaceus [28] and is maintained in the Fungal Research Culture Collection of Pavia University (MicUNIPV) as H.e.2.",
+   "locator": "Section 2.1"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Erinacine and hericenone contents",
+   "why": "studied for health effects, out of scope"
+  }
+ ]
+}

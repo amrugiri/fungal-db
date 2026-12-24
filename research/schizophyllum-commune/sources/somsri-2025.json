@@ -1,0 +1,314 @@
+{
+ "source": {
+  "id": "somsri-2025",
+  "kind": "journal",
+  "authors": "Somsri A, Yodsenee K, Suthirawat S, Pilasombut K, Rumjuankiat K",
+  "year": 2025,
+  "title": "Application of tempeh and split gill mushroom extracts in herbal fresh sausage: Evolution of antioxidant and antimicrobial activities",
+  "venue": "International Journal of Agricultural Technology 21(2), 697-712",
+  "doi": "10.63369/ijat.2025.21.2.697-712",
+  "url": "https://li04.tci-thaijo.org/index.php/IJAT/article/view/4445",
+  "access": "full_text",
+  "read_at": "https://li04.tci-thaijo.org/index.php/IJAT/article/download/4445/288",
+  "funding": null
+ },
+ "sets": [
+  {
+   "id": "somsri-2025/panel-ct",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 8, row CT; panel described under \"Sensory analysis\", p. 702. Keys appearance, odor, texture, overall_acceptability",
+   "record": {
+    "preparation": "herbal fresh sausage, chicken breast control, no tempeh and no mushroom, with chili paste, shrimp paste and herbs; roasted at 180 °C for 10 minutes",
+    "panel_size": "30",
+    "panel_type": "consumer panelists, trained in sensory evaluation procedures",
+    "scale_min": "1",
+    "scale_max": "7",
+    "scale_words": "1 extremely dislike, 7 extremely like",
+    "comparison_samples": "the other five sausages in the table"
+   },
+   "rows": [
+    {
+     "key": "appearance",
+     "value": 5.37,
+     "unit": "",
+     "sd": 0.93,
+     "quote": "CT 5.37±0.93a 5.97±0.96a 6.00±0.83a 5.67±0.66a"
+    },
+    {
+     "key": "odor",
+     "value": 5.97,
+     "unit": "",
+     "sd": 0.96,
+     "quote": "CT 5.37±0.93a 5.97±0.96a 6.00±0.83a 5.67±0.66a"
+    },
+    {
+     "key": "texture",
+     "value": 6.0,
+     "unit": "",
+     "sd": 0.83,
+     "quote": "CT 5.37±0.93a 5.97±0.96a 6.00±0.83a 5.67±0.66a"
+    },
+    {
+     "key": "overall_acceptability",
+     "value": 5.67,
+     "unit": "",
+     "sd": 0.66,
+     "quote": "CT 5.37±0.93a 5.97±0.96a 6.00±0.83a 5.67±0.66a"
+    }
+   ]
+  },
+  {
+   "id": "somsri-2025/panel-r1",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 8, row R1; panel described under \"Sensory analysis\", p. 702. Keys appearance, odor, texture, overall_acceptability",
+   "record": {
+    "preparation": "herbal fresh sausage, tempeh only, no mushroom, with chili paste, shrimp paste and herbs; roasted at 180 °C for 10 minutes",
+    "panel_size": "30",
+    "panel_type": "consumer panelists, trained in sensory evaluation procedures",
+    "scale_min": "1",
+    "scale_max": "7",
+    "scale_words": "1 extremely dislike, 7 extremely like",
+    "comparison_samples": "the other five sausages in the table, including the chicken control (CT)"
+   },
+   "rows": [
+    {
+     "key": "appearance",
+     "value": 3.67,
+     "unit": "",
+     "sd": 0.61,
+     "quote": "R1 3.67±0.61c 4.40±0.56c 3.10±0.31c 3.93±0.69d"
+    },
+    {
+     "key": "odor",
+     "value": 4.4,
+     "unit": "",
+     "sd": 0.56,
+     "quote": "R1 3.67±0.61c 4.40±0.56c 3.10±0.31c 3.93±0.69d"
+    },
+    {
+     "key": "texture",
+     "value": 3.1,
+     "unit": "",
+     "sd": 0.31,
+     "quote": "R1 3.67±0.61c 4.40±0.56c 3.10±0.31c 3.93±0.69d"
+    },
+    {
+     "key": "overall_acceptability",
+     "value": 3.93,
+     "unit": "",
+     "sd": 0.69,
+     "quote": "R1 3.67±0.61c 4.40±0.56c 3.10±0.31c 3.93±0.69d"
+    }
+   ]
+  },
+  {
+   "id": "somsri-2025/panel-r2",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 8, row R2; panel described under \"Sensory analysis\", p. 702. Keys appearance, odor, texture, overall_acceptability",
+   "record": {
+    "preparation": "herbal fresh sausage, tempeh and split gill mushroom 3:1, with chili paste, shrimp paste and herbs; roasted at 180 °C for 10 minutes",
+    "panel_size": "30",
+    "panel_type": "consumer panelists, trained in sensory evaluation procedures",
+    "scale_min": "1",
+    "scale_max": "7",
+    "scale_words": "1 extremely dislike, 7 extremely like",
+    "comparison_samples": "the other five sausages in the table, including the chicken control (CT)"
+   },
+   "rows": [
+    {
+     "key": "appearance",
+     "value": 5.1,
+     "unit": "",
+     "sd": 0.71,
+     "quote": "R2 5.10±0.71a 5.47±0.78b 4.73±0.78b 5.33±0.55b"
+    },
+    {
+     "key": "odor",
+     "value": 5.47,
+     "unit": "",
+     "sd": 0.78,
+     "quote": "R2 5.10±0.71a 5.47±0.78b 4.73±0.78b 5.33±0.55b"
+    },
+    {
+     "key": "texture",
+     "value": 4.73,
+     "unit": "",
+     "sd": 0.78,
+     "quote": "R2 5.10±0.71a 5.47±0.78b 4.73±0.78b 5.33±0.55b"
+    },
+    {
+     "key": "overall_acceptability",
+     "value": 5.33,
+     "unit": "",
+     "sd": 0.55,
+     "quote": "R2 5.10±0.71a 5.47±0.78b 4.73±0.78b 5.33±0.55b"
+    }
+   ]
+  },
+  {
+   "id": "somsri-2025/panel-r3",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 8, row R3; panel described under \"Sensory analysis\", p. 702. Keys appearance, odor, texture, overall_acceptability",
+   "record": {
+    "preparation": "herbal fresh sausage, tempeh and split gill mushroom 2:2, with chili paste, shrimp paste and herbs; roasted at 180 °C for 10 minutes",
+    "panel_size": "30",
+    "panel_type": "consumer panelists, trained in sensory evaluation procedures",
+    "scale_min": "1",
+    "scale_max": "7",
+    "scale_words": "1 extremely dislike, 7 extremely like",
+    "comparison_samples": "the other five sausages in the table, including the chicken control (CT)"
+   },
+   "rows": [
+    {
+     "key": "appearance",
+     "value": 4.3,
+     "unit": "",
+     "sd": 0.79,
+     "quote": "R3 4.30±0.79b 5.37±0.61b 4.63±0.67b 4.27±0.45c"
+    },
+    {
+     "key": "odor",
+     "value": 5.37,
+     "unit": "",
+     "sd": 0.61,
+     "quote": "R3 4.30±0.79b 5.37±0.61b 4.63±0.67b 4.27±0.45c"
+    },
+    {
+     "key": "texture",
+     "value": 4.63,
+     "unit": "",
+     "sd": 0.67,
+     "quote": "R3 4.30±0.79b 5.37±0.61b 4.63±0.67b 4.27±0.45c"
+    },
+    {
+     "key": "overall_acceptability",
+     "value": 4.27,
+     "unit": "",
+     "sd": 0.45,
+     "quote": "R3 4.30±0.79b 5.37±0.61b 4.63±0.67b 4.27±0.45c"
+    }
+   ]
+  },
+  {
+   "id": "somsri-2025/panel-r4",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 8, row R4; panel described under \"Sensory analysis\", p. 702. Keys appearance, odor, texture, overall_acceptability",
+   "record": {
+    "preparation": "herbal fresh sausage, tempeh and split gill mushroom 1:3, with chili paste, shrimp paste and herbs; roasted at 180 °C for 10 minutes",
+    "panel_size": "30",
+    "panel_type": "consumer panelists, trained in sensory evaluation procedures",
+    "scale_min": "1",
+    "scale_max": "7",
+    "scale_words": "1 extremely dislike, 7 extremely like",
+    "comparison_samples": "the other five sausages in the table, including the chicken control (CT)"
+   },
+   "rows": [
+    {
+     "key": "appearance",
+     "value": 3.4,
+     "unit": "",
+     "sd": 0.77,
+     "quote": "R4 3.40±0.77c 4.17±0.70cd 3.33±9.48cd 3.37±0.49e"
+    },
+    {
+     "key": "odor",
+     "value": 4.17,
+     "unit": "",
+     "sd": 0.7,
+     "quote": "R4 3.40±0.77c 4.17±0.70cd 3.33±9.48cd 3.37±0.49e"
+    },
+    {
+     "key": "texture",
+     "value": 3.33,
+     "unit": "",
+     "sd": 9.48,
+     "quote": "R4 3.40±0.77c 4.17±0.70cd 3.33±9.48cd 3.37±0.49e"
+    },
+    {
+     "key": "overall_acceptability",
+     "value": 3.37,
+     "unit": "",
+     "sd": 0.49,
+     "quote": "R4 3.40±0.77c 4.17±0.70cd 3.33±9.48cd 3.37±0.49e"
+    }
+   ]
+  },
+  {
+   "id": "somsri-2025/panel-r5",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 8, row R5; panel described under \"Sensory analysis\", p. 702. Keys appearance, odor, texture, overall_acceptability",
+   "record": {
+    "preparation": "herbal fresh sausage, split gill mushroom only, no tempeh, with chili paste, shrimp paste and herbs; roasted at 180 °C for 10 minutes",
+    "panel_size": "30",
+    "panel_type": "consumer panelists, trained in sensory evaluation procedures",
+    "scale_min": "1",
+    "scale_max": "7",
+    "scale_words": "1 extremely dislike, 7 extremely like",
+    "comparison_samples": "the other five sausages in the table, including the chicken control (CT)"
+   },
+   "rows": [
+    {
+     "key": "appearance",
+     "value": 3.0,
+     "unit": "",
+     "sd": 0.69,
+     "quote": "R5 3.00±0.69d 3.97±0.76d 2.97±0.61d 3.30±0.53e"
+    },
+    {
+     "key": "odor",
+     "value": 3.97,
+     "unit": "",
+     "sd": 0.76,
+     "quote": "R5 3.00±0.69d 3.97±0.76d 2.97±0.61d 3.30±0.53e"
+    },
+    {
+     "key": "texture",
+     "value": 2.97,
+     "unit": "",
+     "sd": 0.61,
+     "quote": "R5 3.00±0.69d 3.97±0.76d 2.97±0.61d 3.30±0.53e"
+    },
+    {
+     "key": "overall_acceptability",
+     "value": 3.3,
+     "unit": "",
+     "sd": 0.53,
+     "quote": "R5 3.00±0.69d 3.97±0.76d 2.97±0.61d 3.30±0.53e"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "somsri-2025/sausage",
+   "field": "analogue_study",
+   "value": "A sausage without chicken, made from tempeh, split gill mushroom, or both.",
+   "record": {
+    "product_type": "herbal fresh sausage",
+    "form_used": "split gill mushroom (the title says extracts; Table 1 lists the mushroom)",
+    "inclusion_level": "100, 200, 300 or 400 parts of mushroom in the recipe, alone or with tempeh, in place of 400 parts of chicken breast",
+    "main_result": "the 3:1 tempeh and mushroom sausage was liked best of the five without chicken, below the chicken control; the all-mushroom sausage scored lowest"
+   },
+   "quote": "Formulation R2, with a 3:1 ratio of tempeh to split gill mushrooms, also demonstrated moderate levels of consumer satisfaction. In contrast, formulations R1 (tempeh), R4 (1:3 of tempeh: mushroom ratio), and R5 (split gill mushroom) were rated lower due to unfavorable texture and taste, with R5 receiving the lowest scores overall (Table 8).",
+   "locator": "Acceptance test, p. 708, and Table 1, p. 699"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "protein of the sausages, Table 2",
+   "why": "The text prints only a percentage. No factor is given for the tempeh and mushroom blends, and the value for the all-mushroom sausage is far above what fresh mushroom could give, while the paper does not say whether the mushroom was dried."
+  }
+ ]
+}

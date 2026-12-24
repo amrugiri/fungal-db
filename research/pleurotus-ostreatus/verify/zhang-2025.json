@@ -1,0 +1,85 @@
+{
+  "reader": "claude-opus-5-6, blind second reader",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12122320/fullTextXML",
+  "sets": {
+    "zhang-2025/dimensions-p1": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "P1 (CCMSSC 00374), Institute of Agricultural Resources and Regional Planning, CAAS",
+        "conditions": "No ginger straw: cottonseed hulls 90%, wheat bran 8%, quicklime 2%, in 10 × 23 cm polyethylene bags; mycelium at 28 °C and 60~70% relative humidity in the dark, then 24 °C and relative humidity above 90%",
+        "method": "Vernier calipers on fresh fruiting bodies; number measured not stated"
+      },
+      "rows": {
+        "stem_length": {
+          "value": 49.85,
+          "unit": "mm",
+          "quote": "P1 (0) | 108.64 ± 13.3 c | 49.85 ± 1.16 def | 47.03 ± 2.69 de | 2.06 ± 0.32 c | 92.46 ± 0.62 a"
+        },
+        "cap_diameter": {
+          "value": 47.03,
+          "unit": "mm",
+          "quote": "P1 (0) | 108.64 ± 13.3 c | 49.85 ± 1.16 def | 47.03 ± 2.69 de | 2.06 ± 0.32 c | 92.46 ± 0.62 a"
+        },
+        "cap_thickness": {
+          "value": 2.06,
+          "unit": "mm",
+          "quote": "P1 (0) | 108.64 ± 13.3 c | 49.85 ± 1.16 def | 47.03 ± 2.69 de | 2.06 ± 0.32 c | 92.46 ± 0.62 a"
+        }
+      }
+    },
+    "zhang-2025/dimensions-p4": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "P4 (CCMSSC 0406), Institute of Agricultural Resources and Regional Planning, CAAS",
+        "conditions": "No ginger straw: cottonseed hulls 90%, wheat bran 8%, quicklime 2%, in 10 × 23 cm polyethylene bags; mycelium at 28 °C and 60~70% relative humidity in the dark, then 24 °C and relative humidity above 90%",
+        "method": "Vernier calipers on fresh fruiting bodies; number measured not stated"
+      },
+      "rows": {
+        "stem_length": {
+          "value": 52.98,
+          "unit": "mm",
+          "quote": "P4(0) | 88.85 ± 1.67 d | 52.98 ± 14.35 de | 54.69 ± 7.06 c | 2.95 ± 1.29bc | 91.03 ± 0.29 b"
+        },
+        "cap_diameter": {
+          "value": 54.69,
+          "unit": "mm",
+          "quote": "P4(0) | 88.85 ± 1.67 d | 52.98 ± 14.35 de | 54.69 ± 7.06 c | 2.95 ± 1.29bc | 91.03 ± 0.29 b"
+        },
+        "cap_thickness": {
+          "value": 2.95,
+          "unit": "mm",
+          "quote": "P4(0) | 88.85 ± 1.67 d | 52.98 ± 14.35 de | 54.69 ± 7.06 c | 2.95 ± 1.29bc | 91.03 ± 0.29 b"
+        }
+      }
+    },
+    "zhang-2025/dimensions-p7": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "P7 (P. ostreatus-2), Jilin Agricultural University",
+        "conditions": "No ginger straw: cottonseed hulls 90%, wheat bran 8%, quicklime 2%, in 10 × 23 cm polyethylene bags; mycelium at 28 °C and 60~70% relative humidity in the dark, then 24 °C and relative humidity above 90%",
+        "method": "Vernier calipers on fresh fruiting bodies; number measured not stated"
+      },
+      "rows": {
+        "stem_length": {
+          "value": 66.19,
+          "unit": "mm",
+          "quote": "P7(0) | 82.78 ± 5.96 de | 66.19 ± 2.5 bcd | 80.11 ± 0.44 a | 3.31 ± 0.02 a | 90.86 ± 1.22bc"
+        },
+        "cap_diameter": {
+          "value": 80.11,
+          "unit": "mm",
+          "quote": "P7(0) | 82.78 ± 5.96 de | 66.19 ± 2.5 bcd | 80.11 ± 0.44 a | 3.31 ± 0.02 a | 90.86 ± 1.22bc"
+        },
+        "cap_thickness": {
+          "value": 3.31,
+          "unit": "mm",
+          "quote": "P7(0) | 82.78 ± 5.96 de | 66.19 ± 2.5 bcd | 80.11 ± 0.44 a | 3.31 ± 0.02 a | 90.86 ± 1.22bc"
+        }
+      }
+    }
+  },
+  "facts": {}
+}

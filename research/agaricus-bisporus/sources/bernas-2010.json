@@ -1,0 +1,347 @@
+{
+ "source": {
+  "id": "bernas-2010",
+  "kind": "journal",
+  "authors": "Bernaś E, Jaworska G",
+  "year": 2010,
+  "title": "Comparison of amino acid content in frozen P. ostreatus and A. bisporus mushrooms",
+  "venue": "Acta Scientiarum Polonorum, Technologia Alimentaria",
+  "doi": null,
+  "url": "https://www.food.actapol.net/volume9/issue3/4_3_2010.pdf",
+  "access": "full_text",
+  "read_at": "https://www.food.actapol.net/volume9/issue3/4_3_2010.pdf",
+  "funding": "Polish Ministry of Education and Science, research project No. 2 PO6T 041 29"
+ },
+ "sets": [
+  {
+   "id": "bernas-2010/composition",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 1, A. bisporus rows; protein in the text below 'Results and discussion', p. 298",
+   "record": {
+    "strain_or_product": "Frozen A. bisporus, first quality, soaked and blanched (0.5% citric acid, 0.5% lactic acid, 0.1% L-ascorbic acid), stored 8 months at -25 °C",
+    "protein_method": "total nitrogen by AOAC (1995) times factor; the paper also gives 24.6 g with factor 3.45",
+    "nitrogen_factor": "4.38"
+   },
+   "rows": [
+    {
+     "key": "carbohydrate",
+     "value": 58.11,
+     "unit": "g/100 g",
+     "sd": 1.38,
+     "quote": "Total carbohydrates: A. bisporus 58.11 ±1.38"
+    },
+    {
+     "key": "ash",
+     "value": 7.45,
+     "unit": "g/100 g",
+     "sd": 0.31,
+     "quote": "Ash: A. bisporus 7.45 ±0.31"
+    },
+    {
+     "key": "fat",
+     "value": 3.14,
+     "unit": "g/100 g",
+     "sd": 0.25,
+     "quote": "Crude fat: A. bisporus 3.14 ±0.25"
+    },
+    {
+     "key": "protein",
+     "value": 31.3,
+     "unit": "g/100 g",
+     "quote": "Using a conversion coefficient of 4.38, raw protein was calculated as 15.6 g/100 g dry matter in P. ostreatus, and 31.3 g in A. bisporus"
+    }
+   ]
+  },
+  {
+   "id": "bernas-2010/amino-acids-protein-endogenous",
+   "kind": "amino_acids",
+   "material": "fruiting_body",
+   "basis": "per_100g_protein",
+   "locator": "Table 2, A. bisporus rows, right-hand value column (alanine, arginine, glycine, proline, serine)",
+   "record": {
+    "strain_or_product": "Frozen A. bisporus, first quality, soaked and blanched (0.5% citric acid, 0.5% lactic acid, 0.1% L-ascorbic acid), stored 8 months at -25 °C",
+    "hydrolysis_method": "6 M HCl with 0.5% phenol, 110 °C, 24 h; sulphur amino acids after performic acid oxidation; tryptophan not determined"
+   },
+   "rows": [
+    {
+     "key": "alanine",
+     "value": 6.24,
+     "unit": "g/100 g protein",
+     "sd": 0.03,
+     "quote": "Alanine: A. bisporus 109.8 ±5.3 6.24 ±0.03"
+    },
+    {
+     "key": "arginine",
+     "value": 6.46,
+     "unit": "g/100 g protein",
+     "sd": 0.04,
+     "quote": "Arginine: A. bisporus 101.1 ±2.3 6.46 ±0.04"
+    },
+    {
+     "key": "glycine",
+     "value": 3.92,
+     "unit": "g/100 g protein",
+     "sd": 0.06,
+     "quote": "Glycine: A. bisporus 72.5 ±2.6 3.92 ±0.06"
+    },
+    {
+     "key": "proline",
+     "value": 4.64,
+     "unit": "g/100 g protein",
+     "sd": 0.12,
+     "quote": "Proline: A. bisporus 77.2 ±2.7 4.64 ±0.12"
+    },
+    {
+     "key": "serine",
+     "value": 5.42,
+     "unit": "g/100 g protein",
+     "sd": 0.14,
+     "quote": "Serine: A. bisporus 91.9 ±4.9 5.42 ±0.14"
+    }
+   ]
+  },
+  {
+   "id": "bernas-2010/amino-acids-protein-exogenous",
+   "kind": "amino_acids",
+   "material": "fruiting_body",
+   "basis": "per_100g_protein",
+   "locator": "Table 3, A. bisporus rows, right-hand value column; its heading prints 'g/16 g protein' and the text reads it as per 100 g protein",
+   "record": {
+    "strain_or_product": "Frozen A. bisporus, first quality, soaked and blanched (0.5% citric acid, 0.5% lactic acid, 0.1% L-ascorbic acid), stored 8 months at -25 °C",
+    "hydrolysis_method": "6 M HCl with 0.5% phenol, 110 °C, 24 h; sulphur amino acids after performic acid oxidation; tryptophan not determined"
+   },
+   "rows": [
+    {
+     "key": "cysteine",
+     "value": 1.11,
+     "unit": "g/16 g protein",
+     "sd": 0.01,
+     "quote": "Cysteine: A. bisporus 18.2 ±0.8 1.11 ±0.01"
+    },
+    {
+     "key": "histidine",
+     "value": 3.39,
+     "unit": "g/16 g protein",
+     "sd": 0.08,
+     "quote": "Histidine: A. bisporus 50.1 ±1.7 3.39 ±0.08"
+    },
+    {
+     "key": "isoleucine",
+     "value": 3.54,
+     "unit": "g/16 g protein",
+     "sd": 0.01,
+     "quote": "Isoleucine: A. bisporus 57.6 ±2.2 3.54 ±0.01"
+    },
+    {
+     "key": "leucine",
+     "value": 7.23,
+     "unit": "g/16 g protein",
+     "sd": 0.03,
+     "quote": "Leucine: A. bisporus 117.6 ±2.3 7.23 ±0.03"
+    },
+    {
+     "key": "lysine",
+     "value": 6.41,
+     "unit": "g/16 g protein",
+     "sd": 0.05,
+     "quote": "Lysine: A. bisporus 102.7 ±1.1 6.41 ±0.05"
+    },
+    {
+     "key": "methionine",
+     "value": 1.95,
+     "unit": "g/16 g protein",
+     "sd": 0.02,
+     "quote": "Methionine: A. bisporus 31.1 ±0.8 1.95 ±0.02"
+    },
+    {
+     "key": "phenylalanine",
+     "value": 4.82,
+     "unit": "g/16 g protein",
+     "sd": 0.13,
+     "quote": "Phenylalanine: A. bisporus 76.0 ±1.0 4.82 ±0.13"
+    },
+    {
+     "key": "threonine",
+     "value": 5,
+     "unit": "g/16 g protein",
+     "sd": 0.11,
+     "quote": "Threonine: A. bisporus 82.7 ±0.8 5.00 ±0.11"
+    },
+    {
+     "key": "tyrosine",
+     "value": 2.95,
+     "unit": "g/16 g protein",
+     "sd": 0.03,
+     "quote": "Tyrosine: A. bisporus 46.0 ±1.9 2.95 ±0.03"
+    },
+    {
+     "key": "valine",
+     "value": 4.18,
+     "unit": "g/16 g protein",
+     "sd": 0.04,
+     "quote": "Valine: A. bisporus 69.3 ±1.5 4.18 ±0.04"
+    }
+   ]
+  },
+  {
+   "id": "bernas-2010/amino-acids-fresh-endogenous",
+   "kind": "amino_acids",
+   "material": "fruiting_body",
+   "basis": "fresh_weight",
+   "locator": "Table 2, A. bisporus rows, 'mg/100 g fresh matter'",
+   "record": {
+    "strain_or_product": "Frozen A. bisporus, first quality, soaked and blanched (0.5% citric acid, 0.5% lactic acid, 0.1% L-ascorbic acid), stored 8 months at -25 °C",
+    "hydrolysis_method": "6 M HCl with 0.5% phenol, 110 °C, 24 h; sulphur amino acids after performic acid oxidation; tryptophan not determined"
+   },
+   "rows": [
+    {
+     "key": "alanine",
+     "value": 109.8,
+     "unit": "mg/100 g",
+     "sd": 5.3,
+     "quote": "Alanine: A. bisporus 109.8 ±5.3 6.24 ±0.03"
+    },
+    {
+     "key": "arginine",
+     "value": 101.1,
+     "unit": "mg/100 g",
+     "sd": 2.3,
+     "quote": "Arginine: A. bisporus 101.1 ±2.3 6.46 ±0.04"
+    },
+    {
+     "key": "glycine",
+     "value": 72.5,
+     "unit": "mg/100 g",
+     "sd": 2.6,
+     "quote": "Glycine: A. bisporus 72.5 ±2.6 3.92 ±0.06"
+    },
+    {
+     "key": "proline",
+     "value": 77.2,
+     "unit": "mg/100 g",
+     "sd": 2.7,
+     "quote": "Proline: A. bisporus 77.2 ±2.7 4.64 ±0.12"
+    },
+    {
+     "key": "serine",
+     "value": 91.9,
+     "unit": "mg/100 g",
+     "sd": 4.9,
+     "quote": "Serine: A. bisporus 91.9 ±4.9 5.42 ±0.14"
+    }
+   ]
+  },
+  {
+   "id": "bernas-2010/amino-acids-fresh-exogenous",
+   "kind": "amino_acids",
+   "material": "fruiting_body",
+   "basis": "fresh_weight",
+   "locator": "Table 3, A. bisporus rows, 'mg/100 g fresh matter'",
+   "record": {
+    "strain_or_product": "Frozen A. bisporus, first quality, soaked and blanched (0.5% citric acid, 0.5% lactic acid, 0.1% L-ascorbic acid), stored 8 months at -25 °C",
+    "hydrolysis_method": "6 M HCl with 0.5% phenol, 110 °C, 24 h; sulphur amino acids after performic acid oxidation; tryptophan not determined"
+   },
+   "rows": [
+    {
+     "key": "cysteine",
+     "value": 18.2,
+     "unit": "mg/100 g",
+     "sd": 0.8,
+     "quote": "Cysteine: A. bisporus 18.2 ±0.8 1.11 ±0.01"
+    },
+    {
+     "key": "histidine",
+     "value": 50.1,
+     "unit": "mg/100 g",
+     "sd": 1.7,
+     "quote": "Histidine: A. bisporus 50.1 ±1.7 3.39 ±0.08"
+    },
+    {
+     "key": "isoleucine",
+     "value": 57.6,
+     "unit": "mg/100 g",
+     "sd": 2.2,
+     "quote": "Isoleucine: A. bisporus 57.6 ±2.2 3.54 ±0.01"
+    },
+    {
+     "key": "leucine",
+     "value": 117.6,
+     "unit": "mg/100 g",
+     "sd": 2.3,
+     "quote": "Leucine: A. bisporus 117.6 ±2.3 7.23 ±0.03"
+    },
+    {
+     "key": "lysine",
+     "value": 102.7,
+     "unit": "mg/100 g",
+     "sd": 1.1,
+     "quote": "Lysine: A. bisporus 102.7 ±1.1 6.41 ±0.05"
+    },
+    {
+     "key": "methionine",
+     "value": 31.1,
+     "unit": "mg/100 g",
+     "sd": 0.8,
+     "quote": "Methionine: A. bisporus 31.1 ±0.8 1.95 ±0.02"
+    },
+    {
+     "key": "phenylalanine",
+     "value": 76,
+     "unit": "mg/100 g",
+     "sd": 1,
+     "quote": "Phenylalanine: A. bisporus 76.0 ±1.0 4.82 ±0.13"
+    },
+    {
+     "key": "threonine",
+     "value": 82.7,
+     "unit": "mg/100 g",
+     "sd": 0.8,
+     "quote": "Threonine: A. bisporus 82.7 ±0.8 5.00 ±0.11"
+    },
+    {
+     "key": "tyrosine",
+     "value": 46,
+     "unit": "mg/100 g",
+     "sd": 1.9,
+     "quote": "Tyrosine: A. bisporus 46.0 ±1.9 2.95 ±0.03"
+    },
+    {
+     "key": "valine",
+     "value": 69.3,
+     "unit": "mg/100 g",
+     "sd": 1.5,
+     "quote": "Valine: A. bisporus 69.3 ±1.5 4.18 ±0.04"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "bernas-2010/limiting",
+   "field": "limiting_amino_acid",
+   "value": "No limiting amino acid found (tryptophan was not measured)",
+   "record": {
+    "reference_pattern": "FAO/WHO 1991 and FAO/WHO/UNU 2007 patterns for adults; FAO/WHO 1991 pattern for pre-school children",
+    "material": "fruiting_body"
+   },
+   "quote": "Compared with the FAO/WHO [1991] and FAO/WHO/UNU [2007] reference protein patterns for adults and the FAO/WHO [1991] pattern for pre-school children, no limiting amino acids were found in either species",
+   "locator": "p. 301"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Asparagine and glutamine rows (Table 2)",
+   "why": "acid hydrolysis turns these into aspartic and glutamic acid, but the paper prints the amide names; filing them under either name would be a guess"
+  },
+  {
+   "what": "Protein digestibility of 77% for dried A. bisporus (p. 296)",
+   "why": "quoted from Shah et al. 1997, not measured here; the original was not openly readable"
+  },
+  {
+   "what": "Nitrogen-to-protein coefficient of 2.46",
+   "why": "a result about the factor, not a composition value; the dictionary has no field for it"
+  }
+ ]
+}

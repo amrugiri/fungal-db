@@ -1,0 +1,36 @@
+{
+ "source": {
+  "id": "atcc-60826",
+  "kind": "catalogue",
+  "authors": "American Type Culture Collection",
+  "year": 2026,
+  "title": "Rhizopus microsporus var. oligosporus (Saito) Schipper et Stalpers, 60826",
+  "venue": "ATCC online catalogue, read 2026-12-23",
+  "doi": null,
+  "url": "https://www.atcc.org/products/60826",
+  "access": "full_text",
+  "read_at": "https://www.atcc.org/products/60826",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "atcc-60826/strain",
+   "field": "strain",
+   "value": "ATCC 60826, strain NRRL 5905, from tempeh in Indonesia",
+   "record": {
+    "collection": "ATCC",
+    "number": "60826",
+    "used_for": "ATCC: produces tempeh bongkrek"
+   },
+   "quote": "Strain designation NRRL 5905 Type strain No Isolation source Tempeh Geographical isolation Indonesia … Specific applications produces tempeh bongkrek",
+   "locator": "Product details, strain designation, isolation source, geography and specific applications"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Classification line on the page (Basidiomycota, Boletales, Rhizopogon)",
+   "why": "An error on the catalogue page: it belongs to another genus. The strain's name and numbers are right."
+  }
+ ]
+}

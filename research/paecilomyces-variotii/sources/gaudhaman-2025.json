@@ -1,0 +1,121 @@
+{
+ "source": {
+  "id": "gaudhaman-2025",
+  "kind": "journal",
+  "authors": "Gaudhaman A, Karimi S, Lundh T, Øverland M, Taherzadeh MJ, Langeland M, Baruah K, Vidakovic A",
+  "year": 2025,
+  "title": "Fungal Protein from Non-Food Bioresources in Diets for Rainbow Trout (Oncorhynchus mykiss)",
+  "venue": "Fishes",
+  "doi": "10.3390/fishes10040149",
+  "url": "https://doi.org/10.3390/fishes10040149",
+  "access": "full_text",
+  "read_at": "https://www.diva-portal.org/smash/get/diva2:1997963/FULLTEXT01.pdf",
+  "funding": "NORDICFEED (FORMAS, NORDFORSK); Kamprad Family Foundation; ForestFeed (VINNOVA)"
+ },
+ "sets": [
+  {
+   "id": "gaudhaman-2025/composition",
+   "kind": "composition",
+   "material": "biomass_ingredient",
+   "basis": "dry_weight",
+   "locator": "Table 2, PEK column, proximate rows and gross energy",
+   "record": {
+    "strain_or_product": "PEKILO, P. variotii KCL-24 grown on French sugar beet vinasse (feed trial material)",
+    "protein_method": "Kjeldahl nitrogen",
+    "nitrogen_factor": "6.25"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 668,
+     "unit": "g/kg",
+     "quote": "Crude protein 668"
+    },
+    {
+     "key": "fat",
+     "value": 41,
+     "unit": "g/kg",
+     "quote": "Crude fat 41"
+    },
+    {
+     "key": "ash",
+     "value": 93,
+     "unit": "g/kg",
+     "quote": "Ash content 93"
+    },
+    {
+     "key": "energy",
+     "value": 21.3,
+     "unit": "MJ/kg",
+     "quote": "Gross energy 21.3"
+    }
+   ]
+  },
+  {
+   "id": "gaudhaman-2025/digestibility-trout",
+   "kind": "protein_quality",
+   "material": "biomass_ingredient",
+   "basis": "not_applicable",
+   "locator": "Table 5, PEK column, crude protein",
+   "record": {
+    "strain_or_product": "PEKILO, P. variotii KCL-24 grown on French sugar beet vinasse (feed trial material)",
+    "reference_pattern": "not applicable",
+    "age_group": "not applicable (animal feed trial)",
+    "digestibility_method": "apparent digestibility of crude protein, 30 % test ingredient in a reference diet, titanium dioxide marker",
+    "subjects": "rainbow trout (Oncorhynchus mykiss), a feed trial",
+    "funding": "NORDICFEED (FORMAS, NORDFORSK); Kamprad Family Foundation; ForestFeed (VINNOVA)"
+   },
+   "rows": [
+    {
+     "key": "digestibility",
+     "value": 86.5,
+     "unit": "%",
+     "quote": "Crude protein 86.5 a"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "gaudhaman-2025/strain",
+   "field": "strain",
+   "value": "KCL-24, the P. variotii strain behind PEKILO",
+   "record": {
+    "collection": "not stated",
+    "number": "KCL-24",
+    "used_for": "PEKILO mycoprotein, here tested as fish feed"
+   },
+   "quote": "The test ingredients were PEKILO® (a product based on P. variotii KCL-24) (PEK)",
+   "locator": "Section 2.1"
+  },
+  {
+   "id": "gaudhaman-2025/production",
+   "field": "production",
+   "value": "Grown at 37 °C on diluted sugar beet vinasse in an aerobic continuous fermenter, filter-pressed, ground and dried at about 65 °C",
+   "record": {
+    "form": "dried, ground biomass",
+    "process": "aerobic continuous fermentation"
+   },
+   "quote": "PEK was grown on French sugar beet vinasse, a byproduct from bio-ethanol production, as a substrate in an aerobic continuous fermenter.",
+   "locator": "Section 2.1"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Protein 66.7 % in the discussion",
+   "why": "The table prints 668 g/kg DM."
+  },
+  {
+   "what": "Statement that EFSA approved PEKILO for animal feed",
+   "why": "Not a regulator's own document; the EU feed materials catalogue is a different thing from an EFSA approval."
+  },
+  {
+   "what": "Amino acids of PEK in Table 2",
+   "why": "All 15 values are identical to those of the finished 30 % PEK diet in Table 3, though the ingredient holds 668 g and the diet 538.8 g protein per kg. One of the two columns must be a printing error."
+  },
+  {
+   "what": "Methionine as the weak point against fish meal (chemical score, Figure 1)",
+   "why": "The score rests on the amino acids of Table 2, which are in doubt."
+  }
+ ]
+}

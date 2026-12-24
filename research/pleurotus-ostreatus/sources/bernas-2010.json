@@ -1,0 +1,320 @@
+{
+ "source": {
+  "id": "bernas-2010",
+  "kind": "journal",
+  "authors": "Emilia Bernaś, Grażyna Jaworska",
+  "year": 2010,
+  "title": "Comparison of amino acid content in frozen P. ostreatus and A. bisporus mushrooms",
+  "venue": "Acta Scientiarum Polonorum, Technologia Alimentaria 9(3): 295-303",
+  "doi": null,
+  "url": "https://www.food.actapol.net/volume9/issue3/4_3_2010.pdf",
+  "access": "full_text",
+  "read_at": "https://www.food.actapol.net/pub/4_3_2010.pdf",
+  "funding": "Ministry of Education and Science, research project No. 2 PO6T 041 29"
+ },
+ "sets": [
+  {
+   "id": "bernas-2010/composition",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 1, P. ostreatus rows; crude protein from the text on p. 298",
+   "record": {
+    "strain_or_product": "Frozen P. ostreatus, premium quality, soaked and blanched in citric, lactic and L-ascorbic acid, stored frozen for 8 months",
+    "protein_method": "Total nitrogen (AOAC 1995) times factor",
+    "nitrogen_factor": "4.38",
+    "note": "Total carbohydrates by difference, so they include fibre"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 15.6,
+     "unit": "g/100 g",
+     "quote": "Using a conversion coefficient of 4.38, raw protein was calculated as 15.6 g/100 g dry matter in P. ostreatus"
+    },
+    {
+     "key": "fat",
+     "value": 4.34,
+     "sd": 0.08,
+     "unit": "g/100 g",
+     "quote": "Crude fat P. ostreatus 4.34 ±0.08"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 76.97,
+     "sd": 0.62,
+     "unit": "g/100 g",
+     "quote": "Total carbohydrates P. ostreatus 76.97 ±0.62"
+    },
+    {
+     "key": "ash",
+     "value": 4.09,
+     "sd": 0.22,
+     "unit": "g/100 g",
+     "quote": "Ash P. ostreatus 4.09 ±0.22"
+    }
+   ]
+  },
+  {
+   "id": "bernas-2010/aa-protein",
+   "kind": "amino_acids",
+   "material": "fruiting_body",
+   "basis": "per_100g_protein",
+   "locator": "Tables 2 and 3, per 100 g protein column, P. ostreatus rows",
+   "record": {
+    "strain_or_product": "Frozen P. ostreatus, premium quality, soaked and blanched in citric, lactic and L-ascorbic acid, stored frozen for 8 months",
+    "hydrolysis_method": "6 M HCl with 0.5% phenol, 110 °C, 24 h; sulphur amino acids after performic acid oxidation; tryptophan not determined",
+    "note": "Units are as printed: Table 2 is headed g/100 g protein and Table 3 g/16 g protein, probably a misprint; the text describes both as per 100 g protein"
+   },
+   "rows": [
+    {
+     "key": "alanine",
+     "value": 6.35,
+     "unit": "g/100 g protein",
+     "sd": 0.06,
+     "quote": "Alanine P. ostreatus 116.7 ±4.9 0.00020 6.35 ±0.06"
+    },
+    {
+     "key": "arginine",
+     "value": 8.08,
+     "unit": "g/100 g protein",
+     "sd": 0.33,
+     "quote": "Arginine P. ostreatus 132.0 ±4.6 0.00049 8.08 ±0.33"
+    },
+    {
+     "key": "glycine",
+     "value": 4.51,
+     "unit": "g/100 g protein",
+     "sd": 0.04,
+     "quote": "Glycine P. ostreatus 87.0 ±3.7 1.2·10-5 4.51 ±0.04"
+    },
+    {
+     "key": "proline",
+     "value": 4.55,
+     "unit": "g/100 g protein",
+     "sd": 0.4,
+     "quote": "Proline P. ostreatus 79.2 ±8.7 0.71568 4.55 ±0.40"
+    },
+    {
+     "key": "serine",
+     "value": 5.22,
+     "unit": "g/100 g protein",
+     "sd": 0.05,
+     "quote": "Serine P. ostreatus 92.3 ±2.3 0.64661 5.22 ±0.05"
+    },
+    {
+     "key": "cysteine",
+     "value": 1.41,
+     "unit": "g/16 g protein",
+     "sd": 0.02,
+     "quote": "Cysteine P. ostreatus 24.3 ±1.1 0.00015 1.41 ±0.02"
+    },
+    {
+     "key": "histidine",
+     "value": 2.9,
+     "unit": "g/16 g protein",
+     "sd": 0.2,
+     "quote": "Histidine P. ostreatus 44.7 ±2.5 0.03777 2.90 ±0.20"
+    },
+    {
+     "key": "isoleucine",
+     "value": 4.49,
+     "unit": "g/16 g protein",
+     "sd": 0.05,
+     "quote": "Isoleucine P. ostreatus 85.1 ±2.9 3.6·10-5 4.49 ±0.05"
+    },
+    {
+     "key": "leucine",
+     "value": 8.49,
+     "unit": "g/16 g protein",
+     "sd": 0.08,
+     "quote": "Leucine P. ostreatus 144.2 ±1.2 5.9·10-5 8.49 ±0.08"
+    },
+    {
+     "key": "lysine",
+     "value": 6.77,
+     "unit": "g/16 g protein",
+     "sd": 0.24,
+     "quote": "Lysine P. ostreatus 113.2 ±3.4 0.00724 6.77 ±0.24"
+    },
+    {
+     "key": "methionine",
+     "value": 2.42,
+     "unit": "g/16 g protein",
+     "sd": 0.03,
+     "quote": "Methionine P. ostreatus 40.4 ±2.4 5.9·10-5 2.42 ±0.03"
+    },
+    {
+     "key": "phenylalanine",
+     "value": 5.09,
+     "unit": "g/16 g protein",
+     "sd": 0.1,
+     "quote": "Phenylalanine P. ostreatus 83.8 ±1.4 0.00145 5.09 ±0.10"
+    },
+    {
+     "key": "threonine",
+     "value": 5.3,
+     "unit": "g/16 g protein",
+     "sd": 0.13,
+     "quote": "Threonine P. ostreatus 91.5 ±1.3 0.00049 5.30 ±0.13"
+    },
+    {
+     "key": "tyrosine",
+     "value": 4.13,
+     "unit": "g/16 g protein",
+     "sd": 0.04,
+     "quote": "Tyrosine P. ostreatus 67.3 ±2.7 5·10-5 4.13 ±0.04"
+    },
+    {
+     "key": "valine",
+     "value": 5.96,
+     "unit": "g/16 g protein",
+     "sd": 0.06,
+     "quote": "Valine P. ostreatus 103.3 ±1.8 1.4·10-5 5.96 ±0.06"
+    }
+   ]
+  },
+  {
+   "id": "bernas-2010/aa-fresh",
+   "kind": "amino_acids",
+   "material": "fruiting_body",
+   "basis": "fresh_weight",
+   "locator": "Tables 2 and 3, mg/100 g fresh matter column, P. ostreatus rows",
+   "record": {
+    "strain_or_product": "Frozen P. ostreatus, premium quality, soaked and blanched in citric, lactic and L-ascorbic acid, stored frozen for 8 months",
+    "hydrolysis_method": "6 M HCl with 0.5% phenol, 110 °C, 24 h; sulphur amino acids after performic acid oxidation; tryptophan not determined"
+   },
+   "rows": [
+    {
+     "key": "alanine",
+     "value": 116.7,
+     "unit": "mg/100 g",
+     "sd": 4.9,
+     "quote": "Alanine P. ostreatus 116.7 ±4.9 0.00020 6.35 ±0.06"
+    },
+    {
+     "key": "arginine",
+     "value": 132.0,
+     "unit": "mg/100 g",
+     "sd": 4.6,
+     "quote": "Arginine P. ostreatus 132.0 ±4.6 0.00049 8.08 ±0.33"
+    },
+    {
+     "key": "glycine",
+     "value": 87.0,
+     "unit": "mg/100 g",
+     "sd": 3.7,
+     "quote": "Glycine P. ostreatus 87.0 ±3.7 1.2·10-5 4.51 ±0.04"
+    },
+    {
+     "key": "proline",
+     "value": 79.2,
+     "unit": "mg/100 g",
+     "sd": 8.7,
+     "quote": "Proline P. ostreatus 79.2 ±8.7 0.71568 4.55 ±0.40"
+    },
+    {
+     "key": "serine",
+     "value": 92.3,
+     "unit": "mg/100 g",
+     "sd": 2.3,
+     "quote": "Serine P. ostreatus 92.3 ±2.3 0.64661 5.22 ±0.05"
+    },
+    {
+     "key": "cysteine",
+     "value": 24.3,
+     "unit": "mg/100 g",
+     "sd": 1.1,
+     "quote": "Cysteine P. ostreatus 24.3 ±1.1 0.00015 1.41 ±0.02"
+    },
+    {
+     "key": "histidine",
+     "value": 44.7,
+     "unit": "mg/100 g",
+     "sd": 2.5,
+     "quote": "Histidine P. ostreatus 44.7 ±2.5 0.03777 2.90 ±0.20"
+    },
+    {
+     "key": "isoleucine",
+     "value": 85.1,
+     "unit": "mg/100 g",
+     "sd": 2.9,
+     "quote": "Isoleucine P. ostreatus 85.1 ±2.9 3.6·10-5 4.49 ±0.05"
+    },
+    {
+     "key": "leucine",
+     "value": 144.2,
+     "unit": "mg/100 g",
+     "sd": 1.2,
+     "quote": "Leucine P. ostreatus 144.2 ±1.2 5.9·10-5 8.49 ±0.08"
+    },
+    {
+     "key": "lysine",
+     "value": 113.2,
+     "unit": "mg/100 g",
+     "sd": 3.4,
+     "quote": "Lysine P. ostreatus 113.2 ±3.4 0.00724 6.77 ±0.24"
+    },
+    {
+     "key": "methionine",
+     "value": 40.4,
+     "unit": "mg/100 g",
+     "sd": 2.4,
+     "quote": "Methionine P. ostreatus 40.4 ±2.4 5.9·10-5 2.42 ±0.03"
+    },
+    {
+     "key": "phenylalanine",
+     "value": 83.8,
+     "unit": "mg/100 g",
+     "sd": 1.4,
+     "quote": "Phenylalanine P. ostreatus 83.8 ±1.4 0.00145 5.09 ±0.10"
+    },
+    {
+     "key": "threonine",
+     "value": 91.5,
+     "unit": "mg/100 g",
+     "sd": 1.3,
+     "quote": "Threonine P. ostreatus 91.5 ±1.3 0.00049 5.30 ±0.13"
+    },
+    {
+     "key": "tyrosine",
+     "value": 67.3,
+     "unit": "mg/100 g",
+     "sd": 2.7,
+     "quote": "Tyrosine P. ostreatus 67.3 ±2.7 5·10-5 4.13 ±0.04"
+    },
+    {
+     "key": "valine",
+     "value": 103.3,
+     "unit": "mg/100 g",
+     "sd": 1.8,
+     "quote": "Valine P. ostreatus 103.3 ±1.8 1.4·10-5 5.96 ±0.06"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "bernas-2010/limiting",
+   "field": "limiting_amino_acid",
+   "value": "None found",
+   "record": {
+    "reference_pattern": "FAO/WHO 1991 and FAO/WHO/UNU 2007 for adults; FAO/WHO 1991 for pre-school children",
+    "material": "fruiting_body",
+    "note": "Tryptophan was not measured"
+   },
+   "quote": "Compared with the FAO/WHO [1991] and FAO/WHO/UNU [2007] reference protein patterns for adults and the FAO/WHO [1991] pattern for pre-school children, no limiting amino acids were found in either species",
+   "locator": "p. 301"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Asparagine 10.08 and glutamine 11.82 g/100 g protein (Table 2)",
+   "why": "Printed as asparagine and glutamine; the dictionary has only aspartic_acid and glutamic_acid, and refiling them would change what the source says"
+  },
+  {
+   "what": "Protein 12.2 g/100 g with factor 3.45",
+   "why": "A second calculation from the same nitrogen; one set holds one factor"
+  }
+ ]
+}

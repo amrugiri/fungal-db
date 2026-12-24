@@ -1,0 +1,38 @@
+{
+ "source": {
+  "id": "eu-2021",
+  "kind": "regulatory",
+  "authors": "European Commission",
+  "year": 2021,
+  "title": "Commission Implementing Regulation (EU) 2021/2079 of 26 November 2021 authorising the placing on the market of vitamin D2 mushroom powder as a novel food",
+  "venue": "Official Journal of the European Union, L 426/16",
+  "doi": null,
+  "url": "https://eur-lex.europa.eu/eli/reg_impl/2021/2079/oj/eng",
+  "access": "full_text",
+  "read_at": "http://publications.europa.eu/resource/cellar/f7b496f9-50b6-11ec-91ac-01aa75ed71a1.0006.03/DOC_1",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "eu-2021/vitamin-d2-powder",
+   "field": "approval",
+   "value": "UV-treated A. bisporus powder (vitamin D2 mushroom powder) authorised as a novel food in the EU, including in meat analogues; reserved for the applicant until 19 December 2026 unless another applicant qualified",
+   "record": {
+    "jurisdiction": "European Union",
+    "identifier": "Regulation (EU) 2021/2079",
+    "date": "2021-11-26",
+    "outcome_words": "shall be included in the Union list of authorised novel foods",
+    "strain_or_product": "Vitamin D2 mushroom powder, MBio, Monaghan Mushrooms"
+   },
+   "quote": "The vitamin D 2 mushroom powder as specified in the Annex shall be included in the Union list of authorised novel foods established in Implementing Regulation (EU) 2017/2470.",
+   "locator": "Article 1; Annex, rows 'Authorised on 19 December 2021' and 'Meat analogues'"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Status as a protein source",
+   "why": "the authorisation is for a vitamin D2 source used at milligram levels, not for a protein ingredient"
+  }
+ ]
+}

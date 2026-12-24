@@ -1,0 +1,19 @@
+{
+  "reader": "verifier (blind second reading)",
+  "read_at": "https://archive.cdc.gov/www_cdc_gov/listeria/outbreaks/enoki-11-22/details_1715890773.html",
+  "sets": {},
+  "facts": {
+    "cdc-2023-enoki/raw": {
+      "found": true,
+      "value": "CDC advises: people who are pregnant, aged 65 or older, or have a weakened immune system should not eat raw enoki mushrooms; cook enoki mushrooms thoroughly; keep raw enoki mushrooms separate from foods that won’t be cooked.",
+      "quote": "People who are pregnant, aged 65 or older, or have a weakened immune system should not eat raw enoki mushrooms. … Cook enoki mushrooms thoroughly. … Keep raw enoki mushrooms separate from foods that won’t be cooked.",
+      "agrees": true
+    },
+    "cdc-2023-enoki/outbreak": {
+      "found": true,
+      "value": "Enoki mushrooms imported from China made people sick with Listeria: five people from four states, samples collected October 5, 2022 to February 3, 2023; all hospitalized, no deaths reported.",
+      "quote": "Epidemiologic, laboratory, and traceback data showed that enoki mushrooms imported from China made people sick. … A total of five people infected with one of the outbreak strains of Listeria were reported from four states … Sick people’s samples were collected from October 5, 2022, to February 3, 2023 … All sick people were hospitalized, and no deaths were reported.",
+      "agrees": true
+    }
+  }
+}

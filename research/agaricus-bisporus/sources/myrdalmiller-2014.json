@@ -1,0 +1,32 @@
+{
+ "source": {
+  "id": "myrdalmiller-2014",
+  "kind": "journal",
+  "authors": "Myrdal Miller A, Mills K, Wong T, Drescher G, Lee SM, Sirimuangmoon C, Schaefer S, Langstaff S, Minor B, Guinard JX",
+  "year": 2014,
+  "title": "Flavor-enhancing properties of mushrooms in meat-based dishes in which sodium has been reduced and meat has been partially substituted with mushrooms",
+  "venue": "Journal of Food Science",
+  "doi": "10.1111/1750-3841.12549",
+  "url": "https://doi.org/10.1111/1750-3841.12549",
+  "access": "abstract",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:%2210.1111/1750-3841.12549%22&format=json&resultType=core",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "myrdalmiller-2014/taco",
+   "field": "analogue_study",
+   "value": "Beef taco blend with 50 or 80% ground mushroom",
+   "record": {
+    "product_type": "beef taco blend (meat blend)",
+    "form_used": "ground crimini or white mushroom",
+    "inclusion_level": "50% and 80%",
+    "main_result": "Stronger overall flavour, umami and sweetness; 80% mushroom with 25% less salt matched the overall flavour intensity of the full-salt 100% and 50% beef versions"
+   },
+   "quote": "the incorporation of 50% or 80% ground mushroom in the beef taco blend did enhance its overall flavor as well as mushroom, veggie, onion, garlic and earthy flavors, and umami and sweet tastes.",
+   "locator": "Abstract"
+  }
+ ],
+ "rejected": []
+}

@@ -1,0 +1,18 @@
+{
+  "id": "zwinkels-2026",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": true,
+  "checked_at": "2026-12-23",
+  "findings": [
+    "Crossref: title and the five authors agree. Future Foods 13, article 100965, issued 2026-06. Crossref lists the second author as given 'Philip van de', family 'Koolwijk', where the source has 'van de Koolwijk P'; only the particle placement differs.",
+    "Crossref carries a 'has-preprint' relation on this DOI, so a preprint exists. The source's read_at is a WUR repository copy (edepot.wur.nl/711510); its embedded metadata has the same title, DOI 10.1016/j.fufo.2026.100965 and first author Zwinkels, so it is the paper and not the preprint's title. Whether the numbers in the repository copy equal the printed paper's was not compared.",
+    "Crossref has no update-to or updated-by on this DOI, and the query works?filter=updates:<doi> returns 0 records. No retraction, correction or expression of concern found.",
+    "Peer review: The publisher's journal page could not be read (403 or a redirect to an identity-provider URL; not bypassed), so peer review is not confirmed from the journal's own wording. It is set true because this is an established publisher journal and Crossref types the record journal-article."
+  ]
+}

@@ -1,0 +1,231 @@
+{
+ "source": {
+  "id": "nunes-2026",
+  "kind": "journal",
+  "authors": "Nunes AJP, Toledo MPA, Vivan LQ, Marques DF, Gomes CGD",
+  "year": 2026,
+  "title": "Nutrient Digestibility and Growth Performance of Juvenile Penaeus vannamei Fed Diets Containing the Filamentous Fungus, Paecilomyces variotii, Produced From Corn Ethanol Thin Stillage",
+  "venue": "Aquaculture Nutrition",
+  "doi": "10.1155/anu/6937869",
+  "url": "https://doi.org/10.1155/anu/6937869",
+  "access": "full_text",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13239160/",
+  "funding": "FS Indústria de Biocombustíveis Ltda., Brazil, which also made the fungal biomass"
+ },
+ "sets": [
+  {
+   "id": "nunes-2026/composition",
+   "kind": "composition",
+   "material": "biomass_ingredient",
+   "basis": "as_sold",
+   "locator": "Table 1, P. variotii column (as-is basis)",
+   "record": {
+    "strain_or_product": "biomass from corn ethanol thin stillage, made by FS Fueling Sustainability (Brazil) under licence from Enifer (feed trial material)",
+    "protein_method": "Kjeldahl nitrogen (AOAC 984.13)",
+    "nitrogen_factor": "not stated"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 51.72,
+     "unit": "%",
+     "quote": "Crude protein 51.72"
+    },
+    {
+     "key": "fat",
+     "value": 2.54,
+     "unit": "%",
+     "quote": "Ether extract 2.54"
+    },
+    {
+     "key": "ash",
+     "value": 11.66,
+     "unit": "%",
+     "quote": "Ash 11.66"
+    },
+    {
+     "key": "calcium",
+     "value": 0.0041,
+     "unit": "%",
+     "quote": "Calcium 0.0041"
+    },
+    {
+     "key": "phosphorus",
+     "value": 1.8,
+     "unit": "%",
+     "quote": "Phosphorous 1.80"
+    },
+    {
+     "key": "energy",
+     "value": 14.89,
+     "unit": "MJ/kg",
+     "quote": "Gross energy (MJ/kg) 14.89"
+    }
+   ]
+  },
+  {
+   "id": "nunes-2026/amino-acids",
+   "kind": "amino_acids",
+   "material": "biomass_ingredient",
+   "basis": "as_sold",
+   "locator": "Table 1, P. variotii column, amino acids (as-is basis)",
+   "record": {
+    "strain_or_product": "biomass from corn ethanol thin stillage, made by FS Fueling Sustainability (Brazil) under licence from Enifer (feed trial material)",
+    "hydrolysis_method": "not stated; wet chemistry with ion-exchange chromatography"
+   },
+   "rows": [
+    {
+     "key": "arginine",
+     "value": 3.32,
+     "unit": "%",
+     "quote": "Arginine 3.32"
+    },
+    {
+     "key": "histidine",
+     "value": 0.93,
+     "unit": "%",
+     "quote": "Histidine 0.93"
+    },
+    {
+     "key": "isoleucine",
+     "value": 1.74,
+     "unit": "%",
+     "quote": "Isoleucine 1.74"
+    },
+    {
+     "key": "leucine",
+     "value": 3.01,
+     "unit": "%",
+     "quote": "Leucine 3.01"
+    },
+    {
+     "key": "lysine",
+     "value": 2.76,
+     "unit": "%",
+     "quote": "Lysine 2.76"
+    },
+    {
+     "key": "methionine",
+     "value": 0.68,
+     "unit": "%",
+     "quote": "Methionine (Met) 0.68"
+    },
+    {
+     "key": "methionine_cysteine",
+     "value": 1.06,
+     "unit": "%",
+     "quote": "Met + cysteine 1.06"
+    },
+    {
+     "key": "phenylalanine",
+     "value": 1.62,
+     "unit": "%",
+     "quote": "Phenylalanine 1.62"
+    },
+    {
+     "key": "threonine",
+     "value": 2.0,
+     "unit": "%",
+     "quote": "Threonine 2.00"
+    },
+    {
+     "key": "valine",
+     "value": 2.07,
+     "unit": "%",
+     "quote": "Valine 2.07"
+    },
+    {
+     "key": "alanine",
+     "value": 2.75,
+     "unit": "%",
+     "quote": "Alanine 2.75"
+    },
+    {
+     "key": "aspartic_acid",
+     "value": 3.57,
+     "unit": "%",
+     "quote": "Aspartic acid 3.57"
+    },
+    {
+     "key": "cysteine",
+     "value": 0.38,
+     "unit": "%",
+     "quote": "Cysteine 0.38"
+    },
+    {
+     "key": "glycine",
+     "value": 2.23,
+     "unit": "%",
+     "quote": "Glycine 2.23"
+    },
+    {
+     "key": "glutamic_acid",
+     "value": 4.88,
+     "unit": "%",
+     "quote": "Glutamic acid 4.88"
+    },
+    {
+     "key": "proline",
+     "value": 1.72,
+     "unit": "%",
+     "quote": "Proline 1.72"
+    },
+    {
+     "key": "serine",
+     "value": 1.96,
+     "unit": "%",
+     "quote": "Serine 1.96"
+    },
+    {
+     "key": "tyrosine",
+     "value": 1.36,
+     "unit": "%",
+     "quote": "Tyrosine 1.36"
+    },
+    {
+     "key": "total_essential",
+     "value": 18.13,
+     "unit": "%",
+     "quote": "∑EAAa 18.13"
+    },
+    {
+     "key": "total",
+     "value": 37.0,
+     "unit": "%",
+     "quote": "∑EAAa + NEAA 37.00"
+    }
+   ]
+  },
+  {
+   "id": "nunes-2026/digestibility-shrimp",
+   "kind": "protein_quality",
+   "material": "biomass_ingredient",
+   "basis": "not_applicable",
+   "locator": "Table 4, ingredient column P. variotii, crude protein",
+   "record": {
+    "strain_or_product": "biomass from corn ethanol thin stillage, made by FS Fueling Sustainability (Brazil) under licence from Enifer (feed trial material)",
+    "reference_pattern": "not applicable",
+    "age_group": "not applicable (animal feed trial)",
+    "digestibility_method": "apparent digestibility coefficient of crude protein, 70:30 substitution, chromium marker",
+    "subjects": "juvenile whiteleg shrimp (Penaeus vannamei), a feed trial",
+    "funding": "FS Indústria de Biocombustíveis Ltda."
+   },
+   "rows": [
+    {
+     "key": "digestibility",
+     "value": 62.28,
+     "unit": "%",
+     "sd": 0.48,
+     "quote": "Crude protein 62.28 ± 0.48"
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "rejected": [
+  {
+   "what": "Crude fibre 8.66 %",
+   "why": "Crude fibre is not dietary fibre, and there is no field for it."
+  }
+ ]
+}

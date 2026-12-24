@@ -1,0 +1,88 @@
+{
+  "reader": "verifier-a (Claude), blind second reading",
+  "read_at": "https://www.mdpi.com/2079-9276/14/1/3",
+  "sets": {
+    "chutimanukul-2025/control": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "S. commune cultivated on rubberwood sawdust with fine bran, 0 µM methyl jasmonate (control); strain not stated",
+        "protein_method": "Kjeldahl",
+        "nitrogen_factor": "5.71"
+      },
+      "rows": {
+        "moisture": {
+          "value": 5.7,
+          "unit": "%",
+          "sd": 0.13,
+          "quote": "0 | 5.70±0.13 | 7.17±0.61 | 23.76±1.24ab | 7.14±0.29ab | 46.37±3.99b | 6.73±0.19 | 344.75±12.60"
+        },
+        "ash": {
+          "value": 7.17,
+          "unit": "%",
+          "sd": 0.61,
+          "quote": "0 | 5.70±0.13 | 7.17±0.61 | 23.76±1.24ab | 7.14±0.29ab | 46.37±3.99b | 6.73±0.19 | 344.75±12.60"
+        },
+        "protein": {
+          "value": 23.76,
+          "unit": "%",
+          "sd": 1.24,
+          "quote": "0 | 5.70±0.13 | 7.17±0.61 | 23.76±1.24ab | 7.14±0.29ab | 46.37±3.99b | 6.73±0.19 | 344.75±12.60"
+        },
+        "fat": {
+          "value": 7.14,
+          "unit": "%",
+          "sd": 0.29,
+          "quote": "0 | 5.70±0.13 | 7.17±0.61 | 23.76±1.24ab | 7.14±0.29ab | 46.37±3.99b | 6.73±0.19 | 344.75±12.60"
+        },
+        "carbohydrate": {
+          "value": 46.37,
+          "unit": "%",
+          "sd": 3.99,
+          "quote": "0 | 5.70±0.13 | 7.17±0.61 | 23.76±1.24ab | 7.14±0.29ab | 46.37±3.99b | 6.73±0.19 | 344.75±12.60"
+        },
+        "fibre": {
+          "value": 6.73,
+          "unit": "%",
+          "sd": 0.19,
+          "quote": "0 | 5.70±0.13 | 7.17±0.61 | 23.76±1.24ab | 7.14±0.29ab | 46.37±3.99b | 6.73±0.19 | 344.75±12.60"
+        },
+        "energy": {
+          "value": 344.75,
+          "unit": "kcal",
+          "sd": 12.6,
+          "quote": "0 | 5.70±0.13 | 7.17±0.61 | 23.76±1.24ab | 7.14±0.29ab | 46.37±3.99b | 6.73±0.19 | 344.75±12.60"
+        }
+      }
+    },
+    "chutimanukul-2025/control-size": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "S. commune, 0 µM methyl jasmonate (control); strain not stated",
+        "conditions": "cultivated in bags of rubberwood sawdust and fine bran, greenhouse at 25 °C and 85% relative humidity",
+        "method": "10 randomly selected fruiting bodies measured with a vernier caliper and averaged"
+      },
+      "rows": {
+        "cap_diameter": {
+          "value": 1.65,
+          "unit": "cm",
+          "sd": 0.23,
+          "quote": "0 (control) | 1.65 ± 0.23 b"
+        }
+      }
+    }
+  },
+  "facts": {
+    "chutimanukul-2025/cultivation": {
+      "found": true,
+      "value": "Fruiting bodies grown in bags of sawdust substrate, each bag with three slits for the fruiting bodies to open, then harvested",
+      "quote": "The solution was injected above the slits (each bag had three slits for fruiting body opening, as shown in Figure 1), with 10 mL per slit.",
+      "record": {
+        "form": "fruiting body",
+        "process": "bag cultivation on rubberwood sawdust with fine bran, with methyl jasmonate injected at fruiting body opening"
+      },
+      "agrees": true
+    }
+  }
+}

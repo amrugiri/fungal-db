@@ -1,0 +1,63 @@
+{
+ "source": {
+  "id": "yuan-2021",
+  "kind": "journal",
+  "authors": "Xinyue Yuan et al.",
+  "year": 2021,
+  "title": "Textural, Sensory and Volatile Compounds Analyses in Formulations of Sausages Analogue Elaborated with Edible Mushrooms and Soy Protein Isolate as Meat Substitute",
+  "venue": "Foods",
+  "doi": "10.3390/foods11010052",
+  "url": "https://doi.org/10.3390/foods11010052",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8750815/fullTextXML",
+  "funding": "National Natural Science Foundation of China (32072335, 31822040); National Key R&D Program of China (2018YFC1602300); Graduate Innovation Project of School of Food and Health in 2021"
+ },
+ "sets": [
+  {
+   "id": "yuan-2021/texture-le",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 2, row LE",
+   "record": {
+    "preparation": "Extruded meat analogue: 15% L. edodes powder with soy protein isolate, 35% water",
+    "instrument": "CT3 texture analyzer (Brookfield), TA44 probe, 4 mm",
+    "test_settings": "two compressions to 50%, 2.00 mm/s",
+    "comparison_samples": "Same analogue with Pleurotus ostreatus, Coprinus comatus or a mixture; beef (43.17 g)"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 83.17,
+     "unit": "g",
+     "quote": "LE | 0.80 ± 0.01 a | 83.17 ± 3.75 a | 61.54 ± 0.29 a | 66.50 ± 3.75 bc | 3.17 ± 0.29 a"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "yuan-2021/extruded-le",
+   "field": "analogue_study",
+   "value": "Extruded soy protein meat analogue with 15% shiitake powder",
+   "record": {
+    "product_type": "extruded meat analogue",
+    "form_used": "mushroom ground to powder (60 mesh)",
+    "inclusion_level": "15% mushroom powder with soy protein isolate, 35% water",
+    "main_result": "Softer than the oyster mushroom version, with an orderly fibrous structure, but matt with dark spots; the authors chose Coprinus comatus instead"
+   },
+   "quote": "While the experimental results showed that softer products were formed when the LE and CC mushrooms were used, their hardness values were closest to those of beef. … extrudates from LE and the mixture containing LE were matt with several dark spots. … the extrudates with LE and CC appeared more homogeneous, with an orderly fibrous structure. … Therefore, the CC edible mushroom was used for formulating the meat analogue.",
+   "locator": "Section 3.1, on Table 2 and Figure 3"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Springiness, 61.54 mm",
+   "why": "Not possible for a small sample pressed to half its height; every sample, beef included, is near 60"
+  },
+  {
+   "what": "Sausage texture, panel scores and volatiles",
+   "why": "The sausages were made from the Coprinus comatus analogue"
+  }
+ ]
+}

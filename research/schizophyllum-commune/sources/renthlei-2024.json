@@ -1,0 +1,109 @@
+{
+ "source": {
+  "id": "renthlei-2024",
+  "kind": "journal",
+  "authors": "Renthlei L, Zothanzama J, Mishra BP, Chawngthu Z, Thachunglura VL, Khumlianlal J, Madhurima M",
+  "year": 2024,
+  "title": "Nutrient Analysis of Selected Wild Edible Mushrooms Collected from Aizawl Mizoram, India",
+  "venue": "Biosciences Biotechnology Research Asia 21(3)",
+  "doi": "10.13005/bbra/3285",
+  "url": "https://www.biotech-asia.org/vol21no3/nutrient-analysis-of-selected-wild-edible-mushrooms-collected-from-aizawl-mizoram-india/",
+  "access": "full_text",
+  "read_at": "https://www.biotech-asia.org/vol21no3/nutrient-analysis-of-selected-wild-edible-mushrooms-collected-from-aizawl-mizoram-india/",
+  "funding": "Ministry of Tribal Affairs, Government of India, National Fellowship for Scheduled Tribe"
+ },
+ "sets": [
+  {
+   "id": "renthlei-2024/dry",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 1, row Schizophyllum commune. Moisture has two sub-columns, fw then dw; ash, fat, crude fiber, protein and carbohydrate follow. The key moisture is the dw sub-column",
+   "record": {
+    "strain_or_product": "wild, collected on the Mizoram University campus in the 2021-2022 rainy seasons, voucher TPZ/18/023; oven-dried at 45-50 °C for three days and ground",
+    "protein_method": "AOAC, method not named",
+    "nitrogen_factor": "not stated"
+   },
+   "rows": [
+    {
+     "key": "moisture",
+     "value": 12.98,
+     "unit": "%",
+     "sd": 0.29,
+     "quote": "Schizophyllum commune | 71.58±0.77 | 12.98±0.29 | 6.05±0.35 | 2.16±0.28 | 6.18±0.24 | 19.26±0.61 | 53.37"
+    },
+    {
+     "key": "ash",
+     "value": 6.05,
+     "unit": "%",
+     "sd": 0.35,
+     "quote": "Schizophyllum commune | 71.58±0.77 | 12.98±0.29 | 6.05±0.35 | 2.16±0.28 | 6.18±0.24 | 19.26±0.61 | 53.37"
+    },
+    {
+     "key": "fat",
+     "value": 2.16,
+     "unit": "%",
+     "sd": 0.28,
+     "quote": "Schizophyllum commune | 71.58±0.77 | 12.98±0.29 | 6.05±0.35 | 2.16±0.28 | 6.18±0.24 | 19.26±0.61 | 53.37"
+    },
+    {
+     "key": "fibre",
+     "value": 6.18,
+     "unit": "%",
+     "sd": 0.24,
+     "quote": "Schizophyllum commune | 71.58±0.77 | 12.98±0.29 | 6.05±0.35 | 2.16±0.28 | 6.18±0.24 | 19.26±0.61 | 53.37"
+    },
+    {
+     "key": "protein",
+     "value": 19.26,
+     "unit": "%",
+     "sd": 0.61,
+     "quote": "Schizophyllum commune | 71.58±0.77 | 12.98±0.29 | 6.05±0.35 | 2.16±0.28 | 6.18±0.24 | 19.26±0.61 | 53.37"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 53.37,
+     "unit": "%",
+     "quote": "Schizophyllum commune | 71.58±0.77 | 12.98±0.29 | 6.05±0.35 | 2.16±0.28 | 6.18±0.24 | 19.26±0.61 | 53.37"
+    }
+   ]
+  },
+  {
+   "id": "renthlei-2024/fresh",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "fresh_weight",
+   "locator": "Table 1, row Schizophyllum commune, Moisture, first sub-column (fw)",
+   "record": {
+    "strain_or_product": "wild, collected on the Mizoram University campus in the 2021-2022 rainy seasons, voucher TPZ/18/023",
+    "protein_method": "not measured in this set",
+    "nitrogen_factor": "not measured in this set"
+   },
+   "rows": [
+    {
+     "key": "moisture",
+     "value": 71.58,
+     "unit": "%",
+     "sd": 0.77,
+     "quote": "Schizophyllum commune | 71.58±0.77 | 12.98±0.29 | 6.05±0.35 | 2.16±0.28 | 6.18±0.24 | 19.26±0.61 | 53.37"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "renthlei-2024/name",
+   "field": "common_name",
+   "value": "Pasi (local name in Mizoram, India)",
+   "record": {},
+   "quote": "Schizophyllum commune (Local name: Pasi, Specimen Voucher No – TPZ/18/023)",
+   "locator": "Results and Discussion, before Table 1"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "minerals, Table 2",
+   "why": "The table prints no unit."
+  }
+ ]
+}

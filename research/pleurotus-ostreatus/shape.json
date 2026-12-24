@@ -1,0 +1,268 @@
+{
+  "structures": [
+    {
+      "name": "whole mushroom",
+      "description": "Draw one full-size mushroom, with its cluster around it. Cap width (80.11 mm) and stem length (66.19 mm) both come from strain P7 in zhang-2025, so the main proportions belong to one strain. Two other strains show how much size varies and must not be blended in: P1 in zhang-2025 (cap 47.03 mm, stem 49.85 mm) and PoB in armas-2023 (cap 27.58 mm, stem 75.82 mm). The cap sits on the stem off centre, and the gills run from the cap down onto the stem.",
+      "from": [
+        "zhang-2025/dimensions-p7#cap_diameter",
+        "zhang-2025/dimensions-p7#stem_length",
+        "zhang-2025/dimensions-p1#cap_diameter",
+        "zhang-2025/dimensions-p1#stem_length",
+        "armas-2023/dimensions-pob#cap_diameter",
+        "armas-2023/dimensions-pob#stem_length"
+      ],
+      "illustrative": [
+        {
+          "what": "Stem thickness from another strain",
+          "why": "P7 has no stem diameter. The only verified one is 9.022 mm, from PoB in armas-2023, a strain with much smaller caps. If it is used on the P7 model, the label must say it comes from another strain."
+        },
+        {
+          "what": "Overall form: a fan on a short, curved, off-centre stem",
+          "why": "Follows gills-running-down-stem.jpg and side-view-wild.jpg. No verified fact states the off-centre stem."
+        }
+      ]
+    },
+    {
+      "name": "cap",
+      "description": "A smooth, shallow funnel or fan, 80.11 mm wide in strain P7. The hollow lies above the stem, so it is nearer one side. The edge curves down and slightly inwards. Colour varies: whitish in strain PoB, grey-brown or blue-grey in the photographs.",
+      "from": [
+        "zhang-2025/dimensions-p7#cap_diameter",
+        "zhang-2025/dimensions-p7#cap_thickness",
+        "armas-2023/cap-and-gills"
+      ],
+      "illustrative": [
+        {
+          "what": "Outline from above",
+          "why": "Not quite round, as in cap-from-above.jpg. armas-2023 calls the caps funnel-shaped. zhang-2025 gives one width and no second direction."
+        },
+        {
+          "what": "Position and depth of the hollow",
+          "why": "Follow cap-from-above.jpg. Neither is measured."
+        },
+        {
+          "what": "Edge curved inwards",
+          "why": "Seen in gills-close-up.jpg, and strongly in section-cap.jpg. The amount is not measured."
+        },
+        {
+          "what": "Grey-brown colour",
+          "why": "Follows hero-cultivated-cluster.jpg and cap-from-above.jpg. It is not the measured strain: zhang-2025 gives no verified colour for P7."
+        }
+      ]
+    },
+    {
+      "name": "cap skin",
+      "description": "The thin coloured surface of the cap. Show it as a surface colour, not as a layer with a thickness.",
+      "from": [
+        "armas-2023/cystidia"
+      ],
+      "illustrative": [
+        {
+          "what": "Colour only at the surface",
+          "why": "section-cap.jpg shows a thin brown line over white flesh."
+        },
+        {
+          "what": "Skin thickness",
+          "why": "Nothing supports a number. Leave it out of the cut view."
+        }
+      ]
+    },
+    {
+      "name": "flesh",
+      "description": "Solid white tissue between the cap skin and the gills, running into the stem without a break. It is thin at the cap edge and thicker towards the stem. li-2020 describes a monomitic hyphal system for the whole section, without naming the flesh.",
+      "from": [
+        "zhang-2025/dimensions-p7#cap_thickness",
+        "li-2020/hyphal-system"
+      ],
+      "illustrative": [
+        {
+          "what": "Thickness across the cap",
+          "why": "zhang-2025 gives 3.31 mm for P7 but not where on the cap it was measured. Do not make the whole cap 3.31 mm thick. Trace the change from edge to stem in section-cap.jpg and label it as traced from a photograph of another strain, Heuktari."
+        },
+        {
+          "what": "Solid, white, slightly fibrous look",
+          "why": "Follows section-cap-flesh.jpg, a cut cap under a stereo microscope."
+        },
+        {
+          "what": "Direction and width of threads in the flesh",
+          "why": "Nothing in our sources or images supports either. Leave single threads out of the flesh."
+        }
+      ]
+    },
+    {
+      "name": "gills",
+      "description": "Thin white plates under the cap. They spread like a fan from the stem to the cap edge and run down onto the stem (decurrent). Shorter gills fill the gaps near the edge.",
+      "from": [
+        "armas-2023/cap-and-gills"
+      ],
+      "illustrative": [
+        {
+          "what": "How far the gills run down the stem",
+          "why": "The fact says decurrent and gives no length. Follow gills-running-down-stem.jpg, where they fade out along the upper stem, leaving the lower stem bare."
+        },
+        {
+          "what": "Gill depth",
+          "why": "Nothing published in our sources. Trace the gills in section-cap.jpg and print no number."
+        },
+        {
+          "what": "Number, thickness and spacing",
+          "why": "No verified value. Match the look of gills-close-up.jpg and hero-cultivated-cluster.jpg. The micrographs have scale bars, but do not take sizes from them."
+        },
+        {
+          "what": "Shorter gills between long ones",
+          "why": "Clear in side-view-wild.jpg, gills-close-up.jpg and sem-gills-and-cap-edge.jpg. How many series there are is not published in our sources."
+        },
+        {
+          "what": "Gills joining or crossing near the stem",
+          "why": "gills-running-down-stem.jpg shows some wavy and touching gills, but no source describes it as normal. Keep it slight or leave it out."
+        }
+      ]
+    },
+    {
+      "name": "stem",
+      "description": "A white, solid, curved stem that joins the cap off centre and widens into it. It is 66.19 mm long in strain P7. The only verified diameter, 9.022 mm, is from strain PoB.",
+      "from": [
+        "zhang-2025/dimensions-p7#stem_length",
+        "armas-2023/dimensions-pob#stem_diameter"
+      ],
+      "illustrative": [
+        {
+          "what": "Off-centre to sideways position",
+          "why": "Seen in gills-running-down-stem.jpg and side-view-wild.jpg. The distance from the middle is not measured."
+        },
+        {
+          "what": "Curve, and widening towards the cap",
+          "why": "Follow gills-running-down-stem.jpg. Neither is measured, and neither paper says where on the stem it measured."
+        },
+        {
+          "what": "Solid inside",
+          "why": "Weak support: section-cap.jpg shows solid flesh where cap and stem meet, but most of the stem is missing. No open image shows the whole stem cut lengthwise. Label the inside of the lower stem as assumed, or do not cut it open."
+        },
+        {
+          "what": "Hairs at the base",
+          "why": "Nothing in our verified facts supports them. Leave them out."
+        }
+      ]
+    },
+    {
+      "name": "cluster",
+      "description": "Several mushrooms grow from one place, with caps overlapping in tiers and stems joined at the base. Sizes are mixed, from tiny buds to full caps.",
+      "from": [],
+      "illustrative": [
+        {
+          "what": "Overlapping tiers and joined stem bases",
+          "why": "No verified fact states it. Seen in hero-cultivated-cluster.jpg and cluster-wild.jpg."
+        },
+        {
+          "what": "Number, sizes and spacing of the mushrooms",
+          "why": "Not measured. Arrange them to look like hero-cultivated-cluster.jpg and print no count."
+        }
+      ]
+    },
+    {
+      "name": "hymenium",
+      "description": "The spore-bearing layer that covers the gill faces, made of basidia with cystidia among them. Show it only at microscope zoom.",
+      "from": [
+        "lavrijssen-2020/spore-tetrad",
+        "armas-2023/cystidia"
+      ],
+      "illustrative": [
+        {
+          "what": "A continuous, finely grained layer",
+          "why": "sem-gill-faces.jpg shows an even, grained surface, and basidia-with-four-spores.jpg shows it from above."
+        },
+        {
+          "what": "The layer on both faces of each gill",
+          "why": "General knowledge of gilled mushrooms. No kept image shows both faces of one gill, so label it as general or show one face."
+        },
+        {
+          "what": "Layer thickness, and how closely the cells stand",
+          "why": "Not published in our sources. Print no number."
+        },
+        {
+          "what": "Tissue inside the gill",
+          "why": "No open image shows it for this species. Leave it out."
+        }
+      ]
+    },
+    {
+      "name": "basidia",
+      "description": "Spore-bearing cells in the hymenium. A micrograph shows one carrying four spores.",
+      "from": [
+        "lavrijssen-2020/spore-tetrad"
+      ],
+      "illustrative": [
+        {
+          "what": "Four spores set in a square",
+          "why": "Seen from above in basidia-with-four-spores.jpg."
+        },
+        {
+          "what": "Club shape and the small stalks under the spores",
+          "why": "General knowledge of basidia. No kept image shows a basidium of this species from the side, so label it as general."
+        },
+        {
+          "what": "Size",
+          "why": "Not published in our sources. Draw it without a scale."
+        }
+      ]
+    },
+    {
+      "name": "cystidia",
+      "description": "Egg-shaped sterile cells with a small round knob at the tip. They occur on the cap, the stem, the gill faces and the gill edges.",
+      "from": [
+        "armas-2023/cystidia"
+      ],
+      "illustrative": [
+        {
+          "what": "Outline and stalked knob",
+          "why": "Follow sem-gill-edge-cystidia.jpg."
+        },
+        {
+          "what": "Size and number",
+          "why": "No verified value. The paper says only that they are abundant. Print no number."
+        }
+      ]
+    },
+    {
+      "name": "spores",
+      "description": "Seen in a group of four on one basidium. Shape and size have no verified source here.",
+      "from": [
+        "lavrijssen-2020/spore-tetrad"
+      ],
+      "illustrative": [
+        {
+          "what": "Shape of a single spore",
+          "why": "Nothing in our verified facts or kept images supports it: basidia-with-four-spores.jpg shows them only as dots. Draw plain dots in groups of four, and leave out a close-up spore."
+        },
+        {
+          "what": "Size and colour",
+          "why": "Not published in our sources. Leave both out."
+        }
+      ]
+    },
+    {
+      "name": "mycelium",
+      "description": "The network of threads that feeds the mushroom, growing inside the wood or straw. The threads branch, have cross-walls (septa) and carry clamp connections.",
+      "from": [
+        "armas-2023/mycelium-structure"
+      ],
+      "illustrative": [
+        {
+          "what": "A loose net with some threads in bundles",
+          "why": "Follows sem-mycelium.jpg; mycelium-on-coffee-grounds.jpg shows the look to the naked eye."
+        },
+        {
+          "what": "Clamp shape",
+          "why": "Follow the thin arrow in sem-mycelium-clamp.jpg."
+        },
+        {
+          "what": "Thread width and distance between cross-walls",
+          "why": "No verified value. Do not measure them from the micrographs."
+        },
+        {
+          "what": "How the mycelium joins the stem base",
+          "why": "No kept image shows it inside the wood. Show the mycelium as a separate view."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+ "source": {
+  "id": "mfds-schizophyllum-2026",
+  "kind": "regulatory",
+  "authors": "Ministry of Food and Drug Safety (MFDS), Republic of Korea",
+  "year": 2026,
+  "title": "한시적인정식품원료 (temporarily recognised food ingredients)",
+  "venue": "MFDS imported food information site",
+  "doi": null,
+  "url": "https://impfood.mfds.go.kr/CFCMM02F02",
+  "access": "full_text",
+  "read_at": "https://impfood.mfds.go.kr/CFCMM02F02",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "mfds-schizophyllum-2026/dried",
+   "field": "approval",
+   "value": "A dried S. commune mycelium culture from one company is temporarily recognised for fruit and vegetable drinks and mixed drinks, up to 0.105 g per 100 g.",
+   "record": {
+    "jurisdiction": "Republic of Korea",
+    "identifier": "제2019-6호",
+    "date": "2019-11-27",
+    "outcome_words": "한시적인정식품원료",
+    "strain_or_product": "치마버섯 균사체 배양물 (mycelium culture), (주)큐젠바이오텍"
+   },
+   "quote": "과채음료, 혼합음료 : 0.105g 이하",
+   "locator": "entry 11, 치마버섯 균사체 배양물"
+  },
+  {
+   "id": "mfds-schizophyllum-2026/liquid",
+   "field": "approval",
+   "value": "A liquid S. commune mycelium culture from one company is temporarily recognised for drinks: up to 0.95 g per 100 g of fruit and vegetable drinks and 2.63 g per 100 g of mixed drinks.",
+   "record": {
+    "jurisdiction": "Republic of Korea",
+    "identifier": "제2022-9호",
+    "date": "2022-12-19",
+    "outcome_words": "한시적인정식품원료",
+    "strain_or_product": "치마버섯 균사체 배양물(액상) (liquid mycelium culture), (주)큐젠바이오텍"
+   },
+   "quote": "원료명치마버섯 균사체 배양물(액상)(Schizophyllum commune) [...] 과·채음료 : 0.95g아하 [...] 혼합음료 : 2.63g 이하",
+   "locator": "entry 33, 치마버섯 균사체 배양물(액상)"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Taiwan's list of ingredients that may be used in food, which has 裂褶菌 (fruiting body)",
+   "why": "Seen only on a copy at mms.firdi.org.tw that disclaims accuracy. The regulator's own page (consumer.fda.gov.tw) could not be opened."
+  }
+ ]
+}

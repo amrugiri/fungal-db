@@ -1,0 +1,52 @@
+{
+  "source": {
+    "id": "connell-2025",
+    "kind": "journal",
+    "authors": "Connell J, Bates HJ, Geoghegan I, Wilson F, Harrison RJ, Price RJ",
+    "year": 2025,
+    "title": "Mutation of the LRG1 Rho-GAP gene is responsible for the hyper branching C-variant phenotype in the quorn mycoprotein fungus Fusarium venenatum A3/5",
+    "venue": "Fungal Biology and Biotechnology 12",
+    "doi": "10.1186/s40694-025-00195-8",
+    "url": "https://doi.org/10.1186/s40694-025-00195-8",
+    "access": "full_text",
+    "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11934581/fullTextXML",
+    "funding": "BBSRC grants and Marlow Foods Ltd"
+  },
+  "sets": [],
+  "facts": [
+    {
+      "id": "connell-2025/strain",
+      "field": "strain",
+      "value": "Production strain A3/5 (ATCC 20334), obtained from Marlow Foods",
+      "record": {
+        "collection": "ATCC",
+        "number": "20334",
+        "used_for": "Quorn mycoprotein production"
+      },
+      "quote": "F. venenatum (ATCC 20334, A3/5) was acquired from Marlow Foods Ltd",
+      "locator": "Methods, first paragraph"
+    },
+    {
+      "id": "connell-2025/branching",
+      "field": "morphology",
+      "value": "A3/5 is sparsely branched; together with the production process this gives biomass with a desirable meat-like texture",
+      "record": {
+        "structure": "hyphae and branches"
+      },
+      "quote": "The combination of the sparsely branched F. venenatum A3/5 strain and the production process results in the formation of biomass with a desirable meat-like texture and composition",
+      "locator": "Background, first paragraph"
+    },
+    {
+      "id": "connell-2025/c-variants",
+      "field": "production",
+      "value": "Highly branched C-variant mutants appear in every fermentation campaign and limit each run to about 4 to 6 weeks",
+      "record": {
+        "form": "mycelial biomass",
+        "process": "continuous flow fermentation"
+      },
+      "quote": "This limits the efficiency and capacity of production, and each fermentation campaign can only run for a limited time (usually 4–6 weeks) before having to be stopped",
+      "locator": "Background, first paragraph"
+    }
+  ],
+  "rejected": []
+}

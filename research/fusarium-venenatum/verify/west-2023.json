@@ -1,0 +1,109 @@
+{
+  "reader": "second reader (blind), claude-opus-5-6",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10050220/fullTextXML",
+  "sets": {
+    "west-2023/amino-serving": {
+      "material": "biomass_ingredient",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "Mycoprotein, freeze-dried powder, Marlow Foods Ltd, Quorn Foods; Fusarium venenatum, strain number not stated; amounts per 70 g serving",
+        "hydrolysis_method": "\"complete hydrolysis\"; analysed by Premier Analytical Services; no further detail stated"
+      },
+      "rows": {
+        "alanine": {
+          "value": 2,
+          "unit": "g",
+          "quote": "Alanine | 2·0 | 1·8"
+        },
+        "arginine": {
+          "value": 2.2,
+          "unit": "g",
+          "quote": "Arginine | 2·2 | 2·0"
+        },
+        "cysteine": {
+          "value": 0.2,
+          "unit": "g",
+          "quote": "Cysteine | 0·2 | 0·2"
+        },
+        "glycine": {
+          "value": 1.5,
+          "unit": "g",
+          "quote": "Glycine | 1·5 | 1·4"
+        },
+        "histidine": {
+          "value": 0.8,
+          "unit": "g",
+          "quote": "Histidine | 0·8 | 0·7"
+        },
+        "isoleucine": {
+          "value": 1.5,
+          "unit": "g",
+          "quote": "Isoleucine | 1·5 | 1·6"
+        },
+        "leucine": {
+          "value": 2.5,
+          "unit": "g",
+          "quote": "Leucine | 2·5 | 2·5"
+        },
+        "lysine": {
+          "value": 2.6,
+          "unit": "g",
+          "quote": "Lysine | 2·6 | 2·4"
+        },
+        "methionine": {
+          "value": 0.4,
+          "unit": "g",
+          "quote": "Methionine | 0·4 | 0·5"
+        },
+        "phenylalanine": {
+          "value": 1.5,
+          "unit": "g",
+          "quote": "Phenylalanine | 1·5 | 1·4"
+        },
+        "proline": {
+          "value": 1.6,
+          "unit": "g",
+          "quote": "Proline | 1·6 | 1·3"
+        },
+        "serine": {
+          "value": 1.6,
+          "unit": "g",
+          "quote": "Serine | 1·6 | 1·4"
+        },
+        "threonine": {
+          "value": 1.7,
+          "unit": "g",
+          "quote": "Threonine | 1·7 | 1·6"
+        },
+        "tryptophan": {
+          "value": 0.4,
+          "unit": "g",
+          "quote": "Tryptophan | 0·4 | 0·4"
+        },
+        "tyrosine": {
+          "value": 1.2,
+          "unit": "g",
+          "quote": "Tyrosine | 1·2 | 1·2"
+        },
+        "valine": {
+          "value": 1.9,
+          "unit": "g",
+          "quote": "Valine | 1·9 | 1·9"
+        }
+      }
+    }
+  },
+  "facts": {
+    "west-2023/production": {
+      "found": true,
+      "value": "F. venenatum grown by continuous aerobic flow fermentation with carbohydrate and ammonia substrates at 28–30°C and pH 6·0; mycelium heat-treated at 72–74°C for 30–45 min to reduce RNA, then at 90°C; hyphae centrifuged, concentrated by vacuum chilling, milled and freeze-dried to a powder (45 % protein)",
+      "record": {
+        "form": "freeze-dried mycoprotein powder (45 % protein)",
+        "process": "continuous aerobic flow fermentation; heat treatment to reduce RNA; centrifugation; vacuum chilling; milling; freeze-drying"
+      },
+      "quote": "Briefly, Fusarium venenatum for mycoprotein production was grown via continuous aerobic flow fermentation, with the addition of carbohydrate and ammonia substrates, under tightly controlled conditions (temperature 28–30°C and pH 6·0).",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    }
+  }
+}

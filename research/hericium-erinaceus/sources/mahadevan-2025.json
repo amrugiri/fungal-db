@@ -1,0 +1,39 @@
+{
+ "source": {
+  "id": "mahadevan-2025",
+  "kind": "journal",
+  "authors": "Mahadevan K, Daoust J, Brendler T, Chaudhary A, Saifi A, Garg VK",
+  "year": 2025,
+  "title": "A toxicological assessment of Hericium erinaceus (Lion’s mane) and Trametes versicolor (Turkey tail) mushroom powders",
+  "venue": "Frontiers in Toxicology",
+  "doi": "10.3389/ftox.2025.1651442",
+  "url": "https://doi.org/10.3389/ftox.2025.1651442",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12603391/fullTextXML",
+  "funding": "M2 Ingredients, Inc., the maker of the powders"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "mahadevan-2025/oat-grown-powder",
+   "field": "production",
+   "value": "One commercial lion's mane powder, M2-102-10, is mycelium and fruiting body cultured on whole oats, dried and milled",
+   "record": {
+    "form": "powder of mycelial biomass and fruiting body cultured on whole oats",
+    "process": "grown on certified organic whole oats, gently dried, milled"
+   },
+   "quote": "Organic Lion’s Mane M2-102-10 powder (M2 Lion’s Mane 102™) consists of H. erinaceus mycelial biomass and fruiting body cultured on whole certified organic oats (Avena sativa). The biomass was gently dried to help break down the fungal cell walls and subsequently powdered using an industrial scale mill.",
+   "locator": "Materials and methods, test materials"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "The rat toxicity results",
+   "why": "health and safety testing of a mixed oat, mycelium and fruiting body powder, not of the mushroom alone"
+  },
+  {
+   "what": "Any composition of the powder",
+   "why": "it contains the oats it grew on; the paper gives no analysis that separates them"
+  }
+ ]
+}

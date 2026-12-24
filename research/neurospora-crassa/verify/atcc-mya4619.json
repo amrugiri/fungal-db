@@ -1,0 +1,19 @@
+{
+  "reader": "verifier, final reading",
+  "read_at": "https://www.atcc.org/products/mya-4619",
+  "sets": {},
+  "facts": {
+    "atcc-mya4619/strain": {
+      "found": true,
+      "value": "ATCC MYA-4619, strain designation FGSC 9013 [OR74A, N150], mating type A; genome sequencing strain",
+      "quote": "Genome sequencing strain (Broad Institute, USA).",
+      "record": {
+        "collection": "ATCC",
+        "number": "MYA-4619",
+        "used_for": "Genome sequencing strain (Broad Institute, USA)"
+      },
+      "read_on": "2026-12-23-final",
+      "agrees": true
+    }
+  }
+}

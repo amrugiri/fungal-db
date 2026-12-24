@@ -1,0 +1,137 @@
+{
+ "source": {
+  "id": "gaudhaman-2026",
+  "kind": "journal",
+  "authors": "Gaudhaman A, Vidakovic A, Warwas N, Doyle D, Morales-Lange B, Øverland M, Lundh T, Baruah K",
+  "year": 2026,
+  "title": "Paecilomyces variotii Mycoprotein in Diets for Juvenile Rainbow Trout: Effects on Growth Performance, Intestinal Health and Technical Feed Quality",
+  "venue": "Aquaculture Nutrition",
+  "doi": "10.1155/anu/4320030",
+  "url": "https://doi.org/10.1155/anu/4320030",
+  "access": "full_text",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13269171/",
+  "funding": "NORDICFEED (FORMAS, NORDFORSK); ForestFeed (VINNOVA)"
+ },
+ "sets": [
+  {
+   "id": "gaudhaman-2026/amino-acids",
+   "kind": "amino_acids",
+   "material": "biomass_ingredient",
+   "basis": "dry_weight",
+   "locator": "Table 2, amino acids",
+   "record": {
+    "strain_or_product": "P. variotii KCL-24 made by Enifer on diluted vinasse; the paper also calls the feedstock sugar beet molasses (feed trial material)",
+    "hydrolysis_method": "not stated; analysed by HPLC at Eurofins"
+   },
+   "rows": [
+    {
+     "key": "arginine",
+     "value": 34.6,
+     "unit": "g/kg",
+     "quote": "Arginine 34.6"
+    },
+    {
+     "key": "histidine",
+     "value": 11.2,
+     "unit": "g/kg",
+     "quote": "Histidine 11.2"
+    },
+    {
+     "key": "isoleucine",
+     "value": 21.6,
+     "unit": "g/kg",
+     "quote": "Isoleucine 21.6"
+    },
+    {
+     "key": "leucine",
+     "value": 38.9,
+     "unit": "g/kg",
+     "quote": "Leucine 38.9"
+    },
+    {
+     "key": "lysine",
+     "value": 38.0,
+     "unit": "g/kg",
+     "quote": "Lysine 38.0"
+    },
+    {
+     "key": "methionine",
+     "value": 8.4,
+     "unit": "g/kg",
+     "quote": "Methionine 8.4"
+    },
+    {
+     "key": "phenylalanine",
+     "value": 20.7,
+     "unit": "g/kg",
+     "quote": "Phenylalanine 20.7"
+    },
+    {
+     "key": "threonine",
+     "value": 24.4,
+     "unit": "g/kg",
+     "quote": "Threonine 24.4"
+    },
+    {
+     "key": "valine",
+     "value": 25.9,
+     "unit": "g/kg",
+     "quote": "Valine 25.9"
+    },
+    {
+     "key": "alanine",
+     "value": 37.3,
+     "unit": "g/kg",
+     "quote": "Alanine 37.3"
+    },
+    {
+     "key": "aspartic_acid",
+     "value": 46.9,
+     "unit": "g/kg",
+     "quote": "Aspartic acid 46.9"
+    },
+    {
+     "key": "cysteine",
+     "value": 5.4,
+     "unit": "g/kg",
+     "quote": "Cystein + cystine 5.4"
+    },
+    {
+     "key": "glutamic_acid",
+     "value": 62.9,
+     "unit": "g/kg",
+     "quote": "Glutamic acid 62.9"
+    },
+    {
+     "key": "glycine",
+     "value": 26.3,
+     "unit": "g/kg",
+     "quote": "Glycine 26.3"
+    },
+    {
+     "key": "proline",
+     "value": 25.8,
+     "unit": "g/kg",
+     "quote": "Proline 25.8"
+    },
+    {
+     "key": "serine",
+     "value": 25.0,
+     "unit": "g/kg",
+     "quote": "Serine 25.0"
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "rejected": [
+  {
+   "what": "Protein 668, fat 41, ash 93 g/kg DM, energy 21.3 MJ/kg (Table 2)",
+   "why": "Identical to gaudhaman-2025 Table 2, down to the dry matter of 94.2 %: the same measurement printed twice."
+  },
+  {
+   "what": "Growth of trout fed 0–30 % P. variotii",
+   "why": "No field for a feed trial's growth result; up to 20 % gave no significant difference from the control, 30 % reduced intake and growth."
+  }
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "source": {
+  "id": "liu-2021-cadmium",
+  "kind": "journal",
+  "authors": "Liu L, Chen H, Yuan J, Wang Y, Weng B, Liu P, Li G",
+  "year": 2021,
+  "title": "Effects of cadmium stress on physiological indexes and fruiting body nutritions of Agaricus brasiliensis",
+  "venue": "Scientific Reports 11:8653",
+  "doi": "10.1038/s41598-021-87349-x",
+  "url": "https://doi.org/10.1038/s41598-021-87349-x",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8060259/fullTextXML",
+  "funding": "Fujian provincial and central government science funds (2020L3030, 2020N0007); Fujian Agriculture and Forestry University"
+ },
+ "sets": [
+  {
+   "id": "liu-2021-cadmium/size-j1",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 1, control column",
+   "record": {
+    "strain_or_product": "J1, printed as A. brasiliensis",
+    "conditions": "Cultivated, no cadmium added; mature, caps still closed",
+    "method": "Digital caliper, 10 fruiting bodies in each of three repeats"
+   },
+   "rows": [
+    {
+     "key": "cap_diameter",
+     "value": 3.56,
+     "unit": "cm",
+     "sd": 0.11,
+     "quote": "Cap diameter (cm) | 3.56 ± 0.11ab | 3.83 ± 0.17a | 3.35 ± 0.11bc | 3.55 ± 0.18ab | 3.44 ± 0.10b | 3.31 ± 0.08bc | 3.46 ± 0.28b | 3.03 ± 0.05c"
+    },
+    {
+     "key": "cap_thickness",
+     "value": 2.51,
+     "unit": "cm",
+     "sd": 0.04,
+     "quote": "Cap thickness (cm) | 2.51 ± 0.04a | 3.07 ± 0.45a | 2.47 ± 0.28a | 3.28 ± 1.08a | 2.49 ± 0.07a | 2.55 ± 0.10a | 2.48 ± 0.19a | 2.30 ± 0.22a"
+    },
+    {
+     "key": "stem_length",
+     "value": 6.62,
+     "unit": "cm",
+     "sd": 0.07,
+     "quote": "Stipe length (cm) | 6.62 ± 0.07a | 6.27 ± 0.45a | 5.88 ± 0.51a | 6.00 ± 0.41a | 6.46 ± 0.52a | 6.75 ± 0.29a | 5.91 ± 0.23a | 6.57 ± 0.33a"
+    },
+    {
+     "key": "stem_diameter",
+     "value": 1.47,
+     "unit": "cm",
+     "sd": 0.07,
+     "quote": "Stipe diameter (cm) | 1.47 ± 0.07a | 1.40 ± 0.08ab | 1.42 ± 0.10ab | 1.23 ± 0.06c | 1.31 ± 0.07ab | 1.33 ± 0.08ab | 1.36 ± 0.18ab | 1.20 ± 0.08c"
+    }
+   ]
+  },
+  {
+   "id": "liu-2021-cadmium/size-j77",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 2, control column",
+   "record": {
+    "strain_or_product": "J77, printed as A. brasiliensis",
+    "conditions": "Cultivated, no cadmium added; mature, caps still closed",
+    "method": "Digital caliper, 10 fruiting bodies in each of three repeats"
+   },
+   "rows": [
+    {
+     "key": "cap_diameter",
+     "value": 3.8,
+     "unit": "cm",
+     "sd": 0.16,
+     "quote": "Cap diameter (cm) | 3.80 ± 0.16abc | 4.06 ± 0.19a | 4.00 ± 0.01ab | 3.67 ± 0.10bc | 3.71 ± 0.06abc | 3.79 ± 0.14abc | 3.82 ± 0.16abc | 3.63 ± 0.22c"
+    },
+    {
+     "key": "cap_thickness",
+     "value": 2.02,
+     "unit": "cm",
+     "sd": 0.11,
+     "quote": "Cap thickness (cm) | 2.02 ± 0.11a | 1.86 ± 0.15ab | 1.79 ± 0.02b | 1.87 ± 0.02ab | 1.91 ± 0.07ab | 1.85 ± 0.13ab | 1.87 ± 0.11ab | 1.80 ± 0.04ab"
+    },
+    {
+     "key": "stem_length",
+     "value": 5.34,
+     "unit": "cm",
+     "sd": 0.36,
+     "quote": "Stipe length (cm) | 5.34 ± 0.36a | 4.44 ± 0.49a | 4.61 ± 0.36a | 4.54 ± 0.35a | 4.98 ± 0.44a | 4.71 ± 0.47a | 4.68 ± 0.32a | 4.61 ± 0.44a"
+    },
+    {
+     "key": "stem_diameter",
+     "value": 1.35,
+     "unit": "cm",
+     "sd": 0.04,
+     "quote": "Stipe diameter (cm) | 1.35 ± 0.04e | 2.37 ± 0.20a | 2.38 ± 0.24a | 1.86 ± 0.07bcd | 1.61 ± 0.17de | 1.70 ± 0.13cd | 2.07 ± 0.04ab | 2.03 ± 0.22abc"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "liu-2021-cadmium/strain-uptake",
+   "field": "safety_note",
+   "value": "Strains differ in how much cadmium they take up from the growing material: J1 took up more than J77",
+   "record": {
+    "material": "fruiting_body"
+   },
+   "quote": "J1 was a high absorption and low tolerance variety, while J77 was a low absorption and high tolerance variety.",
+   "locator": "Abstract"
+  },
+  {
+   "id": "liu-2021-cadmium/strains",
+   "field": "morphology",
+   "value": "Strain J1 has a brown, umbrella-shaped cap and a longer, solid stem; strain J77 has a white cap, a shape like the button mushroom and a shorter, hollow stem",
+   "record": {
+    "structure": "cap and stem of two cultivated strains"
+   },
+   "quote": "J1 is a brown umbrella shaped cap, while the shape of J77 in Fig. 1B is similar to A. bisporus, and the cap is white cap. … The stipe of J1 was longer and solid, and J77 was shorter and hollow.",
+   "locator": "Results, effects on agronomic characters, after Table 2; Figure 1"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Protein, amino acids, polysaccharide and cadmium content",
+   "why": "Shown only as graphs"
+  },
+  {
+   "what": "Sizes under added cadmium",
+   "why": "A stress test, not normal growing"
+  }
+ ]
+}

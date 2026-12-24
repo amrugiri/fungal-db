@@ -1,0 +1,13 @@
+{
+ "reader": "verifier (blind second reader)",
+ "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9407581/fullTextXML",
+ "sets": {},
+ "facts": {
+  "mandliya-2022/extruded-pea-mycelium": {
+   "found": true,
+   "value": "Low moisture meat analogue extruded at 140 °C die temperature from pea protein isolate with 0, 10, 20, 30 or 40% w/w freeze-dried, ground P. eryngii mycelium (25% protein); water holding capacity 259.85% at 0%, 469.37% at 30%, 192.51% at 40%, where the structure disintegrated during rehydration",
+   "quote": "S0 | 259.85 ± 19.18 c | 2.81 ± 0.20 c … S30 | 469.37 ± 16.14 a | 4.14 ± 0.10 a … S40 | 192.51 ± 28.35 d | 2.62 ± 0.27 c … the WHC at 40% mycelium was found to be the least, due to structure disintegration during rehydration",
+   "agrees": true
+  }
+ }
+}

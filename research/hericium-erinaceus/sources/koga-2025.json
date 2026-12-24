@@ -1,0 +1,94 @@
+{
+ "source": {
+  "id": "koga-2025",
+  "kind": "journal",
+  "authors": "Koga J, Thorn RG, Langer E",
+  "year": 2025,
+  "title": "A multilocus phylogeny of Hericium (Hericiaceae, Russulales)",
+  "venue": "Persoonia",
+  "doi": "10.3114/persoonia.2025.55.04",
+  "url": "https://doi.org/10.3114/persoonia.2025.55.04",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12798842/fullTextXML",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "koga-2025/species-limits",
+   "field": "morphology",
+   "value": "A 2025 DNA study keeps the name H. erinaceus for the mushroom of Western Europe and treats those of eastern North America (H. carolinense), western North America (H. oregonense) and Asia (H. asiaticum) as separate species that look the same",
+   "record": {
+    "structure": "species limits"
+   },
+   "quote": "This species appears to be restricted to Western Europe, where it occurs on Fagus and Quercus … We recognize vicariants in eastern North America (H. carolinense), western North America (H. oregonense) and Asia (H. asiaticum) as distinct species, albeit morphologically indistinguishable and mating compatible",
+   "locator": "Taxonomy, Notes under Hericium erinaceus"
+  },
+  {
+   "id": "koga-2025/shape",
+   "field": "morphology",
+   "value": "Hericium asiaticum, the Asian lion's mane that the authors call morphologically indistinguishable from H. erinaceus: egg-shaped to round, 5–10 cm broad, white at first, yellowing with age, with a rough, bristly upper surface",
+   "record": {
+    "structure": "fruiting_body"
+   },
+   "quote": "Basidiomata ovate to globose, 5–10 cm broad, white at first, yellowing with age and becoming brown when dried, the upper surface roughened-hispid",
+   "locator": "Taxonomy, description of Hericium asiaticum"
+  },
+  {
+   "id": "koga-2025/spines",
+   "field": "morphology",
+   "value": "Hericium asiaticum, called morphologically indistinguishable from H. erinaceus: the lower surface is made of spines 1–5 cm long, 1–2 mm thick at the base, tapering to needle tips",
+   "record": {
+    "structure": "spines"
+   },
+   "quote": "the lower surface composed of spines 1–5 cm long, 1–2 mm thick at their base and tapering to needle tips",
+   "locator": "Taxonomy, description of Hericium asiaticum"
+  },
+  {
+   "id": "koga-2025/flesh",
+   "field": "morphology",
+   "value": "Hericium asiaticum, called morphologically indistinguishable from H. erinaceus: the flesh is solid, spongy and white",
+   "record": {
+    "structure": "flesh"
+   },
+   "quote": "with solid, spongy white flesh",
+   "locator": "Taxonomy, description of Hericium asiaticum"
+  },
+  {
+   "id": "koga-2025/spores",
+   "field": "morphology",
+   "value": "Hericium asiaticum, called morphologically indistinguishable from H. erinaceus: spores nearly round, smooth, 6.5–7.5 × 5.0–5.5 µm",
+   "record": {
+    "structure": "spores"
+   },
+   "quote": "Basidiospores subglobose, smooth, amyloid, 6.5–7.5 × 5.0–5.5 µm.",
+   "locator": "Taxonomy, description of Hericium asiaticum"
+  },
+  {
+   "id": "koga-2025/cbs-202-31",
+   "field": "strain",
+   "value": "CBS 202.31, from the Netherlands, placed in H. erinaceus in the strict sense",
+   "record": {
+    "collection": "CBS",
+    "number": "CBS 202.31",
+    "used_for": "four-gene phylogeny of Hericium"
+   },
+   "quote": "Hericium erinaceus (HE7) | Netherlands | CBS 202.31 | OR793948 | OR793948 | OR829847 | OR829887",
+   "locator": "Table 1, row HE7"
+  },
+  {
+   "id": "koga-2025/basionym",
+   "field": "synonym",
+   "value": "Hydnum erinaceus Bull.",
+   "record": {},
+   "quote": "Basionym: Hydnum erinaceus Bull., Herb. Fr. (Paris) 1: pl. 34. 1780",
+   "locator": "Taxonomy, entry for Hericium erinaceus"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Sizes of H. carolinense and H. oregonense",
+   "why": "other species under this revision; H. asiaticum is kept, labelled, because the authors say Asian lion's mane has long been used under the name H. erinaceus"
+  }
+ ]
+}

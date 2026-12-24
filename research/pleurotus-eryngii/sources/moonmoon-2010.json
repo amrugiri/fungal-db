@@ -1,0 +1,95 @@
+{
+ "source": {
+  "id": "moonmoon-2010",
+  "kind": "journal",
+  "authors": "Moonmoon M, Uddin MN, Ahmed S, Shelly NJ, Khan MA",
+  "year": 2010,
+  "title": "Cultivation of different strains of king oyster mushroom (Pleurotus eryngii) on saw dust and rice straw in Bangladesh",
+  "venue": "Saudi Journal of Biological Sciences 17(4), 341-345",
+  "doi": "10.1016/j.sjbs.2010.05.004",
+  "url": "https://doi.org/10.1016/j.sjbs.2010.05.004",
+  "access": "full_text",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3730573/",
+  "funding": null
+ },
+ "sets": [
+  {
+   "id": "moonmoon-2010/pe-1-size",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 2, sawdust (SD), strain Pe-1",
+   "record": {
+    "strain_or_product": "Strain Pe-1, native to Bangladesh",
+    "conditions": "sawdust; harvested when the cap was flat to slightly rolled up",
+    "method": "mean of 10; the spread printed is the standard error"
+   },
+   "rows": [
+    {
+     "key": "stem_length",
+     "value": 8.0,
+     "unit": "cm",
+     "quote": "LS (cm) | 8.0 ± 0.61 | 8.0 ± 0.20 | 6.63 ± 0.55 | 7.4 ± 0.6 | 7.6 ± 0.9 | 8.3 ± 0.3"
+    },
+    {
+     "key": "stem_diameter",
+     "value": 3.05,
+     "unit": "cm",
+     "quote": "DS (cm) | 3.05 ± 0.17 | 2.7 ± 0.18 | 3.13 ± 0.24 | 3.1 ± 0.09 | 3.2 ± 0.35 | 3.2 ± 0.25"
+    },
+    {
+     "key": "cap_thickness",
+     "value": 1.83,
+     "unit": "cm",
+     "quote": "TP (cm) | 1.83 ± 0.12 | 1.43 ± 0.22 | 1.60 ± 0.07 | 1.7 ± 0.55 | 1.66 ± 0.07 | 1.75 ± 0.4"
+    },
+    {
+     "key": "cap_diameter",
+     "value": 6.83,
+     "unit": "cm",
+     "quote": "DP (cm) | 6.83 ± 0.4a,b | 7.13 ± 0.35a | 5.25 ± 0.12b | 6.9 ± 0.7 | 7.5 ± 0.6 | 8.2 ± 0.5"
+    }
+   ]
+  },
+  {
+   "id": "moonmoon-2010/pe-2-size",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 2, sawdust (SD), strain Pe-2",
+   "record": {
+    "strain_or_product": "Strain Pe-2, collected from China",
+    "conditions": "sawdust; harvested when the cap was flat to slightly rolled up",
+    "method": "mean of 10; the spread printed is the standard error"
+   },
+   "rows": [
+    {
+     "key": "stem_length",
+     "value": 8.0,
+     "unit": "cm",
+     "quote": "LS (cm) | 8.0 ± 0.61 | 8.0 ± 0.20 | 6.63 ± 0.55 | 7.4 ± 0.6 | 7.6 ± 0.9 | 8.3 ± 0.3"
+    },
+    {
+     "key": "stem_diameter",
+     "value": 2.7,
+     "unit": "cm",
+     "quote": "DS (cm) | 3.05 ± 0.17 | 2.7 ± 0.18 | 3.13 ± 0.24 | 3.1 ± 0.09 | 3.2 ± 0.35 | 3.2 ± 0.25"
+    },
+    {
+     "key": "cap_thickness",
+     "value": 1.43,
+     "unit": "cm",
+     "quote": "TP (cm) | 1.83 ± 0.12 | 1.43 ± 0.22 | 1.60 ± 0.07 | 1.7 ± 0.55 | 1.66 ± 0.07 | 1.75 ± 0.4"
+    },
+    {
+     "key": "cap_diameter",
+     "value": 7.13,
+     "unit": "cm",
+     "quote": "DP (cm) | 6.83 ± 0.4a,b | 7.13 ± 0.35a | 5.25 ± 0.12b | 6.9 ± 0.7 | 7.5 ± 0.6 | 8.2 ± 0.5"
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "rejected": []
+}

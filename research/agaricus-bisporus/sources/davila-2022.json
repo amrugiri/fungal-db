@@ -1,0 +1,556 @@
+{
+ "source": {
+  "id": "davila-2022",
+  "kind": "journal",
+  "authors": "Davila M, Routray J, Beatty J, Du X",
+  "year": 2022,
+  "title": "Flavor compounds, free amino acids, and proteins in Agaricus bisporus mushroom powder",
+  "venue": "Journal of Food Bioactives",
+  "doi": "10.31665/jfb.2022.18325",
+  "url": "https://doi.org/10.31665/jfb.2022.18325",
+  "access": "full_text",
+  "read_at": "http://www.isnff-jfb.com/index.php/JFB/article/download/302/489",
+  "funding": "Texas Woman's University Graduate Research Associate Award"
+ },
+ "sets": [
+  {
+   "id": "davila-2022/powder1-sugars-acids-nucleotides",
+   "kind": "taste_compounds",
+   "material": "commercial_product",
+   "basis": "dry_weight",
+   "locator": "Table 1, column 'Mushroom powder 1'",
+   "record": {
+    "method": "HPLC-UV; commercial A. bisporus mushroom powder 1 (Van Drunen Farms, spray dried)"
+   },
+   "rows": [
+    {
+     "key": "glucose",
+     "value": 38.75,
+     "unit": "mg/g",
+     "sd": 1.01,
+     "quote": "Glucose 15.78 ± 0.18 b 3.43 ± 0.21 a 62.27 ± 1.25 d 38.75 ± 1.01 c"
+    },
+    {
+     "key": "fructose",
+     "value": 5.58,
+     "unit": "mg/g",
+     "sd": 0.13,
+     "quote": "Fructose 14.46 ± 0.54 d 8.19 ± 0.10 c 4.30 ± 0.50 a 5.58 ± 0.13 b"
+    },
+    {
+     "key": "sucrose",
+     "value": 44,
+     "unit": "mg/g",
+     "sd": 0.15,
+     "quote": "Sucrose 25.25 ± 0.38 b 9.95 ± 0.03 a 34.83 ± 0.25 c 44.00 ± 0.15 d"
+    },
+    {
+     "key": "mannitol",
+     "value": 69.48,
+     "unit": "mg/g",
+     "sd": 0.18,
+     "quote": "Mannitol 1.48 ± 0.04 a 2.89 ± 0.02 b 55.77 ± 1.09 c 69.48 ± 0.18 d"
+    },
+    {
+     "key": "ribose",
+     "value": 6.9,
+     "unit": "mg/g",
+     "sd": 0.22,
+     "quote": "Ribose 1.86 ± 0.05 a 3.64 ± 0.13 b 8.10 ± 0.21 d 6.90 ± 0.22 c"
+    },
+    {
+     "key": "malic_acid",
+     "value": 1.91,
+     "unit": "mg/g",
+     "sd": 0.1,
+     "quote": "Malic acid 0.38 ± 0.02 b 0.13 ± 0.01 a 1.54 ± 0.09 c 1.91 ± 0.10 d"
+    },
+    {
+     "key": "acetic_acid",
+     "value": 3.54,
+     "unit": "mg/g",
+     "sd": 0.23,
+     "quote": "Acetic acid 0.53 ± 0.03 a 0.57 ± 0.04 a 2.77 ± 0.16 b 3.54 ± 0.23 c"
+    },
+    {
+     "key": "oxalic_acid",
+     "value": 4.82,
+     "unit": "mg/g",
+     "sd": 0.13,
+     "quote": "Oxalic acid 0.59 ± 0.02 a 0.75 ± 0.05 a 3.00 ± 0.19 b 4.82 ± 0.13 c"
+    },
+    {
+     "key": "fumaric_acid",
+     "value": 0.15,
+     "unit": "mg/g",
+     "sd": 0.01,
+     "quote": "Fumaric acid 0.01 ± 0.00 a 0.00 ± 0.00 a 0.10 ± 0.01 b 0.15 ± 0.01 c"
+    },
+    {
+     "key": "citric_acid",
+     "value": 1.86,
+     "unit": "mg/g",
+     "sd": 0.14,
+     "quote": "Citric acid 0.28 ± 0.02 a 0.36 ± 0.02 a 1.11 ± 0.08 b 1.86 ± 0.14 c"
+    },
+    {
+     "key": "5_imp",
+     "value": 0.14,
+     "unit": "mg/g",
+     "sd": 0,
+     "quote": "5′-IMP 0.03 ± 0.00 a 0.02 ± 0.00 a 0.21 ± 0.02 c 0.14 ± 0.00 b"
+    },
+    {
+     "key": "5_gmp",
+     "value": 1.08,
+     "unit": "mg/g",
+     "sd": 0.07,
+     "quote": "5′-GMP 0.05 ± 0.00 a 0.02 ± 0.00 a 0.75 ± 0.07 b 1.08 ± 0.07 c"
+    },
+    {
+     "key": "5_amp",
+     "value": 0.36,
+     "unit": "mg/g",
+     "sd": 0.02,
+     "quote": "5′-AMP 0.17 ± 0.01 b 0.04 ± 0.00 a 0.19 ± 0.01 b 0.36 ± 0.02 c"
+    },
+    {
+     "key": "5_cmp",
+     "value": 0.24,
+     "unit": "mg/g",
+     "sd": 0.01,
+     "quote": "5′-CMP 0.04 ± 0.00 a 0.02 ± 0.00 a 0.66 ± 0.05 c 0.24 ± 0.01 b"
+    },
+    {
+     "key": "5_ump",
+     "value": 0.29,
+     "unit": "mg/g",
+     "sd": 0.02,
+     "quote": "5′-UMP 0.03 ± 0.00 a 0.01 ± 0.00 a 0.29 ± 0.03 b 0.29 ± 0.02 b"
+    }
+   ]
+  },
+  {
+   "id": "davila-2022/powder1-free-amino-acids",
+   "kind": "taste_compounds",
+   "material": "commercial_product",
+   "basis": "dry_weight",
+   "locator": "Table 2, column 'Mushroom powder 1'",
+   "record": {
+    "method": "GC-MS (arginine by HPLC-UV); commercial A. bisporus mushroom powder 1 (Van Drunen Farms, spray dried)"
+   },
+   "rows": [
+    {
+     "key": "free_aspartic_acid",
+     "value": 672.05,
+     "unit": "mg/100 g",
+     "sd": 48.82,
+     "quote": "Umami Asp 1.82 ± 0.18 a 2.66 ± 0.09 a 271.50 ± 27.95 b 672.05 ± 48.82 c"
+    },
+    {
+     "key": "free_glutamic_acid",
+     "value": 1094.77,
+     "unit": "mg/100 g",
+     "sd": 124.81,
+     "quote": "Umami Glu 4.90 ± 0.70 a 3.62 ± 0.23 a 1,430.30 ± 104.64 c 1,094.77 ± 124.81 b"
+    },
+    {
+     "key": "free_alanine",
+     "value": 450.45,
+     "unit": "mg/100 g",
+     "sd": 16.93,
+     "quote": "Sweet Ala 5.95 ± 0.19 a 2.71 ± 0.27 a 457.79 ± 18.18 b 450.45 ± 16.93 b"
+    },
+    {
+     "key": "free_glycine",
+     "value": 80.97,
+     "unit": "mg/100 g",
+     "sd": 3.57,
+     "quote": "Sweet Gly 1.43 ± 0.25 a 0.93 ± 0.11 a 97.71 ± 2.09 c 80.97 ± 3.57 b"
+    },
+    {
+     "key": "free_glutamine",
+     "value": 86.62,
+     "unit": "mg/100 g",
+     "sd": 13.2,
+     "quote": "Sweet Gln 0.00 ± 0.00 a 5.04 ± 0.47 a 2,070.91 ± 167.63 b 86.62 ± 13.20 a"
+    },
+    {
+     "key": "free_proline",
+     "value": 186.61,
+     "unit": "mg/100 g",
+     "sd": 3.15,
+     "quote": "Sweet Pro 1.03 ± 0.06 a 1.72 ± 0.27 a 304.62 ± 2.26 c 186.61 ± 3.15 b"
+    },
+    {
+     "key": "free_serine",
+     "value": 455.76,
+     "unit": "mg/100 g",
+     "sd": 76.09,
+     "quote": "Sweet Ser 0.00 ± 0.00 a 0.00 ± 0.00 a 401.96 ± 43.15 b 455.76 ± 76.09 b"
+    },
+    {
+     "key": "free_threonine",
+     "value": 135.98,
+     "unit": "mg/100 g",
+     "sd": 17.17,
+     "quote": "Sweet, E Thr 0.00 ± 0.00 a 0.49 ± 0.84 a 83.13 ± 7.80 b 135.98 ± 17.17 c"
+    },
+    {
+     "key": "free_arginine",
+     "value": 32.86,
+     "unit": "mg/100 g",
+     "sd": 0.85,
+     "quote": "Bitter Arg 18.17 ± 1.48 a 19.48 ± 0.20 a 18.14 ± 3.01 a 32.86 ± 0.85 b"
+    },
+    {
+     "key": "free_histidine",
+     "value": 14.8,
+     "unit": "mg/100 g",
+     "sd": 1.24,
+     "quote": "Bitter, E His 1.38 ± 1.19 a 0.00 ± 0.00 a 66.59 ± 4.68 c 14.80 ± 1.24 b"
+    },
+    {
+     "key": "free_isoleucine",
+     "value": 165.46,
+     "unit": "mg/100 g",
+     "sd": 9.99,
+     "quote": "Bitter, E Ile 4.25 ± 0.49 a 0.66 ± 0.08 a 157.74 ± 5.10 b 165.46 ± 9.99 b"
+    },
+    {
+     "key": "free_leucine",
+     "value": 93.17,
+     "unit": "mg/100 g",
+     "sd": 5.24,
+     "quote": "Bitter, E Leu 10.59 ± 1.11 a 1.49 ± 1.10 a 116.00 ± 5.03 c 93.17 ± 5.24 b"
+    },
+    {
+     "key": "free_methionine",
+     "value": 0,
+     "unit": "mg/100 g",
+     "sd": 0,
+     "quote": "Bitter, E Met 3.57 ± 0.43 b 0.24 ± 0.41 a 2.72 ± 0.36 b 0.00 ± 0.00 a"
+    },
+    {
+     "key": "free_phenylalanine",
+     "value": 61.61,
+     "unit": "mg/100 g",
+     "sd": 5.98,
+     "quote": "Bitter, E Phe 10.93 ± 0.77 a 0.91 ± 0.07 a 153.23 ± 7.05 c 61.61 ± 5.98 b"
+    },
+    {
+     "key": "free_tyrosine",
+     "value": 54.56,
+     "unit": "mg/100 g",
+     "sd": 3.21,
+     "quote": "Bitter Tyr 4.79 ± 0.34 a 1.52 ± 0.40 a 4.13 ± 0.89 a 54.56 ± 3.21 b"
+    },
+    {
+     "key": "free_valine",
+     "value": 155.98,
+     "unit": "mg/100 g",
+     "sd": 3.2,
+     "quote": "Bitter, E Val 4.46 ± 0.61 a 1.52 ± 0.27 a 170.27 ± 5.77 c 155.98 ± 3.20 b"
+    },
+    {
+     "key": "free_asparagine",
+     "value": 238.92,
+     "unit": "mg/100 g",
+     "sd": 5.04,
+     "quote": "Tasteless Asn 1.79 ± 0.11 a 2.30 ± 0.27 a 306.71 ± 7.01 c 238.92 ± 5.04 b"
+    },
+    {
+     "key": "free_lysine",
+     "value": 23.79,
+     "unit": "mg/100 g",
+     "sd": 1.78,
+     "quote": "Tasteless, E Lys 3.02 ± 0.34 a 1.24 ± 0.08 a 73.46 ± 10.57 c 23.79 ± 1.78 b"
+    },
+    {
+     "key": "free_tryptophan",
+     "value": 26.2,
+     "unit": "mg/100 g",
+     "sd": 3.27,
+     "quote": "Tasteless, E Trp 5.50 ± 0.32 a 0.00 ± 0.00 a 62.26 ± 10.94 c 26.20 ± 3.27 b"
+    }
+   ]
+  },
+  {
+   "id": "davila-2022/powder2-sugars-acids-nucleotides",
+   "kind": "taste_compounds",
+   "material": "commercial_product",
+   "basis": "dry_weight",
+   "locator": "Table 1, column 'Mushroom powder 2'",
+   "record": {
+    "method": "HPLC-UV; commercial A. bisporus mushroom powder 2 (Phillips Farms, air dried)"
+   },
+   "rows": [
+    {
+     "key": "glucose",
+     "value": 62.27,
+     "unit": "mg/g",
+     "sd": 1.25,
+     "quote": "Glucose 15.78 ± 0.18 b 3.43 ± 0.21 a 62.27 ± 1.25 d 38.75 ± 1.01 c"
+    },
+    {
+     "key": "fructose",
+     "value": 4.3,
+     "unit": "mg/g",
+     "sd": 0.5,
+     "quote": "Fructose 14.46 ± 0.54 d 8.19 ± 0.10 c 4.30 ± 0.50 a 5.58 ± 0.13 b"
+    },
+    {
+     "key": "sucrose",
+     "value": 34.83,
+     "unit": "mg/g",
+     "sd": 0.25,
+     "quote": "Sucrose 25.25 ± 0.38 b 9.95 ± 0.03 a 34.83 ± 0.25 c 44.00 ± 0.15 d"
+    },
+    {
+     "key": "mannitol",
+     "value": 55.77,
+     "unit": "mg/g",
+     "sd": 1.09,
+     "quote": "Mannitol 1.48 ± 0.04 a 2.89 ± 0.02 b 55.77 ± 1.09 c 69.48 ± 0.18 d"
+    },
+    {
+     "key": "ribose",
+     "value": 8.1,
+     "unit": "mg/g",
+     "sd": 0.21,
+     "quote": "Ribose 1.86 ± 0.05 a 3.64 ± 0.13 b 8.10 ± 0.21 d 6.90 ± 0.22 c"
+    },
+    {
+     "key": "malic_acid",
+     "value": 1.54,
+     "unit": "mg/g",
+     "sd": 0.09,
+     "quote": "Malic acid 0.38 ± 0.02 b 0.13 ± 0.01 a 1.54 ± 0.09 c 1.91 ± 0.10 d"
+    },
+    {
+     "key": "acetic_acid",
+     "value": 2.77,
+     "unit": "mg/g",
+     "sd": 0.16,
+     "quote": "Acetic acid 0.53 ± 0.03 a 0.57 ± 0.04 a 2.77 ± 0.16 b 3.54 ± 0.23 c"
+    },
+    {
+     "key": "oxalic_acid",
+     "value": 3,
+     "unit": "mg/g",
+     "sd": 0.19,
+     "quote": "Oxalic acid 0.59 ± 0.02 a 0.75 ± 0.05 a 3.00 ± 0.19 b 4.82 ± 0.13 c"
+    },
+    {
+     "key": "fumaric_acid",
+     "value": 0.1,
+     "unit": "mg/g",
+     "sd": 0.01,
+     "quote": "Fumaric acid 0.01 ± 0.00 a 0.00 ± 0.00 a 0.10 ± 0.01 b 0.15 ± 0.01 c"
+    },
+    {
+     "key": "citric_acid",
+     "value": 1.11,
+     "unit": "mg/g",
+     "sd": 0.08,
+     "quote": "Citric acid 0.28 ± 0.02 a 0.36 ± 0.02 a 1.11 ± 0.08 b 1.86 ± 0.14 c"
+    },
+    {
+     "key": "5_imp",
+     "value": 0.21,
+     "unit": "mg/g",
+     "sd": 0.02,
+     "quote": "5′-IMP 0.03 ± 0.00 a 0.02 ± 0.00 a 0.21 ± 0.02 c 0.14 ± 0.00 b"
+    },
+    {
+     "key": "5_gmp",
+     "value": 0.75,
+     "unit": "mg/g",
+     "sd": 0.07,
+     "quote": "5′-GMP 0.05 ± 0.00 a 0.02 ± 0.00 a 0.75 ± 0.07 b 1.08 ± 0.07 c"
+    },
+    {
+     "key": "5_amp",
+     "value": 0.19,
+     "unit": "mg/g",
+     "sd": 0.01,
+     "quote": "5′-AMP 0.17 ± 0.01 b 0.04 ± 0.00 a 0.19 ± 0.01 b 0.36 ± 0.02 c"
+    },
+    {
+     "key": "5_cmp",
+     "value": 0.66,
+     "unit": "mg/g",
+     "sd": 0.05,
+     "quote": "5′-CMP 0.04 ± 0.00 a 0.02 ± 0.00 a 0.66 ± 0.05 c 0.24 ± 0.01 b"
+    },
+    {
+     "key": "5_ump",
+     "value": 0.29,
+     "unit": "mg/g",
+     "sd": 0.03,
+     "quote": "5′-UMP 0.03 ± 0.00 a 0.01 ± 0.00 a 0.29 ± 0.03 b 0.29 ± 0.02 b"
+    }
+   ]
+  },
+  {
+   "id": "davila-2022/powder2-free-amino-acids",
+   "kind": "taste_compounds",
+   "material": "commercial_product",
+   "basis": "dry_weight",
+   "locator": "Table 2, column 'Mushroom powder 2'",
+   "record": {
+    "method": "GC-MS (arginine by HPLC-UV); commercial A. bisporus mushroom powder 2 (Phillips Farms, air dried)"
+   },
+   "rows": [
+    {
+     "key": "free_aspartic_acid",
+     "value": 271.5,
+     "unit": "mg/100 g",
+     "sd": 27.95,
+     "quote": "Umami Asp 1.82 ± 0.18 a 2.66 ± 0.09 a 271.50 ± 27.95 b 672.05 ± 48.82 c"
+    },
+    {
+     "key": "free_glutamic_acid",
+     "value": 1430.3,
+     "unit": "mg/100 g",
+     "sd": 104.64,
+     "quote": "Umami Glu 4.90 ± 0.70 a 3.62 ± 0.23 a 1,430.30 ± 104.64 c 1,094.77 ± 124.81 b"
+    },
+    {
+     "key": "free_alanine",
+     "value": 457.79,
+     "unit": "mg/100 g",
+     "sd": 18.18,
+     "quote": "Sweet Ala 5.95 ± 0.19 a 2.71 ± 0.27 a 457.79 ± 18.18 b 450.45 ± 16.93 b"
+    },
+    {
+     "key": "free_glycine",
+     "value": 97.71,
+     "unit": "mg/100 g",
+     "sd": 2.09,
+     "quote": "Sweet Gly 1.43 ± 0.25 a 0.93 ± 0.11 a 97.71 ± 2.09 c 80.97 ± 3.57 b"
+    },
+    {
+     "key": "free_glutamine",
+     "value": 2070.91,
+     "unit": "mg/100 g",
+     "sd": 167.63,
+     "quote": "Sweet Gln 0.00 ± 0.00 a 5.04 ± 0.47 a 2,070.91 ± 167.63 b 86.62 ± 13.20 a"
+    },
+    {
+     "key": "free_proline",
+     "value": 304.62,
+     "unit": "mg/100 g",
+     "sd": 2.26,
+     "quote": "Sweet Pro 1.03 ± 0.06 a 1.72 ± 0.27 a 304.62 ± 2.26 c 186.61 ± 3.15 b"
+    },
+    {
+     "key": "free_serine",
+     "value": 401.96,
+     "unit": "mg/100 g",
+     "sd": 43.15,
+     "quote": "Sweet Ser 0.00 ± 0.00 a 0.00 ± 0.00 a 401.96 ± 43.15 b 455.76 ± 76.09 b"
+    },
+    {
+     "key": "free_threonine",
+     "value": 83.13,
+     "unit": "mg/100 g",
+     "sd": 7.8,
+     "quote": "Sweet, E Thr 0.00 ± 0.00 a 0.49 ± 0.84 a 83.13 ± 7.80 b 135.98 ± 17.17 c"
+    },
+    {
+     "key": "free_arginine",
+     "value": 18.14,
+     "unit": "mg/100 g",
+     "sd": 3.01,
+     "quote": "Bitter Arg 18.17 ± 1.48 a 19.48 ± 0.20 a 18.14 ± 3.01 a 32.86 ± 0.85 b"
+    },
+    {
+     "key": "free_histidine",
+     "value": 66.59,
+     "unit": "mg/100 g",
+     "sd": 4.68,
+     "quote": "Bitter, E His 1.38 ± 1.19 a 0.00 ± 0.00 a 66.59 ± 4.68 c 14.80 ± 1.24 b"
+    },
+    {
+     "key": "free_isoleucine",
+     "value": 157.74,
+     "unit": "mg/100 g",
+     "sd": 5.1,
+     "quote": "Bitter, E Ile 4.25 ± 0.49 a 0.66 ± 0.08 a 157.74 ± 5.10 b 165.46 ± 9.99 b"
+    },
+    {
+     "key": "free_leucine",
+     "value": 116,
+     "unit": "mg/100 g",
+     "sd": 5.03,
+     "quote": "Bitter, E Leu 10.59 ± 1.11 a 1.49 ± 1.10 a 116.00 ± 5.03 c 93.17 ± 5.24 b"
+    },
+    {
+     "key": "free_methionine",
+     "value": 2.72,
+     "unit": "mg/100 g",
+     "sd": 0.36,
+     "quote": "Bitter, E Met 3.57 ± 0.43 b 0.24 ± 0.41 a 2.72 ± 0.36 b 0.00 ± 0.00 a"
+    },
+    {
+     "key": "free_phenylalanine",
+     "value": 153.23,
+     "unit": "mg/100 g",
+     "sd": 7.05,
+     "quote": "Bitter, E Phe 10.93 ± 0.77 a 0.91 ± 0.07 a 153.23 ± 7.05 c 61.61 ± 5.98 b"
+    },
+    {
+     "key": "free_tyrosine",
+     "value": 4.13,
+     "unit": "mg/100 g",
+     "sd": 0.89,
+     "quote": "Bitter Tyr 4.79 ± 0.34 a 1.52 ± 0.40 a 4.13 ± 0.89 a 54.56 ± 3.21 b"
+    },
+    {
+     "key": "free_valine",
+     "value": 170.27,
+     "unit": "mg/100 g",
+     "sd": 5.77,
+     "quote": "Bitter, E Val 4.46 ± 0.61 a 1.52 ± 0.27 a 170.27 ± 5.77 c 155.98 ± 3.20 b"
+    },
+    {
+     "key": "free_asparagine",
+     "value": 306.71,
+     "unit": "mg/100 g",
+     "sd": 7.01,
+     "quote": "Tasteless Asn 1.79 ± 0.11 a 2.30 ± 0.27 a 306.71 ± 7.01 c 238.92 ± 5.04 b"
+    },
+    {
+     "key": "free_lysine",
+     "value": 73.46,
+     "unit": "mg/100 g",
+     "sd": 10.57,
+     "quote": "Tasteless, E Lys 3.02 ± 0.34 a 1.24 ± 0.08 a 73.46 ± 10.57 c 23.79 ± 1.78 b"
+    },
+    {
+     "key": "free_tryptophan",
+     "value": 62.26,
+     "unit": "mg/100 g",
+     "sd": 10.94,
+     "quote": "Tasteless, E Trp 5.50 ± 0.32 a 0.00 ± 0.00 a 62.26 ± 10.94 c 26.20 ± 3.27 b"
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "rejected": [
+  {
+   "what": "Table 3 proximate composition (protein 23.88% and 19.90%, factor 4.38)",
+   "why": "headed '% dry matter', but moisture is one of the parts and the parts add up to 100%, so the true basis is unclear"
+  },
+  {
+   "what": "Mycelium sample",
+   "why": "a rice-grown product from another maker; the paper does not name the species"
+  },
+  {
+   "what": "Aaa, Aba, Orn and aIle",
+   "why": "not taste-active according to the source"
+  }
+ ]
+}

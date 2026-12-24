@@ -1,0 +1,54 @@
+{
+ "source": {
+  "id": "mohammadi-2026",
+  "kind": "journal",
+  "authors": "Mohammadi M, Gisbert E, Taherzadeh MJ, Soufiani AM",
+  "year": 2026,
+  "title": "A mechanistic comparison of in vitro protein digestibility of fungal and conventional feed ingredients in rainbow trout (Oncorhynchus mykiss) across different production size classes",
+  "venue": "Fish Physiology and Biochemistry 52(6), 216",
+  "doi": "10.1007/s10695-026-01841-7",
+  "url": "https://doi.org/10.1007/s10695-026-01841-7",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13848298/fullTextXML",
+  "funding": "University of Borås (open access funding); one author is affiliated with Millow AB, a mycelium food company"
+ },
+ "sets": [
+  {
+   "id": "mohammadi-2026/dry",
+   "kind": "composition",
+   "material": "mycelium",
+   "basis": "dry_weight",
+   "locator": "Table 1, row R. oligosporus, crude fat and crude protein columns; basis in the table heading",
+   "record": {
+    "strain_or_product": "R. oligosporus grown at the University of Borås, 4 L bioreactor, glucose and yeast extract medium, oven-dried at 70 °C; strain not stated",
+    "protein_method": "Kjeldahl",
+    "nitrogen_factor": "not stated (the paper says ingredient-specific factors were used and does not give them)"
+   },
+   "rows": [
+    {
+     "key": "fat",
+     "value": 5.06,
+     "unit": "%",
+     "quote": "R. oligosporus | 3.17 | 10.10 | 5.06 | 37.53"
+    },
+    {
+     "key": "protein",
+     "value": 37.53,
+     "unit": "%",
+     "quote": "R. oligosporus | 3.17 | 10.10 | 5.06 | 37.53"
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "rejected": [
+  {
+   "what": "Ash 10.10 % and moisture 3.17 %",
+   "why": "The heading gives the dry basis only for protein and fat, so the basis of ash is not printed."
+  },
+  {
+   "what": "Degree of hydrolysis with trout enzymes",
+   "why": "Measured with fish enzymes for feed; says nothing about people."
+  }
+ ]
+}

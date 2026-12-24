@@ -1,0 +1,64 @@
+{
+  "reader": "verifier (final reading of the wording); numbers read blind by an earlier verifier",
+  "read_at": "https://nutrition.ansci.illinois.edu/sites/nutrition.ansci.illinois.edu/files/4.%20Clark%20et%20al.%20Fermentation%20and%20DIAAS,%20FST,%20Feb.%202022.pdf",
+  "sets": {
+    "clark-2022/fermented-child": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "FermentIQ protein, a shiitake-fermented pea-rice protein concentrate blend; strain not stated",
+        "reference_pattern": "FAO, 2013, child (6 mo–3 yr)",
+        "age_group": "young child (6 mo–3 yr)",
+        "digestibility_method": "in pigs: PDCAAS from standardized total tract digestibility of crude protein, DIAAS from standardized ileal digestibility of amino acids",
+        "subjects": "nine castrated male pigs, 10 weeks of age, T-cannula in the distal ileum; 7 observations for the fermented protein",
+        "funding": "no funding statement; five authors are employed by MycoTechnology, Inc. and own its stock, another owns stock, and Acree, Lavin, Bailey and Stein received research grants from MycoTechnology, Inc."
+      },
+      "rows": {
+        "pdcaas": {
+          "value": 91,
+          "unit": "%",
+          "quote": "PDCAAS % 86a (SAA) 91a (Lys) 101a (SAA) 108a (Lys)"
+        },
+        "diaas": {
+          "value": 86,
+          "unit": "%",
+          "quote": "DIAAS, % 70b (SAA) 86a (Lys) 82a (SAA) 102b (Lys)"
+        }
+      },
+      "record_agrees": true
+    },
+    "clark-2022/fermented-adult": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "FermentIQ protein, a shiitake-fermented pea-rice protein concentrate blend; strain not stated",
+        "reference_pattern": "FAO, 2013, older child, adolescent, and adult",
+        "age_group": "older child, adolescent, and adult (3+ years)",
+        "digestibility_method": "in pigs: PDCAAS from standardized total tract digestibility of crude protein, DIAAS from standardized ileal digestibility of amino acids",
+        "subjects": "nine castrated male pigs, 10 weeks of age, T-cannula in the distal ileum; 7 observations for the fermented protein",
+        "funding": "no funding statement; five authors are employed by MycoTechnology, Inc. and own its stock, another owns stock, and Acree, Lavin, Bailey and Stein received research grants from MycoTechnology, Inc."
+      },
+      "rows": {
+        "pdcaas": {
+          "value": 108,
+          "unit": "%",
+          "quote": "PDCAAS % 86a (SAA) 91a (Lys) 101a (SAA) 108a (Lys)"
+        },
+        "diaas": {
+          "value": 102,
+          "unit": "%",
+          "quote": "DIAAS, % 70b (SAA) 86a (Lys) 82a (SAA) 102b (Lys)"
+        }
+      },
+      "record_agrees": true
+    }
+  },
+  "facts": {
+    "clark-2022/fermented-limiting": {
+      "found": true,
+      "value": "First limiting amino acid for both age groups (FAO 2013 patterns): lysine in the shiitake-fermented pea and rice protein blend, sulphur amino acids in the unfermented blend",
+      "quote": "The first limiting AA when compared with the AA requirements was SAA and Lys for unfermented protein and fermented protein, respectively, for both age groups.",
+      "agrees": true
+    }
+  }
+}

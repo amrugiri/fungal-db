@@ -1,0 +1,19 @@
+{
+  "id": "dolatabadi-2013",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": true,
+  "checked_at": "2026-12-23",
+  "findings": [
+    "Reprint confirmed. The thesis PDF (https://pure.uva.nl/ws/files/2339980/154992_Dolatabadi_thesis_with_cover.pdf, 195 pages, 14.9 MB) has a contents entry 'Chapter 2 Diversity and delimitation of Rhizopus microsporus 21'. The chapter opens with the same title, the same four authors in the same order (Somayeh Dolatabadi, Grit Walther, A.H.G. Gerrits van den Ende, G. Sybren de Hoog) and the line 'Fungal Diversity 64: 145-163', then the abstract ('48 isolates from the reference collection of the CBS-KNAW Fungal Biodiversity Centre'). The strings used by the source's facts ('Based on these results the varieties of Rhizopus microsporus are reduced to synonyms', 'Hyphae hyaline, broad (5-15 µm)...', the Saito 1905 line 'Abt. 2, 14: 626', the var. oligosporus line) occur in the thesis text. I did not compare the whole chapter with the journal PDF, so a silent difference elsewhere in the text is not excluded.",
+    "Crossref (10.1007/s13225-013-0229-6): title, four authors and pages 145-163 agree. Published online 2013-04-09, issued 2013-04; the print issue is Fungal Diversity 64(1), 2014-01. The source's year 2013 matches Crossref 'issued' (online date); a reader using the print volume would write 2014.",
+    "Crossref has no update-to or updated-by on this DOI, and the query works?filter=updates:<doi> returns 0 records. No retraction, correction or expression of concern found.",
+    "The thesis is a repository copy, not the journal's own page; the source file records that in its locators. First author Dolatabadi is the thesis author and the same person.",
+    "Peer review: The publisher's journal page could not be read (403 or a redirect to an identity-provider URL; not bypassed), so peer review is not confirmed from the journal's own wording. It is set true because this is an established publisher journal and Crossref types the record journal-article."
+  ]
+}

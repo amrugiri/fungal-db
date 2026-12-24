@@ -1,0 +1,17 @@
+{
+  "id": "ge-2015-flammulina",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": true,
+  "checked_at": "2026-12-23",
+  "findings": [
+    "Crossref API returns 404 for 10.13346/j.mycosystema.150080 (Chinese DOI not held), so Crossref update checks could not be run.",
+    "Resolved on the journal page (manu40.magtech.com.cn). English title matches exactly; year 2015 (published 2015-07-15), Mycosystema 34(4): 589-603, same DOI.",
+    "The English author field did not load on the page; first author matched from the Chinese byline 葛再伟 (Ge Zaiwei), first of four authors in the same order as the record. The page shows no retraction, correction or concern, but its abstract and reference fields were unfilled template placeholders, so this is weaker evidence than a Crossref check."
+  ]
+}

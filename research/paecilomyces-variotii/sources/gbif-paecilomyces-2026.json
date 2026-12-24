@@ -1,0 +1,44 @@
+{
+ "source": {
+  "id": "gbif-paecilomyces-2026",
+  "kind": "taxonomy_db",
+  "authors": "GBIF Secretariat",
+  "year": 2026,
+  "title": "Paecilomyces variotii Bainier",
+  "venue": "GBIF Backbone Taxonomy, read 2026-12-23",
+  "doi": null,
+  "url": "https://www.gbif.org/species/2598185",
+  "access": "full_text",
+  "read_at": "https://api.gbif.org/v1/species/2598185",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "gbif-paecilomyces-2026/name",
+   "field": "accepted_name",
+   "value": "Paecilomyces variotii Bainier",
+   "record": {
+    "authority": "GBIF Backbone Taxonomy"
+   },
+   "quote": "\"scientificName\":\"Paecilomyces variotii Bainier\" … \"taxonomicStatus\":\"ACCEPTED\"",
+   "locator": "species/2598185"
+  },
+  {
+   "id": "gbif-paecilomyces-2026/lineage",
+   "field": "lineage",
+   "value": "Fungi, Ascomycota, Eurotiomycetes, Eurotiales, Paecilomyces",
+   "record": {
+    "rank": "kingdom, phylum, class, order, genus"
+   },
+   "quote": "\"kingdom\":\"Fungi\",\"phylum\":\"Ascomycota\",\"order\":\"Eurotiales\",\"family\":\"Aspergillaceae\",\"genus\":\"Paecilomyces\" … \"class\":\"Eurotiomycetes\"",
+   "locator": "species/2598185"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Family Aspergillaceae",
+   "why": "The 2020 revision of the order puts Paecilomyces in Thermoascaceae; see houbraken-2020."
+  }
+ ]
+}

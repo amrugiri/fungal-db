@@ -1,0 +1,24 @@
+{
+  "reader": "verifier, final reading",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3411791/fullTextXML",
+  "sets": {
+    "maddi-2012/wild-type": {
+      "material": "mycelium",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "wild type; strain number not stated",
+        "conditions": "Vegetative hyphae at the edge of a colony; medium, temperature and age not stated for this measurement (cells were routinely grown on Vogel's agar medium supplemented with 2% sucrose)",
+        "method": "Photographs of the hyphae; diameter of 20 hyphae measured and averaged; the meaning of +/− is not stated"
+      },
+      "rows": {
+        "hypha_diameter": {
+          "value": 7.5,
+          "unit": "µm",
+          "quote": "The diameter of Δham-7 hyphae was 3.9+/−0.6 µm while the wild type hyphae had a diameter of 7.5+/−0.9 µm."
+        }
+      },
+      "read_on": "2026-12-23-final"
+    }
+  },
+  "facts": {}
+}

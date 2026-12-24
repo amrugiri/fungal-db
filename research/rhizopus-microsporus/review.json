@@ -1,0 +1,83 @@
+{
+  "rejected": {
+    "wikandari-2023/wet": "19.44% protein on a wet basis cannot be relied on: the paper's own amino acids add up to about 39 g per 100 g, so the biomass would have to be at least half dry matter, yet it was only drained on a screen and washed, and no moisture is printed.",
+    "christy-2026/medium-a-minerals": "The mould was deliberately overloaded with all four minerals in a factorial test, so 5,855 mg calcium and 9,624.5 mg phosphorus per 100 g describe the test medium and would mislead as a nutrition label.",
+    "christy-2026/medium-c-minerals": "The mould was deliberately given high zinc, iron and phosphorus in a factorial test, so these values describe the test medium and would mislead as a nutrition label; the fact christy-2026/minerals already tells this story.",
+    "nisrina-2026/nugget": "The source does not print the basis; fresh weight was inferred. Held back until the source or its authors confirm it."
+  },
+  "notes": [
+    "DISAGREEMENT, protein of dried mycelium: zwinkels-2026 gives 35.9 g/100 g with factor 4.4 and mohammadi-2026 gives 37.53% with a factor it does not print, so the two cannot be ranked.",
+    "DISAGREEMENT, total amino acids in dry mycelium: wang-2023-digestibility gives 37.61 and wang-2024-oat 39.07 g/100 g for CBS 112586, while the amino acids in zwinkels-2026 add up to about 30 g/100 g for CBS 338.62.",
+    "DISAGREEMENT, amino acid shares: for the same strain in the same type of reactor, histidine is 3.08% of total amino acids in wang-2023-digestibility and 1.57% in wang-2024-oat, and lysine is 10.18% and 8.4%.",
+    "DISAGREEMENT, fat in dry mycelium: wikandari-2023 gives 1.56% and mohammadi-2026 gives 5.06%, on different growth media.",
+    "DISAGREEMENT, minerals: on glucose media, zinc is 6.45 mg/100 g dry weight in christy-2026 (medium X) and 19.76 in wang-2024-oat, and calcium is 378.9 and 612.5, because mineral content follows the medium.",
+    "DISAGREEMENT, digestibility of the mycelium: 45.48% with pepsin only (wikandari-2023) and 77.9% with pepsin, trypsin and chymotrypsin (zwinkels-2026) come from different methods and must not be compared.",
+    "DISAGREEMENT, spore size: hartanti-2015 gives a length of 2.7 to 6.4 µm over 35 tempeh isolates, while jennessen-2008 gives mean lengths of 7.0 to 8.9 µm for the three R. oligosporus strains on file.",
+    "DISAGREEMENT, sporangiophore length: 38.8 to 267.0 µm in tempeh isolates (hartanti-2015) and up to 400 µm in the soil strain CBS 699.68 (dolatabadi-2013).",
+    "DISAGREEMENT, toxins: none of six R. oligosporus strains made rhizoxins or rhizonins (jennessen-2005), but a tempe and sufu starter from Vietnam held R. microsporus with toxin-making bacteria (lackner-2011), so the finding holds for the strains tested, not for every starter.",
+    "DISAGREEMENT, names: dolatabadi-2013 and GBIF treat R. oligosporus as a synonym of R. microsporus, while jennessen-2008 finds that its spores set it apart.",
+    "Pepsin-only digestibility needs a note on the page: in nisrina-2026 the same test gave chicken nuggets only 49.72%, so 46.34% for the mycoprotein nugget is a low-reading method, not proof of poor protein.",
+    "zwinkels-2026, protein factor: 35.9 g/100 g uses 4.4, while the authors' own data for this mould give 3.7, so the figure may overstate true protein.",
+    "zwinkels-2026, PDCAAS 0.76: it is 8.3 / 8.5 for tryptophan times 77.9% digestibility, with protein as nitrogen x 4.4, a test-tube digestibility and the FAO 2013 pattern for children of 0.5 to 3 years; the authors say this pattern is not the basis for regulatory protein claims, and another nitrogen factor would change the score.",
+    "zwinkels-2026, limiting amino acid: tryptophan is right, but the gap to the pattern (8.3 against 8.5) is no larger than the printed standard deviation of 0.2.",
+    "mohammadi-2026 stays because its missing factor is recorded, but it should not be the headline protein value while zwinkels-2026 states its factor.",
+    "wang-2023-digestibility and wang-2024-oat, amino acid profiles: a share of total amino acids is neither a weight nor a protein basis, so not_applicable is right; show the unit, and never score these values against a reference pattern given per gram of protein.",
+    "wang-2023-digestibility: methionine and cysteine were measured without the protective oxidation step used by zwinkels-2026, so they may read low.",
+    "wang-2024-oat, oat-grown mycelium: the printed essential total is 46.5%, but the seven essential amino acids listed add up to 44.98%; the paper does not explain the gap.",
+    "nisrina-2026, basis: fresh weight is an inference, not printed; moisture stands in the same table and the authors work out servings directly from the 18.50% protein, and other species' files treat such tables of finished foods the same way.",
+    "nisrina-2026, nugget protein: 18.50% belongs to a recipe with bread, starches and seasoning, its factor is not stated, and it says nothing about the protein content of the mould itself.",
+    "nisrina-2026, springiness: 0.67 to 0.68 covers seven recipes and has no unit; it is kept as the only printed texture number for a mycoprotein food, and must not be compared with the 33.3% in fernandez-2025.",
+    "christy-2026/medium-x-minerals is kept as the middle level of the test, but it is still a trial medium and not a typical food composition.",
+    "fernandez-2025: both sets name the bean, the oat and the fungus, which is enough; the values describe bean cakes and must not be shown as the taste or texture of the mould.",
+    "hartanti-2015/sizes covers 35 isolates of the whole complex, 32 of them like var. oligosporus and three like other varieties; for the spores of the tempeh mould, jennessen-2008 is the better source because it measured at least 150 spores per strain.",
+    "schipper-1984 stays a draft because peer review in 1984 is not established; dolatabadi-2013, hartanti-2015 and jennessen-2008 cover the same structures.",
+    "The two EU documents say 'not novel' because of past use in tempeh; they are not approvals, and neither names a strain.",
+    "LADDER: composition has solid proof (zwinkels-2026, wang-2023-digestibility, wang-2024-oat, mohammadi-2026). Tested has proof in the burger of wimbasara-2025, and in the nugget of nisrina-2026. Approved has no proof.",
+    "LADDER, on sale: a tempeh page that names R. oligosporus on its ingredient list proves that a food made with the species can be bought, but the food is soybean tempeh, not mycoprotein, and the page must say so; tempehplant-2026 is the stronger proof because it shows a price, while tofurky-2023 is a trade sheet from 2023.",
+    "SETTLED WORDING: facts first marked as not agreeing were reworded to what the reader found and read again by a fresh reader; no number was in dispute, so no third reading of a set was needed."
+  ],
+  "cautions": {
+    "zwinkels-2026/protein": {
+      "note": "Counted as nitrogen × 4.4. The authors' own data for this mould give 3.7, so this may overstate true protein."
+    },
+    "zwinkels-2026/protein-quality": {
+      "note": "A different nitrogen factor would change this score. It uses the FAO 2013 pattern for children of 0.5 to 3 years, which the authors say is not the basis for protein claims on labels."
+    },
+    "zwinkels-2026/limiting": {
+      "note": "The gap is no larger than the measurement's own spread."
+    },
+    "mohammadi-2026/dry": {
+      "note": "The paper does not say how it turned nitrogen into protein."
+    },
+    "wikandari-2023/digestibility": {
+      "note": "Tested with pepsin alone, which reads low. Do not compare it with tests that use more enzymes."
+    },
+    "nisrina-2026/nugget-digestibility": {
+      "note": "Tested with pepsin alone, which reads low: chicken nuggets scored only 49.72% in the same test."
+    },
+    "nisrina-2026/nugget-springiness": {
+      "note": "One range covering seven recipes, printed without a unit."
+    },
+    "fernandez-2025/faba-cooked-texture": {
+      "note": "Describes a cake of beans held together by the mould, not the mould itself."
+    },
+    "fernandez-2025/faba-oat-liking": {
+      "note": "Describes a cake of beans and oats held together by the mould, not the mould itself."
+    },
+    "fernandez-2025/faba-taste": {
+      "note": "Describes bean and oat cakes, not the mould itself."
+    },
+    "christy-2026/medium-x-minerals": {
+      "note": "Minerals follow the growth medium. This was a trial medium, not a typical food."
+    },
+    "tempehplant-2026/product": {
+      "note": "This is soybean tempeh: beans with the mould growing on them, not mycoprotein."
+    },
+    "tofurky-2023/product": {
+      "note": "This is soybean tempeh: beans with the mould growing on them, not mycoprotein."
+    },
+    "jennessen-2005/toxins-oligosporus": {
+      "note": "This holds for the strains tested. A starter culture from Vietnam did carry toxin-making bacteria."
+    }
+  }
+}

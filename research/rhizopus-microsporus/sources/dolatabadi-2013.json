@@ -1,0 +1,126 @@
+{
+ "source": {
+  "id": "dolatabadi-2013",
+  "kind": "journal",
+  "authors": "Dolatabadi S, Walther G, Gerrits van den Ende AHG, de Hoog GS",
+  "year": 2013,
+  "title": "Diversity and delimitation of Rhizopus microsporus",
+  "venue": "Fungal Diversity 64, 145-163",
+  "doi": "10.1007/s13225-013-0229-6",
+  "url": "https://doi.org/10.1007/s13225-013-0229-6",
+  "access": "full_text",
+  "read_at": "https://pure.uva.nl/ws/files/2339980/154992_Dolatabadi_thesis_with_cover.pdf",
+  "funding": null
+ },
+ "sets": [
+  {
+   "id": "dolatabadi-2013/hyphae",
+   "kind": "dimensions",
+   "material": "mycelium",
+   "basis": "not_applicable",
+   "locator": "Description of the species, PDF p. 43 (thesis p. 41): the paper as reprinted in chapter 2 of the author's thesis",
+   "record": {
+    "strain_or_product": "R. microsporus CBS 699.68, from soil, Ukraine (not a tempeh strain)",
+    "conditions": "malt extract agar, 30 °C",
+    "method": "species description; slides mounted in water; instrument for hyphae not stated"
+   },
+   "rows": [
+    {
+     "key": "hypha_diameter",
+     "min": 5,
+     "max": 15,
+     "unit": "µm",
+     "quote": "Hyphae hyaline, broad (5–15 µm), ribbon-like, irregularly branched and aseptate to sparsely septate."
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "dolatabadi-2013/accepted-name",
+   "field": "accepted_name",
+   "value": "Rhizopus microsporus Tiegh., with all its varieties reduced to synonyms",
+   "record": {
+    "authority": "Tiegh."
+   },
+   "quote": "Based on these results the varieties of Rhizopus microsporus are reduced to synonyms.",
+   "locator": "Abstract, PDF p. 24; name in Taxonomy, PDF pp. 42-43"
+  },
+  {
+   "id": "dolatabadi-2013/synonym-oligosporus",
+   "field": "synonym",
+   "value": "Rhizopus oligosporus Saito 1905",
+   "quote": "= Rhizopus oligosporus Saito, Zentbl. Bakt. ParasitKde, Abt. 2, 14: 626. 1905",
+   "locator": "Taxonomy, PDF p. 42"
+  },
+  {
+   "id": "dolatabadi-2013/synonym-variety",
+   "field": "synonym",
+   "value": "Rhizopus microsporus var. oligosporus (Saito) Schipper & Stalpers 1984",
+   "quote": "≡ Rhizopus microsporus Tiegh. var. oligosporus (Saito) Schipper & Stalpers, Stud. Mycol. 25: 31. 1984.",
+   "locator": "Taxonomy, PDF p. 42"
+  },
+  {
+   "id": "dolatabadi-2013/synonym-rhizopodiformis",
+   "field": "synonym",
+   "value": "Rhizopus rhizopodiformis (Cohn) Zopf 1890",
+   "quote": "≡ Rhizopus rhizopodiformis (Cohn) Zopf, in Schenk, Handb. Bot. 4: 587. 1890",
+   "locator": "Taxonomy, PDF p. 42"
+  },
+  {
+   "id": "dolatabadi-2013/synonym-chinensis",
+   "field": "synonym",
+   "value": "Rhizopus chinensis Saito 1904",
+   "quote": "= Rhizopus chinensis Saito, Zentbl. Bakt. ParasitKde, Abt. 2, 13: 156. 1904",
+   "locator": "Taxonomy, PDF p. 42"
+  },
+  {
+   "id": "dolatabadi-2013/synonym-azygosporus",
+   "field": "synonym",
+   "value": "Rhizopus azygosporus G.F. Yuan & S.C. Jong 1984",
+   "quote": "≡ Rhizopus azygosporus G.F. Yuan & S.C. Jong, Mycotaxon 20: 398. 1984.",
+   "locator": "Taxonomy, PDF p. 43"
+  },
+  {
+   "id": "dolatabadi-2013/hyphae-shape",
+   "field": "morphology",
+   "value": "Hyphae are colourless, broad, ribbon-like and irregularly branched, with no cross-walls or only a few",
+   "record": {
+    "structure": "hyphae"
+   },
+   "quote": "Hyphae hyaline, broad (5–15 µm), ribbon-like, irregularly branched and aseptate to sparsely septate.",
+   "locator": "Description of the species (CBS 699.68), PDF p. 43"
+  },
+  {
+   "id": "dolatabadi-2013/rhizoids",
+   "field": "morphology",
+   "value": "Rhizoids are simple, colourless to pale brown, and sit where stolons and sporangiophores meet",
+   "record": {
+    "structure": "rhizoids"
+   },
+   "quote": "Rhizoids simple, hyaline to pale brown, occurring at the junctions of the stolons and sporangiophores (nodal).",
+   "locator": "Description of the species (CBS 699.68), PDF p. 43"
+  },
+  {
+   "id": "dolatabadi-2013/sporangiophores",
+   "field": "morphology",
+   "value": "In strain CBS 699.68 sporangiophores stand on stolons opposite the rhizoids, often in pairs, mostly unbranched, up to 400 µm long and 10 µm wide",
+   "record": {
+    "structure": "sporangiophores"
+   },
+   "quote": "Sporangiophores borne on stolons opposite rhizoids. Sporangiophores up to 400 µm in length, 10 µm wide, mostly unbranched, brown to dark brown, often in pairs",
+   "locator": "Description of the species (CBS 699.68), PDF p. 43"
+  },
+  {
+   "id": "dolatabadi-2013/colony",
+   "field": "morphology",
+   "value": "Colonies are woolly and white at first, then turn pale brownish grey",
+   "record": {
+    "structure": "colony"
+   },
+   "quote": "Colonies woolly and initially white on MEA at 30 °C, quickly becoming pale (brownish) grey",
+   "locator": "Description of the species (CBS 699.68), PDF p. 43"
+  }
+ ],
+ "rejected": []
+}

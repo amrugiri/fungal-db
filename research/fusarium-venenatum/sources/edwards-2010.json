@@ -1,0 +1,69 @@
+{
+  "source": {
+    "id": "edwards-2010",
+    "kind": "journal",
+    "authors": "Edwards DG, Cummings JH",
+    "year": 2010,
+    "title": "The protein quality of mycoprotein",
+    "venue": "Proceedings of the Nutrition Society 69 (OCE4), E331",
+    "doi": "10.1017/S0029665110001400",
+    "url": "https://doi.org/10.1017/S0029665110001400",
+    "access": "full_text",
+    "read_at": "https://www.cambridge.org/core/journals/proceedings-of-the-nutrition-society/article/protein-quality-of-mycoprotein/442F6CBA18C7C41E085D20A5DC71D4B3/core-reader",
+    "funding": null
+  },
+  "sets": [
+    {
+      "id": "edwards-2010/pdcaas",
+      "kind": "protein_quality",
+      "material": "biomass_ingredient",
+      "basis": "not_applicable",
+      "locator": "Last paragraph of the text",
+      "record": {
+        "strain_or_product": "mycoprotein (Quorn ingredient, RNA reduced)",
+        "reference_pattern": "WHO (2007) Technical Report Series 935 (cited as reference 3); age group not stated",
+        "age_group": "not stated",
+        "digestibility_method": "small-bowel nitrogen digestibility in ileostomy subjects, lowered by the authors for possible glucosamine nitrogen uptake",
+        "subjects": "5 female ileostomy subjects",
+        "funding": "not stated"
+      },
+      "rows": [
+        {
+          "key": "pdcaas",
+          "value": 0.996,
+          "unit": "",
+          "quote": "Using this more cautious figure gives a PDCAAS of 0.996, confirming the high protein quality of mycoprotein."
+        },
+        {
+          "key": "digestibility",
+          "value": 86,
+          "unit": "%",
+          "quote": "Therefore, the true protein digestibility may have been a little lower at around 86%."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "edwards-2010/limiting",
+      "field": "limiting_amino_acid",
+      "value": "Methionine and cysteine",
+      "record": {
+        "reference_pattern": "WHO (2007) Technical Report Series 935",
+        "material": "biomass_ingredient"
+      },
+      "quote": "Methionine and cysteine are the first limiting amino acids in mycoprotein",
+      "locator": "Last paragraph of the text"
+    }
+  ],
+  "rejected": [
+    {
+      "what": "Digestibility 78%",
+      "why": "Belongs to Udall et al. 1984, which this text cites and calls an underestimate; not measured here."
+    },
+    {
+      "what": "PDCAAS \"in excess of 1.0\"",
+      "why": "The authors give no number and prefer the cautious 0.996."
+    }
+  ]
+}

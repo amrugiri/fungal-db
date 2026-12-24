@@ -1,0 +1,39 @@
+{
+ "source": {
+  "id": "xue-2025",
+  "kind": "journal",
+  "authors": "Xue C, Shen J, Song J, Yang J, Zhang S, Wang J",
+  "year": 2025,
+  "title": "Pulmonary infection caused by Schizophyllum commune: a case study",
+  "venue": "Frontiers in Medicine 12, 1475896",
+  "doi": "10.3389/fmed.2025.1475896",
+  "url": "https://doi.org/10.3389/fmed.2025.1475896",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12206706/fullTextXML",
+  "funding": "none received, as declared"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "xue-2025/airways",
+   "field": "safety_note",
+   "value": "The fungus can infect people, though this is uncommon. It mainly affects the airways, after its spores are breathed in.",
+   "record": {
+    "material": "airborne spores"
+   },
+   "quote": "The associated mycotic infections mainly targets the respiratory tract, owing to the fact that the pathogen releases basidiospores into the atmosphere which are subsequently inhaled (2).",
+   "locator": "Discussion, first paragraph; 'uncommon' in the Introduction"
+  },
+  {
+   "id": "xue-2025/healthy-people",
+   "field": "safety_note",
+   "value": "People with normal immunity are rarely affected, but they can be.",
+   "record": {
+    "material": "airborne spores"
+   },
+   "quote": "It not yet clear which people are susceptible to S. commune, although people without previous underlying diseases and immunodeficiencies can still be affected. [...] While immunocompetent individuals are rarely affected, prolonged humidifier use may aerosolize environmental fungi",
+   "locator": "Discussion, first paragraph"
+  }
+ ],
+ "rejected": []
+}

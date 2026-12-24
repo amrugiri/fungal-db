@@ -1,0 +1,19 @@
+{
+  "reader": "verifier (second reader, blind); facts re-read against the source, with the draft open, in a final wording read (Claude agent)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11993488/fullTextXML",
+  "sets": {},
+  "facts": {
+    "lehmbeck-2025/toxins": {
+      "found": true,
+      "value": "Wild-type strains have the potential to produce aflatoxins, cyclopiazonic acid and 3-nitropropionic acid. The industrial lineage reviewed lost the aflatoxin and cyclopiazonic acid gene clusters in one deletion and the 3-nitropropionic acid genes npaA and npaB in another",
+      "quote": "A. oryzae wild-type strains have the potential to produce three different mycotoxins (aflatoxins (AFL), cyclopiazonic acid (CPA), and 3-nitropropionic acid (3-NPA)). … a strain (BECh1) that contained a large chromosomal deletion comprising both AFL and CPA gene clusters … this A. oryzae lineage contains an additional large deletion that encompasses the 3-NPA biosynthetic genes npaA and npaB, thereby rendering the strains unable to produce any mycotoxin.",
+      "agrees": true
+    },
+    "lehmbeck-2025/enzymes": {
+      "found": true,
+      "value": "Table 2 lists eight GRAS notices for proteins, all enzymes, produced in the A. oryzae lineage; the first row is aspartic proteinase, GRN 34 (2000)",
+      "quote": "Proteins produced in the A. oryzae lineage that have obtained FDA GRAS status in the USA … Aspartic proteinase | GRN 34 (2000)",
+      "agrees": true
+    }
+  }
+}

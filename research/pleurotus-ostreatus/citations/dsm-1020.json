@@ -1,0 +1,16 @@
+{
+  "id": "dsm-1020",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2026-12-23",
+  "findings": [
+    "Page opens (HTTP 200) and is the exact strain: 'Pleurotus ostreatus (Jacquin:Fr.) Kummer', DSM No. 1020. Strain designation on the page: VII, other collection number ATCC 34673, country of origin unknown.",
+    "The page prints no publication year; 2026 is the read year, so year is marked true on that basis. The HTML title tag is the generic 'Details - Leibniz Institute DSMZ'; the heading carries the strain."
+  ]
+}

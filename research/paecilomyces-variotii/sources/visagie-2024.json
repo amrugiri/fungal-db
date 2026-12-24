@@ -1,0 +1,41 @@
+{
+ "source": {
+  "id": "visagie-2024",
+  "kind": "journal",
+  "authors": "Visagie CM, Cruywagen EM, Duong TA",
+  "year": 2024,
+  "title": "A new Paecilomyces from wooden utility poles in South Africa",
+  "venue": "Fungal Systematics and Evolution",
+  "doi": "10.3114/fuse.2024.13.10",
+  "url": "https://doi.org/10.3114/fuse.2024.13.10",
+  "access": "full_text",
+  "read_at": "https://fuse-journal.org/images/Issues/Vol13Art10.pdf",
+  "funding": "NRF, TPCP and THRIP/DTI (South Africa); EU Horizon 2020"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "visagie-2024/ex-type",
+   "field": "strain",
+   "value": "CBS 102.74, listed as the ex-type strain, also held as NRRL 1116 and CECT 2803",
+   "record": {
+    "collection": "CBS (Westerdijk), NRRL, CECT",
+    "number": "CBS 102.74 = NRRL 1116 = CECT 2803",
+    "used_for": "listed as the ex-type strain"
+   },
+   "quote": "Ex-type: CBS 102.74 = DTO 032-I8 = DTO 280-D5 = CECT 2803 = NRRL 1116. … We were unable to confirm the existence of holotype material.",
+   "locator": "Species list, Paecilomyces variotii, p. 174"
+  },
+  {
+   "id": "visagie-2024/genomes",
+   "field": "accepted_name",
+   "value": "P. variotii is an accepted species, but some public genomes filed under its name belong to P. paravariotii or P. formosus",
+   "record": {
+    "authority": "Visagie et al. 2024"
+   },
+   "quote": "Two genomes (JANCMN01 & JAROOX01) were deposited as P. variotii, but clearly belongs to the recently described P. paravariotii (Urquhart & Idnurm 2023). Two other genomes (BAUL01 & JAPVCB01) deposited as P. variotii should be renamed as P. formosus.",
+   "locator": "Results, p. 171"
+  }
+ ],
+ "rejected": []
+}

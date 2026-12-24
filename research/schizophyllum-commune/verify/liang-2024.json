@@ -1,0 +1,68 @@
+{
+  "reader": "verifier (second reader, blind)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11653506/fullTextXML",
+  "sets": {
+    "liang-2024/hyphae": {
+      "material": "mycelium",
+      "basis": "not_applicable",
+      "record": {
+        "material": "mycelium",
+        "strain_or_product": "L1 strain, isolated from Lanzhou lily bulbs",
+        "conditions": "Potato dextrose agar (PDA), 25°C",
+        "method": "Microscope (Carl Zeiss)"
+      },
+      "rows": {
+        "hypha_diameter": {
+          "min": 1.03,
+          "max": 3.06,
+          "unit": "μm",
+          "quote": "Morphological identification showed that the mycelia of the pathogen were white and villous, with septate, branched, and acicular bodies, obvious lock-shaped joints, and uneven thickness ranging from 1.03 to 3.06 μm wide."
+        }
+      }
+    },
+    "liang-2024/spores": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "material": "fruiting_body",
+        "strain_or_product": "L1 strain, isolated from Lanzhou lily bulbs",
+        "conditions": "Fruiting bodies formed on PDA at 25°C; spores collected on the petri dish lid above the pileus",
+        "method": "Microscope (Carl Zeiss)"
+      },
+      "rows": {
+        "spore_length": {
+          "min": 4.6,
+          "max": 7.2,
+          "unit": "μm",
+          "quote": "The spores were colorless and cylindrical, with an oblique tip and a size of 4.6–7.2 μm × 2.2–2.7 μm (Figure 3O)."
+        },
+        "spore_width": {
+          "min": 2.2,
+          "max": 2.7,
+          "unit": "μm",
+          "quote": "The spores were colorless and cylindrical, with an oblique tip and a size of 4.6–7.2 μm × 2.2–2.7 μm (Figure 3O)."
+        }
+      }
+    }
+  },
+  "facts": {
+    "liang-2024/gills": {
+      "found": true,
+      "value": "Gills narrow, linear, non-uniform, white or grey-white, radiating from the base with unequal length, split lengthwise along the edge",
+      "record": {
+        "structure": "gills"
+      },
+      "quote": "The gills were narrow, linear, non-uniform, white or grey-white, rewinding and radiating from the base with unequal length and longitudinally split along the edge.",
+      "agrees": true
+    },
+    "liang-2024/clamps": {
+      "found": true,
+      "value": "Mycelia septate and branched, with obvious lock-shaped joints (the paper does not use the words clamp connection)",
+      "record": {
+        "structure": "hyphae (lock-shaped joints)"
+      },
+      "quote": "with septate, branched, and acicular bodies, obvious lock-shaped joints",
+      "agrees": true
+    }
+  }
+}

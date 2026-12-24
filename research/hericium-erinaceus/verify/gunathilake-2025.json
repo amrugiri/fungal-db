@@ -1,0 +1,167 @@
+{
+  "reader": "source-verifier, blind second reading",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12692627/fullTextXML",
+  "sets": {
+    "gunathilake-2025/amino-acids-per-protein": {
+      "material": "fruiting_body",
+      "basis": "per_g_protein",
+      "record": {
+        "strain_or_product": "Freeze-dried Lion's Mane powder (LMP), average particle size 43 μm, from fresh mushrooms of XOTIC Mushrooms Farm, Melbourne, Australia; strain not stated",
+        "hydrolysis_method": "not stated"
+      },
+      "rows": {
+        "histidine": {
+          "value": 11.69,
+          "unit": "mg/g Protein",
+          "quote": "Histidine | 11.69 | 18 | 64.94"
+        },
+        "isoleucine": {
+          "value": 24.68,
+          "unit": "mg/g Protein",
+          "quote": "Isoleucine | 24.68 | 31 | 79.60"
+        },
+        "leucine": {
+          "value": 52.6,
+          "unit": "mg/g Protein",
+          "quote": "Leucine | 52.60 | 63 | 83.49"
+        },
+        "lysine": {
+          "value": 51.95,
+          "unit": "mg/g Protein",
+          "quote": "Lysine | 51.95 | 52 | 99.90"
+        },
+        "phenylalanine_tyrosine": {
+          "value": 50.65,
+          "unit": "mg/g Protein",
+          "quote": "Phenylalanine + Tyrosine | 50.65 | 46 | 110.11"
+        },
+        "threonine": {
+          "value": 40.26,
+          "unit": "mg/g Protein",
+          "quote": "Threonine | 40.26 | 27 | 149.11"
+        },
+        "valine": {
+          "value": 34.42,
+          "unit": "mg/g Protein",
+          "quote": "Valine | 34.42 | 43 | 80.04"
+        }
+      }
+    },
+    "gunathilake-2025/dessert-c2": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Oat milk dessert: Control with 2% iota-carrageenan, no LMP; heated to 72 °C for 30 min, poured into cups, cooled and stored at 4 °C for 24 h",
+        "instrument": "Texture Analyser TA.XT plus (Stable Micro Systems), P/25 probe",
+        "test_settings": "compression mode; test speed 0.25 mm/s, pre- and post-test speeds 5 mm/s, trigger force 0.049 N; 25 °C; n = 3",
+        "comparison_samples": "C1, C2, G1, G2, 2.5LMPC1, 5LMPC1, 2.5LMPC2, 5LMPC2, 2.5LMPG2, 5LMPG2"
+      },
+      "rows": {
+        "hardness": {
+          "value": 99.54,
+          "unit": "g",
+          "sd": 5.08,
+          "quote": "C2 | 99.54 ± 5.08 c | 99.89 ± 0.22 a | 0.45 ± 0.02 de | 44.20 ± 1.82 d"
+        },
+        "springiness": {
+          "value": 99.89,
+          "unit": "%",
+          "sd": 0.22,
+          "quote": "C2 | 99.54 ± 5.08 c | 99.89 ± 0.22 a | 0.45 ± 0.02 de | 44.20 ± 1.82 d"
+        },
+        "cohesiveness": {
+          "value": 0.45,
+          "unit": "none",
+          "sd": 0.02,
+          "quote": "C2 | 99.54 ± 5.08 c | 99.89 ± 0.22 a | 0.45 ± 0.02 de | 44.20 ± 1.82 d"
+        },
+        "gumminess": {
+          "value": 44.2,
+          "unit": "g",
+          "sd": 1.82,
+          "quote": "C2 | 99.54 ± 5.08 c | 99.89 ± 0.22 a | 0.45 ± 0.02 de | 44.20 ± 1.82 d"
+        }
+      }
+    },
+    "gunathilake-2025/dessert-2.5lmpc2": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Oat milk dessert: 2.5% LMP with 2% iota-carrageenan; heated to 72 °C for 30 min, poured into cups, cooled and stored at 4 °C for 24 h",
+        "instrument": "Texture Analyser TA.XT plus (Stable Micro Systems), P/25 probe",
+        "test_settings": "compression mode; test speed 0.25 mm/s, pre- and post-test speeds 5 mm/s, trigger force 0.049 N; 25 °C; n = 3",
+        "comparison_samples": "C1, C2, G1, G2, 2.5LMPC1, 5LMPC1, 2.5LMPC2, 5LMPC2, 2.5LMPG2, 5LMPG2"
+      },
+      "rows": {
+        "hardness": {
+          "value": 117.78,
+          "unit": "g",
+          "sd": 6.17,
+          "quote": "2.5LMPC2 | 117.78 ± 6.17 b | 100.25 ± 0.24 a | 0.82 ± 0.03 a | 97.04 ± 5.67 a"
+        },
+        "springiness": {
+          "value": 100.25,
+          "unit": "%",
+          "sd": 0.24,
+          "quote": "2.5LMPC2 | 117.78 ± 6.17 b | 100.25 ± 0.24 a | 0.82 ± 0.03 a | 97.04 ± 5.67 a"
+        },
+        "cohesiveness": {
+          "value": 0.82,
+          "unit": "none",
+          "sd": 0.03,
+          "quote": "2.5LMPC2 | 117.78 ± 6.17 b | 100.25 ± 0.24 a | 0.82 ± 0.03 a | 97.04 ± 5.67 a"
+        },
+        "gumminess": {
+          "value": 97.04,
+          "unit": "g",
+          "sd": 5.67,
+          "quote": "2.5LMPC2 | 117.78 ± 6.17 b | 100.25 ± 0.24 a | 0.82 ± 0.03 a | 97.04 ± 5.67 a"
+        }
+      }
+    },
+    "gunathilake-2025/dessert-5lmpc2": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Oat milk dessert: 5% LMP with 2% iota-carrageenan; heated to 72 °C for 30 min, poured into cups, cooled and stored at 4 °C for 24 h",
+        "instrument": "Texture Analyser TA.XT plus (Stable Micro Systems), P/25 probe",
+        "test_settings": "compression mode; test speed 0.25 mm/s, pre- and post-test speeds 5 mm/s, trigger force 0.049 N; 25 °C; n = 3",
+        "comparison_samples": "C1, C2, G1, G2, 2.5LMPC1, 5LMPC1, 2.5LMPC2, 5LMPC2, 2.5LMPG2, 5LMPG2"
+      },
+      "rows": {
+        "hardness": {
+          "value": 132.08,
+          "unit": "g",
+          "sd": 5.03,
+          "quote": "5LMPC2 | 132.08 ± 5.03 a | 100.13 ± 0.33 a | 0.68 ± 0.05 b | 89.78 ± 6.21 b"
+        },
+        "springiness": {
+          "value": 100.13,
+          "unit": "%",
+          "sd": 0.33,
+          "quote": "5LMPC2 | 132.08 ± 5.03 a | 100.13 ± 0.33 a | 0.68 ± 0.05 b | 89.78 ± 6.21 b"
+        },
+        "cohesiveness": {
+          "value": 0.68,
+          "unit": "none",
+          "sd": 0.05,
+          "quote": "5LMPC2 | 132.08 ± 5.03 a | 100.13 ± 0.33 a | 0.68 ± 0.05 b | 89.78 ± 6.21 b"
+        },
+        "gumminess": {
+          "value": 89.78,
+          "unit": "g",
+          "sd": 6.21,
+          "quote": "5LMPC2 | 132.08 ± 5.03 a | 100.13 ± 0.33 a | 0.68 ± 0.05 b | 89.78 ± 6.21 b"
+        }
+      }
+    }
+  },
+  "facts": {
+    "gunathilake-2025/oat-dessert": {
+      "found": true,
+      "value": "Oat-milk desserts for people with dysphagia, set with gelatin or iota-carrageenan, with 2.5 or 5% (w/w) freeze-dried lion's mane powder of 43 μm; all were soft and easy to compress in the fork pressure tests",
+      "quote": "Both manual and instrumental fork pressure tests confirmed that all samples were soft and easy to compress without stickiness or deformation recovery",
+      "agrees": true
+    }
+  }
+}

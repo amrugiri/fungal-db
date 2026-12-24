@@ -1,0 +1,17 @@
+{
+  "id": "liu-2026-cadmium",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": true,
+  "checked_at": "2026-12-23",
+  "findings": [
+    "Crossref record found (type journal-article); title, first author, year agree. No update-to or updated-by field, and the Crossref filter updates:<doi> returns 0 results; Europe PMC lists no retraction or correction.",
+    "AUTHOR LIST DIFFERS, with an extra name: the record lists 5 authors (Liu P, Wang X, Chen W, Yang Y, Zhang C). Crossref, Europe PMC and the full text list 4 (Liu P, Wang X, Chen W, Yang Y). 'Zhang C' is Changbo Zhang, the Academic Editor in the PMC XML (contrib role 'Academic Editor'), not an author. Remove the fifth name.",
+    "Journal is single anonymous peer reviewed per DOAJ (MDPI AG). Toxics ISSN 2305-6304. Publication date in PMC XML: 14 Jan 2026 (issue date 10 Jan 2026); the received/accepted dates were not found in the XML."
+  ]
+}

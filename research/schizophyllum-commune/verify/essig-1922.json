@@ -1,0 +1,70 @@
+{
+  "reader": "verifier (second reader, blind)",
+  "read_at": "https://archive.org/download/morphologydevelo00essirich/morphologydevelo00essirich_djvu.txt",
+  "sets": {
+    "essig-1922/gill": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "material": "fruiting_body",
+        "strain_or_product": "not stated",
+        "conditions": "Mature sporophores; collected in the field on decayed wood, kept in moist chambers, and herbarium specimens",
+        "method": "not stated"
+      },
+      "rows": {
+        "gill_depth": {
+          "value": 3,
+          "unit": "mm",
+          "quote": "A hymenial plate may attain a depth of 3 mm., the depth depending entirely upon the number and length of the growing periods following the origin of the plate"
+        }
+      }
+    }
+  },
+  "facts": {
+    "essig-1922/size": {
+      "found": true,
+      "value": "Mature sporophores 2 mm to 5 cm long and 3 mm to 6 cm wide",
+      "record": {
+        "structure": "sporophore (fruiting body)"
+      },
+      "quote": "The size of the mature sporophores ranges from 2 mm. to 5 cm. in length and from 3 mm. to 6 cm. in width.",
+      "agrees": true
+    },
+    "essig-1922/gill-pairs": {
+      "found": true,
+      "value": "Lamellar plates are arranged in pairs with the sterile, hairy surfaces together; each plate is to a certain degree independent of the other",
+      "record": {
+        "structure": "lamellar plates (gills)"
+      },
+      "quote": "They are arranged in pairs; each pair, with the sterile, hairy surfaces together, giving the appearance of a lamella. Each plate, however, is independent of the other to a certain degree, and may vary from it in size and shape.",
+      "agrees": true
+    },
+    "essig-1922/hair-cover": {
+      "found": true,
+      "value": "The hyphal covering of the pileus is 1.5 to 2.5 mm deep",
+      "record": {
+        "structure": "hyphal covering of the pileus"
+      },
+      "quote": "The depth of the hyphal covering varies from 1.5 to 2.5 mm.",
+      "agrees": true
+    },
+    "essig-1922/stem": {
+      "found": true,
+      "value": "Usually but not always present; 1 mm to 2 or 3 cm long, rarely more than half a centimeter wide",
+      "record": {
+        "structure": "stipe"
+      },
+      "quote": "A stipe is usually, but not always, present. [...] The length varies from 1 mm. to 2 or 3 cm. The form is cylindrical. The stipe rarely attains a width of more than half a centimeter.",
+      "agrees": true
+    },
+    "essig-1922/splitting": {
+      "found": true,
+      "value": "Specimens kept moist from the first are split only slightly; those alternately wetted and dried are split farther toward the stipe ends of the gills",
+      "record": {
+        "structure": "pileus margin and gills"
+      },
+      "quote": "This marginal splitting is doubtless to some extent hygroscopic, as specimens kept moist from the first are split only slightly, while those subjected to alternate wetting and drying are split farther toward the stipe ends of the ' ' gills, ' ' dividing the pileus as well as the hymenium into narrow finger-like projections",
+      "agrees": true
+    }
+  }
+}

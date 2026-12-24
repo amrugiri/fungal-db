@@ -1,0 +1,90 @@
+{
+ "source": {
+  "id": "essig-1922",
+  "kind": "journal",
+  "authors": "Essig FM",
+  "year": 1922,
+  "title": "The morphology, development, and economic aspects of Schizophyllum commune Fries",
+  "venue": "University of California Publications in Botany 7(14), 447-498",
+  "doi": "10.5962/bhl.title.56663",
+  "url": "https://archive.org/details/morphologydevelo00essirich",
+  "access": "full_text",
+  "read_at": "https://archive.org/download/morphologydevelo00essirich/morphologydevelo00essirich_djvu.txt",
+  "funding": null
+ },
+ "sets": [
+  {
+   "id": "essig-1922/gill",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "p. 454, description of the lamellar plates: the greatest depth a plate may reach",
+   "record": {
+    "strain_or_product": "field specimens, fruiting bodies grown on infected wood in moist chambers, and herbarium specimens",
+    "conditions": "mature fruiting bodies",
+    "method": "not stated"
+   },
+   "rows": [
+    {
+     "key": "gill_depth",
+     "value": 3,
+     "unit": "mm",
+     "quote": "A hymenial plate may attain a depth of 3 mm., the depth depending entirely upon the number and length of the growing periods following the origin of the plate"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "essig-1922/size",
+   "field": "morphology",
+   "value": "Mature fruiting bodies are 2 mm to 5 cm long and 3 mm to 6 cm wide.",
+   "record": {
+    "structure": "whole fruiting body"
+   },
+   "quote": "The size of the mature sporophores ranges from 2 mm. to 5 cm. in length and from 3 mm. to 6 cm. in width.",
+   "locator": "p. 453"
+  },
+  {
+   "id": "essig-1922/gill-pairs",
+   "field": "morphology",
+   "value": "Each gill is a pair of plates with their sterile, hairy sides together; each plate is partly independent of the other.",
+   "record": {
+    "structure": "gills"
+   },
+   "quote": "They are arranged in pairs; each pair, with the sterile, hairy surfaces together, giving the appearance of a lamella. Each plate, however, is independent of the other to a certain degree, and may vary from it in size and shape.",
+   "locator": "p. 454"
+  },
+  {
+   "id": "essig-1922/hair-cover",
+   "field": "morphology",
+   "value": "The hair cover on the cap is 1.5 to 2.5 mm deep.",
+   "record": {
+    "structure": "cap surface"
+   },
+   "quote": "The depth of the hyphal covering varies from 1.5 to 2.5 mm.",
+   "locator": "p. 453"
+  },
+  {
+   "id": "essig-1922/stem",
+   "field": "morphology",
+   "value": "A stem is usually but not always present, 1 mm to 2 or 3 cm long and rarely more than half a centimetre wide.",
+   "record": {
+    "structure": "stem"
+   },
+   "quote": "A stipe is usually, but not always, present. [...] The length varies from 1 mm. to 2 or 3 cm. The form is cylindrical. The stipe rarely attains a width of more than half a centimeter.",
+   "locator": "p. 453"
+  },
+  {
+   "id": "essig-1922/splitting",
+   "field": "morphology",
+   "value": "Fruiting bodies kept moist are split only slightly; those that are wetted and dried in turn split further towards the stem.",
+   "record": {
+    "structure": "cap margin and gills"
+   },
+   "quote": "This marginal splitting is doubtless to some extent hygroscopic, as specimens kept moist from the first are split only slightly, while those subjected to alternate wetting and drying are split farther toward the stipe ends of the ' ' gills, ' ' dividing the pileus as well as the hymenium into narrow finger-like projections",
+   "locator": "p. 460"
+  }
+ ],
+ "rejected": []
+}

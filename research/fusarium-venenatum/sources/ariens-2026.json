@@ -1,0 +1,627 @@
+{
+  "source": {
+    "id": "ariens-2026",
+    "kind": "journal",
+    "authors": "Ariëns RMC, Polanowska K, Somhorst D, Boudewijn A, Pouvreau L, de Jong GAH, Bastiaan-Net S",
+    "year": 2026,
+    "title": "In vitro protein digestibility and colonic fermentation of mycoprotein-based meat analogues",
+    "venue": "Current Research in Food Science 13, 101488",
+    "doi": "10.1016/j.crfs.2026.101488",
+    "url": "https://doi.org/10.1016/j.crfs.2026.101488",
+    "access": "full_text",
+    "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13334399/fullTextXML",
+    "funding": "EU Horizon 2020 / BBI JU PLENITUDE, grant 838104. One author employed by ENOUGH BV, which made the products."
+  },
+  "sets": [
+    {
+      "id": "ariens-2026/biomass-child",
+      "kind": "protein_quality",
+      "material": "biomass_ingredient",
+      "basis": "not_applicable",
+      "locator": "Results, \"Digestibility of ABUNDA mycoprotein\", and Table 1 (Child row, limiting amino acid)",
+      "record": {
+        "strain_or_product": "ABUNDA mycoprotein biomass (ENOUGH), not heat-treated for RNA reduction",
+        "reference_pattern": "FAO requirements, child (the methods say children 3-10 years; they cite the 2013 FAO report for the pattern and a \"FAO 2023 report\" for the reference protein)",
+        "age_group": "child",
+        "digestibility_method": "in vitro, INFOGEST 2.0 static digestion with methanol precipitation (ivDIAAS); sulphur amino acids, tyrosine and tryptophan are a proxy from mean digestibility",
+        "subjects": "none (in vitro, n = 2)",
+        "funding": "EU Horizon 2020 PLENITUDE (838104); one author employed by ENOUGH BV, the maker"
+      },
+      "rows": [
+        {
+          "key": "diaas",
+          "value": 83,
+          "unit": "%",
+          "sd": 3,
+          "quote": "an ivTD of 79 ± 3% (Fig. 2C) and an ivDIAAS score of 83 ± 3% and 97 ± 4% for child and adult respectively"
+        },
+        {
+          "key": "digestibility",
+          "value": 79,
+          "unit": "%",
+          "sd": 3,
+          "quote": "a simulated in vitro digestion was performed which indicated an ivTD of 79 ± 3% (Fig. 2C)"
+        }
+      ]
+    },
+    {
+      "id": "ariens-2026/biomass-adult",
+      "kind": "protein_quality",
+      "material": "biomass_ingredient",
+      "basis": "not_applicable",
+      "locator": "Results, \"Digestibility of ABUNDA mycoprotein\", and Table 1 (Adult row, limiting amino acid)",
+      "record": {
+        "strain_or_product": "ABUNDA mycoprotein biomass (ENOUGH), not heat-treated for RNA reduction",
+        "reference_pattern": "FAO requirements, adult (the methods cite the 2013 FAO report for the pattern and a \"FAO 2023 report\" for the reference protein)",
+        "age_group": "adult",
+        "digestibility_method": "in vitro, INFOGEST 2.0 static digestion with methanol precipitation (ivDIAAS); sulphur amino acids, tyrosine and tryptophan are a proxy from mean digestibility",
+        "subjects": "none (in vitro, n = 2)",
+        "funding": "EU Horizon 2020 PLENITUDE (838104); one author employed by ENOUGH BV, the maker"
+      },
+      "rows": [
+        {
+          "key": "diaas",
+          "value": 97,
+          "unit": "%",
+          "sd": 4,
+          "quote": "an ivTD of 79 ± 3% (Fig. 2C) and an ivDIAAS score of 83 ± 3% and 97 ± 4% for child and adult respectively"
+        }
+      ]
+    },
+    {
+      "id": "ariens-2026/chicken-hot-child",
+      "kind": "protein_quality",
+      "material": "test_product",
+      "basis": "not_applicable",
+      "locator": "Table 2, Myco Chicken hot-eat, Child row: the product score is the lowest (rate-limiting) amino acid; digestibility (ivTD) in the Results text on Fig. 4",
+      "record": {
+        "strain_or_product": "Myco Chicken hot-eat (chicken-type fillet, 80.1% mycoprotein, pan-baked)",
+        "reference_pattern": "FAO requirements, child (the methods say children 3-10 years; they cite the 2013 FAO report for the pattern and a \"FAO 2023 report\" for the reference protein)",
+        "age_group": "child",
+        "digestibility_method": "in vitro, INFOGEST 2.0 static digestion with methanol precipitation (ivDIAAS); sulphur amino acids, tyrosine and tryptophan are a proxy from mean digestibility",
+        "subjects": "none (in vitro, n = 2)",
+        "funding": "EU Horizon 2020 PLENITUDE (838104); one author employed by ENOUGH BV, the maker"
+      },
+      "rows": [
+        {
+          "key": "diaas",
+          "value": 85,
+          "unit": "%",
+          "sd": 6,
+          "quote": "Child | 85% ± 6% | 151% ± 4% | 111% ± 3% | 106% ± 2% | 134% ± 3% | 139% ± 3% | 141% ± 5% | 119% ± 4% | 138% ± 5%"
+        },
+        {
+          "key": "digestibility",
+          "value": 79,
+          "unit": "%",
+          "sd": 3,
+          "quote": "the chicken-type meat analogues (79% ± 3% and 82% ± 4% for hot-eat and cold-eat respectively)"
+        }
+      ]
+    },
+    {
+      "id": "ariens-2026/chicken-hot-adult",
+      "kind": "protein_quality",
+      "material": "test_product",
+      "basis": "not_applicable",
+      "locator": "Table 2, Myco Chicken hot-eat, Adult row: the product score is the lowest (rate-limiting) amino acid; digestibility (ivTD) in the Results text on Fig. 4",
+      "record": {
+        "strain_or_product": "Myco Chicken hot-eat (chicken-type fillet, 80.1% mycoprotein, pan-baked)",
+        "reference_pattern": "FAO requirements, adult (the methods cite the 2013 FAO report for the pattern and a \"FAO 2023 report\" for the reference protein)",
+        "age_group": "adult",
+        "digestibility_method": "in vitro, INFOGEST 2.0 static digestion with methanol precipitation (ivDIAAS); sulphur amino acids, tyrosine and tryptophan are a proxy from mean digestibility",
+        "subjects": "none (in vitro, n = 2)",
+        "funding": "EU Horizon 2020 PLENITUDE (838104); one author employed by ENOUGH BV, the maker"
+      },
+      "rows": [
+        {
+          "key": "diaas",
+          "value": 106,
+          "unit": "%",
+          "sd": 2,
+          "quote": "Adult | 106% ± 2% | 161% ± 4% | 121% ± 3% | 126% ± 3% | 166% ± 4% | 150% ± 4% | 181% ± 7% | 140% ± 5% | 175% ± 6%"
+        }
+      ]
+    },
+    {
+      "id": "ariens-2026/chicken-cold-child",
+      "kind": "protein_quality",
+      "material": "test_product",
+      "basis": "not_applicable",
+      "locator": "Table 2, Myco Chicken cold-eat, Child row: the product score is the lowest (rate-limiting) amino acid; digestibility (ivTD) in the Results text on Fig. 4",
+      "record": {
+        "strain_or_product": "Myco Chicken cold-eat (chicken-type fillet, 73.7% mycoprotein)",
+        "reference_pattern": "FAO requirements, child (the methods say children 3-10 years; they cite the 2013 FAO report for the pattern and a \"FAO 2023 report\" for the reference protein)",
+        "age_group": "child",
+        "digestibility_method": "in vitro, INFOGEST 2.0 static digestion with methanol precipitation (ivDIAAS); sulphur amino acids, tyrosine and tryptophan are a proxy from mean digestibility",
+        "subjects": "none (in vitro, n = 2)",
+        "funding": "EU Horizon 2020 PLENITUDE (838104); one author employed by ENOUGH BV, the maker"
+      },
+      "rows": [
+        {
+          "key": "diaas",
+          "value": 89,
+          "unit": "%",
+          "sd": 6,
+          "quote": "Child | 89% ± 6% | 150% ± 6% | 106% ± 3% | 98% ± 4% | 131% ± 9% | 142% ± 8% | 135% ± 7% | 140% ± 7% | 139% ± 6%"
+        },
+        {
+          "key": "digestibility",
+          "value": 82,
+          "unit": "%",
+          "sd": 4,
+          "quote": "the chicken-type meat analogues (79% ± 3% and 82% ± 4% for hot-eat and cold-eat respectively)"
+        }
+      ]
+    },
+    {
+      "id": "ariens-2026/chicken-cold-adult",
+      "kind": "protein_quality",
+      "material": "test_product",
+      "basis": "not_applicable",
+      "locator": "Table 2, Myco Chicken cold-eat, Adult row: the product score is the lowest (rate-limiting) amino acid; digestibility (ivTD) in the Results text on Fig. 4",
+      "record": {
+        "strain_or_product": "Myco Chicken cold-eat (chicken-type fillet, 73.7% mycoprotein)",
+        "reference_pattern": "FAO requirements, adult (the methods cite the 2013 FAO report for the pattern and a \"FAO 2023 report\" for the reference protein)",
+        "age_group": "adult",
+        "digestibility_method": "in vitro, INFOGEST 2.0 static digestion with methanol precipitation (ivDIAAS); sulphur amino acids, tyrosine and tryptophan are a proxy from mean digestibility",
+        "subjects": "none (in vitro, n = 2)",
+        "funding": "EU Horizon 2020 PLENITUDE (838104); one author employed by ENOUGH BV, the maker"
+      },
+      "rows": [
+        {
+          "key": "diaas",
+          "value": 111,
+          "unit": "%",
+          "sd": 8,
+          "quote": "Adult | 111% ± 8% | 160% ± 7% | 115% ± 4% | 116% ± 5% | 162% ± 11% | 153% ± 8% | 173% ± 9% | 165% ± 9% | 177% ± 7%"
+        }
+      ]
+    },
+    {
+      "id": "ariens-2026/fish-flakes-child",
+      "kind": "protein_quality",
+      "material": "test_product",
+      "basis": "not_applicable",
+      "locator": "Table 2, Myco fish flakes, Child row: the product score is the lowest (rate-limiting) amino acid; digestibility (ivTD) in the Results text on Fig. 4",
+      "record": {
+        "strain_or_product": "Myco fish flakes (98.0% mycoprotein, alginate-based)",
+        "reference_pattern": "FAO requirements, child (the methods say children 3-10 years; they cite the 2013 FAO report for the pattern and a \"FAO 2023 report\" for the reference protein)",
+        "age_group": "child",
+        "digestibility_method": "in vitro, INFOGEST 2.0 static digestion with methanol precipitation (ivDIAAS); sulphur amino acids, tyrosine and tryptophan are a proxy from mean digestibility",
+        "subjects": "none (in vitro, n = 2)",
+        "funding": "EU Horizon 2020 PLENITUDE (838104); one author employed by ENOUGH BV, the maker"
+      },
+      "rows": [
+        {
+          "key": "diaas",
+          "value": 61,
+          "unit": "%",
+          "sd": 4,
+          "quote": "Child | 75% ± 3% | 119% ± 4% | 98% ± 3% | 114% ± 3% | 115% ± 6% | 102% ± 5% | 103% ± 7% | 61% ± 4% | 95% ± 4%"
+        },
+        {
+          "key": "digestibility",
+          "value": 56,
+          "unit": "%",
+          "sd": 4,
+          "quote": "Mycoprotein-based fish flakes were digested the least with 56% ± 4%"
+        }
+      ]
+    },
+    {
+      "id": "ariens-2026/fish-flakes-adult",
+      "kind": "protein_quality",
+      "material": "test_product",
+      "basis": "not_applicable",
+      "locator": "Table 2, Myco fish flakes, Adult row: the product score is the lowest (rate-limiting) amino acid; digestibility (ivTD) in the Results text on Fig. 4",
+      "record": {
+        "strain_or_product": "Myco fish flakes (98.0% mycoprotein, alginate-based)",
+        "reference_pattern": "FAO requirements, adult (the methods cite the 2013 FAO report for the pattern and a \"FAO 2023 report\" for the reference protein)",
+        "age_group": "adult",
+        "digestibility_method": "in vitro, INFOGEST 2.0 static digestion with methanol precipitation (ivDIAAS); sulphur amino acids, tyrosine and tryptophan are a proxy from mean digestibility",
+        "subjects": "none (in vitro, n = 2)",
+        "funding": "EU Horizon 2020 PLENITUDE (838104); one author employed by ENOUGH BV, the maker"
+      },
+      "rows": [
+        {
+          "key": "diaas",
+          "value": 71,
+          "unit": "%",
+          "sd": 5,
+          "quote": "Adult | 94% ± 3% | 127% ± 4% | 106% ± 3% | 136% ± 4% | 143% ± 7% | 110% ± 6% | 133% ± 9% | 71% ± 5% | 121% ± 5%"
+        }
+      ]
+    },
+    {
+      "id": "ariens-2026/burger-child",
+      "kind": "protein_quality",
+      "material": "test_product",
+      "basis": "not_applicable",
+      "locator": "Table 2, Myco burger, Child row: the product score is the lowest (rate-limiting) amino acid; digestibility (ivTD) in the Results text on Fig. 4",
+      "record": {
+        "strain_or_product": "Myco burger (40.0% mycoprotein, methylcellulose-based, pan-baked)",
+        "reference_pattern": "FAO requirements, child (the methods say children 3-10 years; they cite the 2013 FAO report for the pattern and a \"FAO 2023 report\" for the reference protein)",
+        "age_group": "child",
+        "digestibility_method": "in vitro, INFOGEST 2.0 static digestion with methanol precipitation (ivDIAAS); sulphur amino acids, tyrosine and tryptophan are a proxy from mean digestibility",
+        "subjects": "none (in vitro, n = 2)",
+        "funding": "EU Horizon 2020 PLENITUDE (838104); one author employed by ENOUGH BV, the maker"
+      },
+      "rows": [
+        {
+          "key": "diaas",
+          "value": 73,
+          "unit": "%",
+          "sd": 2,
+          "quote": "Child | 112% ± 3% | 174% ± 5% | 124% ± 2% | 118% ± 1% | 145% ± 5% | 152% ± 5% | 130% ± 3% | 73% ± 2% | 167% ± 4%"
+        },
+        {
+          "key": "digestibility",
+          "value": 92,
+          "unit": "%",
+          "sd": 2,
+          "quote": "the burger-type meat analogue was digested the most efficient with an ivTD of 92% ± 2% (Fig. 4)"
+        }
+      ]
+    },
+    {
+      "id": "ariens-2026/burger-adult",
+      "kind": "protein_quality",
+      "material": "test_product",
+      "basis": "not_applicable",
+      "locator": "Table 2, Myco burger, Adult row: the product score is the lowest (rate-limiting) amino acid; digestibility (ivTD) in the Results text on Fig. 4",
+      "record": {
+        "strain_or_product": "Myco burger (40.0% mycoprotein, methylcellulose-based, pan-baked)",
+        "reference_pattern": "FAO requirements, adult (the methods cite the 2013 FAO report for the pattern and a \"FAO 2023 report\" for the reference protein)",
+        "age_group": "adult",
+        "digestibility_method": "in vitro, INFOGEST 2.0 static digestion with methanol precipitation (ivDIAAS); sulphur amino acids, tyrosine and tryptophan are a proxy from mean digestibility",
+        "subjects": "none (in vitro, n = 2)",
+        "funding": "EU Horizon 2020 PLENITUDE (838104); one author employed by ENOUGH BV, the maker"
+      },
+      "rows": [
+        {
+          "key": "diaas",
+          "value": 86,
+          "unit": "%",
+          "sd": 2,
+          "quote": "Adult | 140% ± 4% | 185% ± 6% | 134% ± 3% | 140% ± 1% | 179% ± 7% | 164% ± 5% | 168% ± 4% | 86% ± 2% | 212% ± 5%"
+        }
+      ]
+    },
+    {
+      "id": "ariens-2026/chicken-cold-composition",
+      "kind": "composition",
+      "material": "test_product",
+      "basis": "fresh_weight",
+      "locator": "Supplementary file mmc1.pdf (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13334399/supplementaryFiles), Table S1, row for this product",
+      "record": {
+        "strain_or_product": "Myco Chicken cold-eat (chicken-type fillet, 73.7% mycoprotein); the methods say fat, carbohydrate and fibre were calculated from the recipe, the title of Table S1 says \"as indicated on product packages\"; no basis is printed",
+        "protein_method": "no protein in this set",
+        "nitrogen_factor": "no protein in this set"
+      },
+      "rows": [
+        {
+          "key": "energy",
+          "value": 165,
+          "unit": "kcal/100 g",
+          "quote": "Myco Chicken cold-eat 73.7% 165 8.8 1.2 6.5 0.9 15.49 6.61 0.85"
+        },
+        {
+          "key": "fat",
+          "value": 8.8,
+          "unit": "g/100 g",
+          "quote": "Myco Chicken cold-eat 73.7% 165 8.8 1.2 6.5 0.9 15.49 6.61 0.85"
+        },
+        {
+          "key": "saturated_fat",
+          "value": 1.2,
+          "unit": "g/100 g",
+          "quote": "Myco Chicken cold-eat 73.7% 165 8.8 1.2 6.5 0.9 15.49 6.61 0.85"
+        },
+        {
+          "key": "carbohydrate",
+          "value": 6.5,
+          "unit": "g/100 g",
+          "quote": "Myco Chicken cold-eat 73.7% 165 8.8 1.2 6.5 0.9 15.49 6.61 0.85"
+        },
+        {
+          "key": "sugars",
+          "value": 0.9,
+          "unit": "g/100 g",
+          "quote": "Myco Chicken cold-eat 73.7% 165 8.8 1.2 6.5 0.9 15.49 6.61 0.85"
+        },
+        {
+          "key": "fibre",
+          "value": 6.61,
+          "unit": "g/100 g",
+          "quote": "Myco Chicken cold-eat 73.7% 165 8.8 1.2 6.5 0.9 15.49 6.61 0.85"
+        }
+      ]
+    },
+    {
+      "id": "ariens-2026/chicken-hot-composition",
+      "kind": "composition",
+      "material": "test_product",
+      "basis": "fresh_weight",
+      "locator": "Supplementary file mmc1.pdf (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13334399/supplementaryFiles), Table S1, row for this product",
+      "record": {
+        "strain_or_product": "Myco Chicken hot-eat (chicken-type fillet, 80.1% mycoprotein); the methods say fat, carbohydrate and fibre were calculated from the recipe, the title of Table S1 says \"as indicated on product packages\"; no basis is printed",
+        "protein_method": "no protein in this set",
+        "nitrogen_factor": "no protein in this set"
+      },
+      "rows": [
+        {
+          "key": "energy",
+          "value": 149,
+          "unit": "kcal/100 g",
+          "quote": "Myco Chicken hot-eat 80.1% 149 6.8 0.9 6.9 1.1 15.59 6.56 0.46"
+        },
+        {
+          "key": "fat",
+          "value": 6.8,
+          "unit": "g/100 g",
+          "quote": "Myco Chicken hot-eat 80.1% 149 6.8 0.9 6.9 1.1 15.59 6.56 0.46"
+        },
+        {
+          "key": "saturated_fat",
+          "value": 0.9,
+          "unit": "g/100 g",
+          "quote": "Myco Chicken hot-eat 80.1% 149 6.8 0.9 6.9 1.1 15.59 6.56 0.46"
+        },
+        {
+          "key": "carbohydrate",
+          "value": 6.9,
+          "unit": "g/100 g",
+          "quote": "Myco Chicken hot-eat 80.1% 149 6.8 0.9 6.9 1.1 15.59 6.56 0.46"
+        },
+        {
+          "key": "sugars",
+          "value": 1.1,
+          "unit": "g/100 g",
+          "quote": "Myco Chicken hot-eat 80.1% 149 6.8 0.9 6.9 1.1 15.59 6.56 0.46"
+        },
+        {
+          "key": "fibre",
+          "value": 6.56,
+          "unit": "g/100 g",
+          "quote": "Myco Chicken hot-eat 80.1% 149 6.8 0.9 6.9 1.1 15.59 6.56 0.46"
+        }
+      ]
+    },
+    {
+      "id": "ariens-2026/burger-composition",
+      "kind": "composition",
+      "material": "test_product",
+      "basis": "fresh_weight",
+      "locator": "Supplementary file mmc1.pdf (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13334399/supplementaryFiles), Table S1, row for this product",
+      "record": {
+        "strain_or_product": "Myco burger (40.0% mycoprotein, methylcellulose-based); the methods say fat, carbohydrate and fibre were calculated from the recipe, the title of Table S1 says \"as indicated on product packages\"; no basis is printed",
+        "protein_method": "no protein in this set",
+        "nitrogen_factor": "no protein in this set"
+      },
+      "rows": [
+        {
+          "key": "energy",
+          "value": 246,
+          "unit": "kcal/100 g",
+          "quote": "Myco hamburger 40.0% 246 17.4 6.6 6.8 0.8 16.15 5.32 1.39"
+        },
+        {
+          "key": "fat",
+          "value": 17.4,
+          "unit": "g/100 g",
+          "quote": "Myco hamburger 40.0% 246 17.4 6.6 6.8 0.8 16.15 5.32 1.39"
+        },
+        {
+          "key": "saturated_fat",
+          "value": 6.6,
+          "unit": "g/100 g",
+          "quote": "Myco hamburger 40.0% 246 17.4 6.6 6.8 0.8 16.15 5.32 1.39"
+        },
+        {
+          "key": "carbohydrate",
+          "value": 6.8,
+          "unit": "g/100 g",
+          "quote": "Myco hamburger 40.0% 246 17.4 6.6 6.8 0.8 16.15 5.32 1.39"
+        },
+        {
+          "key": "sugars",
+          "value": 0.8,
+          "unit": "g/100 g",
+          "quote": "Myco hamburger 40.0% 246 17.4 6.6 6.8 0.8 16.15 5.32 1.39"
+        },
+        {
+          "key": "fibre",
+          "value": 5.32,
+          "unit": "g/100 g",
+          "quote": "Myco hamburger 40.0% 246 17.4 6.6 6.8 0.8 16.15 5.32 1.39"
+        }
+      ]
+    },
+    {
+      "id": "ariens-2026/fish-flakes-composition",
+      "kind": "composition",
+      "material": "test_product",
+      "basis": "fresh_weight",
+      "locator": "Supplementary file mmc1.pdf (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13334399/supplementaryFiles), Table S1, row for this product",
+      "record": {
+        "strain_or_product": "Myco fish flakes (98.0% mycoprotein, alginate-based); the methods say fat, carbohydrate and fibre were calculated from the recipe, the title of Table S1 says \"as indicated on product packages\"; no basis is printed",
+        "protein_method": "no protein in this set",
+        "nitrogen_factor": "no protein in this set"
+      },
+      "rows": [
+        {
+          "key": "energy",
+          "value": 87,
+          "unit": "kcal/100 g",
+          "quote": "Myco fish flakes 98.0% 87 1.0 0.2 8.2 1.1 12.81 6.90 0.01"
+        },
+        {
+          "key": "fat",
+          "value": 1.0,
+          "unit": "g/100 g",
+          "quote": "Myco fish flakes 98.0% 87 1.0 0.2 8.2 1.1 12.81 6.90 0.01"
+        },
+        {
+          "key": "saturated_fat",
+          "value": 0.2,
+          "unit": "g/100 g",
+          "quote": "Myco fish flakes 98.0% 87 1.0 0.2 8.2 1.1 12.81 6.90 0.01"
+        },
+        {
+          "key": "carbohydrate",
+          "value": 8.2,
+          "unit": "g/100 g",
+          "quote": "Myco fish flakes 98.0% 87 1.0 0.2 8.2 1.1 12.81 6.90 0.01"
+        },
+        {
+          "key": "sugars",
+          "value": 1.1,
+          "unit": "g/100 g",
+          "quote": "Myco fish flakes 98.0% 87 1.0 0.2 8.2 1.1 12.81 6.90 0.01"
+        },
+        {
+          "key": "fibre",
+          "value": 6.9,
+          "unit": "g/100 g",
+          "quote": "Myco fish flakes 98.0% 87 1.0 0.2 8.2 1.1 12.81 6.90 0.01"
+        }
+      ]
+    },
+    {
+      "id": "ariens-2026/chicken-cold-protein",
+      "kind": "composition",
+      "material": "test_product",
+      "basis": "fresh_weight",
+      "locator": "Supplementary file mmc1.pdf (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13334399/supplementaryFiles), Table S2, row for this product",
+      "record": {
+        "strain_or_product": "Myco Chicken cold-eat (chicken-type fillet, 73.7% mycoprotein)",
+        "protein_method": "Kjeldahl",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": [
+        {
+          "key": "protein",
+          "value": 15.6,
+          "unit": "%",
+          "quote": "Myco Chicken cold-eat 73.7% 15.6 ± 0.6"
+        }
+      ]
+    },
+    {
+      "id": "ariens-2026/chicken-hot-protein",
+      "kind": "composition",
+      "material": "test_product",
+      "basis": "fresh_weight",
+      "locator": "Supplementary file mmc1.pdf (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13334399/supplementaryFiles), Table S2, row for this product",
+      "record": {
+        "strain_or_product": "Myco Chicken hot-eat (chicken-type fillet, 80.1% mycoprotein, pan-baked)",
+        "protein_method": "Kjeldahl",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": [
+        {
+          "key": "protein",
+          "value": 15.8,
+          "unit": "%",
+          "quote": "Myco Chicken hot-eat 80.1% 15.8 ± 0.0"
+        }
+      ]
+    },
+    {
+      "id": "ariens-2026/burger-protein",
+      "kind": "composition",
+      "material": "test_product",
+      "basis": "fresh_weight",
+      "locator": "Supplementary file mmc1.pdf (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13334399/supplementaryFiles), Table S2, row for this product",
+      "record": {
+        "strain_or_product": "Myco burger (40.0% mycoprotein, methylcellulose-based, pan-baked)",
+        "protein_method": "Kjeldahl",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": [
+        {
+          "key": "protein",
+          "value": 15.1,
+          "unit": "%",
+          "quote": "Myco burger 40.0% 15.1 ± 0.2"
+        }
+      ]
+    },
+    {
+      "id": "ariens-2026/fish-flakes-protein",
+      "kind": "composition",
+      "material": "test_product",
+      "basis": "fresh_weight",
+      "locator": "Supplementary file mmc1.pdf (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13334399/supplementaryFiles), Table S2, row for this product",
+      "record": {
+        "strain_or_product": "Myco fish flakes (98.0% mycoprotein, alginate-based)",
+        "protein_method": "Kjeldahl",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": [
+        {
+          "key": "protein",
+          "value": 12.2,
+          "unit": "%",
+          "quote": "Myco fish flakes 98.0% 12.2 ± 0.6"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "ariens-2026/limiting-biomass",
+      "field": "limiting_amino_acid",
+      "value": "Methionine and cysteine (sulphur amino acids)",
+      "record": {
+        "reference_pattern": "FAO requirements for child and adult",
+        "material": "biomass_ingredient"
+      },
+      "quote": "The SAAs methionine and cysteine were rate limiting the ivDIAAS score (Table 1).",
+      "locator": "Results, \"Digestibility of ABUNDA mycoprotein\""
+    },
+    {
+      "id": "ariens-2026/limiting-products",
+      "field": "limiting_amino_acid",
+      "value": "Histidine in the chicken-type products; sulphur amino acids in the fish- and burger-type products",
+      "record": {
+        "reference_pattern": "FAO requirements for child and adult",
+        "material": "test_product"
+      },
+      "quote": "After digestion, the rate limiting AA for the chicken-type meat analogues was histidine while for the fish and burger-type product analogues this was the SAA group (Table 2).",
+      "locator": "Results, paragraph before Table 2"
+    },
+    {
+      "id": "ariens-2026/study",
+      "field": "analogue_study",
+      "value": "Four meat analogues made with ABUNDA mycoprotein were digested in vitro beside chicken, mackerel and beef.",
+      "record": {
+        "product_type": "chicken-type fillets (hot and cold), fish flakes, burger",
+        "form_used": "mycoprotein biomass (ABUNDA)",
+        "inclusion_level": "80.1% (chicken-type, hot), 73.7% (chicken-type, cold), 98.0% (fish flakes) and 40.0% (burger)",
+        "main_result": "The analogues had slightly lower ivDIAAS than their animal counterparts; the fish- and burger-type products did not meet the FAO requirement for children or adults."
+      },
+      "quote": "Mycoprotein-based meat analogues displayed slightly lower ivDIAAS values than their animal-derived counterparts, with only fish- and burger-type analogues failing to meet FAO protein intake requirements for both children and adults.",
+      "locator": "Abstract; Table 2; Table S1"
+    }
+  ],
+  "rejected": [
+    {
+      "what": "Protein column of Table S1",
+      "why": "Calculated from the recipe; the measured values in Table S2 are used instead."
+    },
+    {
+      "what": "Per-amino-acid ivDIAAS values (Tables 1 and 2)",
+      "why": "The dictionary has one diaas key per set, so only the limiting value, which is the score, is stored."
+    },
+    {
+      "what": "Salt column of Table S1",
+      "why": "The dictionary has sodium, not salt; converting is not allowed."
+    },
+    {
+      "what": "Amino acid composition (Fig. 2A, Fig. 3)",
+      "why": "Shown only as a graph."
+    }
+  ]
+}

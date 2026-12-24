@@ -1,0 +1,22 @@
+{
+  "id": "schipper-1984",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2026-12-23",
+  "findings": [
+    "PROBLEM, peer review not established: peer_reviewed is false because no evidence was found that Studies in Mycology refereed papers in 1984, not because it was shown not to. The journal's homepage says it is an 'international, peer-reviewed, open-access, full colour, fast-track journal' and its author instructions mention referees, but both are present tense with no start date. Wikipedia gives 'established in 1972' and 'peer-reviewed' in the present tense only. The 1984 text on the archived page has no refereeing statement, no 'received/accepted' dates and no referee acknowledgement. The acknowledgement of paper I thanks other people for strains and help and does not mention referees. Evidence for or against 1984 review would have to come from the front matter of the printed volume or from the editors.",
+    "Link status: the journal URL in source.url does not hold up. www.studiesinmycology.org/sim/Sim25/content_files/content.htm answers 404 (the http:// form gives 301 to https://, then 404). Wayback availability API returns a 200 snapshot dated 2024-07-30 (https://web.archive.org/web/20240730081111/https://www.studiesinmycology.org/sim/Sim25/content_files/content.htm); the source's read_at /web/2020/ URL redirects to that same snapshot.",
+    "Resolved is true on the strength of the archived page and the journal's current volume listing: https://www.studiesinmycology.org/index.php/volume?start=90 lists 'Studies in Mycology No. 25', 'A revision of the genus Rhizopus.', 'M. A. A. SCHIPPER and J. A. STALPERS', '34pp.,1984', link /index.php/volume/studies-in-mycology-no-25. It gives no page ranges per paper.",
+    "TWO PAPERS ON ONE PAGE. The archived page holds paper I, 'A revision of the genus Rhizopus I. The Rhizopus stolonifer-group and Rhizopus oryzae', by M.A.A. Schipper alone, from p. 1 (page header 'Studies in Mycology, No. 25, 1 June 1984'), and paper II, 'A revision of the genus Rhizopus II. The Rhizopus microsporus-group', by M.A.A. Schipper and J.A. Stalpers, starting at the '[p. 20]' marker. The cited title, authors, year and the start page 20 are paper II. Paper I has one author and ends before p. 20. The facts in this file all come from paper II: the var. oligosporus description and 'comb. nov.' line sit after the '[p. 31]' marker and before '[p. 32]', as the source's locator says.",
+    "Page range: the archived text carries markers [p. 20] to [p. 33] for paper II. The page has no [p. 34] marker, so the end page 34 is not shown by the page markers. It fits the volume listing's '34pp.' for the whole issue, but this is an inference. The pages used (p. 31) are not affected.",
+    "No DOI. The Crossref bibliographic search for the title, authors and year found no record for either paper (only an unrelated 1985 Trans. Br. Mycol. Soc. review, DOI 10.1016/s0007-1536(85)80104-2, titled 'A Revision of the Genus Rhizopus. 1', and a 2002 book chapter). Title, first author and year therefore match the archived page, not a Crossref record.",
+    "Retraction: no DOI, so Crossref update relations could not be queried. The archived page shows no correction notice. This is weaker than the Crossref check on the other journal sources.",
+    "Quotes spot-checked: all seven strings in the source's facts and sets (sporangiophores, rhizoids, sporangia, columellae, sporangiospores, colony, the comb. nov. line with 'Zentbl. Bakt. ParasitKde, Abt. 2, 14: 626') occur in the archived text after the [p. 31] marker and before [p. 32]."
+  ]
+}

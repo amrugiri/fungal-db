@@ -1,0 +1,172 @@
+{
+ "rejected": {},
+ "notes": [
+  "DISAGREEMENT, protein by dry weight: 668 g/kg (gaudhaman-2025, nitrogen x 6.25), 657.5 g/kg (desouza-2026, maker's data, factor not stated) and 46.1 % (nordlund-2024, sum of amino acids). Most of the gap is method: the amino acids in desouza-2026 add up to 470.25 g/kg, close to nordlund-2024. nunes-2026 prints 51.72 % as is, with amino acids adding up to 37.00 %.",
+  "DISAGREEMENT, protein digestibility: 86.5 % in trout (gaudhaman-2025), 83.9 % in dogs (desouza-2026), 62.28 % in shrimp (nunes-2026), and 82.7 % and 74.8 % in pigs (salo-1981 and nasi-1982, both drafts). Animal, growth medium and method all differ, so none can be ranked against another. nunes-2026 also cites 85.47 % in Nile tilapia for biomass from corn thin stillage, and 88.6 % and 74.5 % in trout for two other media; those are other papers' values and are not on file.",
+  "DISAGREEMENT inside nordlund-2024: the abstract gives 60 to 75 % protein hydrolysis for the fungal samples and section 3.3 gives 45 to 75 % for the Myco samples, but the heating comparison in the same section starts Pekilo at 77 %. The 77 % is the only figure printed for Pekilo itself, so it stays.",
+  "DISAGREEMENT, calcium: 0.4 g/kg dry matter in desouza-2026 and 0.0041 % as is in nunes-2026, about ten times lower. The coefficient of variation printed in nunes-2026 fits 0.0041, and the text calls the calcium negligible, so it is not a copying error. Media may differ.",
+  "DISAGREEMENT, gross energy: 21.3 MJ/kg dry matter in gaudhaman-2025 and 14.89 MJ/kg in nunes-2026 at 92.20 % dry matter. Water does not explain the gap. The nunes-2026 figure looks low for its composition; it is copied correctly and stays.",
+  "DISAGREEMENT, fibre: 229.4 g/kg (desouza-2026) and 31.1 % (nordlund-2024), both total dietary fibre by dry weight.",
+  "DISAGREEMENT, methionine: 0.5 g/16 g N in nasi-1982 (draft) is well below what the 2024 to 2026 papers print. The old value came from gas chromatography; do not lead with it.",
+  "DISAGREEMENT, family: GBIF files the genus in Aspergillaceae, houbraken-2020 in Thermoascaceae. The journal revision is shown, with a caution.",
+  "DISAGREEMENT, conidia: 4.0 to 6.0 x 2.5 to 4.5 µm for one Korean isolate (nguyen-2016) and 3.3 to 6.1 x 1.5 to 4.4 µm over several isolates (samson-2009). The ranges overlap; samson-2009 is broader.",
+  "gaudhaman-2025, doubt about Table 2: the ingredient's amino acids repeat the diet column of Table 3. The ingredient values in gaudhaman-2026, for material with the same proximate figures, suggest that the ingredient column is the wrong one. The protein digestibility is not affected: putting the diet digestibilities of Table 6 (91.2 and 89.5) and the crude protein figures (500.9 and 668) into the paper's equation 9 gives 86.5. The amino acid digestibilities in Table 5 use the doubtful column and must not be added. Table 3 also prints 118.0 g/kg ash for the PEK diet, which ingredient ash of 93 cannot explain; that diet value is not on file.",
+  "gaudhaman-2026: the protein, fat, ash and energy repeat gaudhaman-2025 and were rightly left out. Its amino acids are a separate printed set and stay.",
+  "nordlund-2024/limiting is sound as a statement of what the paper prints: the scores for Pekilo run from 1.4 to 2.4, and section 3.3 says they are above 1. The method names FAO 2011 but no age group. Working back from Table 1, the leucine, lysine, histidine and valine scores fit an adult pattern; that is our inference and is not shown. The denominator is the sum of amino acids. With nitrogen-based protein the methionine plus cysteine score could fall below 1, so 'none' depends on the method. No PDCAAS or DIAAS is published in the papers read.",
+  "desouza-2026: Table 3 is Enifer's own data; the authors measured digestibility. Enifer is named as maker, while FS Fueling Sustainability, which makes this fungus on corn thin stillage under licence (nunes-2026), supplied the material and paid for the study. The growth medium of the batch is not stated and must not be guessed. The paper states that the funder had no part in the design, analysis or writing.",
+  "desouza-2026, Table 9 prints 57.5 % digestible protein, which does not equal 83.9 % of 657.5 g/kg. The digestible figure is not on file, and the 83.9 % is printed in the table, the abstract and the discussion.",
+  "desouza-2026/mycotoxins: the list covers aflatoxins, fumonisins, deoxynivalenol, ochratoxin, T-2 and zearalenone. Viriditoxin is not among them. The paper offers the table as evidence of safety; the page must not repeat that conclusion.",
+  "nunes-2026: the funder made the biomass and employs one of the authors. The biomass is made under licence from Enifer, but the paper does not name the strain, so the page must not call it KCL-24.",
+  "IDENTITY: visagie-2024 accepts 15 species and finds public genomes misfiled as P. variotii. No paper on file moves KCL-24 to another species, and none on file places it in a phylogeny; the whole-genome identification is the applicant's own statement. The strain of the 1970s product is not named in the papers read. Nothing stronger may be said.",
+  "IDENTITY: DSM 1961 = ATCC 18502 was rightly left out as a strain of this species; houbraken-2020 lists it as the ex-epitype of P. divaricatus.",
+  "SAFETY: the infection, allergy and viriditoxin facts concern patients, blood serum and laboratory cultures. They are neither evidence against the dried ingredient nor evidence for it.",
+  "jarvinen-1980, nasi-1982 and salo-1981 stay drafts because refereeing at that journal in 1980 to 1982 is not established. pfeiffer-2022 stays a draft because it is a letter and external review is not shown. Their cautions are written in case that changes.",
+  "LADDER: composition has proof in peer-reviewed papers (gaudhaman-2025, nordlund-2024, nunes-2026), on feed trial or pilot material. Tested has no proof: no paper on file made and measured a food. Approved has no proof: the EU and UK applications are pending, and feed listings are not food approvals. On sale is half met: the maker offers the ingredient to pet food makers only.",
+  "SETTLED WORDING: facts first marked as not agreeing were reworded to what the readers found and read again by a fresh reader; the draft units were changed to leave dry weight to the basis field. No number was in dispute, so no third reading of a set was needed."
+ ],
+ "cautions": {
+  "gaudhaman-2025/composition": {
+   "note": "Grown on sugar beet vinasse for a fish feed trial; protein is nitrogen × 6.25, which reads higher than a sum of amino acids."
+  },
+  "desouza-2026/composition": {
+   "note": "These are the maker's own figures for pet food trial material, and neither the growth medium nor the way protein was counted is stated."
+  },
+  "nordlund-2024/composition": {
+   "note": "Grown on sugar beet vinasse; protein is the sum of amino acids, which reads lower than protein counted from nitrogen, so do not rank it against the other sets."
+  },
+  "nunes-2026/composition": {
+   "note": "Grown on corn ethanol thin stillage for a shrimp feed trial and reported with its water still in, so do not compare it directly with dry-weight sets."
+  },
+  "salo-1981/composition": {
+   "note": "Animal feed made in Finland on spent liquor from paper pulping, not today's ingredient; the protein factor is not stated."
+  },
+  "nasi-1982/composition": {
+   "note": "Animal feed made in Finland around 1982, not today's ingredient; the growth medium of this batch and the protein factor are not stated."
+  },
+  "gaudhaman-2026/amino-acids": {
+   "note": "Grown on sugar beet vinasse for a fish feed trial; amino acids can change with the growth medium."
+  },
+  "desouza-2026/amino-acids": {
+   "note": "These are the maker's own figures for pet food trial material, and the growth medium is not stated."
+  },
+  "nordlund-2024/amino-acids": {
+   "note": "Grown on sugar beet vinasse in a 300 L fermenter; amino acids can change with the growth medium."
+  },
+  "nunes-2026/amino-acids": {
+   "note": "Grown on corn ethanol thin stillage for a shrimp feed trial and reported with its water still in, so do not compare it directly with dry-weight sets."
+  },
+  "nasi-1982/amino-acids": {
+   "note": "Animal feed made in Finland around 1982, not today's ingredient; the growth medium of this batch is not stated."
+  },
+  "gaudhaman-2025/digestibility-trout": {
+   "note": "Measured in rainbow trout given fish feed, not in people and not on a human food."
+  },
+  "desouza-2026/digestibility-dogs": {
+   "note": "Measured in Beagle dogs given pet food, not in people and not on a human food."
+  },
+  "nunes-2026/digestibility-shrimp": {
+   "note": "Measured in whiteleg shrimp given shrimp feed, not in people and not on a human food; the study's funder made the ingredient."
+  },
+  "salo-1981/digestibility-pigs": {
+   "note": "Measured in four pigs given pig feed, not in people and not on a human food."
+  },
+  "nasi-1982/digestibility-pigs": {
+   "note": "Measured in six pigs given pig feed, not in people and not on a human food."
+  },
+  "nordlund-2024/digestibility": {
+   "note": "Protein breakdown in a test tube, not digestion in people; the same paper's abstract gives 60 to 75 % for its fungal samples, and heating lowered this result."
+  },
+  "nordlund-2024/digestibility-heated": {
+   "note": "Protein breakdown in a test tube, not digestion in people; the unheated sample reached 77 % in the same test."
+  },
+  "nordlund-2024/digestibility-autoclaved": {
+   "note": "Protein breakdown in a test tube, not digestion in people; the unheated sample reached 77 % in the same test."
+  },
+  "nordlund-2024/limiting": {
+   "note": "This is not a PDCAAS: it leaves out digestibility, the age group is not stated, and protein was counted as the sum of amino acids, which gives higher scores than protein counted from nitrogen."
+  },
+  "desouza-2026/mycotoxins": {
+   "note": "These are the maker's own figures, and viriditoxin, the toxin this species is known to make in laboratory cultures, is not on the list."
+  },
+  "samson-2009/viriditoxin": {
+   "note": "Found in laboratory cultures; this study did not test the dried food ingredient, so it does not show whether the ingredient contains the toxin."
+  },
+  "urquhart-2019/viriditoxin": {
+   "note": "Found in laboratory cultures of two research strains; this study did not test the dried food ingredient, so it does not show whether the ingredient contains the toxin."
+  },
+  "sprute-2021/infections": {
+   "note": "These patients were infected by the living fungus; the study did not look at eating the dried ingredient and says nothing about its safety either way."
+  },
+  "pfeiffer-2022/allergens": {
+   "note": "Tested on blood serum from patients, not by eating the dried ingredient, so it does not show how often the ingredient would cause a reaction."
+  },
+  "jarvinen-1980/sows": {
+   "note": "A pig feeding trial paid for by companies mainly from the paper and pulp industry; it does not show that the ingredient is safe for people."
+  },
+  "vagsholm-2026/qps": {
+   "note": "Not being on this list is neither a finding of harm nor a clearance of the dried ingredient."
+  },
+  "acnfp-2026/hazards": {
+   "note": "The committee was asking for information; it did not conclude that the ingredient is harmful or that it is safe."
+  },
+  "acnfp-2026/pending": {
+   "note": "This is an application under review, not a food approval.",
+   "ladder": false
+  },
+  "acnfp-2026/feedstock": {
+   "note": "This is a question raised during review, not a food approval; it means that figures from one growth medium may not hold for another.",
+   "ladder": false
+  },
+  "eu-paecilomyces-2022/novel": {
+   "note": "Novel food status means the biomass needs authorisation before it can be sold as food in the EU; it is not an approval.",
+   "ladder": false
+  },
+  "eu-paecilomyces-2024/pending": {
+   "note": "This is the applicant's own summary of a pending application, not a food approval.",
+   "ladder": false
+  },
+  "vagsholm-2026/feed-approvals": {
+   "note": "These approvals were for animal feed, not food, and are reported here by a later paper, not by the regulators.",
+   "ladder": false
+  },
+  "vagsholm-2026/feed-catalogue": {
+   "note": "This is a listing for animal feed, not a food approval.",
+   "ladder": false
+  },
+  "jarvinen-1980/feed-1971": {
+   "note": "This approval was for animal feed, not food.",
+   "ladder": false
+  },
+  "eu-paecilomyces-2022/history": {
+   "note": "This was animal feed, and the papers we read do not name the strain used at the time."
+  },
+  "enifer-2026/product": {
+   "note": "This is an ingredient sold to pet food makers, not a food for people.",
+   "ladder": false
+  },
+  "gbif-paecilomyces-2026/name": {
+   "note": "This species belongs to a group of close relatives, and some records filed under its name belong to those relatives."
+  },
+  "visagie-2024/genomes": {
+   "note": "Older reports under this name may describe a close relative, especially where the fungus was identified by its looks alone."
+  },
+  "houbraken-2020/family": {
+   "note": "Sources disagree: the GBIF database places the genus in the family Aspergillaceae."
+  },
+  "eu-paecilomyces-2024/strain": {
+   "note": "The identification is the applicant's own statement; we found no peer-reviewed family tree that includes this strain."
+  },
+  "gaudhaman-2025/strain": {
+   "note": "The species name rests on the maker's own identification; we found no peer-reviewed family tree that includes this strain."
+  },
+  "atcc-90900/strain": {
+   "note": "A research strain, not the maker's KCL-24; do not confuse it with ATCC 18502 (= DSM 1961), which is sold under the same species' names but is listed as the reference strain of a relative, P. divaricatus."
+  },
+  "visagie-2024/ex-type": {
+   "note": "A reference strain for naming, not the maker's KCL-24; the authors could not confirm that original type material exists."
+  },
+  "lazarus-2020/septa": {
+   "note": "Seen in infected tissue from one patient, so it may not show how the fungus looks when grown in a fermenter."
+  }
+ }
+}

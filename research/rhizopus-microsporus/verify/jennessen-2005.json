@@ -1,0 +1,43 @@
+{
+  "reader": "blind second reader (Claude)",
+  "read_at": "https://wi.knaw.nl/images/ResearchGroups/Publications/2005Jennessen0001.pdf",
+  "sets": {},
+  "facts": {
+    "jennessen-2005/toxins-microsporus": {
+      "found": true,
+      "value": "All four R. microsporus strains (sources: soil, forest soil, human tissue, groundnuts) produced rhizoxins; only one, CBS 112285, produced rhizonins",
+      "record": {
+        "material": "laboratory cultures of R. microsporus CBS 699.68, CBS 700.68, CBS 308.87 and CBS 112285"
+      },
+      "quote": "Rhizoxins were produced by all four R. microsporus strains, whereas only one strain produced rhizonins.",
+      "agrees": true
+    },
+    "jennessen-2005/toxins-oligosporus": {
+      "found": true,
+      "value": "None of the six R. oligosporus strains, all from tempeh, produced rhizoxins or rhizonins",
+      "record": {
+        "material": "laboratory cultures of R. oligosporus CBS 112586, 112587, 112588, 112589, ATCC 48109 and ATCC 64063"
+      },
+      "quote": "The six R. oligosporus and four R. chinensis strains investigated did not produce any of these two classes of metabolites.",
+      "agrees": true
+    },
+    "jennessen-2005/tempeh-time": {
+      "found": true,
+      "value": "Toxins were not produced within 5-21 days of incubation, so the authors judge them not likely to be produced during a 24 h tempeh fermentation",
+      "quote": "Because toxins were not produced within 5-21 days of incubation, they are not likely to be produced during a 24 h tempeh fermentation process.",
+      "record": {
+        "material": "cultures of six R. oligosporus strains on agar media (CYA, YES, Pharma agar), brown rice and maize; none of the substrates normally used in fermentation were tested, so no tempeh"
+      },
+      "agrees": true
+    },
+    "jennessen-2005/infection-oligosporus": {
+      "found": true,
+      "value": "R. oligosporus has only once been isolated from a human case of zygomycosis, and that strain may be a degenerated strain of R. microsporus (paper published 2005)",
+      "record": {
+        "material": "R. oligosporus, the tempeh fungus"
+      },
+      "quote": "It has only once been isolated from a human case of zygomycosis (12), but the strain involved may be a degenerated strain of R. microsporus.",
+      "agrees": true
+    }
+  }
+}

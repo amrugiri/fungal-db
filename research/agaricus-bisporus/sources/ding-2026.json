@@ -1,0 +1,46 @@
+{
+ "source": {
+  "id": "ding-2026",
+  "kind": "journal",
+  "authors": "Ding T, Zhou Y, Ma H, Ding Y, Cui H",
+  "year": 2026,
+  "title": "Design and Testing of an Integrated Robot for Harvesting, Stipe-Cutting, and Grading of Agaricus bisporus",
+  "venue": "Sensors",
+  "doi": "10.3390/s26144414",
+  "url": "https://doi.org/10.3390/s26144414",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13417061/fullTextXML",
+  "funding": "Key Laboratory of Modern Agricultural Equipment, Ministry of Agriculture and Rural Affairs (China), 2023008; project 2025QSZD2501"
+ },
+ "sets": [
+  {
+   "id": "ding-2026/mature-cap",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Section 2 design requirements (cap diameter); harvesting order for dense clusters (average cap thickness)",
+   "record": {
+    "strain_or_product": "Cultivated A. bisporus, mature, strain not stated",
+    "conditions": "not stated",
+    "method": "thickness: average of 500 randomly sampled mushrooms; diameter: stated as typical, no method given"
+   },
+   "rows": [
+    {
+     "key": "cap_diameter",
+     "min": 30,
+     "max": 60,
+     "unit": "mm",
+     "quote": "The cap diameter of mature Agaricus bisporus is typically 30–60 mm."
+    },
+    {
+     "key": "cap_thickness",
+     "value": 24.2,
+     "unit": "mm",
+     "quote": "A critical empirical threshold is set at ΔL′=24.2 mm, corresponding to the average cap thickness of mature Agaricus bisporus measured from 500 randomly sampled mushrooms"
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "rejected": []
+}

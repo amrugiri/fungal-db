@@ -1,0 +1,86 @@
+{
+  "reader": "verifier (claude-opus)",
+  "read_at": "http://fungiindia.co.in/images/kavaka/55/kavaka%2055-11.pdf",
+  "sets": {
+    "debnath-2020/cap-rice-bran": {
+      "material": "cap",
+      "basis": "not_applicable",
+      "record": {
+        "material": "cap",
+        "strain_or_product": "wild strain from dead wood, Mandwi, West Tripura, India; MCCT 038 (ITS MH105058), cultivated",
+        "conditions": "sawdust + rice bran (1:1, w/w), 500 g packets, spawn run in the dark at 23-27°C and 70-80% relative humidity",
+        "method": "not stated"
+      },
+      "rows": {
+        "cap_diameter": {
+          "min": 1.3,
+          "max": 2.07,
+          "unit": "cm",
+          "quote": "Pileus (cm) | Sawdust + Rice bran (1:1) | 1.3-2.07×1.12-1.90"
+        }
+      }
+    },
+    "debnath-2020/microscopy": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "material": "fruiting_body",
+        "strain_or_product": "wild specimen, MCCT 038, growing on dead wood in Mandwi, West Tripura, India",
+        "conditions": "collected from the wild, on dead wood in mixed forest",
+        "method": "hand section, squash mount in 5% KOH, Lactophenol Cotton Blue, bright field microscope (Olympus Cx21i)"
+      },
+      "rows": {
+        "spore_length": {
+          "min": 3,
+          "max": 5.5,
+          "unit": "µm",
+          "quote": "Basidiospore 3-5.5 × 1-1.5 µm, cylindric, hyaline, smooth, thin-walled, minute."
+        },
+        "spore_width": {
+          "min": 1,
+          "max": 1.5,
+          "unit": "µm",
+          "quote": "Basidiospore 3-5.5 × 1-1.5 µm, cylindric, hyaline, smooth, thin-walled, minute."
+        },
+        "basidium_length": {
+          "min": 14,
+          "max": 25,
+          "unit": "µm",
+          "quote": "Basidia 14-25 × 5-6.5 µm, clavate, tetra sterigmatic."
+        },
+        "basidium_width": {
+          "min": 5,
+          "max": 6.5,
+          "unit": "µm",
+          "quote": "Basidia 14-25 × 5-6.5 µm, clavate, tetra sterigmatic."
+        }
+      }
+    }
+  },
+  "facts": {
+    "debnath-2020/wild-size": {
+      "found": true,
+      "value": "Wild basidiocarps measured 10-45 × 2-5 mm, thin, fan-shaped (flabelliform), laterally attached by a small base",
+      "quote": "Basidiocarps 10-45 × 2-5 mm, thin, flabelliform, laterally attached by a small base, surface dark grayish brown; margin lobed and deeply incised.",
+      "agrees": true
+    },
+    "debnath-2020/gill-splitting": {
+      "found": true,
+      "value": "The hymenophore is smooth at first, then falsely lamellate; the gill edges are incurved at first, then split",
+      "quote": "Hymenophore smooth at initial stage becoming falsely lamellate, separable; lamellae edge incurved at first than splitting.",
+      "agrees": true
+    },
+    "debnath-2020/cap-skin": {
+      "found": true,
+      "value": "The cap skin (pileipellis) is a cutis of elements 3-6 µm wide",
+      "quote": "Pileipellis, a cutis of elements 3-6 µm wide.",
+      "agrees": true
+    },
+    "debnath-2020/stem": {
+      "found": true,
+      "value": "No stipe formed on sawdust, rice bran or sawdust + rice bran; no growth on paddy straw",
+      "quote": "Stipe (cm) | Not formed | Not formed | Not formed",
+      "agrees": true
+    }
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "reader": "verifier (third independent reader)",
+  "read_at": "https://web.archive.org/web/2024id_/http://eprints.usm.my/31751/1/Wan_Rosli_151_MUHA.pdf",
+  "sets": {
+    "wanrosli-2014/cmp": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "CMP: patty of 75% chicken + 25% oyster mushroom, grey oyster mushroom (Pleurotus sajor-caju) from the local wet market in Kota Bharu; patty dried at 60oC for 24 hours and used as the protein source at 10% of the diet",
+        "reference_pattern": "casein as the reference protein",
+        "age_group": "weanling rats, 27-28 days old",
+        "digestibility_method": "true digestibility (TD), in vivo in rats; faeces collected from the 10th to the 18th day and analysed for nitrogen",
+        "subjects": "male weanling Sprague-Dawley rats; fifty in five groups, 28-day feeding trial",
+        "funding": "Universiti Sains Malaysia's Delivering Excellence Apex grant 1002/PPSK/910314"
+      },
+      "rows": {
+        "protein_efficiency_ratio": {
+          "value": 1.73,
+          "unit": "none",
+          "sd": 0.03,
+          "quote": "Table 5: CMP | PER 1.73±0.03b | Corrected PER 2.11b"
+        },
+        "digestibility": {
+          "value": 78.72,
+          "unit": "%",
+          "quote": "Table 6, Percent In vivo Apparent Digestibility: CMP | AD 98.26 | TD 78.72"
+        }
+      }
+    },
+    "wanrosli-2014/bmp": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "BMP: patty of 75% beef + 25% oyster mushroom, grey oyster mushroom (Pleurotus sajor-caju) from the local wet market in Kota Bharu; patty dried at 60oC for 24 hours and used as the protein source at 10% of the diet",
+        "reference_pattern": "casein as the reference protein",
+        "age_group": "weanling rats, 27-28 days old",
+        "digestibility_method": "true digestibility (TD), in vivo in rats; faeces collected from the 10th to the 18th day and analysed for nitrogen",
+        "subjects": "male weanling Sprague-Dawley rats; fifty in five groups, 28-day feeding trial",
+        "funding": "Universiti Sains Malaysia's Delivering Excellence Apex grant 1002/PPSK/910314"
+      },
+      "rows": {
+        "protein_efficiency_ratio": {
+          "value": 1.69,
+          "unit": "none",
+          "sd": 0.04,
+          "quote": "Table 5: BMP | PER 1.69±0.04c | Corrected PER 2.06c"
+        },
+        "digestibility": {
+          "value": 72.87,
+          "unit": "%",
+          "quote": "Table 6, Percent In vivo Apparent Digestibility: BMP | AD 98.42 | TD 72.87"
+        }
+      }
+    },
+    "wanrosli-2014/cp-control": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "CP: 100% chicken patty + 0% oyster mushroom (control without mushroom); patty dried at 60oC for 24 hours and used as the protein source at 10% of the diet",
+        "reference_pattern": "casein as the reference protein",
+        "age_group": "weanling rats, 27-28 days old",
+        "digestibility_method": "true digestibility (TD), in vivo in rats; faeces collected from the 10th to the 18th day and analysed for nitrogen",
+        "subjects": "male weanling Sprague-Dawley rats; fifty in five groups, 28-day feeding trial",
+        "funding": "Universiti Sains Malaysia's Delivering Excellence Apex grant 1002/PPSK/910314"
+      },
+      "rows": {
+        "protein_efficiency_ratio": {
+          "value": 1.52,
+          "unit": "none",
+          "sd": 0.02,
+          "quote": "Table 5: CP | PER 1.52±0.02d | Corrected PER 1.85d"
+        },
+        "digestibility": {
+          "value": 86.39,
+          "unit": "%",
+          "quote": "Table 6, Percent In vivo Apparent Digestibility: CP | AD 98.94 | TD 86.39"
+        }
+      }
+    }
+  },
+  "facts": {}
+}

@@ -1,0 +1,195 @@
+{
+  "reader": "claude-opus-5-6, blind second reader",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10574427/fullTextXML",
+  "sets": {
+    "tokarczyk-2023/sensory-p5": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Carp burger with 80% comminuted carp meat and 5% oyster mushroom (steamed 20 min, crushed with an immersion blender); pan-fried in rapeseed oil at 170 ± 2 °C to 75 ± 2 °C inside; assessed still warm (62 ± 2 °C)",
+        "panel_size": "7",
+        "panel_type": "Team trained in sensory sensitivity",
+        "scale_min": "1",
+        "scale_max": "5",
+        "scale_words": "Table 10: 1—very undesirable, 2—undesirable, 3—neither undesirable nor desirable, 4—desirable, 5—very desirable. Section 3.3.7 gives these words for overall acceptability only, and 1—poor, 2—insufficient, 3—sufficient, 4—good, 5—very good for appearance, color, taste, smell and texture",
+        "comparison_samples": "P0 (control without mushroom) and the other burgers of the series P10, P15, P20"
+      },
+      "rows": {
+        "general_appearance": {
+          "value": 4.57,
+          "unit": "score",
+          "quote": "General appearance | 4.00 ± 0.82 a | 4.57 ± 0.53 b | 4.86 ± 0.38 c | 5.00 ± 0.00 c | 4.14 ± 0.90 a"
+        },
+        "color": {
+          "value": 3.86,
+          "unit": "score",
+          "quote": "Color | 4.00 ± 0.82 a | 3.86 ± 0.69 a | 4.57 ± 0.53 b | 5.00 ± 0.00 c | 3.86 ± 0.90 a"
+        },
+        "taste": {
+          "value": 4.28,
+          "unit": "score",
+          "quote": "Taste | 4.14 ± 0.38 b | 4.28 ± 0.65 b | 4.71 ± 0.49 c | 4.86 ± 0.38 c | 3.86 ± 0.69 a"
+        },
+        "smell": {
+          "value": 4.57,
+          "unit": "score",
+          "quote": "Smell | 4.28 ± 0.49 a | 4.57 ± 0.53 a | 5.00 ± 0.00 b | 5.00 ± 0.00 b | 4.43 ± 0.53 a"
+        },
+        "texture": {
+          "value": 4.07,
+          "unit": "score",
+          "quote": "Texture | 3.86 ± 0.69 a | 4.07 ± 0.61 a | 4.71 ± 0.42 b | 4.86 ± 0.38 b | 3.85 ± 0.69 a"
+        },
+        "overall_acceptability": {
+          "value": 4.14,
+          "unit": "score",
+          "quote": "Overall acceptability | 4.00 ± 0.58 b | 4.14 ± 0.38 b | 4.86 ± 0.38 c | 5.00 ± 0.00 c | 3.57 ± 0.53 a"
+        }
+      }
+    },
+    "tokarczyk-2023/sensory-p10": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Carp burger with 75% comminuted carp meat and 10% oyster mushroom (steamed 20 min, crushed with an immersion blender); pan-fried in rapeseed oil at 170 ± 2 °C to 75 ± 2 °C inside; assessed still warm (62 ± 2 °C)",
+        "panel_size": "7",
+        "panel_type": "Team trained in sensory sensitivity",
+        "scale_min": "1",
+        "scale_max": "5",
+        "scale_words": "Table 10: 1—very undesirable, 2—undesirable, 3—neither undesirable nor desirable, 4—desirable, 5—very desirable. Section 3.3.7 gives these words for overall acceptability only, and 1—poor, 2—insufficient, 3—sufficient, 4—good, 5—very good for appearance, color, taste, smell and texture",
+        "comparison_samples": "P0 (control without mushroom) and the other burgers of the series P5, P15, P20"
+      },
+      "rows": {
+        "general_appearance": {
+          "value": 4.86,
+          "unit": "score",
+          "quote": "General appearance | 4.00 ± 0.82 a | 4.57 ± 0.53 b | 4.86 ± 0.38 c | 5.00 ± 0.00 c | 4.14 ± 0.90 a"
+        },
+        "color": {
+          "value": 4.57,
+          "unit": "score",
+          "quote": "Color | 4.00 ± 0.82 a | 3.86 ± 0.69 a | 4.57 ± 0.53 b | 5.00 ± 0.00 c | 3.86 ± 0.90 a"
+        },
+        "taste": {
+          "value": 4.71,
+          "unit": "score",
+          "quote": "Taste | 4.14 ± 0.38 b | 4.28 ± 0.65 b | 4.71 ± 0.49 c | 4.86 ± 0.38 c | 3.86 ± 0.69 a"
+        },
+        "smell": {
+          "value": 5,
+          "unit": "score",
+          "quote": "Smell | 4.28 ± 0.49 a | 4.57 ± 0.53 a | 5.00 ± 0.00 b | 5.00 ± 0.00 b | 4.43 ± 0.53 a"
+        },
+        "texture": {
+          "value": 4.71,
+          "unit": "score",
+          "quote": "Texture | 3.86 ± 0.69 a | 4.07 ± 0.61 a | 4.71 ± 0.42 b | 4.86 ± 0.38 b | 3.85 ± 0.69 a"
+        },
+        "overall_acceptability": {
+          "value": 4.86,
+          "unit": "score",
+          "quote": "Overall acceptability | 4.00 ± 0.58 b | 4.14 ± 0.38 b | 4.86 ± 0.38 c | 5.00 ± 0.00 c | 3.57 ± 0.53 a"
+        }
+      }
+    },
+    "tokarczyk-2023/sensory-p15": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Carp burger with 70% comminuted carp meat and 15% oyster mushroom (steamed 20 min, crushed with an immersion blender); pan-fried in rapeseed oil at 170 ± 2 °C to 75 ± 2 °C inside; assessed still warm (62 ± 2 °C)",
+        "panel_size": "7",
+        "panel_type": "Team trained in sensory sensitivity",
+        "scale_min": "1",
+        "scale_max": "5",
+        "scale_words": "Table 10: 1—very undesirable, 2—undesirable, 3—neither undesirable nor desirable, 4—desirable, 5—very desirable. Section 3.3.7 gives these words for overall acceptability only, and 1—poor, 2—insufficient, 3—sufficient, 4—good, 5—very good for appearance, color, taste, smell and texture",
+        "comparison_samples": "P0 (control without mushroom) and the other burgers of the series P5, P10, P20"
+      },
+      "rows": {
+        "general_appearance": {
+          "value": 5,
+          "unit": "score",
+          "quote": "General appearance | 4.00 ± 0.82 a | 4.57 ± 0.53 b | 4.86 ± 0.38 c | 5.00 ± 0.00 c | 4.14 ± 0.90 a"
+        },
+        "color": {
+          "value": 5,
+          "unit": "score",
+          "quote": "Color | 4.00 ± 0.82 a | 3.86 ± 0.69 a | 4.57 ± 0.53 b | 5.00 ± 0.00 c | 3.86 ± 0.90 a"
+        },
+        "taste": {
+          "value": 4.86,
+          "unit": "score",
+          "quote": "Taste | 4.14 ± 0.38 b | 4.28 ± 0.65 b | 4.71 ± 0.49 c | 4.86 ± 0.38 c | 3.86 ± 0.69 a"
+        },
+        "smell": {
+          "value": 5,
+          "unit": "score",
+          "quote": "Smell | 4.28 ± 0.49 a | 4.57 ± 0.53 a | 5.00 ± 0.00 b | 5.00 ± 0.00 b | 4.43 ± 0.53 a"
+        },
+        "texture": {
+          "value": 4.86,
+          "unit": "score",
+          "quote": "Texture | 3.86 ± 0.69 a | 4.07 ± 0.61 a | 4.71 ± 0.42 b | 4.86 ± 0.38 b | 3.85 ± 0.69 a"
+        },
+        "overall_acceptability": {
+          "value": 5,
+          "unit": "score",
+          "quote": "Overall acceptability | 4.00 ± 0.58 b | 4.14 ± 0.38 b | 4.86 ± 0.38 c | 5.00 ± 0.00 c | 3.57 ± 0.53 a"
+        }
+      }
+    },
+    "tokarczyk-2023/sensory-p20": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Carp burger with 65% comminuted carp meat and 20% oyster mushroom (steamed 20 min, crushed with an immersion blender); pan-fried in rapeseed oil at 170 ± 2 °C to 75 ± 2 °C inside; assessed still warm (62 ± 2 °C)",
+        "panel_size": "7",
+        "panel_type": "Team trained in sensory sensitivity",
+        "scale_min": "1",
+        "scale_max": "5",
+        "scale_words": "Table 10: 1—very undesirable, 2—undesirable, 3—neither undesirable nor desirable, 4—desirable, 5—very desirable. Section 3.3.7 gives these words for overall acceptability only, and 1—poor, 2—insufficient, 3—sufficient, 4—good, 5—very good for appearance, color, taste, smell and texture",
+        "comparison_samples": "P0 (control without mushroom) and the other burgers of the series P5, P10, P15"
+      },
+      "rows": {
+        "general_appearance": {
+          "value": 4.14,
+          "unit": "score",
+          "quote": "General appearance | 4.00 ± 0.82 a | 4.57 ± 0.53 b | 4.86 ± 0.38 c | 5.00 ± 0.00 c | 4.14 ± 0.90 a"
+        },
+        "color": {
+          "value": 3.86,
+          "unit": "score",
+          "quote": "Color | 4.00 ± 0.82 a | 3.86 ± 0.69 a | 4.57 ± 0.53 b | 5.00 ± 0.00 c | 3.86 ± 0.90 a"
+        },
+        "taste": {
+          "value": 3.86,
+          "unit": "score",
+          "quote": "Taste | 4.14 ± 0.38 b | 4.28 ± 0.65 b | 4.71 ± 0.49 c | 4.86 ± 0.38 c | 3.86 ± 0.69 a"
+        },
+        "smell": {
+          "value": 4.43,
+          "unit": "score",
+          "quote": "Smell | 4.28 ± 0.49 a | 4.57 ± 0.53 a | 5.00 ± 0.00 b | 5.00 ± 0.00 b | 4.43 ± 0.53 a"
+        },
+        "texture": {
+          "value": 3.85,
+          "unit": "score",
+          "quote": "Texture | 3.86 ± 0.69 a | 4.07 ± 0.61 a | 4.71 ± 0.42 b | 4.86 ± 0.38 b | 3.85 ± 0.69 a"
+        },
+        "overall_acceptability": {
+          "value": 3.57,
+          "unit": "score",
+          "quote": "Overall acceptability | 4.00 ± 0.58 b | 4.14 ± 0.38 b | 4.86 ± 0.38 c | 5.00 ± 0.00 c | 3.57 ± 0.53 a"
+        }
+      }
+    }
+  },
+  "facts": {
+    "tokarczyk-2023/carp-burger": {
+      "found": true,
+      "value": "Replacing carp meat with 15% steamed oyster mushroom gave the best sensory ratings; 20% gave the lowest acceptability",
+      "quote": "The sample comprising the one-piece set in quadrant II is P15, which had the best sensory ratings and FRAP activity.",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    }
+  }
+}

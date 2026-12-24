@@ -1,0 +1,146 @@
+{
+ "source": {
+  "id": "nisrina-2026",
+  "kind": "journal",
+  "authors": "Nisrina H, Wikandari R, Setiowati AD",
+  "year": 2026,
+  "title": "Nutritional quality, sensory profile and textural improvement of mycoprotein nuggets derived from Rhizopus oligosporus with incorporation of various binding agents",
+  "venue": "Food Science and Applied Biotechnology 9(2), 299-313",
+  "doi": "10.30721/fsab2026.v9.i2.574",
+  "url": "https://doi.org/10.30721/fsab2026.v9.i2.574",
+  "access": "full_text",
+  "read_at": "https://www.ijfsab.com/index.php/fsab/article/download/574/275/",
+  "funding": "Vetenskapsrådet, Sweden; Directorate General of Higher Education, Research, and Technology, Indonesia, 0767/E5/PG.02.00/2023"
+ },
+ "sets": [
+  {
+   "id": "nisrina-2026/nugget",
+   "kind": "composition",
+   "material": "test_product",
+   "basis": "fresh_weight",
+   "locator": "Table 2, row Mycoprotein nugget (moisture is part of the same table)",
+   "record": {
+    "strain_or_product": "breaded nugget, steamed before coating; core 63-65% R. oligosporus mycoprotein with white bread, onion and starches",
+    "protein_method": "micro-Kjeldahl",
+    "nitrogen_factor": "not stated",
+    "note": "crude fibre; the paper does not say whether nuggets were analysed before or after frying"
+   },
+   "rows": [
+    {
+     "key": "moisture",
+     "value": 50.17,
+     "unit": "%",
+     "sd": 0.29,
+     "quote": "Mycoprotein nugget: Moisture 50.17 ± 0.29"
+    },
+    {
+     "key": "ash",
+     "value": 3.88,
+     "unit": "%",
+     "sd": 0.52,
+     "quote": "Mycoprotein nugget: Ash 3.88 ± 0.52"
+    },
+    {
+     "key": "protein",
+     "value": 18.5,
+     "unit": "%",
+     "sd": 0.08,
+     "quote": "Mycoprotein nugget: Protein 18.50 ± 0.08"
+    },
+    {
+     "key": "fibre",
+     "value": 1.73,
+     "unit": "%",
+     "sd": 0.25,
+     "quote": "Mycoprotein nugget: Crude fiber 1.73 ± 0.25"
+    }
+   ]
+  },
+  {
+   "id": "nisrina-2026/nugget-digestibility",
+   "kind": "protein_quality",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 2, row Mycoprotein nugget, last column; method on p. 302",
+   "record": {
+    "strain_or_product": "breaded nugget, steamed before coating; core 63-65% R. oligosporus mycoprotein with white bread, onion and starches",
+    "reference_pattern": "not applicable",
+    "age_group": "not applicable",
+    "digestibility_method": "in vitro, pepsin only, 6 h",
+    "subjects": "none (in vitro)",
+    "funding": "Vetenskapsrådet; Directorate General of Higher Education, Indonesia"
+   },
+   "rows": [
+    {
+     "key": "digestibility",
+     "value": 46.34,
+     "unit": "%",
+     "sd": 1.77,
+     "quote": "Mycoprotein nugget: Protein digestibility 46.34 ± 1.77"
+    }
+   ]
+  },
+  {
+   "id": "nisrina-2026/nugget-springiness",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Text beside Fig. 4C, p. 309: range over nuggets with and without binders",
+   "record": {
+    "preparation": "mycoprotein nuggets without binder and with sodium tripolyphosphate, methylcellulose or modified tapioca starch",
+    "instrument": "Ametek Lloyd TA1 texture analyser",
+    "test_settings": "2 x 2 x 1.5 cm, compressed to 50% of height, 0.50 mm/s, 0.50 s wait, 1 N preload",
+    "comparison_samples": "no vegan or chicken nugget; seven mycoprotein recipes compared with each other"
+   },
+   "rows": [
+    {
+     "key": "springiness",
+     "min": 0.67,
+     "max": 0.68,
+     "unit": "not stated",
+     "quote": "did not significantly affect the springiness of mycoprotein nuggets, ranging between 0.67-0.68"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "nisrina-2026/nugget-study",
+   "field": "analogue_study",
+   "value": "Breaded nugget made from R. oligosporus mycoprotein",
+   "record": {
+    "product_type": "breaded nugget",
+    "form_used": "washed, pressed and frozen mycelium from a 50 L stirred tank",
+    "inclusion_level": "63-65%",
+    "main_result": "Liked about as much as a soy-based vegan nugget and less than chicken; 10% modified tapioca starch raised hardness and chewiness most"
+   },
+   "quote": "The overall liking of mycoprotein was comparable to vegan nugget, but remained lower than chicken nugget.",
+   "locator": "Conclusions, p. 310; recipe in Table 1"
+  },
+  {
+   "id": "nisrina-2026/nugget-liking",
+   "field": "flavour",
+   "value": "Hedonic scores of the mycoprotein nugget for each attribute, taste included, were comparable to a vegan nugget and significantly lower than a chicken nugget",
+   "record": {
+    "material": "test_product",
+    "how_judged": "80 untrained panelists, 7-point hedonic scale (1 extremely dislike, 7 extremely like)"
+   },
+   "quote": "the hedonic scores of mycoprotein nugget for each attribute were comparable to vegan nugget, but significantly lower than those of chicken nugget",
+   "locator": "p. 307, Sensory characteristics; panel on p. 302"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Fat 0.53 % (Table 2) and fatty acids (Table 5)",
+   "why": "They contradict each other: Table 5 gives 1.03 % saturated plus 2.16 % unsaturated fat in the same nugget."
+  },
+  {
+   "what": "Vitamins, minerals and amino acids of the nugget (Tables 3 and 4)",
+   "why": "Given per 100 g with no wet or dry basis printed."
+  },
+  {
+   "what": "Sensory scores (Fig. 3) and hardness, cohesiveness and chewiness (Fig. 4)",
+   "why": "Shown only as charts without printed numbers."
+  }
+ ]
+}

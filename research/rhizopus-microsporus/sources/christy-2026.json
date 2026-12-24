@@ -1,0 +1,166 @@
+{
+ "source": {
+  "id": "christy-2026",
+  "kind": "journal",
+  "authors": "Christy AJ, Wang R, Wikandari R, Taherzadeh MJ",
+  "year": 2026,
+  "title": "Mineral composition of cultivation media affects mineral bioaccessibility of edible filamentous fungus Rhizopus oligosporus",
+  "venue": "Future Foods 13, 100960",
+  "doi": "10.1016/j.fufo.2026.100960",
+  "url": "https://doi.org/10.1016/j.fufo.2026.100960",
+  "access": "full_text",
+  "read_at": "https://hb.diva-portal.org/smash/get/diva2:2043306/FULLTEXT01",
+  "funding": "Vetenskapsrådet (Swedish Research Council), grant 2022-03109; one author is affiliated with Millow AB, a mycelium food company"
+ },
+ "sets": [
+  {
+   "id": "christy-2026/medium-a-minerals",
+   "kind": "composition",
+   "material": "mycelium",
+   "basis": "dry_weight",
+   "locator": "Table 2, row A, the four content columns (Zn, Fe, P, Ca per 100 g dw)",
+   "record": {
+    "strain_or_product": "R. microsporus var. oligosporus CBS 112586, glucose medium A (highest biomass yield); ZnSO4.7H2O, CaCl2.2H2O, KH2PO4, FeSO4.7H2O in mg/L: 23.2, 1320, 7000, 20.5",
+    "protein_method": "not applicable, minerals only",
+    "nitrogen_factor": "not applicable"
+   },
+   "rows": [
+    {
+     "key": "zinc",
+     "value": 70.22,
+     "unit": "mg Zn/100 g dw",
+     "sd": 1.9,
+     "quote": "A … Zn content 70.22 ± 1.9"
+    },
+    {
+     "key": "iron",
+     "value": 68.33,
+     "unit": "mg Fe/100 g dw",
+     "sd": 13.31,
+     "quote": "A … Fe content 68.33 ± 13.31"
+    },
+    {
+     "key": "phosphorus",
+     "value": 9624.5,
+     "unit": "mg P/100 g dw",
+     "sd": 592.0,
+     "quote": "A … P content 9624.5 ± 592"
+    },
+    {
+     "key": "calcium",
+     "value": 5855.0,
+     "unit": "mg Ca/100 g dw",
+     "sd": 449.4,
+     "quote": "A … Ca content 5855 ± 449.4"
+    }
+   ]
+  },
+  {
+   "id": "christy-2026/medium-c-minerals",
+   "kind": "composition",
+   "material": "mycelium",
+   "basis": "dry_weight",
+   "locator": "Table 2, row C, the four content columns (Zn, Fe, P, Ca per 100 g dw)",
+   "record": {
+    "strain_or_product": "R. microsporus var. oligosporus CBS 112586, glucose medium C (high zinc, iron and phosphorus, low calcium); ZnSO4.7H2O, CaCl2.2H2O, KH2PO4, FeSO4.7H2O in mg/L: 23.2, 37.7, 7000, 20.5",
+    "protein_method": "not applicable, minerals only",
+    "nitrogen_factor": "not applicable"
+   },
+   "rows": [
+    {
+     "key": "zinc",
+     "value": 60.75,
+     "unit": "mg Zn/100 g dw",
+     "sd": 8.48,
+     "quote": "C … Zn content 60.75 ± 8.48"
+    },
+    {
+     "key": "iron",
+     "value": 77.31,
+     "unit": "mg Fe/100 g dw",
+     "sd": 5.41,
+     "quote": "C … Fe content 77.31 ± 5.41"
+    },
+    {
+     "key": "phosphorus",
+     "value": 5690.0,
+     "unit": "mg P/100 g dw",
+     "sd": 279.3,
+     "quote": "C … P content 5690 ± 279.3"
+    },
+    {
+     "key": "calcium",
+     "value": 460.3,
+     "unit": "mg Ca/100 g dw",
+     "sd": 73.6,
+     "quote": "C … Ca content 460.3 ± 73.6"
+    }
+   ]
+  },
+  {
+   "id": "christy-2026/medium-x-minerals",
+   "kind": "composition",
+   "material": "mycelium",
+   "basis": "dry_weight",
+   "locator": "Table 2, row X, the four content columns (Zn, Fe, P, Ca per 100 g dw)",
+   "record": {
+    "strain_or_product": "R. microsporus var. oligosporus CBS 112586, glucose medium X (centre point of the design); ZnSO4.7H2O, CaCl2.2H2O, KH2PO4, FeSO4.7H2O in mg/L: 2.57, 188, 1000, 3.85",
+    "protein_method": "not applicable, minerals only",
+    "nitrogen_factor": "not applicable"
+   },
+   "rows": [
+    {
+     "key": "zinc",
+     "value": 6.45,
+     "unit": "mg Zn/100 g dw",
+     "sd": 0.29,
+     "quote": "X … Zn content 6.45 ± 0.29"
+    },
+    {
+     "key": "iron",
+     "value": 2.67,
+     "unit": "mg Fe/100 g dw",
+     "sd": 0.13,
+     "quote": "X … Fe content 2.67 ± 0.13"
+    },
+    {
+     "key": "phosphorus",
+     "value": 3202.1,
+     "unit": "mg P/100 g dw",
+     "sd": 34.4,
+     "quote": "X … P content 3202.1 ± 34.4"
+    },
+    {
+     "key": "calcium",
+     "value": 378.9,
+     "unit": "mg Ca/100 g dw",
+     "sd": 32.8,
+     "quote": "X … Ca content 378.9 ± 32.8"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "christy-2026/minerals",
+   "field": "production",
+   "value": "Zinc and iron in the mycelium follow the growth medium: up to 118 mg zinc and 145 mg iron per 100 g dry weight in media made rich in both",
+   "record": {
+    "form": "mycelium",
+    "process": "liquid culture in glucose media with varied zinc, iron, phosphorus and calcium"
+   },
+   "quote": "Our results show that the filamentous fungi R.oligosporus was able to accumulate iron up to 145 mg Fe/100 g and zinc up to 118 mg Zn /100 g",
+   "locator": "Section 3.2 and Table 2"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Crude protein 31.5 to 48.7 g/100 g across 17 media (Table 1)",
+   "why": "The table prints neither dry nor fresh weight for protein, unlike the mineral table."
+  },
+  {
+   "what": "The other 14 media in Table 2",
+   "why": "Three were copied: highest yield, high zinc with low calcium, and the centre point. The table is a factorial test, not a food composition."
+  }
+ ]
+}

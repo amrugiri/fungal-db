@@ -1,0 +1,121 @@
+{
+ "source": {
+  "id": "putra-2024",
+  "kind": "journal",
+  "authors": "Ivan Permana Putra, Oktan Dwi Nurhayat, Mada Triandala Sibero, Rudy Hermawan",
+  "year": 2024,
+  "title": "First Report on Wild Occurrences of Phoenix Mushroom (Pleurotus pulmonarius Fr. Quél.) in Indonesia",
+  "venue": "Journal of Tropical Biodiversity and Biotechnology 9(1): 86455",
+  "doi": "10.22146/jtbb.86455",
+  "url": "https://doi.org/10.22146/jtbb.86455",
+  "read_at": "https://journal.ugm.ac.id/jtbb/article/download/86455/38381",
+  "access": "full_text",
+  "funding": "Dana Masyarakat IPB 2023, Penelitian Dosen Muda, 11401/IT3/PT.01.03/P/B/2023"
+ },
+ "sets": [
+  {
+   "id": "putra-2024/wild-size",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "p. 4, Taxonomy, description beginning \"Pileus 30–32\"; gill_depth is the breadth of the lamellae; hypha_diameter is that of the hymenium trama",
+   "record": {
+    "strain_or_product": "wild specimen FIPIA-DEP51, West Java, Indonesia, identified by form and ITS DNA (GenBank OP861541)",
+    "conditions": "wild, on a log of Cinnamomum camphora",
+    "method": "light microscope for spores, basidia and trama; fresh material for the gills (p. 3)"
+   },
+   "rows": [
+    {
+     "key": "gill_depth",
+     "min": 2,
+     "max": 2.5,
+     "unit": "mm",
+     "quote": "Lamellae shortly to deeply decurrent, up to 20 mm length, 2-2.5 mm broad, wavy, margin mostly entire, sometimes almost serrulate, crowded, cream to pale cream, with series of lamellulae."
+    },
+    {
+     "key": "spore_length",
+     "min": 6,
+     "max": 8,
+     "unit": "µm",
+     "quote": "Spores 6–8 µm × 2.5–3.5 µm, thin-walled, smooth, cylindrical to ellipsoid, hyaline, apex with knob."
+    },
+    {
+     "key": "spore_width",
+     "min": 2.5,
+     "max": 3.5,
+     "unit": "µm",
+     "quote": "Spores 6–8 µm × 2.5–3.5 µm, thin-walled, smooth, cylindrical to ellipsoid, hyaline, apex with knob."
+    },
+    {
+     "key": "basidium_length",
+     "min": 10,
+     "max": 18,
+     "unit": "µm",
+     "quote": "Basidia hyaline, thin-walled, 10–18 µm × 2–6 µm, clavate to club shaped, four sterigmata."
+    },
+    {
+     "key": "basidium_width",
+     "min": 2,
+     "max": 6,
+     "unit": "µm",
+     "quote": "Basidia hyaline, thin-walled, 10–18 µm × 2–6 µm, clavate to club shaped, four sterigmata."
+    },
+    {
+     "key": "hypha_diameter",
+     "min": 6,
+     "max": 11,
+     "unit": "µm",
+     "quote": "Hymenium trama composed by intermingling hyphae, 6–11 µm diam, thin-walled, with clamp connection."
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "putra-2024/gills",
+   "field": "morphology",
+   "value": "Gills run a short or long way down the stem, are crowded and cream to pale cream, with shorter gills between the full ones",
+   "record": {
+    "structure": "gills"
+   },
+   "quote": "Lamellae shortly to deeply decurrent, up to 20 mm length, 2-2.5 mm broad, wavy, margin mostly entire, sometimes almost serrulate, crowded, cream to pale cream, with series of lamellulae.",
+   "locator": "p. 4, Taxonomy"
+  },
+  {
+   "id": "putra-2024/spores",
+   "field": "morphology",
+   "value": "Spores are smooth, thin-walled, colourless, and cylindrical to ellipsoid",
+   "record": {
+    "structure": "spores"
+   },
+   "quote": "Spores 6–8 µm × 2.5–3.5 µm, thin-walled, smooth, cylindrical to ellipsoid, hyaline, apex with knob.",
+   "locator": "p. 4, Taxonomy"
+  },
+  {
+   "id": "putra-2024/basidia",
+   "field": "morphology",
+   "value": "Basidia are club-shaped, with four sterigmata (the small stalks that carry spores)",
+   "record": {
+    "structure": "basidia"
+   },
+   "quote": "Basidia hyaline, thin-walled, 10–18 µm × 2–6 µm, clavate to club shaped, four sterigmata.",
+   "locator": "p. 4, Taxonomy"
+  },
+  {
+   "id": "putra-2024/like-ostreatus",
+   "field": "morphology",
+   "value": "This wild specimen resembled P. ostreatus in form. A DNA database search (ITS) also matched the two at 100 %, but the DNA tree placed them in different groups",
+   "record": {
+    "structure": "whole mushroom"
+   },
+   "quote": "P. pulmonarius FIPIA-DEP51 is morphologically similar to P. ostreatus (Petersen & Hughes 1993), and the BLAST result showed that the homology between them was 100%. However, the ITS phylogenetic tree displayed that they were in a different clade.",
+   "locator": "Results and Discussion, after the molecular analysis"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Cap 30–32 × 23–24 mm and stem 10–11 × 6–7 mm",
+   "why": "A small wild specimen; no key separates two cap widths, and mixing it with cultivated sizes would mislead"
+  }
+ ]
+}

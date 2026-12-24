@@ -1,0 +1,19 @@
+{
+  "reader": "blind second reader",
+  "read_at": "https://ec.europa.eu/food/food-feed-portal/backend/api/policy-items/POL-NF-14703",
+  "sets": {},
+  "facts": {
+    "eu-nfc-14703/fruiting-body": {
+      "found": true,
+      "value": "Fruiting body: not novel in food (EU catalogue POL-NF-14703, created 2025-10-31)",
+      "quote": "NOT_NOVEL_IN_FOOD",
+      "agrees": true
+    },
+    "eu-nfc-14703/mycelium": {
+      "found": true,
+      "value": "Dehydrated mycelium powder: not yet authorised novel food; history of consumption in the EU not established (POL-NF-14703, created 2025-10-31)",
+      "quote": "Therefore, Agaricus subrufescens Peck dehydrated mycelium powder is considered a novel food.",
+      "agrees": true
+    }
+  }
+}

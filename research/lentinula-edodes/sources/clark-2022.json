@@ -1,0 +1,104 @@
+{
+ "source": {
+  "id": "clark-2022",
+  "kind": "journal",
+  "authors": "Clark AJ, Soni BK, Sharkey B, Acree T, Lavin E, Bailey HM, Stein HH, Han A, Elie M, Nadal M",
+  "year": 2022,
+  "title": "Shiitake mycelium fermentation improves digestibility, nutritional value, flavor and functionality of plant proteins",
+  "venue": "LWT - Food Science and Technology 156: 113065",
+  "doi": "10.1016/j.lwt.2021.113065",
+  "url": "https://doi.org/10.1016/j.lwt.2021.113065",
+  "access": "full_text",
+  "read_at": "https://nutrition.ansci.illinois.edu/sites/nutrition.ansci.illinois.edu/files/4.%20Clark%20et%20al.%20Fermentation%20and%20DIAAS,%20FST,%20Feb.%202022.pdf",
+  "funding": "MycoTechnology, Inc.: five of the ten authors work for it and own its stock, a sixth owns its stock, and the other four received research grants from it; the paper prints no separate funding statement"
+ },
+ "sets": [
+  {
+   "id": "clark-2022/fermented-child",
+   "kind": "protein_quality",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Tables 3 and 4, young child, column F",
+   "record": {
+    "strain_or_product": "Pea and rice protein fermented by shiitake mycelium, not shiitake protein (FermentIQ, MycoTechnology)",
+    "reference_pattern": "FAO (2013), child 6 months-3 years, mg/g protein: His 20, Ile 32, Leu 66, Lys 57, sulphur AA 27, aromatic AA 52, Thr 31, Trp 8.5, Val 40",
+    "age_group": "6 months to 3 years",
+    "digestibility_method": "PDCAAS from standardized total tract digestibility of crude protein in pigs; DIAAS from standardized ileal digestibility of each amino acid in pigs",
+    "subjects": "9 castrated male growing pigs with an ileal cannula (7 observations for the fermented blend)",
+    "funding": "MycoTechnology, Inc.: five of the ten authors work for it and own its stock, a sixth owns its stock, and the other four received research grants from it; the paper prints no separate funding statement",
+    "comparison": "The same blend before fermentation: PDCAAS 86, DIAAS 70. The PDCAAS difference was not significant; the DIAAS difference was (P < 0.05)."
+   },
+   "rows": [
+    {
+     "key": "pdcaas",
+     "value": 91,
+     "unit": "%",
+     "quote": "PDCAAS % 86a (SAA) 91a (Lys) 101a (SAA) 108a (Lys)"
+    },
+    {
+     "key": "diaas",
+     "value": 86,
+     "unit": "%",
+     "quote": "DIAAS, % 70b (SAA) 86a (Lys) 82a (SAA) 102b (Lys)"
+    }
+   ]
+  },
+  {
+   "id": "clark-2022/fermented-adult",
+   "kind": "protein_quality",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Tables 3 and 4, older child, adolescent, adult, column F",
+   "record": {
+    "strain_or_product": "Pea and rice protein fermented by shiitake mycelium, not shiitake protein (FermentIQ, MycoTechnology)",
+    "reference_pattern": "FAO (2013), older child, adolescent, adult, mg/g protein: His 16, Ile 30, Leu 61, Lys 48, sulphur AA 23, aromatic AA 41, Thr 25, Trp 6.6, Val 40",
+    "age_group": "over 3 years",
+    "digestibility_method": "PDCAAS from standardized total tract digestibility of crude protein in pigs; DIAAS from standardized ileal digestibility of each amino acid in pigs",
+    "subjects": "9 castrated male growing pigs with an ileal cannula (7 observations for the fermented blend)",
+    "funding": "MycoTechnology, Inc.: five of the ten authors work for it and own its stock, a sixth owns its stock, and the other four received research grants from it; the paper prints no separate funding statement",
+    "comparison": "The same blend before fermentation: PDCAAS 101, DIAAS 82. The PDCAAS difference was not significant; the DIAAS difference was (P < 0.05)."
+   },
+   "rows": [
+    {
+     "key": "pdcaas",
+     "value": 108,
+     "unit": "%",
+     "quote": "PDCAAS % 86a (SAA) 91a (Lys) 101a (SAA) 108a (Lys)"
+    },
+    {
+     "key": "diaas",
+     "value": 102,
+     "unit": "%",
+     "quote": "DIAAS, % 70b (SAA) 86a (Lys) 82a (SAA) 102b (Lys)"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "clark-2022/fermented-limiting",
+   "field": "limiting_amino_acid",
+   "value": "Lysine, in the pea and rice protein fermented by shiitake mycelium; before fermentation it was methionine + cysteine",
+   "record": {
+    "reference_pattern": "FAO (2013), both age groups",
+    "material": "test_product"
+   },
+   "quote": "The first limiting AA when compared with the AA requirements was SAA and Lys for unfermented protein and fermented protein, respectively, for both age groups.",
+   "locator": "Section 3.1, on Table 3"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Scores of the unfermented blend as sets of their own",
+   "why": "They contain no shiitake; they are quoted as a comparison instead"
+  },
+  {
+   "what": "Amino acids and crude protein, Table 1",
+   "why": "The basis is not printed (96.90 and 95.64% dry matter), and the protein is pea and rice"
+  },
+  {
+   "what": "Panel aroma scores, Table 5",
+   "why": "The scale is not stated"
+  }
+ ]
+}

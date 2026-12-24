@@ -1,0 +1,89 @@
+{
+ "source": {
+  "id": "gbif-2026",
+  "kind": "taxonomy_db",
+  "authors": "GBIF Secretariat",
+  "year": 2026,
+  "title": "Agaricus bisporus (J.E.Lange) Imbach, taxon 5243447",
+  "venue": "GBIF Backbone Taxonomy, read 2026-12-23",
+  "doi": null,
+  "url": "https://www.gbif.org/species/5243447",
+  "access": "full_text",
+  "read_at": "https://api.gbif.org/v1/species/5243447",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "gbif-2026/accepted-name",
+   "field": "accepted_name",
+   "value": "Agaricus bisporus (J.E.Lange) Imbach",
+   "record": {
+    "authority": "(J.E.Lange) Imbach"
+   },
+   "quote": "\"scientificName\":\"Agaricus bisporus (J.E.Lange) Imbach\" … \"taxonomicStatus\":\"ACCEPTED\"",
+   "locator": "fields scientificName and taxonomicStatus"
+  },
+  {
+   "id": "gbif-2026/kingdom",
+   "field": "lineage",
+   "value": "Fungi",
+   "record": {
+    "rank": "kingdom"
+   },
+   "quote": "\"kingdom\":\"Fungi\"",
+   "locator": "field kingdom"
+  },
+  {
+   "id": "gbif-2026/phylum",
+   "field": "lineage",
+   "value": "Basidiomycota",
+   "record": {
+    "rank": "phylum"
+   },
+   "quote": "\"phylum\":\"Basidiomycota\"",
+   "locator": "field phylum"
+  },
+  {
+   "id": "gbif-2026/class",
+   "field": "lineage",
+   "value": "Agaricomycetes",
+   "record": {
+    "rank": "class"
+   },
+   "quote": "\"class\":\"Agaricomycetes\"",
+   "locator": "field class"
+  },
+  {
+   "id": "gbif-2026/order",
+   "field": "lineage",
+   "value": "Agaricales",
+   "record": {
+    "rank": "order"
+   },
+   "quote": "\"order\":\"Agaricales\"",
+   "locator": "field order"
+  },
+  {
+   "id": "gbif-2026/family",
+   "field": "lineage",
+   "value": "Agaricaceae",
+   "record": {
+    "rank": "family"
+   },
+   "quote": "\"family\":\"Agaricaceae\"",
+   "locator": "field family"
+  },
+  {
+   "id": "gbif-2026/genus",
+   "field": "lineage",
+   "value": "Agaricus",
+   "record": {
+    "rank": "genus"
+   },
+   "quote": "\"genus\":\"Agaricus\"",
+   "locator": "field genus"
+  }
+ ],
+ "rejected": []
+}

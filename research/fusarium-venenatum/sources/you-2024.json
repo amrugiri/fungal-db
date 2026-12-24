@@ -1,0 +1,417 @@
+{
+  "source": {
+    "id": "you-2024",
+    "kind": "journal",
+    "authors": "You XY, Ding Y, Bu QY, Wang QH, Zhao GP",
+    "year": 2024,
+    "title": "Nutritional, Textural, and Sensory Attributes of Protein Bars Formulated with Mycoproteins",
+    "venue": "Foods 13(5), 671",
+    "doi": "10.3390/foods13050671",
+    "url": "https://doi.org/10.3390/foods13050671",
+    "access": "full_text",
+    "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10930427/fullTextXML",
+    "funding": "Tianjin Synthetic Biotechnology Innovation Capacity Improvement Projects; Haihe Laboratory of Synthetic Biology; National Natural Science Foundation of China"
+  },
+  "sets": [
+    {
+      "id": "you-2024/panel-pb10",
+      "kind": "sensory_panel",
+      "material": "test_product",
+      "basis": "not_applicable",
+      "locator": "Table 3, column PB10; panel described in section 2.7. Keys: appearance, color, odor, taste, aftertaste, texture, overall_acceptability",
+      "record": {
+        "preparation": "uncooked protein bar with 10 g mycoprotein and 36 g whey protein isolate per 100 g",
+        "panel_size": "20",
+        "panel_type": "postgraduate students aged 23 to 25, briefly trained",
+        "scale_min": "1",
+        "scale_max": "10",
+        "scale_words": "1 dislike extremely, 10 like extremely",
+        "comparison_samples": "PB00, the same bar with whey protein isolate only (overall acceptability 7.67)"
+      },
+      "rows": [
+        {
+          "key": "appearance",
+          "value": 7.89,
+          "unit": "",
+          "sd": 1.1,
+          "quote": "Appearance | 7.95 ± 1.03 a | 7.89 ± 1.10 a | 6.74 + 1.08 b | 6.29 ± 1.17 b"
+        },
+        {
+          "key": "color",
+          "value": 8.08,
+          "unit": "",
+          "sd": 0.95,
+          "quote": "Color | 8.00 ± 0.94 a | 8.08 ± 0.95 a | 7.16 ± 1.05 b | 6.55 ± 1.26 b"
+        },
+        {
+          "key": "odor",
+          "value": 7.24,
+          "unit": "",
+          "sd": 1.42,
+          "quote": "Odor | 7.11 ± 1.66 ns | 7.24 ± 1.42 ns | 7.00 ± 0.88 ns | 7.47 ± 1.07 ns"
+        },
+        {
+          "key": "taste",
+          "value": 7.05,
+          "unit": "",
+          "sd": 1.35,
+          "quote": "Taste | 7.58 ± 1.43 a | 7.05 ± 1.35 a,b | 6.68 ± 1.34 b | 6.50 ± 1.40 b"
+        },
+        {
+          "key": "aftertaste",
+          "value": 7.11,
+          "unit": "",
+          "sd": 1.56,
+          "quote": "Aftertaste | 7.16 ± 1.34 ns | 7.11 ± 1.56 ns | 6.66 ± 1.55 ns | 6.37 ± 1.57 ns"
+        },
+        {
+          "key": "texture",
+          "value": 7.45,
+          "unit": "",
+          "sd": 1.34,
+          "quote": "Texture | 7.68 ± 1.20 a | 7.45 ± 1.34 a,b | 6.66 ± 1.37 b | 6.53 ± 1.87 b"
+        },
+        {
+          "key": "overall_acceptability",
+          "value": 7.63,
+          "unit": "",
+          "sd": 1.13,
+          "quote": "Overall acceptability | 7.67 ± 1.24 a | 7.63 ± 1.13 a,b | 6.79 ± 1.24 b | 6.24 ± 1.25 c"
+        }
+      ]
+    },
+    {
+      "id": "you-2024/panel-pb20",
+      "kind": "sensory_panel",
+      "material": "test_product",
+      "basis": "not_applicable",
+      "locator": "Table 3, column PB20; panel described in section 2.7. Keys: appearance, color, odor, taste, aftertaste, texture, overall_acceptability",
+      "record": {
+        "preparation": "uncooked protein bar with 20 g mycoprotein and 32 g whey protein isolate per 100 g",
+        "panel_size": "20",
+        "panel_type": "postgraduate students aged 23 to 25, briefly trained",
+        "scale_min": "1",
+        "scale_max": "10",
+        "scale_words": "1 dislike extremely, 10 like extremely",
+        "comparison_samples": "PB00, the same bar with whey protein isolate only (overall acceptability 7.67)"
+      },
+      "rows": [
+        {
+          "key": "appearance",
+          "value": 6.74,
+          "unit": "",
+          "sd": 1.08,
+          "quote": "Appearance | 7.95 ± 1.03 a | 7.89 ± 1.10 a | 6.74 + 1.08 b | 6.29 ± 1.17 b"
+        },
+        {
+          "key": "color",
+          "value": 7.16,
+          "unit": "",
+          "sd": 1.05,
+          "quote": "Color | 8.00 ± 0.94 a | 8.08 ± 0.95 a | 7.16 ± 1.05 b | 6.55 ± 1.26 b"
+        },
+        {
+          "key": "odor",
+          "value": 7.0,
+          "unit": "",
+          "sd": 0.88,
+          "quote": "Odor | 7.11 ± 1.66 ns | 7.24 ± 1.42 ns | 7.00 ± 0.88 ns | 7.47 ± 1.07 ns"
+        },
+        {
+          "key": "taste",
+          "value": 6.68,
+          "unit": "",
+          "sd": 1.34,
+          "quote": "Taste | 7.58 ± 1.43 a | 7.05 ± 1.35 a,b | 6.68 ± 1.34 b | 6.50 ± 1.40 b"
+        },
+        {
+          "key": "aftertaste",
+          "value": 6.66,
+          "unit": "",
+          "sd": 1.55,
+          "quote": "Aftertaste | 7.16 ± 1.34 ns | 7.11 ± 1.56 ns | 6.66 ± 1.55 ns | 6.37 ± 1.57 ns"
+        },
+        {
+          "key": "texture",
+          "value": 6.66,
+          "unit": "",
+          "sd": 1.37,
+          "quote": "Texture | 7.68 ± 1.20 a | 7.45 ± 1.34 a,b | 6.66 ± 1.37 b | 6.53 ± 1.87 b"
+        },
+        {
+          "key": "overall_acceptability",
+          "value": 6.79,
+          "unit": "",
+          "sd": 1.24,
+          "quote": "Overall acceptability | 7.67 ± 1.24 a | 7.63 ± 1.13 a,b | 6.79 ± 1.24 b | 6.24 ± 1.25 c"
+        }
+      ]
+    },
+    {
+      "id": "you-2024/panel-pb30",
+      "kind": "sensory_panel",
+      "material": "test_product",
+      "basis": "not_applicable",
+      "locator": "Table 3, column PB30; panel described in section 2.7. Keys: appearance, color, odor, taste, aftertaste, texture, overall_acceptability",
+      "record": {
+        "preparation": "uncooked protein bar with 30 g mycoprotein and 28 g whey protein isolate per 100 g",
+        "panel_size": "20",
+        "panel_type": "postgraduate students aged 23 to 25, briefly trained",
+        "scale_min": "1",
+        "scale_max": "10",
+        "scale_words": "1 dislike extremely, 10 like extremely",
+        "comparison_samples": "PB00, the same bar with whey protein isolate only (overall acceptability 7.67)"
+      },
+      "rows": [
+        {
+          "key": "appearance",
+          "value": 6.29,
+          "unit": "",
+          "sd": 1.17,
+          "quote": "Appearance | 7.95 ± 1.03 a | 7.89 ± 1.10 a | 6.74 + 1.08 b | 6.29 ± 1.17 b"
+        },
+        {
+          "key": "color",
+          "value": 6.55,
+          "unit": "",
+          "sd": 1.26,
+          "quote": "Color | 8.00 ± 0.94 a | 8.08 ± 0.95 a | 7.16 ± 1.05 b | 6.55 ± 1.26 b"
+        },
+        {
+          "key": "odor",
+          "value": 7.47,
+          "unit": "",
+          "sd": 1.07,
+          "quote": "Odor | 7.11 ± 1.66 ns | 7.24 ± 1.42 ns | 7.00 ± 0.88 ns | 7.47 ± 1.07 ns"
+        },
+        {
+          "key": "taste",
+          "value": 6.5,
+          "unit": "",
+          "sd": 1.4,
+          "quote": "Taste | 7.58 ± 1.43 a | 7.05 ± 1.35 a,b | 6.68 ± 1.34 b | 6.50 ± 1.40 b"
+        },
+        {
+          "key": "aftertaste",
+          "value": 6.37,
+          "unit": "",
+          "sd": 1.57,
+          "quote": "Aftertaste | 7.16 ± 1.34 ns | 7.11 ± 1.56 ns | 6.66 ± 1.55 ns | 6.37 ± 1.57 ns"
+        },
+        {
+          "key": "texture",
+          "value": 6.53,
+          "unit": "",
+          "sd": 1.87,
+          "quote": "Texture | 7.68 ± 1.20 a | 7.45 ± 1.34 a,b | 6.66 ± 1.37 b | 6.53 ± 1.87 b"
+        },
+        {
+          "key": "overall_acceptability",
+          "value": 6.24,
+          "unit": "",
+          "sd": 1.25,
+          "quote": "Overall acceptability | 7.67 ± 1.24 a | 7.63 ± 1.13 a,b | 6.79 ± 1.24 b | 6.24 ± 1.25 c"
+        }
+      ]
+    },
+    {
+      "id": "you-2024/ingredient",
+      "kind": "composition",
+      "material": "biomass_ingredient",
+      "basis": "as_sold",
+      "locator": "Supplementary Table S1, \"per 100 g\" (https://mdpi-res.com/d_attachment/foods/foods-13-00671/article_deploy/foods-13-00671-s001.zip)",
+      "record": {
+        "strain_or_product": "F. venenatum TB01 mycoprotein provided by Tianjin Institute of Industrial Biotechnology; the table prints \"per 100 g\" without a basis, moisture not stated",
+        "protein_method": "determined by Hangzhou Yanqu Information Technology Co. Ltd.; method not stated",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": [
+        {
+          "key": "protein",
+          "value": 35.6,
+          "unit": "g/100 g",
+          "quote": "Proteins 35.6"
+        },
+        {
+          "key": "ash",
+          "value": 4.6,
+          "unit": "g/100 g",
+          "quote": "Ash content 4.6"
+        },
+        {
+          "key": "fibre",
+          "value": 42.9,
+          "unit": "g/100 g",
+          "quote": "Total dietary fiber 42.9"
+        }
+      ]
+    },
+    {
+      "id": "you-2024/amino",
+      "kind": "amino_acids",
+      "material": "biomass_ingredient",
+      "basis": "as_sold",
+      "locator": "Supplementary Table S3, column MP (https://mdpi-res.com/d_attachment/foods/foods-13-00671/article_deploy/foods-13-00671-s001.zip); g per 100 g raw material",
+      "record": {
+        "strain_or_product": "F. venenatum TB01 mycoprotein provided by Tianjin Institute of Industrial Biotechnology; values are per 100 g raw material",
+        "hydrolysis_method": "not stated"
+      },
+      "rows": [
+        {
+          "key": "threonine",
+          "value": 2.2,
+          "unit": "g/100 g",
+          "quote": "Threonine 2.20 2.3 1.8 2.5 1.8 4.1 2.0 5.4 3.5"
+        },
+        {
+          "key": "methionine",
+          "value": 1.42,
+          "unit": "g/100 g",
+          "quote": "Methionine 1.42 0.3 0.7 0.3 1.1 1.3 1.4 1.8 2.1"
+        },
+        {
+          "key": "phenylalanine",
+          "value": 1.69,
+          "unit": "g/100 g",
+          "quote": "Phenylalanine 1.69 3.2 3.7 3.7 3.4 4.2 2.3 2.5 3.5"
+        },
+        {
+          "key": "histidine",
+          "value": 0.91,
+          "unit": "g/100 g",
+          "quote": "Histidine 0.91 1.5 1.4 1.6 1.1 1.4 0.9 1.4 1.9"
+        },
+        {
+          "key": "lysine",
+          "value": 3.52,
+          "unit": "g/100 g",
+          "quote": "Lysine 3.52 3.4 1.1 4.7 1.0 4.8 2.7 7.1 5.9"
+        },
+        {
+          "key": "valine",
+          "value": 3.97,
+          "unit": "g/100 g",
+          "quote": "Valine 3.97 2.2 2.3 2.7 2.1 3.7 2.0 3.5 3.6"
+        },
+        {
+          "key": "isoleucine",
+          "value": 2.04,
+          "unit": "g/100 g",
+          "quote": "Isoleucine 2.04 1.9 2.0 2.3 1.7 3.1 1.6 3.8 2.9"
+        },
+        {
+          "key": "leucine",
+          "value": 3.26,
+          "unit": "g/100 g",
+          "quote": "Leucine 3.26 5.0 5.0 5.7 8.8 6.7 3.6 8.6 7.0"
+        },
+        {
+          "key": "serine",
+          "value": 1.95,
+          "unit": "g/100 g",
+          "quote": "Serine 1.95 3.4 3.5 3.6 2.9 3.4 3.3 4.0 4.0"
+        },
+        {
+          "key": "glycine",
+          "value": 1.93,
+          "unit": "g/100 g",
+          "quote": "Glycine 1.93 2.7 2.4 2.8 1.6 3.2 1.4 1.5 1.5"
+        },
+        {
+          "key": "glutamic_acid",
+          "value": 4.22,
+          "unit": "g/100 g",
+          "quote": "Glutamic acid 4.22 12.4 26.9 12.9 13.1 7.1 5.1 15.5 16.7"
+        },
+        {
+          "key": "proline",
+          "value": 2.22,
+          "unit": "g/100 g",
+          "quote": "Proline 2.22 3.3 8.8 3.1 5.2 3.3 1.8 4.8 7.3"
+        },
+        {
+          "key": "alanine",
+          "value": 2.82,
+          "unit": "g/100 g",
+          "quote": "Alanine 2.82 2.8 1.8 3.2 4.8 3.3 2.6 4.2 2.6"
+        },
+        {
+          "key": "tyrosine",
+          "value": 1.53,
+          "unit": "g/100 g",
+          "quote": "Tyrosine 1.53 2.2 2.4 2.6 2.7 3.8 1.8 2.4 3.8"
+        },
+        {
+          "key": "arginine",
+          "value": 2.66,
+          "unit": "g/100 g",
+          "quote": "Arginine 2.66 4.8 2.4 5.9 1.7 3.3 2.6 1.7 2.6"
+        },
+        {
+          "key": "aspartic_acid",
+          "value": 3.02,
+          "unit": "g/100 g",
+          "quote": "Aspartate 3.02 ND ND ND ND ND ND ND ND"
+        },
+        {
+          "key": "cysteine",
+          "value": null,
+          "text": "ND",
+          "unit": "g/100 g",
+          "quote": "Cysteine ND 0.2 0.7 0.2 0.3 0.3 0.4 0.8 0.2"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "you-2024/study",
+      "field": "analogue_study",
+      "value": "Mycoprotein replaced part of the whey protein in a cold-formed protein bar.",
+      "record": {
+        "product_type": "high-protein nutrition bar",
+        "form_used": "mycoprotein (F. venenatum TB01)",
+        "inclusion_level": "10, 20 and 30 g per 100 g bar",
+        "main_result": "Replacing about 10% of the whey protein barely changed panel scores; at 20 and 30%, overall acceptability was lower and the bars hardened faster in storage."
+      },
+      "quote": "The findings indicated that moderate substitution levels (around 10%) of whey protein with mycoprotein minimally impacted consumer acceptance of sensory attributes.",
+      "locator": "Table 1; section 3.4, last paragraph"
+    },
+    {
+      "id": "you-2024/flavour",
+      "field": "flavour",
+      "value": "The taste was not like mushrooms but somewhat like undercooked rice; the smell was found appealing",
+      "record": {
+        "material": "test_product (protein bars with mycoprotein and whey)",
+        "how_judged": "comments from a 20-person panel"
+      },
+      "quote": "Panelists noted that while mycoprotein possessed an appealing fragrance, its taste was not reminiscent of mushrooms but rather somewhat resembled undercooked rice.",
+      "locator": "Section 3.4, last paragraph"
+    },
+    {
+      "id": "you-2024/texture",
+      "field": "texture_note",
+      "value": "Bars with mycoprotein were more rigid and fragile, and slightly granular at 20 and 30%",
+      "record": {
+        "material": "test_product (protein bars with mycoprotein and whey)",
+        "how_judged": "comments from a 20-person panel"
+      },
+      "quote": "A slightly granular mouthfeel was also detected in PB20 and PB30, akin to whole wheat or whole oat products, potentially linked to mycoprotein’s dietary-fiber-rich nature. As for the texture of the bars, it was reported by the panelists that the incorporation of mycoprotein had some negative effects. Bars with the addition of mycoproteins were found to be much more rigid and fragile",
+      "locator": "Section 3.4, last paragraph"
+    }
+  ],
+  "rejected": [
+    {
+      "what": "Total fat of the mycoprotein powder",
+      "why": "The paper contradicts itself: 7.8 in Table S1, 14.7% in the text."
+    },
+    {
+      "what": "Bar hardness and digestibility",
+      "why": "Hardness is only in a graph; digestibility is given as ranges across bars whose main protein is whey."
+    },
+    {
+      "what": "Bar composition (Table 2)",
+      "why": "Whey is the main protein source, so the figures do not describe the fungus."
+    }
+  ]
+}

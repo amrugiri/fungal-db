@@ -1,0 +1,17 @@
+{
+  "id": "sholyavei-2020",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": true,
+  "checked_at": "2026-12-23",
+  "findings": [
+    "Crossref type journal-article, matches title and year; update-to and updated-by absent, and the updates filter returned 0 records, so no retraction, correction or concern notice. Indian Journal of Pure & Applied Biosciences volume 8, issue 6 (Vital Biotech), Crossref date 2020-12-30.",
+    "Crossref author list is malformed: it has two entries, the first with the name \"Department of Plant Pathology, College of Agriculture, Govind Ballabh Pant University of Agriculture and Technology, Pantnagar-263145, Uttarakhand\" (an affiliation, sequence first) and the second \"Sh. Sholyavei\" (also sequence first). Mishra and Panda are missing. The journal page (http://www.ijpab.com/vol8-iss6a55.php) and the PDF header give \"Sh. Sholyavei, Sarvesh Kumar Mishra* and Somananda Panda\", Department of Plant Pathology, GBPUAT Pantnagar, vol 8 issue 6 pages 375-383, received 7.11.2020, accepted 20.12.2020. The source file author list agrees with the journal; first author matches.",
+    "The journal calls itself \"an open access, peer-reviewed, refereed, bimonthly, online journal\" on its home page, and the PDF header reads \"Peer-Reviewed, Refereed, Open Access Journal\". This is the journal's own claim; no independent indexing or review record was checked. peer_reviewed is set true on that claim and the page says nothing about how review is done."
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "reader": "second reader (blind verification)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC2396466/fullTextXML",
+  "sets": {
+    "liu-2008-ka21/nutrition": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "A. brasiliensis KA21, cultivated outdoors in Brazil, washed and dried at 60°C or lower",
+        "protein_method": "not stated (Japan Food Research Laboratories, standard protocols recommended by the Resources Council, Science and Technology Agency of Japan)",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "energy": {
+          "value": 288.0,
+          "unit": "kcal/100 g",
+          "quote": "Energy | 288.00 kcal"
+        },
+        "protein": {
+          "value": 38.5,
+          "unit": "g/100 g",
+          "quote": "Protein | 38.50 g"
+        },
+        "fat": {
+          "value": 2.6,
+          "unit": "g/100 g",
+          "quote": "Fat | 2.60 g"
+        },
+        "carbohydrate": {
+          "value": 27.7,
+          "unit": "g/100 g",
+          "quote": "Carbohydrate | 27.70 g"
+        },
+        "beta_glucan": {
+          "value": 12.4,
+          "unit": "g/100 g",
+          "quote": "β-glucan | 12.4 g"
+        },
+        "fibre": {
+          "value": 20.6,
+          "unit": "g/100 g",
+          "quote": "Fiber | 20.60 g"
+        },
+        "sodium": {
+          "value": 8.4,
+          "unit": "mg/100 g",
+          "quote": "Sodium | 8.40 mg"
+        },
+        "calcium": {
+          "value": 22.5,
+          "unit": "mg/100 g",
+          "quote": "Calcium | 22.50 mg"
+        },
+        "iron": {
+          "value": 10.1,
+          "unit": "mg/100 g",
+          "quote": "Iron | 10.10 mg"
+        },
+        "potassium": {
+          "value": 2920.0,
+          "unit": "mg/100 g",
+          "quote": "Potassium | 2920.00 mg"
+        },
+        "phosphorus": {
+          "value": 952.0,
+          "unit": "mg/100 g",
+          "quote": "Phosphorus | 952.00 mg"
+        },
+        "magnesium": {
+          "value": 96.5,
+          "unit": "mg/100 g",
+          "quote": "Magnesium | 96.50 mg"
+        },
+        "zinc": {
+          "value": 7.87,
+          "unit": "mg/100 g",
+          "quote": "Zinc | 7.87 mg"
+        },
+        "riboflavin": {
+          "value": 3.04,
+          "unit": "mg/100 g",
+          "quote": "Vitamin B2 (Riboflavin) | 3.04 mg"
+        },
+        "vitamin_b12": {
+          "value": 0,
+          "unit": "μg/100 g",
+          "quote": "Vitamin B12 | 0 μg"
+        },
+        "niacin": {
+          "value": 33.5,
+          "unit": "mg/100 g",
+          "quote": "Niacin | 33.50 mg"
+        },
+        "folate": {
+          "value": 230.0,
+          "unit": "μg/100 g",
+          "quote": "Folic acid | 230.00 μg"
+        }
+      }
+    }
+  },
+  "facts": {
+    "liu-2008-ka21/agaritine": {
+      "found": true,
+      "value": "Agaritine 15.3 ppm in the dried, outdoor-grown KA21 fruiting body, by HPLC (HPLC/MS/MS in the methods)",
+      "quote": "Agaritine | 15.3 ppm",
+      "agrees": true
+    },
+    "liu-2008-ka21/cadmium": {
+      "found": true,
+      "value": "Cadmium 2.01 ppm in the dried, outdoor-grown KA21 fruiting body",
+      "quote": "Cadmium | 2.01 ppm",
+      "agrees": true
+    }
+  }
+}

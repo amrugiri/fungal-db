@@ -1,0 +1,19 @@
+{
+  "reader": "verifier, final reading",
+  "read_at": "https://www.fgsc.net/crasswt.html",
+  "sets": {},
+  "facts": {
+    "fgsc-2489/strain": {
+      "found": true,
+      "value": "FGSC 2489, strain 74-OR23-1VA, mating type A; used at the Broad/Whitehead Institute for the N. crassa genome; listed among the most widely used strains",
+      "quote": "Strain Designation: 74-OR23-1VA / FGSC Number: 2489 / Mating type: A / Note: Used at Broad/Whitehead Institute for Neurospora crassa genome",
+      "record": {
+        "collection": "FGSC",
+        "number": "2489",
+        "used_for": "Used at Broad/Whitehead Institute for Neurospora crassa genome"
+      },
+      "read_on": "2026-12-23-final",
+      "agrees": true
+    }
+  }
+}

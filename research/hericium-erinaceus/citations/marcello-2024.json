@@ -1,0 +1,17 @@
+{
+  "id": "marcello-2024",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": true,
+  "checked_at": "2026-12-23",
+  "findings": [
+    "Crossref type journal-article, matches title, first author and year; update-to and updated-by absent, and the updates filter returned 0 records, so no retraction, correction or concern notice. IOP Conference Series: Earth and Environmental Science, volume 1377, issue 1, article 012039, 2 authors. Crossref date 2024-07-01; the IOP page says 2024 and the conference was the 2nd International Conference on Food and Agricultural Sciences 2023, Yogyakarta, 12-13 December 2023.",
+    "This is a full paper in a proceedings series. peer_reviewed true because the publisher states that volume was reviewed. The Peer Review Statement of volume 1377 (article 011002, doi 10.1088/1755-1315/1377/1/011002, read at https://iopscience.iop.org/article/10.1088/1755-1315/1377/1/011002) says: \"All papers published in this volume have been reviewed through processes administered by the Editors\", \"Reviews were conducted by expert referees\", \"Type of peer review: Double Anonymous\". It reports 142 papers received, 115 accepted, 58 reviewers, about two reviews per paper. This is a statement about the volume, not a record for this one paper.",
+    "The work is confirmed by DOI (Crossref and IOP page). The read copy, an Internet Archive capture of the IOP PDF, was not opened: the fetch tool refused web.archive.org and I did not work around it. This check does not compare the archive text with the DOI."
+  ]
+}

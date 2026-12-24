@@ -1,0 +1,103 @@
+{
+ "source": {
+  "id": "fernandez-2025",
+  "kind": "journal",
+  "authors": "Fernandez Castaneda LA, Saini S, Laaksonen O, Kårlund A, Leong SL, Newson WR, Passoth V, Hanhineva K, Langton M, Zamaratskaia G",
+  "year": 2025,
+  "title": "Sensory and volatile compound profiles in tempeh-like products from faba bean and oats",
+  "venue": "Current Research in Food Science 10, 101029",
+  "doi": "10.1016/j.crfs.2025.101029",
+  "url": "https://doi.org/10.1016/j.crfs.2025.101029",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11987698/fullTextXML",
+  "funding": "EU Horizon Europe grant 101060247 (HealthFerm); Swiss State Secretariat for Education, Research and Innovation, contract 22.00210"
+ },
+ "sets": [
+  {
+   "id": "fernandez-2025/faba-cooked-texture",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 2, block COOKED, first value column (1F, No LAB); method in section 2.6",
+   "record": {
+    "preparation": "tempeh-like cake of 100% faba bean fermented with R. microsporus (TopCultures starter), no lactic acid bacteria (sample 1F), pan-roasted 2 min per side without oil",
+    "instrument": "Stable Micro Systems texture analyser, 20 mm acrylic cylinder",
+    "test_settings": "3 x 2 x 1 cm, two compressions to 50% of height, 5.0 mm/s, 5 s apart, 50 kg load cell",
+    "comparison_samples": "100% faba bean with L. plantarum; 92% faba bean with 8% oat and 85% faba bean with 15% oat, each with and without L. plantarum"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 56.3,
+     "unit": "N",
+     "quote": "COOKED Hardness (N) | 56.3c | 56.8c | 51.9d | 63.3b | 73.5a | 47.6d"
+    },
+    {
+     "key": "cohesiveness",
+     "value": 0.3,
+     "unit": "not stated",
+     "quote": "COOKED Cohesiveness | 0.3 | 0.3 | 0.3 | 0.3 | 0.3 | 0.3"
+    },
+    {
+     "key": "springiness",
+     "value": 33.3,
+     "unit": "%",
+     "quote": "COOKED Springiness ( %) | 33.3a | 34.5a | 37.9a | 35.1a | 36.7a | 40.6a"
+    },
+    {
+     "key": "chewiness",
+     "value": 6.2,
+     "unit": "N",
+     "quote": "COOKED Chewiness (N) | 6.2c | 5.3e | 5.5d | 6.9b | 8.0a | 5.7d"
+    }
+   ]
+  },
+  {
+   "id": "fernandez-2025/faba-oat-liking",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Text under Fig. 6 (overall liking of 8FL); use the key overall_liking; panel in sections 2.5.2 and 2.5.4",
+   "record": {
+    "preparation": "tempeh-like cake of 85% faba bean and 15% whole-grain oat fermented with R. microsporus (TopCultures starter), soaked with L. plantarum (sample 8FL), pan-roasted without oil",
+    "panel_size": "107",
+    "panel_type": "untrained consumers, Finland and Sweden",
+    "scale_min": "1",
+    "scale_max": "9",
+    "scale_words": "1 = Dislike extremely, 9 = Like extremely",
+    "comparison_samples": "100% faba bean (4.7) and 92% faba bean with 8% oat (5.1)"
+   },
+   "rows": [
+    {
+     "key": "overall_liking",
+     "value": 5.7,
+     "unit": "not stated",
+     "quote": "8FL (85 % faba bean + 15 % whole-grain oat) receiving the highest score of average 5.7 compared to only faba bean (4.7)"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "fernandez-2025/faba-taste",
+   "field": "flavour",
+   "value": "Umami was the most intense taste the panel found in these faba bean and oat tempeh-like products",
+   "record": {
+    "material": "test_product",
+    "how_judged": "8 semi-trained panelists, line scale 0 to 10"
+   },
+   "quote": "umami was the most intense taste perceived by the panel",
+   "locator": "Section on taste, below Fig. 5"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Sensory profile of the six samples (Fig. 5)",
+   "why": "Shown only as a chart without printed numbers."
+  },
+  {
+   "what": "Texture of the uncooked cakes and of the five other recipes",
+   "why": "The substrate, not the fungus, drives the differences; one fungus-only recipe was kept."
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+  "reader": "blind second reader (Claude)",
+  "read_at": "https://food.ec.europa.eu/system/files/2022-06/novel-food_consult-status_4515555.pdf",
+  "sets": {},
+  "facts": {
+    "eu-se-2022/not-novel": {
+      "found": true,
+      "value": "Mycelium of R. oligosporus from submerged liquid fermentation, dried or fresh, is not a novel food; the fresh form is intended as meat substitute in ready-to-eat products",
+      "record": {
+        "jurisdiction": "European Union (recipient Member State: Sweden)",
+        "identifier": "Ares(2022)4515555",
+        "date": "2022-06-20",
+        "outcome_words": "Not novel",
+        "strain_or_product": "mycelium of Rhizopus oligosporus, dried or fresh, inactivated by heating; no strain named"
+      },
+      "quote": "the fresh form is intended to be used as meat substitute in ready-to-eat products. … Mycelium of Rhizopus oligosporus, in dried or fresh form, is not a novel food.",
+      "agrees": true
+    }
+  }
+}

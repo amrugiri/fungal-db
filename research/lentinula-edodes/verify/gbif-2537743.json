@@ -1,0 +1,61 @@
+{
+  "reader": "verifier (final reading of the wording)",
+  "read_at": "https://api.gbif.org/v1/species/2537743",
+  "sets": {},
+  "facts": {
+    "gbif-2537743/accepted-name": {
+      "found": true,
+      "value": "Lentinula edodes (Berk.) Pegler is the accepted name; authorship (Berk.) Pegler.",
+      "quote": "\"scientificName\":\"Lentinula edodes (Berk.) Pegler\" … \"authorship\":\"(Berk.) Pegler\" … \"taxonomicStatus\":\"ACCEPTED\"",
+      "agrees": true
+    },
+    "gbif-2537743/common-name": {
+      "found": true,
+      "value": "Shiitake",
+      "quote": "\"vernacularName\":\"Shiitake\"",
+      "agrees": true
+    },
+    "gbif-2537743/basionym": {
+      "found": true,
+      "value": "The basionym, the name first given, is Agaricus edodes Berk.",
+      "quote": "\"basionym\":\"Agaricus edodes Berk.\"",
+      "agrees": true
+    },
+    "gbif-2537743/kingdom": {
+      "found": true,
+      "value": "Fungi",
+      "quote": "\"kingdom\":\"Fungi\"",
+      "agrees": true
+    },
+    "gbif-2537743/phylum": {
+      "found": true,
+      "value": "Basidiomycota",
+      "quote": "\"phylum\":\"Basidiomycota\"",
+      "agrees": true
+    },
+    "gbif-2537743/order": {
+      "found": true,
+      "value": "Agaricales",
+      "quote": "\"order\":\"Agaricales\"",
+      "agrees": true
+    },
+    "gbif-2537743/family": {
+      "found": true,
+      "value": "Omphalotaceae",
+      "quote": "\"family\":\"Omphalotaceae\"",
+      "agrees": true
+    },
+    "gbif-2537743/genus": {
+      "found": true,
+      "value": "Lentinula",
+      "quote": "\"genus\":\"Lentinula\"",
+      "agrees": true
+    },
+    "gbif-2537743/class": {
+      "found": true,
+      "value": "Agaricomycetes",
+      "quote": "\"class\":\"Agaricomycetes\"",
+      "agrees": true
+    }
+  }
+}

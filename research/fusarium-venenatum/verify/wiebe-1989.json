@@ -1,0 +1,60 @@
+{
+  "reader": "second reader (blind), claude-opus-5-6",
+  "read_at": "https://www.microbiologyresearch.org/deliver/fulltext/micro/135/8/mic-135-8-2155.pdf",
+  "sets": {
+    "wiebe-1989/liquid": {
+      "material": "mycelium",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "A3/5 wild type (as Fusarium graminearum Schwabe), from Marlow Foods, Billingham, UK",
+        "conditions": "Vogel's liquid medium with glucose, shake flask culture, 25 °C, 200 r.p.m., no choline; mycelia grown 20 to 23 h",
+        "method": "Hyphal growth unit length on photographed mycelia with five or more hyphal tips (magnification x 40, then measured at x 10 using a Shadowmaster); hyphal diameter at x 1000 with an Olympus travelling micrometer eyepiece; means ± standard error"
+      },
+      "rows": {
+        "hyphal_growth_unit": {
+          "value": 276,
+          "unit": "µm",
+          "quote": "A3/5 | 0 | 276 ± 11a | 4·2 ± 0·1ab | 3·77"
+        },
+        "hypha_diameter": {
+          "value": 4.2,
+          "unit": "µm",
+          "quote": "A3/5 | 0 | 276 ± 11a | 4·2 ± 0·1ab | 3·77"
+        }
+      }
+    },
+    "wiebe-1989/agar": {
+      "material": "mycelium",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "A3/5 wild type (as Fusarium graminearum Schwabe), from Marlow Foods, Billingham, UK",
+        "conditions": "Vogel's agar medium with glucose, Cellophane overlay, 25 °C, no choline; mycelia grown 17 to 26 h",
+        "method": "Hyphal growth unit length on photographed mycelia with five or more hyphal tips (magnification x 40, then measured at x 10 using a Shadowmaster); hyphal diameter at x 1000 with an Olympus travelling micrometer eyepiece; means ± standard error"
+      },
+      "rows": {
+        "hyphal_growth_unit": {
+          "value": 323,
+          "unit": "µm",
+          "quote": "A3/5 | 0 | 0·28 ± 0·01a | 89 ± 4a | 323 ± 10a"
+        },
+        "hypha_diameter": {
+          "value": 4.7,
+          "unit": "µm",
+          "quote": "hyphae had diameters of 4·7 ± 0·1 µm and 4·8 ± 0·1 µm in the absence and presence of 5 µM-choline, respectively."
+        }
+      }
+    }
+  },
+  "facts": {
+    "wiebe-1989/branching": {
+      "found": true,
+      "value": "A3/5 and its highly branched variant C106 differ in hyphal growth unit length and volume, not in hyphal diameter",
+      "record": {
+        "structure": "hyphae (mycelium)"
+      },
+      "quote": "Table 2 shows that mycelia of A3/5 and C106 differed in hyphal growth unit length and hyphal growth unit volume, but not in hyphal diameter.",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    }
+  }
+}

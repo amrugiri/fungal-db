@@ -1,0 +1,17 @@
+{
+  "id": "tofurky-2023",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2026-12-23",
+  "findings": [
+    "Opened the PDF itself (HTTP 200) and read both pages. Page 1: 'TREEHOUSE TEMPEH'. Page 2: 'Organic Soy TEMPEH', 'Ingredients: Water, organic soybeans, organic apple cider vinegar, starter culture (rhizopus oligosporous). Contains: Soy.', 'Item# 10104 Food Service Case Pack: 12 / 1 lb', 'Nutrition Facts Serv. Size: 3oz (85g)... Calories 170, Total Fat 6g (8% DV)... Dietary Fiber 4g (14% DV)... Protein 13g'. All source values match.",
+    "Date: the sheet prints only the code 'v.031523' in the corner, which I read as 15 March 2023 (MMDDYY). The page does not print it as a date. The URL path has /2023/08/ (upload month). The source's year 2023 stands on that reading.",
+    "The label spells the starter 'rhizopus oligosporous', a misspelling printed on the sheet; the source quote keeps it. The same sheet has a second product (Smoky Maple Bacon Tempeh, 160 kcal), which is not the source's product. Maker's own sheet, not peer reviewed."
+  ]
+}

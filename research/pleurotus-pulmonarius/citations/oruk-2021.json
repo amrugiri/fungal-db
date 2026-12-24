@@ -1,0 +1,19 @@
+{
+  "id": "oruk-2021",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": true,
+  "checked_at": "2026-12-23",
+  "findings": [
+    "Re-checked after the record changed: 'doi' is now null and 'url' is https://dergipark.org.tr/en/pub/mantar/article/839829. The record no longer points to a dead link, so the earlier DOI finding about the record is resolved. Title, authors (Ismail Oruk, Mehmet Akyuz), Mantar Dergisi 12(2), pages 87-93 and 2021 all match the DergiPark page metadata (published 2021-10-31).",
+    "For information only: the paper itself still prints DOI 10.30708/mantar.839829 (as '10.30708.mantar 839829', dot not slash), and DergiPark metadata lists it, but it does not resolve (Crossref 'Resource not found', doi.org 404). Leaving it out of the record is correct; there is no Crossref record to query.",
+    "The running header on pages 88 onward reads 'Ekim(2020) 11(1) 87-93' while page 87 reads 'Ekim(2021) 12(2) 87-93'; this looks like a template error, and the page metadata and page 87 agree with the record.",
+    "Peer review: journal home page states 'International Peer Reviewed Journal' and 'double-sided blind refereeing is applied'; the paper prints received 13/12/2020 and accepted 02/05/2021. Indexed in TR Dizin.",
+    "Retraction: no Crossref record, so no updates query was possible; no correction or retraction notice was visible on the DergiPark article page or journal home page."
+  ]
+}

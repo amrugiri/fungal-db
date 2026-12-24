@@ -1,0 +1,392 @@
+{
+  "_about": "What the database records. A set is one table from one source on one material and one basis. A fact is one statement.",
+  "materials": [
+    "fruiting_body",
+    "cap",
+    "stem",
+    "mycelium",
+    "biomass_ingredient",
+    "protein_isolate",
+    "test_product",
+    "commercial_product"
+  ],
+  "bases": [
+    "dry_weight",
+    "fresh_weight",
+    "as_sold",
+    "per_100g_protein",
+    "per_g_protein",
+    "not_applicable"
+  ],
+  "set_kinds": {
+    "composition": {
+      "label": "Nutrition",
+      "keys": [
+        "energy",
+        "moisture",
+        "protein",
+        "fat",
+        "saturated_fat",
+        "carbohydrate",
+        "sugars",
+        "fibre",
+        "beta_glucan",
+        "chitin",
+        "ash",
+        "sodium",
+        "potassium",
+        "phosphorus",
+        "iron",
+        "zinc",
+        "vitamin_b12",
+        "vitamin_d2",
+        "riboflavin",
+        "rna",
+        "salt",
+        "starch",
+        "cholesterol",
+        "calcium",
+        "magnesium",
+        "vitamin_c",
+        "niacin",
+        "folate",
+        "ergosterol"
+      ],
+      "record": [
+        "material",
+        "basis",
+        "strain_or_product",
+        "protein_method",
+        "nitrogen_factor"
+      ]
+    },
+    "amino_acids": {
+      "label": "Amino acids",
+      "keys": [
+        "histidine",
+        "isoleucine",
+        "leucine",
+        "lysine",
+        "methionine",
+        "cysteine",
+        "methionine_cysteine",
+        "phenylalanine",
+        "tyrosine",
+        "phenylalanine_tyrosine",
+        "threonine",
+        "tryptophan",
+        "valine",
+        "alanine",
+        "arginine",
+        "aspartic_acid",
+        "glutamic_acid",
+        "glycine",
+        "proline",
+        "serine",
+        "asparagine",
+        "glutamine",
+        "leucine_isoleucine",
+        "total_essential",
+        "total"
+      ],
+      "record": [
+        "material",
+        "basis",
+        "strain_or_product",
+        "hydrolysis_method"
+      ]
+    },
+    "protein_quality": {
+      "label": "Protein quality",
+      "keys": [
+        "pdcaas",
+        "diaas",
+        "digestibility",
+        "amino_acid_score",
+        "biological_value",
+        "net_protein_utilisation",
+        "protein_efficiency_ratio",
+        "essential_amino_acid_index"
+      ],
+      "record": [
+        "material",
+        "strain_or_product",
+        "reference_pattern",
+        "age_group",
+        "digestibility_method",
+        "subjects",
+        "funding"
+      ]
+    },
+    "sensory_panel": {
+      "label": "Taste, smell and mouthfeel",
+      "keys": "as named by the source, in snake_case",
+      "record": [
+        "material",
+        "preparation",
+        "panel_size",
+        "panel_type",
+        "scale_min",
+        "scale_max",
+        "scale_words",
+        "comparison_samples"
+      ]
+    },
+    "texture": {
+      "label": "Texture by instrument",
+      "keys": [
+        "hardness",
+        "firmness",
+        "springiness",
+        "cohesiveness",
+        "gumminess",
+        "chewiness",
+        "resilience",
+        "adhesiveness",
+        "shear_force",
+        "tensile_strength",
+        "youngs_modulus",
+        "fibrousness"
+      ],
+      "record": [
+        "material",
+        "preparation",
+        "instrument",
+        "test_settings",
+        "comparison_samples"
+      ]
+    },
+    "taste_compounds": {
+      "label": "Taste compounds",
+      "keys": "as named by the source, in snake_case",
+      "record": [
+        "material",
+        "basis",
+        "method"
+      ]
+    },
+    "dimensions": {
+      "label": "Size and shape",
+      "keys": [
+        "cap_diameter",
+        "cap_thickness",
+        "stem_length",
+        "stem_diameter",
+        "gill_depth",
+        "gill_spacing",
+        "spore_length",
+        "spore_width",
+        "hypha_diameter",
+        "hyphal_growth_unit",
+        "hyphal_length",
+        "compartment_length",
+        "cell_length",
+        "cell_width",
+        "macroconidium_length",
+        "macroconidium_width",
+        "ring_diameter",
+        "basidium_length",
+        "basidium_width",
+        "branch_frequency",
+        "spine_length",
+        "sporangium_diameter",
+        "sporangiophore_length",
+        "conidium_diameter",
+        "conidiophore_length",
+        "vesicle_diameter"
+      ],
+      "record": [
+        "material",
+        "strain_or_product",
+        "conditions",
+        "method"
+      ]
+    }
+  },
+  "facts": {
+    "accepted_name": {
+      "sources": [
+        "journal",
+        "taxonomy_db"
+      ],
+      "record": [
+        "authority"
+      ]
+    },
+    "synonym": {
+      "sources": [
+        "journal",
+        "taxonomy_db"
+      ]
+    },
+    "common_name": {
+      "sources": [
+        "journal",
+        "taxonomy_db",
+        "regulatory"
+      ]
+    },
+    "lineage": {
+      "sources": [
+        "journal",
+        "taxonomy_db"
+      ],
+      "record": [
+        "rank"
+      ]
+    },
+    "strain": {
+      "sources": [
+        "catalogue",
+        "journal",
+        "regulatory"
+      ],
+      "record": [
+        "collection",
+        "number",
+        "used_for"
+      ]
+    },
+    "limiting_amino_acid": {
+      "sources": [
+        "journal"
+      ],
+      "record": [
+        "reference_pattern",
+        "material"
+      ]
+    },
+    "flavour": {
+      "sources": [
+        "journal"
+      ],
+      "record": [
+        "material",
+        "how_judged"
+      ]
+    },
+    "aroma_compound": {
+      "sources": [
+        "journal"
+      ],
+      "record": [
+        "material",
+        "method"
+      ]
+    },
+    "texture_note": {
+      "sources": [
+        "journal"
+      ],
+      "record": [
+        "material",
+        "how_judged"
+      ]
+    },
+    "analogue_study": {
+      "sources": [
+        "journal"
+      ],
+      "record": [
+        "product_type",
+        "form_used",
+        "inclusion_level",
+        "main_result"
+      ]
+    },
+    "approval": {
+      "sources": [
+        "regulatory",
+        "journal"
+      ],
+      "record": [
+        "jurisdiction",
+        "identifier",
+        "date",
+        "outcome_words",
+        "strain_or_product"
+      ],
+      "meaning": "A regulator cleared or did not object to a food use of this fungus. Never a refusal, a pending application or a remark on past use."
+    },
+    "product": {
+      "sources": [
+        "product_page",
+        "journal",
+        "regulatory"
+      ],
+      "record": [
+        "company",
+        "product_type",
+        "date_read"
+      ]
+    },
+    "production": {
+      "sources": [
+        "journal",
+        "regulatory"
+      ],
+      "record": [
+        "form",
+        "process"
+      ]
+    },
+    "safety_note": {
+      "sources": [
+        "journal",
+        "regulatory"
+      ],
+      "record": [
+        "material"
+      ]
+    },
+    "morphology": {
+      "sources": [
+        "journal"
+      ],
+      "record": [
+        "structure"
+      ]
+    },
+    "regulatory_note": {
+      "sources": [
+        "regulatory",
+        "journal"
+      ],
+      "record": [
+        "jurisdiction",
+        "identifier",
+        "date",
+        "outcome_words",
+        "strain_or_product"
+      ],
+      "meaning": "Any other regulatory outcome: refused, novel food, pending, or not a novel food because of past use."
+    }
+  },
+  "ladder": {
+    "composition": [
+      "set:composition",
+      "set:amino_acids",
+      "set:protein_quality"
+    ],
+    "tested": [
+      "fact:analogue_study"
+    ],
+    "approved": [
+      "fact:approval"
+    ],
+    "on_sale": [
+      "fact:product"
+    ]
+  },
+  "material_definitions": {
+    "fruiting_body": "The whole mushroom, or a mix of cap and stem, raw or only dried, milled, frozen or cooked with nothing added.",
+    "cap": "Cap only, when the source says so.",
+    "stem": "Stem only, when the source says so.",
+    "mycelium": "Mycelium grown in a lab or trial, on its own, not sold as an ingredient.",
+    "biomass_ingredient": "Fungal biomass produced or processed as a food ingredient (mycoprotein, approved powder), before it is made into a food.",
+    "protein_isolate": "Protein extracted or concentrated from the fungus.",
+    "test_product": "A food made for a study, with other ingredients or a treatment that changes it (burger, sausage, fermented mushroom).",
+    "commercial_product": "A finished product bought or sold under a brand, analysed as sold."
+  },
+  "bases_note": "Use not_applicable for scores, textures and sizes. If a composition source does not print dry or fresh, do not infer it: put the set in rejected."
+}

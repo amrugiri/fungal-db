@@ -1,0 +1,70 @@
+{
+  "reader": "blind second reader (Claude)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11987698/fullTextXML",
+  "sets": {
+    "fernandez-2025/faba-cooked-texture": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "tempeh-like product of 100 % faba bean, soaked without L. plantarum (1F, No LAB), fermented with R. microsporus (TopCultures) 40 h at 30 °C, roasted in a frying pan 2 min on each side without oil",
+        "instrument": "Texture Analyser (Stable Micro Systems), 20 mm diameter cylindrical acrylic probe",
+        "test_settings": "3 × 2 × 1 cm, double compression to 50 % of original height, pre-test speed 2.0 mm/s, test and post-test speeds 5.0 mm/s, 5-s interval, 50 kg load cell",
+        "comparison_samples": "100 % faba bean with L. plantarum; 92 % faba bean + 8 % whole-grain oat and 85 % faba bean + 15 % whole-grain oat, each with and without L. plantarum"
+      },
+      "rows": {
+        "hardness": {
+          "value": 56.3,
+          "unit": "N",
+          "quote": "COOKED, Hardness (N) | 1F No LAB: 56.3c"
+        },
+        "cohesiveness": {
+          "value": 0.3,
+          "unit": "not stated",
+          "quote": "COOKED, Cohesiveness | 1F No LAB: 0.3"
+        },
+        "springiness": {
+          "value": 33.3,
+          "unit": "%",
+          "quote": "COOKED, Springiness ( %) | 1F No LAB: 33.3a"
+        },
+        "chewiness": {
+          "value": 6.2,
+          "unit": "N",
+          "quote": "COOKED, Chewiness (N) | 1F No LAB: 6.2c"
+        }
+      }
+    },
+    "fernandez-2025/faba-oat-liking": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "tempeh-like product of 85 % faba bean + 15 % whole-grain oat, soaked with L. plantarum (8FL), fermented with R. microsporus (TopCultures), roasted in a frying pan without oil",
+        "panel_size": "107",
+        "panel_type": "non-trained volunteers, students and staff of universities in Finland and Sweden",
+        "scale_min": "1",
+        "scale_max": "9",
+        "scale_words": "1 = \"Dislike extremely\" and 9 = \"Like extremely\"",
+        "comparison_samples": "100 % faba bean (1FL), 4.7; 92 % faba bean + 8 % whole-grain oat (9FL), 5.1"
+      },
+      "rows": {
+        "overall_liking": {
+          "value": 5.7,
+          "unit": "not stated",
+          "quote": "8FL (85 % faba bean + 15 % whole-grain oat) receiving the highest score of average 5.7 compared to only faba bean (4.7) and 92 % faba bean + 8 % whole-grain oat samples (5.1)"
+        }
+      }
+    }
+  },
+  "facts": {
+    "fernandez-2025/faba-taste": {
+      "found": true,
+      "value": "Umami was the most intense taste the panel perceived in the tempeh-like products of faba bean and of faba bean with whole-grain oat",
+      "quote": "umami was the most intense taste perceived by the panel",
+      "record": {
+        "material": "test_product (cooked tempeh-like products)",
+        "how_judged": "semi-trained panel (n = 8), intensity line scales 0–10"
+      },
+      "agrees": true
+    }
+  }
+}

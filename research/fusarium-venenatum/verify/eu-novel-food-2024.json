@@ -1,0 +1,21 @@
+{
+  "reader": "verifier (blind second reader)",
+  "read_at": "https://food.ec.europa.eu/document/download/4604819e-c38a-4204-91b2-f79dcbc9195e_en?filename=novel-food_consult-status_mycoprotein-fusarium-venenatum.pdf",
+  "sets": {},
+  "facts": {
+    "eu-novel-food-2024/approval": {
+      "found": true,
+      "value": "Not novel in the EU: outcome of an Article 4 request, recipient Member State Belgium",
+      "record": {
+        "jurisdiction": "European Union (recipient Member State Belgium)",
+        "identifier": "Ref. Ares(2024)5681799",
+        "date": "06/08/2024",
+        "outcome_words": "this food ingredient is not novel",
+        "strain_or_product": "Mycoprotein derived from Fusarium venenatum A 3/5 (IMI 145425, NRRL 26139)"
+      },
+      "quote": "Status: this food ingredient is not novel.",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    }
+  }
+}

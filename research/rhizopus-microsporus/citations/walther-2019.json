@@ -1,0 +1,18 @@
+{
+  "id": "walther-2019",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": true,
+  "checked_at": "2026-12-23",
+  "findings": [
+    "Crossref: title and the three authors agree. Journal of Fungi 5(4), 106, issued 2019-11-14. No difference. Source calls it a review; Crossref types it journal-article.",
+    "Crossref has no update-to or updated-by on this DOI, and the query works?filter=updates:<doi> returns 0 records. No retraction, correction or expression of concern found.",
+    "read_at is Europe PMC full text PMC6958464; its title and authors agree.",
+    "Peer review: MDPI's Journal of Fungi page (https://www.mdpi.com/journal/jof) says 'an international, peer-reviewed, open access journal of mycology published monthly online by MDPI'."
+  ]
+}

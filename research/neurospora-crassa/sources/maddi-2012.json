@@ -1,0 +1,44 @@
+{
+ "source": {
+  "id": "maddi-2012",
+  "kind": "journal",
+  "authors": "Maddi A, Dettman A, Fu C, Seiler S, Free SJ",
+  "year": 2012,
+  "title": "WSC-1 and HAM-7 Are MAK-1 MAP Kinase Pathway Sensors Required for Cell Wall Integrity and Hyphal Fusion in Neurospora crassa",
+  "venue": "PLoS ONE",
+  "doi": "10.1371/journal.pone.0042374",
+  "url": "https://doi.org/10.1371/journal.pone.0042374",
+  "access": "full_text",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3411791/",
+  "funding": "US National Institutes of Health and Deutsche Forschungsgemeinschaft"
+ },
+ "sets": [
+  {
+   "id": "maddi-2012/wild-type",
+   "kind": "dimensions",
+   "material": "mycelium",
+   "basis": "not_applicable",
+   "locator": "Results, paragraph on the ham-7 mutant, wild type only; method in Materials and Methods, growth of the mutants and screening",
+   "record": {
+    "strain_or_product": "wild type, strain number not stated beside the value",
+    "conditions": "vegetative hyphae at the edge of a colony; medium not stated beside the value (colony morphology was examined on Vogel's sucrose agar)",
+    "method": "photographs of the hyphae; diameter of 20 hyphae measured and averaged"
+   },
+   "rows": [
+    {
+     "key": "hypha_diameter",
+     "value": 7.5,
+     "unit": "µm",
+     "quote": "The diameter of Δham-7 hyphae was 3.9+/−0.6 µm while the wild type hyphae had a diameter of 7.5+/−0.9 µm."
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "rejected": [
+  {
+   "what": "Δham-7 hyphae 3.9 µm",
+   "why": "A mutant."
+  }
+ ]
+}

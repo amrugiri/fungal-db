@@ -1,0 +1,174 @@
+{
+  "reader": "verifier (second reader, blind; Claude agent)",
+  "read_at": "https://www.diva-portal.org/smash/get/diva2:1997963/FULLTEXT01.pdf",
+  "sets": {
+    "gaudhaman-2025/composition": {
+      "material": "biomass_ingredient",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "PEKILO® (PEK), a product based on P. variotii KCL-24",
+        "protein_method": "Kjeldahl",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": {
+        "protein": {
+          "value": 668,
+          "unit": "g/kg",
+          "quote": "Table 2, PEK: Crude protein 668"
+        },
+        "fat": {
+          "value": 41,
+          "unit": "g/kg",
+          "quote": "Table 2, PEK: Crude fat 41"
+        },
+        "ash": {
+          "value": 93,
+          "unit": "g/kg",
+          "quote": "Table 2, PEK: Ash content 93"
+        },
+        "energy": {
+          "value": 21.3,
+          "unit": "MJ/kg",
+          "quote": "Table 2, PEK: Gross energy 21.3"
+        }
+      }
+    },
+    "gaudhaman-2025/amino-acids": {
+      "material": "biomass_ingredient",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "PEKILO® (PEK), a product based on P. variotii KCL-24",
+        "hydrolysis_method": "not stated"
+      },
+      "rows": {
+        "arginine": {
+          "value": 26.8,
+          "unit": "g/kg",
+          "quote": "Table 2, PEK: Arginine 26.8"
+        },
+        "histidine": {
+          "value": 9.7,
+          "unit": "g/kg",
+          "quote": "Table 2, PEK: Histidine 9.7"
+        },
+        "isoleucine": {
+          "value": 19,
+          "unit": "g/kg",
+          "quote": "Table 2, PEK: Isoleucine 19.0"
+        },
+        "leucine": {
+          "value": 33.7,
+          "unit": "g/kg",
+          "quote": "Table 2, PEK: Leucine 33.7"
+        },
+        "lysine": {
+          "value": 29.1,
+          "unit": "g/kg",
+          "quote": "Table 2, PEK: Lysine 29.1"
+        },
+        "methionine": {
+          "value": 9.8,
+          "unit": "g/kg",
+          "quote": "Table 2, PEK: Methionine 9.8"
+        },
+        "phenylalanine": {
+          "value": 20.9,
+          "unit": "g/kg",
+          "quote": "Table 2, PEK: Phenylalanine 20.9"
+        },
+        "threonine": {
+          "value": 18.8,
+          "unit": "g/kg",
+          "quote": "Table 2, PEK: Threonine 18.8"
+        },
+        "valine": {
+          "value": 21.5,
+          "unit": "g/kg",
+          "quote": "Table 2, PEK: Valine 21.5"
+        },
+        "alanine": {
+          "value": 26.7,
+          "unit": "g/kg",
+          "quote": "Table 2, PEK: Alanine 26.7"
+        },
+        "aspartic_acid": {
+          "value": 40.1,
+          "unit": "g/kg",
+          "quote": "Table 2, PEK: Aspartic acid 40.1"
+        },
+        "cysteine": {
+          "value": 5.5,
+          "unit": "g/kg",
+          "quote": "Table 2, PEK: Cysteine + Cystine 5.5"
+        },
+        "glutamic_acid": {
+          "value": 82.3,
+          "unit": "g/kg",
+          "quote": "Table 2, PEK: Glutamic acid 82.3"
+        },
+        "glycine": {
+          "value": 25.3,
+          "unit": "g/kg",
+          "quote": "Table 2, PEK: Glycine 25.3"
+        },
+        "proline": {
+          "value": 25.3,
+          "unit": "g/kg",
+          "quote": "Table 2, PEK: Proline 25.3"
+        }
+      }
+    },
+    "gaudhaman-2025/digestibility-trout": {
+      "material": "biomass_ingredient",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "PEKILO® (PEK), a product based on P. variotii KCL-24",
+        "reference_pattern": "not applicable",
+        "age_group": "not stated (fish of 61.8 ± 15.3 g average weight)",
+        "digestibility_method": "Apparent digestibility of the ingredient: test diet of 70% reference diet and 30% ingredient, titanium dioxide marker, faeces collected by stripping",
+        "subjects": "rainbow trout (Oncorhynchus mykiss), 20 fish per tank, three replicate tanks per diet",
+        "funding": "NORDICFEED (24931000), FORMAS and NORDFORSK; 'Fish from Ethanol residues' (20200097), Kamprad Family Foundation; ForestFeed (2023-00132), VINNOVA"
+      },
+      "rows": {
+        "digestibility": {
+          "value": 86.5,
+          "unit": "%",
+          "quote": "Table 5, PEK: Crude protein 86.5 a"
+        }
+      }
+    }
+  },
+  "facts": {
+    "gaudhaman-2025/strain": {
+      "found": true,
+      "value": "PEKILO is a product based on P. variotii KCL-24",
+      "record": {
+        "collection": "not stated",
+        "number": "KCL-24",
+        "used_for": "PEKILO, tested as a feed ingredient for rainbow trout"
+      },
+      "quote": "The test ingredients were PEKILO® (a product based on P. variotii KCL-24) (PEK)",
+      "agrees": true
+    },
+    "gaudhaman-2025/limiting-trout": {
+      "found": true,
+      "value": "Methionine has the lower chemical score against fish meal for all tested ingredients, including PEK, and limits their use at higher inclusion in trout diets; PEK's lysine score is above 100",
+      "record": {
+        "reference_pattern": "fish meal amino acids (FICD v10.0), chemical score",
+        "material": "PEKILO®, dried P. variotii biomass"
+      },
+      "quote": "The lower chemical score of methionine for all tested ingredients indicates a major drawback when using these fungal proteins to replace fish meal and soy, as it limits their use at higher inclusion levels in diets for rainbow trout. … For PEK, the CS of lysine is above 100, indicating higher lysine composition in its crude protein compared with fish meal.",
+      "agrees": true
+    },
+    "gaudhaman-2025/production": {
+      "found": true,
+      "value": "Grown on suitably diluted French sugar beet vinasse in an aerobic continuous fermenter at 37 °C, harvested with a filter press, ground, and dried in a fluid bed dryer at ~65 °C to about 94% dry matter",
+      "record": {
+        "form": "biomass, ground and dried",
+        "process": "aerobic continuous fermentation"
+      },
+      "quote": "PEK was grown on French sugar beet vinasse, a byproduct from bio-ethanol production, as a substrate in an aerobic continuous fermenter. … The filtered biomass cake was ground and dried in a fluid bed dryer at ~65 ◦C to a dry matter content of about 94%.",
+      "agrees": true
+    }
+  }
+}

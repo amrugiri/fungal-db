@@ -1,0 +1,94 @@
+{
+ "source": {
+  "id": "wikandari-2023",
+  "kind": "journal",
+  "authors": "Wikandari R, Tanugraha DR, Yastanto AJ, Manikharda, Gmoser R, Teixeira JA",
+  "year": 2023,
+  "title": "Development of Meat Substitutes from Filamentous Fungi Cultivated on Residual Water of Tempeh Factories",
+  "venue": "Molecules 28(3), 997",
+  "doi": "10.3390/molecules28030997",
+  "url": "https://doi.org/10.3390/molecules28030997",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9922012/fullTextXML",
+  "funding": "Faculty of Agricultural Technology, Gadjah Mada University; Directorate General of Higher Education, Research, and Technology, Indonesia"
+ },
+ "sets": [
+  {
+   "id": "wikandari-2023/wet",
+   "kind": "composition",
+   "material": "mycelium",
+   "basis": "fresh_weight",
+   "locator": "Table 2, row Protein (wb)",
+   "record": {
+    "strain_or_product": "R. oligosporus isolated from Yogyakarta tempeh starter, identified by a molecular method; shake flask on residual water from tempeh making plus yeast extract",
+    "protein_method": "micro-Kjeldahl",
+    "nitrogen_factor": "not stated"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 19.44,
+     "unit": "%",
+     "quote": "Protein (wb) | 19.44"
+    }
+   ]
+  },
+  {
+   "id": "wikandari-2023/dry",
+   "kind": "composition",
+   "material": "mycelium",
+   "basis": "dry_weight",
+   "locator": "Table 2, rows Lipid (db) and Crude fiber (db)",
+   "record": {
+    "strain_or_product": "R. oligosporus isolated from Yogyakarta tempeh starter, identified by a molecular method; shake flask on residual water from tempeh making plus yeast extract",
+    "protein_method": "not applicable",
+    "nitrogen_factor": "not applicable",
+    "note": "crude fibre, not total dietary fibre"
+   },
+   "rows": [
+    {
+     "key": "fat",
+     "value": 1.56,
+     "unit": "%",
+     "quote": "Lipid (db) | 1.56"
+    },
+    {
+     "key": "fibre",
+     "value": 8.51,
+     "unit": "%",
+     "quote": "Crude fiber (db) | 8.51"
+    }
+   ]
+  },
+  {
+   "id": "wikandari-2023/digestibility",
+   "kind": "protein_quality",
+   "material": "mycelium",
+   "basis": "not_applicable",
+   "locator": "Table 2, row Protein digestibility; method in section 3 (Protein digestibility)",
+   "record": {
+    "strain_or_product": "R. oligosporus isolated from Yogyakarta tempeh starter, identified by a molecular method; shake flask on residual water from tempeh making plus yeast extract",
+    "reference_pattern": "not applicable",
+    "age_group": "not applicable",
+    "digestibility_method": "in vitro, pepsin only, 2 h",
+    "subjects": "none (in vitro)",
+    "funding": "Gadjah Mada University; Directorate General of Higher Education, Indonesia"
+   },
+   "rows": [
+    {
+     "key": "digestibility",
+     "value": 45.48,
+     "unit": "%",
+     "quote": "Protein digestibility | 45.48"
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "rejected": [
+  {
+   "what": "Amino acids per 100 g (Table 3)",
+   "why": "The table does not say whether 100 g is wet or dry biomass. The amino acids add up to far more than the 19.44 % wet-basis protein, so the two tables cannot share a basis."
+  }
+ ]
+}

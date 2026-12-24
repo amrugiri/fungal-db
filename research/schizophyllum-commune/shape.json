@@ -1,0 +1,264 @@
+{
+  "structures": [
+    {
+      "name": "whole mushroom",
+      "description": "Draw one thin, fan-shaped mushroom fixed to wood at one side by a narrow base. Hairs cover the upper side and split gills cover the lower side. Take the proportions from the Thai specimen in chaimongkol-2026: caps 6–35 mm wide and, in the same sentence, 19–33 mm long. Two other sources show how size varies and must not be blended in: debnath-2020 gives 10-45 × 2-5 mm for wild fruiting bodies in India, and chutimanukul-2025 gives a mean cap of 1.65 cm for cultivated ones.",
+      "from": [
+        "chaimongkol-2026/cap#cap_diameter",
+        "chaimongkol-2026/cap-shape",
+        "debnath-2020/wild-size",
+        "chutimanukul-2025/control-size#cap_diameter"
+      ],
+      "illustrative": [
+        {
+          "what": "One chosen width and length inside the published ranges",
+          "why": "The paper gives ranges, not a typical cap. Any single size is a choice; print the ranges, not the chosen size."
+        },
+        {
+          "what": "Tilt and curve of the fan",
+          "why": "Follow side-view-wild.jpg and hero-wild-texas.jpg. Neither is measured."
+        },
+        {
+          "what": "Neighbouring fans joined at the base",
+          "why": "Seen in measured-specimen.jpg and hero-wild-texas.jpg. No verified fact states it. Print no count."
+        }
+      ]
+    },
+    {
+      "name": "cap",
+      "description": "A fan, half-circle or spatula shape, whitish to greyish, 6–35 mm wide. The edge is lobed, irregular and ragged, and rolls slightly towards the gills.",
+      "from": [
+        "chaimongkol-2026/cap#cap_diameter",
+        "chaimongkol-2026/cap-shape",
+        "chaimongkol-2026/margin",
+        "debnath-2020/wild-size"
+      ],
+      "illustrative": [
+        {
+          "what": "Number and depth of the lobes",
+          "why": "Follow measured-specimen.jpg and hero-wild-texas.jpg. Neither is measured."
+        },
+        {
+          "what": "How far the edge rolls in",
+          "why": "The paper says slightly and gives no amount. A stronger roll when dry follows figure 21 in drawing-section-dry-and-moist.jpg (Essig 1922, a thesis, used only as a drawing)."
+        }
+      ]
+    },
+    {
+      "name": "hairs on the upper side",
+      "description": "Hairs cover the whole upper side and are often matted into tufts. Under the microscope they are long, wavy threads.",
+      "from": [
+        "chaimongkol-2026/hairs"
+      ],
+      "illustrative": [
+        {
+          "what": "Hair length",
+          "why": "No usable published value. Follow the look of hairy-upper-side.jpg and section-split-gills.jpg, and print no number."
+        },
+        {
+          "what": "Hair thickness and density",
+          "why": "Not published in our sources. Follow hair-threads.jpg for shape; do not measure from its scale bar."
+        },
+        {
+          "what": "White tips and faint bands",
+          "why": "Hairs are white in hairy-upper-side.jpg. Bands show in some photographs only, so leave them out."
+        }
+      ]
+    },
+    {
+      "name": "cap skin",
+      "description": "A layer of threads 3-6 µm wide lying flat under the hairs. The width is from the Indian strain in debnath-2020, not the Thai specimen.",
+      "from": [
+        "debnath-2020/cap-skin"
+      ],
+      "illustrative": [
+        {
+          "what": "Layer thickness",
+          "why": "Not published in our sources. Show it as the red upper line in section-split-gills.jpg, without a number."
+        }
+      ]
+    },
+    {
+      "name": "flesh",
+      "description": "One thin, tough, leathery, pale layer, 225–260 μm thick, between the hairs and the gills. At true scale it is very thin beside a cap up to 35 mm wide.",
+      "from": [
+        "chaimongkol-2026/flesh"
+      ],
+      "illustrative": [
+        {
+          "what": "Even thickness across the cap",
+          "why": "The paper does not say where it measured. section-split-gills.jpg shows the flesh thicker above some gills than others, so an even layer is a simplification."
+        },
+        {
+          "what": "Flesh running down into the gill plates without a break",
+          "why": "Seen in section-split-gills.jpg."
+        },
+        {
+          "what": "Thickened flesh in a zoomed view",
+          "why": "If it is drawn thicker so that it can be seen, the label must say it is not to scale."
+        }
+      ]
+    },
+    {
+      "name": "gills",
+      "description": "Narrow folds of unequal length that spread like a fan from the base to the cap edge. The published words call them false gills. The spore-bearing side starts smooth; the folds form later, and their edges curl in and then split.",
+      "from": [
+        "liang-2024/gills",
+        "chaimongkol-2026/gills",
+        "debnath-2020/gill-splitting"
+      ],
+      "illustrative": [
+        {
+          "what": "Gill depth",
+          "why": "No publishable value. Trace the proportions from section-split-gills.jpg, and print no number."
+        },
+        {
+          "what": "Number and spacing",
+          "why": "Not measured. Match hero-wild-texas.jpg and gills-from-centre.jpg, and print no count."
+        },
+        {
+          "what": "Short gills between long ones",
+          "why": "liang-2024 says the lengths are unequal. The arrangement follows split-gills-close-up.jpg."
+        },
+        {
+          "what": "Colour",
+          "why": "The measured specimen is described as whitish to greyish. Pinkish tan to brown in hero-wild-texas.jpg and side-view-wild.jpg is another choice, and must be labelled as following a photograph."
+        }
+      ]
+    },
+    {
+      "name": "the split in each gill",
+      "description": "Build each gill as two thin plates side by side, joined to the flesh at the top and free at the lower edge. The outer face of each plate carries the spore-bearing layer. The inner faces look at each other across the split and are hairy. When moist the two plates hang down close together, like one gill. When dry each plate curls away from its partner, towards its own spore-bearing face, so the spore layer is rolled up inside and the hairs face out. Measured: nothing about the split; no source we can publish gives its depth, width or angle. Described in words: the gills are split lengthwise along the edge, and the edge curls in before it splits. Only seen in an image: the two plates, which face has hairs, and the curling between moist and dry.",
+      "from": [
+        "liang-2024/gills",
+        "chaimongkol-2026/gills",
+        "debnath-2020/gill-splitting"
+      ],
+      "illustrative": [
+        {
+          "what": "Two plates with the spore layer outside and hairs in the split",
+          "why": "Seen in section-split-gills.jpg, between the two arches, and from below in split-gills-close-up.jpg. No fact we can publish states it in words."
+        },
+        {
+          "what": "Curling apart when dry, and hanging straight when moist",
+          "why": "Follows drawing-section-dry-and-moist.jpg, figures 21 and 22: the same cap drawn dry and moist (Essig 1922, a thesis, used only as a drawing). split-gills-open.jpg shows plates wide apart, but its page does not say it was dry."
+        },
+        {
+          "what": "Amount and speed of the curl",
+          "why": "Not measured. Use the two drawn states as end points. Anything between them is animation, and must be labelled so."
+        },
+        {
+          "what": "How deep the split goes",
+          "why": "It varies. section-split-gills.jpg shows one gill split part of the way and a deeper split beside it. Draw both kinds and print no depth."
+        },
+        {
+          "what": "Plate thickness",
+          "why": "Not published in our sources. Trace it from section-split-gills.jpg."
+        }
+      ]
+    },
+    {
+      "name": "stem",
+      "description": "No true stem. The cap narrows to a small base at one side. chaimongkol-2026 says without a stem or with a short one; debnath-2020 found no stem on any substrate that gave mushrooms.",
+      "from": [
+        "chaimongkol-2026/cap-shape",
+        "debnath-2020/wild-size",
+        "debnath-2020/stem"
+      ],
+      "illustrative": [
+        {
+          "what": "Shape and size of the base",
+          "why": "Not measured. Follow the narrow base in hero-wild-texas.jpg and hairy-upper-side.jpg. Do not draw a separate stalk or print a length."
+        }
+      ]
+    },
+    {
+      "name": "hymenium",
+      "description": "The spore-bearing layer, whitish to greyish. It lines the spaces between gills. Show it only at microscope zoom.",
+      "from": [
+        "chaimongkol-2026/gills",
+        "chaimongkol-2026/sterigmata"
+      ],
+      "illustrative": [
+        {
+          "what": "A continuous layer over the outer plate faces and the flesh between gills",
+          "why": "Seen as the red-pink line around the open spaces in section-split-gills.jpg, and in gill-tissue.jpg."
+        },
+        {
+          "what": "No spore layer inside the split",
+          "why": "section-split-gills.jpg shows hairs there and no such line."
+        },
+        {
+          "what": "Layer thickness and cell density",
+          "why": "Not published in our sources. Print no number."
+        }
+      ]
+    },
+    {
+      "name": "basidia",
+      "description": "Narrow, club-shaped cells standing upright in the hymenium, mean 19.9 × 4.8 μm, with 2 to 4 small points (sterigmata) that carry the spores. All from the Thai specimen. debnath-2020 gives 14-25 × 5-6.5 µm and four points; do not blend the two.",
+      "from": [
+        "chaimongkol-2026/microscopy#basidium_length",
+        "chaimongkol-2026/microscopy#basidium_width",
+        "chaimongkol-2026/sterigmata",
+        "debnath-2020/microscopy#basidium_length",
+        "debnath-2020/microscopy#basidium_width"
+      ],
+      "illustrative": [
+        {
+          "what": "Outline and packing",
+          "why": "Follow basidia.jpg."
+        },
+        {
+          "what": "Four points on the drawn cell",
+          "why": "A choice inside the published 2 to 4."
+        },
+        {
+          "what": "Spores sitting on the points",
+          "why": "General knowledge of basidia. No kept image shows spores attached, so label it as general."
+        }
+      ]
+    },
+    {
+      "name": "spores",
+      "description": "Smooth, thin-walled, colourless and nearly cylindrical, with a white spore print. The model uses one source only, chaimongkol-2026: mean 6.99 × 3.01 μm, from the same specimen as the cap, flesh and basidia. Published sizes disagree: debnath-2020 gives 3-5.5 × 1-1.5 µm and liang-2024 gives 4.6–7.2 × 2.2–2.7 μm. Say so beside the model, and do not average them.",
+      "from": [
+        "chaimongkol-2026/microscopy#spore_length",
+        "chaimongkol-2026/microscopy#spore_width",
+        "chaimongkol-2026/spore-shape",
+        "debnath-2020/microscopy#spore_length",
+        "debnath-2020/microscopy#spore_width",
+        "liang-2024/spores#spore_length",
+        "liang-2024/spores#spore_width"
+      ],
+      "illustrative": [
+        {
+          "what": "Rounded ends",
+          "why": "Follow spores-measured-specimen.jpg."
+        },
+        {
+          "what": "Spores falling from the gills",
+          "why": "Number and path are not measured. Any falling spores are decoration and must be labelled so."
+        }
+      ]
+    },
+    {
+      "name": "mycelium",
+      "description": "The threads that feed the mushroom from inside the wood: branched, with cross-walls and clamp connections, 1.03 to 3.06 μm wide. Measured in strain L1 from a lily bulb, grown on agar. Show it as a separate view.",
+      "from": [
+        "liang-2024/hyphae#hypha_diameter",
+        "liang-2024/clamps"
+      ],
+      "illustrative": [
+        {
+          "what": "Clamp shape, branch angles and distance between cross-walls",
+          "why": "Not measured, and no kept image shows them. Draw a plain clamp as general knowledge and label it so, or leave it out."
+        },
+        {
+          "what": "How the threads join the base of the mushroom",
+          "why": "No kept image shows it. Leave it out."
+        }
+      ]
+    }
+  ]
+}

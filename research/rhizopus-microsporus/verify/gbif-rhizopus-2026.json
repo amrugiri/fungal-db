@@ -1,0 +1,84 @@
+{
+  "reader": "blind second reader (Claude)",
+  "read_at": "https://api.gbif.org/v1/species/3386522",
+  "sets": {},
+  "facts": {
+    "gbif-rhizopus-2026/accepted-name": {
+      "found": true,
+      "value": "Rhizopus microsporus Tiegh.",
+      "record": {
+        "authority": "Tiegh."
+      },
+      "quote": "\"scientificName\":\"Rhizopus microsporus Tiegh.\" … \"taxonomicStatus\":\"ACCEPTED\"",
+      "agrees": true
+    },
+    "gbif-rhizopus-2026/synonym-oligosporus": {
+      "found": true,
+      "value": "Rhizopus oligosporus Saito",
+      "record": {},
+      "quote": "\"accepted\":\"Rhizopus microsporus Tiegh.\" … \"scientificName\":\"Rhizopus oligosporus Saito\" … \"taxonomicStatus\":\"SYNONYM\"",
+      "agrees": true
+    },
+    "gbif-rhizopus-2026/synonym-variety": {
+      "found": true,
+      "value": "Rhizopus microsporus var. oligosporus (Saito) Schipper & Stalpers",
+      "record": {},
+      "quote": "\"accepted\":\"Rhizopus microsporus Tiegh.\" … \"scientificName\":\"Rhizopus microsporus var. oligosporus (Saito) Schipper & Stalpers\" … \"taxonomicStatus\":\"SYNONYM\"",
+      "agrees": true
+    },
+    "gbif-rhizopus-2026/kingdom": {
+      "found": true,
+      "value": "Fungi",
+      "record": {
+        "rank": "kingdom"
+      },
+      "quote": "\"kingdom\":\"Fungi\"",
+      "agrees": true
+    },
+    "gbif-rhizopus-2026/phylum": {
+      "found": true,
+      "value": "Mucoromycota",
+      "record": {
+        "rank": "phylum"
+      },
+      "quote": "\"phylum\":\"Mucoromycota\"",
+      "agrees": true
+    },
+    "gbif-rhizopus-2026/class": {
+      "found": true,
+      "value": "Mucoromycetes",
+      "record": {
+        "rank": "class"
+      },
+      "quote": "\"class\":\"Mucoromycetes\"",
+      "agrees": true
+    },
+    "gbif-rhizopus-2026/order": {
+      "found": true,
+      "value": "Mucorales",
+      "record": {
+        "rank": "order"
+      },
+      "quote": "\"order\":\"Mucorales\"",
+      "agrees": true
+    },
+    "gbif-rhizopus-2026/family": {
+      "found": true,
+      "value": "Rhizopodaceae",
+      "record": {
+        "rank": "family"
+      },
+      "quote": "\"family\":\"Rhizopodaceae\"",
+      "agrees": true
+    },
+    "gbif-rhizopus-2026/genus": {
+      "found": true,
+      "value": "Rhizopus",
+      "record": {
+        "rank": "genus"
+      },
+      "quote": "\"genus\":\"Rhizopus\"",
+      "agrees": true
+    }
+  }
+}

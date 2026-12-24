@@ -1,0 +1,28 @@
+{
+  "reader": "verifier-a (Claude), blind second reading",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9985035/fullTextXML",
+  "sets": {},
+  "facts": {
+    "yusran-2023/market": {
+      "found": true,
+      "value": "Sold fresh in traditional markets in the Palu valley area, Central Sulawesi, and sometimes ready to eat with coconut milk (Utadada Tanggidi)",
+      "quote": "This fungus is sold in fresh condition and sometimes in a processed form that is ready to be consumed, especially processed mixed with coconut milk (Utadada Tanggidi), which is a favorite dish among the Kaili tribe along the Palu-Koro fault as shown in Fig. 4.",
+      "record": {
+        "company": "none named; traditional market sellers",
+        "product_type": "fresh wild fruiting bodies, and a cooked dish with coconut milk",
+        "date_read": "2026-12-23"
+      },
+      "agrees": true
+    },
+    "yusran-2023/soaking": {
+      "found": true,
+      "value": "Dried fruit bodies are soaked in clean water for a few minutes to soften the texture and then cooked",
+      "quote": "When the harvest is abundant, people usually dry the fruit bodies of this fungus, store them for a certain period in jars and cook the fruit bodies again by soaking them in clean water for a few minutes to bloom and soften the texture.",
+      "record": {
+        "material": "fruiting_body (dried)",
+        "how_judged": "community practice reported from village interviews; no measurement or panel"
+      },
+      "agrees": true
+    }
+  }
+}

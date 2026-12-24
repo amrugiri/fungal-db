@@ -1,0 +1,17 @@
+{
+  "id": "gbif-10418172",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2026-12-23",
+  "findings": [
+    "Record read at api.gbif.org/v1/species/10418172: key 10418172, canonicalName Flammulina filiformis, rank SPECIES, taxonomicStatus ACCEPTED, scientificName \"Flammulina filiformis (Z.W.Ge, X.B.Liu & Zhu L.Yang) P.M.Wang, Y.C.Dai, E.Horak & Zhu L.Yang\", datasetKey d7dddbf4-2cf0-4f39-9b2a-bb099caae36c.",
+    "Year 2023 matches the record lastInterpreted date (2023-08-22), not a publication date; the record has no date field of its own. The 2018 in publishedIn refers to the combination, not this database entry.",
+    "Taxonomy database, no DOI. Not peer reviewed."
+  ]
+}

@@ -1,0 +1,70 @@
+{
+ "source": {
+  "id": "elsebaaly-2024",
+  "kind": "journal",
+  "authors": "El Sebaaly Z, Nabhan S, Outayek J, Nedelin T, Sassine YN",
+  "year": 2024,
+  "title": "Mixing oak and eucalyptus sawdusts improves shiitake (Lentinula edodes) yield and nutritional value",
+  "venue": "PLoS One",
+  "doi": "10.1371/journal.pone.0309787",
+  "url": "https://doi.org/10.1371/journal.pone.0309787",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11575786/fullTextXML",
+  "funding": "Bulgarian Development Aid, grant 1"
+ },
+ "sets": [
+  {
+   "id": "elsebaaly-2024/oak-size",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 5, row T1 (oak sawdust and wheat bran, 8-2)",
+   "record": {
+    "strain_or_product": "Shiitake strain 3782",
+    "conditions": "Grown on oak sawdust and wheat bran (8:2), first harvest",
+    "method": "Sliding calliper"
+   },
+   "rows": [
+    {
+     "key": "cap_diameter",
+     "value": 5.3,
+     "unit": "cm",
+     "quote": "T1: OS-WB: 8–2 | 5.3±1.3b | 1.2± 0.0a | 0.9 ±0.2b | 3.2±0.8bc | 1.9±0.4a | 5.2±0.8ab",
+     "sd": 1.3
+    },
+    {
+     "key": "cap_thickness",
+     "value": 1.2,
+     "unit": "cm",
+     "quote": "T1: OS-WB: 8–2 | 5.3±1.3b | 1.2± 0.0a | 0.9 ±0.2b | 3.2±0.8bc | 1.9±0.4a | 5.2±0.8ab",
+     "sd": 0.0
+    },
+    {
+     "key": "stem_diameter",
+     "value": 0.9,
+     "unit": "cm",
+     "quote": "T1: OS-WB: 8–2 | 5.3±1.3b | 1.2± 0.0a | 0.9 ±0.2b | 3.2±0.8bc | 1.9±0.4a | 5.2±0.8ab",
+     "sd": 0.2
+    },
+    {
+     "key": "stem_length",
+     "value": 3.2,
+     "unit": "cm",
+     "quote": "T1: OS-WB: 8–2 | 5.3±1.3b | 1.2± 0.0a | 0.9 ±0.2b | 3.2±0.8bc | 1.9±0.4a | 5.2±0.8ab",
+     "sd": 0.8
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "rejected": [
+  {
+   "what": "Composition",
+   "why": "Given only in figures and as ranges in the text; protein of 2.7% on one substrate does not fit other papers"
+  },
+  {
+   "what": "Firmness in mm",
+   "why": "A penetrometer depth, not a force"
+  }
+ ]
+}

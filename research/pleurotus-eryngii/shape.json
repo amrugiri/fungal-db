@@ -1,0 +1,245 @@
+{
+  "structures": [
+    {
+      "name": "whole mushroom",
+      "description": "Draw one cultivated mushroom from one set: the cultivar Saegonji (ha-2014), with a stem 135.8 mm long and 49.6 mm across, and a cap 52.5 mm across and 6.1 mm thick. The second cultivar in that paper, Keunneutari No.2, has similar sizes and is a check. moonmoon-2010 measured shorter, thinner-stemmed cultivated mushrooms with thicker caps; do not blend its values in. The wild mushrooms in venturella-2015 and abdollahzadeh-2007 have much shorter stems (2 to 4 cm and 4 to 7 cm) and must be labelled wild.",
+      "from": [
+        "ha-2014/saegonji-size#stem_length",
+        "ha-2014/saegonji-size#stem_diameter",
+        "ha-2014/saegonji-size#cap_diameter",
+        "ha-2014/saegonji-size#cap_thickness",
+        "ha-2014/keunneutari-2-size#stem_length",
+        "ha-2014/keunneutari-2-size#stem_diameter",
+        "ha-2014/keunneutari-2-size#cap_diameter",
+        "ha-2014/keunneutari-2-size#cap_thickness",
+        "moonmoon-2010/pe-1-size#stem_length",
+        "moonmoon-2010/pe-1-size#stem_diameter",
+        "moonmoon-2010/pe-1-size#cap_diameter",
+        "moonmoon-2010/pe-2-size#stem_length",
+        "moonmoon-2010/pe-2-size#stem_diameter",
+        "moonmoon-2010/pe-2-size#cap_diameter",
+        "venturella-2015/var-eryngii-size#stem_length",
+        "abdollahzadeh-2007/wild-iran-size#stem_length"
+      ],
+      "illustrative": [
+        {
+          "what": "Choice of Saegonji as the model",
+          "why": "It is a complete set for one cultivar, and section-cultivated-korea.jpg shows the same build: a stem almost as wide as the cap. The photograph does not name its cultivar. hero-cultivated.jpg has a wider cap for its stem, so the model will not match the hero photograph exactly."
+        },
+        {
+          "what": "Total height",
+          "why": "ha-2014 does not say where the stem length starts and ends. Set the cap on top of the 135.8 mm stem, and print no total height."
+        },
+        {
+          "what": "Wild cell and spore sizes placed inside a cultivated mushroom",
+          "why": "No verified cultivated measurement exists for them. Label them wild wherever they are shown."
+        }
+      ]
+    },
+    {
+      "name": "cap",
+      "description": "A small, shallow cap on top of the stem, 52.5 mm across and 6.1 mm thick in Saegonji. The two cultivated sources disagree on thickness: 6.1 and 6.9 mm in ha-2014, against 1.83 and 1.43 cm in moonmoon-2010. Use 6.1 mm, because it belongs to the same set as every other size in the model. In wild var. eryngii the cap is domed at first and then sunken, brown to light beige, with a velvety skin.",
+      "from": [
+        "ha-2014/saegonji-size#cap_diameter",
+        "ha-2014/saegonji-size#cap_thickness",
+        "ha-2014/keunneutari-2-size#cap_thickness",
+        "moonmoon-2010/pe-1-size#cap_thickness",
+        "moonmoon-2010/pe-2-size#cap_thickness",
+        "venturella-2015/cap"
+      ],
+      "illustrative": [
+        {
+          "what": "Where on the cap the 6.1 mm applies",
+          "why": "ha-2014 gives no method, and moonmoon-2010 says only \"thickness of pileus\". The gap may come from measuring at different places or from different strains; neither paper settles it. Apply 6.1 mm to the cap part way between stem and edge, and say that this is a choice."
+        },
+        {
+          "what": "Curve of the top and the rolled edge",
+          "why": "Not measured. Trace the cut half in section-cultivated-korea.jpg. section-cut-half.jpg also shows the edge curling under."
+        },
+        {
+          "what": "Colour and surface",
+          "why": "Tan follows hero-cultivated.jpg; darker brown with fine fibres follows cap-and-trimmed-base.jpg. The velvety skin is described only for wild var. eryngii."
+        },
+        {
+          "what": "A round cap centred on the stem",
+          "why": "A simplification. hero-cultivated.jpg shows a tilted cap, and venturella-2015/stem says wild stems can sit to one side."
+        }
+      ]
+    },
+    {
+      "name": "cap flesh",
+      "description": "Solid white tissue under the cap skin that runs into the stem without a break. No source measures it apart from the whole cap.",
+      "from": [
+        "ha-2014/saegonji-size#cap_thickness"
+      ],
+      "illustrative": [
+        {
+          "what": "Flesh thickness",
+          "why": "No separate value. Keep it within the cap thickness at the chosen point and let it deepen towards the stem, as both cut halves show. Print no number."
+        },
+        {
+          "what": "No line between cap flesh and stem flesh",
+          "why": "Both section-cut-half.jpg and section-cultivated-korea.jpg show continuous white tissue."
+        },
+        {
+          "what": "Direction of threads inside the cap",
+          "why": "Nothing in our sources supports it. Leave it out and show plain white flesh."
+        }
+      ]
+    },
+    {
+      "name": "gills",
+      "description": "Thin plates under the cap that curve down onto the top of the stem, with shorter gills between the long ones. Wild descriptions call them thick, white and running far down the stem (Iran), or cream to light beige and joined into a network at the stem (var. eryngii, Italy). How far they run down is given in words only.",
+      "from": [
+        "abdollahzadeh-2007/gills",
+        "venturella-2015/gills"
+      ],
+      "illustrative": [
+        {
+          "what": "How far the gills run down the stem",
+          "why": "No length is published in our sources. For the model, stop them on the flared top of the stem as in hero-cultivated.jpg and gills-running-down-stem.jpg. cluster-on-block.jpg shows them running much further. Print no length."
+        },
+        {
+          "what": "Number, spacing and thickness",
+          "why": "Not measured. Match the look of gills-running-down-stem.jpg. The Iranian description says \"thick\", but the cultivated photographs show thin plates."
+        },
+        {
+          "what": "Gill depth",
+          "why": "Not measured. Neither cut half shows it clearly, and gill-sections-stained.jpg comes from a transformed strain. Keep the gills shallow and print no number."
+        },
+        {
+          "what": "Network where the gills meet the stem",
+          "why": "Described for wild var. eryngii only, and not clear in the cultivated photographs. Leave it out of the cultivated model."
+        },
+        {
+          "what": "Colour",
+          "why": "Cream to pale tan follows hero-cultivated.jpg and gills-running-down-stem.jpg."
+        },
+        {
+          "what": "Cracks across the gills",
+          "why": "Seen in gills-running-down-stem.jpg, but they look like damage. Leave them out."
+        }
+      ]
+    },
+    {
+      "name": "stem",
+      "description": "A thick, solid, white column, 135.8 mm long and 49.6 mm across in Saegonji. It is the largest part of the mushroom. Wild stems are solid, uneven cylinders that narrow at the base, and may sit at the centre of the cap or to one side.",
+      "from": [
+        "ha-2014/saegonji-size#stem_length",
+        "ha-2014/saegonji-size#stem_diameter",
+        "ha-2014/keunneutari-2-size#stem_length",
+        "ha-2014/keunneutari-2-size#stem_diameter",
+        "abdollahzadeh-2007/stem",
+        "venturella-2015/stem",
+        "venturella-2015/var-eryngii-size#stem_diameter",
+        "abdollahzadeh-2007/wild-iran-size#stem_diameter"
+      ],
+      "illustrative": [
+        {
+          "what": "Outline: widest low down, narrower below the cap",
+          "why": "Only one width is published, with no height given for it. Use 49.6 mm at the widest point and trace the outline of section-cultivated-korea.jpg."
+        },
+        {
+          "what": "Flat, trimmed base",
+          "why": "hero-cultivated.jpg, cap-and-trimmed-base.jpg and both cut halves show knife cuts. The narrowing base in abdollahzadeh-2007/stem belongs to wild mushrooms."
+        },
+        {
+          "what": "Straight stem",
+          "why": "A simplification. The photographs show stems that are often slightly bent."
+        },
+        {
+          "what": "No hollow in the centre",
+          "why": "Both cut halves show filled stems, and abdollahzadeh-2007/stem calls the wild stem filled and firm."
+        }
+      ]
+    },
+    {
+      "name": "stem threads",
+      "description": "Tube-like threads (hyphae) that run mainly along the length of the stem. Show them only at microscope zoom.",
+      "from": [
+        "chen-2026/stem-structure"
+      ],
+      "illustrative": [
+        {
+          "what": "Thread width, wall thickness and length",
+          "why": "No verified measurement. sem-stem-threads.jpg has a scale bar, but do not take a value from it. Print no number."
+        },
+        {
+          "what": "Arrangement",
+          "why": "Follow sem-stem-threads.jpg: mostly side by side in the lengthwise cut, and open tube ends in the cross cut. Draw them uneven, with some crossing over."
+        },
+        {
+          "what": "Collapsed, ribbon-like shape",
+          "why": "Seen in sem-stem-threads.jpg, but it may come from drying the sample. Draw round tubes and say so."
+        },
+        {
+          "what": "Cross-walls and clamp connections",
+          "why": "Not shown clearly in the kept stem image, and no fact here describes them in the stem. Leave them out."
+        }
+      ]
+    },
+    {
+      "name": "hymenium",
+      "description": "The layer of upright cells that lines the gill faces. Show it only at microscope zoom.",
+      "from": [
+        "abdollahzadeh-2007/basidia"
+      ],
+      "illustrative": [
+        {
+          "what": "Upright cells packed side by side on the gill faces",
+          "why": "gill-sections-stained.jpg shows this. It comes from a laboratory-transformed strain that forms no spores, so use it for the arrangement only."
+        },
+        {
+          "what": "Thickness of the layer and number of cells",
+          "why": "Not measured in our sources. Print no number."
+        },
+        {
+          "what": "Other cell types in the layer",
+          "why": "Nothing in our sources describes them. Leave them out."
+        }
+      ]
+    },
+    {
+      "name": "basidia",
+      "description": "Club-shaped cells in the hymenium with four points (sterigmata) on top, 25 to 50 μm long and 6 to 12 μm wide in wild mushrooms from Iran. The authors do not name the variety.",
+      "from": [
+        "abdollahzadeh-2007/wild-iran-size#basidium_length",
+        "abdollahzadeh-2007/wild-iran-size#basidium_width",
+        "abdollahzadeh-2007/basidia"
+      ],
+      "illustrative": [
+        {
+          "what": "Length and spacing of the four points",
+          "why": "Only their number is published. No open micrograph of this species was found that shows them. Draw four short, evenly spaced points and label the drawing as made from a written description."
+        },
+        {
+          "what": "One spore on each point",
+          "why": "General knowledge of mushrooms with four-pointed basidia. No fact or kept image here shows it for this species, so label it as general."
+        }
+      ]
+    },
+    {
+      "name": "spores",
+      "description": "Smooth, colourless, cylindrical to elliptic, with drops inside, 9.0 to 13.5 μm long and 4.5 to 6.5 μm wide in wild var. eryngii from Italy.",
+      "from": [
+        "venturella-2015/var-eryngii-size#spore_length",
+        "venturella-2015/var-eryngii-size#spore_width",
+        "venturella-2015/spores"
+      ],
+      "illustrative": [
+        {
+          "what": "Exact outline",
+          "why": "No open micrograph of the spores was found. Draw a smooth, rounded cylinder from the written description, within the published range."
+        },
+        {
+          "what": "Number and size of the drops inside",
+          "why": "The source says only \"with drops\". Draw one or two faint drops and print no size."
+        },
+        {
+          "what": "Attachment peg at one end",
+          "why": "Not described in our sources. Leave it out."
+        }
+      ]
+    }
+  ]
+}

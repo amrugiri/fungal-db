@@ -1,0 +1,150 @@
+{
+  "reader": "verifier (final reading of the wording); earlier reading of the numbers: verifier (second reader, blind)",
+  "read_at": "https://li01.tci-thaijo.org/index.php/anres/article/download/244974/167466",
+  "sets": {
+    "cuptapun-2010/amino-acids": {
+      "material": "fruiting_body",
+      "basis": "per_g_protein",
+      "record": {
+        "strain_or_product": "Hoom mushroom or Shitake (Lentinus edodes), purchased from the Saphan Mai market in Bangkok; boiled for 10 min, dried in an oven at 60°C for 6 hr and ground",
+        "hydrolysis_method": "not stated"
+      },
+      "rows": {
+        "isoleucine": {
+          "value": 37.0,
+          "unit": "mg/g protein",
+          "quote": "Table 2 (mg/gm of protein), Hoom mushroom: Isoleucine 37"
+        },
+        "leucine": {
+          "value": 53.0,
+          "unit": "mg/g protein",
+          "quote": "Table 2 (mg/gm of protein), Hoom mushroom: Leucine 53"
+        },
+        "lysine": {
+          "value": 41.0,
+          "unit": "mg/g protein",
+          "quote": "Table 2 (mg/gm of protein), Hoom mushroom: Lysine 41"
+        },
+        "methionine_cysteine": {
+          "value": 60.0,
+          "unit": "mg/g protein",
+          "quote": "Table 2 (mg/gm of protein), Hoom mushroom: Methionine+Cystine 60"
+        },
+        "phenylalanine_tyrosine": {
+          "value": 54.0,
+          "unit": "mg/g protein",
+          "quote": "Table 2 (mg/gm of protein), Hoom mushroom: Phenylalanine+Tyrosine 54"
+        },
+        "threonine": {
+          "value": 50.0,
+          "unit": "mg/g protein",
+          "quote": "Table 2 (mg/gm of protein), Hoom mushroom: Threonine 50"
+        },
+        "tryptophan": {
+          "value": 6.0,
+          "unit": "mg/g protein",
+          "quote": "Table 2 (mg/gm of protein), Hoom mushroom: Tryptophan 6 *(60)"
+        },
+        "valine": {
+          "value": 48.0,
+          "unit": "mg/g protein",
+          "quote": "Table 2 (mg/gm of protein), Hoom mushroom: Valine 48"
+        }
+      },
+      "record_agrees": true
+    },
+    "cuptapun-2010/rat-assay": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "Hoom mushroom or Shitake (Lentinus edodes), purchased from the Saphan Mai market in Bangkok; boiled for 10 min, dried in an oven at 60°C for 6 hr and ground",
+        "reference_pattern": "casein as reference protein (C-PER adjusted to 2.50 for casein)",
+        "age_group": "three-week-old weanling rats",
+        "digestibility_method": "true digestibility in rats, (absorbed nitrogen/intake nitrogen) 100, AOAC (2000) nitrogen balance",
+        "subjects": "male Sprague-Dawley rats, eight per group",
+        "funding": "Kasetsart University Research and Development Institute (KURDI)"
+      },
+      "rows": {
+        "protein_efficiency_ratio": {
+          "value": 1.29,
+          "unit": "none",
+          "sd": 0.19,
+          "quote": "Table 4: Hoom mushroom 1.29 ± 0.19b 40.20 ± 1.74b 77.18 ± 2.73ab 52.16 ± 3.43b"
+        },
+        "net_protein_utilisation": {
+          "value": 40.2,
+          "unit": "%",
+          "sd": 1.74,
+          "quote": "Table 4: Hoom mushroom 1.29 ± 0.19b 40.20 ± 1.74b 77.18 ± 2.73ab 52.16 ± 3.43b"
+        },
+        "biological_value": {
+          "value": 77.18,
+          "unit": "%",
+          "sd": 2.73,
+          "quote": "Table 4: Hoom mushroom 1.29 ± 0.19b 40.20 ± 1.74b 77.18 ± 2.73ab 52.16 ± 3.43b"
+        },
+        "digestibility": {
+          "value": 52.16,
+          "unit": "%",
+          "sd": 3.43,
+          "quote": "Table 4: Hoom mushroom 1.29 ± 0.19b 40.20 ± 1.74b 77.18 ± 2.73ab 52.16 ± 3.43b"
+        }
+      },
+      "record_agrees": true
+    },
+    "cuptapun-2010/in-vitro-digestibility": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "Hoom mushroom or Shitake (Lentinus edodes), purchased from the Saphan Mai market in Bangkok; boiled for 10 min, dried in an oven at 60°C for 6 hr and ground",
+        "reference_pattern": "not applicable",
+        "age_group": "not applicable",
+        "digestibility_method": "in vitro, multienzyme technique (modification of Hsu et al. 1977 and Satterlee et al. 1979), pH drop",
+        "subjects": "none (in vitro)",
+        "funding": "Kasetsart University Research and Development Institute (KURDI)"
+      },
+      "rows": {
+        "digestibility": {
+          "value": 63.69,
+          "unit": "%",
+          "sd": 5.31,
+          "quote": "Table 6: Hoom mushroom or Shitake 63.69 ± 5.31b 52.16 ± 3.43b"
+        }
+      },
+      "record_agrees": true
+    },
+    "cuptapun-2010/pdcaas": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "Hoom mushroom or Shitake (Lentinus edodes), purchased from the Saphan Mai market in Bangkok; boiled for 10 min, dried in an oven at 60°C for 6 hr and ground",
+        "reference_pattern": "scores calculated against FAO/WHO 1972 (Table 2 and Table 5, tryptophan 10 mg/g protein); the methods name the FAO/WHO/UNU (1985) pattern for 2-5 year old child",
+        "age_group": "2-5 year old child, per the methods",
+        "digestibility_method": "in vitro, multienzyme technique (modification of Hsu et al. 1977 and Satterlee et al. 1979), pH drop",
+        "subjects": "none (in vitro)",
+        "funding": "Kasetsart University Research and Development Institute (KURDI)"
+      },
+      "rows": {
+        "pdcaas": {
+          "value": 0.38,
+          "unit": "none",
+          "quote": "Table 7: Hoom mushroom or Shitake 63.69 ± 5.31b 0.60 0.38b"
+        },
+        "amino_acid_score": {
+          "value": 0.6,
+          "unit": "none",
+          "quote": "Table 7: Hoom mushroom or Shitake 63.69 ± 5.31b 0.60 0.38b"
+        }
+      },
+      "record_agrees": true
+    }
+  },
+  "facts": {
+    "cuptapun-2010/limiting": {
+      "found": true,
+      "value": "Tryptophan is the limiting amino acid in all four mushrooms, shiitake included (6 mg/g protein, chemical score 60 against the FAO/WHO 1972 value of 10)",
+      "quote": "tryptophan was the limiting amino acid in all the samples.",
+      "agrees": true
+    }
+  }
+}

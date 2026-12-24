@@ -1,0 +1,40 @@
+{
+ "source": {
+  "id": "meati-steak-2026",
+  "kind": "product_page",
+  "authors": "Meati Foods",
+  "year": 2026,
+  "title": "Classic Steak – Meati Foods",
+  "venue": "meati.com, read 2026-12-23",
+  "doi": null,
+  "url": "https://www.meati.com/products/classic-steak",
+  "access": "full_text",
+  "read_at": "https://www.meati.com/products/classic-steak",
+  "funding": "The maker's own page"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "meati-steak-2026/product",
+   "field": "product",
+   "value": "Not available in the maker's web shop on 23 December 2026: Meati Classic Steak. The maker lists mycelium of N. crassa as the first ingredient.",
+   "record": {
+    "company": "Meati Foods",
+    "product_type": "steak-like cut made of mycelium",
+    "date_read": "2026-12-23"
+   },
+   "quote": "Product Ingredients Mycelium (N. crassa), less than 2 % of: Salt, Natural Flavor, Fruit Juice for Color, Oat Fiber, Vegetable Juice and Lycopene for Color. … \"available\":false",
+   "locator": "Product Ingredients; availability in the page's product data (also at https://www.meati.com/products/classic-steak.js)"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "15g Protein 9g Fiber",
+   "why": "Per serving, with no serving size in the page text; the nutrition panel is not in text form."
+  },
+  {
+   "what": "PDCAAS score of 1.0 (Meati blog)",
+   "why": "Company claim with no method, pattern or strain."
+  }
+ ]
+}

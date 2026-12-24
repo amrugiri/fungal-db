@@ -1,0 +1,48 @@
+{
+ "source": {
+  "id": "wang-2022-barley",
+  "kind": "journal",
+  "authors": "Wang K, Yang C, Dai Z, Wen Z, Liu Y, Feng X, Liu Y, Huang W",
+  "year": 2022,
+  "title": "The Flavor Profiles of Highland Barley Fermented with Different Mushroom Mycelium",
+  "venue": "Foods 11(24), 3949",
+  "doi": "10.3390/foods11243949",
+  "url": "https://doi.org/10.3390/foods11243949",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9778070/fullTextXML",
+  "funding": "Agricultural Science and Technology Innovation Center of Hubei Province (2021-620-000-001-031); Hubei Agriculture Research System (HBHZDZB-2021-023)"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "wang-2022-barley/barley",
+   "field": "analogue_study",
+   "value": "Highland barley fermented with S. commune mycelium for 12 days, then dried and milled.",
+   "record": {
+    "product_type": "fermented barley powder",
+    "form_used": "mycelium",
+    "inclusion_level": "liquid culture at 5% of the dry weight of the barley",
+    "main_result": "heavy sour and fermented smell, low overall acceptability"
+   },
+   "quote": "SC-HB showed a heavy sour and fermented odor with a low overall acceptability.",
+   "locator": "sensory evaluation paragraph (Figure 5); fermentation in the methods"
+  },
+  {
+   "id": "wang-2022-barley/odour",
+   "field": "flavour",
+   "value": "Barley fermented with the mycelium smelled heavily sour and fermented.",
+   "record": {
+    "material": "highland barley fermented with mycelium",
+    "how_judged": "ten trained food students, by sniffing, 0-10 scale"
+   },
+   "quote": "SC-HB showed a heavy sour and fermented odor with a low overall acceptability.",
+   "locator": "sensory evaluation paragraph (Figure 5); panel in the methods"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "panel scores, Figure 5",
+   "why": "Shown only as a radar chart; no numbers are printed."
+  }
+ ]
+}

@@ -1,0 +1,214 @@
+{
+  "structures": [
+    {
+      "name": "fruiting body",
+      "description": "One rounded, solid body with no cap and no gills, covered in spines. The model follows a single cultivated type, genotype He-101 in sholyavei-2020: 5.5 cm on the long axis and 4.6 cm on the short axis, with spines, basidia and spores measured on the same genotype. Other sizes are shown for comparison and never blended in: 6 to 12 cm long and 8 to 13 cm wide in lu-2025-straw, 6 to 15 cm across cultivated and about 20 cm wild in corana-2019, and 5 to 10 cm broad in koga-2025. The koga-2025 facts describe the Asian Hericium asiaticum, which that paper calls morphologically indistinguishable from H. erinaceus.",
+      "from": [
+        "sholyavei-2020/body-size",
+        "lu-2025-straw/size",
+        "lu-2025-straw/colour",
+        "corana-2019/cultivated-size",
+        "corana-2019/wild-size",
+        "koga-2025/shape",
+        "koga-2025/species-limits"
+      ],
+      "illustrative": [
+        {
+          "what": "Choosing He-101",
+          "why": "Its long axis is the middle one of the five clumping genotypes in sholyavei-2020/body-size, and its row also gives spines, basidia and spores. The choice is ours, and He-101 is not a standard for the species."
+        },
+        {
+          "what": "Treating 5.5 × 4.6 cm as the outside size, spines included, and which way the long axis points",
+          "why": "The source does not say whether the spines were included or how the axes were placed. Draw the long axis across, and say that both are assumptions."
+        },
+        {
+          "what": "The third dimension (depth)",
+          "why": "Only two axes are measured. A round outline seen from above follows the egg-shaped to round form in koga-2025/shape, which describes H. asiaticum."
+        },
+        {
+          "what": "Outline, shallow folds and lobes",
+          "why": "Follow cultivated-in-hand.jpg, which shows one rounded body with a shallow fold. Do not divide it into branches: that is the form of other Hericium species."
+        },
+        {
+          "what": "Cream-white colour",
+          "why": "lu-2025-straw/colour says white, and cultivated-in-hand.jpg shows cream-white. The orange-brown top in hero-wild-bulgaria.jpg is on a wild specimen; koga-2025/shape describes yellowing with age, in H. asiaticum."
+        }
+      ]
+    },
+    {
+      "name": "upper surface",
+      "description": "The top is rough and bristly rather than covered in long hanging spines. The description is of H. asiaticum, called morphologically indistinguishable from H. erinaceus.",
+      "from": [
+        "koga-2025/shape"
+      ],
+      "illustrative": [
+        {
+          "what": "Short bristles on top changing to long spines at the sides",
+          "why": "Seen in hero-wild-bulgaria.jpg and spines-hanging.jpg, both wild. In cultivated-in-hand.jpg the top also carries spines, so keep the change gradual."
+        },
+        {
+          "what": "Length and number of the bristles",
+          "why": "No source measures them. Follow the look of the photographs and print no number."
+        }
+      ]
+    },
+    {
+      "name": "stipe",
+      "description": "A short, smooth, fleshy, unbranched base that joins the body to what it grows on. It is pointed where it is attached and broad at the far end, and the spines form directly on that broad end.",
+      "from": [
+        "sholyavei-2020/spines-from-stipe"
+      ],
+      "illustrative": [
+        {
+          "what": "Length and width of the stipe",
+          "why": "The source says \"short\" and gives no size. Print no size. cultivated-base.jpg shows a base without spines, but it is thick and wide, not pointed, so take only its smooth, bare surface from it."
+        },
+        {
+          "what": "Position at the back or side of the body, partly hidden",
+          "why": "hero-wild-bulgaria.jpg and wild-on-beech.jpg show bodies attached sideways to a trunk. The source does not give the position."
+        },
+        {
+          "what": "Smooth widening from stipe to body, with no joint",
+          "why": "The source describes the broad end of the stipe as the place where the spines form, and cultivated-base.jpg shows no line between base and body."
+        },
+        {
+          "what": "Wood or growing block",
+          "why": "Not part of the mushroom and not measured. Leave it out, or show it as a plain neutral surface."
+        }
+      ]
+    },
+    {
+      "name": "flesh",
+      "description": "Solid, spongy, white tissue filling the body and running into the stipe. The description is of H. asiaticum, called morphologically indistinguishable from H. erinaceus.",
+      "from": [
+        "koga-2025/flesh",
+        "sholyavei-2020/spines-from-stipe"
+      ],
+      "illustrative": [
+        {
+          "what": "Size and outline of the flesh in the cut view",
+          "why": "Not measured. Fill the space left inside the outer size after the spines are drawn at their measured length. This follows from two choices, not from a measurement, so print no thickness."
+        },
+        {
+          "what": "White flesh meeting a fringe of spines at the edge",
+          "why": "No openly licensed photograph of a cut mushroom that names the species was found. This follows sholyavei-2020/spines-from-stipe, where the spines form directly on the fleshy end; the line where they meet is not described."
+        },
+        {
+          "what": "Flesh running into the stipe without a line",
+          "why": "Inferred from the outside in cultivated-base.jpg. No open image found shows the cut going through both."
+        },
+        {
+          "what": "Small pores, cavities and threads inside the flesh",
+          "why": "\"Spongy\" gives no pore size, and no verified fact describes the threads. Leave them out: show plain white flesh with a slightly uneven surface."
+        }
+      ]
+    },
+    {
+      "name": "spines",
+      "description": "Long, narrow spines that hang down from the body, parallel to each other, loosely joined for some distance and then separate. They are 1.52 cm long in genotype He-101, the one the model follows. The other clumping genotypes range from 1.05 cm (He-107) to 2.08 cm (He-108). In H. asiaticum, called morphologically indistinguishable from H. erinaceus, they are 1 to 5 cm long and 1 to 2 mm thick at the base, and taper to needle tips.",
+      "from": [
+        "sholyavei-2020/size-he-101#spine_length",
+        "sholyavei-2020/size-he-107#spine_length",
+        "sholyavei-2020/size-he-108#spine_length",
+        "sholyavei-2020/spines-parallel",
+        "sholyavei-2020/spines-from-stipe",
+        "koga-2025/spines"
+      ],
+      "illustrative": [
+        {
+          "what": "Spine thickness of 1 to 2 mm at the base on the He-101 body",
+          "why": "sholyavei-2020 gives no thickness. The value comes from koga-2025/spines and describes H. asiaticum; label it so. No source shows that it holds for He-101."
+        },
+        {
+          "what": "Number of spines and the space between them",
+          "why": "No verified count. Make them look as crowded as in cultivated-in-hand.jpg and spines-close-up.jpg, and never print the number."
+        },
+        {
+          "what": "Variation in length across the body",
+          "why": "The source gives one length for each genotype. The photographs show shorter spines near the top. Use the measured length for the hanging spines and shorten only towards the top."
+        },
+        {
+          "what": "Slight curves, and spines lying in small bundles",
+          "why": "spines-close-up.jpg shows bundles and hero-wild-bulgaria.jpg shows slight curves. sholyavei-2020/spines-parallel supports spines that are loosely joined before they separate, but gives no distance."
+        },
+        {
+          "what": "Yellowish tips",
+          "why": "Seen in spines-close-up.jpg and spines-hanging.jpg. Optional: a young white mushroom can be drawn without them."
+        },
+        {
+          "what": "Inside of a spine",
+          "why": "No verified fact or open image shows it. Draw a cut spine as plain white, with no inner layers."
+        }
+      ]
+    },
+    {
+      "name": "hymenium",
+      "description": "The spore-bearing layer on the outside of the spines, where the basidia stand. Show it only at microscope zoom, as a small patch on one spine. Only the size of the basidia is measured.",
+      "from": [
+        "sholyavei-2020/size-he-101#basidium_length",
+        "sholyavei-2020/size-he-101#basidium_width"
+      ],
+      "illustrative": [
+        {
+          "what": "The layer covering the surface of the spines",
+          "why": "sholyavei-2020 (text, pp. 377-378) found basidia in thin sections of the spines and says the spores form on the outside of the spines. That the layer covers the whole surface evenly is general knowledge of toothed fungi, so label it as general."
+        },
+        {
+          "what": "Basidia standing upright, side by side",
+          "why": "General knowledge of mushrooms, with no source for this species. Label it as general and show a few cells, not a full layer."
+        },
+        {
+          "what": "Thickness of the layer, other cell types and the tissue beneath",
+          "why": "Nothing in our verified facts or images supports them. Leave them out."
+        }
+      ]
+    },
+    {
+      "name": "basidia",
+      "description": "The cells that carry the spores, 27 µm long and 6.31 µm wide in genotype He-101. The other clumping genotypes reach 42.23 µm in length (He-108).",
+      "from": [
+        "sholyavei-2020/size-he-101#basidium_length",
+        "sholyavei-2020/size-he-101#basidium_width",
+        "sholyavei-2020/size-he-108#basidium_length"
+      ],
+      "illustrative": [
+        {
+          "what": "Club shape, narrower at the base",
+          "why": "sholyavei-2020 (text, p. 379) calls them club type basidia. Only length and width are measured, so the taper is drawn, not measured."
+        },
+        {
+          "what": "Number of spores on each basidium, and the small horns that hold them",
+          "why": "No verified fact gives a number and no open image shows them. Leave both out: draw plain cells with loose spores beside them."
+        }
+      ]
+    },
+    {
+      "name": "spores",
+      "description": "White in a spore print. They are 5.4 µm long and 4.7 µm wide in genotype He-101, which the model follows. In H. asiaticum, called morphologically indistinguishable from H. erinaceus, they are nearly round, smooth and larger, 6.5 to 7.5 × 5.0 to 5.5 µm. The two sizes are kept apart.",
+      "from": [
+        "sholyavei-2020/size-he-101#spore_length",
+        "sholyavei-2020/size-he-101#spore_width",
+        "sholyavei-2020/spore-print",
+        "koga-2025/spores"
+      ],
+      "illustrative": [
+        {
+          "what": "Smooth, nearly round form at the He-101 size",
+          "why": "The form comes from koga-2025/spores and describes H. asiaticum. The He-101 length and width fit a nearly round spore, but its surface is not described in our verified facts."
+        },
+        {
+          "what": "Pale, see-through look of a single spore",
+          "why": "The white colour is measured on a spore print, which is a mass of spores. A single spore is drawn pale for that reason only."
+        },
+        {
+          "what": "Number and position of the spores",
+          "why": "No count is used. Scatter a few loose spores beside the basidia, and do not attach them."
+        },
+        {
+          "what": "Contents, wall thickness and attachment peg",
+          "why": "Nothing in our verified facts or images supports them. Leave them out."
+        }
+      ]
+    }
+  ]
+}

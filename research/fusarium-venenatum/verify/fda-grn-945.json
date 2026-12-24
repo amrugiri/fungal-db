@@ -1,0 +1,42 @@
+{
+  "reader": "verifier (blind second reader)",
+  "read_at": "https://www.fda.gov/media/158580/download",
+  "sets": {},
+  "facts": {
+    "fda-grn-945/approval": {
+      "found": true,
+      "value": "FDA had no questions about 3F BIO's GRAS conclusion for fungal protein from F. venenatum",
+      "record": {
+        "jurisdiction": "United States",
+        "identifier": "GRN 000945",
+        "date": "April 22, 2022",
+        "outcome_words": "we have no questions at this time",
+        "strain_or_product": "protein from mycelial biomass of F. venenatum, IMI145425, 3F BIO Limited; excluding meat and poultry products and infant formula; use levels up to 94%"
+      },
+      "quote": "we have no questions at this time regarding 3F BIO’s conclusion that fungal protein is GRAS under its intended conditions of use.",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    },
+    "fda-grn-945/production": {
+      "found": true,
+      "value": "Continuous aerobic fermentation for up to 30 days on food-grade carbohydrate at 30 C, pH 6; rapid heating to lower RNA below 2%; heated and centrifuged to a paste of about 25% biomass and 75% water",
+      "record": {
+        "form": "mycelial biomass paste, cooled, chilled, packaged, frozen",
+        "process": "continuous aerobic fermentation, up to 30 days, 30 C, pH 6; rapid heating; centrifugation"
+      },
+      "quote": "The resulting slurry is further heated and centrifuged to yield a paste with an approximate composition of 25% biomass and 75% water.",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    },
+    "fda-grn-945/allergy": {
+      "found": true,
+      "value": "3F BIO states human studies reported no toxicologically relevant adverse effects; allergic reactions are possible but very rare",
+      "record": {
+        "material": "fungal protein from F. venenatum mycelial biomass (3F BIO)"
+      },
+      "quote": "allergic reactions are possible but very rare.",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    }
+  }
+}

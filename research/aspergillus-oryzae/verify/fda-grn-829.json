@@ -1,0 +1,25 @@
+{
+  "reader": "verifier (second reader, blind); facts re-read against the source, with the draft open, in a final wording read (Claude agent)",
+  "read_at": "https://www.fda.gov/media/135997/download",
+  "sets": {},
+  "facts": {
+    "fda-grn-829/approval": {
+      "found": true,
+      "value": "FDA had no questions at this time regarding Cura's conclusion that powdered A. oryzae grown with added minerals is GRAS under its intended use: conventional foods, 25% of the Daily Value for each mineral contained, up to 250 mg powder per serving. Letter signed 2019-12-09",
+      "quote": "for use in conventional foods at a level that provides 25% of the Daily Value (DV) for each mineral contained in the product, up to 250 mg powder per serving … we have no questions at this time regarding Cura’s conclusion that powdered A. oryzae with minerals are GRAS under their intended conditions of use.",
+      "agrees": true
+    },
+    "fda-grn-829/production": {
+      "found": true,
+      "value": "A germinated seed culture is grown in a fermenter with liquid medium enriched with minerals; at the end the tank is raised to at least 65°C for approximately 20 minutes to kill the cells; the culture is filtered and the biomass mechanically broken, dried and ground to a powder",
+      "quote": "a germinated seed culture of A. oryzae (Koji strain) is grown in a fermenter with liquid medium … The medium is enriched with food- or US Pharmacopeia-grade minerals … At the end of fermentation, the temperature of the fermentation tank is raised to at least 65°C for approximately 20 minutes to kill the A. oryzae cells. … The culture is filtered to separate the liquid medium from the A. oryzae biomass, which is mechanically broken, dried, and ground to produce a powder with the desired particle size.",
+      "agrees": true
+    },
+    "fda-grn-829/toxins": {
+      "found": true,
+      "value": "Cura provides data for three non-consecutive batches to show that the powder does not contain mycotoxins",
+      "quote": "Cura provides data for three non-consecutive batches to show that powdered A. oryzae with minerals can be produced according to the described method of manufacture and does not contain mycotoxins.",
+      "agrees": true
+    }
+  }
+}

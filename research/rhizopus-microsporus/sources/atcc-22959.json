@@ -1,0 +1,36 @@
+{
+ "source": {
+  "id": "atcc-22959",
+  "kind": "catalogue",
+  "authors": "American Type Culture Collection",
+  "year": 2026,
+  "title": "Rhizopus microsporus var. oligosporus (Saito) Schipper et Stalpers, 22959",
+  "venue": "ATCC online catalogue, read 2026-12-23",
+  "doi": null,
+  "url": "https://www.atcc.org/products/22959",
+  "access": "full_text",
+  "read_at": "https://www.atcc.org/products/22959",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "atcc-22959/strain",
+   "field": "strain",
+   "value": "ATCC 22959, the same strain as NRRL 2710 and CBS 338.62",
+   "record": {
+    "collection": "ATCC",
+    "number": "22959",
+    "used_for": "ATCC lists: degrades phytic acid; produces tempeh, oncom, acid protease and lipase, among others"
+   },
+   "quote": "Strain designation NRRL 2710 [CBS 338.62, IFO 8631, IMI 174457, Scholer M 140] Type strain No … Specific applications Degrades phytic acid Produces acid protease … Produces lipase Produces oncom Produces tempeh",
+   "locator": "Product details, strain designation and specific applications"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Classification line on the page (Basidiomycota, Boletales, Rhizopogon)",
+   "why": "An error on the catalogue page: it belongs to another genus. The strain's name and numbers are right."
+  }
+ ]
+}

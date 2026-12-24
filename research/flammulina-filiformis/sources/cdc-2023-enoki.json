@@ -1,0 +1,39 @@
+{
+ "source": {
+  "id": "cdc-2023-enoki",
+  "kind": "regulatory",
+  "authors": "Centers for Disease Control and Prevention",
+  "year": 2023,
+  "title": "2022 Outbreak of Listeria infections linked to enoki mushrooms: investigation updates",
+  "venue": "CDC, 7 April 2023",
+  "doi": null,
+  "url": "https://archive.cdc.gov/www_cdc_gov/listeria/outbreaks/enoki-11-22/details_1715890773.html",
+  "access": "full_text",
+  "read_at": "https://archive.cdc.gov/www_cdc_gov/listeria/outbreaks/enoki-11-22/details_1715890773.html",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "cdc-2023-enoki/raw",
+   "field": "safety_note",
+   "value": "People who are pregnant, aged 65 or older, or have a weakened immune system should not eat raw enoki. Cook it thoroughly and keep it apart from food that will not be cooked",
+   "record": {
+    "material": "raw enoki mushrooms"
+   },
+   "quote": "People who are pregnant, aged 65 or older, or have a weakened immune system should not eat raw enoki mushrooms. Cook enoki mushrooms thoroughly. Keep raw enoki mushrooms separate from foods that won’t be cooked.",
+   "locator": "April 7, 2023, Public Health Actions"
+  },
+  {
+   "id": "cdc-2023-enoki/outbreak",
+   "field": "safety_note",
+   "value": "Enoki imported from China caused a Listeria outbreak in the United States in 2022 and 2023: five people in four states fell ill, all were hospitalized and none died",
+   "record": {
+    "material": "enoki mushrooms imported from China"
+   },
+   "quote": "Epidemiologic, laboratory, and traceback data showed that enoki mushrooms imported from China made people sick. … A total of five people infected with one of the outbreak strains of Listeria were reported from four states … All sick people were hospitalized, and no deaths were reported.",
+   "locator": "April 7, 2023, Epidemiologic Data"
+  }
+ ],
+ "rejected": []
+}

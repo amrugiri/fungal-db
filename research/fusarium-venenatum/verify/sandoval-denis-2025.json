@@ -1,0 +1,84 @@
+{
+  "reader": "second reader (blind), claude-opus-5-6",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12068374/",
+  "sets": {
+    "sandoval-denis-2025/macroconidia": {
+      "material": "mycelium",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "Fusarium venenatum, species description (ex-type CBS 458.93); strain measured not stated",
+        "conditions": "not stated",
+        "method": "average; method not stated"
+      },
+      "rows": {
+        "macroconidium_length": {
+          "value": 44.5,
+          "unit": "µm",
+          "quote": "With up to 9-septate macroconidia averaging 44.5 µm long, its typical terminal chains of chlamydospores, and lacking microconidia, F. venenatum differs from F. sambucinum (macroconidia av. 30 µm long, up to 5-septate)"
+        }
+      }
+    }
+  },
+  "facts": {
+    "sandoval-denis-2025/name": {
+      "found": true,
+      "value": "Fusarium venenatum Nirenberg",
+      "record": {
+        "authority": "Nirenberg, 1995"
+      },
+      "quote": "Fusarium venenatum Nirenberg, Mycopathologia 129: 136. 1995.",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    },
+    "sandoval-denis-2025/clade": {
+      "found": true,
+      "value": "Sambucinum clade of the Fusarium sambucinum species complex (FSAMSC)",
+      "record": {
+        "rank": "clade (within a species complex)"
+      },
+      "quote": "Both Fusarium sambucinum and F. venenatum are nested within the Sambucinum clade of FSAMSC but are well-resolved phylogenetically.",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    },
+    "sandoval-denis-2025/type-strain": {
+      "found": true,
+      "value": "Ex-type strain CBS 458.93 = BBA 64537 = FRC R-9186 = NRRL 26228, from Triticum aestivum culm, Rohrau, Austria, before 1 Feb. 1991, H.I. Nirenberg",
+      "record": {
+        "collection": "CBS (also BBA, FRC, NRRL)",
+        "number": "CBS 458.93 = BBA 64537 = FRC R-9186 = NRRL 26228",
+        "used_for": "ex-type strain; the holotype is CBS 458.93, a metabolically inactive culture"
+      },
+      "quote": "Typus: Austria, Rohrau, from Triticum aestivum culm, before 1 Feb. 1991, H.I. Nirenberg (holotype CBS 458.93, a metabolically inactive culture, ex-type strain CBS 458.93 = BBA 64537 = FRC R-9186 = NRRL 26228).",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    },
+    "sandoval-denis-2025/dsm-strain": {
+      "found": true,
+      "value": "NRRL 22196 = BBA 65031 = DSM 116036 = FRC R-9187, from Zea mays, Germany, before 2 Feb. 1992, collector unknown, deposited by H.I. Nirenberg",
+      "record": {
+        "collection": "NRRL, BBA, DSM, FRC",
+        "number": "NRRL 22196 = BBA 65031 = DSM 116036 = FRC R-9187",
+        "used_for": "additional material examined in this taxonomic study"
+      },
+      "quote": "Germany, from Zea mays, before 2 Feb. 1992, unknown collector, dep. H.I. Nirenberg, culture NRRL 22196 = BBA 65031 = DSM 116036 = FRC R-9187.",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    },
+    "sandoval-denis-2025/spores": {
+      "found": true,
+      "value": "Macroconidia with up to 9 septa averaging 44.5 um long, terminal chains of chlamydospores, no microconidia",
+      "record": {
+        "structure": "macroconidia, chlamydospores"
+      },
+      "quote": "With up to 9-septate macroconidia averaging 44.5 µm long, its typical terminal chains of chlamydospores, and lacking microconidia, F. venenatum differs from F. sambucinum",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    },
+    "sandoval-denis-2025/quorn-name": {
+      "found": true,
+      "value": "The strains used to produce the commercial mycoprotein Quorn, first assigned to F. graminearum, were later identified as F. venenatum",
+      "quote": "The strains involved in the production of the commercial mycoprotein Quorn, originally assigned to F. graminearum , were later identified as F. venenatum by O’Donnell et al . (1998a).",
+      "agrees": true
+    }
+  }
+}

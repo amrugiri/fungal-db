@@ -1,0 +1,201 @@
+{
+  "source": {
+    "id": "wiebe-2002",
+    "kind": "review",
+    "authors": "Wiebe MG",
+    "year": 2002,
+    "title": "Myco-protein from Fusarium venenatum: a well-established product for human consumption",
+    "venue": "Applied Microbiology and Biotechnology 58, 421-427",
+    "doi": "10.1007/s00253-002-0931-x",
+    "url": "https://doi.org/10.1007/s00253-002-0931-x",
+    "access": "full_text",
+    "read_at": "https://www.quorn.sg/files/content/M.G._Wiebe_Paper.pdf",
+    "funding": "not stated"
+  },
+  "sets": [
+    {
+      "id": "wiebe-2002/pieces",
+      "kind": "composition",
+      "material": "commercial_product",
+      "basis": "as_sold",
+      "locator": "p. 423, Table 1, column \"Quorn pieces\"",
+      "record": {
+        "strain_or_product": "Quorn pieces, raw product; figures supplied by Marlow Foods Ltd, 2002 or earlier",
+        "protein_method": "not stated",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": [
+        {
+          "key": "energy",
+          "value": 92,
+          "unit": "kcal/100 g",
+          "quote": "Calories (kcal) 92 117"
+        },
+        {
+          "key": "fat",
+          "value": 3.2,
+          "unit": "g/100 g",
+          "quote": "Total fat (g) 3.2 4.6"
+        },
+        {
+          "key": "saturated_fat",
+          "value": 0.6,
+          "unit": "g/100 g",
+          "quote": "Saturated fat (g) 0.6 2.3"
+        },
+        {
+          "key": "carbohydrate",
+          "value": 1.8,
+          "unit": "g/100 g",
+          "quote": "Total carbohydrate (g) 1.8 5.8"
+        },
+        {
+          "key": "sugars",
+          "value": 0.8,
+          "unit": "g/100 g",
+          "quote": "Sugars (g) 0.8 2.5"
+        },
+        {
+          "key": "fibre",
+          "value": 4.8,
+          "unit": "g/100 g",
+          "quote": "Fibre (g) 4.8 4.1"
+        },
+        {
+          "key": "protein",
+          "value": 14,
+          "unit": "g/100 g",
+          "quote": "Protein (g) 14 12.8"
+        },
+        {
+          "key": "sodium",
+          "value": 0.3,
+          "unit": "g/100 g",
+          "quote": "Sodium (g) 0.3 0.5"
+        },
+        {
+          "key": "iron",
+          "value": 0.7,
+          "unit": "mg/100 g",
+          "quote": "Iron (mg) 0.7 0.4"
+        }
+      ]
+    },
+    {
+      "id": "wiebe-2002/burger",
+      "kind": "composition",
+      "material": "commercial_product",
+      "basis": "as_sold",
+      "locator": "p. 423, Table 1, column \"Quorn burger\"",
+      "record": {
+        "strain_or_product": "Quorn burger, raw product; figures supplied by Marlow Foods Ltd, 2002 or earlier",
+        "protein_method": "not stated",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": [
+        {
+          "key": "energy",
+          "value": 117,
+          "unit": "kcal/100 g",
+          "quote": "Calories (kcal) 92 117"
+        },
+        {
+          "key": "fat",
+          "value": 4.6,
+          "unit": "g/100 g",
+          "quote": "Total fat (g) 3.2 4.6"
+        },
+        {
+          "key": "saturated_fat",
+          "value": 2.3,
+          "unit": "g/100 g",
+          "quote": "Saturated fat (g) 0.6 2.3"
+        },
+        {
+          "key": "carbohydrate",
+          "value": 5.8,
+          "unit": "g/100 g",
+          "quote": "Total carbohydrate (g) 1.8 5.8"
+        },
+        {
+          "key": "sugars",
+          "value": 2.5,
+          "unit": "g/100 g",
+          "quote": "Sugars (g) 0.8 2.5"
+        },
+        {
+          "key": "fibre",
+          "value": 4.1,
+          "unit": "g/100 g",
+          "quote": "Fibre (g) 4.8 4.1"
+        },
+        {
+          "key": "protein",
+          "value": 12.8,
+          "unit": "g/100 g",
+          "quote": "Protein (g) 14 12.8"
+        },
+        {
+          "key": "sodium",
+          "value": 0.5,
+          "unit": "g/100 g",
+          "quote": "Sodium (g) 0.3 0.5"
+        },
+        {
+          "key": "iron",
+          "value": 0.4,
+          "unit": "mg/100 g",
+          "quote": "Iron (mg) 0.7 0.4"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "wiebe-2002/strain",
+      "field": "strain",
+      "value": "Production strain A3/5: ATCC PTA-2684, formerly NRRL 26139 = ATCC 20334",
+      "record": {
+        "collection": "ATCC",
+        "number": "PTA-2684",
+        "used_for": "mycoprotein production (Quorn)"
+      },
+      "quote": "However, the strain used for myco-protein production, ATCC PTA-2684 (formerly NRRL 26139 = ATCC 20334), did not produce mycotoxins when grown in conditions which induced mycotoxin production in the strain NRRL 22198",
+      "locator": "pp. 421-422, last sentence of p. 421"
+    },
+    {
+      "id": "wiebe-2002/uk-approval",
+      "field": "approval",
+      "value": "Approved for sale as food in the United Kingdom in 1984",
+      "record": {
+        "jurisdiction": "United Kingdom",
+        "identifier": "not stated",
+        "date": "1984",
+        "outcome_words": "approved for sale as food",
+        "strain_or_product": "F. venenatum A3/5 mycoprotein"
+      },
+      "quote": "It was intended as a protein source for humans and after 12 years of intensive testing, F. venenatum A3/5 was approved for sale as food by the Ministry of Agriculture, Fisheries and Food in the United Kingdom in 1984.",
+      "locator": "p. 421, abstract"
+    },
+    {
+      "id": "wiebe-2002/history",
+      "field": "accepted_name",
+      "value": "Fusarium venenatum; the A3/5 strain was formerly identified as Fusarium graminearum",
+      "record": {
+        "authority": "not stated"
+      },
+      "quote": "Fusarium venenatum A3/5 (ATCC PTA-2684, formerly identified as Fusarium graminearum A3/5, O’Donnell et al. 1998; Yoder and Christianson 1998)",
+      "locator": "p. 421, introduction"
+    }
+  ],
+  "rejected": [
+    {
+      "what": "Protein approximately 44% (w/w) of dry weight",
+      "why": "A round figure repeated in a review, with no method or factor."
+    },
+    {
+      "what": "Protein quality \"comparable to that of milk\"",
+      "why": "Cited from Edelman et al. 1983, no number."
+    }
+  ]
+}

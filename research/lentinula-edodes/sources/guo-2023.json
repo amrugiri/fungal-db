@@ -1,0 +1,57 @@
+{
+ "source": {
+  "id": "guo-2023",
+  "kind": "journal",
+  "authors": "Guo Y, Zhao J, Wei H, Gao Q, Song S, Fan Y, Yan D, Liu Y, Wang S",
+  "year": 2023,
+  "title": "Disentangling the Tissue-Specific Variations of Volatile Flavor Profiles of the Lentinula edodes Fruiting Body",
+  "venue": "Foods",
+  "doi": "10.3390/foods13010086",
+  "url": "https://doi.org/10.3390/foods13010086",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10778291/fullTextXML",
+  "funding": "Beijing Academy of Agriculture and Forestry Sciences; China Agriculture Research System; Beijing Innovation Consortium of Agriculture Research System"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "guo-2023/lenthionine-stem",
+   "field": "aroma_compound",
+   "value": "Lenthionine: found in the stem of strain T2, but not detected in the stem of strain 0912",
+   "record": {
+    "material": "stem",
+    "method": "SPME and GC-MS on fresh homogenised tissue held at 55 °C for 1 h"
+   },
+   "quote": "The most important sulfur flavor compound, lenthionine, was not detected in the stipe of strain 0912, whereas it constituted the largest proportion of the total sulfur compounds in the stipe of strain T2.",
+   "locator": "Results, sulfur compounds, on Figure 3"
+  },
+  {
+   "id": "guo-2023/octenol",
+   "field": "aroma_compound",
+   "value": "1-Octen-3-ol (mushroom alcohol): the main eight-carbon compound in every tissue of both strains, except the stem of strain 0912",
+   "record": {
+    "material": "fruiting_body",
+    "method": "SPME and GC-MS on fresh homogenised tissue held at 55 °C for 1 h"
+   },
+   "quote": "The mushroom alcohol, 1-octen-3-ol, was predominant in all tissues of both strains, except for the stipe of strain 0912. Additionally, two ketone compounds, 1-octen-3-one and 3-octanone, significantly contributed to the C8 profiles in different tissues of the two strains.",
+   "locator": "Results, C8 compounds, on Figure 3"
+  },
+  {
+   "id": "guo-2023/other-sulphur",
+   "field": "aroma_compound",
+   "value": "Dimethyl disulfide, dimethyl trisulfide and 1,2,4-trithiolane: besides lenthionine, the sulphur compounds the authors say dominate, in proportions that differ by tissue and strain",
+   "record": {
+    "material": "fruiting_body",
+    "method": "SPME and GC-MS on fresh homogenised tissue held at 55 °C for 1 h"
+   },
+   "quote": "Except for lenthionine, the two straight-chain sulfur compounds dimethyl disulfide and dimethyl trisulfide, together with the cyclic sulfur compound 1,2,4-trithiolane, dominated the sulfur flavor profiles across different tissues for both strains, though their ratio varied depending on the tissue and strain",
+   "locator": "Results, sulfur compounds, on Figure 3"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Sulphur share of all volatiles, 32.2% and 42.9%",
+   "why": "The abstract gives them for the whole mushroom, but the paper's own Figure 3 shows them for the cap flesh only"
+  }
+ ]
+}

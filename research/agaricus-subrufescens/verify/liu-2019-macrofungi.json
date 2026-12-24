@@ -1,0 +1,107 @@
+{
+  "reader": "second reader (blind verification)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6769546/fullTextXML",
+  "sets": {
+    "liu-2019-macrofungi/amino-acids-fresh": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "A. subrufescens, fresh (AS-F), grown at the China National Engineering Research Center of JUNCAO Technology, Fuzhou; strain not stated",
+        "hydrolysis_method": "defatted with petroleum spirit, hydrolysed at 112 °C for 24 h three times (acid not stated); gas chromatography with mass selective detector"
+      },
+      "rows": {
+        "aspartic_acid": {
+          "value": 17.7,
+          "unit": "g/kg",
+          "quote": "Asp | 5.8 | 8.1 | 17.7 | 1.4 | 0.9 | 2.2 | 1.2 | 2.1 | 2.7 | 3.1 | 5.3 | 0.9 | 0.6 | 1.9 | 16.8"
+        },
+        "threonine": {
+          "value": 11,
+          "unit": "g/kg",
+          "quote": "Thr | 3.6 | 4.8 | 11 | 0.9 | 0.8 | 1.5 | 0.8 | 1.4 | 1.7 | 1.9 | 3.2 | 0.8 | 0.4 | 1.2 | 10.3"
+        },
+        "methionine": {
+          "value": 33.5,
+          "unit": "g/kg",
+          "quote": "Met | 33.2 | 36.3 | 33.5 | 0.7 | 0.4 | 0.9 | 0.5 | 0.8 | 0.8 | 0.8 | 11.6 | 0.2 | 0.2 | - | 29.7"
+        },
+        "isoleucine": {
+          "value": 9.8,
+          "unit": "g/kg",
+          "quote": "Ile | 2.7 | 3.4 | 9.8 | 0.7 | 0.7 | 1.3 | 0.6 | 1.2 | 1.5 | 1.6 | 2 | 0.6 | 0.8 | 1.1 | 7.1"
+        },
+        "leucine": {
+          "value": 16.8,
+          "unit": "g/kg",
+          "quote": "Leu | 4.2 | 5.3 | 16.8 | 1.2 | 1.1 | 2 | 1 | 1.9 | 2.1 | 2.6 | 3.8 | 1.3 | 1.4 | 1.6 | 11.7"
+        },
+        "valine": {
+          "value": 11.9,
+          "unit": "g/kg",
+          "quote": "Val | 3.5 | 4.7 | 11.9 | 2.7 | 1.6 | 2.3 | 1.6 | 2.4 | 2.4 | 2.7 | 2.9 | 1.6 | 1.8 | - | 9.6"
+        },
+        "phenylalanine": {
+          "value": 10.9,
+          "unit": "g/kg",
+          "quote": "Phe | 2.7 | 3.8 | 10.9 | 0.9 | 0.7 | 1 | 0.6 | 1 | 1.3 | 1.3 | 2.3 | 0.6 | 0.8 | 0.9 | 8.5"
+        },
+        "lysine": {
+          "value": 16.6,
+          "unit": "g/kg",
+          "quote": "Lys | 3.5 | 3.9 | 16.6 | 1 | 0.9 | 1.9 | 0.9 | 1.8 | 2 | 2.5 | 4.1 | 0.9 | 0.3 | 0.8 | 10.2"
+        },
+        "histidine": {
+          "value": 5.5,
+          "unit": "g/kg",
+          "quote": "His | 1.3 | 1.7 | 5.5 | 0.4 | 0.4 | 0.7 | 0.3 | 0.7 | 0.8 | 0.9 | 1.6 | 0.4 | 0.4 | 0.4 | 3.8"
+        },
+        "serine": {
+          "value": 8.8,
+          "unit": "g/kg",
+          "quote": "Ser | 3.9 | 4.7 | 8.8 | 0.9 | 0.6 | 1.4 | 0.8 | 1.3 | 1.5 | 1.7 | 3 | 0.7 | 0.1 | 1.3 | 10.8"
+        },
+        "glutamic_acid": {
+          "value": 21.6,
+          "unit": "g/kg",
+          "quote": "Glu | 6.6 | 8.6 | 21.6 | 2.4 | 2.5 | 3.1 | 2.1 | 3.5 | 4.9 | 5.1 | 1.8 | 1.8 | 1.5 | 2.1 | 60.8"
+        },
+        "glycine": {
+          "value": 11.6,
+          "unit": "g/kg",
+          "quote": "Gly | 3.4 | 4.3 | 11.6 | 0.7 | 0.8 | 1.3 | 0.7 | 1.2 | 1.6 | 1.8 | 2.6 | 0.6 | 0.9 | 1.2 | 8.9"
+        },
+        "alanine": {
+          "value": 16,
+          "unit": "g/kg",
+          "quote": "Ala | 4 | 5.3 | 16 | 1.1 | 1.4 | 2.7 | 1.3 | 2.5 | 2.8 | 3.1 | 3.1 | 1.1 | 1 | 1.3 | 12.2"
+        },
+        "arginine": {
+          "value": 20.9,
+          "unit": "g/kg",
+          "quote": "Arg | 2.7 | 3.6 | 20.9 | 0.7 | 0.1 | 0.5 | 0.2 | 0.9 | 0.3 | 0.6 | 5.2 | 0.3 | 0.2 | 0.4 | 10.6"
+        },
+        "proline": {
+          "value": 12.3,
+          "unit": "g/kg",
+          "quote": "Pro | 2.9 | 3.5 | 12.3 | 0.6 | 1.1 | 1.3 | 0.9 | 1.2 | 1.3 | 1.7 | 2.4 | 0.9 | 0.6 | 1.1 | 6.8"
+        },
+        "cysteine": {
+          "value": 1.5,
+          "unit": "g/kg",
+          "quote": "Cys | 0.1 | 1 | 1.5 | 1.1 | 0.8 | - | - | - | - | - | 0.7 | - | - | - | 1.9"
+        },
+        "tyrosine": {
+          "value": 4.4,
+          "unit": "g/kg",
+          "quote": "Tyr | 1.3 | 1.8 | 4.4 | 0.8 | 0.7 | 1.2 | 0.6 | 1.2 | 1.3 | 1.5 | 2 | 0.4 | 0.9 | 0.8 | 2.9"
+        },
+        "total_essential": {
+          "value": 133.7,
+          "unit": "g/kg",
+          "quote": "TEAA | 60.5 | 72 | 133.7 | 9.9 | 7.5 | 13.8 | 7.5 | 13.3 | 15.3 | 17.4 | 36.8 | 7.3 | 6.7 | 6 | 107.7"
+        }
+      }
+    }
+  },
+  "facts": {}
+}

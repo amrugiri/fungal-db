@@ -1,0 +1,240 @@
+{
+ "source": {
+  "id": "cuptapun-2010",
+  "kind": "journal",
+  "authors": "Yaovadee Cuptapun, Duangchan Hengsawadi, Wanpen Mesomya, Sompoch Yaieiam",
+  "year": 2010,
+  "title": "Quality and Quantity of Protein in Certain Kinds of Edible Mushroom in Thailand",
+  "venue": "Kasetsart Journal (Natural Science) 44(4): 664-670",
+  "doi": null,
+  "url": "https://li01.tci-thaijo.org/index.php/anres/article/download/244974/167466",
+  "access": "full_text",
+  "funding": "Kasetsart University Research and Development Institute (KURDI)",
+  "read_at": "https://li01.tci-thaijo.org/index.php/anres/article/download/244974/167466"
+ },
+ "sets": [
+  {
+   "id": "cuptapun-2010/nangrom-composition",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 1, row Nang Rom mushroom (basis: abstract)",
+   "record": {
+    "strain_or_product": "Nang Rom mushroom (Pleurotus sajorcaju), bought at Saphan Mai market, Bangkok; boiled 10 min, dried at 60 °C",
+    "protein_method": "AOAC (2000)",
+    "nitrogen_factor": "not stated",
+    "columns": "Moisture, Protein, Fat, Fiber, Ash, Carbohydrate",
+    "note": "The abstract calls these % dry weight, but the row includes 7.57 % moisture and adds up to 100, so they are per 100 g of dried powder as analysed"
+   },
+   "rows": [
+    {
+     "key": "moisture",
+     "value": 7.57,
+     "unit": "%",
+     "quote": "Nang Rom mushroom 7.57 21.22 0.25 16.68 3.09 51.19"
+    },
+    {
+     "key": "protein",
+     "value": 21.22,
+     "unit": "%",
+     "quote": "Nang Rom mushroom 7.57 21.22 0.25 16.68 3.09 51.19"
+    },
+    {
+     "key": "fat",
+     "value": 0.25,
+     "unit": "%",
+     "quote": "Nang Rom mushroom 7.57 21.22 0.25 16.68 3.09 51.19"
+    },
+    {
+     "key": "fibre",
+     "value": 16.68,
+     "unit": "%",
+     "quote": "Nang Rom mushroom 7.57 21.22 0.25 16.68 3.09 51.19"
+    },
+    {
+     "key": "ash",
+     "value": 3.09,
+     "unit": "%",
+     "quote": "Nang Rom mushroom 7.57 21.22 0.25 16.68 3.09 51.19"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 51.19,
+     "unit": "%",
+     "quote": "Nang Rom mushroom 7.57 21.22 0.25 16.68 3.09 51.19"
+    }
+   ]
+  },
+  {
+   "id": "cuptapun-2010/nangrom-amino-acids",
+   "kind": "amino_acids",
+   "material": "fruiting_body",
+   "basis": "per_g_protein",
+   "locator": "Table 2, column Nang Rom mushroom",
+   "record": {
+    "strain_or_product": "Nang Rom mushroom (Pleurotus sajorcaju), bought at Saphan Mai market, Bangkok; boiled 10 min, dried at 60 °C",
+    "hydrolysis_method": "not stated; HPLC, method of Petritis et al. (2002)",
+    "columns": "Nang Rom, Kra Dang, Pao Heo, Hoom, Casein, FAO/WHO 1972"
+   },
+   "rows": [
+    {
+     "key": "isoleucine",
+     "value": 38,
+     "unit": "mg/gm of protein",
+     "quote": "Isoleucine 38 36 36 37 41 40"
+    },
+    {
+     "key": "leucine",
+     "value": 57,
+     "unit": "mg/gm of protein",
+     "quote": "Leucine 57 59 56 53 97 70"
+    },
+    {
+     "key": "lysine",
+     "value": 40,
+     "unit": "mg/gm of protein",
+     "quote": "Lysine 40 38 38 41 71 55"
+    },
+    {
+     "key": "methionine_cysteine",
+     "value": 55,
+     "unit": "mg/gm of protein",
+     "quote": "Methionine+Cystine 55 54 50 60 44 35"
+    },
+    {
+     "key": "phenylalanine_tyrosine",
+     "value": 58,
+     "unit": "mg/gm of protein",
+     "quote": "Phenylalanine+Tyrosine 58 58 59 54 101 60"
+    },
+    {
+     "key": "threonine",
+     "value": 49,
+     "unit": "mg/gm of protein",
+     "quote": "Threonine 49 43 48 50 44 40"
+    },
+    {
+     "key": "tryptophan",
+     "value": 7,
+     "unit": "mg/gm of protein",
+     "quote": "Tryptophan 7 *(70) 6 *(60) 7 *(70) 6 *(60) - 10"
+    },
+    {
+     "key": "valine",
+     "value": 53,
+     "unit": "mg/gm of protein",
+     "quote": "Valine 53 58 66 48 53 50"
+    }
+   ]
+  },
+  {
+   "id": "cuptapun-2010/nangrom-pdcaas",
+   "kind": "protein_quality",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 7, row Nang Rom mushroom (in-vitro digestibility)",
+   "record": {
+    "strain_or_product": "Nang Rom mushroom (Pleurotus sajorcaju), bought at Saphan Mai market, Bangkok; boiled 10 min, dried at 60 °C",
+    "reference_pattern": "Conflicting in the paper: the methods name FAO/WHO/UNU (1985), 2-5 year old child; the scores in Table 5 match the FAO/WHO 1972 column of Table 2 (tryptophan 7/10 = 0.70)",
+    "age_group": "2-5 year old child",
+    "digestibility_method": "in vitro: pH drop with a multienzyme mixture, Hsu et al. (1977) and Satterlee et al. (1979), read at 10 min",
+    "subjects": "none (in vitro)",
+    "funding": "Kasetsart University Research and Development Institute"
+   },
+   "rows": [
+    {
+     "key": "pdcaas",
+     "value": 0.45,
+     "unit": "none",
+     "quote": "Nang Rom mushroom 63.61 ± 2.48b 0.70 0.45b"
+    },
+    {
+     "key": "amino_acid_score",
+     "value": 0.7,
+     "unit": "none",
+     "quote": "Nang Rom mushroom 63.61 ± 2.48b 0.70 0.45b"
+    },
+    {
+     "key": "digestibility",
+     "value": 63.61,
+     "unit": "%",
+     "sd": 2.48,
+     "quote": "Nang Rom mushroom 63.61 ± 2.48b 0.70 0.45b"
+    }
+   ]
+  },
+  {
+   "id": "cuptapun-2010/nangrom-rat-assay",
+   "kind": "protein_quality",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 4, row Nang Rom mushroom (rat trial)",
+   "record": {
+    "strain_or_product": "Nang Rom mushroom (Pleurotus sajorcaju), bought at Saphan Mai market, Bangkok; boiled 10 min, dried at 60 °C",
+    "reference_pattern": "none (rat growth and nitrogen balance; casein as reference protein)",
+    "age_group": "weanling rats, three weeks old",
+    "digestibility_method": "in vivo true digestibility in rats, AOAC (2000)",
+    "subjects": "8 male Sprague-Dawley rats per group, 28 days",
+    "funding": "Kasetsart University Research and Development Institute",
+    "per_note": "PER is the corrected value (C-PER), adjusted to 2.50 for casein"
+   },
+   "rows": [
+    {
+     "key": "protein_efficiency_ratio",
+     "value": 1.13,
+     "unit": "none",
+     "sd": 0.5,
+     "quote": "Nang Rom mushroom 1.13 ± 0.50b 31.26 ± 3.49b 71.94 ± 2.76b 43.38 ± 3.47b"
+    },
+    {
+     "key": "net_protein_utilisation",
+     "value": 31.26,
+     "unit": "%",
+     "sd": 3.49,
+     "quote": "Nang Rom mushroom 1.13 ± 0.50b 31.26 ± 3.49b 71.94 ± 2.76b 43.38 ± 3.47b"
+    },
+    {
+     "key": "biological_value",
+     "value": 71.94,
+     "unit": "%",
+     "sd": 2.76,
+     "quote": "Nang Rom mushroom 1.13 ± 0.50b 31.26 ± 3.49b 71.94 ± 2.76b 43.38 ± 3.47b"
+    },
+    {
+     "key": "digestibility",
+     "value": 43.38,
+     "unit": "%",
+     "sd": 3.47,
+     "quote": "Nang Rom mushroom 1.13 ± 0.50b 31.26 ± 3.49b 71.94 ± 2.76b 43.38 ± 3.47b"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "cuptapun-2010/nangrom-limiting",
+   "field": "limiting_amino_acid",
+   "value": "Tryptophan",
+   "record": {
+    "reference_pattern": "FAO/WHO 1972 (Table 2); the methods text names FAO/WHO/UNU 1985",
+    "material": "fruiting_body"
+   },
+   "quote": "tryptophan was the limiting amino acid in all the samples",
+   "locator": "Results, p. 667; Tables 2 and 5"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Pao Heo, Kra Dang and Hoom columns",
+   "why": "Other species: P. ostreatus, Lentinus lepideus and Lentinula edodes"
+  },
+  {
+   "what": "Casein row",
+   "why": "The reference protein, not this fungus. For comparison it scored C-PER 2.50, NPU 75.27, BV 85.98 and TD 87.49"
+  },
+  {
+   "what": "Table 3, rat diets",
+   "why": "Composition of the test diet, not of the mushroom"
+  }
+ ]
+}

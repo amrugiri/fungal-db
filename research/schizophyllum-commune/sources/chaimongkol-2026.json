@@ -1,0 +1,153 @@
+{
+ "source": {
+  "id": "chaimongkol-2026",
+  "kind": "journal",
+  "authors": "Chaimongkol S, Yingkulchao W, Rungjindamai N, Toan NT, Werapan B, Malairuang K, Khamsuntorn P, Somrithipol S, Komwijit S, Sommai S, Pinruan U, Prathumpai W",
+  "year": 2026,
+  "title": "Schizophyllan Optimization and Production in Submerged Cultures of Different Schizophyllum commune Isolates Collected in Thailand",
+  "venue": "Journal of Fungi 12(5), 321",
+  "doi": "10.3390/jof12050321",
+  "url": "https://doi.org/10.3390/jof12050321",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13208628/fullTextXML",
+  "funding": "National Science, Research and Innovation Fund, Thailand Science Research and Innovation (FFB690024/0337)"
+ },
+ "sets": [
+  {
+   "id": "chaimongkol-2026/cap",
+   "kind": "dimensions",
+   "material": "cap",
+   "basis": "not_applicable",
+   "locator": "section 3.1.1, Description, first sentence: width as cap_diameter (smallest and largest)",
+   "record": {
+    "strain_or_product": "MMCR00256, wild, on unidentified wood, Nakhon Phanom, Thailand; confirmed by ITS and LSU sequences",
+    "conditions": "wild specimen",
+    "method": "ruler, smallest and largest caps"
+   },
+   "rows": [
+    {
+     "key": "cap_diameter",
+     "min": 6,
+     "max": 35,
+     "unit": "mm",
+     "quote": "Description: The pileus was 6–35 mm wide and 19–33 mm long."
+    }
+   ]
+  },
+  {
+   "id": "chaimongkol-2026/microscopy",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "section 3.1.1, Description, basidia and basidiospores: copy the means, not the ranges",
+   "record": {
+    "strain_or_product": "MMCR00256, wild, on unidentified wood, Nakhon Phanom, Thailand; confirmed by ITS and LSU sequences",
+    "conditions": "sections in Congo red with 5% potassium hydroxide",
+    "method": "microscope (Olympus CX31RBSFA)"
+   },
+   "rows": [
+    {
+     "key": "basidium_length",
+     "value": 19.9,
+     "unit": "μm",
+     "sd": 3.12,
+     "quote": "The basidia were 15–27 × 4.5–5.0 μm (mean basidium length = 19.9 ± 3.12 μm, mean basidium width = 4.8 ± 0.25 μm, number of measured spores = 15)"
+    },
+    {
+     "key": "basidium_width",
+     "value": 4.8,
+     "unit": "μm",
+     "sd": 0.25,
+     "quote": "The basidia were 15–27 × 4.5–5.0 μm (mean basidium length = 19.9 ± 3.12 μm, mean basidium width = 4.8 ± 0.25 μm, number of measured spores = 15)"
+    },
+    {
+     "key": "spore_length",
+     "value": 6.99,
+     "unit": "μm",
+     "sd": 0.88,
+     "quote": "Basidiospores were (5−)7.0–7.5(−8.75) × 2.5–3.0(−3.75) μm (mean spore length = 6.99 ± 0.88 μm, mean spore width = 3.01 ± 0.45 μm, number of measured spores = 30)"
+    },
+    {
+     "key": "spore_width",
+     "value": 3.01,
+     "unit": "μm",
+     "sd": 0.45,
+     "quote": "Basidiospores were (5−)7.0–7.5(−8.75) × 2.5–3.0(−3.75) μm (mean spore length = 6.99 ± 0.88 μm, mean spore width = 3.01 ± 0.45 μm, number of measured spores = 30)"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "chaimongkol-2026/cap-shape",
+   "field": "morphology",
+   "value": "The cap is fan-shaped, semicircular to spatula-shaped, without a stem or with a short one, whitish to grayish.",
+   "record": {
+    "structure": "cap"
+   },
+   "quote": "The flabelliform was semicircular to spatulate, sessile or semistipitate, with a whitish to grayish color.",
+   "locator": "section 3.1.1, Description"
+  },
+  {
+   "id": "chaimongkol-2026/margin",
+   "field": "morphology",
+   "value": "The cap edge is lobed, irregular and ragged, and rolls slightly towards the gills.",
+   "record": {
+    "structure": "cap margin"
+   },
+   "quote": "The margin was lobed, irregular, crenate, ragged, and slightly rolled toward the hymenium.",
+   "locator": "section 3.1.1, Description"
+  },
+  {
+   "id": "chaimongkol-2026/hairs",
+   "field": "morphology",
+   "value": "The upper surface is covered with hairs, often matted.",
+   "record": {
+    "structure": "cap surface"
+   },
+   "quote": "The surface was covered with hairs that were frequently matted.",
+   "locator": "section 3.1.1, Description"
+  },
+  {
+   "id": "chaimongkol-2026/flesh",
+   "field": "morphology",
+   "value": "The flesh is tough, leathery and pale, 225 to 260 μm thick.",
+   "record": {
+    "structure": "flesh"
+   },
+   "quote": "The context (flesh) was tough, leathery, pallid, and 225–260 μm thick.",
+   "locator": "section 3.1.1, Description"
+  },
+  {
+   "id": "chaimongkol-2026/gills",
+   "field": "morphology",
+   "value": "The spore-bearing side is whitish to grayish, with split gills.",
+   "record": {
+    "structure": "gills"
+   },
+   "quote": "The hymenium color was whitish to grayish, with split gills (lamella).",
+   "locator": "section 3.1.1, Description"
+  },
+  {
+   "id": "chaimongkol-2026/spore-shape",
+   "field": "morphology",
+   "value": "The spores are smooth, thin-walled, colourless and cylindrical to almost cylindrical; the spore print is white.",
+   "record": {
+    "structure": "spores"
+   },
+   "quote": "thin- and smooth-walled, hyaline, cylindrical to subcylindrical, obliquely apiculate, and spore-printed white (Figure 1)",
+   "locator": "section 3.1.1, Description"
+  },
+  {
+   "id": "chaimongkol-2026/sterigmata",
+   "field": "morphology",
+   "value": "The basidia are narrow and club-shaped, with 2 to 4 sterigmata.",
+   "record": {
+    "structure": "basidia"
+   },
+   "quote": "narrow claviform, with 2–4 sterigmata (0.5–3.0 μm long, average = 2.00 ± 0.62 μm, n = 15)",
+   "locator": "section 3.1.1, Description"
+  }
+ ],
+ "rejected": []
+}

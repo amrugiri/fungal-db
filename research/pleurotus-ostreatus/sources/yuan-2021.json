@@ -1,0 +1,71 @@
+{
+ "source": {
+  "id": "yuan-2021",
+  "kind": "journal",
+  "authors": "Xinyue Yuan et al.",
+  "year": 2021,
+  "title": "Textural, Sensory and Volatile Compounds Analyses in Formulations of Sausages Analogue Elaborated with Edible Mushrooms and Soy Protein Isolate as Meat Substitute",
+  "venue": "Foods",
+  "doi": "10.3390/foods11010052",
+  "url": "https://doi.org/10.3390/foods11010052",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8750815/fullTextXML",
+  "funding": "National Natural Science Foundation of China (32072335, 31822040); National Key R&D Program of China (2018YFC1602300)"
+ },
+ "sets": [
+  {
+   "id": "yuan-2021/texture-po",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 2, row PO",
+   "record": {
+    "preparation": "Extruded meat analogue: 15% P. ostreatus powder with soy protein isolate, 35% water",
+    "instrument": "CT3 texture analyzer (Brookfield), TA44 probe, 4 mm",
+    "note": "The ± values are standard errors, so they are not stored as sd; springiness is printed in mm, though about 60 mm is implausible for this test",
+    "columns": "Species, aw, Hardness (g), Springiness (mm), Fracture Property (g), Viscous Force (g)",
+    "test_settings": "two compressions to 50%, 2.00 mm/s",
+    "comparison_samples": "same analogue with Lentinus edodes, Coprinus comatus or a mixture; beef"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 322,
+     "unit": "g",
+     "quote": "PO | 0.80 ± 0.00 a | 322.00 ± 4.33 a | 59.90 ± 2.30 a | 124.85 ± 2.03 d | 3.00 ± 0.50 a"
+    },
+    {
+     "key": "springiness",
+     "value": 59.9,
+     "unit": "mm",
+     "quote": "PO | 0.80 ± 0.00 a | 322.00 ± 4.33 a | 59.90 ± 2.30 a | 124.85 ± 2.03 d | 3.00 ± 0.50 a"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "yuan-2021/extruded-analogue",
+   "field": "analogue_study",
+   "value": "Extruded soy protein meat analogue with 15% P. ostreatus powder",
+   "record": {
+    "product_type": "extruded meat analogue",
+    "form_used": "mushroom ground to powder (60 mesh)",
+    "inclusion_level": "15% mushroom powder with soy protein isolate, 35% water",
+    "main_result": "Fibrous but much harder than beef; the authors judged P. ostreatus not suitable for texturization in this process"
+   },
+   "quote": "The hardness of the meat analogue from PO was remarkably high and the mixture containing PO was also significantly high, possibly because of its rich content of dietary fiber",
+   "locator": "Section 3.1, on the species comparison in Table 2 and Figure 3"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Sausage texture, panel scores and volatiles",
+   "why": "The sausages were made from the Coprinus comatus analogue, not P. ostreatus"
+  },
+  {
+   "what": "Fracture property and viscous force",
+   "why": "No key in data/fields.json"
+  }
+ ]
+}

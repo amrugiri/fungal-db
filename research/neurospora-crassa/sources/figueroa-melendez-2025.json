@@ -1,0 +1,52 @@
+{
+ "source": {
+  "id": "figueroa-melendez-2025",
+  "kind": "journal",
+  "authors": "Figueroa-Meléndez A, Cante-Paz ME, Delgado-Álvarez DL, Hernández A, Martínez-Andrade JM, Martínez-Núñez L, Oliva B, Rico-Ramírez AM, Salgado-Bautista D, Gallego O, Munson M, Riquelme M",
+  "year": 2025,
+  "title": "The C-terminal domain of SEC-10 is fundamental for exocyst function, apical organization, and cell morphogenesis in Neurospora crassa",
+  "venue": "Molecular Biology of the Cell",
+  "doi": "10.1091/mbc.E25-03-0146",
+  "url": "https://doi.org/10.1091/mbc.E25-03-0146",
+  "access": "full_text",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12367309/",
+  "funding": "CONACyT (Mexico), US National Institutes of Health, Spanish funding agency"
+ },
+ "sets": [
+  {
+   "id": "figueroa-melendez-2025/wild-type",
+   "kind": "dimensions",
+   "material": "mycelium",
+   "basis": "not_applicable",
+   "locator": "Results, text around Figures 4 and 5, wild-type strain only; strain number in the Figure 4 legend",
+   "record": {
+    "strain_or_product": "FGSC9718, called wild type by the authors",
+    "conditions": "Vogel's minimum medium",
+    "method": "differential interference contrast microscopy; 25 hyphae for diameter, 50 distances between septa"
+   },
+   "rows": [
+    {
+     "key": "hypha_diameter",
+     "value": 8.46,
+     "unit": "µm",
+     "sd": 0.7,
+     "quote": "a larger hyphal diameter (11.8±0.7 μm, N = 25) than the wild-type strain (8.46±0.7 μm, N = 25)"
+    },
+    {
+     "key": "compartment_length",
+     "value": 92,
+     "unit": "µm",
+     "sd": 1,
+     "quote": "when compared with the wild-type strain (Figure 4, A and E; interseptal distance: 92±1 μm; N = 50)"
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "rejected": [
+  {
+   "what": "SEC-10-GFP and GFP-SEC-10 strains",
+   "why": "Engineered strains, one of them deformed."
+  }
+ ]
+}

@@ -1,0 +1,254 @@
+{
+  "reader": "verifier-a (Claude), blind second reading",
+  "read_at": "https://li04.tci-thaijo.org/index.php/IJAT/article/download/4445/288",
+  "sets": {
+    "somsri-2025/panel-ct": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Herbal fresh sausage CT: chicken breast control, no split gill mushroom; roasted at 180°C for 10 minutes",
+        "panel_size": "30",
+        "panel_type": "consumer panelists, trained in sensory evaluation procedures",
+        "scale_min": "1",
+        "scale_max": "7",
+        "scale_words": "1 = extremely dislike, 2 = very dislike, 3 = dislike, 4 = neither like nor dislike, 5 = like, 6 = very like, 7 = extremely like",
+        "comparison_samples": "CT, R1, R2, R3, R4, R5"
+      },
+      "rows": {
+        "appearance": {
+          "value": 5.37,
+          "unit": "",
+          "sd": 0.93,
+          "quote": "CT | 5.37±0.93a | 5.97±0.96a | 6.00±0.83a | 5.67±0.66a"
+        },
+        "odor": {
+          "value": 5.97,
+          "unit": "",
+          "sd": 0.96,
+          "quote": "CT | 5.37±0.93a | 5.97±0.96a | 6.00±0.83a | 5.67±0.66a"
+        },
+        "texture": {
+          "value": 6.0,
+          "unit": "",
+          "sd": 0.83,
+          "quote": "CT | 5.37±0.93a | 5.97±0.96a | 6.00±0.83a | 5.67±0.66a"
+        },
+        "overall_acceptability": {
+          "value": 5.67,
+          "unit": "",
+          "sd": 0.66,
+          "quote": "CT | 5.37±0.93a | 5.97±0.96a | 6.00±0.83a | 5.67±0.66a"
+        }
+      }
+    },
+    "somsri-2025/panel-r1": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Herbal fresh sausage R1: chicken breast replaced by tempeh only, no split gill mushroom; roasted at 180°C for 10 minutes",
+        "panel_size": "30",
+        "panel_type": "consumer panelists, trained in sensory evaluation procedures",
+        "scale_min": "1",
+        "scale_max": "7",
+        "scale_words": "1 = extremely dislike, 2 = very dislike, 3 = dislike, 4 = neither like nor dislike, 5 = like, 6 = very like, 7 = extremely like",
+        "comparison_samples": "CT, R1, R2, R3, R4, R5"
+      },
+      "rows": {
+        "appearance": {
+          "value": 3.67,
+          "unit": "",
+          "sd": 0.61,
+          "quote": "R1 | 3.67±0.61c | 4.40±0.56c | 3.10±0.31c | 3.93±0.69d"
+        },
+        "odor": {
+          "value": 4.4,
+          "unit": "",
+          "sd": 0.56,
+          "quote": "R1 | 3.67±0.61c | 4.40±0.56c | 3.10±0.31c | 3.93±0.69d"
+        },
+        "texture": {
+          "value": 3.1,
+          "unit": "",
+          "sd": 0.31,
+          "quote": "R1 | 3.67±0.61c | 4.40±0.56c | 3.10±0.31c | 3.93±0.69d"
+        },
+        "overall_acceptability": {
+          "value": 3.93,
+          "unit": "",
+          "sd": 0.69,
+          "quote": "R1 | 3.67±0.61c | 4.40±0.56c | 3.10±0.31c | 3.93±0.69d"
+        }
+      }
+    },
+    "somsri-2025/panel-r2": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Herbal fresh sausage R2: chicken breast replaced by tempeh: split gill mushroom (3:1); roasted at 180°C for 10 minutes",
+        "panel_size": "30",
+        "panel_type": "consumer panelists, trained in sensory evaluation procedures",
+        "scale_min": "1",
+        "scale_max": "7",
+        "scale_words": "1 = extremely dislike, 2 = very dislike, 3 = dislike, 4 = neither like nor dislike, 5 = like, 6 = very like, 7 = extremely like",
+        "comparison_samples": "CT, R1, R2, R3, R4, R5"
+      },
+      "rows": {
+        "appearance": {
+          "value": 5.1,
+          "unit": "",
+          "sd": 0.71,
+          "quote": "R2 | 5.10±0.71a | 5.47±0.78b | 4.73±0.78b | 5.33±0.55b"
+        },
+        "odor": {
+          "value": 5.47,
+          "unit": "",
+          "sd": 0.78,
+          "quote": "R2 | 5.10±0.71a | 5.47±0.78b | 4.73±0.78b | 5.33±0.55b"
+        },
+        "texture": {
+          "value": 4.73,
+          "unit": "",
+          "sd": 0.78,
+          "quote": "R2 | 5.10±0.71a | 5.47±0.78b | 4.73±0.78b | 5.33±0.55b"
+        },
+        "overall_acceptability": {
+          "value": 5.33,
+          "unit": "",
+          "sd": 0.55,
+          "quote": "R2 | 5.10±0.71a | 5.47±0.78b | 4.73±0.78b | 5.33±0.55b"
+        }
+      }
+    },
+    "somsri-2025/panel-r3": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Herbal fresh sausage R3: chicken breast replaced by tempeh: split gill mushroom (2:2); roasted at 180°C for 10 minutes",
+        "panel_size": "30",
+        "panel_type": "consumer panelists, trained in sensory evaluation procedures",
+        "scale_min": "1",
+        "scale_max": "7",
+        "scale_words": "1 = extremely dislike, 2 = very dislike, 3 = dislike, 4 = neither like nor dislike, 5 = like, 6 = very like, 7 = extremely like",
+        "comparison_samples": "CT, R1, R2, R3, R4, R5"
+      },
+      "rows": {
+        "appearance": {
+          "value": 4.3,
+          "unit": "",
+          "sd": 0.79,
+          "quote": "R3 | 4.30±0.79b | 5.37±0.61b | 4.63±0.67b | 4.27±0.45c"
+        },
+        "odor": {
+          "value": 5.37,
+          "unit": "",
+          "sd": 0.61,
+          "quote": "R3 | 4.30±0.79b | 5.37±0.61b | 4.63±0.67b | 4.27±0.45c"
+        },
+        "texture": {
+          "value": 4.63,
+          "unit": "",
+          "sd": 0.67,
+          "quote": "R3 | 4.30±0.79b | 5.37±0.61b | 4.63±0.67b | 4.27±0.45c"
+        },
+        "overall_acceptability": {
+          "value": 4.27,
+          "unit": "",
+          "sd": 0.45,
+          "quote": "R3 | 4.30±0.79b | 5.37±0.61b | 4.63±0.67b | 4.27±0.45c"
+        }
+      }
+    },
+    "somsri-2025/panel-r4": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Herbal fresh sausage R4: chicken breast replaced by tempeh: split gill mushroom (1:3); roasted at 180°C for 10 minutes",
+        "panel_size": "30",
+        "panel_type": "consumer panelists, trained in sensory evaluation procedures",
+        "scale_min": "1",
+        "scale_max": "7",
+        "scale_words": "1 = extremely dislike, 2 = very dislike, 3 = dislike, 4 = neither like nor dislike, 5 = like, 6 = very like, 7 = extremely like",
+        "comparison_samples": "CT, R1, R2, R3, R4, R5"
+      },
+      "rows": {
+        "appearance": {
+          "value": 3.4,
+          "unit": "",
+          "sd": 0.77,
+          "quote": "R4 | 3.40±0.77c | 4.17±0.70cd | 3.33±9.48cd | 3.37±0.49e"
+        },
+        "odor": {
+          "value": 4.17,
+          "unit": "",
+          "sd": 0.7,
+          "quote": "R4 | 3.40±0.77c | 4.17±0.70cd | 3.33±9.48cd | 3.37±0.49e"
+        },
+        "texture": {
+          "value": 3.33,
+          "unit": "",
+          "sd": 9.48,
+          "quote": "R4 | 3.40±0.77c | 4.17±0.70cd | 3.33±9.48cd | 3.37±0.49e"
+        },
+        "overall_acceptability": {
+          "value": 3.37,
+          "unit": "",
+          "sd": 0.49,
+          "quote": "R4 | 3.40±0.77c | 4.17±0.70cd | 3.33±9.48cd | 3.37±0.49e"
+        }
+      }
+    },
+    "somsri-2025/panel-r5": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Herbal fresh sausage R5: chicken breast replaced by split gill mushroom only; roasted at 180°C for 10 minutes",
+        "panel_size": "30",
+        "panel_type": "consumer panelists, trained in sensory evaluation procedures",
+        "scale_min": "1",
+        "scale_max": "7",
+        "scale_words": "1 = extremely dislike, 2 = very dislike, 3 = dislike, 4 = neither like nor dislike, 5 = like, 6 = very like, 7 = extremely like",
+        "comparison_samples": "CT, R1, R2, R3, R4, R5"
+      },
+      "rows": {
+        "appearance": {
+          "value": 3.0,
+          "unit": "",
+          "sd": 0.69,
+          "quote": "R5 | 3.00±0.69d | 3.97±0.76d | 2.97±0.61d | 3.30±0.53e"
+        },
+        "odor": {
+          "value": 3.97,
+          "unit": "",
+          "sd": 0.76,
+          "quote": "R5 | 3.00±0.69d | 3.97±0.76d | 2.97±0.61d | 3.30±0.53e"
+        },
+        "texture": {
+          "value": 2.97,
+          "unit": "",
+          "sd": 0.61,
+          "quote": "R5 | 3.00±0.69d | 3.97±0.76d | 2.97±0.61d | 3.30±0.53e"
+        },
+        "overall_acceptability": {
+          "value": 3.3,
+          "unit": "",
+          "sd": 0.53,
+          "quote": "R5 | 3.00±0.69d | 3.97±0.76d | 2.97±0.61d | 3.30±0.53e"
+        }
+      }
+    }
+  },
+  "facts": {
+    "somsri-2025/sausage": {
+      "found": true,
+      "value": "Sausages in which tempeh, split gill mushroom or both replaced 400 parts of chicken breast; 3:1 tempeh to mushroom scored highest of the five (5.33), below the chicken control (5.67); mushroom only scored lowest (3.30)",
+      "quote": "Formulation R2, with a 3:1 ratio of tempeh to split gill mushrooms, also demonstrated moderate levels of consumer satisfaction. In contrast, formulations R1 (tempeh), R4 (1:3 of tempeh: mushroom ratio), and R5 (split gill mushroom) were rated lower due to unfavorable texture and taste, with R5 receiving the lowest scores overall (Table 8).",
+      "record": {
+        "product_type": "herbal fresh sausage without chicken",
+        "form_used": "split gill mushroom (preparation of the mushroom not described)",
+        "inclusion_level": "0, 100, 200, 300 or 400 parts of the 400 parts that replaced chicken breast (Table 1 prints no unit)",
+        "main_result": "overall acceptability 5.33 for R2 (3:1), 3.30 for mushroom only, 5.67 for the chicken control"
+      },
+      "agrees": true
+    }
+  }
+}

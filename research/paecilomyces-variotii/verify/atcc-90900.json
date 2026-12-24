@@ -1,0 +1,18 @@
+{
+  "reader": "verifier (second reader, blind)",
+  "read_at": "https://www.atcc.org/products/90900",
+  "sets": {},
+  "facts": {
+    "atcc-90900/strain": {
+      "found": true,
+      "value": "ATCC 90900, strain SUM 3030 [CBS 101075], sold as Byssochlamys spectabilis; type strain; from a heat-processed fruit beverage, Tokyo, Japan",
+      "record": {
+        "collection": "ATCC",
+        "number": "90900",
+        "used_for": "type strain; \"This product is intended for laboratory research use only.\""
+      },
+      "quote": "Strain designation SUM 3030 [CBS 101075] Type strain Yes Isolation source Heat-processed fruit beverage Geographical isolation Japan; Tokyo",
+      "agrees": true
+    }
+  }
+}

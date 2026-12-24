@@ -1,0 +1,18 @@
+{
+  "id": "lehmbeck-2025",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": true,
+  "checked_at": "2026-12-23",
+  "findings": [
+    "Crossref DOI record found; title, first author, year, journal, volume and pages or article number agree with the source file; author list agrees (same names, same order).",
+    "Crossref: no update-to, no updated-by, and filter=updates:<doi> returns 0 items. Europe PMC lists no correction or retraction link.",
+    "Article type: Crossref says journal-article (it has no review type). Europe PMC (PMID 40220078) lists publication types research-article, Review and Journal Article, which fits the source file's kind 'review'. The Springer page returned a bot challenge, so I could not read the type label there.",
+    "Crossref: article number 94, volume 109, issue 1, online 2025-04-12. Matches."
+  ]
+}

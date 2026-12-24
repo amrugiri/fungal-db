@@ -1,0 +1,329 @@
+{
+ "source": {
+  "id": "efsa-2021",
+  "kind": "regulatory",
+  "authors": "EFSA Panel on Nutrition, Novel Foods and Food Allergens (NDA), Turck D, et al.",
+  "year": 2021,
+  "title": "Safety of Vitamin D2 mushroom powder (Agaricus bisporus) as a Novel food pursuant to Regulation (EU) 2015/2283",
+  "venue": "EFSA Journal",
+  "doi": "10.2903/j.efsa.2021.6516",
+  "url": "https://doi.org/10.2903/j.efsa.2021.6516",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8028285/fullTextXML",
+  "funding": null
+ },
+ "sets": [
+  {
+   "id": "efsa-2021/powder-batch-1",
+   "kind": "composition",
+   "material": "biomass_ingredient",
+   "basis": "as_sold",
+   "locator": "Table 1, batch #1",
+   "record": {
+    "strain_or_product": "UV-treated whole-mushroom powder (MBio, Monaghan Mushrooms), batch 1 of 5",
+    "protein_method": "Dumas",
+    "nitrogen_factor": "6.25"
+   },
+   "rows": [
+    {
+     "key": "vitamin_d2",
+     "value": 591,
+     "unit": "μg/g",
+     "quote": "Vitamin D2 (μg/g) | 591 | 580 | 595 | 593 | 589 | HPLC‐PDAa (In‐house method)"
+    },
+    {
+     "key": "moisture",
+     "value": 4.27,
+     "unit": "g/100 g",
+     "quote": "Moisture (g/100 g) | 4.27 | 4.19 | 4.11 | 4.51 | 4.25 | Gravimetry method"
+    },
+    {
+     "key": "ash",
+     "value": 9.1,
+     "unit": "g/100 g",
+     "quote": "Ash (g/100 g) | 9.1 | 9.2 | 9.4 | 9.4 | 9.2 | Gravimetry method"
+    },
+    {
+     "key": "protein",
+     "value": 30.5,
+     "unit": "g/100 g",
+     "quote": "Crude protein (g/100 g) | 30.5 | 30.9 | 30.5 | 30.6 | 30.5 | Dumas (N × 6.25)"
+    },
+    {
+     "key": "fat",
+     "value": 3.2,
+     "unit": "g/100 g",
+     "quote": "Total fat (g/100 g) | 3.2 | 3.5 | 2.8 | 2.6 | 3.6 | Acid hydrolysis and gravimetry"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 34.3,
+     "unit": "g/100 g",
+     "quote": "Carbohydrates (available) g/100 g | 34.3 | 33.3 | 34.3 | 33.3 | 32.3 | Calculation"
+    },
+    {
+     "key": "fibre",
+     "value": 18.7,
+     "unit": "g/100 g",
+     "quote": "Total dietary fibre g/100 g | 18.7 | 18.8 | 18.9 | 19.6 | 20.2 | Enzymatic‐gravimetry (AOAC 991.43)"
+    }
+   ]
+  },
+  {
+   "id": "efsa-2021/powder-batch-2",
+   "kind": "composition",
+   "material": "biomass_ingredient",
+   "basis": "as_sold",
+   "locator": "Table 1, batch #2",
+   "record": {
+    "strain_or_product": "UV-treated whole-mushroom powder (MBio, Monaghan Mushrooms), batch 2 of 5",
+    "protein_method": "Dumas",
+    "nitrogen_factor": "6.25"
+   },
+   "rows": [
+    {
+     "key": "vitamin_d2",
+     "value": 580,
+     "unit": "μg/g",
+     "quote": "Vitamin D2 (μg/g) | 591 | 580 | 595 | 593 | 589 | HPLC‐PDAa (In‐house method)"
+    },
+    {
+     "key": "moisture",
+     "value": 4.19,
+     "unit": "g/100 g",
+     "quote": "Moisture (g/100 g) | 4.27 | 4.19 | 4.11 | 4.51 | 4.25 | Gravimetry method"
+    },
+    {
+     "key": "ash",
+     "value": 9.2,
+     "unit": "g/100 g",
+     "quote": "Ash (g/100 g) | 9.1 | 9.2 | 9.4 | 9.4 | 9.2 | Gravimetry method"
+    },
+    {
+     "key": "protein",
+     "value": 30.9,
+     "unit": "g/100 g",
+     "quote": "Crude protein (g/100 g) | 30.5 | 30.9 | 30.5 | 30.6 | 30.5 | Dumas (N × 6.25)"
+    },
+    {
+     "key": "fat",
+     "value": 3.5,
+     "unit": "g/100 g",
+     "quote": "Total fat (g/100 g) | 3.2 | 3.5 | 2.8 | 2.6 | 3.6 | Acid hydrolysis and gravimetry"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 33.3,
+     "unit": "g/100 g",
+     "quote": "Carbohydrates (available) g/100 g | 34.3 | 33.3 | 34.3 | 33.3 | 32.3 | Calculation"
+    },
+    {
+     "key": "fibre",
+     "value": 18.8,
+     "unit": "g/100 g",
+     "quote": "Total dietary fibre g/100 g | 18.7 | 18.8 | 18.9 | 19.6 | 20.2 | Enzymatic‐gravimetry (AOAC 991.43)"
+    }
+   ]
+  },
+  {
+   "id": "efsa-2021/powder-batch-3",
+   "kind": "composition",
+   "material": "biomass_ingredient",
+   "basis": "as_sold",
+   "locator": "Table 1, batch #3",
+   "record": {
+    "strain_or_product": "UV-treated whole-mushroom powder (MBio, Monaghan Mushrooms), batch 3 of 5",
+    "protein_method": "Dumas",
+    "nitrogen_factor": "6.25"
+   },
+   "rows": [
+    {
+     "key": "vitamin_d2",
+     "value": 595,
+     "unit": "μg/g",
+     "quote": "Vitamin D2 (μg/g) | 591 | 580 | 595 | 593 | 589 | HPLC‐PDAa (In‐house method)"
+    },
+    {
+     "key": "moisture",
+     "value": 4.11,
+     "unit": "g/100 g",
+     "quote": "Moisture (g/100 g) | 4.27 | 4.19 | 4.11 | 4.51 | 4.25 | Gravimetry method"
+    },
+    {
+     "key": "ash",
+     "value": 9.4,
+     "unit": "g/100 g",
+     "quote": "Ash (g/100 g) | 9.1 | 9.2 | 9.4 | 9.4 | 9.2 | Gravimetry method"
+    },
+    {
+     "key": "protein",
+     "value": 30.5,
+     "unit": "g/100 g",
+     "quote": "Crude protein (g/100 g) | 30.5 | 30.9 | 30.5 | 30.6 | 30.5 | Dumas (N × 6.25)"
+    },
+    {
+     "key": "fat",
+     "value": 2.8,
+     "unit": "g/100 g",
+     "quote": "Total fat (g/100 g) | 3.2 | 3.5 | 2.8 | 2.6 | 3.6 | Acid hydrolysis and gravimetry"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 34.3,
+     "unit": "g/100 g",
+     "quote": "Carbohydrates (available) g/100 g | 34.3 | 33.3 | 34.3 | 33.3 | 32.3 | Calculation"
+    },
+    {
+     "key": "fibre",
+     "value": 18.9,
+     "unit": "g/100 g",
+     "quote": "Total dietary fibre g/100 g | 18.7 | 18.8 | 18.9 | 19.6 | 20.2 | Enzymatic‐gravimetry (AOAC 991.43)"
+    }
+   ]
+  },
+  {
+   "id": "efsa-2021/powder-batch-4",
+   "kind": "composition",
+   "material": "biomass_ingredient",
+   "basis": "as_sold",
+   "locator": "Table 1, batch #4",
+   "record": {
+    "strain_or_product": "UV-treated whole-mushroom powder (MBio, Monaghan Mushrooms), batch 4 of 5",
+    "protein_method": "Dumas",
+    "nitrogen_factor": "6.25"
+   },
+   "rows": [
+    {
+     "key": "vitamin_d2",
+     "value": 593,
+     "unit": "μg/g",
+     "quote": "Vitamin D2 (μg/g) | 591 | 580 | 595 | 593 | 589 | HPLC‐PDAa (In‐house method)"
+    },
+    {
+     "key": "moisture",
+     "value": 4.51,
+     "unit": "g/100 g",
+     "quote": "Moisture (g/100 g) | 4.27 | 4.19 | 4.11 | 4.51 | 4.25 | Gravimetry method"
+    },
+    {
+     "key": "ash",
+     "value": 9.4,
+     "unit": "g/100 g",
+     "quote": "Ash (g/100 g) | 9.1 | 9.2 | 9.4 | 9.4 | 9.2 | Gravimetry method"
+    },
+    {
+     "key": "protein",
+     "value": 30.6,
+     "unit": "g/100 g",
+     "quote": "Crude protein (g/100 g) | 30.5 | 30.9 | 30.5 | 30.6 | 30.5 | Dumas (N × 6.25)"
+    },
+    {
+     "key": "fat",
+     "value": 2.6,
+     "unit": "g/100 g",
+     "quote": "Total fat (g/100 g) | 3.2 | 3.5 | 2.8 | 2.6 | 3.6 | Acid hydrolysis and gravimetry"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 33.3,
+     "unit": "g/100 g",
+     "quote": "Carbohydrates (available) g/100 g | 34.3 | 33.3 | 34.3 | 33.3 | 32.3 | Calculation"
+    },
+    {
+     "key": "fibre",
+     "value": 19.6,
+     "unit": "g/100 g",
+     "quote": "Total dietary fibre g/100 g | 18.7 | 18.8 | 18.9 | 19.6 | 20.2 | Enzymatic‐gravimetry (AOAC 991.43)"
+    }
+   ]
+  },
+  {
+   "id": "efsa-2021/powder-batch-5",
+   "kind": "composition",
+   "material": "biomass_ingredient",
+   "basis": "as_sold",
+   "locator": "Table 1, batch #5",
+   "record": {
+    "strain_or_product": "UV-treated whole-mushroom powder (MBio, Monaghan Mushrooms), batch 5 of 5",
+    "protein_method": "Dumas",
+    "nitrogen_factor": "6.25"
+   },
+   "rows": [
+    {
+     "key": "vitamin_d2",
+     "value": 589,
+     "unit": "μg/g",
+     "quote": "Vitamin D2 (μg/g) | 591 | 580 | 595 | 593 | 589 | HPLC‐PDAa (In‐house method)"
+    },
+    {
+     "key": "moisture",
+     "value": 4.25,
+     "unit": "g/100 g",
+     "quote": "Moisture (g/100 g) | 4.27 | 4.19 | 4.11 | 4.51 | 4.25 | Gravimetry method"
+    },
+    {
+     "key": "ash",
+     "value": 9.2,
+     "unit": "g/100 g",
+     "quote": "Ash (g/100 g) | 9.1 | 9.2 | 9.4 | 9.4 | 9.2 | Gravimetry method"
+    },
+    {
+     "key": "protein",
+     "value": 30.5,
+     "unit": "g/100 g",
+     "quote": "Crude protein (g/100 g) | 30.5 | 30.9 | 30.5 | 30.6 | 30.5 | Dumas (N × 6.25)"
+    },
+    {
+     "key": "fat",
+     "value": 3.6,
+     "unit": "g/100 g",
+     "quote": "Total fat (g/100 g) | 3.2 | 3.5 | 2.8 | 2.6 | 3.6 | Acid hydrolysis and gravimetry"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 32.3,
+     "unit": "g/100 g",
+     "quote": "Carbohydrates (available) g/100 g | 34.3 | 33.3 | 34.3 | 33.3 | 32.3 | Calculation"
+    },
+    {
+     "key": "fibre",
+     "value": 20.2,
+     "unit": "g/100 g",
+     "quote": "Total dietary fibre g/100 g | 18.7 | 18.8 | 18.9 | 19.6 | 20.2 | Enzymatic‐gravimetry (AOAC 991.43)"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "efsa-2021/common-names",
+   "field": "common_name",
+   "value": "White button mushroom, champignon de Paris, cremini, chestnut mushroom; Portobello when fully developed",
+   "record": {},
+   "quote": "Various common synonyms for this mushroom are white button mushroom, champignon de Paris, cremini, chestnut mushrooms and, when fully developed, Portobello mushroom.",
+   "locator": "Section 3.2, identity of the novel food"
+  },
+  {
+   "id": "efsa-2021/production",
+   "field": "production",
+   "value": "Whole mushrooms are dried, milled and treated with UV light",
+   "record": {
+    "form": "whole-mushroom powder",
+    "process": "drying, milling and controlled UV exposure"
+   },
+   "quote": "The process includes drying, milling and the controlled exposure of the mushroom powder to UV irradiation.",
+   "locator": "Production process"
+  },
+  {
+   "id": "efsa-2021/agaritine",
+   "field": "safety_note",
+   "value": "Contains agaritine, a natural phenylhydrazine derivative that EFSA lists among undesirable substances in mushrooms; high-temperature processing was found to lower it",
+   "record": {
+    "material": "fruiting_body"
+   },
+   "quote": "Agaritine concentrations range in Agaricus bisporus between 80 and 1,730 mg/kg fresh weight of mushrooms (OECD, 2007). Mushroom processing at high temperatures was found to reduce the levels of agaritine by 20–75% (Roupas et al., 2010).",
+   "locator": "Section 3.7.5, estimate of exposure to undesirable substances"
+  }
+ ],
+ "rejected": []
+}

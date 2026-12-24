@@ -1,0 +1,103 @@
+{
+  "reader": "verifier (blind second reading)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9935597/fullTextXML",
+  "sets": {
+    "seetoh-2023/beta-glucan": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Enoki (Flammulina velutipes; Pasar, Malaysia), bought at a local supermarket in Singapore, freeze-dried powder",
+        "protein_method": "Kjeldahl",
+        "nitrogen_factor": "4.38"
+      },
+      "rows": {
+        "beta_glucan": {
+          "value": 17.1,
+          "unit": "g/100 g",
+          "sd": 1.7,
+          "quote": "Enoki (E) 88.2 ± 0.6 1.3 ± 0.4 12.1 ± 3.6 1.4 ± 0.4 17.1 ± 1.7 13.1 ± 0.1"
+        }
+      }
+    },
+    "seetoh-2023/control-texture": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Chicken patty with 10 g soybean oil per 100 g and no mushroom powder; 50 g patties, cooked in a non-stick pan for 3 min on each side",
+        "instrument": "Texture analyser (TA.XT plus, Stable Micro Systems, UK), P/75 probe",
+        "test_settings": "Two-bite test on pieces 1.5 × 1.5 × 1 cm, 50% strain at 1 mm/s, 5 s between compressions",
+        "comparison_samples": "CTRL_M (no fat substitution) and patties with oyster, enoki, white button, mini portobello or shiitake powder at 50% and 100% fat substitution"
+      },
+      "rows": {
+        "hardness": {
+          "value": 85.5,
+          "unit": "N",
+          "sd": 11.7,
+          "quote": "CTRL_M 7.9 × 8.0 × 0.9 7.5 × 7.7 × 0.8 18.8 85.5 ± 11.7 44.7 ± 6.9"
+        },
+        "chewiness": {
+          "value": 44.7,
+          "unit": "N",
+          "sd": 6.9,
+          "quote": "CTRL_M 7.9 × 8.0 × 0.9 7.5 × 7.7 × 0.8 18.8 85.5 ± 11.7 44.7 ± 6.9"
+        }
+      }
+    },
+    "seetoh-2023/enoki-5pct-texture": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Chicken patty with 5 g freeze-dried enoki powder per 100 g (50% fat substitution); 50 g patties, cooked in a non-stick pan for 3 min on each side",
+        "instrument": "Texture analyser (TA.XT plus, Stable Micro Systems, UK), P/75 probe",
+        "test_settings": "Two-bite test on pieces 1.5 × 1.5 × 1 cm, 50% strain at 1 mm/s, 5 s between compressions",
+        "comparison_samples": "CTRL_M (no fat substitution) and patties with oyster, enoki, white button, mini portobello or shiitake powder at 50% and 100% fat substitution"
+      },
+      "rows": {
+        "hardness": {
+          "value": 80.4,
+          "unit": "N",
+          "sd": 6.3,
+          "quote": "T1_EM 7.4 × 7.7 × 1.0 7.3 × 7.4 × 1.0 5.2 80.4 ± 6.3 46.3 ± 10.1"
+        },
+        "chewiness": {
+          "value": 46.3,
+          "unit": "N",
+          "sd": 10.1,
+          "quote": "T1_EM 7.4 × 7.7 × 1.0 7.3 × 7.4 × 1.0 5.2 80.4 ± 6.3 46.3 ± 10.1"
+        }
+      }
+    },
+    "seetoh-2023/enoki-10pct-texture": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Chicken patty with 10 g freeze-dried enoki powder per 100 g (100% fat substitution); 50 g patties, cooked in a non-stick pan for 3 min on each side",
+        "instrument": "Texture analyser (TA.XT plus, Stable Micro Systems, UK), P/75 probe",
+        "test_settings": "Two-bite test on pieces 1.5 × 1.5 × 1 cm, 50% strain at 1 mm/s, 5 s between compressions",
+        "comparison_samples": "CTRL_M (no fat substitution) and patties with oyster, enoki, white button, mini portobello or shiitake powder at 50% and 100% fat substitution"
+      },
+      "rows": {
+        "hardness": {
+          "value": 107,
+          "unit": "N",
+          "sd": 15.3,
+          "quote": "T2_EM 7.4 × 7.4 × 0.9 7.1 × 7.1 × 1.0 −2.3 107.0 ± 15.3 50.9 ± 16.3"
+        },
+        "chewiness": {
+          "value": 50.9,
+          "unit": "N",
+          "sd": 16.3,
+          "quote": "T2_EM 7.4 × 7.4 × 0.9 7.1 × 7.1 × 1.0 −2.3 107.0 ± 15.3 50.9 ± 16.3"
+        }
+      }
+    }
+  },
+  "facts": {
+    "seetoh-2023/study": {
+      "found": true,
+      "value": "Chicken patties (80% chicken breast) with 5 or 10% freeze-dried enoki powder at 50% or 100% substitution of the 10% soybean oil: cooking loss 13.7 ± 4.8% in the control, 5.5 ± 0.9% and 5.3 ± 1.6% with enoki, both significantly lower.",
+      "quote": "CTRL_M | 60.7 ± 3.0 | 13.7 ± 4.8 | 54.3 ± 3.5 | 22.5 ± 3.9 … T1_EM | 61.2 ± 0.9 | 5.5 ± 0.9a | 54.3 ± 0.5 | 15.1 ± 1.4b … T2_EM | 62.4 ± 0.3 | 5.3 ± 1.6a | 56.1 ± 2.0 | 1.6 ± 0.3b,c",
+      "agrees": true
+    }
+  }
+}

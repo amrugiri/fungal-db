@@ -1,0 +1,73 @@
+{
+ "reader": "second reader (blind verification)",
+ "read_at": "https://koreascience.or.kr/article/JAKO201307954512283.pdf",
+ "sets": {
+  "ha-2013/gonji-8-stem": {
+   "material": "stem",
+   "basis": "not_applicable",
+   "record": {
+    "preparation": "Gonji No.8; stipe tissue of the fruit body (자실체 대 조직); sample preparation not stated",
+    "instrument": "Rheo meter (COMPAC-100, Sun scientific co.)",
+    "test_settings": "not stated",
+    "comparison_samples": "Keunneutari No.2"
+   },
+   "rows": {
+    "springiness": {
+     "value": 92.9,
+     "unit": "%",
+     "quote": "Gonji No.8 | 92.9±3.5 | 90.7±4.3 | 913±232 | 85,287±23,610 | 8,432±2,193"
+    },
+    "cohesiveness": {
+     "value": 90.7,
+     "unit": "%",
+     "quote": "Gonji No.8 | 92.9±3.5 | 90.7±4.3 | 913±232 | 85,287±23,610 | 8,432±2,193"
+    },
+    "chewiness": {
+     "value": 913,
+     "unit": "g",
+     "quote": "Gonji No.8 | 92.9±3.5 | 90.7±4.3 | 913±232 | 85,287±23,610 | 8,432±2,193"
+    },
+    "hardness": {
+     "value": 8432,
+     "unit": "g/cm²",
+     "quote": "Gonji No.8 | 92.9±3.5 | 90.7±4.3 | 913±232 | 85,287±23,610 | 8,432±2,193"
+    }
+   },
+   "record_agrees": true
+  },
+  "ha-2013/keunneutari-2-stem": {
+   "material": "stem",
+   "basis": "not_applicable",
+   "record": {
+    "preparation": "Keunneutari No.2; stipe tissue of the fruit body (자실체 대 조직); sample preparation not stated",
+    "instrument": "Rheo meter (COMPAC-100, Sun scientific co.)",
+    "test_settings": "not stated",
+    "comparison_samples": "Gonji No.8"
+   },
+   "rows": {
+    "springiness": {
+     "value": 93.6,
+     "unit": "%",
+     "quote": "Keunneutari No.2 | 93.6°æ2.6 | 90.8±3.6 | 680±184 | 63,947±18,213 | 4,122±1,126"
+    },
+    "cohesiveness": {
+     "value": 90.8,
+     "unit": "%",
+     "quote": "Keunneutari No.2 | 93.6°æ2.6 | 90.8±3.6 | 680±184 | 63,947±18,213 | 4,122±1,126"
+    },
+    "chewiness": {
+     "value": 680,
+     "unit": "g",
+     "quote": "Keunneutari No.2 | 93.6°æ2.6 | 90.8±3.6 | 680±184 | 63,947±18,213 | 4,122±1,126"
+    },
+    "hardness": {
+     "value": 4122,
+     "unit": "g/cm²",
+     "quote": "Keunneutari No.2 | 93.6°æ2.6 | 90.8±3.6 | 680±184 | 63,947±18,213 | 4,122±1,126"
+    }
+   },
+   "record_agrees": true
+  }
+ },
+ "facts": {}
+}

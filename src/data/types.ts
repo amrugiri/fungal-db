@@ -1,0 +1,7 @@
+export type Source = { id: string; kind: string; authors: string; year: number; title: string; venue?: string; doi?: string; url?: string; funding?: string | null };
+export type Row = { key: string; value?: number | null; min?: number; max?: number; sd?: number; text?: string; unit: string; quote: string };
+export type MSet = { id: string; source: string; kind: string; material: string; basis: string; locator: string; record: Record<string, string | number>; rows: Row[] };
+export type Fact = { id: string; source: string; field: string; value: string; record?: Record<string, string>; quote: string; locator?: string };
+export type Img = { file: string; role: "hero" | "cross_section" | "detail"; what: string; creator: string; licence: string; licence_url?: string; source_page: string; width: number; height: number };
+export type Scan = { file: string; title: string; creator: string; creator_url?: string; published: string; site: string; source_page: string; licence: string; licence_url: string; method: string; taxon_as_named: string; taxon_basis?: string; changes: string; accessed: string; up: [number, number, number] };
+export type Species = { slug: string; name: string; kind: "macroscopic" | "microscopic"; sources: Source[]; sets: MSet[]; facts: Fact[]; images: Img[]; scans?: Scan[]; shape?: { structures: { name: string; description: string; from: string[]; illustrative: { what: string; why: string }[] }[] } | null; ladder: Record<"composition" | "tested" | "approved" | "on_sale", boolean | "limited"> };

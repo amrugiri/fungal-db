@@ -1,0 +1,234 @@
+{
+ "source": {
+  "id": "gunathilake-2025",
+  "kind": "journal",
+  "authors": "Gunathilake S, Aluthge S, Farahnaky A, Huynh T, Ssepuuya G, Majzoobi M",
+  "year": 2025,
+  "title": "Functional and Nutritional Properties of Lion’s Mane Mushrooms in Oat-Based Desserts for Dysphagia and Healthy Ageing",
+  "venue": "Foods",
+  "doi": "10.3390/foods14234153",
+  "url": "https://doi.org/10.3390/foods14234153",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12692627/fullTextXML",
+  "funding": "This research received no external funding"
+ },
+ "sets": [
+  {
+   "id": "gunathilake-2025/amino-acids-per-protein",
+   "kind": "amino_acids",
+   "material": "fruiting_body",
+   "basis": "per_g_protein",
+   "locator": "Table 3, column 'Content (mg/g Protein)'",
+   "record": {
+    "strain_or_product": "Freeze-dried lion's mane powder, average particle size 43 μm; fresh mushrooms from XOTIC Mushrooms Farm, Melbourne",
+    "hydrolysis_method": "standard methods, Australian National Measurement Institute; not described further"
+   },
+   "rows": [
+    {
+     "key": "histidine",
+     "value": 11.69,
+     "unit": "mg/g protein",
+     "quote": "Histidine | 11.69 | 18 | 64.94"
+    },
+    {
+     "key": "isoleucine",
+     "value": 24.68,
+     "unit": "mg/g protein",
+     "quote": "Isoleucine | 24.68 | 31 | 79.60"
+    },
+    {
+     "key": "leucine",
+     "value": 52.6,
+     "unit": "mg/g protein",
+     "quote": "Leucine | 52.60 | 63 | 83.49"
+    },
+    {
+     "key": "lysine",
+     "value": 51.95,
+     "unit": "mg/g protein",
+     "quote": "Lysine | 51.95 | 52 | 99.90"
+    },
+    {
+     "key": "phenylalanine_tyrosine",
+     "value": 50.65,
+     "unit": "mg/g protein",
+     "quote": "Phenylalanine + Tyrosine | 50.65 | 46 | 110.11"
+    },
+    {
+     "key": "threonine",
+     "value": 40.26,
+     "unit": "mg/g protein",
+     "quote": "Threonine | 40.26 | 27 | 149.11"
+    },
+    {
+     "key": "valine",
+     "value": 34.42,
+     "unit": "mg/g protein",
+     "quote": "Valine | 34.42 | 43 | 80.04"
+    }
+   ]
+  },
+  {
+   "id": "gunathilake-2025/dessert-c2",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 7, row C2",
+   "record": {
+    "preparation": "Oat-milk dessert, 2% iota-carrageenan, no mushroom powder (control)",
+    "instrument": "TA.XT plus texture analyser (Stable Micro Systems), P/25 probe",
+    "test_settings": "compression mode; test speed 0.25 mm/s, pre- and post-test 5 mm/s, trigger force 0.049 N; 25 °C",
+    "comparison_samples": "the same dessert with 2.5% and 5% lion's mane powder; other gels in Table 7"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 99.54,
+     "unit": "g",
+     "sd": 5.08,
+     "quote": "C2 | 99.54 ± 5.08 c | 99.89 ± 0.22 a | 0.45 ± 0.02 de | 44.20 ± 1.82 d | 44.29 ± 1.85 d"
+    },
+    {
+     "key": "springiness",
+     "value": 99.89,
+     "unit": "%",
+     "sd": 0.22,
+     "quote": "C2 | 99.54 ± 5.08 c | 99.89 ± 0.22 a | 0.45 ± 0.02 de | 44.20 ± 1.82 d | 44.29 ± 1.85 d"
+    },
+    {
+     "key": "cohesiveness",
+     "value": 0.45,
+     "unit": "none",
+     "sd": 0.02,
+     "quote": "C2 | 99.54 ± 5.08 c | 99.89 ± 0.22 a | 0.45 ± 0.02 de | 44.20 ± 1.82 d | 44.29 ± 1.85 d"
+    },
+    {
+     "key": "gumminess",
+     "value": 44.2,
+     "unit": "g",
+     "sd": 1.82,
+     "quote": "C2 | 99.54 ± 5.08 c | 99.89 ± 0.22 a | 0.45 ± 0.02 de | 44.20 ± 1.82 d | 44.29 ± 1.85 d"
+    }
+   ]
+  },
+  {
+   "id": "gunathilake-2025/dessert-2.5lmpc2",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 7, row 2.5LMPC2",
+   "record": {
+    "preparation": "Oat-milk dessert, 2% iota-carrageenan, 2.5% lion's mane powder",
+    "instrument": "TA.XT plus texture analyser (Stable Micro Systems), P/25 probe",
+    "test_settings": "compression mode; test speed 0.25 mm/s, pre- and post-test 5 mm/s, trigger force 0.049 N; 25 °C",
+    "comparison_samples": "C2, the same dessert with 2% iota-carrageenan and no mushroom powder; other gels in Table 7"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 117.78,
+     "unit": "g",
+     "sd": 6.17,
+     "quote": "2.5LMPC2 | 117.78 ± 6.17 b | 100.25 ± 0.24 a | 0.82 ± 0.03 a | 97.04 ± 5.67 a | 97.28 ± 5.62 a"
+    },
+    {
+     "key": "springiness",
+     "value": 100.25,
+     "unit": "%",
+     "sd": 0.24,
+     "quote": "2.5LMPC2 | 117.78 ± 6.17 b | 100.25 ± 0.24 a | 0.82 ± 0.03 a | 97.04 ± 5.67 a | 97.28 ± 5.62 a"
+    },
+    {
+     "key": "cohesiveness",
+     "value": 0.82,
+     "unit": "none",
+     "sd": 0.03,
+     "quote": "2.5LMPC2 | 117.78 ± 6.17 b | 100.25 ± 0.24 a | 0.82 ± 0.03 a | 97.04 ± 5.67 a | 97.28 ± 5.62 a"
+    },
+    {
+     "key": "gumminess",
+     "value": 97.04,
+     "unit": "g",
+     "sd": 5.67,
+     "quote": "2.5LMPC2 | 117.78 ± 6.17 b | 100.25 ± 0.24 a | 0.82 ± 0.03 a | 97.04 ± 5.67 a | 97.28 ± 5.62 a"
+    }
+   ]
+  },
+  {
+   "id": "gunathilake-2025/dessert-5lmpc2",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 7, row 5LMPC2",
+   "record": {
+    "preparation": "Oat-milk dessert, 2% iota-carrageenan, 5% lion's mane powder",
+    "instrument": "TA.XT plus texture analyser (Stable Micro Systems), P/25 probe",
+    "test_settings": "compression mode; test speed 0.25 mm/s, pre- and post-test 5 mm/s, trigger force 0.049 N; 25 °C",
+    "comparison_samples": "C2, the same dessert with 2% iota-carrageenan and no mushroom powder; other gels in Table 7"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 132.08,
+     "unit": "g",
+     "sd": 5.03,
+     "quote": "5LMPC2 | 132.08 ± 5.03 a | 100.13 ± 0.33 a | 0.68 ± 0.05 b | 89.78 ± 6.21 b | 89.89 ± 6.16 b"
+    },
+    {
+     "key": "springiness",
+     "value": 100.13,
+     "unit": "%",
+     "sd": 0.33,
+     "quote": "5LMPC2 | 132.08 ± 5.03 a | 100.13 ± 0.33 a | 0.68 ± 0.05 b | 89.78 ± 6.21 b | 89.89 ± 6.16 b"
+    },
+    {
+     "key": "cohesiveness",
+     "value": 0.68,
+     "unit": "none",
+     "sd": 0.05,
+     "quote": "5LMPC2 | 132.08 ± 5.03 a | 100.13 ± 0.33 a | 0.68 ± 0.05 b | 89.78 ± 6.21 b | 89.89 ± 6.16 b"
+    },
+    {
+     "key": "gumminess",
+     "value": 89.78,
+     "unit": "g",
+     "sd": 6.21,
+     "quote": "5LMPC2 | 132.08 ± 5.03 a | 100.13 ± 0.33 a | 0.68 ± 0.05 b | 89.78 ± 6.21 b | 89.89 ± 6.16 b"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "gunathilake-2025/oat-dessert",
+   "field": "analogue_study",
+   "value": "Soft oat-milk desserts made with freeze-dried lion's mane powder",
+   "record": {
+    "product_type": "oat-milk dessert for people with swallowing difficulty",
+    "form_used": "freeze-dried fruiting body powder, 43 μm",
+    "inclusion_level": "2.5 and 5 % w/w in the gelled desserts",
+    "main_result": "All samples were soft and easy to compress in the fork pressure tests"
+   },
+   "quote": "Both manual and instrumental fork pressure tests confirmed that all samples were soft and easy to compress without stickiness or deformation recovery",
+   "locator": "Abstract; formulations in Table 1"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Methionine + cysteine, 9.09 mg/g protein, and its amino acid score of 36.36 %",
+   "why": "cysteine was never measured: Table 2 lists only methionine, and 140 mg methionine in 15.4 g protein already gives 9.09, so the row labelled methionine + cysteine is methionine alone"
+  },
+  {
+   "what": "The headline amino acid score of 88 % (87.94)",
+   "why": "it is the average of the scores of all amino acids; an amino acid score is the lowest one"
+  },
+  {
+   "what": "Table 2 composition and amino acids per 100 g powder",
+   "why": "percentages of the powder as it is, with about 5 % moisture; the paper prints neither dry nor fresh basis, and no nitrogen factor"
+  },
+  {
+   "what": "Chewiness of the desserts",
+   "why": "printed in N but nearly identical to gumminess in g, so the unit is doubtful"
+  }
+ ]
+}

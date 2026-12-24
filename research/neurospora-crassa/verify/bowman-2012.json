@@ -1,0 +1,24 @@
+{
+  "reader": "verifier, final reading",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3486030/",
+  "sets": {
+    "bowman-2012/wild-type-conidia": {
+      "material": "mycelium",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "wild-type strain 74A",
+        "conditions": "Agar plates with Vogel's medium (2% agar and 2% sucrose), no supplements; inoculated in the center of the plates, 3 days at 30°C, then an additional 7 to 10 days on the benchtop at room temperature",
+        "method": "Conidia were suspended in water and photographed to measure the conidial diameter; average diameter. Number of conidia and spread not stated in the text or the Fig. 5 legend"
+      },
+      "rows": {
+        "conidium_diameter": {
+          "value": 4.9,
+          "unit": "μm",
+          "quote": "The conidia from the wild type had an average diameter of 4.9 μm, while the average diameter for conidia of the Δpmr strain was nearly twice as large, 9.5 μm (Fig. 5, top)."
+        }
+      },
+      "read_on": "2026-12-23-final"
+    }
+  },
+  "facts": {}
+}

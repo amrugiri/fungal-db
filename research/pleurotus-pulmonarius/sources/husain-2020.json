@@ -1,0 +1,237 @@
+{
+ "source": {
+  "id": "husain-2020",
+  "kind": "journal",
+  "authors": "H. Husain, N. Huda-Faujan",
+  "year": 2020,
+  "title": "Potential application of grey oyster mushroom stems as Halal meat replacer in imitation chicken nuggets",
+  "venue": "Food Research 4 (Suppl. 1): 179-186",
+  "doi": "10.26656/fr.2017.4(S1).S18",
+  "url": "https://doi.org/10.26656/fr.2017.4(S1).S18",
+  "read_at": "https://web.archive.org/web/2022id_/https://www.myfoodresearch.com/uploads/8/4/8/5/84855864/_23__fr-2019-s18_husain_3.pdf",
+  "access": "full_text",
+  "funding": "Universiti Sains Islam Malaysia and the Ministry of Education, Malaysia"
+ },
+ "sets": [
+  {
+   "id": "husain-2020/control-texture",
+   "kind": "texture",
+   "material": "commercial_product",
+   "basis": "not_applicable",
+   "locator": "Table 2, column Control",
+   "record": {
+    "preparation": "CONTROL without mushroom: a commercial brand of chicken nugget; deep-fried 3 min in palm oil; cut 1 × 1 × 0.5 cm",
+    "instrument": "TA-XT Plus (Stable Micro Systems)",
+    "test_settings": "compression, 36 mm cylindrical probe (P.75), 4 mm; otherwise as the maker's instructions",
+    "comparison_samples": "a commercial chicken nugget and four mushroom stem nuggets"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 6.14,
+     "unit": "N",
+     "quote": "Hardness (N) 6.14a 6.12a 5.88a 5.81a 5.62b"
+    },
+    {
+     "key": "chewiness",
+     "value": 2.05,
+     "unit": "N/cm",
+     "quote": "Chewiness (N/cm) 2.05b 3.06a 2.49a 2.38a 2.38a"
+    },
+    {
+     "key": "springiness",
+     "value": 0.76,
+     "unit": "cm",
+     "quote": "Springiness (cm) 0.76b 0.94a 0.92a 0.90a 0.88a"
+    },
+    {
+     "key": "cohesiveness",
+     "value": 0.45,
+     "unit": "ratio",
+     "quote": "Cohesiveness (ratio) 0.45ab 0.53a 0.49ab 0.46ab 0.38b"
+    }
+   ]
+  },
+  {
+   "id": "husain-2020/a-60-texture",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 2, column A",
+   "record": {
+    "preparation": "nugget A: 60 % mushroom stems, 10 % chickpea flour; deep-fried 3 min in palm oil; cut 1 × 1 × 0.5 cm",
+    "instrument": "TA-XT Plus (Stable Micro Systems)",
+    "test_settings": "compression, 36 mm cylindrical probe (P.75), 4 mm; otherwise as the maker's instructions",
+    "comparison_samples": "a commercial chicken nugget and four mushroom stem nuggets"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 6.12,
+     "unit": "N",
+     "quote": "Hardness (N) 6.14a 6.12a 5.88a 5.81a 5.62b"
+    },
+    {
+     "key": "chewiness",
+     "value": 3.06,
+     "unit": "N/cm",
+     "quote": "Chewiness (N/cm) 2.05b 3.06a 2.49a 2.38a 2.38a"
+    },
+    {
+     "key": "springiness",
+     "value": 0.94,
+     "unit": "cm",
+     "quote": "Springiness (cm) 0.76b 0.94a 0.92a 0.90a 0.88a"
+    },
+    {
+     "key": "cohesiveness",
+     "value": 0.53,
+     "unit": "ratio",
+     "quote": "Cohesiveness (ratio) 0.45ab 0.53a 0.49ab 0.46ab 0.38b"
+    }
+   ]
+  },
+  {
+   "id": "husain-2020/b-55-texture",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 2, column B",
+   "record": {
+    "preparation": "nugget B: 55 % mushroom stems, 15 % chickpea flour; deep-fried 3 min in palm oil; cut 1 × 1 × 0.5 cm",
+    "instrument": "TA-XT Plus (Stable Micro Systems)",
+    "test_settings": "compression, 36 mm cylindrical probe (P.75), 4 mm; otherwise as the maker's instructions",
+    "comparison_samples": "a commercial chicken nugget and four mushroom stem nuggets"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 5.88,
+     "unit": "N",
+     "quote": "Hardness (N) 6.14a 6.12a 5.88a 5.81a 5.62b"
+    },
+    {
+     "key": "chewiness",
+     "value": 2.49,
+     "unit": "N/cm",
+     "quote": "Chewiness (N/cm) 2.05b 3.06a 2.49a 2.38a 2.38a"
+    },
+    {
+     "key": "springiness",
+     "value": 0.92,
+     "unit": "cm",
+     "quote": "Springiness (cm) 0.76b 0.94a 0.92a 0.90a 0.88a"
+    },
+    {
+     "key": "cohesiveness",
+     "value": 0.49,
+     "unit": "ratio",
+     "quote": "Cohesiveness (ratio) 0.45ab 0.53a 0.49ab 0.46ab 0.38b"
+    }
+   ]
+  },
+  {
+   "id": "husain-2020/c-50-texture",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 2, column C",
+   "record": {
+    "preparation": "nugget C: 50 % mushroom stems, 20 % chickpea flour; deep-fried 3 min in palm oil; cut 1 × 1 × 0.5 cm",
+    "instrument": "TA-XT Plus (Stable Micro Systems)",
+    "test_settings": "compression, 36 mm cylindrical probe (P.75), 4 mm; otherwise as the maker's instructions",
+    "comparison_samples": "a commercial chicken nugget and four mushroom stem nuggets"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 5.81,
+     "unit": "N",
+     "quote": "Hardness (N) 6.14a 6.12a 5.88a 5.81a 5.62b"
+    },
+    {
+     "key": "chewiness",
+     "value": 2.38,
+     "unit": "N/cm",
+     "quote": "Chewiness (N/cm) 2.05b 3.06a 2.49a 2.38a 2.38a"
+    },
+    {
+     "key": "springiness",
+     "value": 0.9,
+     "unit": "cm",
+     "quote": "Springiness (cm) 0.76b 0.94a 0.92a 0.90a 0.88a"
+    },
+    {
+     "key": "cohesiveness",
+     "value": 0.46,
+     "unit": "ratio",
+     "quote": "Cohesiveness (ratio) 0.45ab 0.53a 0.49ab 0.46ab 0.38b"
+    }
+   ]
+  },
+  {
+   "id": "husain-2020/d-45-texture",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 2, column D",
+   "record": {
+    "preparation": "nugget D: 45 % mushroom stems, 25 % chickpea flour; deep-fried 3 min in palm oil; cut 1 × 1 × 0.5 cm",
+    "instrument": "TA-XT Plus (Stable Micro Systems)",
+    "test_settings": "compression, 36 mm cylindrical probe (P.75), 4 mm; otherwise as the maker's instructions",
+    "comparison_samples": "a commercial chicken nugget and four mushroom stem nuggets"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 5.62,
+     "unit": "N",
+     "quote": "Hardness (N) 6.14a 6.12a 5.88a 5.81a 5.62b"
+    },
+    {
+     "key": "chewiness",
+     "value": 2.38,
+     "unit": "N/cm",
+     "quote": "Chewiness (N/cm) 2.05b 3.06a 2.49a 2.38a 2.38a"
+    },
+    {
+     "key": "springiness",
+     "value": 0.88,
+     "unit": "cm",
+     "quote": "Springiness (cm) 0.76b 0.94a 0.92a 0.90a 0.88a"
+    },
+    {
+     "key": "cohesiveness",
+     "value": 0.38,
+     "unit": "ratio",
+     "quote": "Cohesiveness (ratio) 0.45ab 0.53a 0.49ab 0.46ab 0.38b"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "husain-2020/nugget",
+   "field": "analogue_study",
+   "value": "Imitation chicken nugget built on 45 to 60 % mushroom stems with chickpea flour; the recipe includes 1 % chicken stock powder",
+   "record": {
+    "product_type": "imitation chicken nugget",
+    "form_used": "fresh mushroom stems, washed, drained and ground",
+    "inclusion_level": "45, 50, 55 or 60 % of the mix, with 25 to 10 % chickpea flour and 5 % textured vegetable protein",
+    "main_result": "Nuggets A to C were as hard as a commercial chicken nugget and D was softer (Table 2); all were chewier and springier; fat was lower in all; protein and carbohydrate were significantly lower only in nugget A (Table 4)"
+   },
+   "quote": "These findings also suggested that grey oyster mushroom stems could be a great potential of an alternative Halal meat replacer in production of ICNs since the hardness, cohesiveness, and pH of all ICNs were found similar (P>0.05) to control nugget.",
+   "locator": "Abstract; Table 1 for amounts"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Husain and Huda-Faujan 2020, Malaysian Applied Biology 49(3): 61-69 (110 tasters, same recipe and farm)",
+   "why": "That paper never gives a Latin name for its mushroom, only \"grey oyster mushroom\". Its tasters scored the best mushroom nugget 4.19 for overall acceptance against 6.99 for chicken"
+  },
+  {
+   "what": "Table 4, moisture, ash, protein, fat and carbohydrate of the nuggets",
+   "why": "The paper prints neither fresh nor dry weight. Protein was 6.99 to 8.74 % against 9.84 % in the chicken nugget"
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "gbif-2537743",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2026-12-23",
+  "findings": [
+    "The page URL returned HTTP 403 to the fetch tool; resolved instead through the GBIF API (api.gbif.org/v1/species/2537743): key 2537743, Lentinula edodes (Berk.) Pegler, rank SPECIES, status ACCEPTED.",
+    "Year 2026 is the read date, not a publication date."
+  ]
+}

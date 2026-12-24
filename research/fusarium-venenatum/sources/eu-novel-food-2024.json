@@ -1,0 +1,38 @@
+{
+  "source": {
+    "id": "eu-novel-food-2024",
+    "kind": "regulatory",
+    "authors": "Belgium, Federal Public Service of Health, Food Safety and Environment; European Commission",
+    "year": 2024,
+    "title": "Article 4 request, Regulation (EU) 2015/2283: Mycoprotein derived from Fusarium venenatum A 3/5",
+    "venue": "European Commission, novel food consultation process, Ref. Ares(2024)5681799",
+    "doi": null,
+    "url": "https://food.ec.europa.eu/document/download/4604819e-c38a-4204-91b2-f79dcbc9195e_en?filename=novel-food_consult-status_mycoprotein-fusarium-venenatum.pdf",
+    "access": "full_text",
+    "read_at": "https://food.ec.europa.eu/document/download/4604819e-c38a-4204-91b2-f79dcbc9195e_en?filename=novel-food_consult-status_mycoprotein-fusarium-venenatum.pdf",
+    "funding": null
+  },
+  "sets": [],
+  "facts": [
+    {
+      "id": "eu-novel-food-2024/approval",
+      "field": "approval",
+      "value": "Mycoprotein from F. venenatum A 3/5 is not a novel food in the EU",
+      "record": {
+        "jurisdiction": "European Union",
+        "identifier": "Ref. Ares(2024)5681799",
+        "date": "2024-08-06",
+        "outcome_words": "this food ingredient is not novel",
+        "strain_or_product": "Fusarium venenatum A 3/5 (IMI 145425, NRRL 26139), made and used like Quorn"
+      },
+      "quote": "Status: this food ingredient is not novel.",
+      "locator": "p. 1, \"Status\""
+    }
+  ],
+  "rejected": [
+    {
+      "what": "Fusarium venenatum strain NRRL 26228: \"Status: Novel food\" (AESAN, Ref. Ares(2025)1578741, 27/02/2025, https://food.ec.europa.eu/document/download/6cc5f995-fa79-4335-b16f-f2a9a99b4ba4_en?filename=novel-food_consult-status_mycoprotein-fusarium-venenatum_aesan.pdf)",
+      "why": "Not an approval: it says this strain needs authorisation first. The dictionary has no field for a negative regulatory outcome, and filing it as an approval would mislead."
+    }
+  ]
+}

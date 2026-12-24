@@ -1,0 +1,25 @@
+{
+  "reader": "verifier (blind second reading)",
+  "read_at": "https://www.accessdata.fda.gov/cms_ia/importalert_1177.html",
+  "sets": {},
+  "facts": {
+    "fda-ia-25-21/detention": {
+      "found": true,
+      "value": "Import Alert 25-21, published 11/06/2026: Divisions may detain without physical examination all raw and raw fresh refrigerated enoki, including frozen, sliced, chopped or diced, from the Republic of Korea and China, except from firms on the Green List, due to Listeria monocytogenes.",
+      "quote": "Divisions may detain without physical examination, all raw and raw fresh refrigerated enoki mushrooms … offered for importation from the countries of the Republic of Korea and China, except from those firms identified on the Green List of this Import Alert. … Detention Without Physical Examination of Enoki Mushrooms from the Republic of Korea and China due to Listeria Monocytogenes",
+      "agrees": true
+    },
+    "fda-ia-25-21/recalls": {
+      "found": true,
+      "value": "State public health authorities sampled enoki from retail locations from October 2020 through January 2023; L. monocytogenes was detected in multiple samples, which led to 18 recalls in the U.S. since 2021.",
+      "quote": "From October 2020 through January 2023, state public health authorities conducted sampling of enoki mushrooms from retail locations. L. monocytogenes was detected in multiple state samples, which led to 18 recalls of enoki mushrooms in the U.S. since 2021.",
+      "agrees": true
+    },
+    "fda-ia-25-21/outbreak-2016": {
+      "found": true,
+      "value": "A multistate listeriosis outbreak from 2016 through 2020 was linked to enoki mushrooms from the Republic of Korea: 36 U.S. cases, 31 hospitalizations and four deaths.",
+      "quote": "An FDA investigation into a multistate outbreak spanning from 2016 through 2020 linked multiple cases of human infections with L. monocytogenes (listeriosis) to enoki mushrooms from the Republic of Korea. … The 36 U.S. cases yielded 31 hospitalizations and four deaths.",
+      "agrees": true
+    }
+  }
+}

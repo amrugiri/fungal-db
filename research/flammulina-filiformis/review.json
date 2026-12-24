@@ -1,0 +1,231 @@
+{
+ "rejected": {
+  "wu-2018-enoki/quality-a": "The reference pattern is not the one named. The paper says WHO/FAO 1991, but it uses 35 for lysine, 50 for leucine, 70 for methionine + cysteine and 55 for valine. Those are the 1973 pattern's numbers (55, 70, 35, 50) set against the wrong amino acids; the 1991 pattern has 58, 66, 25 and 35. The egg pattern is mixed up in the same way. So the amino acid score and the PDCAAS built on it are wrong. They also divide by the sum of the amino acids instead of crude protein, and the 70% digestibility is borrowed, not measured. The essential amino acid index rests on the same sum and on methionine values we do not trust.",
+  "wu-2018-enoki/quality-b": "The reference pattern is not the one named. The paper says WHO/FAO 1991, but it uses 35 for lysine, 50 for leucine, 70 for methionine + cysteine and 55 for valine. Those are the 1973 pattern's numbers (55, 70, 35, 50) set against the wrong amino acids; the 1991 pattern has 58, 66, 25 and 35. The egg pattern is mixed up in the same way. So the amino acid score and the PDCAAS built on it are wrong. They also divide by the sum of the amino acids instead of crude protein, and the 70% digestibility is borrowed, not measured. The essential amino acid index rests on the same sum and on methionine values we do not trust.",
+  "wu-2018-enoki/quality-c": "The reference pattern is not the one named. The paper says WHO/FAO 1991, but it uses 35 for lysine, 50 for leucine, 70 for methionine + cysteine and 55 for valine. Those are the 1973 pattern's numbers (55, 70, 35, 50) set against the wrong amino acids; the 1991 pattern has 58, 66, 25 and 35. The egg pattern is mixed up in the same way. So the amino acid score and the PDCAAS built on it are wrong. They also divide by the sum of the amino acids instead of crude protein, and the 70% digestibility is borrowed, not measured. The essential amino acid index rests on the same sum and on methionine values we do not trust.",
+  "wu-2018-enoki/quality-d": "The reference pattern is not the one named. The paper says WHO/FAO 1991, but it uses 35 for lysine, 50 for leucine, 70 for methionine + cysteine and 55 for valine. Those are the 1973 pattern's numbers (55, 70, 35, 50) set against the wrong amino acids; the 1991 pattern has 58, 66, 25 and 35. The egg pattern is mixed up in the same way. So the amino acid score and the PDCAAS built on it are wrong. They also divide by the sum of the amino acids instead of crude protein, and the 70% digestibility is borrowed, not measured. The essential amino acid index rests on the same sum and on methionine values we do not trust.",
+  "wu-2018-enoki/quality-e": "The reference pattern is not the one named. The paper says WHO/FAO 1991, but it uses 35 for lysine, 50 for leucine, 70 for methionine + cysteine and 55 for valine. Those are the 1973 pattern's numbers (55, 70, 35, 50) set against the wrong amino acids; the 1991 pattern has 58, 66, 25 and 35. The egg pattern is mixed up in the same way. So the amino acid score and the PDCAAS built on it are wrong. They also divide by the sum of the amino acids instead of crude protein, and the 70% digestibility is borrowed, not measured. The essential amino acid index rests on the same sum and on methionine values we do not trust.",
+  "wu-2018-enoki/quality-f": "The reference pattern is not the one named. The paper says WHO/FAO 1991, but it uses 35 for lysine, 50 for leucine, 70 for methionine + cysteine and 55 for valine. Those are the 1973 pattern's numbers (55, 70, 35, 50) set against the wrong amino acids; the 1991 pattern has 58, 66, 25 and 35. The egg pattern is mixed up in the same way. So the amino acid score and the PDCAAS built on it are wrong. They also divide by the sum of the amino acids instead of crude protein, and the 70% digestibility is borrowed, not measured. The essential amino acid index rests on the same sum and on methionine values we do not trust.",
+  "wu-2018-enoki/limiting": "Valine comes out lowest only because the paper scores it against 55, which is lysine's number in the 1973 pattern. The 1991 pattern it names asks for 35, and all six samples are above that on the paper's own basis.",
+  "wu-2018-enoki/amino-a#methionine": "Not believable: 12 to 15 mg/g would make methionine the largest essential amino acid in enoki. Another paper finds 1.0 to 1.7 mg/g in enoki powder (vatthanakul-2026), and the USDA table also puts it far below leucine. The paper does not explain it, and jin-2018 was rejected for oyster mushroom for the same reason.",
+  "wu-2018-enoki/amino-b#methionine": "Not believable: 12 to 15 mg/g would make methionine the largest essential amino acid in enoki. Another paper finds 1.0 to 1.7 mg/g in enoki powder (vatthanakul-2026), and the USDA table also puts it far below leucine. The paper does not explain it, and jin-2018 was rejected for oyster mushroom for the same reason.",
+  "wu-2018-enoki/amino-c#methionine": "Not believable: 12 to 15 mg/g would make methionine the largest essential amino acid in enoki. Another paper finds 1.0 to 1.7 mg/g in enoki powder (vatthanakul-2026), and the USDA table also puts it far below leucine. The paper does not explain it, and jin-2018 was rejected for oyster mushroom for the same reason.",
+  "wu-2018-enoki/amino-d#methionine": "Not believable: 12 to 15 mg/g would make methionine the largest essential amino acid in enoki. Another paper finds 1.0 to 1.7 mg/g in enoki powder (vatthanakul-2026), and the USDA table also puts it far below leucine. The paper does not explain it, and jin-2018 was rejected for oyster mushroom for the same reason.",
+  "wu-2018-enoki/amino-e#methionine": "Not believable: 12 to 15 mg/g would make methionine the largest essential amino acid in enoki. Another paper finds 1.0 to 1.7 mg/g in enoki powder (vatthanakul-2026), and the USDA table also puts it far below leucine. The paper does not explain it, and jin-2018 was rejected for oyster mushroom for the same reason.",
+  "wu-2018-enoki/amino-f#methionine": "Not believable: 12 to 15 mg/g would make methionine the largest essential amino acid in enoki. Another paper finds 1.0 to 1.7 mg/g in enoki powder (vatthanakul-2026), and the USDA table also puts it far below leucine. The paper does not explain it, and jin-2018 was rejected for oyster mushroom for the same reason.",
+  "han-2024-enoki/amino-hn#methionine": "Not believable: the same strain gives 2.599 and 3.090 g/100 g on two media but 0.415 on the third, while most other amino acids change far less. Another paper finds 0.10 to 0.17 g/100 g in enoki powder (vatthanakul-2026). The paper does not explain the jump.",
+  "han-2024-enoki/amino-mn#methionine": "Not believable: the same strain gives 2.599 and 3.090 g/100 g on two media but 0.415 on the third, while most other amino acids change far less. Another paper finds 0.10 to 0.17 g/100 g in enoki powder (vatthanakul-2026). The paper does not explain the jump.",
+  "mau-2018-enoki/powder-taste#free_glycine": "Its row is identical to the threonine row in all four columns, deviations included, so at least one of them is a printing or copying error, and nothing in the paper shows which one is right.",
+  "dsm-3512/strain": "The species is not safe: the collection lists this strain as F. velutipes, which is now the name of the European species, and gives its country of origin as unknown. The strain name Shimazono sounds Japanese, but no source we read identifies the strain as F. filiformis."
+ },
+ "cautions": {
+  "wu-2018-enoki/protein-a": {
+   "note": "The paper uses the older name F. velutipes for this cultivated mushroom. It does not say which factor turned nitrogen into protein, so do not rank this against values that state one."
+  },
+  "wu-2018-enoki/protein-b": {
+   "note": "The paper uses the older name F. velutipes for this cultivated mushroom. It does not say which factor turned nitrogen into protein, so do not rank this against values that state one."
+  },
+  "wu-2018-enoki/protein-c": {
+   "note": "The paper uses the older name F. velutipes for this cultivated mushroom. It does not say which factor turned nitrogen into protein, so do not rank this against values that state one."
+  },
+  "wu-2018-enoki/protein-d": {
+   "note": "The paper uses the older name F. velutipes for this cultivated mushroom. It does not say which factor turned nitrogen into protein, so do not rank this against values that state one."
+  },
+  "wu-2018-enoki/protein-e": {
+   "note": "The paper uses the older name F. velutipes for this cultivated mushroom. It does not say which factor turned nitrogen into protein, so do not rank this against values that state one."
+  },
+  "wu-2018-enoki/protein-f": {
+   "note": "The paper uses the older name F. velutipes for this cultivated mushroom. It does not say which factor turned nitrogen into protein, so do not rank this against values that state one."
+  },
+  "wu-2018-enoki/amino-a": {
+   "note": "The paper uses the older name F. velutipes for this cultivated mushroom. Both printed totals still include a methionine value that we rejected as not believable."
+  },
+  "wu-2018-enoki/amino-b": {
+   "note": "The paper uses the older name F. velutipes for this cultivated mushroom. Both printed totals still include a methionine value that we rejected as not believable."
+  },
+  "wu-2018-enoki/amino-c": {
+   "note": "The paper uses the older name F. velutipes for this cultivated mushroom. Both printed totals still include a methionine value that we rejected as not believable."
+  },
+  "wu-2018-enoki/amino-d": {
+   "note": "The paper uses the older name F. velutipes for this cultivated mushroom. Both printed totals still include a methionine value that we rejected as not believable."
+  },
+  "wu-2018-enoki/amino-e": {
+   "note": "The paper uses the older name F. velutipes for this cultivated mushroom. Both printed totals still include a methionine value that we rejected as not believable."
+  },
+  "wu-2018-enoki/amino-f": {
+   "note": "The paper uses the older name F. velutipes for this cultivated mushroom. Both printed totals still include a methionine value that we rejected as not believable."
+  },
+  "han-2024-enoki/amino-hn": {
+   "note": "The paper uses the older name F. velutipes for this cultivated mushroom. Both printed totals still include a methionine value that we rejected as not believable. Tryptophan and cysteine were not reported."
+  },
+  "han-2024-enoki/amino-mn": {
+   "note": "The paper uses the older name F. velutipes for this cultivated mushroom. Both printed totals still include a methionine value that we rejected as not believable. Tryptophan and cysteine were not reported."
+  },
+  "han-2024-enoki/amino-ln": {
+   "note": "The paper uses the older name F. velutipes for this cultivated mushroom. Tryptophan and cysteine were not reported, so the totals leave them out."
+  },
+  "han-2024-enoki/size-hn": {
+   "note": "The paper uses the older name F. velutipes for this cultivated mushroom."
+  },
+  "han-2024-enoki/size-mn": {
+   "note": "The paper uses the older name F. velutipes for this cultivated mushroom."
+  },
+  "han-2024-enoki/size-ln": {
+   "note": "The paper uses the older name F. velutipes for this cultivated mushroom."
+  },
+  "han-2024-enoki/count": {
+   "note": "The paper uses the older name F. velutipes for this cultivated mushroom."
+  },
+  "lee-2025-enoki/high-co2": {
+   "note": "The paper uses the older name F. velutipes for this cultivated mushroom."
+  },
+  "lee-2025-enoki/low-co2": {
+   "note": "The paper uses the older name F. velutipes for this cultivated mushroom."
+  },
+  "lee-2025-enoki/production": {
+   "note": "The paper uses the older name F. velutipes for this cultivated mushroom."
+  },
+  "lee-2025-enoki/outline": {
+   "note": "The paper uses the older name F. velutipes for this cultivated mushroom."
+  },
+  "mau-2018-enoki/powder-composition": {
+   "note": "The paper uses the older name F. velutipes for this cultivated mushroom. Carbohydrate is what is left after the other parts are subtracted, so it includes fibre."
+  },
+  "mau-2018-enoki/powder-taste": {
+   "note": "The paper uses the older name F. velutipes for this cultivated mushroom. The printed amino acid total still includes glycine and threonine, whose rows are identical, so one of them is wrong. The umami concentration is calculated from chemistry, not tasted."
+  },
+  "mau-2018-enoki/powder-panel": {
+   "note": "The paper uses the older name F. velutipes for this cultivated mushroom. Only seven people tasted it, as a very weak mix of powder in water, not as cooked enoki."
+  },
+  "mau-2018-enoki/umami": {
+   "note": "The paper uses the older name F. velutipes for this cultivated mushroom. Only seven people tasted it, as a very weak mix of powder in water, not as cooked enoki."
+  },
+  "reis-2012/enoki-fresh": {
+   "note": "The paper calls it F. velutipes. It was sold or grown as enoki, so it is most likely this species, but the paper does not say how the species was checked. Its protein is far lower than in the other papers here, even allowing for the water, and carbohydrate, found by subtraction, would be too high if protein is too low."
+  },
+  "seetoh-2023/beta-glucan": {
+   "note": "The paper calls it F. velutipes. It was sold or grown as enoki, so it is most likely this species, but the paper does not say how the species was checked."
+  },
+  "sridonpai-2023/raw": {
+   "note": "The paper calls it F. velutipes. It was sold or grown as enoki, so it is most likely this species, but the paper does not say how the species was checked."
+  },
+  "sridonpai-2023/boiled": {
+   "note": "The paper calls it F. velutipes. It was sold or grown as enoki, so it is most likely this species, but the paper does not say how the species was checked. Values are per 100 g after cooking, so part of any change comes from water lost or oil added."
+  },
+  "sridonpai-2023/stir-fried": {
+   "note": "The paper calls it F. velutipes. It was sold or grown as enoki, so it is most likely this species, but the paper does not say how the species was checked. Values are per 100 g after cooking, so part of any change comes from water lost or oil added."
+  },
+  "sridonpai-2023/grilled": {
+   "note": "The paper calls it F. velutipes. It was sold or grown as enoki, so it is most likely this species, but the paper does not say how the species was checked. Values are per 100 g after cooking, so part of any change comes from water lost or oil added."
+  },
+  "banerjee-2020/stem-waste": {
+   "note": "The paper calls it F. velutipes. It was sold or grown as enoki, so it is most likely this species, but the paper does not say how the species was checked. This is trimmed stem waste, not the part people eat. The table is headed dry matter but also lists 12.9% moisture, so the values may be for the powder as it was and slightly low."
+  },
+  "park-2014-enoki/kacc42780": {
+   "note": "The paper and the strain number use the older name F. velutipes for this cultivated mushroom."
+  },
+  "ge-2015-flammulina/spores": {
+   "note": "These sizes come from the paper's description of F. velutipes var. filiformis, the earlier name of this species, and not from shop enoki."
+  },
+  "ge-2015-flammulina/wild-form": {
+   "note": "These sizes come from the paper's description of F. velutipes var. filiformis, the earlier name of this species, and not from shop enoki."
+  },
+  "ge-2015-flammulina/stem-hairs": {
+   "note": "This describes the natural form. Shop enoki is usually white, with long thin stems and small caps."
+  },
+  "ge-2015-flammulina/cap": {
+   "note": "This describes the natural form. Shop enoki is usually white, with long thin stems and small caps."
+  },
+  "ge-2015-flammulina/gills": {
+   "note": "This describes the natural form. Shop enoki is usually white, with long thin stems and small caps."
+  },
+  "xie-2025-cutter/bunch": {
+   "note": "These are the settings of a computer model for a cutting machine, not a count of real bunches. Another paper counted about 508 mushrooms from one bottle."
+  },
+  "banerjee-2020/study": {
+   "note": "Goat meat is the main ingredient. Enoki stem powder is at most 6%. The panel's scores did not differ significantly. The paper uses the older name F. velutipes.",
+   "ladder": false
+  },
+  "banerjee-2020/nugget-4pct-texture": {
+   "note": "Goat meat is the main ingredient. Enoki stem powder is at most 6%. Only chewiness changed significantly."
+  },
+  "banerjee-2020/nugget-6pct-texture": {
+   "note": "Goat meat is the main ingredient. Enoki stem powder is at most 6%. Only chewiness changed significantly."
+  },
+  "banerjee-2020/control-panel": {
+   "note": "Goat meat is the main ingredient. Enoki stem powder is at most 6%. The scores did not differ significantly between nuggets with and without enoki."
+  },
+  "banerjee-2020/nugget-4pct-panel": {
+   "note": "Goat meat is the main ingredient. Enoki stem powder is at most 6%. The scores did not differ significantly between nuggets with and without enoki."
+  },
+  "jo-2018-enoki/study": {
+   "note": "This is a chicken sausage with at most 1% enoki powder. The panel's scores did not differ significantly. The paper uses the older name F. velutipes.",
+   "ladder": false
+  },
+  "jo-2018-enoki/enoki-1pct-texture": {
+   "note": "This is a chicken sausage with at most 1% enoki powder."
+  },
+  "jo-2018-enoki/control-panel": {
+   "note": "The scores did not differ significantly between the chicken sausages with and without enoki, so small gaps mean nothing."
+  },
+  "jo-2018-enoki/phosphate-panel": {
+   "note": "The scores did not differ significantly between the chicken sausages with and without enoki, so small gaps mean nothing."
+  },
+  "jo-2018-enoki/enoki-1pct-panel": {
+   "note": "The scores did not differ significantly between the chicken sausages with and without enoki, so small gaps mean nothing."
+  },
+  "seetoh-2023/study": {
+   "note": "This is a chicken patty: 80% chicken breast, with enoki powder replacing oil, not meat. Nobody tasted it. The paper uses the older name F. velutipes.",
+   "ladder": false
+  },
+  "seetoh-2023/enoki-5pct-texture": {
+   "note": "This is a chicken patty: 80% chicken breast, with enoki powder replacing oil, not meat. Its hardness and chewiness did not differ significantly from the patty with oil."
+  },
+  "seetoh-2023/enoki-10pct-texture": {
+   "note": "This is a chicken patty: 80% chicken breast, with enoki powder replacing oil, not meat. Its hardness and chewiness did not differ significantly from the patty with oil."
+  },
+  "vatthanakul-2026/study": {
+   "note": "This is a pork and chicken sausage with at most 2% enoki powder. Salt went down as enoki went up, so the softer texture cannot be put down to enoki alone.",
+   "ladder": false
+  },
+  "vatthanakul-2026/half-salt-texture": {
+   "note": "This is a pork and chicken sausage with at most 2% enoki powder. Salt went down as enoki went up, so the softer texture cannot be put down to enoki alone."
+  },
+  "vatthanakul-2026/no-salt-texture": {
+   "note": "This is a pork and chicken sausage with at most 2% enoki powder. Salt went down as enoki went up, so the softer texture cannot be put down to enoki alone."
+  },
+  "vatthanakul-2026/control-panel": {
+   "note": "Between the full-salt and half-salt sausages, only the taste score differed significantly."
+  },
+  "vatthanakul-2026/half-salt-panel": {
+   "note": "Between the full-salt and half-salt sausages, only the taste score differed significantly."
+  },
+  "wang-2024-noodles/study": {
+   "note": "These are wheat noodles with a fibre extract, not a protein food. The paper's main text does not say what the highest possible score is. It uses the older name F. velutipes.",
+   "ladder": false
+  },
+  "detan-2026/fresh": {
+   "note": "This is the plain fresh mushroom, not a finished protein food. The seller uses the older name F. velutipes.",
+   "ladder": false
+  }
+ },
+ "notes": [
+  "LADDER: composition has proof (mau-2018 with factor 4.38; wu-2018 and han-2024). Tested is half met: every food on file is a meat product with at most 10% enoki powder, or wheat noodles with an extract. This follows agaricus-subrufescens (pork sausage with 1 to 4% powder) and schizophyllum-commune (soup, rice). Older reviews left shiitake pork patties and carp burgers unflagged, but other foods carry the step there. Approved has no proof; the FDA import alert is the opposite of an approval. On sale is half met once detan-2026 is re-read: plain fresh mushroom, as for pleurotus-eryngii, agaricus-subrufescens and schizophyllum-commune.",
+  "WU-2018 PATTERN: Table 4 can be reproduced only with Table 3's printed pattern (Thr 40, Lys 35, Leu 50, Ile 40, Met+Cys 70, Phe+Tyr 60, Val 55, Trp 10). Four numbers are moved between amino acids compared with FAO/WHO 1973, and the egg column (Lys 55, Leu 73, Met+Cys 88, Val 64) is moved in the same way. The 1973 and 1991 numbers were checked against patterns printed in other papers.",
+  "WU-2018 DENOMINATOR: the scores divide by the sum of the amino acids, as the paper's discussion says. That sum is 70 to 87% of the crude protein. On crude protein, with the paper's own pattern, our working gives amino acid scores of about 57 to 70 instead of 81 to 93. This is a check, not a value to publish. The EAAI printed for sample B (96.08) also does not come out of its own table; we get about 90.",
+  "DISAGREEMENT, methionine: wu-2018 12.31 to 15.08 mg/g; han-2024 2.599, 3.090 and 0.415 g/100 g; vatthanakul-2026 0.10 to 0.17 g/100 g (basis not printed); USDA raw enoki 0.03 g/100 g fresh beside 0.13 g leucine. The high values were rejected; 0.415 stays. Two laboratories read high, so a shared analyser problem is possible but not shown.",
+  "DISAGREEMENT, protein: mau-2018 16.43% dry (factor 4.38) and wu-2018 18.60 to 22.43% dry (factor not stated). reis-2012 has 0.47 g/100 g fresh at 87.87% moisture (factor 4.38), roughly a quarter of the others on a dry basis. The number is copied correctly and no error is shown in the paper, so it stays with a caution. Do not use it as the headline.",
+  "BANERJEE-2020 Table 2: headed 'g/100 g Dry Matter' but it includes moisture 12.9, and the text says 'the MSW powder had high moisture (12.9%), protein (13.5%)'. Kept as printed, with a caution.",
+  "MAU-2018: the free amino acid total (66.79) is reached only by counting both glycine and threonine at 5.51. The umami concentration can be reproduced from the table and does not use glycine or threonine.",
+  "NAME: wu-2018 says most white strains used by Chinese factories come from Japan. han-2024, wang-2024, jo-2018, lee-2025, park-2014 and mau-2018 are cultivated mushrooms or strains from China, Korea or Taiwan. The abstract of wang-2018-flammulina assigns all strains cultivated in East Asia to F. filiformis, but it stays a draft because only the abstract was read. reis-2012, banerjee-2020, sridonpai-2023 and seetoh-2023 bought or collected enoki elsewhere: likely, not proven. vatthanakul-2026 uses the name F. filiformis.",
+  "GE-2015: the species is safe, because this is the original description of the variety later raised to F. filiformis, with its type specimen. The habitat given is broad-leaved trees. The list of material also includes cultivated strains, but the sizes describe short, brown-stemmed mushrooms. Do not use them for a model of shop enoki; use han-2024.",
+  "DSM 3512: can return if a paper or a sequence identifies the strain (also ATCC 13547, IMI 176670) as F. filiformis.",
+  "LEE-2025 cap diameter: fruiting_body is the right material, as in han-2024, because whole mushrooms were grown and the cap is only the part measured. The second reader filed it as cap. A new reading must settle it.",
+  "DISAGREEMENT, bunch: han-2024 counted about 508 mushrooms per bottle; the xie-2025 model has 1377 in a cluster.",
+  "VATTHANAKUL-2026: the study fact takes hardness from the first trial (Table 1) and liking from a later one (Table 5). In the later trial the full-salt control measured 7206.97 g, so do not plot the two together.",
+  "MISSING: Zou et al. 2023, 10.1515/ijfe-2022-0204. Its abstract on Crossref describes meat-free patties based on enoki, with texture and sensory tests. We could not read the full text. It is the paper most likely to prove the tested step.",
+  "MISSING: no PDCAAS, DIAAS, measured digestibility or limiting amino acid passes for enoki, and no texture or taste panel for enoki cooked on its own.",
+  "THIRD READING, lee-2025-enoki: all three readers copied the same cap sizes. The second reader filed them as cap, the first and third as fruiting_body, because whole mushrooms were measured. Settled two to one for fruiting_body; the third reading replaced the second in verify/ and the .third file is gone.",
+  "STANDARD ERRORS: the ± in mau-2018-enoki and banerjee-2020 is a standard error, and lee-2025-enoki and vatthanakul-2026 Table 1 do not say what theirs is, so none of these is stored as sd."
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "reader": "verifier (blind second reader)",
+ "read_at": "https://www.mbl.or.kr/journal/download_pdf.php?doi=10.48022/mbl.2505.05007",
+ "sets": {
+  "jeon-2025-eryngii/mycelium-texture": {
+   "material": "mycelium",
+   "basis": "not_applicable",
+   "record": {
+    "preparation": "dried mycelium from liquid culture, 10 g mixed with 5 ml water, pressed, cut into 2 × 2 × 2 cm blocks, cooked in a preheated electric oven at 150℃ for 10 min",
+    "instrument": "texture analyzer TAXT plus (Stable Micro Systems, UK)",
+    "test_settings": "pretest speed 2.0 mm/s, test speed 1.0 mm/s, posttest speed 2.0 mm/s, cylindrical probe",
+    "comparison_samples": "pig (pork tenderloin), chicken (breast), and mycelium of Pleurotus pulmonarius, Pleurotus ostreatus, Hericium erinaceum, Pleurotus eryngii var. ferulae, Lentinula edodes, Amanita caesarea"
+   },
+   "rows": {
+    "hardness": {
+     "value": 5668,
+     "unit": "g",
+     "sd": 3109,
+     "quote": "Hardness (g) … 5,668±3,109bc"
+    },
+    "springiness": {
+     "value": 0.49,
+     "unit": "mm",
+     "sd": 0.14,
+     "quote": "Springiness (mm) … 0.49±0.14abc"
+    },
+    "cohesiveness": {
+     "value": 0.32,
+     "unit": "g/s",
+     "sd": 0.03,
+     "quote": "Cohesiveness (g/s) … 0.32±0.03c"
+    },
+    "gumminess": {
+     "value": 1889,
+     "unit": "g/s",
+     "sd": 1140,
+     "quote": "Gumminess (g/s) … 1,889±1,140"
+    },
+    "chewiness": {
+     "value": 1089,
+     "unit": "g",
+     "sd": 827,
+     "quote": "Chewiness (g) … 1,089±827"
+    },
+    "resilience": {
+     "value": 0.1,
+     "unit": "g",
+     "sd": 0.02,
+     "quote": "Resilience (g) … 0.1±0.02ab"
+    }
+   },
+   "record_agrees": true
+  },
+  "jeon-2025-eryngii/mycelium-digestibility": {
+   "material": "mycelium",
+   "basis": "not_applicable",
+   "record": {
+    "strain_or_product": "mycelium isolated from Pleurotus eryngii obtained from mushroom farms in Korea; strain not stated",
+    "reference_pattern": "not stated",
+    "age_group": "not stated",
+    "digestibility_method": "in vitro pepsin digestion, 37℃, 2 h, method of Mertz et al.; nitrogen by Ninhydrin",
+    "subjects": "none (in vitro)",
+    "funding": "Dong-Eui University Grant (202501120001)"
+   },
+   "rows": {
+    "digestibility": {
+     "value": 78.68,
+     "unit": "%",
+     "sd": 5.38,
+     "quote": "Protein digestibility 78.68 ± 5.38 (Table 2); 새송이 시료가 78.68 ± 5.38%로 가장 낮았지만"
+    }
+   },
+   "record_agrees": true
+  }
+ },
+ "facts": {}
+}

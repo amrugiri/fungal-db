@@ -1,0 +1,32 @@
+{
+  "reader": "verifier (final reading of the wording); numbers read blind by an earlier verifier",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8750815/fullTextXML",
+  "sets": {
+    "yuan-2021/texture-le": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "extruded meat analogue of 15% Lentinus edodes powder and soy protein isolate, water content 35%, single-screw extruder (80, 140 and 80 °C)",
+        "instrument": "CT3 texture analyzer (Brookfield, Middleboro, MA, USA), TA44 probe, cylinder diameter 4 mm",
+        "test_settings": "two cycles of compression, up to 50% compression, 2.00 mm/s; results are mean ± standard error",
+        "comparison_samples": "the same analogue with Pleurotus ostreatus, Coprinus comatus or a mixture, and beef"
+      },
+      "rows": {
+        "hardness": {
+          "value": 83.17,
+          "unit": "g",
+          "quote": "LE | 0.80 ± 0.01 a | 83.17 ± 3.75 a | 61.54 ± 0.29 a | 66.50 ± 3.75 bc | 3.17 ± 0.29 a"
+        }
+      },
+      "record_agrees": true
+    }
+  },
+  "facts": {
+    "yuan-2021/extruded-le": {
+      "found": true,
+      "value": "Extruded meat analogue of soy protein isolate with 15% L. edodes powder (60 mesh) and 35% water: softer than the Pleurotus ostreatus version, homogeneous with an orderly fibrous structure, but matt with several dark spots; the authors went on with Coprinus comatus",
+      "quote": "softer products were formed when the LE and CC mushrooms were used … extrudates from LE and the mixture containing LE were matt with several dark spots. … the extrudates with LE and CC appeared more homogeneous, with an orderly fibrous structure. … Therefore, the CC edible mushroom was used for formulating the meat analogue.",
+      "agrees": true
+    }
+  }
+}

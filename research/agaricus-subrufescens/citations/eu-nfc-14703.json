@@ -1,0 +1,19 @@
+{
+  "id": "eu-nfc-14703",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2026-12-23",
+  "findings": [
+    "The web page is a JavaScript app; the record at the read_at URL (backend/api/policy-items/POL-NF-14703) was read as JSON.",
+    "Record carries its own number policyItemCode POL-NF-14703, status PUBLISHED, creationDate and lastModificationDate 2025-10-31, so year 2025 matches.",
+    "Identifying name Agaricus subrufescens; displayName 'Agaricus subrufescens Peck'. Fruiting body: NFCStatusCode NOT_NOVEL_IN_FOOD. Dehydrated mycelium powder: NFCStatusCode NOT_YET_AUTHORISED_NOVEL_FOOD. Both match the source file's facts.",
+    "The description says A. blazei Murrill is A. subrufescens Peck and the old name should no longer be used. Synonyms listed include A. brasiliensis Wasser et al. and A. fiardii.",
+    "Regulatory record, not peer reviewed. The source file's rejected entry POL-NF-00443 was not examined."
+  ]
+}

@@ -1,0 +1,149 @@
+{
+ "source": {
+  "id": "almeida-2022",
+  "kind": "journal",
+  "authors": "Almeida D, Cardoso RVC, Pereira C, Alves MJ, Ferreira ICFR, Zied DC, Junior WGV, Caitano CEC, Fernandes Â, Barros L",
+  "year": 2022,
+  "title": "Biochemical Approaches on Commercial Strains of Agaricus subrufescens Growing under Two Environmental Cultivation Conditions",
+  "venue": "Journal of Fungi 8(6):616",
+  "doi": "10.3390/jof8060616",
+  "url": "https://doi.org/10.3390/jof8060616",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9224743/fullTextXML",
+  "funding": "FAPESP (19/00419-8, 2018/21492-2); FCT Portugal; European Structural and Investment Funds"
+ },
+ "sets": [
+  {
+   "id": "almeida-2022/as-16-01",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 1, controlled environment, column AS 16/01",
+   "record": {
+    "strain_or_product": "AS 16/01, Brazilian commercial strain, grown in a controlled chamber",
+    "protein_method": "macro-Kjeldahl",
+    "nitrogen_factor": "4.38"
+   },
+   "rows": [
+    {
+     "key": "fat",
+     "value": 1.73,
+     "unit": "g/100 g dw",
+     "sd": 0.01,
+     "quote": "Fat | 1.96 ± 0.03 a | 1.8 ± 0.1 b | 1.54 ± 0.05 d | 1.42 ± 0.04 e | 1.9 ± 0.1 a | 1.94 ± 0.02 a | 1.47 ± 0.02 e | 1.6 ± 0.1 c | 1.44 ± 0.04 e | 1.6 ± 0.1 c | 1.73 ± 0.01 b | 1.93 ± 0.04 a"
+    },
+    {
+     "key": "protein",
+     "value": 35.8,
+     "unit": "g/100 g dw",
+     "sd": 0.1,
+     "quote": "Proteins | 29 ± 1 b | 26.8 ± 0.1 c | 27 ± 1 c | 22.3 ± 0.2 g | 28.83 ± 0.04 b | 25.0 ± 0.1 e | 26.7 ± 0.4 c | 22.46 ± 0.01 g | 24.5 ± 0.4 f | 18.8 ± 0.2 h | 35.8 ± 0.1 a | 25.6 ± 0.2 d"
+    },
+    {
+     "key": "ash",
+     "value": 9.0,
+     "unit": "g/100 g dw",
+     "sd": 0.3,
+     "quote": "Ash | 10 ± 1 b | 9.4 ± 0.1 c | 9.3 ± 0.3 c | 8.1 ± 0.2 f | 10.66 ± 0.03 a | 8.67 ± 0.05 e | 8.4 ± 0.3 f | 7.2 ± 0.3 h | 7.5 ± 0.2 g | 7.13 ± 0.02 h | 9.0 ± 0.3 d | 7.3 ± 0.2 gh"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 53.4,
+     "unit": "g/100 g dw",
+     "sd": 0.3,
+     "quote": "Carbohydrates | 59 ± 1 i | 62.0 ± 0.1 h | 62.3 ± 0.6 h | 68.11 ± 0.03 c | 58.6 ± 0.1 j | 64.4 ± 0.1 f | 63.4 ± 0.1 g | 68.8 ± 0.1 b | 66.6 ± 0.5 d | 72.6 ± 0.2 a | 53.4 ± 0.3 k | 65.2 ± 0.1 e"
+    },
+    {
+     "key": "energy",
+     "value": 373.0,
+     "unit": "kcal/100 g dw",
+     "sd": 1.0,
+     "quote": "Energy (Kcal/100 g dw) | 368 ± 2 g | 371 ± 1 f | 370 ± 1 f | 375 ± 1 c,d | 367.0 ± 0.5 h | 375.0 ± 0.1 c | 374 ± 1 d | 380 ± 1 a | 377.1 ± 0.5 b | 379.3 ± 0.3 a | 373 ± 1 e | 380 ± 1 a"
+    },
+    {
+     "key": "sugars",
+     "value": 29.4,
+     "unit": "g/100 g dw",
+     "sd": 0.2,
+     "quote": "Sum | 20.9 ± 0.2 h | 27.1 ± 0.1 g | 29.5 ± 0.2 e | 31.9 ± 0.2 d | 19.63 ± 0.04 i | 17.3 ± 0.5 j | 28.8 ± 0.5 f | 33.09 ± 0.02 c | 35.2 ± 0.3 b | 43.1 ± 0.4 a | 29.4 ± 0.2 e | 31.9 ± 0.5 d"
+    }
+   ]
+  },
+  {
+   "id": "almeida-2022/as-19-01",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 1, controlled environment, column AS 19/01",
+   "record": {
+    "strain_or_product": "AS 19/01, Brazilian commercial strain, grown in a controlled chamber",
+    "protein_method": "macro-Kjeldahl",
+    "nitrogen_factor": "4.38"
+   },
+   "rows": [
+    {
+     "key": "fat",
+     "value": 1.6,
+     "unit": "g/100 g dw",
+     "sd": 0.1,
+     "quote": "Fat | 1.96 ± 0.03 a | 1.8 ± 0.1 b | 1.54 ± 0.05 d | 1.42 ± 0.04 e | 1.9 ± 0.1 a | 1.94 ± 0.02 a | 1.47 ± 0.02 e | 1.6 ± 0.1 c | 1.44 ± 0.04 e | 1.6 ± 0.1 c | 1.73 ± 0.01 b | 1.93 ± 0.04 a"
+    },
+    {
+     "key": "protein",
+     "value": 18.8,
+     "unit": "g/100 g dw",
+     "sd": 0.2,
+     "quote": "Proteins | 29 ± 1 b | 26.8 ± 0.1 c | 27 ± 1 c | 22.3 ± 0.2 g | 28.83 ± 0.04 b | 25.0 ± 0.1 e | 26.7 ± 0.4 c | 22.46 ± 0.01 g | 24.5 ± 0.4 f | 18.8 ± 0.2 h | 35.8 ± 0.1 a | 25.6 ± 0.2 d"
+    },
+    {
+     "key": "ash",
+     "value": 7.13,
+     "unit": "g/100 g dw",
+     "sd": 0.02,
+     "quote": "Ash | 10 ± 1 b | 9.4 ± 0.1 c | 9.3 ± 0.3 c | 8.1 ± 0.2 f | 10.66 ± 0.03 a | 8.67 ± 0.05 e | 8.4 ± 0.3 f | 7.2 ± 0.3 h | 7.5 ± 0.2 g | 7.13 ± 0.02 h | 9.0 ± 0.3 d | 7.3 ± 0.2 gh"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 72.6,
+     "unit": "g/100 g dw",
+     "sd": 0.2,
+     "quote": "Carbohydrates | 59 ± 1 i | 62.0 ± 0.1 h | 62.3 ± 0.6 h | 68.11 ± 0.03 c | 58.6 ± 0.1 j | 64.4 ± 0.1 f | 63.4 ± 0.1 g | 68.8 ± 0.1 b | 66.6 ± 0.5 d | 72.6 ± 0.2 a | 53.4 ± 0.3 k | 65.2 ± 0.1 e"
+    },
+    {
+     "key": "energy",
+     "value": 379.3,
+     "unit": "kcal/100 g dw",
+     "sd": 0.3,
+     "quote": "Energy (Kcal/100 g dw) | 368 ± 2 g | 371 ± 1 f | 370 ± 1 f | 375 ± 1 c,d | 367.0 ± 0.5 h | 375.0 ± 0.1 c | 374 ± 1 d | 380 ± 1 a | 377.1 ± 0.5 b | 379.3 ± 0.3 a | 373 ± 1 e | 380 ± 1 a"
+    },
+    {
+     "key": "sugars",
+     "value": 43.1,
+     "unit": "g/100 g dw",
+     "sd": 0.4,
+     "quote": "Sum | 20.9 ± 0.2 h | 27.1 ± 0.1 g | 29.5 ± 0.2 e | 31.9 ± 0.2 d | 19.63 ± 0.04 i | 17.3 ± 0.5 j | 28.8 ± 0.5 f | 33.09 ± 0.02 c | 35.2 ± 0.3 b | 43.1 ± 0.4 a | 29.4 ± 0.2 e | 31.9 ± 0.5 d"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "almeida-2022/names",
+   "field": "common_name",
+   "value": "Sun mushroom (Brazil), himematsutake (Japan), almond mushroom (USA)",
+   "record": {},
+   "quote": "This species has common names such as “sun mushroom” in Brazil, “himematsutake” in Japan, and “almond mushroom” in the USA",
+   "locator": "Introduction, second paragraph"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "The other four strains and all field-grown samples",
+   "why": "Two of twelve columns copied: the highest and lowest protein, both grown in the same chamber. The other ten fall between 22.3 and 29 g/100 g"
+  },
+  {
+   "what": "Almond aroma from benzaldehyde and benzoic acid",
+   "why": "Said in the introduction from other papers, not measured here"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+  "reader": "verifier (second reader, blind); facts re-read against the source, with the draft open, in a final wording read (Claude agent)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12456952/fullTextXML",
+  "sets": {},
+  "facts": {
+    "itani-2025/thick-hyphae": {
+      "found": true,
+      "value": "Over time in culture hyphae become thicker, cell volume rises tenfold and nuclei per cell rise tenfold to more than 200. This holds for some A. oryzae strains; RIB40 shows it, RIB915 does not in minimal medium",
+      "quote": "over time in culture, hyphae become thicker, resulting in a tenfold increase in cell volume, and the number of nuclei in hyphal cells also increases tenfold, exceeding 200 … In A. oryzae some strains, hyphae grow about three times thicker and contain roughly ten times more nuclei than the initial hyphae",
+      "agrees": true
+    },
+    "itani-2025/width": {
+      "found": true,
+      "value": "Strains without an increase in nuclear number: hyphae 2 to 7 μm in diameter. Strains with an increase: some hyphae of similar thickness, but often thicker ones exceeding 10 μm",
+      "quote": "Strains without an increase in nuclear number had hyphae with diameters ranging from 2 to 7 μm, while strains with an increase in nuclear number had some hyphae of similar thickness but often exhibited thicker hyphae exceeding 10 μm (Figure 1F).",
+      "agrees": true
+    },
+    "itani-2025/common-name": {
+      "found": true,
+      "value": "The koji-fungus",
+      "quote": "The koji-fungus Aspergillus oryzae, traditionally used in Japanese brewing and fermentation for over a thousand years",
+      "agrees": true
+    }
+  }
+}

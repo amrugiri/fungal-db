@@ -1,0 +1,40 @@
+{
+ "source": {
+  "id": "enifer-2026",
+  "kind": "product_page",
+  "authors": "Enifer Oy",
+  "year": 2026,
+  "title": "FAQs",
+  "venue": "enifer.com, read 2026-12-23",
+  "doi": null,
+  "url": "https://enifer.com/faq",
+  "access": "full_text",
+  "read_at": "https://enifer.com/faq",
+  "funding": "The maker's own page"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "enifer-2026/product",
+   "field": "product",
+   "value": "PEKILO, a P. variotii mycoprotein, is available for pet food in Europe; its food use is still going through approvals",
+   "record": {
+    "company": "Enifer",
+    "product_type": "ingredient for pet food makers",
+    "date_read": "2026-12-23"
+   },
+   "quote": "PEKILO® is currently available for pet food applications in Europe, where it is listed in the EU feed catalogue. For food applications, PEKILO® is undergoing regulatory approvals.",
+   "locator": "In which markets is PEKILO® available?"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "50-65% protein, 20-34% dietary fibre, 5-7% fat",
+   "why": "A company page, not a peer-reviewed measurement."
+  },
+  {
+   "what": "Self-affirmed GRAS in the United States and a GRAS notification to the FDA",
+   "why": "A company claim. The FDA's GRAS notice inventory returned no record for 'paecilomyces' on 2026-12-23."
+  }
+ ]
+}

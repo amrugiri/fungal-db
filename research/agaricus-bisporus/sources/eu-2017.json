@@ -1,0 +1,47 @@
+{
+ "source": {
+  "id": "eu-2017",
+  "kind": "regulatory",
+  "authors": "European Commission",
+  "year": 2017,
+  "title": "Commission Implementing Regulation (EU) 2017/2470 of 20 December 2017 establishing the Union list of novel foods",
+  "venue": "Official Journal of the European Union",
+  "doi": null,
+  "url": "https://eur-lex.europa.eu/eli/reg_impl/2017/2470/oj/eng",
+  "access": "full_text",
+  "read_at": "http://publications.europa.eu/resource/cellar/303c3e4c-ecf0-11e7-9749-01aa75ed71a1.0006.03/DOC_1",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "eu-2017/uv-mushrooms",
+   "field": "approval",
+   "value": "Fresh mushrooms treated with UV light, authorised as a novel food in the EU",
+   "record": {
+    "jurisdiction": "European Union",
+    "identifier": "Regulation (EU) 2017/2470, Annex, Table 1",
+    "date": "2017-12-20",
+    "outcome_words": "Authorised novel food",
+    "strain_or_product": "UV-treated mushrooms (Agaricus bisporus), up to 10 μg vitamin D2 per 100 g fresh weight"
+   },
+   "quote": "UV-treated mushrooms ( Agaricus bisporus ) Specified food category Maximum levels of vitamin D 2 Mushrooms ( Agaricus bisporus ) 10 μg of vitamin D 2 /100 g fresh weight",
+   "locator": "Annex, Table 1, entry 'UV-treated mushrooms (Agaricus bisporus)'"
+  },
+  {
+   "id": "eu-2017/chitosan",
+   "field": "approval",
+   "value": "Chitosan extracted from A. bisporus stems, authorised in food supplements in the EU",
+   "record": {
+    "jurisdiction": "European Union",
+    "identifier": "Regulation (EU) 2017/2470, Annex, Table 1",
+    "date": "2017-12-20",
+    "outcome_words": "Authorised novel food",
+    "strain_or_product": "Chitosan extract from fungi (Agaricus bisporus; Aspergillus niger)"
+   },
+   "quote": "Chitosan extract from fungi ( Agaricus bisporus ; Aspergillus niger )",
+   "locator": "Annex, Table 1, entry 'Chitosan extract from fungi'"
+  }
+ ],
+ "rejected": []
+}

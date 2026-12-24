@@ -1,0 +1,124 @@
+{
+ "source": {
+  "id": "chutimanukul-2025",
+  "kind": "journal",
+  "authors": "Chutimanukul P, Sukdee S, Boonmee K, Thepsilvisut O, Prajuabjinda O, Saesiw U, Sriumpai P, Ehara H",
+  "year": 2025,
+  "title": "Optimizing Growth and Bioactive Compound Production in Split Gill Mushroom (Schizophyllum commune) Using Methyl Jasmonate",
+  "venue": "Resources 14(1), 3",
+  "doi": "10.3390/resources14010003",
+  "url": "https://doi.org/10.3390/resources14010003",
+  "access": "full_text",
+  "read_at": "https://www.mdpi.com/2079-9276/14/1/3",
+  "funding": "Faculty of Science and Technology, Thammasat University, SciGR 24/2567"
+ },
+ "sets": [
+  {
+   "id": "chutimanukul-2025/control",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "supplementary file https://www.mdpi.com/article/10.3390/resources14010003/s1 (zip with a PDF), Table S2, row 0 µM; basis and formulas in sections 2.4.1 to 2.4.9 of the paper; fibre is crude fibre",
+   "record": {
+    "strain_or_product": "cultivated in Thailand on sawdust in bags; control at 0 µM methyl jasmonate; dried at 60 °C and ground",
+    "protein_method": "Kjeldahl",
+    "nitrogen_factor": "5.71"
+   },
+   "rows": [
+    {
+     "key": "moisture",
+     "value": 5.7,
+     "unit": "%",
+     "sd": 0.13,
+     "quote": "0 5.70±0.13 7.17±0.61 23.76±1.24ab 7.14±0.29ab 46.37±3.99b 6.73±0.19 344.75±12.60"
+    },
+    {
+     "key": "ash",
+     "value": 7.17,
+     "unit": "%",
+     "sd": 0.61,
+     "quote": "0 5.70±0.13 7.17±0.61 23.76±1.24ab 7.14±0.29ab 46.37±3.99b 6.73±0.19 344.75±12.60"
+    },
+    {
+     "key": "protein",
+     "value": 23.76,
+     "unit": "%",
+     "sd": 1.24,
+     "quote": "0 5.70±0.13 7.17±0.61 23.76±1.24ab 7.14±0.29ab 46.37±3.99b 6.73±0.19 344.75±12.60"
+    },
+    {
+     "key": "fat",
+     "value": 7.14,
+     "unit": "%",
+     "sd": 0.29,
+     "quote": "0 5.70±0.13 7.17±0.61 23.76±1.24ab 7.14±0.29ab 46.37±3.99b 6.73±0.19 344.75±12.60"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 46.37,
+     "unit": "%",
+     "sd": 3.99,
+     "quote": "0 5.70±0.13 7.17±0.61 23.76±1.24ab 7.14±0.29ab 46.37±3.99b 6.73±0.19 344.75±12.60"
+    },
+    {
+     "key": "fibre",
+     "value": 6.73,
+     "unit": "%",
+     "sd": 0.19,
+     "quote": "0 5.70±0.13 7.17±0.61 23.76±1.24ab 7.14±0.29ab 46.37±3.99b 6.73±0.19 344.75±12.60"
+    },
+    {
+     "key": "energy",
+     "value": 344.75,
+     "unit": "kcal",
+     "sd": 12.6,
+     "quote": "0 5.70±0.13 7.17±0.61 23.76±1.24ab 7.14±0.29ab 46.37±3.99b 6.73±0.19 344.75±12.60"
+    }
+   ]
+  },
+  {
+   "id": "chutimanukul-2025/control-size",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 2, row 0 (control), Cap Diameter; method in section 2.3",
+   "record": {
+    "strain_or_product": "cultivated in Thailand on sawdust in bags; control at 0 µM methyl jasmonate",
+    "conditions": "first harvest from slit cultivation bags",
+    "method": "vernier caliper, 10 fruiting bodies"
+   },
+   "rows": [
+    {
+     "key": "cap_diameter",
+     "value": 1.65,
+     "unit": "cm",
+     "sd": 0.23,
+     "quote": "0 (control) | 1.65 ± 0.23 b | 15.30 ± 2.71 bc | 5.63 ± 0.75 | 6.59 ± 1.73 d"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "chutimanukul-2025/cultivation",
+   "field": "production",
+   "value": "The mushroom is cultivated in bags with slits, from which the fruiting bodies are harvested.",
+   "record": {
+    "form": "fruiting body",
+    "process": "bag cultivation, three slits per bag"
+   },
+   "quote": "The solution was injected above the slits (each bag had three slits for fruiting body opening, as shown in Figure 1), with 10 mL per slit.",
+   "locator": "section 2.3"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "minerals, Table S1",
+   "why": "For several elements the printed standard deviation is larger than the mean, for example magnesium 0.06±0.37."
+  },
+  {
+   "what": "rows for 4 to 40 µM methyl jasmonate",
+   "why": "Treated mushrooms; only the untreated control is kept."
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+  "reader": "second reader (blind verification)",
+  "read_at": "http://publications.europa.eu/resource/cellar/303c3e4c-ecf0-11e7-9749-01aa75ed71a1.0006.03/DOC_1",
+  "sets": {},
+  "facts": {
+    "eu-2017/uv-mushrooms": {
+      "found": true,
+      "value": "UV-treated mushrooms (Agaricus bisporus) are on the Union list of authorised novel foods, maximum 10 μg of vitamin D2/100 g fresh weight",
+      "record": {
+        "jurisdiction": "European Union",
+        "identifier": "Commission Implementing Regulation (EU) 2017/2470",
+        "date": "20 December 2017 (OJ 30.12.2017); in force twentieth day after publication",
+        "outcome_words": "Union list of novel foods authorised to be placed on the market within the Union",
+        "strain_or_product": "Commercially grown Agaricus bisporus to which UV light treatment is applied to harvested mushrooms; no strain"
+      },
+      "quote": "10 μg of vitamin D2/100 g fresh weight",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    },
+    "eu-2017/chitosan": {
+      "found": true,
+      "value": "Chitosan extract from fungi (Agaricus bisporus; Aspergillus niger) is on the Union list, for food supplements, in line with normal use in food supplements of chitosan from crustaceans",
+      "record": {
+        "jurisdiction": "European Union",
+        "identifier": "Commission Implementing Regulation (EU) 2017/2470",
+        "date": "20 December 2017",
+        "outcome_words": "Authorised novel food (Table 1)",
+        "strain_or_product": "chitosan extract from stems of Agaricus bisporus or mycelium of Aspergillus niger; no strain"
+      },
+      "quote": "Chitosan extract from fungi (Agaricus bisporus; Aspergillus niger)",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    }
+  }
+}

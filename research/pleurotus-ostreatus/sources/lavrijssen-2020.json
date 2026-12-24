@@ -1,0 +1,59 @@
+{
+ "source": {
+  "id": "lavrijssen-2020",
+  "kind": "journal",
+  "authors": "Brian Lavrijssen et al.",
+  "year": 2020,
+  "title": "Interruption of an MSH4 homolog blocks meiosis in metaphase I and eliminates spore formation in Pleurotus ostreatus",
+  "venue": "PLoS ONE",
+  "doi": "10.1371/journal.pone.0241749",
+  "url": "https://doi.org/10.1371/journal.pone.0241749",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7641404/fullTextXML",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "lavrijssen-2020/spore-tetrad",
+   "field": "morphology",
+   "value": "Gill tissue shows a tetrad: four spores on top of a basidium",
+   "record": {
+    "structure": "basidia and spores"
+   },
+   "quote": "The arrow indicates a tetrad; four spores on top of a basidium.",
+   "locator": "Legend of the figure on fruiting bodies and gill tissue of sporulating and non-sporulating strains"
+  },
+  {
+   "id": "lavrijssen-2020/spore-allergy",
+   "field": "safety_note",
+   "value": "Heavy spore release; repeated exposure to high spore numbers causes extrinsic allergic alveolitis in workers",
+   "record": {
+    "material": "spores of the fruiting body"
+   },
+   "quote": "Repeated exposure to high spore numbers causes extrinsic allergic alveolitis, an inflammation of the alveoli in the lung provoked by inhalation of spores [1].",
+   "locator": "Introduction"
+  },
+  {
+   "id": "lavrijssen-2020/sporeless-strain",
+   "field": "strain",
+   "value": "ATCC 58937, a natural mutant that makes no spores",
+   "record": {
+    "collection": "ATCC",
+    "number": "58937",
+    "used_for": "natural sporeless mutant used to study and breed spore-free oyster mushrooms"
+   },
+   "quote": "a non-sporulating dikaryotic mutant ATCC58937 (F42 x 11; [10])",
+   "locator": "Materials and methods, strains"
+  },
+  {
+   "id": "lavrijssen-2020/common-name",
+   "field": "common_name",
+   "value": "Oyster mushroom",
+   "record": {},
+   "quote": "Pleurotus ostreatus (Oyster mushroom), one of the most widely cultivated edible mushrooms",
+   "locator": "Introduction"
+  }
+ ],
+ "rejected": []
+}

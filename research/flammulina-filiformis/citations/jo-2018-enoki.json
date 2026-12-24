@@ -1,0 +1,17 @@
+{
+  "id": "jo-2018-enoki",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": true,
+  "checked_at": "2026-12-23",
+  "findings": [
+    "Crossref API returns 404 for 10.5851/kosfa.2018.e15, so the Crossref checks (title, update-to, updated-by) could not be run.",
+    "doi.org resolves (302) to the KoreaScience journal page, which shows the same title, authors (Kyung Jo, Juri Lee, Samooel Jung), year 2018, volume 38(4), pages 768-779 and the same DOI. No notice of retraction or correction appears there; this does not rule out a notice held elsewhere.",
+    "Venue differs: the record says \"Korean Journal for Food Science of Animal Resources\"; the journal page names it \"Food Science of Animal Resources\" (Korean title 한국축산식품학회지). Not corrected."
+  ]
+}

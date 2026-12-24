@@ -1,0 +1,582 @@
+{
+ "source": {
+  "id": "han-2024-enoki",
+  "kind": "journal",
+  "authors": "Han J, Sun R, Huang C, Xie H, Gao X, Yao Q, Yang P, Li J, Gong Z",
+  "year": 2024,
+  "title": "Effects of different carbon and nitrogen ratios on yield, nutritional value, and amino acid contents of Flammulina velutipes",
+  "venue": "Life 14(5), 598",
+  "doi": "10.3390/life14050598",
+  "url": "https://doi.org/10.3390/life14050598",
+  "access": "full_text",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11122278/",
+  "funding": "China Agriculture Research System (CARS-20-5); Key R&D Program of Shandong Province (2022TZXD002, 2022LZGC023)"
+ },
+ "sets": [
+  {
+   "id": "han-2024-enoki/size-hn",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 3, row HN",
+   "record": {
+    "strain_or_product": "strain obtained from Shandong Youshuo Biotechnology, grown in bottles on a medium with 25.1% soybean straw, C/N 22:1 (HN)",
+    "conditions": "bottle cultivation, commercial production model",
+    "method": "not stated"
+   },
+   "rows": [
+    {
+     "key": "stem_length",
+     "value": 146.01,
+     "unit": "mm",
+     "sd": 8.62,
+     "quote": "HN | 146.01 ± 8.62 b | 2.60 ± 0.38 b | 10.50 ± 1.46 b | 2.77 ± 0.22 b | 502.00 ± 26.19 ab"
+    },
+    {
+     "key": "stem_diameter",
+     "value": 2.6,
+     "unit": "mm",
+     "sd": 0.38,
+     "quote": "HN | 146.01 ± 8.62 b | 2.60 ± 0.38 b | 10.50 ± 1.46 b | 2.77 ± 0.22 b | 502.00 ± 26.19 ab"
+    },
+    {
+     "key": "cap_diameter",
+     "value": 10.5,
+     "unit": "mm",
+     "sd": 1.46,
+     "quote": "HN | 146.01 ± 8.62 b | 2.60 ± 0.38 b | 10.50 ± 1.46 b | 2.77 ± 0.22 b | 502.00 ± 26.19 ab"
+    },
+    {
+     "key": "cap_thickness",
+     "value": 2.77,
+     "unit": "mm",
+     "sd": 0.22,
+     "quote": "HN | 146.01 ± 8.62 b | 2.60 ± 0.38 b | 10.50 ± 1.46 b | 2.77 ± 0.22 b | 502.00 ± 26.19 ab"
+    }
+   ]
+  },
+  {
+   "id": "han-2024-enoki/size-mn",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 3, row MN",
+   "record": {
+    "strain_or_product": "strain obtained from Shandong Youshuo Biotechnology, grown in bottles on a medium with 25.1% soybean straw, C/N 27:1 (MN)",
+    "conditions": "bottle cultivation, commercial production model",
+    "method": "not stated"
+   },
+   "rows": [
+    {
+     "key": "stem_length",
+     "value": 158.74,
+     "unit": "mm",
+     "sd": 5.01,
+     "quote": "MN | 158.74 ± 5.01 a | 2.89 ± 0.39 a | 11.57 ± 1.70 a | 2.79 ± 0.31 b | 507.67 ± 26.52 a"
+    },
+    {
+     "key": "stem_diameter",
+     "value": 2.89,
+     "unit": "mm",
+     "sd": 0.39,
+     "quote": "MN | 158.74 ± 5.01 a | 2.89 ± 0.39 a | 11.57 ± 1.70 a | 2.79 ± 0.31 b | 507.67 ± 26.52 a"
+    },
+    {
+     "key": "cap_diameter",
+     "value": 11.57,
+     "unit": "mm",
+     "sd": 1.7,
+     "quote": "MN | 158.74 ± 5.01 a | 2.89 ± 0.39 a | 11.57 ± 1.70 a | 2.79 ± 0.31 b | 507.67 ± 26.52 a"
+    },
+    {
+     "key": "cap_thickness",
+     "value": 2.79,
+     "unit": "mm",
+     "sd": 0.31,
+     "quote": "MN | 158.74 ± 5.01 a | 2.89 ± 0.39 a | 11.57 ± 1.70 a | 2.79 ± 0.31 b | 507.67 ± 26.52 a"
+    }
+   ]
+  },
+  {
+   "id": "han-2024-enoki/size-ln",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 3, row LN",
+   "record": {
+    "strain_or_product": "strain obtained from Shandong Youshuo Biotechnology, grown in bottles on a medium with 25.1% soybean straw, C/N 37:1 (LN)",
+    "conditions": "bottle cultivation, commercial production model",
+    "method": "not stated"
+   },
+   "rows": [
+    {
+     "key": "stem_length",
+     "value": 138.96,
+     "unit": "mm",
+     "sd": 4.87,
+     "quote": "LN | 138.96 ± 4.87 c | 2.90 ± 0.32 a | 10.93 ± 1.90 ab | 2.86 ± 0.30 b | 469.5 ± 34.38 b"
+    },
+    {
+     "key": "stem_diameter",
+     "value": 2.9,
+     "unit": "mm",
+     "sd": 0.32,
+     "quote": "LN | 138.96 ± 4.87 c | 2.90 ± 0.32 a | 10.93 ± 1.90 ab | 2.86 ± 0.30 b | 469.5 ± 34.38 b"
+    },
+    {
+     "key": "cap_diameter",
+     "value": 10.93,
+     "unit": "mm",
+     "sd": 1.9,
+     "quote": "LN | 138.96 ± 4.87 c | 2.90 ± 0.32 a | 10.93 ± 1.90 ab | 2.86 ± 0.30 b | 469.5 ± 34.38 b"
+    },
+    {
+     "key": "cap_thickness",
+     "value": 2.86,
+     "unit": "mm",
+     "sd": 0.3,
+     "quote": "LN | 138.96 ± 4.87 c | 2.90 ± 0.32 a | 10.93 ± 1.90 ab | 2.86 ± 0.30 b | 469.5 ± 34.38 b"
+    }
+   ]
+  },
+  {
+   "id": "han-2024-enoki/amino-hn",
+   "kind": "amino_acids",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 5, column HN",
+   "record": {
+    "strain_or_product": "strain obtained from Shandong Youshuo Biotechnology, grown in bottles on a medium with 25.1% soybean straw, C/N 22:1 (HN)",
+    "hydrolysis_method": "6 mol/L HCl, 110 °C, 22 h; Hitachi L-8800 analyser"
+   },
+   "rows": [
+    {
+     "key": "aspartic_acid",
+     "value": 1.176,
+     "unit": "g/100 g",
+     "sd": 0.003,
+     "quote": "1,6Asp | 1.176 ± 0.003 a | 1.033 ± 0.006 b | 0.824 ± 0.002 c"
+    },
+    {
+     "key": "threonine",
+     "value": 0.602,
+     "unit": "g/100 g",
+     "sd": 0.001,
+     "quote": "2,5Thr | 0.602 ± 0.001 a | 0.588 ± 0.003 b | 0.549 ± 0.010 c"
+    },
+    {
+     "key": "serine",
+     "value": 0.714,
+     "unit": "g/100 g",
+     "sd": 0.001,
+     "quote": "2,6Ser | 0.714 ± 0.001 a | 0.661 ± 0.004 b | 0.594 ± 0.019 c"
+    },
+    {
+     "key": "glutamic_acid",
+     "value": 3.161,
+     "unit": "g/100 g",
+     "sd": 0.012,
+     "quote": "1,6Glu | 3.161 ± 0.012 a | 2.848 ± 0.020 b | 1.999 ± 0.039 c"
+    },
+    {
+     "key": "glycine",
+     "value": 0.688,
+     "unit": "g/100 g",
+     "sd": 0.003,
+     "quote": "2,6Gly | 0.688 ± 0.003 a | 0.650 ± 0.005 b | 0.504 ± 0.029 c"
+    },
+    {
+     "key": "alanine",
+     "value": 0.966,
+     "unit": "g/100 g",
+     "sd": 0.003,
+     "quote": "2,6Ala | 0.966 ± 0.003 a | 0.960 ± 0.008 a | 0.681 ± 0.037 b"
+    },
+    {
+     "key": "valine",
+     "value": 0.752,
+     "unit": "g/100 g",
+     "sd": 0.003,
+     "quote": "3,5Val | 0.752 ± 0.003 a | 0.730 ± 0.005 b | 0.682 ± 0.006 c"
+    },
+    {
+     "key": "methionine",
+     "value": 2.599,
+     "unit": "g/100 g",
+     "sd": 0.026,
+     "quote": "3,5Met | 2.599 ± 0.026 b | 3.090 ± 0.028 a | 0.415 ± 0.023 c"
+    },
+    {
+     "key": "isoleucine",
+     "value": 0.616,
+     "unit": "g/100 g",
+     "sd": 0.002,
+     "quote": "3,5Ile | 0.616 ± 0.002 a | 0.598 ± 0.005 b | 0.468 ± 0.001 c"
+    },
+    {
+     "key": "leucine",
+     "value": 1.097,
+     "unit": "g/100 g",
+     "sd": 0.001,
+     "quote": "3,5Leu | 1.097 ± 0.001 a | 1.055 ± 0.008 b | 0.791 ± 0.003 c"
+    },
+    {
+     "key": "tyrosine",
+     "value": 0.762,
+     "unit": "g/100 g",
+     "sd": 0.002,
+     "quote": "4,6Tyr | 0.762 ± 0.002 a | 0.749 ± 0.009 a | 0.765 ± 0.011 a"
+    },
+    {
+     "key": "phenylalanine",
+     "value": 0.683,
+     "unit": "g/100 g",
+     "sd": 0.001,
+     "quote": "3,5Phe | 0.683 ± 0.001 a | 0.696 ± 0.006 a | 0.602 ± 0.012 b"
+    },
+    {
+     "key": "lysine",
+     "value": 0.949,
+     "unit": "g/100 g",
+     "sd": 0.004,
+     "quote": "4,5Lys | 0.949 ± 0.004 a | 0.888 ± 0.008 b | 0.619 ± 0.006 c"
+    },
+    {
+     "key": "histidine",
+     "value": 0.444,
+     "unit": "g/100 g",
+     "sd": 0.002,
+     "quote": "3,5His | 0.444 ± 0.002 a | 0.404 ± 0.003 b | 0.146 ± 0.005 c"
+    },
+    {
+     "key": "proline",
+     "value": 0.73,
+     "unit": "g/100 g",
+     "sd": 0.006,
+     "quote": "2,6Pro | 0.730 ± 0.006 a | 0.733 ± 0.001 a | 0.396 ± 0.023 b"
+    },
+    {
+     "key": "arginine",
+     "value": 0.871,
+     "unit": "g/100 g",
+     "sd": 0.006,
+     "quote": "3,6Arg | 0.871 ± 0.006 a | 0.679 ± 0.003 b | 0.419 ± 0.003 c"
+    },
+    {
+     "key": "total_essential",
+     "value": 7.298,
+     "unit": "g/100 g",
+     "sd": 0.038,
+     "quote": "EAA | 7.298 ± 0.038 b | 7.645 ± 0.063 a | 4.126 ± 0.061 c"
+    },
+    {
+     "key": "total",
+     "value": 16.81,
+     "unit": "g/100 g",
+     "sd": 0.076,
+     "quote": "Total amino acid | 16.810 ± 0.076 a | 16.362 ± 0.122 b | 10.454 ± 0.229 c"
+    }
+   ]
+  },
+  {
+   "id": "han-2024-enoki/amino-mn",
+   "kind": "amino_acids",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 5, column MN",
+   "record": {
+    "strain_or_product": "strain obtained from Shandong Youshuo Biotechnology, grown in bottles on a medium with 25.1% soybean straw, C/N 27:1 (MN)",
+    "hydrolysis_method": "6 mol/L HCl, 110 °C, 22 h; Hitachi L-8800 analyser"
+   },
+   "rows": [
+    {
+     "key": "aspartic_acid",
+     "value": 1.033,
+     "unit": "g/100 g",
+     "sd": 0.006,
+     "quote": "1,6Asp | 1.176 ± 0.003 a | 1.033 ± 0.006 b | 0.824 ± 0.002 c"
+    },
+    {
+     "key": "threonine",
+     "value": 0.588,
+     "unit": "g/100 g",
+     "sd": 0.003,
+     "quote": "2,5Thr | 0.602 ± 0.001 a | 0.588 ± 0.003 b | 0.549 ± 0.010 c"
+    },
+    {
+     "key": "serine",
+     "value": 0.661,
+     "unit": "g/100 g",
+     "sd": 0.004,
+     "quote": "2,6Ser | 0.714 ± 0.001 a | 0.661 ± 0.004 b | 0.594 ± 0.019 c"
+    },
+    {
+     "key": "glutamic_acid",
+     "value": 2.848,
+     "unit": "g/100 g",
+     "sd": 0.02,
+     "quote": "1,6Glu | 3.161 ± 0.012 a | 2.848 ± 0.020 b | 1.999 ± 0.039 c"
+    },
+    {
+     "key": "glycine",
+     "value": 0.65,
+     "unit": "g/100 g",
+     "sd": 0.005,
+     "quote": "2,6Gly | 0.688 ± 0.003 a | 0.650 ± 0.005 b | 0.504 ± 0.029 c"
+    },
+    {
+     "key": "alanine",
+     "value": 0.96,
+     "unit": "g/100 g",
+     "sd": 0.008,
+     "quote": "2,6Ala | 0.966 ± 0.003 a | 0.960 ± 0.008 a | 0.681 ± 0.037 b"
+    },
+    {
+     "key": "valine",
+     "value": 0.73,
+     "unit": "g/100 g",
+     "sd": 0.005,
+     "quote": "3,5Val | 0.752 ± 0.003 a | 0.730 ± 0.005 b | 0.682 ± 0.006 c"
+    },
+    {
+     "key": "methionine",
+     "value": 3.09,
+     "unit": "g/100 g",
+     "sd": 0.028,
+     "quote": "3,5Met | 2.599 ± 0.026 b | 3.090 ± 0.028 a | 0.415 ± 0.023 c"
+    },
+    {
+     "key": "isoleucine",
+     "value": 0.598,
+     "unit": "g/100 g",
+     "sd": 0.005,
+     "quote": "3,5Ile | 0.616 ± 0.002 a | 0.598 ± 0.005 b | 0.468 ± 0.001 c"
+    },
+    {
+     "key": "leucine",
+     "value": 1.055,
+     "unit": "g/100 g",
+     "sd": 0.008,
+     "quote": "3,5Leu | 1.097 ± 0.001 a | 1.055 ± 0.008 b | 0.791 ± 0.003 c"
+    },
+    {
+     "key": "tyrosine",
+     "value": 0.749,
+     "unit": "g/100 g",
+     "sd": 0.009,
+     "quote": "4,6Tyr | 0.762 ± 0.002 a | 0.749 ± 0.009 a | 0.765 ± 0.011 a"
+    },
+    {
+     "key": "phenylalanine",
+     "value": 0.696,
+     "unit": "g/100 g",
+     "sd": 0.006,
+     "quote": "3,5Phe | 0.683 ± 0.001 a | 0.696 ± 0.006 a | 0.602 ± 0.012 b"
+    },
+    {
+     "key": "lysine",
+     "value": 0.888,
+     "unit": "g/100 g",
+     "sd": 0.008,
+     "quote": "4,5Lys | 0.949 ± 0.004 a | 0.888 ± 0.008 b | 0.619 ± 0.006 c"
+    },
+    {
+     "key": "histidine",
+     "value": 0.404,
+     "unit": "g/100 g",
+     "sd": 0.003,
+     "quote": "3,5His | 0.444 ± 0.002 a | 0.404 ± 0.003 b | 0.146 ± 0.005 c"
+    },
+    {
+     "key": "proline",
+     "value": 0.733,
+     "unit": "g/100 g",
+     "sd": 0.001,
+     "quote": "2,6Pro | 0.730 ± 0.006 a | 0.733 ± 0.001 a | 0.396 ± 0.023 b"
+    },
+    {
+     "key": "arginine",
+     "value": 0.679,
+     "unit": "g/100 g",
+     "sd": 0.003,
+     "quote": "3,6Arg | 0.871 ± 0.006 a | 0.679 ± 0.003 b | 0.419 ± 0.003 c"
+    },
+    {
+     "key": "total_essential",
+     "value": 7.645,
+     "unit": "g/100 g",
+     "sd": 0.063,
+     "quote": "EAA | 7.298 ± 0.038 b | 7.645 ± 0.063 a | 4.126 ± 0.061 c"
+    },
+    {
+     "key": "total",
+     "value": 16.362,
+     "unit": "g/100 g",
+     "sd": 0.122,
+     "quote": "Total amino acid | 16.810 ± 0.076 a | 16.362 ± 0.122 b | 10.454 ± 0.229 c"
+    }
+   ]
+  },
+  {
+   "id": "han-2024-enoki/amino-ln",
+   "kind": "amino_acids",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 5, column LN",
+   "record": {
+    "strain_or_product": "strain obtained from Shandong Youshuo Biotechnology, grown in bottles on a medium with 25.1% soybean straw, C/N 37:1 (LN)",
+    "hydrolysis_method": "6 mol/L HCl, 110 °C, 22 h; Hitachi L-8800 analyser"
+   },
+   "rows": [
+    {
+     "key": "aspartic_acid",
+     "value": 0.824,
+     "unit": "g/100 g",
+     "sd": 0.002,
+     "quote": "1,6Asp | 1.176 ± 0.003 a | 1.033 ± 0.006 b | 0.824 ± 0.002 c"
+    },
+    {
+     "key": "threonine",
+     "value": 0.549,
+     "unit": "g/100 g",
+     "sd": 0.01,
+     "quote": "2,5Thr | 0.602 ± 0.001 a | 0.588 ± 0.003 b | 0.549 ± 0.010 c"
+    },
+    {
+     "key": "serine",
+     "value": 0.594,
+     "unit": "g/100 g",
+     "sd": 0.019,
+     "quote": "2,6Ser | 0.714 ± 0.001 a | 0.661 ± 0.004 b | 0.594 ± 0.019 c"
+    },
+    {
+     "key": "glutamic_acid",
+     "value": 1.999,
+     "unit": "g/100 g",
+     "sd": 0.039,
+     "quote": "1,6Glu | 3.161 ± 0.012 a | 2.848 ± 0.020 b | 1.999 ± 0.039 c"
+    },
+    {
+     "key": "glycine",
+     "value": 0.504,
+     "unit": "g/100 g",
+     "sd": 0.029,
+     "quote": "2,6Gly | 0.688 ± 0.003 a | 0.650 ± 0.005 b | 0.504 ± 0.029 c"
+    },
+    {
+     "key": "alanine",
+     "value": 0.681,
+     "unit": "g/100 g",
+     "sd": 0.037,
+     "quote": "2,6Ala | 0.966 ± 0.003 a | 0.960 ± 0.008 a | 0.681 ± 0.037 b"
+    },
+    {
+     "key": "valine",
+     "value": 0.682,
+     "unit": "g/100 g",
+     "sd": 0.006,
+     "quote": "3,5Val | 0.752 ± 0.003 a | 0.730 ± 0.005 b | 0.682 ± 0.006 c"
+    },
+    {
+     "key": "methionine",
+     "value": 0.415,
+     "unit": "g/100 g",
+     "sd": 0.023,
+     "quote": "3,5Met | 2.599 ± 0.026 b | 3.090 ± 0.028 a | 0.415 ± 0.023 c"
+    },
+    {
+     "key": "isoleucine",
+     "value": 0.468,
+     "unit": "g/100 g",
+     "sd": 0.001,
+     "quote": "3,5Ile | 0.616 ± 0.002 a | 0.598 ± 0.005 b | 0.468 ± 0.001 c"
+    },
+    {
+     "key": "leucine",
+     "value": 0.791,
+     "unit": "g/100 g",
+     "sd": 0.003,
+     "quote": "3,5Leu | 1.097 ± 0.001 a | 1.055 ± 0.008 b | 0.791 ± 0.003 c"
+    },
+    {
+     "key": "tyrosine",
+     "value": 0.765,
+     "unit": "g/100 g",
+     "sd": 0.011,
+     "quote": "4,6Tyr | 0.762 ± 0.002 a | 0.749 ± 0.009 a | 0.765 ± 0.011 a"
+    },
+    {
+     "key": "phenylalanine",
+     "value": 0.602,
+     "unit": "g/100 g",
+     "sd": 0.012,
+     "quote": "3,5Phe | 0.683 ± 0.001 a | 0.696 ± 0.006 a | 0.602 ± 0.012 b"
+    },
+    {
+     "key": "lysine",
+     "value": 0.619,
+     "unit": "g/100 g",
+     "sd": 0.006,
+     "quote": "4,5Lys | 0.949 ± 0.004 a | 0.888 ± 0.008 b | 0.619 ± 0.006 c"
+    },
+    {
+     "key": "histidine",
+     "value": 0.146,
+     "unit": "g/100 g",
+     "sd": 0.005,
+     "quote": "3,5His | 0.444 ± 0.002 a | 0.404 ± 0.003 b | 0.146 ± 0.005 c"
+    },
+    {
+     "key": "proline",
+     "value": 0.396,
+     "unit": "g/100 g",
+     "sd": 0.023,
+     "quote": "2,6Pro | 0.730 ± 0.006 a | 0.733 ± 0.001 a | 0.396 ± 0.023 b"
+    },
+    {
+     "key": "arginine",
+     "value": 0.419,
+     "unit": "g/100 g",
+     "sd": 0.003,
+     "quote": "3,6Arg | 0.871 ± 0.006 a | 0.679 ± 0.003 b | 0.419 ± 0.003 c"
+    },
+    {
+     "key": "total_essential",
+     "value": 4.126,
+     "unit": "g/100 g",
+     "sd": 0.061,
+     "quote": "EAA | 7.298 ± 0.038 b | 7.645 ± 0.063 a | 4.126 ± 0.061 c"
+    },
+    {
+     "key": "total",
+     "value": 10.454,
+     "unit": "g/100 g",
+     "sd": 0.229,
+     "quote": "Total amino acid | 16.810 ± 0.076 a | 16.362 ± 0.122 b | 10.454 ± 0.229 c"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "han-2024-enoki/count",
+   "field": "morphology",
+   "value": "About 508 mushrooms grew from one bottle on the highest-yielding of three media (507.67 ± 26.52)",
+   "record": {
+    "structure": "fruiting bodies per bottle"
+   },
+   "quote": "[Table 2] HN | 890.00 | 329.63 | 44.75 ± 1.04 a | 317.08 ± 14.98 b | 96.19 ± 4.54 b … MN | 890.00 | 329.63 | 42.26 ± 0.50 b | 356.10 ± 16.18 a | 108.03 ± 4.91 a … LN | 830.00 | 307.41 | 44.73 ± 1.01 a | 315.94 ± 15.26 b | 102.78 ± 4.96 ab … [Table 3] MN | 158.74 ± 5.01 a | 2.89 ± 0.39 a | 11.57 ± 1.70 a | 2.79 ± 0.31 b | 507.67 ± 26.52 a",
+   "locator": "Table 2, column Total Yield, all rows; Table 3, row MN, last column"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Table 4, protein, fat, ash and sugar in %",
+   "why": "the paper does not print whether the percentages are of dry weight"
+  },
+  {
+   "what": "Table 5 sums for umami and sweetness",
+   "why": "not in our field list"
+  }
+ ]
+}

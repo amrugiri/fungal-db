@@ -1,0 +1,71 @@
+{
+ "source": {
+  "id": "dabbour-2002",
+  "kind": "journal",
+  "authors": "I.R. Dabbour, H.R. Takruri",
+  "year": 2002,
+  "title": "Protein digestibility using corrected amino acid score method (PDCAAS) of four types of mushrooms grown in Jordan",
+  "venue": "Plant Foods for Human Nutrition 57: 13-24",
+  "doi": "10.1023/a:1013110707567",
+  "url": "https://doi.org/10.1023/a:1013110707567",
+  "access": "abstract",
+  "read_at": "https://pubmed.ncbi.nlm.nih.gov/11855618/",
+  "funding": null
+ },
+ "sets": [
+  {
+   "id": "dabbour-2002/pdcaas",
+   "kind": "protein_quality",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Abstract",
+   "record": {
+    "strain_or_product": "P. ostreatus grown in Jordan",
+    "reference_pattern": "Essential amino acid requirements for children; source not named in the abstract",
+    "age_group": "children",
+    "digestibility_method": "True digestibility; method not stated in the abstract",
+    "subjects": "not stated",
+    "funding": "not stated"
+   },
+   "rows": [
+    {
+     "key": "pdcaas",
+     "value": 0.45,
+     "unit": "none",
+     "quote": "the PDCAAS was 0.43, 0.45, 0.35 and 0.40 for the mushrooms types, respectively"
+    },
+    {
+     "key": "amino_acid_score",
+     "value": 0.61,
+     "unit": "none",
+     "quote": "limiting amino acids in P. ostreatus and A. macrosporus protein were sulphur-containing amino acids with chemical scores of 0.61 and 0.50, respectively"
+    },
+    {
+     "key": "digestibility",
+     "value": 73.4,
+     "unit": "%",
+     "quote": "True protein digestibility values were low (61.4, 73.4, 52.6 and 80.5 for Terfezia claveryi, Pleurotus ostreatus, Tricholoma terrum and Agaricus macrosporus, respectively)"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "dabbour-2002/limiting",
+   "field": "limiting_amino_acid",
+   "value": "Sulphur-containing amino acids (score 0.61)",
+   "record": {
+    "reference_pattern": "Requirements for children; source not named in the abstract",
+    "material": "fruiting_body"
+   },
+   "quote": "limiting amino acids in P. ostreatus and A. macrosporus protein were sulphur-containing amino acids with chemical scores of 0.61 and 0.50, respectively",
+   "locator": "Abstract"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "PDCAAS 0.22 against the rat pattern",
+   "why": "Based on the needs of laboratory rats, not people"
+  }
+ ]
+}

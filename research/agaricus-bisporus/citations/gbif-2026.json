@@ -1,0 +1,16 @@
+{
+  "id": "gbif-2026",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2026-12-23",
+  "findings": [
+    "GBIF API https://api.gbif.org/v1/species/5243447 returns key 5243447, scientificName \"Agaricus bisporus (J.E.Lange) Imbach\", rank SPECIES, taxonomicStatus ACCEPTED, kingdom Fungi, family Agaricaceae, publishedIn \"(1946). Mitt. Naturf. Ges. Luzern 15: 15.\", backbone dataset d7dddbf4-2cf0-4f39-9b2a-bb099caae36c.",
+    "Taxonomy database, not peer-reviewed. The record year 2026 is the read date; the API gives no modified date. The record title carries the name and taxon key; the page itself has no title field."
+  ]
+}

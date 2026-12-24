@@ -1,0 +1,262 @@
+{
+  "structures": [
+    {
+      "name": "mycelium",
+      "description": "A branching network of tube-shaped hyphae. The base of the model is one study, figueroa-melendez-2025: it is the only source here that gives both the width of the hyphae and the distance between septa for the same strain (FGSC9718, called wild type by its authors). Every measurement in this model comes from laboratory strains on laboratory media, not from the food strain Bstr 26, and the page must say so. The other studies are checks, not ingredients: do not blend or average them. Only where the base study is silent (tip compartment, pore, branches, spores) does a part take its size from another study, named in that part.",
+      "from": [
+        "figueroa-melendez-2025/wild-type#hypha_diameter",
+        "figueroa-melendez-2025/wild-type#compartment_length"
+      ],
+      "illustrative": [
+        {
+          "what": "Path of each hypha and how the threads cross",
+          "why": "Follows hero-hyphae-septa-branches.jpg and mycelium-sem.jpg: gently curved threads crossing at many angles. No source measures curvature or spacing."
+        },
+        {
+          "what": "How many hyphae are shown",
+          "why": "Nothing supports a number. Show a small group and say it is a sample of a larger network."
+        },
+        {
+          "what": "Links between neighbouring hyphae",
+          "why": "mycelium-sem.jpg shows fused hyphae (fh) in an older culture, but no verified fact in our files describes them. Leave them out, or show one without a number."
+        },
+        {
+          "what": "Colour",
+          "why": "Draw single hyphae colourless and see-through. The grey, red and green in the micrographs are dyes, tags or electron images, and the brown of septum-light.jpg is the photograph's tint. The orange in slant.jpg and flask.jpg belongs to a whole growth, not one hypha."
+        }
+      ]
+    },
+    {
+      "name": "hyphae",
+      "description": "Long round tubes, 8.46 µm wide in the base study. Checks, not to be mixed in: 7.5 µm (maddi-2012) and 5 to 10 µm for trunk hyphae on agar (lichius-2012). Food biomass is grown in liquid, and no verified width exists for hyphae grown in liquid or for Bstr 26, so the model does not claim to show hyphae as they are in the food.",
+      "from": [
+        "figueroa-melendez-2025/wild-type#hypha_diameter",
+        "maddi-2012/wild-type#hypha_diameter",
+        "lichius-2012/trunk-hypha#hypha_diameter"
+      ],
+      "illustrative": [
+        {
+          "what": "Round cross-section and nearly even width",
+          "why": "The sources give one diameter, which implies a round tube. mycelium-sem.jpg shows round tubes whose width changes slightly along their length."
+        },
+        {
+          "what": "Smooth surface",
+          "why": "mycelium-sem.jpg shows smooth hyphae at this scale. The fibrils in shatkin-1959/wall are seen only under the electron microscope."
+        },
+        {
+          "what": "Total length",
+          "why": "No verified value. Let the hyphae run out of view."
+        }
+      ]
+    },
+    {
+      "name": "tip compartment",
+      "description": "The last stretch of a hypha, from its growing tip back to the nearest septum. It is longer than the compartments behind it: when it reaches 250 µm a new septum starts, about 165 µm behind the tip. Draw it at that moment, 250 µm long with the new septum starting at 165 µm. Both numbers are from delgado-alvarez-2014, a tagged laboratory strain on agar; the base study does not give them.",
+      "from": [
+        "delgado-alvarez-2014/tip-compartment#compartment_length",
+        "delgado-alvarez-2014/new-septum"
+      ],
+      "illustrative": [
+        {
+          "what": "Rounded, slightly tapered tip",
+          "why": "Visible at the arrowheads in hero-hyphae-septa-branches.jpg. The curve is not measured."
+        },
+        {
+          "what": "Structures inside the tip",
+          "why": "No verified fact in our files describes them. Leave them out."
+        }
+      ]
+    },
+    {
+      "name": "compartments",
+      "description": "The cells of the hypha behind the tip, between one septum and the next: 92 µm long in the base study. Check: 93 µm in delgado-alvarez-2014, a separate study with a different strain.",
+      "from": [
+        "figueroa-melendez-2025/wild-type#compartment_length",
+        "delgado-alvarez-2014/septum-spacing#compartment_length"
+      ],
+      "illustrative": [
+        {
+          "what": "Small differences in length from one compartment to the next",
+          "why": "delgado-alvarez-2014 calls the spacing more or less regular, and hero-hyphae-septa-branches.jpg shows some septa closer together. Keep the drawn lengths near 92 µm and label only the measured value."
+        }
+      ]
+    },
+    {
+      "name": "septa and central pore",
+      "description": "Cross-walls dividing the hypha, each with one small hole at its centre through which cytoplasm and organelles, nuclei included, pass. A new septum grows inward from the wall and its pore narrows to about 0.2 µ (shatkin-1959, an electron microscope study of a laboratory strain in liquid culture). At true scale the pore is almost invisible against the width of the hypha: if it is enlarged so that people can see it, say so beside it.",
+      "from": [
+        "delgado-alvarez-2014/septal-pore",
+        "shatkin-1959/pore-size",
+        "delgado-alvarez-2014/new-septum"
+      ],
+      "illustrative": [
+        {
+          "what": "Flat disc at a right angle to the hypha",
+          "why": "Follows septum-light.jpg and hero-hyphae-septa-branches.jpg."
+        },
+        {
+          "what": "Round pore",
+          "why": "septum-pore.jpg shows a ring of protein closing around the centre. The ring is wider than the hole, so do not take the pore's size from it."
+        },
+        {
+          "what": "Septum thickness",
+          "why": "No verified measurement. Draw it thin, as in septum-light.jpg, and print no number."
+        },
+        {
+          "what": "Plugs near the pore",
+          "why": "No verified fact in our files describes them. Leave them out."
+        }
+      ]
+    },
+    {
+      "name": "cell wall",
+      "description": "A layer around the whole hypha. It contains chitin, and under the electron microscope its outer surface is a dense mesh of fibrils.",
+      "from": [
+        "shatkin-1959/wall"
+      ],
+      "illustrative": [
+        {
+          "what": "Wall thickness",
+          "why": "No verified measurement, so print no number. Draw a thin layer, as in wall-tem.jpg, which shows a six-hour-old germling and not a mature hypha."
+        },
+        {
+          "what": "Layers in the wall",
+          "why": "wall-tem.jpg shows a pale band with a thin darker line outside it, but its source does not name layers. Draw one layer."
+        }
+      ]
+    },
+    {
+      "name": "hyphal contents",
+      "description": "In a cut view, a plain filling inside the wall that continues through the septal pores.",
+      "from": [
+        "delgado-alvarez-2014/septal-pore"
+      ],
+      "illustrative": [
+        {
+          "what": "Filled, grainy interior",
+          "why": "Seen in septum-light.jpg and wall-tem.jpg."
+        },
+        {
+          "what": "Nuclei",
+          "why": "The sources say nuclei pass through the pores, and conidia are said to hold several, but no size or number is verified. Leave them out, or mention them in words only."
+        }
+      ]
+    },
+    {
+      "name": "side branches",
+      "description": "Hyphae growing out of the side of a leading hypha. Draw them 143 µm apart, the spacing measured along leading hyphae at the edge of a wild-type colony (shomin-levi-2017). Check: echauri-espinosa-2012 counted 0.3 branches per 100 µm, but only in the first 100 µm behind the tip. That is a different measurement, so do not convert one into the other. The base study does not give branching.",
+      "from": [
+        "shomin-levi-2017/branch-spacing",
+        "echauri-espinosa-2012/wild-type#branch_frequency"
+      ],
+      "illustrative": [
+        {
+          "what": "Angle of each branch",
+          "why": "Not measured. Follow colony-edge.jpg, where branches leave at a sharp angle and lean the way the colony grows; a few in hero-hyphae-septa-branches.jpg stand nearly upright."
+        },
+        {
+          "what": "Branches thinner than the parent hypha",
+          "why": "Seen in colony-edge.jpg and mycelium-sem.jpg. No verified ratio, so do not label a width."
+        },
+        {
+          "what": "Side of the hypha each branch grows from",
+          "why": "No pattern is described. Vary it, as in colony-edge.jpg."
+        }
+      ]
+    },
+    {
+      "name": "aerial hyphae and conidiophores",
+      "description": "Hyphae that grow upright, away from the surface, then branch and begin to bud at their tips, forming spores. In the Wild-Type form these carry straight chains of conidia; draw that form, not the wrapped or clustered forms found in some wild strains. Show this as a separate spore-forming view, not as part of the food biomass.",
+      "from": [
+        "krach-2022/conidiophore",
+        "krach-2022/conidial-chains",
+        "carrillo-2017/macroconidia"
+      ],
+      "illustrative": [
+        {
+          "what": "Branching pattern",
+          "why": "Follows conidiophore.jpg (strain FGSC2489) and conidia-chains-sem.jpg."
+        },
+        {
+          "what": "Height and width of the aerial hypha",
+          "why": "No verified value in our files. Draw it thinner than the trunk hyphae, as in conidia-chains-sem.jpg, and do not label a size."
+        },
+        {
+          "what": "Number of branches",
+          "why": "Not measured. Draw a few."
+        }
+      ]
+    },
+    {
+      "name": "chains of macroconidia",
+      "description": "Spores joined end to end at the tips of the aerial hyphae. Constrictions between the cells tighten until the ripe spores separate, so draw the chain as beads with narrow necks between them. The bead size is the 4.9 µm average of bowman-2012, which does not say which kind of conidia it measured.",
+      "from": [
+        "krach-2022/conidial-chains",
+        "krach-2022/conidiophore",
+        "carrillo-2017/macroconidia",
+        "bowman-2012/wild-type-conidia#conidium_diameter"
+      ],
+      "illustrative": [
+        {
+          "what": "Number of spores in a chain",
+          "why": "Not measured. conidia-chains-sem.jpg and conidia-chains-fluor.jpg show chains of several spores."
+        },
+        {
+          "what": "Chains that fork",
+          "why": "Seen in conidia-chains-sem.jpg."
+        },
+        {
+          "what": "How narrow the necks are",
+          "why": "Not measured. Follow the necks in conidia-chains-sem.jpg. carrillo-2017 says they tighten with time, but not by how much."
+        }
+      ]
+    },
+    {
+      "name": "single conidia",
+      "description": "Conidia, 4.9 µm across on average (bowman-2012, wild-type strain 74A on agar, a laboratory strain; the paper does not say which kind of conidia). carrillo-2017 says the mature conidia that separate from aerial hyphae hold several nuclei.",
+      "from": [
+        "bowman-2012/wild-type-conidia#conidium_diameter",
+        "carrillo-2017/macroconidia"
+      ],
+      "illustrative": [
+        {
+          "what": "Round to slightly oval shape",
+          "why": "Follows conidia-light.jpg. Only one average diameter is verified, so do not label a length and a width."
+        },
+        {
+          "what": "Size differences between spores",
+          "why": "conidia-light.jpg shows larger and smaller spores, but we hold no verified range. Draw them all close to the average."
+        },
+        {
+          "what": "Smooth surface",
+          "why": "Follows conidia-chains-sem.jpg."
+        },
+        {
+          "what": "Colour",
+          "why": "A single spore has no verified colour. The mass of spores is orange in slant.jpg: tint them pale orange only when many are shown together, and say why."
+        }
+      ]
+    },
+    {
+      "name": "microconidia",
+      "description": "Smaller spores with one nucleus that form directly on hyphae, usually under stress. Optional: if shown, put a few on one hypha in the spore-forming view, clearly smaller than the macroconidia.",
+      "from": [
+        "shomin-levi-2017/conidia-kinds"
+      ],
+      "illustrative": [
+        {
+          "what": "Size",
+          "why": "No verified measurement. Draw them smaller than the macroconidia, which is the verified fact, and do not label a size."
+        },
+        {
+          "what": "Oval shape, budding from the side of the hypha",
+          "why": "Follows microconidia.jpg, from a laboratory strain growing on grass roots."
+        },
+        {
+          "what": "Arthroconidia, the third kind of spore",
+          "why": "The same fact names them, but we have no open image and no size. Leave them out."
+        }
+      ]
+    }
+  ]
+}

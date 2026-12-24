@@ -1,0 +1,168 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://hb.diva-portal.org/smash/get/diva2:1787635/FULLTEXT01",
+  "sets": {
+    "wang-2023/protein": {
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "record": {
+        "material": "mycelium",
+        "basis": "dry_weight",
+        "strain_or_product": "A. oryzae var. oryzae CBS 819.72; washed, freeze-dried biomass grown on 30 g/l glucose and 5 g/l yeast extract in a 4-L bubble column bioreactor, 24 h",
+        "protein_method": "total amino acids by LC/MS after acid hydrolysis",
+        "nitrogen_factor": "not used; sum of amino acids"
+      },
+      "rows": {
+        "protein": {
+          "value": 37.9,
+          "unit": "g/100 g dry mass",
+          "sd": 0.48,
+          "quote": "Total amino acid (g/100 g dry mass), Aspergillus oryzae: 37.90 ± 0.48"
+        }
+      }
+    },
+    "wang-2023/amino": {
+      "material": "mycelium",
+      "basis": "per_100g_protein",
+      "record": {
+        "material": "mycelium",
+        "basis": "per_100g_protein",
+        "strain_or_product": "A. oryzae var. oryzae CBS 819.72; washed, freeze-dried biomass grown on 30 g/l glucose and 5 g/l yeast extract in a 4-L bubble column bioreactor, 24 h",
+        "hydrolysis_method": "acid hydrolysis in HCl (4 ml of 12 M HCl plus 4 ml water) under nitrogen, 110 °C, 24 h, LC/MS; tryptophan not quantified; asparagine and glutamine co-determined with aspartic and glutamic acid"
+      },
+      "rows": {
+        "histidine": {
+          "value": 2.84,
+          "unit": "% of total AA",
+          "sd": 0.35,
+          "quote": "Histidine: 2.84 ± 0.35"
+        },
+        "leucine": {
+          "value": 7.54,
+          "unit": "% of total AA",
+          "sd": 0.18,
+          "quote": "Leucine: 7.54 ± 0.18"
+        },
+        "isoleucine": {
+          "value": 4.92,
+          "unit": "% of total AA",
+          "sd": 0.15,
+          "quote": "Isoleucine: 4.92 ± 0.15"
+        },
+        "lysine": {
+          "value": 9.82,
+          "unit": "% of total AA",
+          "sd": 0.09,
+          "quote": "Lysine: 9.82 ± 0.09"
+        },
+        "methionine": {
+          "value": 1.06,
+          "unit": "% of total AA",
+          "sd": 0.26,
+          "quote": "Methionine: 1.06 ± 0.26"
+        },
+        "phenylalanine": {
+          "value": 4.08,
+          "unit": "% of total AA",
+          "sd": 0.11,
+          "quote": "Phenylalanine: 4.08 ± 0.11"
+        },
+        "threonine": {
+          "value": 5.53,
+          "unit": "% of total AA",
+          "sd": 0.15,
+          "quote": "Threonine: 5.53 ± 0.15"
+        },
+        "valine": {
+          "value": 5.29,
+          "unit": "% of total AA",
+          "sd": 0.12,
+          "quote": "Valine: 5.29 ± 0.12"
+        },
+        "total_essential": {
+          "value": 41.07,
+          "unit": "% of total AA",
+          "sd": 1.43,
+          "quote": "%EAA: 41.07 ± 1.43"
+        },
+        "glycine": {
+          "value": 5.43,
+          "unit": "% of total AA",
+          "sd": 0.28,
+          "quote": "Glycine: 5.43 ± 0.28"
+        },
+        "alanine": {
+          "value": 7.92,
+          "unit": "% of total AA",
+          "sd": 0.36,
+          "quote": "Alanine: 7.92 ± 0.36"
+        },
+        "arginine": {
+          "value": 5.98,
+          "unit": "% of total AA",
+          "sd": 0.22,
+          "quote": "Arginine: 5.98 ± 0.22"
+        },
+        "cysteine": {
+          "value": 0.44,
+          "unit": "% of total AA",
+          "sd": 0.35,
+          "quote": "Cysteine: 0.44 ± 0.35"
+        },
+        "glutamic_acid": {
+          "value": 14.3,
+          "unit": "% of total AA",
+          "sd": 0.45,
+          "quote": "Glutamic acid: 14.3 ± 0.45"
+        },
+        "aspartic_acid": {
+          "value": 9.75,
+          "unit": "% of total AA",
+          "sd": 0.29,
+          "quote": "Aspartic acid: 9.75 ± 0.29"
+        },
+        "proline": {
+          "value": 4.51,
+          "unit": "% of total AA",
+          "sd": 0.18,
+          "quote": "Proline: 4.51 ± 0.18"
+        },
+        "serine": {
+          "value": 5.27,
+          "unit": "% of total AA",
+          "sd": 0.09,
+          "quote": "Serine: 5.27 ± 0.09"
+        },
+        "tyrosine": {
+          "value": 5.33,
+          "unit": "% of total AA",
+          "sd": 0.29,
+          "quote": "Tyrosine: 5.33 ± 0.29"
+        }
+      }
+    },
+    "wang-2023/accessibility": {
+      "material": "mycelium",
+      "basis": "not_applicable",
+      "record": {
+        "material": "mycelium",
+        "basis": "not_applicable",
+        "strain_or_product": "A. oryzae var. oryzae CBS 819.72; washed, freeze-dried biomass grown on 30 g/l glucose and 5 g/l yeast extract in a 4-L bubble column bioreactor, 24 h",
+        "reference_pattern": "not stated",
+        "age_group": "not stated",
+        "digestibility_method": "in vitro amino acid accessibility: modified static INFOGEST 2.0 digestion (reduced salivary amylase and pancreatin); total amino acids of the digest passing a 0.22 µm filter, minus digestion blank, over initial total amino acids",
+        "subjects": "none (in vitro), n = 3",
+        "funding": "FORMAS Swedish Research Council (Project number: 2021–02458)"
+      },
+      "rows": {
+        "digestibility": {
+          "value": 92.82,
+          "unit": "%",
+          "sd": 0.46,
+          "quote": "Aspergillus oryzae, Accessible total amino acid (%): 92.82 ± 0.46"
+        }
+      }
+    }
+  },
+  "facts": {}
+}

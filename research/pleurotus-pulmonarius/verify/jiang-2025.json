@@ -1,0 +1,184 @@
+{
+  "reader": "verifier (second reader, blind)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11989227/fullTextXML",
+  "sets": {
+    "jiang-2025/composition": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "dry_weight",
+        "strain_or_product": "Pleurotus pulmonarius X21185, wild strain from Tibet; cultivated fruiting bodies dried to a constant weight at 50 °C",
+        "protein_method": "total nitrogen by the Kjeldahl method, total protein then calculated",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "moisture": {
+          "value": 9.5,
+          "unit": "g/100 g",
+          "quote": "Moisture (g) (dry) | 9.50 | 6.46 | 9.16 | 11.40 | -"
+        },
+        "protein": {
+          "value": 26.3,
+          "unit": "g/100 g",
+          "quote": "Crude protein (g) | 26.30 | 17.06 | 19.15 | 28.50 | 12.04"
+        },
+        "fat": {
+          "value": 1.3,
+          "unit": "g/100 g",
+          "quote": "Fat(g) | 1.30 | 1.21 | 0.56 | 1.40 | 8.60"
+        },
+        "fibre": {
+          "value": 41.8,
+          "unit": "g/100 g",
+          "quote": "Dietary fiber (g) | 41.80 | 23.63 | 27.50 | 34.00 | 0"
+        },
+        "ash": {
+          "value": 8,
+          "unit": "g/100 g",
+          "quote": "Ash (g) | 8.00 | 7.82 | 6.40 | 10.20 | 0.90"
+        },
+        "sodium": {
+          "value": 16.1,
+          "unit": "mg/100 g",
+          "quote": "Na (mg) | 16.10 | - | - | 13.00 | 131.50"
+        }
+      }
+    },
+    "jiang-2025/amino-acids": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "dry_weight",
+        "strain_or_product": "Pleurotus pulmonarius X21185, wild strain from Tibet; cultivated fruiting bodies dried to a constant weight at 50 °C",
+        "hydrolysis_method": "6 mol/L HCl and 5 mg/mL phenol at 110 °C for 22 h; automatic amino acid analyzer (L-8900, Hitachi)"
+      },
+      "rows": {
+        "isoleucine": {
+          "value": 0.57,
+          "unit": "g/100 g",
+          "quote": "Ile | 0.57 | 0.53 | 0.49 | 0.65"
+        },
+        "valine": {
+          "value": 0.98,
+          "unit": "g/100 g",
+          "quote": "Val | 0.98 | 0.83 | 0.93 | 0.64"
+        },
+        "lysine": {
+          "value": 1.29,
+          "unit": "g/100 g",
+          "quote": "Lys | 1.29 | 0.10 | 1.16 | 0.85"
+        },
+        "leucine": {
+          "value": 1.17,
+          "unit": "g/100 g",
+          "quote": "Leu | 1.17 | 1.23 | 1.02 | 1.05"
+        },
+        "phenylalanine": {
+          "value": 0.82,
+          "unit": "g/100 g",
+          "quote": "Phe | 0.82 | 0.61 | 0.69 | 0.65"
+        },
+        "threonine": {
+          "value": 1.03,
+          "unit": "g/100 g",
+          "quote": "Thr | 1.03 | 0.78 | 0.93 | 0.59"
+        },
+        "arginine": {
+          "value": 1.33,
+          "unit": "g/100 g",
+          "quote": "Arg | 1.33 | 0.11 | 0.89 | 0.74"
+        },
+        "histidine": {
+          "value": 0.5,
+          "unit": "g/100 g",
+          "quote": "His | 0.50 | 0.35 | 0.41 | 0.27"
+        },
+        "tyrosine": {
+          "value": 0.43,
+          "unit": "g/100 g",
+          "quote": "Tyr | 0.43 | 0.58 | 0.4 | 0.50"
+        },
+        "alanine": {
+          "value": 1.24,
+          "unit": "g/100 g",
+          "quote": "Ala | 1.24 | 0.14 | 1.14 | 0.66"
+        },
+        "proline": {
+          "value": 0.86,
+          "unit": "g/100 g",
+          "quote": "Pro | 0.86 | 0.71 | 0.78 | 0.34"
+        },
+        "serine": {
+          "value": 1.15,
+          "unit": "g/100 g",
+          "quote": "Ser | 1.15 | 0.75 | 1.08 | 0.91"
+        },
+        "glutamic_acid": {
+          "value": 4.68,
+          "unit": "g/100 g",
+          "quote": "Glu | 4.68 | 2.31 | 3.81 | 1.59"
+        },
+        "glycine": {
+          "value": 0.98,
+          "unit": "g/100 g",
+          "quote": "Gly | 0.98 | 0.87 | 0.99 | 0.39"
+        },
+        "aspartic_acid": {
+          "value": 2.17,
+          "unit": "g/100 g",
+          "quote": "Asp | 2.17 | 1.47 | 1.72 | 1.21"
+        },
+        "methionine": {
+          "value": null,
+          "text": "not detected",
+          "unit": "g/100 g",
+          "quote": "Met | - | - | - | 0.33 (\"-: Not detected.\")"
+        },
+        "tryptophan": {
+          "value": null,
+          "text": "not detected",
+          "unit": "g/100 g",
+          "quote": "Trp | - | - | - | 0.19 (\"-: Not detected.\")"
+        },
+        "cysteine": {
+          "value": null,
+          "text": "not detected",
+          "unit": "g/100 g",
+          "quote": "Cys | - | - | - | 0.50 (\"-: Not detected.\")"
+        },
+        "total_essential": {
+          "value": 5.86,
+          "unit": "g/100 g",
+          "quote": "EAAs (essential amino acids) | 5.86 | 4.08 | 5.22 | 4.93"
+        },
+        "total": {
+          "value": 19.2,
+          "unit": "g/100 g",
+          "quote": "TAA (total amino acid) | 19.20 | 11.37 | 16.4 | 12.04"
+        }
+      }
+    }
+  },
+  "facts": {
+    "jiang-2025/shape": {
+      "found": true,
+      "value": "Cap semi-circular, scalloped, kidney-shaped, shell-shaped or round, centre slightly depressed, surface smooth; gills somewhat dense, short, extended and of varying length; stem short or absent, often at the side; flesh tough (one wild Tibetan strain, X21185, wild and cultivated fruiting bodies)",
+      "record": {
+        "structure": "fruiting body (cap, gills, stem)"
+      },
+      "quote": "The pileus was semi-circular, scalloped, kidney-shaped, shell-shaped, or round. The edges of the lamellae initially curled inward, but later flattened out. The center was slightly depressed or had a slightly stipe appearance, was white, and had a smooth surface. The gills were somewhat dense, short, extended, and varied in length. The stem was short or absent, and often found on the side. The flesh was tough and white to milky white (Figure 1a).",
+      "agrees": true
+    },
+    "jiang-2025/colour": {
+      "found": true,
+      "value": "This wild strain (X21185) is white, flesh white to milky white; P. pulmonarius is generally a non-white colour",
+      "record": {
+        "structure": "fruiting body colour"
+      },
+      "quote": "The appearance of traditional P. pulmonarius is generally displayed as a non-white color. Therefore, this wild strain (X21185) was preliminarily identified as a novel P. pulmonarius species according to the color of appearance.",
+      "agrees": true
+    }
+  }
+}

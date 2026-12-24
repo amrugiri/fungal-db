@@ -1,0 +1,73 @@
+{
+  "reader": "verifier (final reading of the wording); earlier reading of the numbers: verifier (second reader, blind)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8622265/fullTextXML",
+  "sets": {
+    "zhang-2021-drying/fresh-umami": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "method": "1 g of mushroom powder extracted with 50 mL of hydrochloric acid (0.10 mol/L) at 25 °C for 45 min; L-8900 high-speed amino acid analyzer (Hitachi)"
+      },
+      "rows": {
+        "aspartic_acid": {
+          "value": 0.56,
+          "unit": "mg/g",
+          "sd": 0.01,
+          "quote": "Table 3, column F: Asp 0.56 ± 0.01"
+        },
+        "glutamic_acid": {
+          "value": 3.33,
+          "unit": "mg/g",
+          "sd": 0.02,
+          "quote": "Table 3, column F: Glu 3.33 ± 0.02"
+        }
+      },
+      "record_agrees": true
+    },
+    "zhang-2021-drying/hot-air-dried-umami": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "method": "1 g of mushroom powder extracted with 50 mL of hydrochloric acid (0.10 mol/L) at 25 °C for 45 min; L-8900 high-speed amino acid analyzer (Hitachi)"
+      },
+      "rows": {
+        "aspartic_acid": {
+          "value": 0.1,
+          "unit": "mg/g",
+          "sd": 0.01,
+          "quote": "Table 3, column HAD: Asp 0.10 ± 0.01"
+        },
+        "glutamic_acid": {
+          "value": 3.26,
+          "unit": "mg/g",
+          "sd": 0.01,
+          "quote": "Table 3, column HAD: Glu 3.26 ± 0.01"
+        }
+      },
+      "record_agrees": true
+    },
+    "zhang-2021-drying/sun-dried-umami": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "method": "1 g of mushroom powder extracted with 50 mL of hydrochloric acid (0.10 mol/L) at 25 °C for 45 min; L-8900 high-speed amino acid analyzer (Hitachi)"
+      },
+      "rows": {
+        "aspartic_acid": {
+          "value": 0.1,
+          "unit": "mg/g",
+          "sd": 0.001,
+          "quote": "Table 3, column ND: Asp 0.10 ± 0.001"
+        },
+        "glutamic_acid": {
+          "value": 2.76,
+          "unit": "mg/g",
+          "sd": 0.003,
+          "quote": "Table 3, column ND: Glu 2.76 ± 0.003"
+        }
+      },
+      "record_agrees": true
+    }
+  },
+  "facts": {}
+}

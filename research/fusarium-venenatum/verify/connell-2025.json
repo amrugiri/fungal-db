@@ -1,0 +1,40 @@
+{
+  "reader": "second reader (blind), claude-opus-5-6",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11934581/fullTextXML",
+  "sets": {},
+  "facts": {
+    "connell-2025/strain": {
+      "found": true,
+      "value": "F. venenatum ATCC 20334, A3/5, acquired from Marlow Foods Ltd; the wild type",
+      "record": {
+        "collection": "ATCC",
+        "number": "20334 (A3/5)",
+        "used_for": "wild type in this study; the Quorn mycoprotein production strain"
+      },
+      "quote": "F. venenatum (ATCC 20334, A3/5) was acquired from Marlow Foods Ltd, and hereafter, will be referred to as wild-type (WT).",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    },
+    "connell-2025/branching": {
+      "found": true,
+      "value": "The F. venenatum A3/5 strain is sparsely branched. Highly branched mutants (C-variants) appear during commercial fermentation campaigns and have excessive and irregular hyphal branching.",
+      "record": {
+        "structure": "hyphae (hyphal branching)"
+      },
+      "quote": "The combination of the sparsely branched F. venenatum A3/5 strain and the production process results in the formation of biomass with a desirable meat-like texture and composition",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    },
+    "connell-2025/c-variants": {
+      "found": true,
+      "value": "Highly branched mutants (C-variants) appear in each fermentation campaign, which can run only for a limited time, usually 4-6 weeks",
+      "record": {
+        "form": "mycelial biomass",
+        "process": "controlled continuous flow fermentation"
+      },
+      "quote": "This limits the efficiency and capacity of production, and each fermentation campaign can only run for a limited time (usually 4–6 weeks) before having to be stopped [3].",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    }
+  }
+}

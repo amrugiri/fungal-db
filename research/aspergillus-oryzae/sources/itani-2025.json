@@ -1,0 +1,52 @@
+{
+  "source": {
+    "id": "itani-2025",
+    "kind": "journal",
+    "authors": "Itani A, Motomura H, Oda K, Yamashita H, Sakai K, Kusumoto K, Shigeto S, Ichikawa T, Mubarak HM, Fukuma T, Katayama T, Maruyama J, Masuo S, Takaya N, Takeshita N",
+    "year": 2025,
+    "title": "The increase in cell volume and nuclear number of the koji-fungus Aspergillus oryzae contributes to its high enzyme productivity",
+    "venue": "eLife 14: RP107043",
+    "doi": "10.7554/eLife.107043",
+    "url": "https://doi.org/10.7554/eLife.107043",
+    "access": "full_text",
+    "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12456952/fullTextXML",
+    "funding": "Japanese Ministry of Education, Culture, Sports, Science and Technology, and others; one author is employed by a koji starter maker"
+  },
+  "sets": [],
+  "facts": [
+    {
+      "id": "itani-2025/thick-hyphae",
+      "field": "morphology",
+      "value": "In some strains, RIB40 among them, hyphae thicken as the culture ages: cell volume grows tenfold and a cell can hold more than 200 nuclei",
+      "record": {
+        "structure": "hyphae and nuclei"
+      },
+      "quote": "over time in culture, hyphae become thicker, resulting in a tenfold increase in cell volume, and the number of nuclei in hyphal cells also increases tenfold, exceeding 200 … In A. oryzae some strains, hyphae grow about three times thicker and contain roughly ten times more nuclei than the initial hyphae",
+      "locator": "Abstract; Discussion; RIB40 in Results"
+    },
+    {
+      "id": "itani-2025/width",
+      "field": "morphology",
+      "value": "In strains whose nuclei multiply, hyphae often grow thicker than 10 µm",
+      "record": {
+        "structure": "hyphae"
+      },
+      "quote": "Strains without an increase in nuclear number had hyphae with diameters ranging from 2 to 7 μm, while strains with an increase in nuclear number had some hyphae of similar thickness but often exhibited thicker hyphae exceeding 10 μm (Figure 1F).",
+      "locator": "Results, text on Figure 1F"
+    },
+    {
+      "id": "itani-2025/common-name",
+      "field": "common_name",
+      "value": "Koji-fungus",
+      "record": {},
+      "quote": "The koji-fungus Aspergillus oryzae, traditionally used in Japanese brewing and fermentation for over a thousand years",
+      "locator": "Abstract"
+    }
+  ],
+  "rejected": [
+    {
+      "what": "Hyphal width of 2 to 7 µm as a measurement of A. oryzae",
+      "why": "The range covers several strains and species of Aspergillus together, so it is kept as a description only."
+    }
+  ]
+}

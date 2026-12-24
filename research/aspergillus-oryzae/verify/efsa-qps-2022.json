@@ -1,0 +1,13 @@
+{
+  "reader": "verifier (second reader, blind); facts re-read against the source, with the draft open, in a final wording read (Claude agent)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8792879/fullTextXML",
+  "sets": {},
+  "facts": {
+    "efsa-qps-2022/not-qps": {
+      "found": true,
+      "value": "Filamentous fungi are excluded from the QPS assessments; the A. oryzae strains notified are listed with \"No\" for previous QPS status and \"No\" for assessed in this statement",
+      "quote": "Filamentous fungi, bacteriophages, Streptomycetes, Oomycetes, Enterococcus faecium, Escherichia coli and recently also Clostridium butyricum (EFSA BIOHAZ Panel, 2020) are excluded from the QPS assessments based on an ambiguous taxonomic position or the possession of potentially harmful traits.",
+      "agrees": true
+    }
+  }
+}

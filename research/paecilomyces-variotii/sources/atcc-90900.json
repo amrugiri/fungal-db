@@ -1,0 +1,40 @@
+{
+ "source": {
+  "id": "atcc-90900",
+  "kind": "catalogue",
+  "authors": "ATCC",
+  "year": 2026,
+  "title": "Byssochlamys spectabilis (Udagawa et Suzuki) Houbraken et Samson, ATCC 90900",
+  "venue": "ATCC online catalogue, read 2026-12-23",
+  "doi": null,
+  "url": "https://www.atcc.org/products/90900",
+  "access": "full_text",
+  "read_at": "https://www.atcc.org/products/90900",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "atcc-90900/strain",
+   "field": "strain",
+   "value": "ATCC 90900 (= CBS 101075), type strain of Byssochlamys spectabilis, from a heat-processed fruit drink in Tokyo",
+   "record": {
+    "collection": "ATCC",
+    "number": "ATCC 90900",
+    "used_for": "type strain, for research"
+   },
+   "quote": "Strain designation SUM 3030 [CBS 101075] Type strain Yes Isolation source Heat-processed fruit beverage Geographical isolation Japan; Tokyo",
+   "locator": "Product details"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "DSM 1808 (DSMZ catalogue, listed as P. variotii)",
+   "why": "DSMZ's own notes on the same page call it 'Byssochlamys fulva', a different species."
+  },
+  {
+   "what": "DSM 1961 = ATCC 18502 = NRRL 1115, listed by DSMZ as P. variotii and by ATCC as B. spectabilis",
+   "why": "houbraken-2020 and visagie-2024 list this strain as the ex-type or ex-epitype of another species, P. divaricatus."
+  }
+ ]
+}

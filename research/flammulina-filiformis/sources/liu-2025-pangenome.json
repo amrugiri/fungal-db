@@ -1,0 +1,37 @@
+{
+ "source": {
+  "id": "liu-2025-pangenome",
+  "kind": "journal",
+  "authors": "Liu F, Ma XB, Han B, Wang B, Xu JP, Cao B, Ling ZL, He MQ, Zhu XY, Zhao RL",
+  "year": 2025,
+  "title": "Pan-genome analysis reveals genomic variations during enoki mushroom domestication, with emphasis on genetic signatures of cap color and stipe length",
+  "venue": "Journal of Advanced Research 75, 199-212",
+  "doi": "10.1016/j.jare.2024.11.005",
+  "url": "https://doi.org/10.1016/j.jare.2024.11.005",
+  "access": "full_text",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12536602/",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "liu-2025-pangenome/name-enoki",
+   "field": "common_name",
+   "value": "Enoki mushroom, winter mushroom, gold needle mushroom",
+   "record": {},
+   "quote": "The enoki mushroom, Flammulina filiformis, is also called winter mushroom or gold needle mushroom (Z.W. Ge, X.B. Liu & Zhu L. Yang) P.M. Wang, Y.C. Dai, E. Horak & Zhu L. Yang.",
+   "locator": "Introduction, first paragraph"
+  },
+  {
+   "id": "liu-2025-pangenome/white-long",
+   "field": "morphology",
+   "value": "The natural form has a yellow cap and a fairly short stem; domestication led to a white-capped, long-stemmed variety",
+   "record": {
+    "structure": "cap and stem"
+   },
+   "quote": "In its natural state, F. filiformis exhibits a yellow cap color with a relatively short stipe, but domestication has resulted in the emergence of a white cap and long stipe variety [12].",
+   "locator": "Introduction, first paragraph"
+  }
+ ],
+ "rejected": []
+}

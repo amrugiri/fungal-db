@@ -1,0 +1,113 @@
+{
+ "source": {
+  "id": "ha-2013",
+  "kind": "journal",
+  "authors": "Ha TM, Choi JI, Jeon DH, Ju YC, Shin PG",
+  "year": 2013,
+  "title": "Characteristics and breeding of a new variety Pleurotus eryngii, Gonji No. 8",
+  "venue": "Journal of Mushroom 11(2), 82-86",
+  "doi": "10.14480/jm.2013.11.2.082",
+  "url": "https://doi.org/10.14480/jm.2013.11.2.082",
+  "access": "full_text",
+  "read_at": "https://koreascience.or.kr/article/JAKO201307954512283.pdf",
+  "funding": null
+ },
+ "sets": [
+  {
+   "id": "ha-2013/gonji-8-stem",
+   "kind": "texture",
+   "material": "stem",
+   "basis": "not_applicable",
+   "locator": "Table 6, row Gonji No.8 (the text calls column 'Strength' hardness)",
+   "record": {
+    "preparation": "Stem tissue, cultivar Gonji No. 8; raw or cooked not stated",
+    "instrument": "COMPAC-100 rheometer, Sun Scientific",
+    "test_settings": "not stated",
+    "comparison_samples": "cultivar Keunneutari No. 2"
+   },
+   "rows": [
+    {
+     "key": "springiness",
+     "value": 92.9,
+     "unit": "%",
+     "sd": 3.5,
+     "quote": "Gonji No.8 92.9±3.5 90.7±4.3 913±232 85,287±23,610 8,432±2,193"
+    },
+    {
+     "key": "cohesiveness",
+     "value": 90.7,
+     "unit": "%",
+     "sd": 4.3,
+     "quote": "Gonji No.8 92.9±3.5 90.7±4.3 913±232 85,287±23,610 8,432±2,193"
+    },
+    {
+     "key": "chewiness",
+     "value": 913,
+     "unit": "g",
+     "sd": 232,
+     "quote": "Gonji No.8 92.9±3.5 90.7±4.3 913±232 85,287±23,610 8,432±2,193"
+    },
+    {
+     "key": "hardness",
+     "value": 8432,
+     "unit": "g/cm²",
+     "sd": 2193,
+     "quote": "Gonji No.8 92.9±3.5 90.7±4.3 913±232 85,287±23,610 8,432±2,193"
+    }
+   ]
+  },
+  {
+   "id": "ha-2013/keunneutari-2-stem",
+   "kind": "texture",
+   "material": "stem",
+   "basis": "not_applicable",
+   "locator": "Table 6, row Keunneutari No.2 (the text calls column 'Strength' hardness)",
+   "record": {
+    "preparation": "Stem tissue, cultivar Keunneutari No. 2; raw or cooked not stated",
+    "instrument": "COMPAC-100 rheometer, Sun Scientific",
+    "test_settings": "not stated",
+    "comparison_samples": "cultivar Gonji No. 8"
+   },
+   "rows": [
+    {
+     "key": "springiness",
+     "value": 93.6,
+     "unit": "%",
+     "quote": "Keunneutari No.2 93.6°æ2.6 90.8±3.6 680±184 63,947±18,213 4,122±1,126"
+    },
+    {
+     "key": "cohesiveness",
+     "value": 90.8,
+     "unit": "%",
+     "sd": 3.6,
+     "quote": "Keunneutari No.2 93.6°æ2.6 90.8±3.6 680±184 63,947±18,213 4,122±1,126"
+    },
+    {
+     "key": "chewiness",
+     "value": 680,
+     "unit": "g",
+     "sd": 184,
+     "quote": "Keunneutari No.2 93.6°æ2.6 90.8±3.6 680±184 63,947±18,213 4,122±1,126"
+    },
+    {
+     "key": "hardness",
+     "value": 4122,
+     "unit": "g/cm²",
+     "sd": 1126,
+     "quote": "Keunneutari No.2 93.6°æ2.6 90.8±3.6 680±184 63,947±18,213 4,122±1,126"
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "rejected": [
+  {
+   "what": "Table 4, stem and cap sizes",
+   "why": "the table prints no unit; Ha 2014 gives sizes with units"
+  },
+  {
+   "what": "Table 6, brittleness",
+   "why": "no field for it; the text (82,287 g) and the table (85,287 g) also disagree"
+  }
+ ]
+}

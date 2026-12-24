@@ -1,0 +1,55 @@
+{
+  "reader": "claude-opus-5-6, blind second reader",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10179115/fullTextXML",
+  "sets": {
+    "armas-2023/dimensions-pob": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "P. ostreatus PoB (wild strain), Universidad Autónoma Chapingo",
+        "conditions": "Wheat straw, incubated at 25 °C in the dark, then 12 h light/12 h darkness at room temperature and 80–90% humidity; about 38 days to fruiting bodies; harvested when the pileus was fully extended",
+        "method": "Measured on harvested fruiting bodies; measuring tool not stated"
+      },
+      "rows": {
+        "stem_diameter": {
+          "value": 9.022,
+          "unit": "mm",
+          "quote": "PoB | 36.6 ± 0.89 a | 9.022 ± 1.11 a | 75.82 ± 6.16 a | 27.58 ± 3.56 a | 26.33 ±6.01 a | 4.4146 ± 1.26 a"
+        },
+        "stem_length": {
+          "value": 75.82,
+          "unit": "mm",
+          "quote": "PoB | 36.6 ± 0.89 a | 9.022 ± 1.11 a | 75.82 ± 6.16 a | 27.58 ± 3.56 a | 26.33 ±6.01 a | 4.4146 ± 1.26 a"
+        },
+        "cap_diameter": {
+          "value": 27.58,
+          "unit": "mm",
+          "quote": "PoB | 36.6 ± 0.89 a | 9.022 ± 1.11 a | 75.82 ± 6.16 a | 27.58 ± 3.56 a | 26.33 ±6.01 a | 4.4146 ± 1.26 a"
+        }
+      }
+    }
+  },
+  "facts": {
+    "armas-2023/cap-and-gills": {
+      "found": true,
+      "value": "Caps (PoB and T7 strains) funnel-shaped and whitish; gills decurrent and thin, slightly tight with lamellae",
+      "quote": "The obtained pilei were funnel-shaped and whitish in color; the blades were decurrent and thin, slightly tight with lamellae (Figure 4b).",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    },
+    "armas-2023/mycelium-structure": {
+      "found": true,
+      "value": "Mycelium shows septa, branches (ramifications) and clamp connections (fibula), not differing between strains; toxocyst-like structures (capitate cystidia) are also present in the wild strain",
+      "quote": "According to the observations of the mycelium, structures such as septa, ramifications, and fibula (Figure 7a, panels b’,f’,h’,j’, indicated with thin arrows) did not differ between the strains.",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    },
+    "armas-2023/cystidia": {
+      "found": true,
+      "value": "Ovoid cystidia with a capitate apex, in great abundance on the fruiting body regions examined by SEM; pileo-, caulo-, pleuro- and cheilocystidia shown",
+      "quote": "SEM imaging of PoB and T7 strain samples, captured structures in the form of ovoid cystidia with a capitate apex in great abundance (Figure 5, indicated with arrows).",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    }
+  }
+}

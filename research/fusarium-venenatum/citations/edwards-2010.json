@@ -1,0 +1,19 @@
+{
+  "id": "edwards-2010",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2026-12-23",
+  "findings": [
+    "Crossref record found by DOI, type journal-article; no update-to or updated-by, and the updates:<doi> filter returns 0 items.",
+    "This is a meeting abstract, not a full paper. The Cambridge Core page (opened) shows Information Type \"Abstract\", in Proceedings of the Nutrition Society vol. 69 issue OCE4, \"Winter Meeting, 15 December 2009\", page E331. The page states \"An abstract is not available for this content\"; the content is the one-page text. Not indexed in Europe PMC.",
+    "peer_reviewed is false because it is a conference abstract. The record says kind \"journal\" and access \"full_text\"; both overstate it. Kind \"journal\" and the DOI are as Crossref has them, but the item is a one-page meeting abstract.",
+    "The record read_at is the core-reader URL; on the first try Cambridge answered 500/503 (error page), the landing page opened on retry.",
+    "Published online 2010-05-26, so year 2010 matches although the meeting was in December 2009."
+  ]
+}

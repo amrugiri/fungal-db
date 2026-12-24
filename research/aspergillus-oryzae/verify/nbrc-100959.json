@@ -1,0 +1,13 @@
+{
+  "reader": "verifier (second reader, blind); facts re-read against the source, with the draft open, in a final wording read (Claude agent)",
+  "read_at": "https://www.nite.go.jp/nbrc/catalogue/NBRCCatalogueDetailServlet?ID=NBRC&CAT=00100959",
+  "sets": {},
+  "facts": {
+    "nbrc-100959/strain": {
+      "found": true,
+      "value": "NBRC 100959, RIB 40, from cereal (broad bean), Kuriyamacho, Kyoto, Japan, isolated 1950; a strain used for A. oryzae genome sequencing",
+      "quote": "NBRC 100959 : Aspergillus oryzae (Ahlburg) Cohn var. brunneus Murakami … RIB 40 … Source of Isolation Cereal (broad bean) … Locality of Source Kuriyamacho, Kyoto … Isolated Year 1950 … A strain used for Aspergillus oryzae genome sequencing",
+      "agrees": true
+    }
+  }
+}

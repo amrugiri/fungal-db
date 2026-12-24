@@ -1,0 +1,38 @@
+{
+ "source": {
+  "id": "fda-grn-1220",
+  "kind": "regulatory",
+  "authors": "US Food and Drug Administration",
+  "year": 2025,
+  "title": "Response letter to GRAS Notice No. GRN 001220: mycelial biomass of Pleurotus pulmonarius",
+  "venue": "FDA GRAS notice inventory, letter of 15 August 2025",
+  "doi": null,
+  "url": "https://www.fda.gov/media/189740/download",
+  "access": "full_text",
+  "funding": null,
+  "read_at": "https://www.fda.gov/media/189740/download"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "fda-grn-1220/ceased",
+   "field": "regulatory_note",
+   "value": "The FDA stopped evaluating P. pulmonarius mycelium as a food ingredient at the maker's request, after asking for more on dietary exposure and fibre safety. This is not a clearance.",
+   "record": {
+    "jurisdiction": "United States",
+    "identifier": "GRN 001220",
+    "date": "2025-08-15",
+    "outcome_words": "We have ceased our evaluation of the notice at your request on behalf of Mushlabs’s request",
+    "strain_or_product": "mycelial biomass of Pleurotus pulmonarius, Mushlabs GmbH"
+   },
+   "quote": "In an email on July 15, 2025, and a phone call on July 22, 2025, we communicated with you as Mushlabs’s representative regarding additional information needed to support a GRAS conclusion. Complete and accurate dietary exposures to mycelial biomass, protein, and fiber from the intended uses of fungal protein are needed. Additionally, a narrative supporting the safety of the dietary exposure to fiber is needed. We have ceased our evaluation of the notice at your request on behalf of Mushlabs’s request.",
+   "locator": "p. 1, third and fourth paragraphs; date in the signature, p. 2"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "GRN 1152, the maker's first notice",
+   "why": "Also ended at the maker's request (21 March 2024, FDA notice page); the later notice covers the same ingredient"
+  }
+ ]
+}

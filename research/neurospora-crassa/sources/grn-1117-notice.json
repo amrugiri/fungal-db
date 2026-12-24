@@ -1,0 +1,1353 @@
+{
+ "source": {
+  "id": "grn-1117-notice",
+  "kind": "regulatory",
+  "authors": "The Better Meat Co.; Keller and Heckman LLP",
+  "year": 2022,
+  "title": "GRAS Notice (GRN) No. 1117 with amendments: Mycelial biomass from Neurospora crassa",
+  "venue": "US Food and Drug Administration, GRAS notice inventory",
+  "doi": null,
+  "url": "https://www.fda.gov/media/175166/download",
+  "access": "full_text",
+  "read_at": "https://www.fda.gov/media/175166/download",
+  "funding": "Submitted by the maker"
+ },
+ "sets": [
+  {
+   "id": "grn-1117-notice/average-nutrition",
+   "kind": "composition",
+   "material": "biomass_ingredient",
+   "basis": "as_sold",
+   "locator": "PDF pp. 10-11, Table 1, column \"Three Lot Average\" (for basis and nitrogen factor see the laboratory reports, PDF pp. 35-52)",
+   "record": {
+    "strain_or_product": "Rhiza mycoprotein, dried (strain Bstr 26), average of three lots",
+    "protein_method": "combustion, AACC 46-30 and AOAC 992.15",
+    "nitrogen_factor": "6.25",
+    "energy_note": "energy counts fibre as full carbohydrate; the source also prints lower figures"
+   },
+   "rows": [
+    {
+     "key": "energy",
+     "value": 366,
+     "unit": "Calories/100 g",
+     "quote": "Calories Internal Calculation 366"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 38.0,
+     "unit": "%",
+     "quote": "Carbohydrates Internal Calculation 38.00%"
+    },
+    {
+     "key": "fat",
+     "value": 3.64,
+     "unit": "g/100 g",
+     "quote": "Fat AOAC 996.06 3.64 g"
+    },
+    {
+     "key": "saturated_fat",
+     "value": 0.68,
+     "unit": "g/100 g",
+     "quote": "-Saturated Fat AOAC 996.06 0.68 g"
+    },
+    {
+     "key": "fibre",
+     "value": 30.0,
+     "unit": "g/100 g",
+     "quote": "Total Dietary Fiber AOAC 991.43 30.00 g"
+    },
+    {
+     "key": "protein",
+     "value": 45.27,
+     "unit": "g/100 g",
+     "quote": "Protein AACC 46-30. AOAC 992.15 45.27 g"
+    },
+    {
+     "key": "sodium",
+     "value": 57.93,
+     "unit": "mg/100 g",
+     "quote": "Sodium AOAC 2011.14 57.93 mg"
+    },
+    {
+     "key": "calcium",
+     "value": 57.2,
+     "unit": "mg/100 g",
+     "quote": "Calcium AOAC 2011.14 57.2 mg"
+    },
+    {
+     "key": "iron",
+     "value": 9.99,
+     "unit": "mg/100 g",
+     "quote": "Iron AOAC 2011.14 9.99 mg"
+    },
+    {
+     "key": "potassium",
+     "value": 1660,
+     "unit": "mg/100 g",
+     "quote": "Potassium AOAC 2011.14 1660 mg"
+    }
+   ]
+  },
+  {
+   "id": "grn-1117-notice/lot-202110309",
+   "kind": "composition",
+   "material": "biomass_ingredient",
+   "basis": "as_sold",
+   "locator": "PDF pp. 36-37, Medallion Labs report, sample 202110309kLB (see also the footer on how samples were analyzed)",
+   "record": {
+    "strain_or_product": "Rhiza mycoprotein, dried protein ingredient, sample 202110309kLB",
+    "protein_method": "combustion, AACC 46-30 and AOAC 992.15",
+    "nitrogen_factor": "6.25",
+    "energy_note": "energy counts fibre as full carbohydrate; the source also prints lower figures"
+   },
+   "rows": [
+    {
+     "key": "energy",
+     "value": 369,
+     "unit": "Calories/100 g",
+     "quote": "Calories Calories 369 Calories/100 g"
+    },
+    {
+     "key": "moisture",
+     "value": 5.483,
+     "unit": "%",
+     "quote": "Moisture by Vacuum Oven Moisture 5.483 %"
+    },
+    {
+     "key": "protein",
+     "value": 46.2,
+     "unit": "%",
+     "quote": "Protein Protein Factor 6.25 … Protein 46.2 %"
+    },
+    {
+     "key": "fat",
+     "value": 3.32,
+     "unit": "%",
+     "quote": "Total Fat 3.32 %"
+    },
+    {
+     "key": "saturated_fat",
+     "value": 0.65,
+     "unit": "%",
+     "quote": "Saturated Fat 0.65 %"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 38.5,
+     "unit": "%",
+     "quote": "Carbohydrates Carbohydrates 38.5 %"
+    },
+    {
+     "key": "fibre",
+     "value": 33.1,
+     "unit": "%",
+     "quote": "Total Dietary Fiber 33.1 %"
+    },
+    {
+     "key": "ash",
+     "value": 6.478,
+     "unit": "%",
+     "quote": "Ash Ash 6.478 %"
+    },
+    {
+     "key": "sodium",
+     "value": 53.3,
+     "unit": "mg/100 g",
+     "quote": "Sodium 53.3 mg/100g"
+    },
+    {
+     "key": "potassium",
+     "value": 1470,
+     "unit": "mg/100 g",
+     "quote": "Potassium 1470 mg/100g"
+    },
+    {
+     "key": "calcium",
+     "value": 73.0,
+     "unit": "mg/100 g",
+     "quote": "Calcium 73.0 mg/100g"
+    },
+    {
+     "key": "iron",
+     "value": 10.8,
+     "unit": "mg/100 g",
+     "quote": "Iron 10.8 mg/100g"
+    }
+   ]
+  },
+  {
+   "id": "grn-1117-notice/lot-2021111709",
+   "kind": "composition",
+   "material": "biomass_ingredient",
+   "basis": "as_sold",
+   "locator": "PDF pp. 42-43, Medallion Labs report, sample 2021111709kL2 (see also the footer on how samples were analyzed)",
+   "record": {
+    "strain_or_product": "Rhiza mycoprotein, dried protein ingredient, sample 2021111709kL2",
+    "protein_method": "combustion, AACC 46-30 and AOAC 992.15",
+    "nitrogen_factor": "6.25",
+    "energy_note": "energy counts fibre as full carbohydrate; the source also prints lower figures"
+   },
+   "rows": [
+    {
+     "key": "energy",
+     "value": 361,
+     "unit": "Calories/100 g",
+     "quote": "Calories Calories 361 Calories/100 g"
+    },
+    {
+     "key": "moisture",
+     "value": 7.068,
+     "unit": "%",
+     "quote": "Moisture by Vacuum Oven Moisture 7.068 %"
+    },
+    {
+     "key": "protein",
+     "value": 47.8,
+     "unit": "%",
+     "quote": "Protein Protein Factor 6.25 … Protein 47.8 %"
+    },
+    {
+     "key": "fat",
+     "value": 3.5,
+     "unit": "%",
+     "quote": "Total Fat 3.50 %"
+    },
+    {
+     "key": "saturated_fat",
+     "value": 0.61,
+     "unit": "%",
+     "quote": "Saturated Fat 0.61 %"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 34.6,
+     "unit": "%",
+     "quote": "Carbohydrates Carbohydrates 34.6 %"
+    },
+    {
+     "key": "fibre",
+     "value": 28.8,
+     "unit": "%",
+     "quote": "Total Dietary Fiber 28.8 %"
+    },
+    {
+     "key": "ash",
+     "value": 7.068,
+     "unit": "%",
+     "quote": "Ash Ash 7.068 %"
+    },
+    {
+     "key": "sodium",
+     "value": 43.9,
+     "unit": "mg/100 g",
+     "quote": "Sodium 43.9 mg/100g"
+    },
+    {
+     "key": "potassium",
+     "value": 1620,
+     "unit": "mg/100 g",
+     "quote": "Potassium 1620 mg/100g"
+    },
+    {
+     "key": "calcium",
+     "value": 47.7,
+     "unit": "mg/100 g",
+     "quote": "Calcium 47.7 mg/100g"
+    },
+    {
+     "key": "iron",
+     "value": 10.4,
+     "unit": "mg/100 g",
+     "quote": "Iron 10.4 mg/100g"
+    }
+   ]
+  },
+  {
+   "id": "grn-1117-notice/lot-2021081009",
+   "kind": "composition",
+   "material": "biomass_ingredient",
+   "basis": "as_sold",
+   "locator": "PDF pp. 48-49, Medallion Labs report, sample 2021081009kLB (see also the footer on how samples were analyzed)",
+   "record": {
+    "strain_or_product": "Rhiza mycoprotein, dried protein ingredient, sample 2021081009kLB",
+    "protein_method": "combustion, AACC 46-30 and AOAC 992.15",
+    "nitrogen_factor": "6.25",
+    "energy_note": "energy counts fibre as full carbohydrate; the source also prints lower figures"
+   },
+   "rows": [
+    {
+     "key": "energy",
+     "value": 367,
+     "unit": "Calories/100 g",
+     "quote": "Calories Calories 367 Calories/100 g"
+    },
+    {
+     "key": "moisture",
+     "value": 6.361,
+     "unit": "%",
+     "quote": "Moisture by Vacuum Oven Moisture 6.361 %"
+    },
+    {
+     "key": "protein",
+     "value": 41.8,
+     "unit": "%",
+     "quote": "Protein Protein Factor 6.25 … Protein 41.8 %"
+    },
+    {
+     "key": "fat",
+     "value": 4.09,
+     "unit": "%",
+     "quote": "Total Fat 4.09 %"
+    },
+    {
+     "key": "saturated_fat",
+     "value": 0.78,
+     "unit": "%",
+     "quote": "Saturated Fat 0.78 %"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 40.9,
+     "unit": "%",
+     "quote": "Carbohydrates Carbohydrates 40.9 %"
+    },
+    {
+     "key": "fibre",
+     "value": 28.1,
+     "unit": "%",
+     "quote": "Total Dietary Fiber 28.1 %"
+    },
+    {
+     "key": "ash",
+     "value": 6.882,
+     "unit": "%",
+     "quote": "Ash Ash 6.882 %"
+    },
+    {
+     "key": "sodium",
+     "value": 76.6,
+     "unit": "mg/100 g",
+     "quote": "Sodium 76.6 mg/100g"
+    },
+    {
+     "key": "potassium",
+     "value": 1890,
+     "unit": "mg/100 g",
+     "quote": "Potassium 1890 mg/100g"
+    },
+    {
+     "key": "calcium",
+     "value": 50.9,
+     "unit": "mg/100 g",
+     "quote": "Calcium 50.9 mg/100g"
+    },
+    {
+     "key": "iron",
+     "value": 8.77,
+     "unit": "mg/100 g",
+     "quote": "Iron 8.77 mg/100g"
+    }
+   ]
+  },
+  {
+   "id": "grn-1117-notice/rna-2023021509",
+   "kind": "composition",
+   "material": "biomass_ingredient",
+   "basis": "dry_weight",
+   "locator": "PDF p. 210, Table 1 of the letter of 12 December 2023",
+   "record": {
+    "strain_or_product": "Rhiza mycoprotein, dry finished product, lot 2023021509KLB",
+    "protein_method": "not applicable (RNA only)",
+    "nitrogen_factor": "not applicable (RNA only)"
+   },
+   "rows": [
+    {
+     "key": "rna",
+     "value": 0.37,
+     "unit": "%",
+     "sd": 0.0002,
+     "quote": "2023021509KLB 0.37 ± 0.0002"
+    }
+   ]
+  },
+  {
+   "id": "grn-1117-notice/rna-2023022209",
+   "kind": "composition",
+   "material": "biomass_ingredient",
+   "basis": "dry_weight",
+   "locator": "PDF p. 210, Table 1 of the letter of 12 December 2023",
+   "record": {
+    "strain_or_product": "Rhiza mycoprotein, dry finished product, lot 2023022209KLB",
+    "protein_method": "not applicable (RNA only)",
+    "nitrogen_factor": "not applicable (RNA only)"
+   },
+   "rows": [
+    {
+     "key": "rna",
+     "value": 0.47,
+     "unit": "%",
+     "sd": 0.0017,
+     "quote": "2023022209KLB 0.47 ± 0.0017"
+    }
+   ]
+  },
+  {
+   "id": "grn-1117-notice/rna-2023050909",
+   "kind": "composition",
+   "material": "biomass_ingredient",
+   "basis": "dry_weight",
+   "locator": "PDF p. 210, Table 1 of the letter of 12 December 2023",
+   "record": {
+    "strain_or_product": "Rhiza mycoprotein, dry finished product, lot 2023050909KLB",
+    "protein_method": "not applicable (RNA only)",
+    "nitrogen_factor": "not applicable (RNA only)"
+   },
+   "rows": [
+    {
+     "key": "rna",
+     "value": 0.49,
+     "unit": "%",
+     "sd": 0.0004,
+     "quote": "2023050909KLB 0.49 ± 0.0004"
+    }
+   ]
+  },
+  {
+   "id": "grn-1117-notice/amino-average",
+   "kind": "amino_acids",
+   "material": "biomass_ingredient",
+   "basis": "as_sold",
+   "locator": "PDF pp. 12-13, Table 3, column \"Average\"",
+   "record": {
+    "strain_or_product": "Rhiza mycoprotein, average of lots 210322.250L, 210503.250L and 210510.250L. The first two match the laboratory's \"dehydrated\" figures (PDF pp. 177-178), which leave out the water each amino acid takes up when protein is broken down",
+    "hydrolysis_method": "not stated"
+   },
+   "rows": [
+    {
+     "key": "alanine",
+     "value": 1.95,
+     "unit": "%",
+     "quote": "Alanine 1.915 1.835 2.106 1.95"
+    },
+    {
+     "key": "arginine",
+     "value": 2.09,
+     "unit": "%",
+     "quote": "Arginine 1.928 2.080 2.250 2.09"
+    },
+    {
+     "key": "aspartic_acid",
+     "value": 3.45,
+     "unit": "%",
+     "quote": "Aspartic Acid 3.416 3.303 3.640 3.45"
+    },
+    {
+     "key": "cysteine",
+     "value": 0.4,
+     "unit": "%",
+     "quote": "Cystine 0.349 0.374 0.485 0.40"
+    },
+    {
+     "key": "glutamic_acid",
+     "value": 5.83,
+     "unit": "%",
+     "quote": "Glutamic Acid 5.397 5.687 6.406 5.83"
+    },
+    {
+     "key": "glycine",
+     "value": 1.48,
+     "unit": "%",
+     "quote": "Glycine 1.467 1.406 1.573 1.48"
+    },
+    {
+     "key": "histidine",
+     "value": 0.86,
+     "unit": "%",
+     "quote": "Histidine 0.831 0.822 0.928 0.86"
+    },
+    {
+     "key": "isoleucine",
+     "value": 1.44,
+     "unit": "%",
+     "quote": "Isoleucine 1.501 1.389 1.415 1.44"
+    },
+    {
+     "key": "leucine",
+     "value": 2.32,
+     "unit": "%",
+     "quote": "Leucine 2.364 2.252 2.347 2.32"
+    },
+    {
+     "key": "lysine",
+     "value": 2.44,
+     "unit": "%",
+     "quote": "Lysine 2.227 2.367 2.736 2.44"
+    },
+    {
+     "key": "methionine",
+     "value": 0.58,
+     "unit": "%",
+     "quote": "Methionine 0.554 0.580 0.598 0.58"
+    },
+    {
+     "key": "phenylalanine",
+     "value": 1.37,
+     "unit": "%",
+     "quote": "Phenylalanine 1.417 1.319 1.363 1.37"
+    },
+    {
+     "key": "proline",
+     "value": 1.35,
+     "unit": "%",
+     "quote": "Proline 1.333 1.291 1.434 1.35"
+    },
+    {
+     "key": "serine",
+     "value": 1.49,
+     "unit": "%",
+     "quote": "Serine 1.467 1.409 1.599 1.49"
+    },
+    {
+     "key": "threonine",
+     "value": 1.65,
+     "unit": "%",
+     "quote": "Threonine 1.570 1.587 1.791 1.65"
+    },
+    {
+     "key": "tryptophan",
+     "value": 0.53,
+     "unit": "%",
+     "quote": "Tryptophan 0.501 0.538 0.538 0.53"
+    },
+    {
+     "key": "tyrosine",
+     "value": 0.87,
+     "unit": "%",
+     "quote": "Tyrosine 0.883 0.892 0.829 0.87"
+    },
+    {
+     "key": "valine",
+     "value": 2.1,
+     "unit": "%",
+     "quote": "Valine 2.149 1.735 2.403 2.10"
+    }
+   ]
+  },
+  {
+   "id": "grn-1117-notice/amino-sample-210322",
+   "kind": "amino_acids",
+   "material": "biomass_ingredient",
+   "basis": "as_sold",
+   "locator": "PDF p. 177, column \"Amino Acid Conc. Hydrated (g/100g sample)\"; the sample's moisture is printed in the lower block",
+   "record": {
+    "strain_or_product": "Rhiza mycoprotein, sample 210322, \"hydrated\" amino acid weights; weighed with its own moisture",
+    "hydrolysis_method": "not stated"
+   },
+   "rows": [
+    {
+     "key": "methionine_cysteine",
+     "value": 1.04,
+     "unit": "g/100 g",
+     "quote": "Cystine + Methionine* 0.90 1.04 21.20 24.41 25.00"
+    },
+    {
+     "key": "tryptophan",
+     "value": 0.55,
+     "unit": "g/100 g",
+     "quote": "Tryptophan* 0.50 0.55 11.76 12.90 11.00"
+    },
+    {
+     "key": "threonine",
+     "value": 1.85,
+     "unit": "g/100 g",
+     "quote": "Threonine* 1.57 1.85 36.85 43.42 34.00"
+    },
+    {
+     "key": "valine",
+     "value": 2.54,
+     "unit": "g/100 g",
+     "quote": "Valine* 2.15 2.54 50.45 59.62 35.00"
+    },
+    {
+     "key": "isoleucine",
+     "value": 1.74,
+     "unit": "g/100 g",
+     "quote": "Isoleucine* 1.50 1.74 35.23 40.84 28.00"
+    },
+    {
+     "key": "leucine",
+     "value": 2.74,
+     "unit": "g/100 g",
+     "quote": "Leucine* 2.36 2.74 55.49 64.33 66.00"
+    },
+    {
+     "key": "phenylalanine_tyrosine",
+     "value": 2.57,
+     "unit": "g/100 g",
+     "quote": "Tyrosine + Phenylalanine* 2.30 2.57 53.99 60.35 63.00"
+    },
+    {
+     "key": "lysine",
+     "value": 2.54,
+     "unit": "g/100 g",
+     "quote": "Total Lysine* 2.23 2.54 52.28 59.63 58.00"
+    },
+    {
+     "key": "histidine",
+     "value": 0.94,
+     "unit": "g/100 g",
+     "quote": "Histidine* 0.83 0.94 19.51 22.07 19.00"
+    },
+    {
+     "key": "aspartic_acid",
+     "value": 3.95,
+     "unit": "g/100 g",
+     "quote": "Aspartic acid 3.42 3.95"
+    },
+    {
+     "key": "serine",
+     "value": 1.77,
+     "unit": "g/100 g",
+     "quote": "Serine 1.47 1.77"
+    },
+    {
+     "key": "glutamic_acid",
+     "value": 6.15,
+     "unit": "g/100 g",
+     "quote": "Glutamic Acid 5.40 6.15"
+    },
+    {
+     "key": "proline",
+     "value": 1.58,
+     "unit": "g/100 g",
+     "quote": "Proline 1.33 1.58"
+    },
+    {
+     "key": "glycine",
+     "value": 1.93,
+     "unit": "g/100 g",
+     "quote": "Glycine 1.47 1.93"
+    },
+    {
+     "key": "alanine",
+     "value": 2.4,
+     "unit": "g/100 g",
+     "quote": "Alanine 1.92 2.40"
+    },
+    {
+     "key": "arginine",
+     "value": 2.15,
+     "unit": "g/100 g",
+     "quote": "Arginine 1.93 2.15"
+    }
+   ]
+  },
+  {
+   "id": "grn-1117-notice/amino-210322",
+   "kind": "amino_acids",
+   "material": "biomass_ingredient",
+   "basis": "per_g_protein",
+   "locator": "PDF p. 177, column \"Amino Acid Conc. Hydrated (mg/g protein)\"",
+   "record": {
+    "strain_or_product": "Rhiza mycoprotein, sample 210322, \"hydrated\" amino acid weights",
+    "hydrolysis_method": "not stated",
+    "protein_basis": "protein by Dumas combustion, 42.6% of the sample; nitrogen factor not printed on this page"
+   },
+   "rows": [
+    {
+     "key": "methionine_cysteine",
+     "value": 24.41,
+     "unit": "mg/g protein",
+     "quote": "Cystine + Methionine* 0.90 1.04 21.20 24.41 25.00"
+    },
+    {
+     "key": "tryptophan",
+     "value": 12.9,
+     "unit": "mg/g protein",
+     "quote": "Tryptophan* 0.50 0.55 11.76 12.90 11.00"
+    },
+    {
+     "key": "threonine",
+     "value": 43.42,
+     "unit": "mg/g protein",
+     "quote": "Threonine* 1.57 1.85 36.85 43.42 34.00"
+    },
+    {
+     "key": "valine",
+     "value": 59.62,
+     "unit": "mg/g protein",
+     "quote": "Valine* 2.15 2.54 50.45 59.62 35.00"
+    },
+    {
+     "key": "isoleucine",
+     "value": 40.84,
+     "unit": "mg/g protein",
+     "quote": "Isoleucine* 1.50 1.74 35.23 40.84 28.00"
+    },
+    {
+     "key": "leucine",
+     "value": 64.33,
+     "unit": "mg/g protein",
+     "quote": "Leucine* 2.36 2.74 55.49 64.33 66.00"
+    },
+    {
+     "key": "phenylalanine_tyrosine",
+     "value": 60.35,
+     "unit": "mg/g protein",
+     "quote": "Tyrosine + Phenylalanine* 2.30 2.57 53.99 60.35 63.00"
+    },
+    {
+     "key": "lysine",
+     "value": 59.63,
+     "unit": "mg/g protein",
+     "quote": "Total Lysine* 2.23 2.54 52.28 59.63 58.00"
+    },
+    {
+     "key": "histidine",
+     "value": 22.07,
+     "unit": "mg/g protein",
+     "quote": "Histidine* 0.83 0.94 19.51 22.07 19.00"
+    }
+   ]
+  },
+  {
+   "id": "grn-1117-notice/pdcaas-210322-hydrated",
+   "kind": "protein_quality",
+   "material": "biomass_ingredient",
+   "basis": "not_applicable",
+   "locator": "PDF p. 177, lower block, column \"Hydrated Amino Acids\"; digestibility method on PDF p. 26",
+   "record": {
+    "strain_or_product": "Rhiza mycoprotein, sample 210322, \"hydrated\" amino acid weights",
+    "reference_pattern": "1991 Reference Protein, as printed by the laboratory",
+    "age_group": "not stated",
+    "digestibility_method": "in vitro: pepsin, then trypsin/chymotrypsin, read with ninhydrin (Medallion Labs)",
+    "subjects": "none; laboratory test",
+    "funding": "The Better Meat Co., the maker"
+   },
+   "rows": [
+    {
+     "key": "pdcaas",
+     "value": 0.96,
+     "unit": "score",
+     "quote": "PDCAAS Value = 0.84 0.96"
+    },
+    {
+     "key": "amino_acid_score",
+     "value": 0.96,
+     "unit": "score",
+     "quote": "Amino Acid Score = 0.84 0.96"
+    },
+    {
+     "key": "digestibility",
+     "value": 1.0,
+     "unit": "score",
+     "quote": "In Vitro Digestibility = 1.00 1.00"
+    }
+   ]
+  },
+  {
+   "id": "grn-1117-notice/pdcaas-210322-dehydrated",
+   "kind": "protein_quality",
+   "material": "biomass_ingredient",
+   "basis": "not_applicable",
+   "locator": "PDF p. 177, lower block, column \"Dehydrated Amino Acids\"; digestibility method on PDF p. 26",
+   "record": {
+    "strain_or_product": "Rhiza mycoprotein, sample 210322, \"dehydrated\" amino acid weights",
+    "reference_pattern": "1991 Reference Protein, as printed by the laboratory",
+    "age_group": "not stated",
+    "digestibility_method": "in vitro: pepsin, then trypsin/chymotrypsin, read with ninhydrin (Medallion Labs)",
+    "subjects": "none; laboratory test",
+    "funding": "The Better Meat Co., the maker"
+   },
+   "rows": [
+    {
+     "key": "pdcaas",
+     "value": 0.84,
+     "unit": "score",
+     "quote": "PDCAAS Value = 0.84 0.96"
+    },
+    {
+     "key": "amino_acid_score",
+     "value": 0.84,
+     "unit": "score",
+     "quote": "Amino Acid Score = 0.84 0.96"
+    },
+    {
+     "key": "digestibility",
+     "value": 1.0,
+     "unit": "score",
+     "quote": "In Vitro Digestibility = 1.00 1.00"
+    }
+   ]
+  },
+  {
+   "id": "grn-1117-notice/amino-sample-210503",
+   "kind": "amino_acids",
+   "material": "biomass_ingredient",
+   "basis": "as_sold",
+   "locator": "PDF p. 178, column \"Amino Acid Conc. Hydrated (g/100g sample)\"; the sample's moisture is printed in the lower block",
+   "record": {
+    "strain_or_product": "Rhiza mycoprotein, sample 210503, \"hydrated\" amino acid weights; weighed with its own moisture",
+    "hydrolysis_method": "not stated"
+   },
+   "rows": [
+    {
+     "key": "methionine_cysteine",
+     "value": 1.1,
+     "unit": "g/100 g",
+     "quote": "Cystine + Methionine* 0.95 1.10 21.11 24.31 25.00"
+    },
+    {
+     "key": "tryptophan",
+     "value": 0.59,
+     "unit": "g/100 g",
+     "quote": "Tryptophan* 0.54 0.59 11.90 13.05 11.00"
+    },
+    {
+     "key": "threonine",
+     "value": 1.87,
+     "unit": "g/100 g",
+     "quote": "Threonine* 1.59 1.87 35.11 41.37 34.00"
+    },
+    {
+     "key": "valine",
+     "value": 2.05,
+     "unit": "g/100 g",
+     "quote": "Valine* 1.74 2.05 38.38 45.36 35.00"
+    },
+    {
+     "key": "isoleucine",
+     "value": 1.61,
+     "unit": "g/100 g",
+     "quote": "Isoleucine* 1.39 1.61 30.73 35.62 28.00"
+    },
+    {
+     "key": "leucine",
+     "value": 2.61,
+     "unit": "g/100 g",
+     "quote": "Leucine* 2.25 2.61 49.82 57.75 66.00"
+    },
+    {
+     "key": "phenylalanine_tyrosine",
+     "value": 2.47,
+     "unit": "g/100 g",
+     "quote": "Tyrosine + Phenylalanine* 2.21 2.47 48.92 54.67 63.00"
+    },
+    {
+     "key": "lysine",
+     "value": 2.7,
+     "unit": "g/100 g",
+     "quote": "Total Lysine* 2.37 2.70 52.37 59.73 58.00"
+    },
+    {
+     "key": "histidine",
+     "value": 0.93,
+     "unit": "g/100 g",
+     "quote": "Histidine* 0.82 0.93 18.19 20.58 19.00"
+    },
+    {
+     "key": "aspartic_acid",
+     "value": 3.82,
+     "unit": "g/100 g",
+     "quote": "Aspartic acid 3.30 3.82"
+    },
+    {
+     "key": "serine",
+     "value": 1.7,
+     "unit": "g/100 g",
+     "quote": "Serine 1.41 1.70"
+    },
+    {
+     "key": "glutamic_acid",
+     "value": 6.48,
+     "unit": "g/100 g",
+     "quote": "Glutamic Acid 5.69 6.48"
+    },
+    {
+     "key": "proline",
+     "value": 1.53,
+     "unit": "g/100 g",
+     "quote": "Proline 1.29 1.53"
+    },
+    {
+     "key": "glycine",
+     "value": 1.85,
+     "unit": "g/100 g",
+     "quote": "Glycine 1.41 1.85"
+    },
+    {
+     "key": "alanine",
+     "value": 2.3,
+     "unit": "g/100 g",
+     "quote": "Alanine 1.84 2.30"
+    },
+    {
+     "key": "arginine",
+     "value": 2.32,
+     "unit": "g/100 g",
+     "quote": "Arginine 2.08 2.32"
+    }
+   ]
+  },
+  {
+   "id": "grn-1117-notice/amino-210503",
+   "kind": "amino_acids",
+   "material": "biomass_ingredient",
+   "basis": "per_g_protein",
+   "locator": "PDF p. 178, column \"Amino Acid Conc. Hydrated (mg/g protein)\"",
+   "record": {
+    "strain_or_product": "Rhiza mycoprotein, sample 210503, \"hydrated\" amino acid weights",
+    "hydrolysis_method": "not stated",
+    "protein_basis": "protein by Dumas combustion, 45.2% of the sample; nitrogen factor not printed on this page"
+   },
+   "rows": [
+    {
+     "key": "methionine_cysteine",
+     "value": 24.31,
+     "unit": "mg/g protein",
+     "quote": "Cystine + Methionine* 0.95 1.10 21.11 24.31 25.00"
+    },
+    {
+     "key": "tryptophan",
+     "value": 13.05,
+     "unit": "mg/g protein",
+     "quote": "Tryptophan* 0.54 0.59 11.90 13.05 11.00"
+    },
+    {
+     "key": "threonine",
+     "value": 41.37,
+     "unit": "mg/g protein",
+     "quote": "Threonine* 1.59 1.87 35.11 41.37 34.00"
+    },
+    {
+     "key": "valine",
+     "value": 45.36,
+     "unit": "mg/g protein",
+     "quote": "Valine* 1.74 2.05 38.38 45.36 35.00"
+    },
+    {
+     "key": "isoleucine",
+     "value": 35.62,
+     "unit": "mg/g protein",
+     "quote": "Isoleucine* 1.39 1.61 30.73 35.62 28.00"
+    },
+    {
+     "key": "leucine",
+     "value": 57.75,
+     "unit": "mg/g protein",
+     "quote": "Leucine* 2.25 2.61 49.82 57.75 66.00"
+    },
+    {
+     "key": "phenylalanine_tyrosine",
+     "value": 54.67,
+     "unit": "mg/g protein",
+     "quote": "Tyrosine + Phenylalanine* 2.21 2.47 48.92 54.67 63.00"
+    },
+    {
+     "key": "lysine",
+     "value": 59.73,
+     "unit": "mg/g protein",
+     "quote": "Total Lysine* 2.37 2.70 52.37 59.73 58.00"
+    },
+    {
+     "key": "histidine",
+     "value": 20.58,
+     "unit": "mg/g protein",
+     "quote": "Histidine* 0.82 0.93 18.19 20.58 19.00"
+    }
+   ]
+  },
+  {
+   "id": "grn-1117-notice/pdcaas-210503-hydrated",
+   "kind": "protein_quality",
+   "material": "biomass_ingredient",
+   "basis": "not_applicable",
+   "locator": "PDF p. 178, lower block, column \"Hydrated Amino Acids\"; digestibility method on PDF p. 26",
+   "record": {
+    "strain_or_product": "Rhiza mycoprotein, sample 210503, \"hydrated\" amino acid weights",
+    "reference_pattern": "1991 Reference Protein, as printed by the laboratory",
+    "age_group": "not stated",
+    "digestibility_method": "in vitro: pepsin, then trypsin/chymotrypsin, read with ninhydrin (Medallion Labs)",
+    "subjects": "none; laboratory test",
+    "funding": "The Better Meat Co., the maker"
+   },
+   "rows": [
+    {
+     "key": "pdcaas",
+     "value": 0.87,
+     "unit": "score",
+     "quote": "PDCAAS Value = 0.75 0.87"
+    },
+    {
+     "key": "amino_acid_score",
+     "value": 0.87,
+     "unit": "score",
+     "quote": "Amino Acid Score = 0.75 0.87"
+    },
+    {
+     "key": "digestibility",
+     "value": 1.0,
+     "unit": "score",
+     "quote": "In Vitro Digestibility = 1.00 1.00"
+    }
+   ]
+  },
+  {
+   "id": "grn-1117-notice/pdcaas-210503-dehydrated",
+   "kind": "protein_quality",
+   "material": "biomass_ingredient",
+   "basis": "not_applicable",
+   "locator": "PDF p. 178, lower block, column \"Dehydrated Amino Acids\"; digestibility method on PDF p. 26",
+   "record": {
+    "strain_or_product": "Rhiza mycoprotein, sample 210503, \"dehydrated\" amino acid weights",
+    "reference_pattern": "1991 Reference Protein, as printed by the laboratory",
+    "age_group": "not stated",
+    "digestibility_method": "in vitro: pepsin, then trypsin/chymotrypsin, read with ninhydrin (Medallion Labs)",
+    "subjects": "none; laboratory test",
+    "funding": "The Better Meat Co., the maker"
+   },
+   "rows": [
+    {
+     "key": "pdcaas",
+     "value": 0.75,
+     "unit": "score",
+     "quote": "PDCAAS Value = 0.75 0.87"
+    },
+    {
+     "key": "amino_acid_score",
+     "value": 0.75,
+     "unit": "score",
+     "quote": "Amino Acid Score = 0.75 0.87"
+    },
+    {
+     "key": "digestibility",
+     "value": 1.0,
+     "unit": "score",
+     "quote": "In Vitro Digestibility = 1.00 1.00"
+    }
+   ]
+  },
+  {
+   "id": "grn-1117-notice/amino-sample-2022040609",
+   "kind": "amino_acids",
+   "material": "biomass_ingredient",
+   "basis": "as_sold",
+   "locator": "PDF p. 179, column \"Amino Acid Conc. Hydrated (g/100g sample)\"; the sample's moisture is printed in the lower block",
+   "record": {
+    "strain_or_product": "Rhiza mycoprotein, sample 2022040609kLB, \"hydrated\" amino acid weights, amino acids provided by the client; weighed with its own moisture",
+    "hydrolysis_method": "not stated"
+   },
+   "rows": [
+    {
+     "key": "methionine_cysteine",
+     "value": 1.21,
+     "unit": "g/100 g",
+     "quote": "Cystine + Methionine* 1.05 1.21 20.79 23.93 25.00"
+    },
+    {
+     "key": "tryptophan",
+     "value": 0.67,
+     "unit": "g/100 g",
+     "quote": "Tryptophan* 0.61 0.67 12.10 13.27 11.00"
+    },
+    {
+     "key": "threonine",
+     "value": 2.22,
+     "unit": "g/100 g",
+     "quote": "Threonine* 1.88 2.22 37.31 43.95 34.00"
+    },
+    {
+     "key": "valine",
+     "value": 2.97,
+     "unit": "g/100 g",
+     "quote": "Valine* 2.51 2.97 49.76 58.81 35.00"
+    },
+    {
+     "key": "isoleucine",
+     "value": 1.85,
+     "unit": "g/100 g",
+     "quote": "Isoleucine* 1.60 1.85 31.60 36.63 28.00"
+    },
+    {
+     "key": "leucine",
+     "value": 3.09,
+     "unit": "g/100 g",
+     "quote": "Leucine* 2.67 3.09 52.79 61.20 66.00"
+    },
+    {
+     "key": "phenylalanine_tyrosine",
+     "value": 2.85,
+     "unit": "g/100 g",
+     "quote": "Tyrosine + Phenylalanine* 2.55 2.85 50.50 56.44 63.00"
+    },
+    {
+     "key": "lysine",
+     "value": 3.42,
+     "unit": "g/100 g",
+     "quote": "Total Lysine* 3.00 3.42 59.39 67.73 58.00"
+    },
+    {
+     "key": "histidine",
+     "value": 1.09,
+     "unit": "g/100 g",
+     "quote": "Histidine* 0.96 1.09 19.07 21.57 19.00"
+    },
+    {
+     "key": "aspartic_acid",
+     "value": 4.25,
+     "unit": "g/100 g",
+     "quote": "Aspartic acid 3.68 4.25"
+    },
+    {
+     "key": "serine",
+     "value": 2.04,
+     "unit": "g/100 g",
+     "quote": "Serine 1.69 2.04"
+    },
+    {
+     "key": "glutamic_acid",
+     "value": 7.15,
+     "unit": "g/100 g",
+     "quote": "Glutamic Acid 6.28 7.15"
+    },
+    {
+     "key": "proline",
+     "value": 1.81,
+     "unit": "g/100 g",
+     "quote": "Proline 1.53 1.81"
+    },
+    {
+     "key": "glycine",
+     "value": 2.2,
+     "unit": "g/100 g",
+     "quote": "Glycine 1.67 2.20"
+    },
+    {
+     "key": "alanine",
+     "value": 2.8,
+     "unit": "g/100 g",
+     "quote": "Alanine 2.23 2.80"
+    },
+    {
+     "key": "arginine",
+     "value": 2.83,
+     "unit": "g/100 g",
+     "quote": "Arginine 2.54 2.83"
+    }
+   ]
+  },
+  {
+   "id": "grn-1117-notice/amino-2022040609",
+   "kind": "amino_acids",
+   "material": "biomass_ingredient",
+   "basis": "per_g_protein",
+   "locator": "PDF p. 179, column \"Amino Acid Conc. Hydrated (mg/g protein)\"",
+   "record": {
+    "strain_or_product": "Rhiza mycoprotein, sample 2022040609kLB, \"hydrated\" amino acid weights, amino acids provided by the client",
+    "hydrolysis_method": "not stated",
+    "protein_basis": "protein by Dumas combustion, 50.5% of the sample; nitrogen factor not printed on this page"
+   },
+   "rows": [
+    {
+     "key": "methionine_cysteine",
+     "value": 23.93,
+     "unit": "mg/g protein",
+     "quote": "Cystine + Methionine* 1.05 1.21 20.79 23.93 25.00"
+    },
+    {
+     "key": "tryptophan",
+     "value": 13.27,
+     "unit": "mg/g protein",
+     "quote": "Tryptophan* 0.61 0.67 12.10 13.27 11.00"
+    },
+    {
+     "key": "threonine",
+     "value": 43.95,
+     "unit": "mg/g protein",
+     "quote": "Threonine* 1.88 2.22 37.31 43.95 34.00"
+    },
+    {
+     "key": "valine",
+     "value": 58.81,
+     "unit": "mg/g protein",
+     "quote": "Valine* 2.51 2.97 49.76 58.81 35.00"
+    },
+    {
+     "key": "isoleucine",
+     "value": 36.63,
+     "unit": "mg/g protein",
+     "quote": "Isoleucine* 1.60 1.85 31.60 36.63 28.00"
+    },
+    {
+     "key": "leucine",
+     "value": 61.2,
+     "unit": "mg/g protein",
+     "quote": "Leucine* 2.67 3.09 52.79 61.20 66.00"
+    },
+    {
+     "key": "phenylalanine_tyrosine",
+     "value": 56.44,
+     "unit": "mg/g protein",
+     "quote": "Tyrosine + Phenylalanine* 2.55 2.85 50.50 56.44 63.00"
+    },
+    {
+     "key": "lysine",
+     "value": 67.73,
+     "unit": "mg/g protein",
+     "quote": "Total Lysine* 3.00 3.42 59.39 67.73 58.00"
+    },
+    {
+     "key": "histidine",
+     "value": 21.57,
+     "unit": "mg/g protein",
+     "quote": "Histidine* 0.96 1.09 19.07 21.57 19.00"
+    }
+   ]
+  },
+  {
+   "id": "grn-1117-notice/pdcaas-2022040609-hydrated",
+   "kind": "protein_quality",
+   "material": "biomass_ingredient",
+   "basis": "not_applicable",
+   "locator": "PDF p. 179, lower block, column \"Hydrated Amino Acids\"; digestibility method on PDF p. 26",
+   "record": {
+    "strain_or_product": "Rhiza mycoprotein, sample 2022040609kLB, \"hydrated\" amino acid weights, amino acids provided by the client",
+    "reference_pattern": "1991 Reference Protein, as printed by the laboratory",
+    "age_group": "not stated",
+    "digestibility_method": "in vitro: pepsin, then trypsin/chymotrypsin, read with ninhydrin (Medallion Labs)",
+    "subjects": "none; laboratory test",
+    "funding": "The Better Meat Co., the maker"
+   },
+   "rows": [
+    {
+     "key": "pdcaas",
+     "value": 0.89,
+     "unit": "score",
+     "quote": "PDCAAS Value = 0.79 0.89"
+    },
+    {
+     "key": "amino_acid_score",
+     "value": 0.9,
+     "unit": "score",
+     "quote": "Amino Acid Score = 0.80 0.90"
+    },
+    {
+     "key": "digestibility",
+     "value": 0.99,
+     "unit": "score",
+     "quote": "In Vitro Digestibility = 0.99 0.99"
+    }
+   ]
+  },
+  {
+   "id": "grn-1117-notice/pdcaas-2022040609-dehydrated",
+   "kind": "protein_quality",
+   "material": "biomass_ingredient",
+   "basis": "not_applicable",
+   "locator": "PDF p. 179, lower block, column \"Dehydrated Amino Acids\"; digestibility method on PDF p. 26",
+   "record": {
+    "strain_or_product": "Rhiza mycoprotein, sample 2022040609kLB, \"dehydrated\" amino acid weights, amino acids provided by the client",
+    "reference_pattern": "1991 Reference Protein, as printed by the laboratory",
+    "age_group": "not stated",
+    "digestibility_method": "in vitro: pepsin, then trypsin/chymotrypsin, read with ninhydrin (Medallion Labs)",
+    "subjects": "none; laboratory test",
+    "funding": "The Better Meat Co., the maker"
+   },
+   "rows": [
+    {
+     "key": "pdcaas",
+     "value": 0.79,
+     "unit": "score",
+     "quote": "PDCAAS Value = 0.79 0.89"
+    },
+    {
+     "key": "amino_acid_score",
+     "value": 0.8,
+     "unit": "score",
+     "quote": "Amino Acid Score = 0.80 0.90"
+    },
+    {
+     "key": "digestibility",
+     "value": 0.99,
+     "unit": "score",
+     "quote": "In Vitro Digestibility = 0.99 0.99"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "grn-1117-notice/strain",
+   "field": "strain",
+   "value": "NRRL 68076, the maker's production strain Bstr 26",
+   "record": {
+    "collection": "NRRL (deposit identifier given in the notice)",
+    "number": "NRRL 68076",
+    "used_for": "Making Rhiza mycoprotein; a wild-type isolate"
+   },
+   "quote": "The production strain has been submitted to the International Depositary Authority and has been assigned the identifier NRRL 68076.",
+   "locator": "PDF p. 9, Identity (strain name Bstr 26 lower on the page)"
+  },
+  {
+   "id": "grn-1117-notice/production",
+   "field": "production",
+   "value": "Mycelium grown in a sterile, controlled submerged fermentation, dewatered to a moist cake, diced, dried at 55 to 75 °C and then heated at 80 to 120 °C to kill the fungus",
+   "record": {
+    "form": "whole mycelial biomass, dried; it can be rehydrated",
+    "process": "submerged fermentation, dewatering, dicing, drying, thermal inactivation"
+   },
+   "quote": "At harvest, the fermentation cell slurry is dewatered through a standard dewatering process, such as a belt press, screw press, or centrifuge, to a moist cake format, then diced to a particle size of 5 – 50 mm. The mycelium dices are then dehydrated under controlled conditions of temperature and humidity, ranging from 55 - 75°C for 20 – 90 minutes … subjected to a validated thermal inactivation step, involving temperatures of 80-120°C for 15-120 minutes.",
+   "locator": "PDF pp. 14-15, Manufacturing Process; whole biomass and rehydration on PDF p. 9"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Table 4 average PDCAAS 0.91 and Table 5 comparison with other proteins (PDF p. 13)",
+   "why": "The average mixes batches already recorded one by one, and the other proteins are quoted from other papers."
+  },
+  {
+   "what": "Table 4 of the notice prints only 0.96, 0.87 and 0.89",
+   "why": "The laboratory reports behind them (PDF pp. 177-179) print two scores per batch. Both are recorded; the notice shows only the higher one."
+  },
+  {
+   "what": "Table 10 digestibility 1.00, 1.00, 0.99 (PDF p. 30)",
+   "why": "Same measurements as the PDCAAS reports, except that Table 10 gives the third as lot 210510.250L and the laboratory report as 2022040609kLB."
+  },
+  {
+   "what": "Table 3 of Appendix 1, nutrition of patties extended with Rhiza (PDF pp. 191-192)",
+   "why": "The notice says these values were calculated from the ingredients, not measured."
+  },
+  {
+   "what": "Texture profile of beef, chicken and pork patties, Figures 8-10 (PDF pp. 190-191)",
+   "why": "Values appear only in bar charts. The text says extended pork was 18% softer and 27% chewier after cooking, but Figure 10 shows chewiness falling, so the words and the chart disagree."
+  },
+  {
+   "what": "Cook yield: beef 77.69 to 85.17%, chicken 79.35 to 87.54%, pork 72.52 to 83.47% (PDF p. 189)",
+   "why": "A real measurement, but data/fields.json has no key for cook yield."
+  },
+  {
+   "what": "Water holding 5.17 and oil holding 5.86 g per g (PDF p. 193)",
+   "why": "No key for water or oil holding in data/fields.json."
+  },
+  {
+   "what": "Limiting amino acid: leucine, or tyrosine + phenylalanine, by which score is used (PDF pp. 177-179)",
+   "why": "data/fields.json accepts this fact only from a journal."
+  },
+  {
+   "what": "Neutral taste and meat-like texture (PDF pp. 9, 17)",
+   "why": "The maker's own description, with no panel."
+  },
+  {
+   "what": "Batch protein in Table 7 (PDF p. 18)",
+   "why": "Repeats the laboratory reports, which are recorded instead."
+  },
+  {
+   "what": "Vitamins in Table 2 (PDF p. 12): riboflavin 0.59 mg, niacin 66.3 mg, folic acid 165 µg, vitamin B12 0.8 µg per 100 g",
+   "why": "Neither the table nor the laboratory certificate (PDF p. 180) says whether the sample was weighed dry, fresh or as received, and FDA questioned some of the methods."
+  },
+  {
+   "what": "Cholesterol <1.0 mg, vitamin C <0.1 mg, vitamin D <0.7 µg",
+   "why": "Below the limit of the test; no number to show."
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+  "reader": "verifier, final reading",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11683219/fullTextXML",
+  "sets": {},
+  "facts": {
+    "chin-2025/fatty-aroma": {
+      "found": true,
+      "value": "Samples fermented with N. crassa had higher concentrations of fatty and oily aroma compounds, including n-hexadecanoic acid, 2-octenal, (E,E)-2,4-decadienal, (E,E)-2,4-heptadienal and hexadecenoic acid ethyl ester",
+      "quote": "Some fermented samples, particularly those with NC, exhibited higher concentrations of fatty and oily aroma compounds, including n-hexedecanoic acid, 2-octenal, 2,4-decadienal (E,E)-, 2,4-heptadienal (E,E)- and ethyl ester hexadecenoic acid (Fig. 7 and Table S2).",
+      "record": {
+        "material": "50 g soybeans (soaked, dehulled, autoclaved) fermented with Neurospora crassa ATCC 44320 at 25 °C for 72 h",
+        "method": "headspace solid-phase microextraction and GC-MS; samples compared by PCA (Fig. 7, Table S2)"
+      },
+      "read_on": "2026-12-23-final",
+      "agrees": true
+    },
+    "chin-2025/meaty-aroma": {
+      "found": true,
+      "value": "3-(methylthio)-1-propanol, derived from methionine, contributing meaty and onion-like aromas",
+      "quote": "NC-fermented samples also contained 3-(methylthio)-1-propanol derived from methionine, contributing meaty and onion-like aromas (Fig. 7 and Table S2).",
+      "record": {
+        "material": "50 g soybeans (soaked, dehulled, autoclaved) fermented with Neurospora crassa ATCC 44320 at 25 °C for 72 h",
+        "method": "headspace solid-phase microextraction and GC-MS; samples compared by PCA (Fig. 7, Table S2)"
+      },
+      "read_on": "2026-12-23-final",
+      "agrees": true
+    },
+    "chin-2025/soybean": {
+      "found": true,
+      "value": "Soybeans fermented with N. crassa ATCC 44320 showed an increase in methionine and cysteine",
+      "quote": "Samples fermented with Neurospora crassa also demonstrated an increase in methionine and cysteine, sulfur-containing amino acids that are deficient in raw soybean.",
+      "record": {
+        "product_type": "fermented soybeans",
+        "form_used": "spores of N. crassa ATCC 44320 as the fermentation starter",
+        "inclusion_level": "starting inoculum 6.0 log spores/g of rehydrated soybeans",
+        "main_result": "increase in methionine and cysteine; more fatty and oily aroma compounds and a meaty, onion-like sulfur compound"
+      },
+      "read_on": "2026-12-23-final",
+      "agrees": true
+    }
+  }
+}

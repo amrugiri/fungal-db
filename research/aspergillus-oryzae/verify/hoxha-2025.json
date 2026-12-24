@@ -1,0 +1,142 @@
+{
+  "reader": "second reader, blind (Claude agent); facts re-read against the source, with the draft open, in a final wording read (Claude agent)",
+  "read_at": "https://hb.diva-portal.org/smash/get/diva2:2010065/FULLTEXT01.pdf",
+  "sets": {
+    "hoxha-2025/protein": {
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "record": {
+        "material": "mycelium",
+        "basis": "dry_weight",
+        "strain_or_product": "Aspergillus oryzae var. oryzae CBS 819.72; washed, oven-dried (70 °C) biomass grown on synthetic glucose media (SYN: 15 g/L glucose, 5 g/L yeast extract), 48 h",
+        "protein_method": "total amino acids by LC-MS after acid hydrolysis",
+        "nitrogen_factor": "not used; sum of amino acids"
+      },
+      "rows": {
+        "protein": {
+          "value": 18.4,
+          "unit": "% dw",
+          "sd": 0.69,
+          "quote": "SYN AO, Total amino acids (% dw): 18.4 ± 0.69"
+        }
+      }
+    },
+    "hoxha-2025/amino": {
+      "material": "mycelium",
+      "basis": "per_100g_protein",
+      "record": {
+        "material": "mycelium",
+        "basis": "per_100g_protein",
+        "strain_or_product": "Aspergillus oryzae var. oryzae CBS 819.72; washed, oven-dried (70 °C) biomass grown on synthetic glucose media (SYN: 15 g/L glucose, 5 g/L yeast extract), 48 h",
+        "hydrolysis_method": "6 M HCl, 110 °C, 24 h, under nitrogen; LC-MS; tryptophan not quantified"
+      },
+      "rows": {
+        "lysine": {
+          "value": 8.9,
+          "unit": "% total AA",
+          "sd": 0.23,
+          "quote": "SYN AO Lysine: 8.9 ± 0.23"
+        },
+        "histidine": {
+          "value": 2.67,
+          "unit": "% total AA",
+          "sd": 0.05,
+          "quote": "SYN AO Histidine: 2.67 ± 0.05"
+        },
+        "threonine": {
+          "value": 6.22,
+          "unit": "% total AA",
+          "sd": 0.02,
+          "quote": "SYN AO Threonine: 6.22 ± 0.02"
+        },
+        "valine": {
+          "value": 6.77,
+          "unit": "% total AA",
+          "sd": 0.37,
+          "quote": "SYN AO Valine: 6.77 ± 0.37"
+        },
+        "methionine": {
+          "value": 1.48,
+          "unit": "% total AA",
+          "sd": 0.08,
+          "quote": "SYN AO Methionine: 1.48 ± 0.08"
+        },
+        "isoleucine": {
+          "value": 5.2,
+          "unit": "% total AA",
+          "sd": 0.04,
+          "quote": "SYN AO Isoleucine: 5.2 ± 0.04"
+        },
+        "leucine": {
+          "value": 8.29,
+          "unit": "% total AA",
+          "sd": 0.12,
+          "quote": "SYN AO Leucine: 8.29 ± 0.12"
+        },
+        "phenylalanine": {
+          "value": 5.1,
+          "unit": "% total AA",
+          "sd": 0.05,
+          "quote": "SYN AO Phenylalanine: 5.1 ± 0.05"
+        },
+        "total_essential": {
+          "value": 44.62,
+          "unit": "% total AA",
+          "sd": 0.79,
+          "quote": "SYN AO Essential AA: 44.62 ± 0.79"
+        }
+      }
+    },
+    "hoxha-2025/minerals": {
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "record": {
+        "material": "mycelium",
+        "basis": "dry_weight",
+        "strain_or_product": "Aspergillus oryzae var. oryzae CBS 819.72; washed, oven-dried (70 °C) biomass grown on synthetic glucose media (SYN: 15 g/L glucose, 5 g/L yeast extract), 48 h",
+        "protein_method": "not applicable; minerals by MP-AES after nitric acid and hydrogen peroxide digestion",
+        "nitrogen_factor": "not applicable"
+      },
+      "rows": {
+        "phosphorus": {
+          "value": 990.6,
+          "unit": "mg/100 g",
+          "sd": 6.05,
+          "quote": "SYN AO P: 990.6 ± 6.05"
+        },
+        "calcium": {
+          "value": 6.5,
+          "unit": "mg/100 g",
+          "sd": 0.43,
+          "quote": "SYN AO Ca: 6.5 ± 0.43"
+        },
+        "magnesium": {
+          "value": 104.1,
+          "unit": "mg/100 g",
+          "sd": 0.57,
+          "quote": "SYN AO Mg: 104.1 ± 0.57"
+        },
+        "iron": {
+          "value": 3.3,
+          "unit": "mg/100 g",
+          "sd": 0.03,
+          "quote": "SYN AO Fe: 3.3 ± 0.03"
+        },
+        "zinc": {
+          "value": 8,
+          "unit": "mg/100 g",
+          "sd": 0.03,
+          "quote": "SYN AO Zn: 8 ± 0.03"
+        }
+      }
+    }
+  },
+  "facts": {
+    "hoxha-2025/limiting": {
+      "found": true,
+      "value": "Methionine is 1.48% of total amino acids in A. oryzae grown on synthetic glucose medium, against an adult requirement of 1.6% of protein. The other seven essential amino acids printed are above their requirements in that row. Tryptophan could not be quantified after acid hydrolysis. The paper does not itself use the word \"limiting\" for methionine.",
+      "quote": "the amino acid profiles of the fungal biomass fulfill FAO/WHO essential amino acid requirements, except for methionine, which only met or surpassed the requirement when the fungi were cultivated on wine lees and grape marc. … [Table 1] SYN | AO | Methionine 1.48 ± 0.08 … Adult amino acid requirement (%protein) | Methionine 1.6",
+      "agrees": true
+    }
+  }
+}

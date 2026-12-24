@@ -1,0 +1,49 @@
+{
+  "reader": "verifier (second reader, blind); facts re-read against the source, with the draft open, in a final wording read (Claude agent)",
+  "read_at": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=taxonomy&id=5062&retmode=xml",
+  "sets": {},
+  "facts": {
+    "ncbi-taxonomy-5062/kingdom": {
+      "found": true,
+      "value": "Fungi",
+      "quote": "<ScientificName>Fungi</ScientificName> <Rank>kingdom</Rank>",
+      "agrees": true
+    },
+    "ncbi-taxonomy-5062/phylum": {
+      "found": true,
+      "value": "Ascomycota",
+      "quote": "<ScientificName>Ascomycota</ScientificName> <Rank>phylum</Rank>",
+      "agrees": true
+    },
+    "ncbi-taxonomy-5062/class": {
+      "found": true,
+      "value": "Eurotiomycetes",
+      "quote": "<ScientificName>Eurotiomycetes</ScientificName> <Rank>class</Rank>",
+      "agrees": true
+    },
+    "ncbi-taxonomy-5062/order": {
+      "found": true,
+      "value": "Eurotiales",
+      "quote": "<ScientificName>Eurotiales</ScientificName> <Rank>order</Rank>",
+      "agrees": true
+    },
+    "ncbi-taxonomy-5062/family": {
+      "found": true,
+      "value": "Aspergillaceae",
+      "quote": "<ScientificName>Aspergillaceae</ScientificName> <Rank>family</Rank>",
+      "agrees": true
+    },
+    "ncbi-taxonomy-5062/genus": {
+      "found": true,
+      "value": "Aspergillus",
+      "quote": "<ScientificName>Aspergillus</ScientificName> <Rank>genus</Rank>",
+      "agrees": true
+    },
+    "ncbi-taxonomy-5062/synonym-flavus": {
+      "found": true,
+      "value": "Aspergillus flavus var. oryzae",
+      "quote": "<Synonym>Aspergillus flavus var. oryzae</Synonym>",
+      "agrees": true
+    }
+  }
+}

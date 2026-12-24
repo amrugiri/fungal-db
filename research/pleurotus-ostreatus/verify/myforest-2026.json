@@ -1,0 +1,25 @@
+{
+  "reader": "claude-opus-5-6, blind second reader",
+  "read_at": "https://myforestfoods.com/mybacon ; https://myforestfoods.com/mysteak",
+  "sets": {},
+  "facts": {
+    "myforest-2026/mybacon": {
+      "found": true,
+      "value": "MyBacon: sliced and seasoned mushroom bacon made from oyster mushroom mycelium, with coconut oil, sugar, natural flavor and salt",
+      "quote": "Package ingredient statement: Organic oyster mushroom mycelium, organic coconut oil, organic sugar, natural flavor, salt.",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    },
+    "myforest-2026/mysteak": {
+      "found": true,
+      "value": "MySteak: organic oyster mushroom mycelium, marinade (filtered water, organic coconut aminos, organic sugar, sea salt, natural flavor, dehydrated garlic), avocado oil",
+      "record": {
+        "company": "MyForest Foods",
+        "product_type": "Marinated, thinly sliced mycelium steak",
+        "date_read": "2026-12-23"
+      },
+      "quote": "Organic oyster mushroom mycelium, marinade (filtered water, organic coconut aminos, organic sugar, sea salt, natural flavor, dehydrated garlic), avocado oil.",
+      "agrees": true
+    }
+  }
+}

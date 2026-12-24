@@ -1,0 +1,25 @@
+{
+  "reader": "blind second reader (Claude)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6958464/fullTextXML",
+  "sets": {},
+  "facts": {
+    "walther-2019/infection": {
+      "found": true,
+      "value": "Rhizopus causes mucormycoses; most cases are caused by two species, most frequently R. arrhizus, followed by R. microsporus",
+      "record": {
+        "material": "R. microsporus as a species; tempeh strains are not singled out"
+      },
+      "quote": "The majority of cases are caused by two species: most frequently by R. arrhizus (syn. R. oryaze), followed by R. microsporus [83].",
+      "agrees": true
+    },
+    "walther-2019/strain-types": {
+      "found": true,
+      "value": "Domesticated foodborne strains with reduced and irregular sporulation were typically assigned to var. oligosporus and clinical strains mostly to var. rhizopodiformis; sequence based approaches did not detect these varieties",
+      "record": {
+        "material": "R. microsporus as a species, foodborne and clinical strains"
+      },
+      "quote": "Typically, domesticated foodborne strains with reduced and irregular sporulation were assigned to the variety oligosporus, while clinical strains were mostly attributed to var. rhizopodiformis. However, in sequence based approaches [22,42,44,96] these varieties were not detected.",
+      "agrees": true
+    }
+  }
+}

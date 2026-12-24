@@ -1,0 +1,82 @@
+{
+  "rejected": {
+    "grn-1117-notice/amino-average": "Table 3 does not print whether its percentages are dry, fresh or as supplied, and the third lot in the average (210510.250L) has no laboratory page in the notice to settle it, so \"as sold\" was inferred.",
+    "grn-1117-notice/rna-2023021509": "Not credible as total RNA: the same notice (PDF p. 201) reports 1,172 to 1,301 mg of purines per 100 g dry biomass, and purines are only a part of RNA, so they should not outweigh it. Held back until the maker explains the gap.",
+    "grn-1117-notice/rna-2023022209": "Not credible as total RNA: the same notice (PDF p. 201) reports 1,172 to 1,301 mg of purines per 100 g dry biomass, and purines are only a part of RNA, so they should not outweigh it. Held back until the maker explains the gap.",
+    "grn-1117-notice/rna-2023050909": "Not credible as total RNA: for this same batch the notice (PDF p. 201) reports 1,301 mg of purines per 100 g dry biomass, more than twice the 0.49 g of RNA that should contain most of them. Held back until the maker explains the gap.",
+    "chin-2025/soybean": "No food product was made: 50 g portions of soybeans were fermented in covered petri dishes and sampled for chemistry and an electronic tongue, and the paper says no human panel tasted them. The sample is also mostly soybean.",
+    "meati-cutlet-2026/product": "Not proof of sale: the maker's own web shop marked it as not available on 23 December 2026, and the page would list it under \"On sale\" as a product that can be bought. It can return if a page shows it for sale.",
+    "meati-steak-2026/product": "Not proof of sale: the maker's own web shop marked it as not available on 23 December 2026, and the page would list it under \"On sale\" as a product that can be bought. It can return if a page shows it for sale.",
+    "grn-1117-notice/amino-sample-210322": "The laboratory page prints only \"g/100g sample\" with the sample's moisture. It does not say dry, fresh or as received, so \"as sold\" was inferred. The same amino acids per g of protein, which need no such basis, stay.",
+    "grn-1117-notice/amino-sample-210503": "The laboratory page prints only \"g/100g sample\" with the sample's moisture. It does not say dry, fresh or as received, so \"as sold\" was inferred. The same amino acids per g of protein, which need no such basis, stay.",
+    "grn-1117-notice/amino-sample-2022040609": "The laboratory page prints only \"g/100g sample\" with the sample's moisture. It does not say dry, fresh or as received, so \"as sold\" was inferred. The same amino acids per g of protein, which need no such basis, stay.",
+    "grn-1117-notice/average-nutrition": "Table 1 prints no basis of its own. The text beside it says \"on a dried basis\", but the numbers are averages of laboratory results analysed as received, so the basis cannot be taken from the source. The three laboratory reports, which say \"analyzed as received\", stay.",
+    "shatkin-1959/wild-type-shaken": "The readable text of this 1959 scan gives \"3 to 4 in diameter\" with no unit, so the unit was inferred. It can return once someone reads the printed page 424."
+  },
+  "notes": [
+    "PDCAAS, WHY TWO SCORES PER BATCH. Text for the page: 'An amino acid loses a little water when it is built into a protein. The laboratory counted the amino acids both ways: with that water (\"hydrated\") and without it (\"dehydrated\"). The batch, the digestion test and the reference pattern are the same; only the counting differs. It has nothing to do with whether the ingredient is used dry or soaked. Before comparing with another protein, check which way its score was counted.'",
+    "PDCAAS, SHOW BOTH. The laboratory prints 0.96 and 0.84 (210322), 0.87 and 0.75 (210503), 0.89 and 0.79 (2022040609kLB) and does not say which to prefer. The notice shows only the higher one of each pair. They are three batches counted two ways, not six measurements, and must not be averaged.",
+    "PDCAAS, HEADLINE. The site takes the first set it finds, which here is 0.96, the highest of the six. No single batch should stand for the ingredient on the home page or in Compare.",
+    "SAMPLE 2022040609kLB: PDF p. 179 prints 'Amino acids provided by the client', so the page must not suggest that the laboratory measured them for this report. The four sets stay because each record says so.",
+    "AMINO ACIDS, per-g-protein sets: the protein behind them was measured by combustion, but the nitrogen factor is not printed on those pages. The 6.25 on the nutrition reports is for other samples.",
+    "PDCAAS, LIMITS. Digestibility (1.00, 1.00, 0.99) is from a test tube. The laboratory recommends these scores for research and product development, and a rat test for final product labels unless the manufacturer does not allow animal testing. The page must keep 'in vitro' beside each score.",
+    "DISAGREEMENT, limiting amino acid: the notice (PDF p. 17) says leucine limits, beside its scores of 0.87 to 0.96. The laboratory names leucine only for the 'dehydrated' count; for the 'hydrated' count that gives 0.87 to 0.96 it names tyrosine + phenylalanine. No limiting amino acid is on file, because the field accepts journals only.",
+    "DISAGREEMENT, third batch: Table 10 of the notice gives digestibility 0.99 to lot 210510.250L; the laboratory page with 0.99 is for sample 2022040609kLB. The laboratory's name is used.",
+    "AMINO ACIDS, amino-sample sets: rejected, because the pages print 'g/100g sample' and a moisture figure but no basis in words. The full profile per 100 g is therefore not shown. The per-g-protein sets keep the essential amino acids.",
+    "NUTRITION, average-nutrition: rejected, because Table 1 calls the figures 'dried basis' while they are averages of results analysed as received. Use the three lot reports: protein 41.8, 46.2 and 47.8% as sold, factor 6.25.",
+    "NUTRITION, basis: the values are per 100 g of dried powder that still holds 5.5 to 7.1% water. The notice, FDA and Health Canada loosely call similar figures 'dry basis'. Do not file them as dry weight.",
+    "NUTRITION, energy: 361 to 369 Calories counts fibre like any other carbohydrate. The same laboratory reports also print 241 to 260 ('Calories, 2020') and 246 to 265 (insoluble fibre subtracted). Each record says so.",
+    "NUTRITION, lot 2021111709: moisture and ash are both printed as 7.068%. This may be a copying slip in the report, but its carbohydrate figure and Table 7 use the same numbers, so both stay. The report names the sample kL2 and Table 7 names it kLB.",
+    "RNA: the 0.37 to 0.49% came from an extraction kit and are reported in a letter from the maker's counsel, with no laboratory report in the file we hold. DNA and free nucleotides also hold purines, but the notice does not report enough of either to close the gap. FDA repeated the maker's exposure estimate and had no questions; that is not a check of the measurement.",
+    "APPROVAL, fda-grn-1117/approval: right field. FDA had no questions, and its letter says it is not an affirmation that the ingredient is GRAS. Never print 'FDA approved'.",
+    "APPROVAL, use levels: the maker told FDA that the 90% and 50% limits count the ingredient rehydrated (notice, PDF pp. 199-200). FDA's letter does not repeat this. Show it beside the limits and cite the notice, or a developer may read them as shares of dry powder.",
+    "APPROVAL, fda-grn-1117/fsis: right field, because a regulator did not object to a food use. It covers a binder in meat and poultry, not a meat-free product. The date is that of FDA's letter; the date of the FSIS review is not stated.",
+    "APPROVAL, health-canada-2026/novel: right field. It is a classification, not a refusal, and should stand beside the no-objection decision so that it is not misread.",
+    "SAFETY, lozy-2022/noael stays. The correction (10.1093/toxres/tfag070) is unread, but Health Canada, which says it relied on the corrected paper, gives the same 5,000 mg/kg a day as the highest dose tested. The 96 to 97 days are not confirmed that way. The record says that the correction is unread.",
+    "SAFETY, lozy-2022: the biomass came from Emergy Inc., not from the maker of Rhiza, and two authors work for Emergy.",
+    "PRODUCTS, Meati cutlet and steak: rejected only because they could not be bought on the day read. The species is not in doubt: the maker lists N. crassa mycelium as the first ingredient of both.",
+    "PRODUCTION, drying: the notice gives 55 to 75 °C for 20 to 90 minutes; Health Canada gives 65 to 90 °C for 60 to 90 minutes for the same ingredient. The recorded fact follows the notice.",
+    "AROMA, both chin-2025 facts stay: they are instrument readings on fermented soybeans, and the record says so. 'Meaty' is the authors' description of a compound; nobody smelled or tasted the samples. Do not show it as the flavour of the fungus.",
+    "SIZE, all sets: laboratory strains on laboratory media. No size is on file for Bstr 26 or for fermenter-grown food biomass.",
+    "DISAGREEMENT, hypha width: 8.46 µm (figueroa-melendez-2025), 7.5 µm (maddi-2012) and 5 to 10 µm for trunk hyphae (lichius-2012). Strain, medium and hypha type differ; all stay, and none may be averaged. The width in shatkin-1959 is rejected because its unit cannot be read.",
+    "SIZE, figueroa-melendez-2025: a spread of 1 µm on 50 septum distances is very small for a standard deviation. The figure legend says SD, so it stays, but do not present septa as that regular. FGSC9718 is called wild type by the authors, who also used it as the parent for their engineered strains.",
+    "SIZE, delgado-alvarez-2014: usable although the strain is tagged, because its 93 µm agrees with the untagged 92 µm in figueroa-melendez-2025. Its 250 µm is the tip compartment only, not a second value for ordinary compartments.",
+    "SIZE, bowman-2012: 'mycelium' is accepted only because the list has no material for spores. The paper says conidia and does not say which kind.",
+    "LADDER, composition: solid proof for one commercial ingredient, from the maker's laboratory reports, not from a journal.",
+    "LADDER, tested: no proof once chin-2025/soybean is rejected. The notice describes patties extended with Rhiza, but their nutrition is calculated and their texture appears only in charts.",
+    "LADDER, approved: solid proof for Bstr 26 in the United States, Canada and Singapore, and for OR-1 in Singapore. This does not clear other strains of the species.",
+    "LADDER, on sale: rests on the maker's page for Rhiza, an ingredient sold to food companies and not to shoppers. No product that a shopper could buy on the day is proven by our files."
+  ],
+  "cautions": {
+    "grn-1117-notice/pdcaas-210322-hydrated": {
+      "note": "These six scores are three batches, each counted two ways: with and without the water an amino acid loses inside a protein. The maker's notice shows only the higher one of each pair."
+    },
+    "grn-1117-notice/pdcaas-210322-dehydrated": {
+      "note": "These six scores are three batches, each counted two ways: with and without the water an amino acid loses inside a protein. The maker's notice shows only the higher one of each pair."
+    },
+    "grn-1117-notice/pdcaas-210503-hydrated": {
+      "note": "These six scores are three batches, each counted two ways: with and without the water an amino acid loses inside a protein. The maker's notice shows only the higher one of each pair."
+    },
+    "grn-1117-notice/pdcaas-210503-dehydrated": {
+      "note": "These six scores are three batches, each counted two ways: with and without the water an amino acid loses inside a protein. The maker's notice shows only the higher one of each pair."
+    },
+    "grn-1117-notice/pdcaas-2022040609-hydrated": {
+      "note": "These six scores are three batches, each counted two ways: with and without the water an amino acid loses inside a protein. The maker's notice shows only the higher one of each pair."
+    },
+    "grn-1117-notice/pdcaas-2022040609-dehydrated": {
+      "note": "These six scores are three batches, each counted two ways: with and without the water an amino acid loses inside a protein. The maker's notice shows only the higher one of each pair."
+    },
+    "fda-grn-1117/approval": {
+      "note": "The maker told FDA that these limits count the ingredient with water added back, not as dry powder. FDA's letter does not repeat that."
+    },
+    "fda-grn-1117/fsis": {
+      "note": "Covers use as a binder in meat, not a meat-free food."
+    },
+    "bmc-rhiza-2026/product": {
+      "note": "Sold to food companies, not to shoppers."
+    },
+    "grn-1117-notice/lot-2021111709": {
+      "note": "The report prints the same figure for moisture and ash, which may be a copying slip."
+    }
+  }
+}

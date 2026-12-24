@@ -1,0 +1,145 @@
+{
+  "rejected": {
+    "liu-2019-macrofungi/amino-acids-fresh#total_essential": "Added up wrongly in the paper: 133.7 is only reached by counting aspartic acid (17.7), which is not an essential amino acid. The same slip fits the other columns we checked.",
+    "liu-2019-macrofungi/amino-acids-fresh#methionine": "Not believable: it would be the largest amino acid in the mushroom. The same table gives about the same methionine (33.2 and 36.3 g/kg) to a woody fungus with only 12.7 to 14.6% protein, so the peak was probably misread.",
+    "stefanello-2015/sausage-4": "The source does not print the basis; fresh weight was inferred. Held back until the source or its authors confirm it.",
+    "stefanello-2015/sausage-control": "The source does not print the basis; fresh weight was inferred. Held back until the source or its authors confirm it."
+  },
+  "cautions": {
+    "henriques-2008/protein-quality": {
+      "note": "Treat as a rough guide. The paper lists this mushroom as 71.8% protein, which is not possible with the nitrogen factor it used (3.99). In the same rat test, casein scored 3.05 for protein efficiency and 97.2% for digestibility."
+    },
+    "henriques-2008/amino-acids": {
+      "note": "The sample was first extracted with alcohol, and the paper does not make clear whether the extract or what was left was tested. The profile may not stand for the whole mushroom."
+    },
+    "henriques-2008/limiting": {
+      "note": "From one study, whose sample was extracted with alcohol before testing."
+    },
+    "liu-2019-macrofungi/amino-acids-fresh": {
+      "note": "Methionine and the essential total are left out because the printed numbers do not hold up. Tryptophan was not reported."
+    },
+    "yamanaka-2014/ka21-outdoor": {
+      "note": "The table says dry weight, but the sample still held 7.5% water. The energy figure is far below what the protein, fat and carbohydrate supply, so do not compare it with other papers."
+    },
+    "yamanaka-2014/ka21-indoor": {
+      "note": "The table says dry weight, but the sample still held 5.5% water. The energy figure is far below what the protein, fat and carbohydrate supply, so do not compare it with other papers."
+    },
+    "liu-2008-ka21/nutrition": {
+      "note": "Fibre is not part of the carbohydrate figure here. A later paper on the same strain gives only 179 to 184 kcal and does not explain the difference."
+    },
+    "liu-2008-ka21/agaritine": {
+      "note": "Much lower than another laboratory found in three other samples of this mushroom (112 to 731 μg/g; 1 ppm is 1 μg/g)."
+    },
+    "almeida-2022/as-16-01": {
+      "note": "The sugar figure may be too high: with the organic acids in the same table, it leaves almost no room for fibre. Carbohydrate includes fibre."
+    },
+    "almeida-2022/as-19-01": {
+      "note": "The sugar figure may be too high: with the organic acids in the same table, it leaves almost no room for fibre. Carbohydrate includes fibre."
+    },
+    "zied-2017/whole-immature": {
+      "note": "Carbohydrate includes fibre. Fibre is crude fibre, a method that reads low."
+    },
+    "zied-2017/whole-mature": {
+      "note": "Carbohydrate includes fibre. Fibre is crude fibre, a method that reads low."
+    },
+    "zied-2017/cap-immature": {
+      "note": "Carbohydrate includes fibre. Fibre is crude fibre, a method that reads low."
+    },
+    "zied-2017/cap-mature": {
+      "note": "Carbohydrate includes fibre. Fibre is crude fibre, a method that reads low."
+    },
+    "zied-2017/stem-immature": {
+      "note": "Carbohydrate includes fibre. Fibre is crude fibre, a method that reads low."
+    },
+    "zied-2017/stem-mature": {
+      "note": "Carbohydrate includes fibre. Fibre is crude fibre, a method that reads low."
+    },
+    "rozsa-2019/vitamins-v1": {
+      "note": "Measured on an alcohol extract of the mushroom. Another laboratory found no vitamin C in strain KA21."
+    },
+    "rozsa-2019/size": {
+      "note": "The paper does not say how these sizes were measured. Its spores are larger than those measured in wild mushrooms (4.6 to 6.2 by 3 to 4.5 μm)."
+    },
+    "stefanello-2015/sausage": {
+      "note": "A meat product with a little mushroom powder. Mould was visible on all the sausages, with or without mushroom, from day 28.",
+      "ladder": false
+    },
+    "ali-2022-tahini/tahini": {
+      "note": "A sesame food with at most 1% mushroom. The paper calls the taste differences slight and shows the scores only as a graph.",
+      "ladder": false
+    },
+    "lv-2024-soup/soup": {
+      "note": "A fish soup flavoured with the mushroom, not a protein food made from it.",
+      "ladder": false
+    },
+    "lv-2024-soup/soup-with-mushroom": {
+      "note": "Fish soup, so much of this comes from the fish. The umami figure is calculated; tasters gave this soup a poor score for umami."
+    },
+    "lv-2024-soup/plain-soup": {
+      "note": "Fish soup with no mushroom. Shown only for comparison."
+    },
+    "lv-2024-soup/benzaldehyde": {
+      "note": "Measured in fish soup, not in the mushroom. One later sentence in the paper links benzaldehyde to the shiitake soup instead."
+    },
+    "liu-2026-cadmium/cadmium": {
+      "note": "The paper does not say whether this is dry or fresh weight. The separate cadmium fractions it measured add up to only about half of this total."
+    },
+    "liu-2026-cadmium/cap-stem": {
+      "note": "The paper does not say whether this is dry or fresh weight."
+    },
+    "liu-2026-cadmium/bioaccessible": {
+      "note": "One laboratory test on a tiny sample, not a test in people."
+    },
+    "eu-nfc-14703/fruiting-body": {
+      "note": "This reflects past eating in the EU. It is not an approval, and it does not cover the mycelium."
+    },
+    "fsc-2009-agaricus/kirin": {
+      "note": "This is about one health-food granule, not the mushroom as a food."
+    },
+    "buschhaus-2026/mushrooms": {
+      "note": "Plain mushrooms from a wholesaler, price on request. Not a finished protein food.",
+      "ladder": false
+    },
+    "fsc-2009-agaricus/rat-test": {
+      "note": "This is about one health-food granule, not the mushroom as a food. The commission did not get the extra data it needed to judge the risk."
+    },
+    "nagaoka-2006/agaritine": {
+      "note": "Another laboratory found only 15.3 ppm in strain KA21 (1 ppm is 1 μg/g)."
+    },
+    "medel-ortiz-2022/syn-blazei": {
+      "note": "The EU catalogue says the true Agaricus blazei Murrill is a different mushroom that is not cultivated, so this name should no longer be used for the almond mushroom."
+    }
+  },
+  "notes": [
+    "SETTLED CASE: on 2026-12-23 a third blind reader settled units in henriques-2008, liu-2008-ka21, yamanaka-2014 and stefanello-2015, and the basis of the two lv-2024-soup sets (fresh_weight). All three readers copied the same numbers, readings two and three agreed, and the draft was changed to match.",
+    "henriques-2008, why it stays: the pattern numbers are printed, digestibility was measured in rats, and 0.51 x 70.2% gives the printed 0.36. The pattern matches the FAO/WHO/UNU 1985 values for ages 2 to 5, but the paper names no edition or age, so the record rightly says not stated.",
+    "henriques-2008, the 71.8%: with factor 3.99 it would need about 18% nitrogen, more than pure protein holds. Yet the finished diet was analysed at 9.20% protein with only 13.41% mushroom, so the fault may lie in the recipe table or the analysis. The rat results rest on this diet. It is the only PDCAAS on file; there is no DIAAS.",
+    "henriques-2008, amino acids: the methods say the fruiting body was extracted by reflux with 80% ethanol, the solvent was evaporated and 'the samples' were hydrolysed. Evaporating the solvent suggests the extract, but it is not certain. Tryptophan is normally destroyed by acid hydrolysis and no other method is given.",
+    "liu-2019-macrofungi, essential total: Thr + Met + Ile + Leu + Val + Phe + Lys + His is 116.0; adding Asp 17.7 gives the printed 133.7. The same sum reproduces 60.5 for dried Ganoderma and 107.7 for fresh shiitake. Methionine is around 30 g/kg in four columns, 11.6 in one and below 1 in nearly all others.",
+    "liu-2019-macrofungi: the table heading prints dried weight, so the dry basis stands although the sample is called fresh. The rest of the profile stays, but the paper's Table 1 is unreliable, so prefer another source if one is found.",
+    "yamanaka-2014, basis: water, protein, fat, carbohydrate and fibre add up to 93.3 g outdoors and 93.0 g indoors, which leaves a normal amount of ash. So the figures are for the dried mushroom as weighed, water included, although the table says 100 g dry weight. The printed basis is kept, with a caution; nothing was converted.",
+    "KA21 energy: 288 kcal in liu-2008-ka21 is 4, 9 and 4 kcal per gram of protein, fat and carbohydrate without fibre. The 179 and 184 kcal in yamanaka-2014 are exactly half of the same sum with fibre included. This is our arithmetic; the paper does not explain it.",
+    "PROTEIN FACTOR: liu-2008-ka21 and yamanaka-2014 (38.5 to 43.3 g) do not state a factor. almeida-2022 and zied-2017 use 4.38 and give 18.8 to 35.8 g for whole mushrooms. Use one of the last two as the headline, not KA21.",
+    "KA21 sources: both papers include authors from the companies behind the KA21 product (Toei Pharmaceutical, Toei Shinyaku). The nutrition was measured by an outside laboratory. Their titles speak of health effects; we use only the nutrition, agaritine and cadmium values.",
+    "DISAGREEMENT, vitamin B12: 0 in liu-2008-ka21, 0.27 μg outdoors and not detected indoors in yamanaka-2014, and 518 μg in rozsa-2019, which the researcher left out as impossible. Do not present this mushroom as a B12 source.",
+    "DISAGREEMENT, vitamin C: 18.5 mg per 100 g in rozsa-2019, none in liu-2008-ka21 or yamanaka-2014. Strain, drying and method differ. Folate also differs: 579 μg in rozsa-2019 against 180 to 360 μg in KA21.",
+    "almeida-2022, sugars: sugars, organic acids, protein, ash and fat add up to 97.5 g (AS 19/01) and 97.1 g (AS 16/01). It reports no mannitol, although papers it cites found a lot. Either the sugars or the acids are too high; we cannot tell which, so the values stay with a caution.",
+    "DISAGREEMENT, fibre: 5.4 to 5.9% crude fibre in zied-2017 against 18.9 to 20.6 g in KA21. The methods differ, so never put them on one axis.",
+    "zied-2017, basis: only energy is printed as per dry matter, but protein, ash, fat and carbohydrate add up to 100 while water is about 90% of the fresh mushroom, so dry weight is right. In the mature whole mushroom, dry matter (9.37) and water (90.18) miss 100 by 0.45; this is too small to matter.",
+    "stefanello-2015, basis: not printed as a word, but water is a row of the same table for fresh sausage and the rows add up to about 96%, so fresh weight is right. lv-2024-soup: mg per 100 g of a liquid soup, settled as fresh weight; the calculated umami figures reproduce from the printed numbers.",
+    "lv-2024-soup: the mushroom soup has twice the calculated umami of the plain soup (0.63 against 0.30), yet tasters scored it the least satisfactory of six, above all for umami and smell. Never use the calculated figure as a taste claim.",
+    "lv-2024-soup, benzaldehyde: the sensory section and the aldehyde section both name the Agaricus blazei soup; one sentence in the statistics section names the shiitake soup. Two detailed passages outweigh one, so the fact stays.",
+    "DISAGREEMENT, spores: 6-8 x 4-5 μm in rozsa-2019 (no method, 'up to') against 4.6-6.2 x 3-4.5 μm in medel-ortiz-2022 (microscope, wild collections). Both stay. For the 3D model use medel-ortiz-2022.",
+    "STEM: strains differ. Solid in J1 (liu-2021-cadmium/strains) and filled in M7700 (rozsa-2019), hollow in J77 (liu-2021-cadmium/strains) and narrowly hollow in wild mushrooms (medel-ortiz-2022). It is not simply cultivated against wild. The 3D model follows J1.",
+    "DISAGREEMENT, smell: anise in medel-ortiz-2022, almond in rozsa-2019. Neither used a panel.",
+    "SIZES: liu-2021-cadmium has small caps (3.56 and 3.80 cm) and does not say what its ± means; zied-2017 has 30-55 mm young and 60-100 mm mature. Take cap and stem from one source.",
+    "DISAGREEMENT, agaritine: 15.3 ppm in KA21 against 112, 685 and 731 μg/g in nagaoka-2006. KA21 was measured by another laboratory with another method; samples and drying differ too.",
+    "liu-2026-cadmium: the four fractions add up to 1.99 mg/kg against 3.84 total for the whole mushroom, 6.84 against 7.65 for the cap and 1.92 against 2.58 for the stem. The whole-mushroom total lies between cap and stem, as it should. liu-2008-ka21 gives 2.01 ppm for another strain.",
+    "SCOPE: the ATCC page also lists 'produces antitumor heteroglycans', the wholesaler's page says 'medicinal mushroom', and several papers claim health effects. None of this is in our facts, and it must stay out.",
+    "fsc-2009-agaricus: the full summary also mentions a tumour-promoting effect in a rat test of this product and possible liver injury in some patients, and found no troubling genotoxicity. The rat test is now a sourced safety note (fsc-2009-agaricus/rat-test); the liver cases concern patients under cancer treatment and are left out as medical.",
+    "REGULATION: the EU treats the mushroom as not novel and the dried mycelium powder as novel and not yet authorised. aesan-2019-subrufescens and eu-nfc-14703 describe the same Spanish ruling, so count it once. Neither is an approval.",
+    "PRODUCT: buschhaus-2026 is a wholesaler's page, not a grower's or maker's. It is good proof that fresh and dried mushrooms are offered for sale, but not of any protein food. This follows the treatment of plain frozen king oyster in the same database.",
+    "WORDING CORRECTED on 2026-12-23 after the earlier readings; a final reader then read every fact and set record again, and a last reader the few items changed after that.",
+    "LADDER, composition: solid proof from almeida-2022 and zied-2017, both with factor 4.38. Tested: half met, because the three foods are fish soup, sesame paste and pork sausage with 0.5 to 4% mushroom. Approved: no proof. On sale: half met, plain mushrooms only."
+  ]
+}

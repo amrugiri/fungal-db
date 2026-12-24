@@ -1,0 +1,18 @@
+{
+  "id": "wikandari-2023",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": true,
+  "checked_at": "2026-12-23",
+  "findings": [
+    "Crossref: title and the six authors agree. Molecules 28(3), 997, issued 2023-01-19. Crossref gives 'Manikharda' as a single name with no given name, as does the source. No difference.",
+    "Crossref has no update-to or updated-by on this DOI, and the query works?filter=updates:<doi> returns 0 records. No retraction, correction or expression of concern found.",
+    "Peer review confirmed from the journal's own page (https://www.mdpi.com/journal/molecules): 'a leading international, peer-reviewed, open access journal of chemistry' and 'manuscripts are peer-reviewed and a first decision is provided to authors approximately 15.6 days after submission'.",
+    "read_at is Europe PMC full text PMC9922012; title and DOI agree with Crossref."
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "reader": "verifier (second reader, blind)",
+  "read_at": "https://bibliotecadigital.unipb.pt/server/api/core/bitstreams/eed8043e-3340-410a-9ac0-064bf557885e/content",
+  "sets": {
+    "reis-2012/enoki-fresh": {
+      "material": "fruiting_body",
+      "basis": "fresh_weight",
+      "record": {
+        "strain_or_product": "Flammulina velutipes, golden needle mushroom / Enoki, cultivated, bought in local supermarkets in Bragança, Portugal (packing date 06-04-2011)",
+        "protein_method": "macro-Kjeldahl",
+        "nitrogen_factor": "4.38"
+      },
+      "rows": {
+        "moisture": {
+          "value": 87.87,
+          "sd": 1.33,
+          "unit": "g/100 g",
+          "quote": "Moisture (g/100 g fw) … 87.87 ± 1.33 b"
+        },
+        "ash": {
+          "value": 0.88,
+          "sd": 0.13,
+          "unit": "g/100 g",
+          "quote": "Ash (g/100 g fw) … 0.88 ± 0.13 b"
+        },
+        "protein": {
+          "value": 0.47,
+          "sd": 0.0,
+          "unit": "g/100 g",
+          "quote": "Proteins (g/100 g fw) … 0.47 ± 0.00 c"
+        },
+        "fat": {
+          "value": 0.21,
+          "sd": 0.04,
+          "unit": "g/100 g",
+          "quote": "Fat (g/100 g fw) … 0.21 ± 0.04 b"
+        },
+        "carbohydrate": {
+          "value": 10.57,
+          "sd": 1.26,
+          "unit": "g/100 g",
+          "quote": "Carbohydrates (g/100 g fw) … 10.57 ± 1.26 b"
+        },
+        "energy": {
+          "value": 43.41,
+          "sd": 4.49,
+          "unit": "kcal/100 g",
+          "quote": "Energy(kcal/100 g fw) … 43.41 ± 4.49 b"
+        },
+        "sugars": {
+          "value": 8.29,
+          "sd": 0.68,
+          "unit": "g/100 g",
+          "quote": "Total Sugars (g/100 g fw) … 8.29 ± 0.68 b"
+        }
+      }
+    }
+  },
+  "facts": {}
+}

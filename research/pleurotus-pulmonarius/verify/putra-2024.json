@@ -1,0 +1,92 @@
+{
+  "reader": "verifier (claude-opus-5-6)",
+  "read_at": "https://journal.ugm.ac.id/jtbb/article/download/86455/38381",
+  "sets": {
+    "putra-2024/wild-size": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "material": "fruiting_body",
+        "strain_or_product": "Pleurotus pulmonarius FIPIA-DEP51, wild specimens",
+        "conditions": "Solitary or scattered on board log of Cinnamomum camphora, Goalpara Forest, Sukabumi, West Java, Indonesia, May 2023",
+        "method": "macromorphological features observed from the fresh materials; micromorphological parameters observed using light microscope"
+      },
+      "rows": {
+        "gill_depth": {
+          "min": 2,
+          "max": 2.5,
+          "unit": "mm",
+          "quote": "Lamellae shortly to deeply decurrent, up to 20 mm length, 2-2.5 mm broad"
+        },
+        "spore_length": {
+          "min": 6,
+          "max": 8,
+          "unit": "µm",
+          "quote": "Spores 6–8 µm × 2.5–3.5 µm, thin-walled, smooth, cylindrical to ellipsoid, hyaline, apex with knob."
+        },
+        "spore_width": {
+          "min": 2.5,
+          "max": 3.5,
+          "unit": "µm",
+          "quote": "Spores 6–8 µm × 2.5–3.5 µm, thin-walled, smooth, cylindrical to ellipsoid, hyaline, apex with knob."
+        },
+        "basidium_length": {
+          "min": 10,
+          "max": 18,
+          "unit": "µm",
+          "quote": "Basidia hyaline, thin-walled, 10–18 µm × 2–6 µm, clavate to club shaped, four sterigmata."
+        },
+        "basidium_width": {
+          "min": 2,
+          "max": 6,
+          "unit": "µm",
+          "quote": "Basidia hyaline, thin-walled, 10–18 µm × 2–6 µm, clavate to club shaped, four sterigmata."
+        },
+        "hypha_diameter": {
+          "min": 6,
+          "max": 11,
+          "unit": "µm",
+          "quote": "Hymenium trama composed by intermingling hyphae, 6–11 µm diam, thin-walled, with clamp connection."
+        }
+      }
+    }
+  },
+  "facts": {
+    "putra-2024/gills": {
+      "found": true,
+      "value": "Gills shortly to deeply decurrent, up to 20 mm long, 2-2.5 mm broad, wavy, crowded, cream to pale cream, with series of lamellulae (short gills)",
+      "record": {
+        "structure": "gills"
+      },
+      "quote": "Lamellae shortly to deeply decurrent, up to 20 mm length, 2-2.5 mm broad, wavy, margin mostly entire, sometimes almost serrulate, crowded, cream to pale cream, with series of lamellulae.",
+      "agrees": true
+    },
+    "putra-2024/spores": {
+      "found": true,
+      "value": "Spores thin-walled, smooth, cylindrical to ellipsoid, hyaline, apex with knob",
+      "record": {
+        "structure": "spores"
+      },
+      "quote": "Spores 6–8 µm × 2.5–3.5 µm, thin-walled, smooth, cylindrical to ellipsoid, hyaline, apex with knob.",
+      "agrees": true
+    },
+    "putra-2024/basidia": {
+      "found": true,
+      "value": "Basidia hyaline, thin-walled, clavate to club shaped, with four sterigmata",
+      "record": {
+        "structure": "basidia"
+      },
+      "quote": "Basidia hyaline, thin-walled, 10–18 µm × 2–6 µm, clavate to club shaped, four sterigmata.",
+      "agrees": true
+    },
+    "putra-2024/like-ostreatus": {
+      "found": true,
+      "value": "Similar to P. ostreatus in fruiting-body appearance; the authors agree the two are difficult to tell apart and so combined morphology with molecular analysis",
+      "record": {
+        "structure": "whole fruiting body (appearance)"
+      },
+      "quote": "Morphologically, P. pulmonarius FIPIA-DEP51 posed a similarity to P. ostreatus by the basidiomata appearance. ... Therefore, we agreed that distinguishing between P. pulmonarius and P. ostreatus is difficult, which led us to combine morphological evidence with molecular analysis.",
+      "agrees": true
+    }
+  }
+}

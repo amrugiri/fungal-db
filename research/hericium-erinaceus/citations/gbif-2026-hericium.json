@@ -1,0 +1,17 @@
+{
+  "id": "gbif-2026-hericium",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2026-12-23",
+  "findings": [
+    "Opened https://api.gbif.org/v1/species/5248508 (the URL the source was read from). key 5248508, scientificName \"Hericium erinaceus (Bull.) Pers.\", taxonomicStatus ACCEPTED, rank SPECIES, basionym Hydnum erinaceus Bull. Matches the source title.",
+    "Year 2026 is the read date, the record carries no publication year.",
+    "peer_reviewed is false because this is a catalogue, regulatory or database record, not a publication that is refereed."
+  ]
+}

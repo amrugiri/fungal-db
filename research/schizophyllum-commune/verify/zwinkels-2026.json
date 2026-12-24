@@ -1,0 +1,285 @@
+{
+  "reader": "verifier-a (Claude), blind second reading",
+  "read_at": "https://edepot.wur.nl/711510",
+  "sets": {
+    "zwinkels-2026/protein": {
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Schizophyllum commune CBS 462.62, mycelium grown in malt extract broth",
+        "protein_method": "DUMAS (FlashSmart N/PROTEIN Element analyser), AOAC 2006",
+        "nitrogen_factor": "4.4"
+      },
+      "rows": {
+        "protein": {
+          "value": 33.2,
+          "unit": "g/100 g DW",
+          "quote": "S. commune (33.2 g/100 g DW)"
+        }
+      }
+    },
+    "zwinkels-2026/amino-acids-dry": {
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Schizophyllum commune CBS 462.62, mycelium grown in malt extract broth",
+        "hydrolysis_method": "ISO 13903 and ISO 13904: acid hydrolysis for phenylalanine and tyrosine, alkaline hydrolysis for tryptophan, oxidation before hydrolysis for all other amino acids"
+      },
+      "rows": {
+        "alanine": {
+          "value": 25.18,
+          "unit": "mg/g DW",
+          "sd": 0.43,
+          "quote": "Alanine | S. commune Myc: 25,18 | 0,43"
+        },
+        "arginine": {
+          "value": 25.55,
+          "unit": "mg/g DW",
+          "sd": 1.25,
+          "quote": "Arginine | S. commune Myc: 25,55 | 1,25"
+        },
+        "aspartic_acid": {
+          "value": 32.2,
+          "unit": "mg/g DW",
+          "sd": 0.62,
+          "quote": "Aspartic acid | S. commune Myc: 32,2 | 0,62"
+        },
+        "cysteine": {
+          "value": 4.02,
+          "unit": "mg/g DW",
+          "sd": 0.09,
+          "quote": "Cysteine | S. commune Myc: 4,02 | 0,09"
+        },
+        "glutamic_acid": {
+          "value": 44.47,
+          "unit": "mg/g DW",
+          "sd": 0.15,
+          "quote": "Glutamic acid | S. commune Myc: 44,47 | 0,15"
+        },
+        "glycine": {
+          "value": 19.06,
+          "unit": "mg/g DW",
+          "sd": 1.38,
+          "quote": "Glycine | S. commune Myc: 19,06 | 1,38"
+        },
+        "histidine": {
+          "value": 10.82,
+          "unit": "mg/g DW",
+          "sd": 0.97,
+          "quote": "Histidine | S. commune Myc: 10,82 | 0,97"
+        },
+        "isoleucine": {
+          "value": 16.13,
+          "unit": "mg/g DW",
+          "sd": 0.47,
+          "quote": "Isoleucine | S. commune Myc: 16,13 | 0,47"
+        },
+        "leucine": {
+          "value": 26.59,
+          "unit": "mg/g DW",
+          "sd": 0.63,
+          "quote": "Leucine | S. commune Myc: 26,59 | 0,63"
+        },
+        "lysine": {
+          "value": 41.36,
+          "unit": "mg/g DW",
+          "sd": 0.56,
+          "quote": "Lysine | S. commune Myc: 41,36 | 0,56"
+        },
+        "methionine": {
+          "value": 6.23,
+          "unit": "mg/g DW",
+          "sd": 0.22,
+          "quote": "Methionine | S. commune Myc: 6,23 | 0,22"
+        },
+        "phenylalanine": {
+          "value": 13.3,
+          "unit": "mg/g DW",
+          "sd": 2.02,
+          "quote": "Phenylalanine | S. commune Myc: 13,3 | 2,02"
+        },
+        "proline": {
+          "value": 16.84,
+          "unit": "mg/g DW",
+          "sd": 1.09,
+          "quote": "Proline | S. commune Myc: 16,84 | 1,09"
+        },
+        "serine": {
+          "value": 16.85,
+          "unit": "mg/g DW",
+          "sd": 0.13,
+          "quote": "Serine | S. commune Myc: 16,85 | 0,13"
+        },
+        "threonine": {
+          "value": 16.41,
+          "unit": "mg/g DW",
+          "sd": 0.45,
+          "quote": "Threonine | S. commune Myc: 16,41 | 0,45"
+        },
+        "tryptophan": {
+          "value": 3.04,
+          "unit": "mg/g DW",
+          "sd": 0.07,
+          "quote": "Tryptophan | S. commune Myc: 3,04 | 0,07"
+        },
+        "tyrosine": {
+          "value": 6.85,
+          "unit": "mg/g DW",
+          "sd": 1.75,
+          "quote": "Tyrosine | S. commune Myc: 6,85 | 1,75"
+        },
+        "valine": {
+          "value": 20.22,
+          "unit": "mg/g DW",
+          "sd": 0.36,
+          "quote": "Valine | S. commune Myc: 20,22 | 0,36"
+        },
+        "total_essential": {
+          "value": 154.1,
+          "unit": "mg/g DW",
+          "sd": 5.02,
+          "quote": "IAA | S. commune Myc: 154,1 | 5,02"
+        }
+      }
+    },
+    "zwinkels-2026/amino-acids-protein": {
+      "material": "mycelium",
+      "basis": "per_g_protein",
+      "record": {
+        "strain_or_product": "Schizophyllum commune CBS 462.62, mycelium grown in malt extract broth",
+        "hydrolysis_method": "ISO 13903 and ISO 13904: acid hydrolysis for phenylalanine and tyrosine, alkaline hydrolysis for tryptophan, oxidation before hydrolysis for all other amino acids"
+      },
+      "rows": {
+        "phenylalanine_tyrosine": {
+          "value": 60.7,
+          "unit": "mg/g crude protein",
+          "sd": 10.8,
+          "quote": "S. commune | Mycelium | Aromatic amino acids: 60,7 | 10,8"
+        },
+        "histidine": {
+          "value": 32.6,
+          "unit": "mg/g crude protein",
+          "sd": 2.4,
+          "quote": "S. commune | Mycelium | Histidine: 32,6 | 2,4"
+        },
+        "isoleucine": {
+          "value": 48.6,
+          "unit": "mg/g crude protein",
+          "sd": 1.1,
+          "quote": "S. commune | Mycelium | Isoleucine: 48,6 | 1,1"
+        },
+        "leucine": {
+          "value": 80.2,
+          "unit": "mg/g crude protein",
+          "sd": 1.3,
+          "quote": "S. commune | Mycelium | Leucine: 80,2 | 1,3"
+        },
+        "lysine": {
+          "value": 124.7,
+          "unit": "mg/g crude protein",
+          "sd": 1.2,
+          "quote": "S. commune | Mycelium | Lysine: 124,7 | 1,2"
+        },
+        "methionine_cysteine": {
+          "value": 30.9,
+          "unit": "mg/g crude protein",
+          "sd": 0.6,
+          "quote": "S. commune | Mycelium | Sulphur amino acids: 30,9 | 0,6"
+        },
+        "threonine": {
+          "value": 49.5,
+          "unit": "mg/g crude protein",
+          "sd": 0.8,
+          "quote": "S. commune | Mycelium | Threonine: 49,5 | 0,8"
+        },
+        "tryptophan": {
+          "value": 9.2,
+          "unit": "mg/g crude protein",
+          "sd": 0.1,
+          "quote": "S. commune | Mycelium | Tryptophan: 9,2 | 0,1"
+        },
+        "valine": {
+          "value": 61.0,
+          "unit": "mg/g crude protein",
+          "sd": 1.0,
+          "quote": "S. commune | Mycelium | Valine: 61,0 | 1,0"
+        }
+      }
+    },
+    "zwinkels-2026/pdcaas": {
+      "material": "mycelium",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "Schizophyllum commune CBS 462.62, mycelium grown in malt extract broth",
+        "reference_pattern": "FAO (2013), pre-school child (0.5–3 y)",
+        "age_group": "pre-school child (0.5–3 y)",
+        "digestibility_method": "in vitro: Megazyme test kit K-PDCAAS with some adaptions (pepsin, then trypsin/chymotrypsin; ninhydrin colorimetry)",
+        "subjects": "none (in vitro)",
+        "funding": "Good Food Institute, Alternative protein research grant, contract number 22-FM-NL-FCA-1-310"
+      },
+      "rows": {
+        "pdcaas": {
+          "value": 1.07,
+          "unit": "",
+          "quote": "Fig. 4, S. commune, Mycelium bar: 1.07 (untruncated)"
+        }
+      }
+    },
+    "zwinkels-2026/digestibility": {
+      "material": "mycelium",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "Schizophyllum commune CBS 462.62, mycelium grown in malt extract broth",
+        "reference_pattern": "not applicable (digestibility only)",
+        "age_group": "not applicable (in vitro)",
+        "digestibility_method": "in vitro: Megazyme test kit K-PDCAAS with some adaptions (pepsin, then trypsin/chymotrypsin; ninhydrin colorimetry)",
+        "subjects": "none (in vitro)",
+        "funding": "Good Food Institute, Alternative protein research grant, contract number 22-FM-NL-FCA-1-310"
+      },
+      "rows": {
+        "digestibility": {
+          "value": 98.9,
+          "unit": "%",
+          "quote": "Supplementary fig. 5, Protein digestibility (%), S. commune, Myc bar: 98.9"
+        }
+      }
+    },
+    "zwinkels-2026/umami": {
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "record": {
+        "method": "Equivalent umami concentration calculated from umami free amino acids and 5'-nucleotides measured by UPLC (Yamaguchi et al., 1971)"
+      },
+      "rows": {
+        "equivalent_umami_concentration": {
+          "value": 301.0,
+          "unit": "g MSG-eq/100 g DW",
+          "quote": "The EUC in basidiomycetous mycelia varied greatly between species, ranging from 11.9-301.0 g MSG-eq/100 g DW"
+        }
+      }
+    }
+  },
+  "facts": {
+    "zwinkels-2026/limiting": {
+      "found": true,
+      "value": "S. commune mycelium has a complete amino acid profile for a pre-school child (0.5–3 y); tryptophan is the lowest-scoring amino acid",
+      "quote": "Six basidiomycetous mycelia contained complete amino acid profiles, except V. volvacea and S. rugosoannulata mycelia, which were deficient in SAA and tryptophan, respectively.",
+      "record": {
+        "reference_pattern": "FAO (2013), pre-school child (0.5–3 y)",
+        "material": "mycelium"
+      },
+      "agrees": true
+    },
+    "zwinkels-2026/strain": {
+      "found": true,
+      "value": "CBS 462.62, from the Westerdijk Fungal Biodiversity Institute",
+      "quote": "Schizophyllum commune CBS 462.62 (Splitt gill fungus)",
+      "record": {
+        "collection": "Westerdijk Fungal Biodiversity Institute (CBS)",
+        "number": "CBS 462.62",
+        "used_for": "mycelium grown in liquid culture and analysed for umami, aroma, protein content and protein quality"
+      },
+      "agrees": true
+    }
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "structures": [
+    {
+      "name": "mycelium",
+      "description": "A loose network of long, sparsely branched hyphae. Draw strain A3/5, the Quorn organism, as grown in liquid: use wiebe-1989/liquid for width and branching. The agar set is a second condition, and grn-91-notice gives the size of hyphae in the finished ingredient. Do not blend the three.",
+      "from": [
+        "wiebe-1989/liquid#hyphal_growth_unit",
+        "wiebe-1989/liquid#hypha_diameter",
+        "grn-91-notice/hyphae#hyphal_length",
+        "connell-2025/branching"
+      ],
+      "illustrative": [
+        {
+          "what": "The path of each hypha and how the threads cross",
+          "why": "Follows hero-hyphae-chitin.jpg: gently curved threads crossing at many angles. No source measures curvature or spacing."
+        },
+        {
+          "what": "How many hyphae are shown",
+          "why": "Nothing supports a number. Show a small group and say it is a sample of a larger network."
+        },
+        {
+          "what": "Colour",
+          "why": "hyphae-branching-wild-type.jpg shows colourless, see-through hyphae. The blue of the hero image is a stain. colony-a35.jpg shows the colour of a whole colony, not of one hypha."
+        }
+      ]
+    },
+    {
+      "name": "hyphae",
+      "description": "Long tubes of nearly even width with rounded tips. In liquid medium A3/5 averages 4.2 µm wide; on agar, 4.7 µm. The finished ingredient is listed at 3-5 µ wide and 400-700 µ long.",
+      "from": [
+        "wiebe-1989/liquid#hypha_diameter",
+        "wiebe-1989/agar#hypha_diameter",
+        "grn-91-notice/hyphae#hypha_diameter",
+        "grn-91-notice/hyphae#hyphal_length"
+      ],
+      "illustrative": [
+        {
+          "what": "Round cross-section and even width",
+          "why": "The sources give one diameter, which implies a round tube. The broken ends in hyphae-cryo-sem.jpg are roughly round, some flattened by preparation."
+        },
+        {
+          "what": "Rounded tip",
+          "why": "Rounded ends are visible in hero-hyphae-chitin.jpg and hyphae-cryo-sem.jpg. The exact curve is not measured."
+        },
+        {
+          "what": "Smooth surface",
+          "why": "The wrinkles in hyphae-cryo-sem.jpg are from heat-treated, frozen material; hyphae-branching-wild-type.jpg shows smooth outlines."
+        }
+      ]
+    },
+    {
+      "name": "branches",
+      "description": "Side hyphae growing out of a parent hypha, few and far apart. The hyphal growth unit of A3/5 is 276 µm in liquid and 323 µm on agar. By its general definition this is total hyphal length divided by the number of tips; it sets how much hypha to draw per tip, and is not the distance between two branches.",
+      "from": [
+        "wiebe-1989/liquid#hyphal_growth_unit",
+        "wiebe-1989/agar#hyphal_growth_unit",
+        "connell-2025/branching",
+        "wiebe-1989/branching"
+      ],
+      "illustrative": [
+        {
+          "what": "Position and angle of each branch",
+          "why": "Not measured in our sources. Take the angles from branches visible in hyphae-branching-wild-type.jpg (strain TB01) and hero-hyphae-chitin.jpg."
+        },
+        {
+          "what": "Branches as wide as the parent hypha",
+          "why": "Not measured separately. In hyphae-branching-wild-type.jpg branches are similar to or slightly thinner than the parent."
+        }
+      ]
+    },
+    {
+      "name": "cell wall",
+      "description": "The outer layer of each hypha. It contains chitin, which the hero image shows as a bright line along both sides of the threads. In a cut view, show it as a thin layer around the contents.",
+      "from": [],
+      "illustrative": [
+        {
+          "what": "Presence and position of the wall",
+          "why": "Seen in wall-section-tem.jpg, and stained for chitin in hero-hyphae-chitin.jpg. No verified fact in our research files describes the wall."
+        },
+        {
+          "what": "Wall thickness",
+          "why": "No verified measurement. Do not print a number. Follow the proportion visible in wall-section-tem.jpg, which is one heat-treated hypha, and label it as drawn from an image."
+        },
+        {
+          "what": "Two zones in the wall",
+          "why": "The authors of the electron micrograph mark an electron-dense and an electron-transparent area. Nothing in our files supports giving each zone a composition, so leave them unnamed or leave them out."
+        }
+      ]
+    },
+    {
+      "name": "septa and compartments",
+      "description": "Cross-walls that divide each hypha into compartments.",
+      "from": [],
+      "illustrative": [
+        {
+          "what": "Presence of septa",
+          "why": "Visible as thin lines across the hyphae in hyphae-branching-wild-type.jpg (strain TB01). No verified fact describes septa in the hyphae; the septa in sandoval-denis-2025/spores belong to the spores."
+        },
+        {
+          "what": "Distance between septa, and so compartment length",
+          "why": "Nothing supports a number. Space them unevenly as in hyphae-branching-wild-type.jpg, and do not label a length."
+        },
+        {
+          "what": "Septum thickness and central pore",
+          "why": "Nothing in our sources or images supports them for this species. Leave the pore out."
+        }
+      ]
+    },
+    {
+      "name": "hyphal contents",
+      "description": "In a cut view, show plain, unlabelled filling inside the wall.",
+      "from": [],
+      "illustrative": [
+        {
+          "what": "Filled interior",
+          "why": "Broken hyphae in hyphae-cryo-sem.jpg and the section in wall-section-tem.jpg both show a filled interior, in heat-treated material."
+        },
+        {
+          "what": "Nuclei, vacuoles and other organelles",
+          "why": "Nothing supports them: the source of the electron micrograph names none in that panel. Leave them out."
+        }
+      ]
+    },
+    {
+      "name": "conidiophores and phialides",
+      "description": "Spore-bearing cells (phialides) on the hyphae, from which conidia emerge one after another. Seen in strain KACC 49797 in a medium that induces spores. Show them as a separate spore-forming view, not as part of the food biomass.",
+      "from": [
+        "jeon-2025/conidia"
+      ],
+      "illustrative": [
+        {
+          "what": "Shape of the phialide",
+          "why": "Short side cell with the spore at its tip, as in Figure 2F of jeon-2025 (https://doi.org/10.1021/acs.jafc.5c02722), wild-type row, and panels F to I of Figure 75 of sandoval-denis-2025 (https://doi.org/10.3114/sim.2025.110.01). The figure is a reference for drawing only: it is not openly licensed and must not be shown or traced."
+        },
+        {
+          "what": "Size and number of phialides",
+          "why": "Nothing in our files gives a value. Do not label a size."
+        },
+        {
+          "what": "Spore clusters (sporodochia)",
+          "why": "Panel E of Figure 75 of sandoval-denis-2025 (https://doi.org/10.3114/sim.2025.110.01) shows them on the type strain, but no size is recorded and no open image exists. Leave them out."
+        }
+      ]
+    },
+    {
+      "name": "macroconidia",
+      "description": "Curved spores, tapered at both ends and divided by cross-walls. They average 44.5 µm long with up to 9 septa in the species description. Strain KACC 49797 formed conidia of 2 to 6 cells. The species has no microconidia, so draw none.",
+      "from": [
+        "sandoval-denis-2025/macroconidia#macroconidium_length",
+        "sandoval-denis-2025/spores",
+        "jeon-2025/conidia"
+      ],
+      "illustrative": [
+        {
+          "what": "Width",
+          "why": "No verified measurement. Take only the length-to-width proportion from macroconidia.jpg (strain TB01), and do not use its scale bar, which disagrees with the published length."
+        },
+        {
+          "what": "Curve and pointed ends",
+          "why": "Follows macroconidia.jpg, and panel K of Figure 75 of sandoval-denis-2025 (https://doi.org/10.3114/sim.2025.110.01) for the type strain. The figure is a reference for drawing only: it is not openly licensed and must not be shown or traced."
+        },
+        {
+          "what": "Number of septa in the spore drawn",
+          "why": "The sources give limits, not a typical number. Any choice must stay within up to 9 septa; macroconidia.jpg shows several per spore."
+        },
+        {
+          "what": "Colour",
+          "why": "Draw them colourless. The green tint in macroconidia.jpg is not explained by its source."
+        }
+      ]
+    },
+    {
+      "name": "chlamydospores",
+      "description": "Resting spores in chains at the ends of hyphae, typical of the species. Show them only in the spore-forming view.",
+      "from": [
+        "sandoval-denis-2025/spores"
+      ],
+      "illustrative": [
+        {
+          "what": "Rounded cells joined in a chain",
+          "why": "The chain is a verified fact. The rounded shape follows panel J of Figure 75 of sandoval-denis-2025 (https://doi.org/10.3114/sim.2025.110.01). The figure is a reference for drawing only: it is not openly licensed and must not be shown or traced."
+        },
+        {
+          "what": "Size, wall thickness and number in a chain",
+          "why": "No value in our files. Do not label a size. If the model needs true scale throughout, leave chlamydospores out."
+        }
+      ]
+    }
+  ]
+}

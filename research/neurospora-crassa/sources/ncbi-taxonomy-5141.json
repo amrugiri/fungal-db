@@ -1,0 +1,52 @@
+{
+ "source": {
+  "id": "ncbi-taxonomy-5141",
+  "kind": "taxonomy_db",
+  "authors": "NCBI",
+  "year": 2026,
+  "title": "Neurospora crassa, taxonomy ID 5141",
+  "venue": "NCBI Taxonomy, read 2026-12-23",
+  "doi": null,
+  "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=5141",
+  "access": "full_text",
+  "read_at": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=taxonomy&id=5141&retmode=xml",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "ncbi-taxonomy-5141/synonym",
+   "field": "synonym",
+   "value": "Chrysonilia crassa",
+   "record": {},
+   "quote": "<Synonym>Chrysonilia crassa</Synonym>",
+   "locator": "OtherNames"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "N. intermedia: the usual oncom fungus. Maini Rekdal et al. 2024 (10.1038/s41564-024-01799-3) covers its genomes and waste-to-food use; Dianatdar et al. 2026 (10.1111/1750-3841.71294) covers mycoprotein, carotenoids and B vitamins from whey; Wang et al. 2024 (Food Hydrocolloids) covers a mycoprotein gel meat",
+   "why": "A different species. Kept here only as a lead for its own page."
+  },
+  {
+   "what": "N. sitophila: Beuchat et al. 1978 (10.4315/0362-028x-41.1.24) grew it on vegetable and fruit peeling effluents",
+   "why": "A different species. Kept here only as a lead for its own page."
+  },
+  {
+   "what": "PDCAAS 1.00 for \"Mushroom Root Protein\" in Holt et al. 2024 (10.1021/acs.jafc.3c03307)",
+   "why": "A review's table of company-reported values, with no method."
+  },
+  {
+   "what": "Ding et al. 2025 (10.1002/sfp2.70041), hybrid beef, chicken and pork patties with Rhiza; Navarro-Simarro et al. 2026 (10.1016/j.fufo.2026.101292), oyster mushroom stems fermented with N. crassa; Chin et al. 2025 (10.1016/j.lwt.2025.118651), co-cultures on soybean",
+   "why": "Published open access, but the publishers' sites refused automated reading. Not worked around; the owner can open them in a browser."
+  },
+  {
+   "what": "Bartholomai et al. 2022 (10.1016/j.fct.2022.113342), safety evaluation",
+   "why": "Behind a paywall."
+  },
+  {
+   "what": "bioRxiv 10.64898/2026.04.30.721925, preprint of Navarro-Simarro et al. 2026",
+   "why": "A preprint, not peer-reviewed."
+  }
+ ]
+}

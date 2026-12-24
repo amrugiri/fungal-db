@@ -1,0 +1,61 @@
+{
+ "source": {
+  "id": "shatkin-1959",
+  "kind": "journal",
+  "authors": "Shatkin AJ, Tatum EL",
+  "year": 1959,
+  "title": "Electron Microscopy of Neurospora crassa Mycelia",
+  "venue": "The Journal of Biophysical and Biochemical Cytology",
+  "doi": "10.1083/jcb.6.3.423",
+  "url": "https://doi.org/10.1083/jcb.6.3.423",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC2224685/fullTextXML",
+  "funding": "US National Cancer Institute, in part"
+ },
+ "sets": [
+  {
+   "id": "shatkin-1959/wild-type-shaken",
+   "kind": "dimensions",
+   "material": "mycelium",
+   "basis": "not_applicable",
+   "locator": "p. 424, Observations, first paragraph (the scanned text garbles the micron sign)",
+   "record": {
+    "strain_or_product": "wild type; strain number not stated",
+    "conditions": "liquid minimal medium with 1% sucrose, 15 to 20 hours of slow shaking at 25 °C",
+    "method": "average; how it was measured is not stated"
+   },
+   "rows": [
+    {
+     "key": "hypha_diameter",
+     "min": 3,
+     "max": 4,
+     "unit": "µ",
+     "quote": "Wild type hyphal cells average 3 to 4 µ in diameter and may attain a length of several"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "shatkin-1959/pore-size",
+   "field": "morphology",
+   "value": "The pore in a new septum narrows to about 0.2 µ, which still lets cytoplasm and nuclei through",
+   "record": {
+    "structure": "septal pore"
+   },
+   "quote": "Cell wall material is laid down at the internal perimeter of the newly formed pore, the diameter of which decreases to ~0.2 µ, thus still permitting intercellular streaming of both cytoplasm and nuclei.",
+   "locator": "p. 424, Septa"
+  },
+  {
+   "id": "shatkin-1959/wall",
+   "field": "morphology",
+   "value": "The hyphal wall contains chitin; under the electron microscope its outer surface is a dense mesh of fibrils",
+   "record": {
+    "structure": "cell wall"
+   },
+   "quote": "Such information as is available indicates that chitin is a significant constituent … Electron images showed that the outer surface of the cell wall consists of a fibriform meshwork of great density",
+   "locator": "p. 424, Cell Wall"
+  }
+ ],
+ "rejected": []
+}

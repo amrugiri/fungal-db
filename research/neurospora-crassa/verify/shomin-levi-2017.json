@@ -1,0 +1,27 @@
+{
+  "reader": "verifier, final reading",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5591878/fullTextXML",
+  "sets": {},
+  "facts": {
+    "shomin-levi-2017/branch-spacing": {
+      "found": true,
+      "value": "In leading hyphae at the colony edge, the distance between branches was 143 μm in the wild type",
+      "quote": "The mutations also affected the branching distances in the leading hyphae at the periphery of the colony, with significantly shorter distances between branches in the rgb-1RIP mutant (90 μm) and longer distances in the Δb56 mutant (188 μm), when compared to the wild type (143 μm).",
+      "record": {
+        "structure": "branches of leading hyphae at the colony edge"
+      },
+      "read_on": "2026-12-23-final",
+      "agrees": true
+    },
+    "shomin-levi-2017/conidia-kinds": {
+      "found": true,
+      "value": "Three types of conidia: macroconidia, which develop from aerial hyphae; microconidia, smaller and uninuclear, which develop directly from hyphae, usually under stress; and arthroconidia, which develop from hyphal segments",
+      "quote": "N. crassa produces three types of conidia via three different sporulation pathways: macroconidia that develop from aerial hyphae, microconidia, which are smaller, uninuclear conidia, that develop directly from hyphae, usually during stress conditions, and arthroconidia, which develop from hyphal segments, especially when macroconidia and microconidia formation pathways are blocked (Springer, 1993).",
+      "record": {
+        "structure": "conidia"
+      },
+      "read_on": "2026-12-23-final",
+      "agrees": true
+    }
+  }
+}

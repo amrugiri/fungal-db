@@ -1,0 +1,20 @@
+{
+  "id": "dabbour-2002",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": true,
+  "checked_at": "2026-12-23",
+  "findings": [
+    "Crossref 10.1023/a:1013110707567: title, first author and year agree with the record; no update-to, updated-by or updates-filter results.",
+    "Title differs from Crossref in capitalisation only: Crossref has 'Protein Digestibility using Corrected Amino Acid Score method (PDCAAS) ...'; the record has 'Protein digestibility using corrected amino acid score method (PDCAAS) ...'. PubMed prints the record's form exactly.",
+    "First author: the record gives 'I.R. Dabbour'; Crossref gives 'Ibrahim R. Dabbour'; PubMed gives 'Dabbour IR'. Same person, second author H.R. Takruri / Hamed R. Takruri agrees.",
+    "Year 2002 (Crossref print date 2002-03; PubMed '2002 Winter'). Plant Foods Hum Nutr 57(1): 13-24.",
+    "read_at is the PubMed page for PMID 11855618. A plain curl returned a small bot-check stub (HTTP 203), so the record was confirmed through NCBI E-utilities for the same PMID. It lists the same DOI and publication type 'Journal Article' only, with no correction or retraction links.",
+    "access is abstract; abstract-only reading limits what can be verified from it."
+  ]
+}

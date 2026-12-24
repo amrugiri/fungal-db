@@ -1,0 +1,62 @@
+{
+ "source": {
+  "id": "vagsholm-2026",
+  "kind": "journal",
+  "authors": "Vågsholm I, Mydland LT, Hooft JM, Gaudhaman A, Baruah K, Øverland M",
+  "year": 2026,
+  "title": "Safety concerns when reducing food-feed competition through biotransformation of non-edible byproducts to microbial proteins—the example of Paecilomyces variotii in diets for Atlantic salmon",
+  "venue": "Frontiers in Sustainable Food Systems",
+  "doi": "10.3389/fsufs.2026.1855614",
+  "url": "https://doi.org/10.3389/fsufs.2026.1855614",
+  "access": "full_text",
+  "read_at": "https://www.frontiersin.org/journals/sustainable-food-systems/articles/10.3389/fsufs.2026.1855614/full",
+  "funding": "NORDICFEED (FORMAS, NORDFORSK); Research Council of Norway; ForestFeed (VINNOVA, Bioeconomy in the North)"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "vagsholm-2026/feed-approvals",
+   "field": "regulatory_note",
+   "value": "Approved as an animal feed ingredient in Finland in 1971, Czechoslovakia in 1978 and Sweden in 1981; feed, not food",
+   "record": {
+    "jurisdiction": "Finland, Czechoslovakia, Sweden",
+    "identifier": "not stated",
+    "date": "1971, 1978, 1981",
+    "outcome_words": "approved for use as an animal feed ingredient",
+    "strain_or_product": "PEKILO"
+   },
+   "quote": "PEKILO® was approved for use as an animal feed ingredient by Finland in 1971, Czechoslovakia in 1978 and Sweden in 1981.",
+   "locator": "Section 'PEKILO® as example'"
+  },
+  {
+   "id": "vagsholm-2026/feed-catalogue",
+   "field": "regulatory_note",
+   "value": "PEKILO has been in the EU catalogue of feed materials since July 2022; this covers animal feed, not food",
+   "record": {
+    "jurisdiction": "European Union",
+    "identifier": "Commission Regulation (EU) 2022/1104",
+    "date": "July 2022",
+    "outcome_words": "entered the EU feed materials catalogue",
+    "strain_or_product": "PEKILO"
+   },
+   "quote": "PEKILO® entered the EU feed materials catalogue in July 2022, Commission Regulation (EU) 2022/1104, amending Regulation (EU) No 68/2013",
+   "locator": "Section 'PEKILO® as example'"
+  },
+  {
+   "id": "vagsholm-2026/qps",
+   "field": "safety_note",
+   "value": "P. variotii is not on EFSA's list of organisms presumed safe, because data on its toxic effects are limited",
+   "record": {
+    "material": "the species"
+   },
+   "quote": "P. variotii is not listed in EFSA’s Qualified Presumption of Safety (QPS) list (EFSA BIOHAZ Panel, 2024; EFSA BIOHAZ Panel, 2026), due to limited data on toxicological effects.",
+   "locator": "Section 'Safety concerns'"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Early food use failed because of taste issues",
+   "why": "A secondary remark citing Koivurinta 1979 and 1980, which could not be read in full."
+  }
+ ]
+}

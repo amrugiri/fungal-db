@@ -1,0 +1,27 @@
+{
+  "reader": "verifier (second reader, blind)",
+  "read_at": "https://fuse-journal.org/images/Issues/Vol13Art10.pdf",
+  "sets": {},
+  "facts": {
+    "visagie-2024/ex-type": {
+      "found": true,
+      "value": "CBS 102.74 = DTO 032-I8 = DTO 280-D5 = CECT 2803 = NRRL 1116 is listed as the ex-type; the type itself is given as unknown. A note reports that Samson (1974) called CBS 102.74 probably the ex-type culture, and that the authors could not confirm holotype material",
+      "record": {
+        "collection": "CBS, DTO, CECT, NRRL",
+        "number": "CBS 102.74 = DTO 032-I8 = DTO 280-D5 = CECT 2803 = NRRL 1116",
+        "used_for": "listed as ex-type"
+      },
+      "quote": "Type: Unknown. Ex-type: CBS 102.74 = DTO 032-I8 = DTO 280-D5 = CECT 2803 = NRRL 1116. … Note: Samson (1974) mentioned that CBS 102.74 was probably the ex-type culture, sent to Charles Thom in 1922 as strain no. 436 from France by O. da Fonseca (D. I. Fennell, pers. comm.). We were unable to confirm the existence of holotype material.",
+      "agrees": true
+    },
+    "visagie-2024/genomes": {
+      "found": true,
+      "value": "P. variotii Bainier is in the list of accepted species; two genomes deposited as P. variotii belong to P. paravariotii, and two others should be renamed as P. formosus",
+      "record": {
+        "authority": "Visagie et al. 2024"
+      },
+      "quote": "Two genomes (JANCMN01 & JAROOX01) were deposited as P. variotii, but clearly belongs to the recently described P. paravariotii (Urquhart & Idnurm 2023). Two other genomes (BAUL01 & JAPVCB01) deposited as P. variotii should be renamed as P. formosus.",
+      "agrees": true
+    }
+  }
+}

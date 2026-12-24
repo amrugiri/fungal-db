@@ -1,0 +1,177 @@
+{
+  "reader": "verifier (second reader, blind; Claude agent)",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13292639/",
+  "sets": {
+    "desouza-2026/composition": {
+      "material": "biomass_ingredient",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Paecilomyces variotii KCL-24, Pekilo® mycoprotein, Enifer, Espoo, Finland",
+        "protein_method": "not stated (manufacturer's data)",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "protein": {
+          "value": 657.5,
+          "unit": "g/kg",
+          "quote": "Table 3, SCP (g/kg, dry matter): Crude protein 657.50"
+        },
+        "fat": {
+          "value": 37.2,
+          "unit": "g/kg",
+          "quote": "Table 3, SCP (g/kg, dry matter): Ether extract 37.20"
+        },
+        "fibre": {
+          "value": 229.4,
+          "unit": "g/kg",
+          "quote": "Table 3, SCP (g/kg, dry matter): Total dietary fiber 229.40"
+        },
+        "ash": {
+          "value": 75.0,
+          "unit": "g/kg",
+          "quote": "Table 3, SCP (g/kg, dry matter): Ash 75.00"
+        },
+        "calcium": {
+          "value": 0.4,
+          "unit": "g/kg",
+          "quote": "Table 3, SCP (g/kg, dry matter): Calcium 0.40"
+        },
+        "phosphorus": {
+          "value": 16.2,
+          "unit": "g/kg",
+          "quote": "Table 3, SCP (g/kg, dry matter): Phosphorous 16.20"
+        }
+      }
+    },
+    "desouza-2026/amino-acids": {
+      "material": "biomass_ingredient",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Paecilomyces variotii KCL-24, Pekilo® mycoprotein, Enifer, Espoo, Finland",
+        "hydrolysis_method": "not stated (manufacturer's data)"
+      },
+      "rows": {
+        "aspartic_acid": {
+          "value": 47.6,
+          "unit": "g/kg",
+          "quote": "Table 3, SCP (g/kg, dry matter): Aspartic acid 47.60"
+        },
+        "glutamic_acid": {
+          "value": 60.26,
+          "unit": "g/kg",
+          "quote": "Table 3, SCP (g/kg, dry matter): Glutamic acid 60.26"
+        },
+        "serine": {
+          "value": 25.6,
+          "unit": "g/kg",
+          "quote": "Table 3, SCP (g/kg, dry matter): Serine 25.60"
+        },
+        "glycine": {
+          "value": 28.35,
+          "unit": "g/kg",
+          "quote": "Table 3, SCP (g/kg, dry matter): Glycine 28.35"
+        },
+        "histidine": {
+          "value": 11.82,
+          "unit": "g/kg",
+          "quote": "Table 3, SCP (g/kg, dry matter): Histidine 11.82"
+        },
+        "arginine": {
+          "value": 39.1,
+          "unit": "g/kg",
+          "quote": "Table 3, SCP (g/kg, dry matter): Arginine 39.10"
+        },
+        "threonine": {
+          "value": 25.18,
+          "unit": "g/kg",
+          "quote": "Table 3, SCP (g/kg, dry matter): Threonine 25.18"
+        },
+        "alanine": {
+          "value": 34.06,
+          "unit": "g/kg",
+          "quote": "Table 3, SCP (g/kg, dry matter): Alanine 34.06"
+        },
+        "proline": {
+          "value": 20.11,
+          "unit": "g/kg",
+          "quote": "Table 3, SCP (g/kg, dry matter): Proline 20.11"
+        },
+        "tyrosine": {
+          "value": 17.76,
+          "unit": "g/kg",
+          "quote": "Table 3, SCP (g/kg, dry matter): Tyrosine 17.76"
+        },
+        "valine": {
+          "value": 26.33,
+          "unit": "g/kg",
+          "quote": "Table 3, SCP (g/kg, dry matter): Valine 26.33"
+        },
+        "methionine": {
+          "value": 8.69,
+          "unit": "g/kg",
+          "quote": "Table 3, SCP (g/kg, dry matter): Methionine 8.69"
+        },
+        "cysteine": {
+          "value": 4.11,
+          "unit": "g/kg",
+          "quote": "Table 3, SCP (g/kg, dry matter): Cystine 4.11"
+        },
+        "isoleucine": {
+          "value": 21.97,
+          "unit": "g/kg",
+          "quote": "Table 3, SCP (g/kg, dry matter): Isoleucine 21.97"
+        },
+        "leucine": {
+          "value": 38.31,
+          "unit": "g/kg",
+          "quote": "Table 3, SCP (g/kg, dry matter): Leucine 38.31"
+        },
+        "phenylalanine": {
+          "value": 21.79,
+          "unit": "g/kg",
+          "quote": "Table 3, SCP (g/kg, dry matter): Phenylalanine 21.79"
+        },
+        "lysine": {
+          "value": 39.25,
+          "unit": "g/kg",
+          "quote": "Table 3, SCP (g/kg, dry matter): Lysine 39.25"
+        },
+        "total": {
+          "value": 470.25,
+          "unit": "g/kg",
+          "quote": "Table 3, SCP (g/kg, dry matter): Total aminoacids sum 470.25"
+        }
+      }
+    },
+    "desouza-2026/digestibility-dogs": {
+      "material": "biomass_ingredient",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "Paecilomyces variotii KCL-24, Pekilo® mycoprotein, Enifer, Espoo, Finland",
+        "reference_pattern": "not applicable",
+        "age_group": "adult (1 year of age)",
+        "digestibility_method": "Apparent total tract digestibility of the ingredient: substitution method, 800 g/kg control diet and 200 g/kg SCP, total fecal collection for 5 days after 5 days of adaptation",
+        "subjects": "12 adult Beagle dogs, 6 per diet",
+        "funding": "FS Fueling Sustainability, São Paulo, Brazil, which also provided the SCP"
+      },
+      "rows": {
+        "digestibility": {
+          "value": 83.9,
+          "unit": "%",
+          "quote": "Table 9, SCP, ATTD (%), means ± standard error: Crude protein 83.9 ± 1.26"
+        }
+      }
+    }
+  },
+  "facts": {
+    "desouza-2026/mycotoxins": {
+      "found": true,
+      "value": "Manufacturer's data, mcg/kg dry matter: total aflatoxins <2.00 (LQ), fumonisins B1 + B2 520.00, deoxynivalenol 150.00, ochratoxin 2.01, trichothecenes (T-2) <25.00 (LQ), zearalenone <20.00 (LQ)",
+      "record": {
+        "material": "SCP: P. variotii KCL-24, Pekilo mycoprotein, Enifer"
+      },
+      "quote": "Mycotoxin (mcg/kg, dry matter)1 | Total aflatoxins (B1 + B2 + G1 + G2) | <2.00 (LQ2) | Fumonisins (B1 + B2) | 520.00 | Deoxynivalenol | 150.00 | Ochratoxin | 2.01 | Trichothecenes (T-2) | <25.00 (LQ2) | Zearalenone | <20.00 (LQ2) … Manufacturer’s data (Enifer, Espoo, Finland).",
+      "agrees": true
+    }
+  }
+}

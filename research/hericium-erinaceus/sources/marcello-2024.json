@@ -1,0 +1,199 @@
+{
+ "source": {
+  "id": "marcello-2024",
+  "kind": "journal",
+  "authors": "Marcello M, Halim Y",
+  "year": 2024,
+  "title": "Development of meat analog patty using lion’s mane mushroom and pumpkin seeds",
+  "venue": "IOP Conference Series: Earth and Environmental Science",
+  "doi": "10.1088/1755-1315/1377/1/012039",
+  "url": "https://doi.org/10.1088/1755-1315/1377/1/012039",
+  "access": "full_text",
+  "read_at": "https://web.archive.org/web/20261220233239id_/https://iopscience.iop.org/article/10.1088/1755-1315/1377/1/012039/pdf",
+  "funding": null
+ },
+ "sets": [
+  {
+   "id": "marcello-2024/hedonic-30-50",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 6, row 30:50",
+   "record": {
+    "preparation": "Patty of lion's mane mushroom and texturised soy flour, 30:50 in the recipe, steamed and then cooked in a pan to 75 °C",
+    "panel_size": 20,
+    "panel_type": "semi-trained",
+    "scale_min": 1,
+    "scale_max": 9,
+    "scale_words": "1 dislike extremely to 9 like extremely",
+    "comparison_samples": "the same patty at 30:50, 40:40 and 50:30"
+   },
+   "rows": [
+    {
+     "key": "appearance",
+     "value": 5.85,
+     "unit": "score",
+     "sd": 1.04,
+     "quote": "30:50 5.85 ±1.04 6.20±0.89 6.20±1.13 5.70±1.35 5.70±1.69 6.35±1.09a"
+    },
+    {
+     "key": "color",
+     "value": 6.2,
+     "unit": "score",
+     "sd": 0.89,
+     "quote": "30:50 5.85 ±1.04 6.20±0.89 6.20±1.13 5.70±1.35 5.70±1.69 6.35±1.09a"
+    },
+    {
+     "key": "tenderness",
+     "value": 6.2,
+     "unit": "score",
+     "sd": 1.13,
+     "quote": "30:50 5.85 ±1.04 6.20±0.89 6.20±1.13 5.70±1.35 5.70±1.69 6.35±1.09a"
+    },
+    {
+     "key": "overall",
+     "value": 6.35,
+     "unit": "score",
+     "sd": 1.09,
+     "quote": "30:50 5.85 ±1.04 6.20±0.89 6.20±1.13 5.70±1.35 5.70±1.69 6.35±1.09a"
+    }
+   ]
+  },
+  {
+   "id": "marcello-2024/hedonic-40-40",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 6, row 40:40",
+   "record": {
+    "preparation": "Patty of lion's mane mushroom and texturised soy flour, 40:40 in the recipe, steamed and then cooked in a pan to 75 °C",
+    "panel_size": 20,
+    "panel_type": "semi-trained",
+    "scale_min": 1,
+    "scale_max": 9,
+    "scale_words": "1 dislike extremely to 9 like extremely",
+    "comparison_samples": "the same patty at 30:50, 40:40 and 50:30"
+   },
+   "rows": [
+    {
+     "key": "appearance",
+     "value": 6.0,
+     "unit": "score",
+     "sd": 1.37,
+     "quote": "40:40 6.00±1.37 6.50±1.40 6.40±1.51 5.20±1.43 5.20±1.77 6.65±0.75ab"
+    },
+    {
+     "key": "color",
+     "value": 6.5,
+     "unit": "score",
+     "sd": 1.4,
+     "quote": "40:40 6.00±1.37 6.50±1.40 6.40±1.51 5.20±1.43 5.20±1.77 6.65±0.75ab"
+    },
+    {
+     "key": "tenderness",
+     "value": 6.4,
+     "unit": "score",
+     "sd": 1.51,
+     "quote": "40:40 6.00±1.37 6.50±1.40 6.40±1.51 5.20±1.43 5.20±1.77 6.65±0.75ab"
+    },
+    {
+     "key": "overall",
+     "value": 6.65,
+     "unit": "score",
+     "sd": 0.75,
+     "quote": "40:40 6.00±1.37 6.50±1.40 6.40±1.51 5.20±1.43 5.20±1.77 6.65±0.75ab"
+    }
+   ]
+  },
+  {
+   "id": "marcello-2024/hedonic-50-30",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 6, row 50:30",
+   "record": {
+    "preparation": "Patty of lion's mane mushroom and texturised soy flour, 50:30 in the recipe, steamed and then cooked in a pan to 75 °C",
+    "panel_size": 20,
+    "panel_type": "semi-trained",
+    "scale_min": 1,
+    "scale_max": 9,
+    "scale_words": "1 dislike extremely to 9 like extremely",
+    "comparison_samples": "the same patty at 30:50, 40:40 and 50:30"
+   },
+   "rows": [
+    {
+     "key": "appearance",
+     "value": 6.15,
+     "unit": "score",
+     "sd": 1.42,
+     "quote": "50:30 6.15±1.42 6.25±1.68 6.40±1.36 6.05±1.42 6.05±1.76 7.20±1.01b"
+    },
+    {
+     "key": "color",
+     "value": 6.25,
+     "unit": "score",
+     "sd": 1.68,
+     "quote": "50:30 6.15±1.42 6.25±1.68 6.40±1.36 6.05±1.42 6.05±1.76 7.20±1.01b"
+    },
+    {
+     "key": "tenderness",
+     "value": 6.4,
+     "unit": "score",
+     "sd": 1.36,
+     "quote": "50:30 6.15±1.42 6.25±1.68 6.40±1.36 6.05±1.42 6.05±1.76 7.20±1.01b"
+    },
+    {
+     "key": "overall",
+     "value": 7.2,
+     "unit": "score",
+     "sd": 1.01,
+     "quote": "50:30 6.15±1.42 6.25±1.68 6.40±1.36 6.05±1.42 6.05±1.76 7.20±1.01b"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "marcello-2024/patty",
+   "field": "analogue_study",
+   "value": "Meat-style patty of lion's mane mushroom and texturised soy flour",
+   "record": {
+    "product_type": "patty",
+    "form_used": "mushroom soaked in warm water, squeezed and cut up",
+    "inclusion_level": "30, 40 and 50% of the recipe, with 50, 40 and 30% texturised soy flour",
+    "main_result": "The patty with most mushroom, 50:30, had the highest overall liking"
+   },
+   "quote": "The meat analog patty made with a 50:30 ratio of lion’s mane mushroom and texturized soy flour is best-rated by the panelists.",
+   "locator": "Section 3.6; recipes in Table 1"
+  },
+  {
+   "id": "marcello-2024/soaking",
+   "field": "flavour",
+   "value": "The mushroom was soaked in warm water to reduce a bitter flavour that the authors put down to its age, about 12–18 months after planting",
+   "record": {
+    "material": "fruiting_body",
+    "how_judged": "stated by the authors as a preparation step, not tested"
+   },
+   "quote": "Initially, the lion’s mane mushroom was collected and soaked in warm water to reduce the bitter flavor. This is due to the age of the available lion’s mane mushrooms, which were about 12-18 months after planted.",
+   "locator": "Section 2.2"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Hardness and chewiness of the patties (Table 4)",
+   "why": "printed as thousands of newtons (6565.60 N), which a patty cannot reach; the unit is probably wrong"
+  },
+  {
+   "what": "Juiciness and taste scores (Table 6)",
+   "why": "all three means are identical in both columns, which points to a copying error in the paper"
+  },
+  {
+   "what": "Composition of the mushroom (Table 2)",
+   "why": "no dry or fresh basis: described as fresh but with 17.58 % moisture, and the parts add up to more than 100 %"
+  },
+  {
+   "what": "Composition of the patties (Table 3)",
+   "why": "no nitrogen factor, and the soy flour supplies most of the protein"
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "dsm-11191",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2026-12-23",
+  "findings": [
+    "Page opens (HTTP 200) and is the exact strain: 'Pleurotus ostreatus (Jacquin:Fr.) Kummer', DSM No. 11191. Strain designation on the page: F, P1, other collection number ATCC 38538, USA.",
+    "The page prints no publication year; 2026 is the read year, so year is marked true on that basis. The HTML title tag is the generic 'Details - Leibniz Institute DSMZ'; the heading carries the strain."
+  ]
+}

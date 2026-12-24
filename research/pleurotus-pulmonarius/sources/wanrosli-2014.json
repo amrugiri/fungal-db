@@ -1,0 +1,125 @@
+{
+ "source": {
+  "id": "wanrosli-2014",
+  "kind": "journal",
+  "authors": "W. I. Wan Rosli, M. A. Solihah",
+  "year": 2014,
+  "title": "Nutritive qualities of patties prepared with mixture of meat and oyster mushroom",
+  "venue": "International Food Research Journal 21(5): 2001-2006",
+  "doi": null,
+  "url": "http://eprints.usm.my/31751/",
+  "read_at": "https://web.archive.org/web/2024id_/http://eprints.usm.my/31751/1/Wan_Rosli_151_MUHA.pdf",
+  "access": "full_text",
+  "funding": "Universiti Sains Malaysia, Delivering Excellence Apex grant 1002/PPSK/910314"
+ },
+ "sets": [
+  {
+   "id": "wanrosli-2014/cmp",
+   "kind": "protein_quality",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 5 (PER) and Table 6 (TD column), row CMP",
+   "record": {
+    "strain_or_product": "CMP patty: 75% chicken + 25% oyster mushroom (Pleurotus sajor caju)",
+    "reference_pattern": "none (rat growth; casein as reference protein)",
+    "age_group": "weanling rats, 27-28 days old",
+    "digestibility_method": "in vivo true digestibility, from faeces collected on days 10 to 18",
+    "subjects": "fifty male weanling Sprague-Dawley rats in five groups, 28 days",
+    "funding": "Universiti Sains Malaysia, Delivering Excellence Apex grant 1002/PPSK/910314",
+    "digestibility_note": "Digestibility is the TD column of Table 6"
+   },
+   "rows": [
+    {
+     "key": "protein_efficiency_ratio",
+     "value": 1.73,
+     "unit": "none",
+     "sd": 0.03,
+     "quote": "CMP 404.9±13.4b 91.0 ± 6.6ab 10.1 ± 0.2a 40.8 ± 0.2a 1.73±0.03b 2.11b"
+    },
+    {
+     "key": "digestibility",
+     "value": 78.72,
+     "unit": "%",
+     "quote": "CMP 117.7 ± 3.5a 1.6±0.1a 1.9a 14.9±1.9a 2.8±0.1b 0.41±0.0b 98.26 78.72"
+    }
+   ]
+  },
+  {
+   "id": "wanrosli-2014/bmp",
+   "kind": "protein_quality",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 5 (PER) and Table 6 (TD column), row BMP",
+   "record": {
+    "strain_or_product": "BMP patty: 75% beef + 25% oyster mushroom (Pleurotus sajor caju)",
+    "reference_pattern": "none (rat growth; casein as reference protein)",
+    "age_group": "weanling rats, 27-28 days old",
+    "digestibility_method": "in vivo true digestibility, from faeces collected on days 10 to 18",
+    "subjects": "fifty male weanling Sprague-Dawley rats in five groups, 28 days",
+    "funding": "Universiti Sains Malaysia, Delivering Excellence Apex grant 1002/PPSK/910314",
+    "digestibility_note": "Digestibility is the TD column of Table 6"
+   },
+   "rows": [
+    {
+     "key": "protein_efficiency_ratio",
+     "value": 1.69,
+     "unit": "none",
+     "sd": 0.04,
+     "quote": "BMP 405.3±12.0b 87.4 ± 5.2ab 9.9 ± 0.1a 40.0 ± 0.3a 1.69±0.04c 2.06c"
+    },
+    {
+     "key": "digestibility",
+     "value": 72.87,
+     "unit": "%",
+     "quote": "BMP 117.3 ± 3.9a 1.6±0.1a 1.9a 16.2±2.6a 2.0±0.4b 0.52±0.0b 98.42 72.87"
+    }
+   ]
+  },
+  {
+   "id": "wanrosli-2014/cp-control",
+   "kind": "protein_quality",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 5 (PER) and Table 6 (TD column), row CP",
+   "record": {
+    "strain_or_product": "CONTROL without mushroom, CP patty: 100% chicken + 0% oyster mushroom",
+    "reference_pattern": "none (rat growth; casein as reference protein)",
+    "age_group": "weanling rats, 27-28 days old",
+    "digestibility_method": "in vivo true digestibility, from faeces collected on days 10 to 18",
+    "subjects": "fifty male weanling Sprague-Dawley rats in five groups, 28 days",
+    "funding": "Universiti Sains Malaysia, Delivering Excellence Apex grant 1002/PPSK/910314",
+    "digestibility_note": "Digestibility is the TD column of Table 6"
+   },
+   "rows": [
+    {
+     "key": "protein_efficiency_ratio",
+     "value": 1.52,
+     "unit": "none",
+     "sd": 0.02,
+     "quote": "CP 405.3±13.5b 80.0 ± 5.3b 10.1 ± 0.1a 41.5 ± 0.2a 1.52±0.02d 1.85d"
+    },
+    {
+     "key": "digestibility",
+     "value": 86.39,
+     "unit": "%",
+     "quote": "CP 119.3 ± 2.4a 1.6±0.1a 1.9a 12.9±0.9a 2.1±0.2b 0.27±0.0b 98.94 86.39"
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "rejected": [
+  {
+   "what": "Apparent digestibility (AD), 98.26 to 98.94 %",
+   "why": "Same key as true digestibility, and it does not separate the samples; the paper says it did not differ from casein"
+  },
+  {
+   "what": "Table 1, dried patties",
+   "why": "Dried patties are printed with 41 to 57 % moisture, so the basis is unclear"
+  },
+  {
+   "what": "Casein group",
+   "why": "The reference protein: PER 2.05, corrected 2.50, TD 86.52"
+  }
+ ]
+}

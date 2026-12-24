@@ -1,0 +1,261 @@
+{
+ "source": {
+  "id": "jin-2018",
+  "kind": "journal",
+  "authors": "Zhiqiang Jin et al.",
+  "year": 2018,
+  "title": "Yield, Nutritional Content, and Antioxidant Activity of Pleurotus ostreatus on Corncobs Supplemented with Herb Residues",
+  "venue": "Mycobiology",
+  "doi": "10.1080/12298093.2018.1454014",
+  "url": "https://doi.org/10.1080/12298093.2018.1454014",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6037074/fullTextXML",
+  "funding": "Fund for Shanxi \"1331 Project\" Key Subjects Construction"
+ },
+ "sets": [
+  {
+   "id": "jin-2018/label-dry",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Tables 2 and 4, column CC (control)",
+   "record": {
+    "strain_or_product": "P. ostreatus strain from the Mushroom Engineering Center of Shanxi Agricultural University, grown on corncob (control substrate)",
+    "protein_method": "Kjeldahl",
+    "nitrogen_factor": "4.38",
+    "note": "Total carbohydrate by difference, so it includes fibre; sodium is printed with a garbled deviation (615 ± 3±2c)"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 18.35,
+     "unit": "g/100 g",
+     "sd": 0.52,
+     "quote": "Crude protein (g/100 g) | 18.35 ± 0.52c | 21.43 ± 1.18b | 22.74 ± 0.80b | 25.68 ± 1.38a"
+    },
+    {
+     "key": "fat",
+     "value": 2.58,
+     "unit": "g/100 g",
+     "sd": 0.17,
+     "quote": "Crude fat (g/100 g) | 2.58 ± 0.17a | 2.49 ± 0.18a | 2.34 ± 0.21a | 2.56 ± 0.09a"
+    },
+    {
+     "key": "ash",
+     "value": 7.82,
+     "unit": "g/100 g",
+     "sd": 0.28,
+     "quote": "Ash (g/100 g) | 7.82 ± 0.28c | 9.65 ± 0.78a | 8.76 ± 0.54b | 9.09 ± 0.55ab"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 71.26,
+     "unit": "g/100 g",
+     "sd": 0.68,
+     "quote": "Total carbohydrate (g/100 g) | 71.26 ± 0.68a | 66.43 ± 1.75b | 66.16 ± 0.91b | 62.54 ± 1.19c"
+    },
+    {
+     "key": "energy",
+     "value": 1618.55,
+     "unit": "kJ/100 g",
+     "sd": 6.53,
+     "quote": "Energy (kJ/100 g) | 1618.55 ± 6.53a | 1585.68 ± 11.59b | 1597.92 ± 11.76b | 1594.41 ± 8.22b"
+    },
+    {
+     "key": "sodium",
+     "value": 615,
+     "unit": "mg/kg",
+     "quote": "Na (mg/kg) | 615 ± 3±2c | 1093 ± 111a | 827 ± 35b | 1081 ± 91a"
+    },
+    {
+     "key": "potassium",
+     "value": 19496,
+     "unit": "mg/kg",
+     "sd": 1989,
+     "quote": "K (mg/kg) | 19,496 ± 1989a | 20,388 ± 1336a | 19,720 ± 1234a | 19,636 ± 2023a"
+    },
+    {
+     "key": "iron",
+     "value": 86.39,
+     "unit": "mg/kg",
+     "sd": 14.43,
+     "quote": "Fe (mg/kg) | 86.39 ± 14.43b | 129.88 ± 18.46a | 80.18 ± 8.87b | 88.21 ± 15.44b"
+    },
+    {
+     "key": "zinc",
+     "value": 49.53,
+     "unit": "mg/kg",
+     "sd": 5.63,
+     "quote": "Zn (mg/kg) | 49.53 ± 5.63ab | 50.33 ± 3.73ab | 42.83 ± 4.28b | 52.10 ± 4.12a"
+    }
+   ]
+  },
+  {
+   "id": "jin-2018/moisture-fresh",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "fresh_weight",
+   "locator": "Table 2, first row, column CC (control)",
+   "record": {
+    "strain_or_product": "P. ostreatus strain from the Mushroom Engineering Center of Shanxi Agricultural University, grown on corncob (control substrate)",
+    "protein_method": "Kjeldahl",
+    "nitrogen_factor": "4.38"
+   },
+   "rows": [
+    {
+     "key": "moisture",
+     "value": 90.27,
+     "unit": "g/100 g",
+     "sd": 1.3,
+     "quote": "Moisture (g/100 g) | 90.27 ± 1.30a | 86.45 ± 1.07b | 90.58 ± 0.81a | 87.20 ± 1.04b"
+    }
+   ]
+  },
+  {
+   "id": "jin-2018/amino-acids",
+   "kind": "amino_acids",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 3, column CC (control)",
+   "record": {
+    "strain_or_product": "P. ostreatus strain from the Mushroom Engineering Center of Shanxi Agricultural University, grown on corncob (control substrate)",
+    "hydrolysis_method": "6 mol/L HCl, 22 h, 110 °C (GB 5009.124-2016)"
+   },
+   "rows": [
+    {
+     "key": "cysteine",
+     "value": 0.13,
+     "unit": "g/100 g",
+     "sd": 0.02,
+     "quote": "Cys | 0.13 ± 0.02d | 0.19 ± 0.02c | 0.30 ± 0.01b | 0.37 ± 0.02a"
+    },
+    {
+     "key": "tryptophan",
+     "value": 0.12,
+     "unit": "g/100 g",
+     "sd": 0.02,
+     "quote": "Trp | 0.12 ± 0.02b | 0.13 ± 0.01b | 0.17 ± 0.03a | 0.18 ± 0.02a"
+    },
+    {
+     "key": "aspartic_acid",
+     "value": 1.06,
+     "unit": "g/100 g",
+     "sd": 0.11,
+     "quote": "Asp | 1.06 ± 0.11c | 1.31 ± 0.09b | 1.30 ± 0.10b | 1.66 ± 0.07a"
+    },
+    {
+     "key": "threonine",
+     "value": 0.56,
+     "unit": "g/100 g",
+     "sd": 0.07,
+     "quote": "Thr | 0.56 ± 0.07c | 0.71 ± 0.06b | 0.77 ± 0.03b | 0.94 ± 0.13a"
+    },
+    {
+     "key": "serine",
+     "value": 0.64,
+     "unit": "g/100 g",
+     "sd": 0.07,
+     "quote": "Ser | 0.64 ± 0.07b | 0.80 ± 0.03ab | 0.81 ± 0.08ab | 0.99 ± 0.16a"
+    },
+    {
+     "key": "glutamic_acid",
+     "value": 2.26,
+     "unit": "g/100 g",
+     "sd": 0.13,
+     "quote": "Glu | 2.26 ± 0.13b | 2.49 ± 0.16ab | 2.60 ± 0.30ab | 2.86 ± 0.10a"
+    },
+    {
+     "key": "proline",
+     "value": 0.45,
+     "unit": "g/100 g",
+     "sd": 0.07,
+     "quote": "Pro | 0.45 ± 0.07c | 0.63 ± 0.08b | 0.71 ± 0.04ab | 0.85 ± 0.11a"
+    },
+    {
+     "key": "glycine",
+     "value": 0.65,
+     "unit": "g/100 g",
+     "sd": 0.03,
+     "quote": "Gly | 0.65 ± 0.03b | 0.77 ± 0.11b | 0.79 ± 0.06b | 0.94 ± 0.07a"
+    },
+    {
+     "key": "alanine",
+     "value": 0.98,
+     "unit": "g/100 g",
+     "sd": 0.06,
+     "quote": "Ala | 0.98 ± 0.06c | 1.16 ± 0.14b | 1.15 ± 0.07bc | 1.45 ± 0.07a"
+    },
+    {
+     "key": "valine",
+     "value": 0.7,
+     "unit": "g/100 g",
+     "sd": 0.02,
+     "quote": "Val | 0.70 ± 0.02b | 0.94 ± 0.05b | 0.92 ± 0.17b | 1.10 ± 0.12a"
+    },
+    {
+     "key": "methionine",
+     "value": 1.59,
+     "unit": "g/100 g",
+     "sd": 0.14,
+     "quote": "Met | 1.59 ± 0.14a | 1.64 ± 0.18a | 1.66 ± 0.09 | 1.81 ± 0.12a"
+    },
+    {
+     "key": "isoleucine",
+     "value": 0.36,
+     "unit": "g/100 g",
+     "sd": 0.03,
+     "quote": "Ile | 0.36 ± 0.03c | 0.52 ± 0.08b | 0.54 ± 0.03b | 0.70 ± 0.08a"
+    },
+    {
+     "key": "leucine",
+     "value": 0.73,
+     "unit": "g/100 g",
+     "sd": 0.05,
+     "quote": "Leu | 0.73 ± 0.05b | 0.92 ± 0.13b | 0.91 ± 0.07b | 1.16 ± 0.17a"
+    },
+    {
+     "key": "tyrosine",
+     "value": 0.39,
+     "unit": "g/100 g",
+     "sd": 0.08,
+     "quote": "Tyr | 0.39 ± 0.08b | 0.42 ± 0.03b | 0.47 ± 0.09ab | 0.57 ± 0.07a"
+    },
+    {
+     "key": "phenylalanine",
+     "value": 0.55,
+     "unit": "g/100 g",
+     "sd": 0.08,
+     "quote": "Phe | 0.55 ± 0.08b | 0.61 ± 0.04b | 0.62 ± 0.10b | 0.75 ± 0.02a"
+    },
+    {
+     "key": "lysine",
+     "value": 0.65,
+     "unit": "g/100 g",
+     "sd": 0.1,
+     "quote": "Lys | 0.65 ± 0.10c | 0.88 ± 0.09b | 0.89 ± 0.10b | 1.18 ± 0.06a"
+    },
+    {
+     "key": "histidine",
+     "value": 0.24,
+     "unit": "g/100 g",
+     "sd": 0,
+     "quote": "His | 0.24 ± 0.00c | 0.33 ± 0.06b | 0.32 ± 0.01b | 0.44 ± 0.33a"
+    },
+    {
+     "key": "arginine",
+     "value": 0.72,
+     "unit": "g/100 g",
+     "sd": 0.08,
+     "quote": "Arg | 0.72 ± 0.08b | 0.90 ± 0.05b | 0.88 ± 0.07b | 1.15 ± 0.24a"
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "rejected": [
+  {
+   "what": "Fruiting bodies grown with 30% CKI, QC1 or QC2",
+   "why": "Grown on medicinal herb residues; only the control column is kept"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "nagy-2023",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": true,
+  "checked_at": "2026-12-23",
+  "findings": [
+    "peer_reviewed basis: Studies in Mycology (Westerdijk Fungal Biodiversity Institute) research article, received 2021-12-10, accepted 2022-12-02 per the Europe PMC history. The record's kind 'review' is right in content (a long review article); the journal labels it a research article. A bioRxiv preprint exists (10.1101/2021.12.09.471732) and is a different version from the record.",
+    "Year and numbering: Crossref issued date is 2023-03-15, which agrees with the record's 2023, but the DOI (sim.2022.104.01) and the volume's nominal year are 2022. Volume 104, pages 1-85 agree with the record.",
+    "Crossref spells one author 'Csemetics' where the record has 'Csernetics' (twenty authors, otherwise identical). This looks like a Crossref transcription error; I did not check the article's own author line.",
+    "Crossref has no update-to or updated-by, and updates:<doi> returns 0 items."
+  ]
+}

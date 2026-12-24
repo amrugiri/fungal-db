@@ -1,0 +1,19 @@
+{
+  "reader": "citation verifier, second reader (blind)",
+  "read_at": "https://www.fda.gov/media/173804/download",
+  "sets": {},
+  "facts": {
+    "fda-grn-1124/grn-1124": {
+      "found": true,
+      "value": "FDA granted Super Beta Glucan, Inc.'s request to cease evaluating GRN 001124, for β-glucans from H. erinaceus strain BCRC 35669; filed May 22, 2023, request received September 26, 2023, letter signed 2023.09.27",
+      "quote": "The Food and Drug Administration (FDA, we) is granting the request to cease our evaluation of GRN 001124, which we filed on May 22, 2023. We received this request on September 26, 2023.",
+      "agrees": true
+    },
+    "fda-grn-1124/grn-1124-reason": {
+      "found": true,
+      "value": "The company's amendment of August 4, 2023 did not sufficiently characterize the identity and safety of the production strain, so FDA recommended that it ask for the evaluation to cease",
+      "quote": "SBG provided an amendment received on August 4, 2023, that did not sufficiently characterize the identity and safety of the production strain.",
+      "agrees": true
+    }
+  }
+}

@@ -1,0 +1,354 @@
+{
+  "reader": "source-verifier, blind second reading",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13092705/fullTextXML",
+  "sets": {
+    "stpierre-2026/label": {
+      "material": "commercial_product",
+      "basis": "as_sold",
+      "record": {
+        "strain_or_product": "Lion's Mane Mushroom Steak (OMNI, New York, NY)",
+        "protein_method": "not stated (nutrition label)",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "fat": {
+          "value": 1,
+          "unit": "g/100 g",
+          "quote": "From the nutrition label, one serving of half the package weighs 100 g and contains 1 g or 1% of the daily value for total fat, 18 g or 7% of daily total carbohydrates, with 15 g or 54% of daily dietary fiber, 1 g of protein, and 270 mg or 12% of daily sodium."
+        },
+        "carbohydrate": {
+          "value": 18,
+          "unit": "g/100 g",
+          "quote": "From the nutrition label, one serving of half the package weighs 100 g and contains 1 g or 1% of the daily value for total fat, 18 g or 7% of daily total carbohydrates, with 15 g or 54% of daily dietary fiber, 1 g of protein, and 270 mg or 12% of daily sodium."
+        },
+        "fibre": {
+          "value": 15,
+          "unit": "g/100 g",
+          "quote": "From the nutrition label, one serving of half the package weighs 100 g and contains 1 g or 1% of the daily value for total fat, 18 g or 7% of daily total carbohydrates, with 15 g or 54% of daily dietary fiber, 1 g of protein, and 270 mg or 12% of daily sodium."
+        },
+        "protein": {
+          "value": 1,
+          "unit": "g/100 g",
+          "quote": "From the nutrition label, one serving of half the package weighs 100 g and contains 1 g or 1% of the daily value for total fat, 18 g or 7% of daily total carbohydrates, with 15 g or 54% of daily dietary fiber, 1 g of protein, and 270 mg or 12% of daily sodium."
+        },
+        "sodium": {
+          "value": 270,
+          "unit": "mg/100 g",
+          "quote": "From the nutrition label, one serving of half the package weighs 100 g and contains 1 g or 1% of the daily value for total fat, 18 g or 7% of daily total carbohydrates, with 15 g or 54% of daily dietary fiber, 1 g of protein, and 270 mg or 12% of daily sodium."
+        }
+      }
+    },
+    "stpierre-2026/tpa-in-plane": {
+      "material": "commercial_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Cylindrical samples punched from the steak, 8 mm diameter, 10 mm height, in-plane, parallel to the fiber direction; cooking before the test not stated",
+        "instrument": "HR20 discovery hybrid rheometer (TA Instruments)",
+        "test_settings": "double compression to 50% strain at 0.25/s, total 8 s, mounting force 0.05 N; n = 10",
+        "comparison_samples": "three animal-based products (turkey, sausage, hotdog) and five plant-based products (turkey, sausage, hotdog, extrafirm tofu, firm tofu), from the authors' earlier studies"
+      },
+      "rows": {
+        "hardness": {
+          "value": 1.8,
+          "unit": "N",
+          "sd": 0.83,
+          "quote": "hardness 1.8±0.83 N"
+        },
+        "cohesiveness": {
+          "value": 0.75,
+          "unit": "none",
+          "sd": 0.11,
+          "quote": "cohesiveness 0.75±0.11"
+        },
+        "springiness": {
+          "value": 0.74,
+          "unit": "none",
+          "sd": 0.08,
+          "quote": "springiness 0.74±0.08"
+        },
+        "resilience": {
+          "value": 0.45,
+          "unit": "none",
+          "sd": 0.05,
+          "quote": "resilience 0.45±0.05"
+        },
+        "chewiness": {
+          "value": 0.99,
+          "unit": "N",
+          "sd": 0.48,
+          "quote": "chewiness 0.99±0.48 N"
+        }
+      }
+    },
+    "stpierre-2026/stiffness-in-plane": {
+      "material": "commercial_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Samples cut from the steak, in-plane, parallel to the fiber direction: cylinders 8 mm × 10 mm for compression and shear, blocks 10 × 10 × 20 mm for tension; cooking before the test not stated",
+        "instrument": "HR20 discovery hybrid rheometer (TA Instruments) for compression and shear; Instron 5848 for tension",
+        "test_settings": "quasi-static, 0.002/s; 10% tension, 20% compression, 10% shear; Emean=(Eten+Ecom+Eshr)/3; n = 10 per mode",
+        "comparison_samples": "three animal-based products (turkey, sausage, hotdog) and five plant-based products (turkey, sausage, hotdog, extrafirm tofu, firm tofu), from the authors' earlier studies"
+      },
+      "rows": {
+        "youngs_modulus": {
+          "value": 33.2,
+          "unit": "kPa",
+          "quote": "Emean = 33.2 kPa"
+        }
+      }
+    },
+    "stpierre-2026/panel-in-plane": {
+      "material": "commercial_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Pan fried following the manufacturer's directions with a small amount of oil, bite-sized samples, eaten in-plane, parallel to the fiber direction to the initial chewing direction",
+        "panel_size": "21",
+        "panel_type": "participants recruited for the Food Texture Survey; training not stated",
+        "scale_min": "1",
+        "scale_max": "5",
+        "scale_words": "5 for strongly agree to 1 for strongly disagree",
+        "comparison_samples": "three animal-based products (turkey, sausage, hotdog) and five plant-based products (turkey, sausage, hotdog, extrafirm tofu, firm tofu), from the authors' earlier studies"
+      },
+      "rows": {
+        "soft": {
+          "value": 3.5,
+          "unit": "score",
+          "sd": 0.9,
+          "quote": "soft 3.5±0.9"
+        },
+        "hard": {
+          "value": 2.2,
+          "unit": "score",
+          "sd": 1.0,
+          "quote": "hard 2.2±1.0"
+        },
+        "brittle": {
+          "value": 2.0,
+          "unit": "score",
+          "sd": 1.0,
+          "quote": "brittle 2.0±1.0"
+        },
+        "chewy": {
+          "value": 4.0,
+          "unit": "score",
+          "sd": 1.0,
+          "quote": "chewy 4.0±1.0"
+        },
+        "gummy": {
+          "value": 3.8,
+          "unit": "score",
+          "sd": 1.0,
+          "quote": "gummy 3.8±1.0"
+        },
+        "viscous": {
+          "value": 2.9,
+          "unit": "score",
+          "sd": 1.3,
+          "quote": "viscous 2.9±1.3"
+        },
+        "springy": {
+          "value": 3.3,
+          "unit": "score",
+          "sd": 1.3,
+          "quote": "springy 3.3±1.3"
+        },
+        "sticky": {
+          "value": 1.9,
+          "unit": "score",
+          "sd": 1.2,
+          "quote": "sticky 1.9±1.2"
+        },
+        "fibrous": {
+          "value": 4.4,
+          "unit": "score",
+          "sd": 0.8,
+          "quote": "fibrous 4.4±0.8"
+        },
+        "fatty": {
+          "value": 3.4,
+          "unit": "score",
+          "sd": 1.1,
+          "quote": "fatty 3.4±1.1"
+        },
+        "moist": {
+          "value": 4.0,
+          "unit": "score",
+          "sd": 0.8,
+          "quote": "moist 4.0±0.8"
+        },
+        "meaty": {
+          "value": 4.1,
+          "unit": "score",
+          "sd": 1.1,
+          "quote": "meaty 4.1±1.1"
+        }
+      }
+    },
+    "stpierre-2026/tpa-cross-plane": {
+      "material": "commercial_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Cylindrical samples punched from the steak, 8 mm diameter, 10 mm height, cross-plane, perpendicular to the fiber direction; cooking before the test not stated",
+        "instrument": "HR20 discovery hybrid rheometer (TA Instruments)",
+        "test_settings": "double compression to 50% strain at 0.25/s, total 8 s, mounting force 0.05 N; n = 10",
+        "comparison_samples": "three animal-based products (turkey, sausage, hotdog) and five plant-based products (turkey, sausage, hotdog, extrafirm tofu, firm tofu), from the authors' earlier studies"
+      },
+      "rows": {
+        "hardness": {
+          "value": 1.33,
+          "unit": "N",
+          "sd": 0.59,
+          "quote": "hardness 1.33±0.59 N"
+        },
+        "cohesiveness": {
+          "value": 0.84,
+          "unit": "none",
+          "sd": 0.06,
+          "quote": "cohesiveness 0.84±0.06"
+        },
+        "springiness": {
+          "value": 0.77,
+          "unit": "none",
+          "sd": 0.11,
+          "quote": "springiness 0.77±0.11"
+        },
+        "resilience": {
+          "value": 0.53,
+          "unit": "none",
+          "sd": 0.09,
+          "quote": "resilience 0.53±0.09"
+        },
+        "chewiness": {
+          "value": 0.84,
+          "unit": "N",
+          "sd": 0.35,
+          "quote": "chewiness 0.84±0.35 N"
+        }
+      }
+    },
+    "stpierre-2026/stiffness-cross-plane": {
+      "material": "commercial_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Samples cut from the steak, cross-plane, perpendicular to the fiber direction: cylinders 8 mm × 10 mm for compression and shear, blocks 10 × 10 × 20 mm for tension; cooking before the test not stated",
+        "instrument": "HR20 discovery hybrid rheometer (TA Instruments) for compression and shear; Instron 5848 for tension",
+        "test_settings": "quasi-static, 0.002/s; 10% tension, 20% compression, 10% shear; Emean=(Eten+Ecom+Eshr)/3; n = 10 per mode",
+        "comparison_samples": "three animal-based products (turkey, sausage, hotdog) and five plant-based products (turkey, sausage, hotdog, extrafirm tofu, firm tofu), from the authors' earlier studies"
+      },
+      "rows": {
+        "youngs_modulus": {
+          "value": 34.8,
+          "unit": "kPa",
+          "quote": "Emean = 34.8 kPa"
+        }
+      }
+    },
+    "stpierre-2026/panel-cross-plane": {
+      "material": "commercial_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Pan fried following the manufacturer's directions with a small amount of oil, bite-sized samples, eaten cross-plane, perpendicular to the fiber direction to the initial chewing direction",
+        "panel_size": "21",
+        "panel_type": "participants recruited for the Food Texture Survey; training not stated",
+        "scale_min": "1",
+        "scale_max": "5",
+        "scale_words": "5 for strongly agree to 1 for strongly disagree",
+        "comparison_samples": "three animal-based products (turkey, sausage, hotdog) and five plant-based products (turkey, sausage, hotdog, extrafirm tofu, firm tofu), from the authors' earlier studies"
+      },
+      "rows": {
+        "soft": {
+          "value": 3.6,
+          "unit": "score",
+          "sd": 1.2,
+          "quote": "soft 3.6±1.2"
+        },
+        "hard": {
+          "value": 2.4,
+          "unit": "score",
+          "sd": 1.3,
+          "quote": "hard 2.4±1.3"
+        },
+        "brittle": {
+          "value": 1.6,
+          "unit": "score",
+          "sd": 0.8,
+          "quote": "brittle 1.6±0.8"
+        },
+        "chewy": {
+          "value": 4.6,
+          "unit": "score",
+          "sd": 0.5,
+          "quote": "chewy 4.6±0.5"
+        },
+        "gummy": {
+          "value": 3.7,
+          "unit": "score",
+          "sd": 1.1,
+          "quote": "gummy 3.7±1.1"
+        },
+        "viscous": {
+          "value": 3.0,
+          "unit": "score",
+          "sd": 1.3,
+          "quote": "viscous 3.0±1.3"
+        },
+        "springy": {
+          "value": 4.2,
+          "unit": "score",
+          "sd": 0.9,
+          "quote": "springy 4.2±0.9"
+        },
+        "sticky": {
+          "value": 2.3,
+          "unit": "score",
+          "sd": 1.2,
+          "quote": "sticky 2.3±1.2"
+        },
+        "fibrous": {
+          "value": 4.2,
+          "unit": "score",
+          "sd": 0.9,
+          "quote": "fibrous 4.2±0.9"
+        },
+        "fatty": {
+          "value": 3.7,
+          "unit": "score",
+          "sd": 1.1,
+          "quote": "fatty 3.7±1.1"
+        },
+        "moist": {
+          "value": 4.1,
+          "unit": "score",
+          "sd": 1.0,
+          "quote": "moist 4.1±1.0"
+        },
+        "meaty": {
+          "value": 3.9,
+          "unit": "score",
+          "sd": 0.9,
+          "quote": "meaty 3.9±0.9"
+        }
+      }
+    }
+  },
+  "facts": {
+    "stpierre-2026/omni-steak": {
+      "found": true,
+      "value": "Lion's Mane Mushroom Steak by OMNI, New York; lion's mane is second by weight after water",
+      "quote": "In this study we test the fungi-based steak Lion’s Mane Mushroom Steak (OMNI, New York, NY) … The product contains, in descending order by weight, water, lion’s mane mushroom, onion, garlic, psyllium seed husk, sunflower oil, salt, yeast extract, black pepper and beet powder.",
+      "agrees": true
+    },
+    "stpierre-2026/steak-study": {
+      "found": true,
+      "value": "Commercial steak from the fruiting body, tested mechanically and by 21 participants; the abstract says they ranked it more fatty, fibrous, moist and meaty than eight comparison meats, whose scores come from the group's earlier survey",
+      "quote": "In a complementary sensory survey, n = 21 participants ranked lion’s mane steak as more fatty, fibrous, moist, and meaty than eight animal- and plant-based comparison meats.",
+      "agrees": true
+    },
+    "stpierre-2026/isotropic": {
+      "found": true,
+      "value": "Fibrous, but largely isotropic: tension, compression, shear and mean stiffness were not significantly different in-plane and cross-plane",
+      "quote": "Although fibrous, lion’s mane steak exhibits largely isotropic mechanical behavior.",
+      "agrees": true
+    }
+  }
+}

@@ -1,0 +1,421 @@
+{
+ "source": {
+  "id": "zied-2017",
+  "kind": "journal",
+  "authors": "Zied DC, Pardo JE, Tomaz RS, Miasaki CT, Pardo-Giménez A",
+  "year": 2017,
+  "title": "Mycochemical Characterization of Agaricus subrufescens considering Their Morphological and Physiological Stage of Maturity on the Traceability Process",
+  "venue": "BioMed Research International 2017:2713742",
+  "doi": "10.1155/2017/2713742",
+  "url": "https://doi.org/10.1155/2017/2713742",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5610804/fullTextXML",
+  "funding": "FAPESP (15/15306-3); Pro-Reitoria de Pesquisa, UNESP (PROINTER-1300)"
+ },
+ "sets": [
+  {
+   "id": "zied-2017/whole-immature",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 4(c), row \"Imm. Wh. Mush.\"",
+   "record": {
+    "strain_or_product": "Whole mushroom, young, cap closed; strain ABL 99/30 from Piedade, Brazil, grown in Spain, second flush",
+    "protein_method": "Kjeldahl",
+    "nitrogen_factor": "4.38"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 31.4,
+     "unit": "%",
+     "quote": "Imm. Wh. Mush. | 10.01bc | 89.99b | 7.17b | 31.40b | 7.93b | 5.40c | 1.80c | 58.87d | 53.47d | 357.03c | 15.06ab | 36.21b | 21.15c | 7.21a | 7.95ab"
+    },
+    {
+     "key": "ash",
+     "value": 7.93,
+     "unit": "%",
+     "quote": "Imm. Wh. Mush. | 10.01bc | 89.99b | 7.17b | 31.40b | 7.93b | 5.40c | 1.80c | 58.87d | 53.47d | 357.03c | 15.06ab | 36.21b | 21.15c | 7.21a | 7.95ab"
+    },
+    {
+     "key": "fibre",
+     "value": 5.4,
+     "unit": "%",
+     "quote": "Imm. Wh. Mush. | 10.01bc | 89.99b | 7.17b | 31.40b | 7.93b | 5.40c | 1.80c | 58.87d | 53.47d | 357.03c | 15.06ab | 36.21b | 21.15c | 7.21a | 7.95ab"
+    },
+    {
+     "key": "fat",
+     "value": 1.8,
+     "unit": "%",
+     "quote": "Imm. Wh. Mush. | 10.01bc | 89.99b | 7.17b | 31.40b | 7.93b | 5.40c | 1.80c | 58.87d | 53.47d | 357.03c | 15.06ab | 36.21b | 21.15c | 7.21a | 7.95ab"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 58.87,
+     "unit": "%",
+     "quote": "Imm. Wh. Mush. | 10.01bc | 89.99b | 7.17b | 31.40b | 7.93b | 5.40c | 1.80c | 58.87d | 53.47d | 357.03c | 15.06ab | 36.21b | 21.15c | 7.21a | 7.95ab"
+    },
+    {
+     "key": "energy",
+     "value": 357.03,
+     "unit": "kcal 100 g−1 DM",
+     "quote": "Imm. Wh. Mush. | 10.01bc | 89.99b | 7.17b | 31.40b | 7.93b | 5.40c | 1.80c | 58.87d | 53.47d | 357.03c | 15.06ab | 36.21b | 21.15c | 7.21a | 7.95ab"
+    }
+   ]
+  },
+  {
+   "id": "zied-2017/whole-mature",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 4(c), row \"Mat. Wh. Mush.\"",
+   "record": {
+    "strain_or_product": "Whole mushroom, mature, cap open; strain ABL 99/30 from Piedade, Brazil, grown in Spain, second flush",
+    "protein_method": "Kjeldahl",
+    "nitrogen_factor": "4.38"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 26.67,
+     "unit": "%",
+     "quote": "Mat. Wh. Mush. | 9.37d | 90.18b | 6.09c | 26.67c | 7.52c | 5.78a | 2.56b | 62.80c | 57.02c | 360.64b | 13.94bc | 35.94b | 22.00bc | 6.80ab | 7.25bc"
+    },
+    {
+     "key": "ash",
+     "value": 7.52,
+     "unit": "%",
+     "quote": "Mat. Wh. Mush. | 9.37d | 90.18b | 6.09c | 26.67c | 7.52c | 5.78a | 2.56b | 62.80c | 57.02c | 360.64b | 13.94bc | 35.94b | 22.00bc | 6.80ab | 7.25bc"
+    },
+    {
+     "key": "fibre",
+     "value": 5.78,
+     "unit": "%",
+     "quote": "Mat. Wh. Mush. | 9.37d | 90.18b | 6.09c | 26.67c | 7.52c | 5.78a | 2.56b | 62.80c | 57.02c | 360.64b | 13.94bc | 35.94b | 22.00bc | 6.80ab | 7.25bc"
+    },
+    {
+     "key": "fat",
+     "value": 2.56,
+     "unit": "%",
+     "quote": "Mat. Wh. Mush. | 9.37d | 90.18b | 6.09c | 26.67c | 7.52c | 5.78a | 2.56b | 62.80c | 57.02c | 360.64b | 13.94bc | 35.94b | 22.00bc | 6.80ab | 7.25bc"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 62.8,
+     "unit": "%",
+     "quote": "Mat. Wh. Mush. | 9.37d | 90.18b | 6.09c | 26.67c | 7.52c | 5.78a | 2.56b | 62.80c | 57.02c | 360.64b | 13.94bc | 35.94b | 22.00bc | 6.80ab | 7.25bc"
+    },
+    {
+     "key": "energy",
+     "value": 360.64,
+     "unit": "kcal 100 g−1 DM",
+     "quote": "Mat. Wh. Mush. | 9.37d | 90.18b | 6.09c | 26.67c | 7.52c | 5.78a | 2.56b | 62.80c | 57.02c | 360.64b | 13.94bc | 35.94b | 22.00bc | 6.80ab | 7.25bc"
+    }
+   ]
+  },
+  {
+   "id": "zied-2017/cap-immature",
+   "kind": "composition",
+   "material": "cap",
+   "basis": "dry_weight",
+   "locator": "Table 4(c), row \"Imm. Pilei\"",
+   "record": {
+    "strain_or_product": "Cap, young, closed; strain ABL 99/30 from Piedade, Brazil, grown in Spain, second flush",
+    "protein_method": "Kjeldahl",
+    "nitrogen_factor": "4.38"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 36.83,
+     "unit": "%",
+     "quote": "Imm. Pilei | 9.88c | 90.12b | 8.41a | 36.83a | 8.44a | 5.39c | 1.76c | 52.97f | 47.58f | 352.27d | 17.37a | 41.29a | 23.92ab | 7.15ab | 10.32a"
+    },
+    {
+     "key": "ash",
+     "value": 8.44,
+     "unit": "%",
+     "quote": "Imm. Pilei | 9.88c | 90.12b | 8.41a | 36.83a | 8.44a | 5.39c | 1.76c | 52.97f | 47.58f | 352.27d | 17.37a | 41.29a | 23.92ab | 7.15ab | 10.32a"
+    },
+    {
+     "key": "fibre",
+     "value": 5.39,
+     "unit": "%",
+     "quote": "Imm. Pilei | 9.88c | 90.12b | 8.41a | 36.83a | 8.44a | 5.39c | 1.76c | 52.97f | 47.58f | 352.27d | 17.37a | 41.29a | 23.92ab | 7.15ab | 10.32a"
+    },
+    {
+     "key": "fat",
+     "value": 1.76,
+     "unit": "%",
+     "quote": "Imm. Pilei | 9.88c | 90.12b | 8.41a | 36.83a | 8.44a | 5.39c | 1.76c | 52.97f | 47.58f | 352.27d | 17.37a | 41.29a | 23.92ab | 7.15ab | 10.32a"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 52.97,
+     "unit": "%",
+     "quote": "Imm. Pilei | 9.88c | 90.12b | 8.41a | 36.83a | 8.44a | 5.39c | 1.76c | 52.97f | 47.58f | 352.27d | 17.37a | 41.29a | 23.92ab | 7.15ab | 10.32a"
+    },
+    {
+     "key": "energy",
+     "value": 352.27,
+     "unit": "kcal 100 g−1 DM",
+     "quote": "Imm. Pilei | 9.88c | 90.12b | 8.41a | 36.83a | 8.44a | 5.39c | 1.76c | 52.97f | 47.58f | 352.27d | 17.37a | 41.29a | 23.92ab | 7.15ab | 10.32a"
+    }
+   ]
+  },
+  {
+   "id": "zied-2017/cap-mature",
+   "kind": "composition",
+   "material": "cap",
+   "basis": "dry_weight",
+   "locator": "Table 4(c), row \"Mat. Pilei\"",
+   "record": {
+    "strain_or_product": "Cap, mature, open; strain ABL 99/30 from Piedade, Brazil, grown in Spain, second flush",
+    "protein_method": "Kjeldahl",
+    "nitrogen_factor": "4.38"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 31.1,
+     "unit": "%",
+     "quote": "Mat. Pilei | 8.81e | 91.19a | 7.10b | 31.10b | 8.04b | 5.73ab | 3.12a | 57.75e | 52.02e | 360.82b | 16.13ab | 42.35a | 26.22a | 6.99ab | 9.22ab"
+    },
+    {
+     "key": "ash",
+     "value": 8.04,
+     "unit": "%",
+     "quote": "Mat. Pilei | 8.81e | 91.19a | 7.10b | 31.10b | 8.04b | 5.73ab | 3.12a | 57.75e | 52.02e | 360.82b | 16.13ab | 42.35a | 26.22a | 6.99ab | 9.22ab"
+    },
+    {
+     "key": "fibre",
+     "value": 5.73,
+     "unit": "%",
+     "quote": "Mat. Pilei | 8.81e | 91.19a | 7.10b | 31.10b | 8.04b | 5.73ab | 3.12a | 57.75e | 52.02e | 360.82b | 16.13ab | 42.35a | 26.22a | 6.99ab | 9.22ab"
+    },
+    {
+     "key": "fat",
+     "value": 3.12,
+     "unit": "%",
+     "quote": "Mat. Pilei | 8.81e | 91.19a | 7.10b | 31.10b | 8.04b | 5.73ab | 3.12a | 57.75e | 52.02e | 360.82b | 16.13ab | 42.35a | 26.22a | 6.99ab | 9.22ab"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 57.75,
+     "unit": "%",
+     "quote": "Mat. Pilei | 8.81e | 91.19a | 7.10b | 31.10b | 8.04b | 5.73ab | 3.12a | 57.75e | 52.02e | 360.82b | 16.13ab | 42.35a | 26.22a | 6.99ab | 9.22ab"
+    },
+    {
+     "key": "energy",
+     "value": 360.82,
+     "unit": "kcal 100 g−1 DM",
+     "quote": "Mat. Pilei | 8.81e | 91.19a | 7.10b | 31.10b | 8.04b | 5.73ab | 3.12a | 57.75e | 52.02e | 360.82b | 16.13ab | 42.35a | 26.22a | 6.99ab | 9.22ab"
+    }
+   ]
+  },
+  {
+   "id": "zied-2017/stem-immature",
+   "kind": "composition",
+   "material": "stem",
+   "basis": "dry_weight",
+   "locator": "Table 4(c), row \"Imm. Stipes\"",
+   "record": {
+    "strain_or_product": "Stem, young mushroom; strain ABL 99/30 from Piedade, Brazil, grown in Spain, second flush",
+    "protein_method": "Kjeldahl",
+    "nitrogen_factor": "4.38"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 24.55,
+     "unit": "%",
+     "quote": "Imm. Stipes | 10.17b | 89.83bc | 5.61d | 24.55d | 7.29d | 5.41bc | 1.85c | 66.31b | 60.90b | 363.03ab | 12.16cd | 29.82c | 17.66d | 7.29a | 4.98cd"
+    },
+    {
+     "key": "ash",
+     "value": 7.29,
+     "unit": "%",
+     "quote": "Imm. Stipes | 10.17b | 89.83bc | 5.61d | 24.55d | 7.29d | 5.41bc | 1.85c | 66.31b | 60.90b | 363.03ab | 12.16cd | 29.82c | 17.66d | 7.29a | 4.98cd"
+    },
+    {
+     "key": "fibre",
+     "value": 5.41,
+     "unit": "%",
+     "quote": "Imm. Stipes | 10.17b | 89.83bc | 5.61d | 24.55d | 7.29d | 5.41bc | 1.85c | 66.31b | 60.90b | 363.03ab | 12.16cd | 29.82c | 17.66d | 7.29a | 4.98cd"
+    },
+    {
+     "key": "fat",
+     "value": 1.85,
+     "unit": "%",
+     "quote": "Imm. Stipes | 10.17b | 89.83bc | 5.61d | 24.55d | 7.29d | 5.41bc | 1.85c | 66.31b | 60.90b | 363.03ab | 12.16cd | 29.82c | 17.66d | 7.29a | 4.98cd"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 66.31,
+     "unit": "%",
+     "quote": "Imm. Stipes | 10.17b | 89.83bc | 5.61d | 24.55d | 7.29d | 5.41bc | 1.85c | 66.31b | 60.90b | 363.03ab | 12.16cd | 29.82c | 17.66d | 7.29a | 4.98cd"
+    },
+    {
+     "key": "energy",
+     "value": 363.03,
+     "unit": "kcal 100 g−1 DM",
+     "quote": "Imm. Stipes | 10.17b | 89.83bc | 5.61d | 24.55d | 7.29d | 5.41bc | 1.85c | 66.31b | 60.90b | 363.03ab | 12.16cd | 29.82c | 17.66d | 7.29a | 4.98cd"
+    }
+   ]
+  },
+  {
+   "id": "zied-2017/stem-mature",
+   "kind": "composition",
+   "material": "stem",
+   "basis": "dry_weight",
+   "locator": "Table 4(c), row \"Mat. Stipes\"",
+   "record": {
+    "strain_or_product": "Stem, mature mushroom; strain ABL 99/30 from Piedade, Brazil, grown in Spain, second flush",
+    "protein_method": "Kjeldahl",
+    "nitrogen_factor": "4.38"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 18.91,
+     "unit": "%",
+     "quote": "Mat. Stipes | 10.50a | 89.50c | 4.32e | 18.91e | 6.68e | 5.94a | 1.59c | 72.82a | 66.88a | 364.91a | 10.10d | 24.69d | 14.58e | 6.54b | 3.71d"
+    },
+    {
+     "key": "ash",
+     "value": 6.68,
+     "unit": "%",
+     "quote": "Mat. Stipes | 10.50a | 89.50c | 4.32e | 18.91e | 6.68e | 5.94a | 1.59c | 72.82a | 66.88a | 364.91a | 10.10d | 24.69d | 14.58e | 6.54b | 3.71d"
+    },
+    {
+     "key": "fibre",
+     "value": 5.94,
+     "unit": "%",
+     "quote": "Mat. Stipes | 10.50a | 89.50c | 4.32e | 18.91e | 6.68e | 5.94a | 1.59c | 72.82a | 66.88a | 364.91a | 10.10d | 24.69d | 14.58e | 6.54b | 3.71d"
+    },
+    {
+     "key": "fat",
+     "value": 1.59,
+     "unit": "%",
+     "quote": "Mat. Stipes | 10.50a | 89.50c | 4.32e | 18.91e | 6.68e | 5.94a | 1.59c | 72.82a | 66.88a | 364.91a | 10.10d | 24.69d | 14.58e | 6.54b | 3.71d"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 72.82,
+     "unit": "%",
+     "quote": "Mat. Stipes | 10.50a | 89.50c | 4.32e | 18.91e | 6.68e | 5.94a | 1.59c | 72.82a | 66.88a | 364.91a | 10.10d | 24.69d | 14.58e | 6.54b | 3.71d"
+    },
+    {
+     "key": "energy",
+     "value": 364.91,
+     "unit": "kcal 100 g−1 DM",
+     "quote": "Mat. Stipes | 10.50a | 89.50c | 4.32e | 18.91e | 6.68e | 5.94a | 1.59c | 72.82a | 66.88a | 364.91a | 10.10d | 24.69d | 14.58e | 6.54b | 3.71d"
+    }
+   ]
+  },
+  {
+   "id": "zied-2017/moisture-immature",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "fresh_weight",
+   "locator": "Table 4(c), row \"Imm. Wh. Mush.\", column M",
+   "record": {
+    "strain_or_product": "Whole mushroom, young, cap closed; strain ABL 99/30",
+    "protein_method": "not measured in this set",
+    "nitrogen_factor": "not applicable"
+   },
+   "rows": [
+    {
+     "key": "moisture",
+     "value": 89.99,
+     "unit": "%",
+     "quote": "Imm. Wh. Mush. | 10.01bc | 89.99b | 7.17b | 31.40b | 7.93b | 5.40c | 1.80c | 58.87d | 53.47d | 357.03c | 15.06ab | 36.21b | 21.15c | 7.21a | 7.95ab"
+    }
+   ]
+  },
+  {
+   "id": "zied-2017/moisture-mature",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "fresh_weight",
+   "locator": "Table 4(c), row \"Mat. Wh. Mush.\", column M",
+   "record": {
+    "strain_or_product": "Whole mushroom, mature, cap open; strain ABL 99/30",
+    "protein_method": "not measured in this set",
+    "nitrogen_factor": "not applicable"
+   },
+   "rows": [
+    {
+     "key": "moisture",
+     "value": 90.18,
+     "unit": "%",
+     "quote": "Mat. Wh. Mush. | 9.37d | 90.18b | 6.09c | 26.67c | 7.52c | 5.78a | 2.56b | 62.80c | 57.02c | 360.64b | 13.94bc | 35.94b | 22.00bc | 6.80ab | 7.25bc"
+    }
+   ]
+  },
+  {
+   "id": "zied-2017/size-immature",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Section 2.2, immature mushrooms",
+   "record": {
+    "strain_or_product": "ABL 99/30",
+    "conditions": "Young, cap closed, grown on composted straw and chicken manure in a climate chamber, second flush",
+    "method": "not stated, approximate"
+   },
+   "rows": [
+    {
+     "key": "cap_diameter",
+     "min": 30,
+     "max": 55,
+     "unit": "mm",
+     "quote": "Mushrooms, in two different stages of maturity (immature and mature) in the second flush, were harvested manually, totalizing 50 mushrooms in each stage. The immature mushrooms had the pilei with approximately 30 to 55 mm of diameter and the mature mushroom had the pilei with approximately 60 to 100 mm of diameter (Figures 1(b) and 1(c))."
+    }
+   ]
+  },
+  {
+   "id": "zied-2017/size-mature",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Section 2.2, mature mushrooms",
+   "record": {
+    "strain_or_product": "ABL 99/30",
+    "conditions": "Mature, cap open, spores not yet ripe, grown on composted straw and chicken manure in a climate chamber, second flush",
+    "method": "not stated, approximate"
+   },
+   "rows": [
+    {
+     "key": "cap_diameter",
+     "min": 60,
+     "max": 100,
+     "unit": "mm",
+     "quote": "Mushrooms, in two different stages of maturity (immature and mature) in the second flush, were harvested manually, totalizing 50 mushrooms in each stage. The immature mushrooms had the pilei with approximately 30 to 55 mm of diameter and the mature mushroom had the pilei with approximately 60 to 100 mm of diameter (Figures 1(b) and 1(c))."
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "zied-2017/young-veil",
+   "field": "morphology",
+   "value": "Young mushrooms have closed caps; mature ones have open caps, and their ripe spores are dark brown",
+   "record": {
+    "structure": "cap and spores with age"
+   },
+   "quote": "(yellow arrow refers to mature mushroom with mature spore “dark brown spores”; red arrow refers to mature mushroom with immature spores; and blue arrow refers to immature mushrooms with closed pilei without lamella break)",
+   "locator": "Figure 1 caption"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "ADF, NDF, hemicellulose, cellulose and lignin",
+   "why": "No keys for them, and the printed unit (g/kg) does not fit the values"
+  },
+  {
+   "what": "Table 4(b), stem, whole and cap without regard to age",
+   "why": "The mean of the rows already copied from Table 4(c)"
+  }
+ ]
+}

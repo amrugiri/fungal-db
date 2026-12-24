@@ -1,0 +1,149 @@
+{
+  "source": {
+    "id": "davoudi-2025",
+    "kind": "journal",
+    "authors": "Davoudi M, Ahmadi Gavlighi H, Hashempour-Baltork F, Khosravi-Darani K",
+    "year": 2025,
+    "title": "In vitro antidiabetic and antioxidant activities of protein hydrolysates via alkaline autolysis of Fusarium venenatum mycoprotein",
+    "venue": "Scientific Reports 15",
+    "doi": "10.1038/s41598-025-97904-5",
+    "url": "https://doi.org/10.1038/s41598-025-97904-5",
+    "access": "full_text",
+    "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12006368/fullTextXML",
+    "funding": "Authors state no funding"
+  },
+  "sets": [
+    {
+      "id": "davoudi-2025/amino",
+      "kind": "amino_acids",
+      "material": "biomass_ingredient",
+      "basis": "per_100g_protein",
+      "locator": "Table 3, column MY (untreated mycoprotein)",
+      "record": {
+        "strain_or_product": "F. venenatum IR372C mycoprotein, heat-treated to lower RNA, freeze-dried; cysteine and proline not reported",
+        "hydrolysis_method": "6 M HCl, 110 °C, 24 h; no separate method given for tryptophan"
+      },
+      "rows": [
+        {
+          "key": "glutamic_acid",
+          "value": 18.29,
+          "unit": "g/100 g",
+          "sd": 0.36,
+          "quote": "Glutamic acid/Glutamine | 18.29 ± 0.36a | 16.19 ± 0.04b | 22.97 ± 0.15c"
+        },
+        {
+          "key": "aspartic_acid",
+          "value": 7.86,
+          "unit": "g/100 g",
+          "sd": 0.61,
+          "quote": "Aspartic acid/Asparagine | 7.86 ± 0.61a | 6.57 ± 0.11a | 7.60 ± 0.1b"
+        },
+        {
+          "key": "serine",
+          "value": 4.43,
+          "unit": "g/100 g",
+          "sd": 0.2,
+          "quote": "Serine | 4.43 ± 0.2a | 1.60 ± 0.02b | 4.49 ± 0.08a"
+        },
+        {
+          "key": "glycine",
+          "value": 6.21,
+          "unit": "g/100 g",
+          "sd": 0.09,
+          "quote": "Glycine | 6.21 ± 0.09b | 6.28 ± 0.03b | 7.13 ± 0.11a"
+        },
+        {
+          "key": "histidine",
+          "value": 2.25,
+          "unit": "g/100 g",
+          "sd": 0.12,
+          "quote": "Histidine | 2.25 ± 0.12a | 2.31 ± 0.02a | 1.61 ± 0.1b"
+        },
+        {
+          "key": "arginine",
+          "value": 6.1,
+          "unit": "g/100 g",
+          "sd": 0.05,
+          "quote": "Arginine | 6.10 ± 0.05a | 4.68 ± 0.03b | 4.45 ± 0.07b"
+        },
+        {
+          "key": "threonine",
+          "value": 4.52,
+          "unit": "g/100 g",
+          "sd": 0.02,
+          "quote": "Threonine | 4.52 ± 0.02b | 4.85 ± 0.13a | 3.95 ± 0.05c"
+        },
+        {
+          "key": "tyrosine",
+          "value": 3.51,
+          "unit": "g/100 g",
+          "sd": 0.03,
+          "quote": "Tyrosine | 3.51 ± 0.03b | 4.28 ± 0.03a | 2.28 ± 0.07c"
+        },
+        {
+          "key": "lysine",
+          "value": 7.53,
+          "unit": "g/100 g",
+          "sd": 0.03,
+          "quote": "Lysine | 7.53 ± 0.03b | 9.53 ± 0.05a | 6.65 ± 0.15c"
+        },
+        {
+          "key": "alanine",
+          "value": 14.19,
+          "unit": "g/100 g",
+          "sd": 0.26,
+          "quote": "Alanine | 14.19 ± 0.26b | 11.29 ± 0.36c | 22.58 ± 0.04a"
+        },
+        {
+          "key": "leucine",
+          "value": 7.09,
+          "unit": "g/100 g",
+          "sd": 0.03,
+          "quote": "Leucine | 7.09 ± 0.03b | 9.30 ± 0.03a | 3.74 ± 0.04c"
+        },
+        {
+          "key": "valine",
+          "value": 5.95,
+          "unit": "g/100 g",
+          "sd": 0.05,
+          "quote": "Valine | 5.95 ± 0.05b | 7.23 ± 0.06a | 4.09 ± 0.06c"
+        },
+        {
+          "key": "isoleucine",
+          "value": 4.64,
+          "unit": "g/100 g",
+          "sd": 0.02,
+          "quote": "Isoleucine | 4.64 ± 0.02b | 5.77 ± 0.06a | 2.39 ± 0.05c"
+        },
+        {
+          "key": "phenylalanine",
+          "value": 3.85,
+          "unit": "g/100 g",
+          "sd": 0.04,
+          "quote": "Phenylalanine | 3.85 ± 0.04b | 4.94 ± 0.05a | 2.38 ± 0.08c"
+        },
+        {
+          "key": "methionine",
+          "value": 1.66,
+          "unit": "g/100 g",
+          "sd": 0.03,
+          "quote": "Methionine | 1.66 ± 0.03b | 2.30 ± 0.15a | 0.66 ± 0.04c"
+        },
+        {
+          "key": "tryptophan",
+          "value": 1.14,
+          "unit": "g/100 g",
+          "sd": 0.04,
+          "quote": "Tryptophan | 1.14 ± 0.04b | 1.42 ± 0.03a | 1.13 ± 0.12b"
+        }
+      ]
+    }
+  ],
+  "facts": [],
+  "rejected": [
+    {
+      "what": "Dry-matter composition (50.4% protein, 13.02% lipid and so on)",
+      "why": "The paper cites it from an earlier study; not measured here."
+    }
+  ]
+}

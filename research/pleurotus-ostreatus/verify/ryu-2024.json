@@ -1,0 +1,38 @@
+{
+  "reader": "claude-opus-5-6, blind second reader",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11318876/fullTextXML",
+  "sets": {
+    "ryu-2024/dimensions": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "SGHMmp hybrid population: 110 monokaryons from Heuktari x Miso crossed with a monokaryon of wild-type KNR2247",
+        "conditions": "Bottle culture on pine sawdust, rice bran and cottonseed hulls (70:20:10 v/v); incubated at 20 °C and 65% RH for 25 days, then 15 °C and 95% RH; harvested when the cap was approximately 70% open",
+        "method": "Three representative fruiting bodies from each of four bottles; stipe length from base to the inflection point between gill and stipe; cap thickness from cap surface to the junction with the stem; cap diameter on the long and short axes; measuring tool not stated"
+      },
+      "rows": {
+        "stem_length": {
+          "value": 58.38,
+          "unit": "mm",
+          "quote": "Length of stipe (mm) | LoS | 58.38 (12.93) | [27.4–98.1] | 22.1 | 0.77"
+        },
+        "stem_diameter": {
+          "value": 9.33,
+          "unit": "mm",
+          "quote": "Stipe thickness (mm) | T | 9.33 (1.77) | [6.6–16.8] | 19.0 | 0.75"
+        },
+        "cap_thickness": {
+          "value": 11.21,
+          "unit": "mm",
+          "quote": "Cap thickness (mm) | Ct | 11.21 (1.87) | [6.3–16.3] | 16.6 | 0.64"
+        },
+        "cap_diameter": {
+          "value": 30.48,
+          "unit": "mm",
+          "quote": "Cap diameter_long (mm) | Dl | 30.48 (1.92) | [26.6–35.7] | 6.3 | 0.27"
+        }
+      }
+    }
+  },
+  "facts": {}
+}

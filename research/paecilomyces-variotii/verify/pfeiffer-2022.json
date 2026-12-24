@@ -1,0 +1,16 @@
+{
+  "reader": "verifier (second reader, blind)",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9299467/ (publisher XML copy)",
+  "sets": {},
+  "facts": {
+    "pfeiffer-2022/allergens": {
+      "found": true,
+      "value": "Three IgE-reactive allergens identified (Pae v 1, Pae v 2, Pae v 6); recombinant enolase Pae v 6 reacted with 39 of 57 tested mould-sensitised patients",
+      "record": {
+        "material": "P. variotii extract and recombinant proteins, tested with patient sera"
+      },
+      "quote": "rPae v 1 was recognized by 22% (11 out of 49) of the tested patients, rPae v 2 by 6% (3 out of 50), and 68% of the tested patients (39 out of 57) reacted with rPae v 6.",
+      "agrees": true
+    }
+  }
+}

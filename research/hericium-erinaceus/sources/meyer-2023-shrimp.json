@@ -1,0 +1,184 @@
+{
+ "source": {
+  "id": "meyer-2023-shrimp",
+  "kind": "journal",
+  "authors": "Meyer F, Hutmacher A, Lu B, Steiger N, Nyström L, Narciso JO",
+  "year": 2023,
+  "title": "Vegan shrimp alternative made with pink oyster and lion’s mane mushrooms: Nutritional profiles, presence of conjugated phenolic acids, and prototyping",
+  "venue": "Current Research in Food Science",
+  "doi": "10.1016/j.crfs.2023.100572",
+  "url": "https://doi.org/10.1016/j.crfs.2023.100572",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10474366/fullTextXML",
+  "funding": "NTN Innovation Booster Swiss Food Ecosystems, project “Mushrimps”"
+ },
+ "sets": [
+  {
+   "id": "meyer-2023-shrimp/minerals",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 6, column 'Lion’s Mane'",
+   "record": {
+    "strain_or_product": "Lion's mane, first flush; the table does not say which of the suppliers' samples was analysed",
+    "protein_method": "not applicable, minerals only",
+    "nitrogen_factor": "not applicable, minerals only"
+   },
+   "rows": [
+    {
+     "key": "sodium",
+     "value": 187.8,
+     "unit": "μg/g of dry matter",
+     "sd": 4.0,
+     "quote": "Na | 10.9 ± 0.8 | 23.7 ± 5.2 | 22.8 ± 0.8 | 187.8 ± 4.0"
+    },
+    {
+     "key": "calcium",
+     "value": 70.2,
+     "unit": "μg/g of dry matter",
+     "sd": 2.0,
+     "quote": "Ca | 59.1 ± 1.0 | 239.6 ± 1.3 | 326.2 ± 2.2 | 70.2 ± 2.0"
+    },
+    {
+     "key": "iron",
+     "value": 111.7,
+     "unit": "μg/g of dry matter",
+     "sd": 1.3,
+     "quote": "Fe | 164.2 ± 0.6 | 98.4 ± 1.3 | 120.6 ± 8.6 | 111.7 ± 1.3"
+    },
+    {
+     "key": "zinc",
+     "value": 124.6,
+     "unit": "μg/g of dry matter",
+     "sd": 1.6,
+     "quote": "Zn | 176.9 ± 2.3 | 110.9 ± 2.4 | 102.2 ± 1.6 | 124.6 ± 1.6"
+    }
+   ]
+  },
+  {
+   "id": "meyer-2023-shrimp/tpa-steamed-fried",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 8, row 'steamed + fried'",
+   "record": {
+    "preparation": "Shrimp-style prototype: 12% mungbean starch, 10% mushroom powder, 8% konjac glucomannan, 2% sugar, in water; the ratio of lion's mane to pink oyster powder is not stated; steamed 15 min and fried 5 min",
+    "instrument": "TA.XT plus Texture Analyser (Stable Micro Systems)",
+    "test_settings": "texture profile analysis, 100 mm compression plate, 5 kg load cell, 30% strain, test and post-test speed 5 mm/s",
+    "comparison_samples": "other cooking treatments of the same prototype; no shrimp value is printed for this test"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 19.49,
+     "unit": "N",
+     "sd": 1.65,
+     "quote": "steamed + fried | 19.49 ± 1.65b | 1725.59 ± 253.49a | 76.60 ± 6.49b"
+    }
+   ]
+  },
+  {
+   "id": "meyer-2023-shrimp/tpa-steamed-microwaved-fried",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 8, row 'steamed + microwave + fried'",
+   "record": {
+    "preparation": "Shrimp-style prototype: 12% mungbean starch, 10% mushroom powder, 8% konjac glucomannan, 2% sugar, in water; the ratio of lion's mane to pink oyster powder is not stated; steamed, microwaved and fried",
+    "instrument": "TA.XT plus Texture Analyser (Stable Micro Systems)",
+    "test_settings": "texture profile analysis, 100 mm compression plate, 5 kg load cell, 30% strain, test and post-test speed 5 mm/s",
+    "comparison_samples": "other cooking treatments of the same prototype; no shrimp value is printed for this test"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 10.58,
+     "unit": "N",
+     "sd": 0.72,
+     "quote": "steamed + microwave + fried | 10.58 ± 0.72c | 2657.55 ± 33.95a | 46.60 ± 3.16c"
+    }
+   ]
+  },
+  {
+   "id": "meyer-2023-shrimp/cut-steamed-fried",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 7, row 'steamed + fried', peak positive force",
+   "record": {
+    "preparation": "Shrimp-style prototype: 12% mungbean starch, 10% mushroom powder, 8% konjac glucomannan, 2% sugar, in water; the ratio of lion's mane to pink oyster powder is not stated; steamed 15 min and fried 5 min",
+    "instrument": "TA.XT plus Texture Analyser (Stable Micro Systems)",
+    "test_settings": "fake Warner-Bratzler blade, 50 kg load cell, pre-test and test speed 1 mm/s, post-test 10 mm/s",
+    "comparison_samples": "other cooking treatments of the same prototype; fried shrimp shown only as a curve in Fig. 2"
+   },
+   "rows": [
+    {
+     "key": "shear_force",
+     "value": 18.81,
+     "unit": "N",
+     "sd": 1.31,
+     "quote": "steamed + fried | 18.81 ± 1.31b | 68.36 ± 3.70b"
+    }
+   ]
+  },
+  {
+   "id": "meyer-2023-shrimp/cut-steamed-microwaved-fried",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 7, row 'steamed + microwave (35 s) + fried', peak positive force",
+   "record": {
+    "preparation": "Shrimp-style prototype: 12% mungbean starch, 10% mushroom powder, 8% konjac glucomannan, 2% sugar, in water; the ratio of lion's mane to pink oyster powder is not stated; steamed, microwaved 35 s and fried",
+    "instrument": "TA.XT plus Texture Analyser (Stable Micro Systems)",
+    "test_settings": "fake Warner-Bratzler blade, 50 kg load cell, pre-test and test speed 1 mm/s, post-test 10 mm/s",
+    "comparison_samples": "other cooking treatments of the same prototype; fried shrimp shown only as a curve in Fig. 2"
+   },
+   "rows": [
+    {
+     "key": "shear_force",
+     "value": 32.58,
+     "unit": "N",
+     "sd": 5.29,
+     "quote": "steamed + microwave (35 s) + fried | 32.58 ± 5.29a | 122.89 ± 4.71a"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "meyer-2023-shrimp/shrimp-alternative",
+   "field": "analogue_study",
+   "value": "Shrimp alternative made with lion's mane and pink oyster mushroom powder",
+   "record": {
+    "product_type": "shrimp analogue",
+    "form_used": "freeze-dried and ground fruiting bodies, mixed with pink oyster mushroom (Pleurotus djamor)",
+    "inclusion_level": "10% mushroom powder in total; the share of lion's mane is not stated",
+    "main_result": "Texture came close to fried shrimp, but the prototypes were still clearly different from shrimp to the senses"
+   },
+   "quote": "Texture analysis results of the prototypes were close to the values of the shrimp evaluation. However, sensorially the final prototypes were perceived as similar but still clearly different compared to shrimp.",
+   "locator": "Conclusion; recipe in the Prototype section"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Protein 26.03 %, factor 4.4 (Table 1), and fat, fibre, sugar and β-glucan (Tables 2 and 3)",
+   "why": "printed only as % w/w of freeze-dried powder; the tables name neither dry nor fresh basis for lion's mane"
+  },
+  {
+   "what": "Amino acids (Table 1)",
+   "why": "given as % without saying of what: of protein, of the measured amino acids, or of the powder"
+  },
+  {
+   "what": "Magnesium, phosphorus and potassium",
+   "why": "printed as powers of ten (1.2 × 10³), which cannot be copied as printed without converting"
+  },
+  {
+   "what": "Chewiness and stress of the prototypes",
+   "why": "no unit is given for chewiness, and the stress in MPa does not fit the force and sample size"
+  },
+  {
+   "what": "“Similar to shrimp” as a panel score",
+   "why": "no panel, scale or method is described"
+  }
+ ]
+}

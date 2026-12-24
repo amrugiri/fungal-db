@@ -1,0 +1,91 @@
+{
+ "source": {
+  "id": "armas-2023",
+  "kind": "journal",
+  "authors": "Anahí Armas-Tizapantzi et al.",
+  "year": 2023,
+  "title": "Silencing of the Laccase (lacc2) Gene from Pleurotus ostreatus Causes Important Effects on the Formation of Toxocyst-like Structures and Fruiting Body",
+  "venue": "International Journal of Molecular Sciences",
+  "doi": "10.3390/ijms24098143",
+  "url": "https://doi.org/10.3390/ijms24098143",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10179115/fullTextXML",
+  "funding": null
+ },
+ "sets": [
+  {
+   "id": "armas-2023/dimensions-pob",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 1, row PoB",
+   "record": {
+    "strain_or_product": "P. ostreatus PoB, unmodified strain (Universidad Autónoma Chapingo)",
+    "conditions": "grown on wheat straw; harvested when the pileus was fully extended",
+    "columns": "Strain, Days to Fruiting, Stipe Diameter (mm), Stipe Height (mm), Pileus Width (mm), Pileus Length (mm), Fresh Weight (g)",
+    "method": "cap_diameter is the paper's pileus width; measuring tool not stated"
+   },
+   "rows": [
+    {
+     "key": "stem_diameter",
+     "value": 9.022,
+     "sd": 1.11,
+     "unit": "mm",
+     "quote": "PoB | 36.6 ± 0.89 a | 9.022 ± 1.11 a | 75.82 ± 6.16 a | 27.58 ± 3.56 a | 26.33 ±6.01 a | 4.4146 ± 1.26 a"
+    },
+    {
+     "key": "stem_length",
+     "value": 75.82,
+     "sd": 6.16,
+     "unit": "mm",
+     "quote": "PoB | 36.6 ± 0.89 a | 9.022 ± 1.11 a | 75.82 ± 6.16 a | 27.58 ± 3.56 a | 26.33 ±6.01 a | 4.4146 ± 1.26 a"
+    },
+    {
+     "key": "cap_diameter",
+     "value": 27.58,
+     "sd": 3.56,
+     "unit": "mm",
+     "quote": "PoB | 36.6 ± 0.89 a | 9.022 ± 1.11 a | 75.82 ± 6.16 a | 27.58 ± 3.56 a | 26.33 ±6.01 a | 4.4146 ± 1.26 a"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "armas-2023/cap-and-gills",
+   "field": "morphology",
+   "value": "Funnel-shaped, whitish caps; thin gills that run down the stem",
+   "record": {
+    "structure": "cap and gills"
+   },
+   "quote": "The obtained pilei were funnel-shaped and whitish in color; the blades were decurrent and thin, slightly tight with lamellae",
+   "locator": "Section 2.3.2"
+  },
+  {
+   "id": "armas-2023/mycelium-structure",
+   "field": "morphology",
+   "value": "The mycelium has septa, branches and clamp connections (fibulae)",
+   "record": {
+    "structure": "hyphae"
+   },
+   "quote": "structures such as septa, ramifications, and fibula (Figure 7a, panels b’,f’,h’,j’, indicated with thin arrows) did not differ between the strains",
+   "locator": "Section 2.5"
+  },
+  {
+   "id": "armas-2023/cystidia",
+   "field": "morphology",
+   "value": "Ovoid cystidia with a capitate tip on cap, stem, gill face and gill edge",
+   "record": {
+    "structure": "cystidia"
+   },
+   "quote": "SEM imaging of PoB and T7 strain samples, captured structures in the form of ovoid cystidia with a capitate apex in great abundance",
+   "locator": "Section 2.4"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "T7, T21, T26 and T27 strains",
+   "why": "Genetically modified laccase-silenced strains"
+  }
+ ]
+}

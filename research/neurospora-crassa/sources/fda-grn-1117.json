@@ -1,0 +1,60 @@
+{
+ "source": {
+  "id": "fda-grn-1117",
+  "kind": "regulatory",
+  "authors": "US Food and Drug Administration",
+  "year": 2024,
+  "title": "Response letter, GRAS Notice No. GRN 001117",
+  "venue": "FDA Center for Food Safety and Applied Nutrition",
+  "doi": null,
+  "url": "https://www.fda.gov/media/186901/download",
+  "access": "full_text",
+  "read_at": "https://www.fda.gov/media/186901/download",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "fda-grn-1117/approval",
+   "field": "approval",
+   "value": "FDA had no questions about the maker's conclusion that fungal protein from N. crassa Bstr 26 is GRAS, at up to 90% in plant-based meat alternatives and up to 50% in ground, minced or chopped meat, poultry and seafood and in dairy analogs",
+   "record": {
+    "jurisdiction": "United States",
+    "identifier": "GRN 001117",
+    "date": "2024-07-09",
+    "outcome_words": "we have no questions at this time regarding BMC’s conclusion that fungal protein is GRAS under its intended conditions of use",
+    "strain_or_product": "mycelial biomass from Neurospora crassa Bstr 26, The Better Meat Co."
+   },
+   "quote": "Based on the information that BMC provided, as well as other information available to FDA, we have no questions at this time regarding BMC’s conclusion that fungal protein is GRAS under its intended conditions of use.",
+   "locator": "p. 5, Conclusions; use levels in Table 1, p. 1"
+  },
+  {
+   "id": "fda-grn-1117/fsis",
+   "field": "approval",
+   "value": "USDA's food safety service (FSIS) has no objection to N. crassa fungal protein as a binder in meat and poultry products it regulates, at up to 50% of the product",
+   "record": {
+    "jurisdiction": "United States",
+    "identifier": "FSIS review within GRN 001117",
+    "date": "2024-07-09, the date of FDA's letter; the date of the FSIS review is not stated",
+    "outcome_words": "has no objection to the use",
+    "strain_or_product": "N. crassa fungal protein, The Better Meat Co."
+   },
+   "quote": "FSIS completed its review and has no objection to the use of N. crassa fungal protein as a binder in FSIS-regulated meat and poultry products at levels up to 50% of the total product formulation.",
+   "locator": "p. 3, Use in Products under USDA Jurisdiction"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "“Neurospora crassa mycoprotein” as a common name (p. 4)",
+   "why": "The label name of the ingredient in meat products, not a common name of the species."
+  },
+  {
+   "what": "Composition summary, 40-50% protein, 30% fiber (p. 2)",
+   "why": "Rounded summary of the notice, which is recorded instead."
+  },
+  {
+   "what": "Specification limits, protein >40% and RNA <2%",
+   "why": "Limits, not measurements."
+  }
+ ]
+}

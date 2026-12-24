@@ -1,0 +1,331 @@
+{
+  "source": {
+    "id": "grn-91-notice",
+    "kind": "regulatory",
+    "authors": "Marlow Foods Ltd (submitted by Patton Boggs LLP)",
+    "year": 2001,
+    "title": "Notification of GRAS Determination for Mycoprotein (GRN 000091)",
+    "venue": "US Food and Drug Administration, GRAS notice inventory; archived copy",
+    "doi": null,
+    "url": "https://www.hfpappexternal.fda.gov/scripts/fdcc/index.cfm?set=GRASNotices&id=91",
+    "access": "full_text",
+    "read_at": "https://web.archive.org/web/20121018222514id_/http://www.accessdata.fda.gov/scripts/fcn/gras_notices/grn000091.pdf",
+    "funding": "Submitted by the maker of Quorn"
+  },
+  "sets": [
+    {
+      "id": "grn-91-notice/pdcaas",
+      "kind": "protein_quality",
+      "material": "biomass_ingredient",
+      "basis": "not_applicable",
+      "locator": "PDF p. 45 (scanned: look at the page image), first sentence and Table 6; method on PDF p. 44, last paragraph",
+      "record": {
+        "strain_or_product": "mycoprotein made by Marlow Foods (Quorn) from F. venenatum",
+        "reference_pattern": "FAO/WHO 2-5 year old essential amino acid requirement pattern",
+        "age_group": "2 to 5 years (reference pattern)",
+        "digestibility_method": "a digestibility factor of 78 percent; how it was measured is not stated beside the score",
+        "subjects": "not stated",
+        "funding": "not stated; Table 6 says \"Calculated from Marlow Foods data\", in the report of an expert panel convened at the request of Zeneca Group PLC, parent of Marlow Foods"
+      },
+      "rows": [
+        {
+          "key": "pdcaas",
+          "value": 0.91,
+          "unit": "",
+          "quote": "The PDCAAS for myco-protein is 0.91 based on a digestibility factor of 78 percent for myco-protein."
+        }
+      ]
+    },
+    {
+      "id": "grn-91-notice/composition",
+      "kind": "composition",
+      "material": "biomass_ingredient",
+      "basis": "dry_weight",
+      "locator": "PDF p. 41 (scanned: look at the page image), Table 3, block \"Analyses\"; protein is the \"Crude Protein\" row",
+      "record": {
+        "strain_or_product": "mycoprotein made by Marlow Foods (Quorn) from F. venenatum; typical values. This part of the notice names the strain ATCC 20334, the front part PTA-2684",
+        "protein_method": "crude protein, total nitrogen",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": [
+        {
+          "key": "protein",
+          "min": 52,
+          "max": 59,
+          "unit": "g/100 g",
+          "quote": "Crude Protein (Total Nitrogen x 6.25) 52-59"
+        },
+        {
+          "key": "rna",
+          "min": 0.5,
+          "max": 2,
+          "unit": "g/100 g",
+          "quote": "RNA 0.5-2"
+        },
+        {
+          "key": "fat",
+          "min": 12,
+          "max": 14,
+          "unit": "g/100 g",
+          "quote": "Total lipid 12-14"
+        },
+        {
+          "key": "fibre",
+          "min": 22,
+          "max": 28,
+          "unit": "g/100 g",
+          "quote": "Dietary fiber 22-28"
+        },
+        {
+          "key": "ash",
+          "min": 3,
+          "max": 4,
+          "unit": "g/100 g",
+          "quote": "Ash 3-4"
+        }
+      ]
+    },
+    {
+      "id": "grn-91-notice/cell-wall",
+      "kind": "composition",
+      "material": "biomass_ingredient",
+      "basis": "dry_weight",
+      "locator": "PDF p. 42 (scanned: look at the page image), Table 3 continued, block \"Carbohydrate\"",
+      "record": {
+        "strain_or_product": "mycoprotein made by Marlow Foods (Quorn) from F. venenatum; typical values. This part of the notice names the strain ATCC 20334, the front part PTA-2684",
+        "protein_method": "no protein in this set",
+        "nitrogen_factor": "no protein in this set"
+      },
+      "rows": [
+        {
+          "key": "chitin",
+          "value": 12,
+          "unit": "g/100 g",
+          "quote": "Chitin (poly-N-acetyl glucosamine) 12"
+        },
+        {
+          "key": "beta_glucan",
+          "value": 22,
+          "unit": "g/100 g",
+          "quote": "β-1:3 and β-1:6 glucans 22"
+        }
+      ]
+    },
+    {
+      "id": "grn-91-notice/minerals",
+      "kind": "composition",
+      "material": "biomass_ingredient",
+      "basis": "dry_weight",
+      "locator": "PDF p. 41 (block \"Mineral Analysis\") and p. 42 (block \"Vitamin Analysis\") (scanned: look at the page image)",
+      "record": {
+        "strain_or_product": "mycoprotein made by Marlow Foods (Quorn) from F. venenatum; typical values. This part of the notice names the strain ATCC 20334, the front part PTA-2684; the mineral and vitamin blocks print mg/kg without a basis; \"dry cell wt\" is printed only over the \"Analyses\" block of the same table",
+        "protein_method": "no protein in this set",
+        "nitrogen_factor": "no protein in this set"
+      },
+      "rows": [
+        {
+          "key": "phosphorus",
+          "min": 9000,
+          "max": 12000,
+          "unit": "mg/kg",
+          "quote": "Phosphorus 9000-12000"
+        },
+        {
+          "key": "zinc",
+          "min": 300,
+          "max": 450,
+          "unit": "mg/kg",
+          "quote": "Zinc 300-450"
+        },
+        {
+          "key": "sodium",
+          "min": 100,
+          "max": 300,
+          "unit": "mg/kg",
+          "quote": "Sodium 100-300"
+        },
+        {
+          "key": "potassium",
+          "min": 3000,
+          "max": 5000,
+          "unit": "mg/kg",
+          "quote": "Potassium 3000-5000"
+        },
+        {
+          "key": "riboflavin",
+          "value": 9,
+          "unit": "mg/kg",
+          "quote": "Riboflavin B2 9"
+        }
+      ]
+    },
+    {
+      "id": "grn-91-notice/amino",
+      "kind": "amino_acids",
+      "material": "biomass_ingredient",
+      "basis": "per_100g_protein",
+      "locator": "PDF p. 42 (scanned: look at the page image), Table 3 continued, \"Amino-acid Analysis of Myco-protein\"",
+      "record": {
+        "strain_or_product": "mycoprotein made by Marlow Foods (Quorn) from F. venenatum; typical values. This part of the notice names the strain ATCC 20334, the front part PTA-2684",
+        "hydrolysis_method": "not stated"
+      },
+      "rows": [
+        {
+          "key": "lysine",
+          "value": 8.3,
+          "unit": "g/100 g",
+          "quote": "Lysine 8.3"
+        },
+        {
+          "key": "methionine",
+          "value": 2.1,
+          "unit": "g/100 g",
+          "quote": "Methionine 2.1"
+        },
+        {
+          "key": "cysteine",
+          "value": 0.8,
+          "unit": "g/100 g",
+          "quote": "Cystine 0.8"
+        },
+        {
+          "key": "threonine",
+          "value": 5.5,
+          "unit": "g/100 g",
+          "quote": "Threonine 5.5"
+        },
+        {
+          "key": "tryptophan",
+          "value": 1.6,
+          "unit": "g/100 g",
+          "quote": "Tryptophan 1.6"
+        },
+        {
+          "key": "valine",
+          "value": 6.2,
+          "unit": "g/100 g",
+          "quote": "Valine 6.2"
+        },
+        {
+          "key": "leucine",
+          "value": 8.6,
+          "unit": "g/100 g",
+          "quote": "Leucine 8.6"
+        },
+        {
+          "key": "isoleucine",
+          "value": 5.2,
+          "unit": "g/100 g",
+          "quote": "Isoleucine 5.2"
+        },
+        {
+          "key": "phenylalanine",
+          "value": 4.9,
+          "unit": "g/100 g",
+          "quote": "Phenylalanine 4.9"
+        },
+        {
+          "key": "histidine",
+          "value": 3.5,
+          "unit": "g/100 g",
+          "quote": "Histidine 3.5"
+        },
+        {
+          "key": "arginine",
+          "value": 7.3,
+          "unit": "g/100 g",
+          "quote": "Arginine 7.3"
+        },
+        {
+          "key": "tyrosine",
+          "value": 4.0,
+          "unit": "g/100 g",
+          "quote": "Tyrosine 4.0"
+        },
+        {
+          "key": "aspartic_acid",
+          "value": 10.3,
+          "unit": "g/100 g",
+          "quote": "Aspartic Acid 10.3"
+        },
+        {
+          "key": "serine",
+          "value": 5.1,
+          "unit": "g/100 g",
+          "quote": "Serine 5.1"
+        },
+        {
+          "key": "glutamic_acid",
+          "value": 12.5,
+          "unit": "g/100 g",
+          "quote": "Glutamic Acid 12.5"
+        },
+        {
+          "key": "proline",
+          "value": 4.5,
+          "unit": "g/100 g",
+          "quote": "Proline 4.5"
+        },
+        {
+          "key": "glycine",
+          "value": 4.3,
+          "unit": "g/100 g",
+          "quote": "Glycine 4.3"
+        },
+        {
+          "key": "alanine",
+          "value": 6.3,
+          "unit": "g/100 g",
+          "quote": "Alanine 6.3"
+        }
+      ]
+    },
+    {
+      "id": "grn-91-notice/hyphae",
+      "kind": "dimensions",
+      "material": "biomass_ingredient",
+      "basis": "not_applicable",
+      "locator": "PDF p. 40 (scanned: look at the page image), Table 2, \"Physical Characteristics of Myco-protein\"",
+      "record": {
+        "strain_or_product": "mycoprotein made by Marlow Foods (Quorn) from F. venenatum; typical values. This part of the notice names the strain ATCC 20334, the front part PTA-2684",
+        "conditions": "not stated; printed only as \"Typical Values\"",
+        "method": "not stated; the unit is printed as µ (micron)"
+      },
+      "rows": [
+        {
+          "key": "hyphal_length",
+          "min": 400,
+          "max": 700,
+          "unit": "µ",
+          "quote": "Length 400-700 µ"
+        },
+        {
+          "key": "hypha_diameter",
+          "min": 3,
+          "max": 5,
+          "unit": "µ",
+          "quote": "Diameter 3-5 µ"
+        }
+      ]
+    }
+  ],
+  "facts": [],
+  "rejected": [
+    {
+      "what": "True protein 42-50 (factor 6.22) and 41-49 (factor 6.11)",
+      "why": "The notice gives two versions with different factors; crude protein with 6.25 is the same in every version and is kept."
+    },
+    {
+      "what": "Branch frequency, 1 per 250-300 µ",
+      "why": "Not the same definition as the hyphal growth unit (length per tip), and there is no other key."
+    },
+    {
+      "what": "Digestibility 78, biological value 84, net protein utilisation 65 in people; NPU 61 in rats (PDF p. 14)",
+      "why": "Repeated from Udall et al. 1984 and Jonker 1995; the originals were not read."
+    },
+    {
+      "what": "PDCAAS 1.0 for Quorn pieces",
+      "why": "A product with egg and milk protein whose recipe is not given."
+    }
+  ]
+}

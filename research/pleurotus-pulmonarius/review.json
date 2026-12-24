@@ -1,0 +1,216 @@
+{
+  "rejected": {
+    "cuptapun-2010/nangrom-composition": "The species cannot be settled: the paper bought \"Nang Rom\" mushroom at a Bangkok market, prints it as Pleurotus sajorcaju and does not say how it was identified. Other Thai papers use a different name, \"Nang Fa\", for sajor-caju or P. pulmonarius, and general references disagree on whether \"Nang Rom\" is P. pulmonarius or P. ostreatus. The abstract also calls the values dry weight, although they include 7.57% water.",
+    "cuptapun-2010/nangrom-amino-acids": "The species cannot be settled: the paper bought \"Nang Rom\" mushroom at a Bangkok market, prints it as Pleurotus sajorcaju and does not say how it was identified. Other Thai papers use a different name, \"Nang Fa\", for sajor-caju or P. pulmonarius, and general references disagree on whether \"Nang Rom\" is P. pulmonarius or P. ostreatus.",
+    "cuptapun-2010/nangrom-pdcaas": "The species cannot be settled: the paper bought \"Nang Rom\" mushroom at a Bangkok market, prints it as Pleurotus sajorcaju and does not say how it was identified. Other Thai papers use a different name, \"Nang Fa\", for sajor-caju or P. pulmonarius, and general references disagree on whether \"Nang Rom\" is P. pulmonarius or P. ostreatus. The PDCAAS and amino acid score also fail on their own: the methods name the FAO/WHO/UNU 1985 pattern, but the scores match the FAO/WHO 1972 one.",
+    "cuptapun-2010/nangrom-rat-assay": "The species cannot be settled: the paper bought \"Nang Rom\" mushroom at a Bangkok market, prints it as Pleurotus sajorcaju and does not say how it was identified. Other Thai papers use a different name, \"Nang Fa\", for sajor-caju or P. pulmonarius, and general references disagree on whether \"Nang Rom\" is P. pulmonarius or P. ostreatus.",
+    "cuptapun-2010/nangrom-limiting": "The species cannot be settled: the paper bought \"Nang Rom\" mushroom at a Bangkok market, prints it as Pleurotus sajorcaju and does not say how it was identified. Other Thai papers use a different name, \"Nang Fa\", for sajor-caju or P. pulmonarius, and general references disagree on whether \"Nang Rom\" is P. pulmonarius or P. ostreatus. The methods also name a different pattern from the one the scores match.",
+    "grn-1220-notice/pdcaas": "The notice does not say which reference pattern gave the PDCAAS or the amino acid score. Digestion was judged complete from a gel, and the 1.0 is a capped figure from a test the maker paid for.",
+    "wanrosli-2011/control#gumminess": "Gumminess is hardness times cohesiveness, but the printed 8.06 kg does not match 22.96 kg times 0.46.",
+    "wanrosli-2011/control#chewiness": "Chewiness is built from gumminess, which is rejected here because it does not follow from the table's own hardness and cohesiveness.",
+    "wanrosli-2011/patty-50#gumminess": "Gumminess is hardness times cohesiveness, but the printed 4.46 kg does not match 11.20 kg times 0.32.",
+    "wanrosli-2011/patty-50#chewiness": "Chewiness is built from gumminess, which is rejected here because it does not follow from the table's own hardness and cohesiveness.",
+    "wanrosli-2014/cmp#protein_efficiency_ratio": "The paper defines this as weight gained divided by protein eaten, but the printed 1.73 does not match its own 91.0 g divided by 40.8 g.",
+    "wanrosli-2014/bmp#protein_efficiency_ratio": "The paper defines this as weight gained divided by protein eaten, but the printed 1.69 does not match its own 87.4 g divided by 40.0 g.",
+    "wanrosli-2014/cp-control#protein_efficiency_ratio": "The paper defines this as weight gained divided by protein eaten, but the printed 1.52 does not match its own 80.0 g divided by 41.5 g.",
+    "wanrosli-2014/bmp#digestibility": "The row contradicts itself: 16.2 g of faeces with 2.0% nitrogen cannot hold the printed 0.52 g of nitrogen on which the 72.87% rests, and nothing in the paper shows which number is the misprint.",
+    "husain-2020/d-45-texture#cohesiveness": "Table 2 prints 0.38, but the text prints 0.48 for the same nugget, and only 0.48 fits the printed chewiness, so the table value is probably a misprint."
+  },
+  "cautions": {
+    "oruk-2021/misapplied-name": {
+      "note": "Experts do not fully agree: a 2012 crossing study found that the cultivated \"sajor-caju\" and P. pulmonarius do not interbreed and called them separate species."
+    },
+    "oruk-2021/commercial-sample": {
+      "note": "This is one culture, and a 2012 crossing study called the two separate species, so ask your supplier for proof of species."
+    },
+    "oruk-2021/spores": {
+      "note": "Another paper measured smaller spores, 6 to 8 by 2.5 to 3.5 µm, in a wild specimen."
+    },
+    "putra-2024/wild-size": {
+      "note": "One small wild specimen; another paper gives larger spores, 7.5 to 11 by 3 to 4.5 µm, for a cultivated one."
+    },
+    "gogavekar-2014/dry": {
+      "note": "Printed as \"Pleurotus sajor-caju\", a growers' name for this species; the species was not tested. The factor that turns nitrogen into protein is not given, and the carbohydrate includes fibre."
+    },
+    "gogavekar-2014/fresh": {
+      "note": "Printed as \"Pleurotus sajor-caju\", a growers' name for this species; the species was not tested."
+    },
+    "gogavekar-2014/octenol": {
+      "note": "Printed as \"Pleurotus sajor-caju\", a growers' name for this species; the species was not tested. This shows the compound is present, not how strongly the mushroom smells of it."
+    },
+    "gogavekar-2014/methional": {
+      "note": "Printed as \"Pleurotus sajor-caju\", a growers' name for this species; the species was not tested. Found after two hours of steam distillation, which does not show that it is in the raw mushroom."
+    },
+    "huang-2024/a1-control": {
+      "note": "Tryptophan and cysteine are not reported, so this cannot show which amino acid runs short, and the same strain on camellia shell gave a total of 24.83 instead of 19.13."
+    },
+    "huang-2024/a6-camellia": {
+      "note": "Grown on camellia shell, which raised the amino acids: the same strain on the usual material gave a total of 19.13. Tryptophan and cysteine are not reported."
+    },
+    "jiang-2025/composition": {
+      "note": "One white strain from Tibet; the dried mushroom still held 9.50% water, and the paper does not give the factor that turns nitrogen into protein."
+    },
+    "jiang-2025/amino-acids": {
+      "note": "\"not detected\" does not prove absence: another paper found methionine in this species, and acid tests like this one usually destroy tryptophan."
+    },
+    "kalinowska-2026/sawdust-protein": {
+      "note": "The paper does not give the factor that turns nitrogen into protein, so do not rank this against other papers; on coconut waste the same spawn gave 223.30 mg/g."
+    },
+    "kalinowska-2026/sawdust-minerals": {
+      "note": "The authors also report chromium at about four times the Chinese food limit in these mushrooms, so test your own supply for metals."
+    },
+    "kalinowska-2026/coconut-protein": {
+      "note": "The paper does not give the factor that turns nitrogen into protein, so do not rank this against other papers; on rubberwood sawdust the same spawn gave 173.77 mg/g."
+    },
+    "kalinowska-2026/coconut-minerals": {
+      "note": "The authors also report chromium at about four times the Chinese food limit in these mushrooms, so test your own supply for metals."
+    },
+    "grn-1220-notice/composition": {
+      "note": "The maker's own figures, for an ingredient that is about twice as much fibre as protein; the FDA stopped its review without clearing it, and the factor behind the protein figure is not given."
+    },
+    "grn-1220-notice/protein-range": {
+      "note": "These are the maker's own sales limits, not measurements; eight batches averaged 30.66%, and the FDA stopped its review without clearing the ingredient."
+    },
+    "fda-grn-1220/ceased": {
+      "note": "This covers the mycelium, not the mushroom, and the letter does not call the ingredient unsafe."
+    },
+    "eu-de-pulmonarius-2025/mycelium-novel": {
+      "note": "This covers mycelium grown in tanks, not the mushroom, and it is not an approval."
+    },
+    "mendham-2026/dried": {
+      "note": "A dried mushroom for cooking, not a protein food or a meat substitute.",
+      "ladder": false
+    },
+    "atcc-32078/strain": {
+      "note": "\"potential strain for mycoprotein production\" is the catalogue's wording, not proof that the strain is safe or approved for food."
+    },
+    "mazumder-2023/mushroom-composition": {
+      "note": "Bought at a market and printed as \"Pleurotus sajor-caju\", a growers' name for this species; the species was not tested. Protein uses a factor of 5.99, so it reads lower than with 6.25."
+    },
+    "mazumder-2023/size": {
+      "note": "Bought at a market and printed as \"Pleurotus sajor-caju\", a growers' name for this species; the species was not tested. The paper does not say how many mushrooms were measured."
+    },
+    "mazumder-2023/shape": {
+      "note": "Bought at a market and printed as \"Pleurotus sajor-caju\", a growers' name for this species; the species was not tested."
+    },
+    "mazumder-2023/mince": {
+      "note": "Also holds soy protein isolate, wheat gluten and chickpea flour. Tasters were told a meat replacement was being developed. Mushroom printed as \"Pleurotus sajor-caju\", a growers' name for this species; the species was not tested."
+    },
+    "mazumder-2023/mince-sensory": {
+      "note": "Also holds soy protein isolate, wheat gluten and chickpea flour. Tasters were told a meat replacement was being developed, and liked pork more overall. Mushroom printed as \"Pleurotus sajor-caju\", a growers' name for this species; the species was not tested."
+    },
+    "mazumder-2023/plant-mince-sensory": {
+      "note": "Contains none of this mushroom; the paper prints the same six spreads for the plant-based mince and the pork, which looks like a copying error, so do not rely on the ± values."
+    },
+    "mazumder-2023/pork-sensory": {
+      "note": "Contains no mushroom; the paper prints the same six spreads for the plant-based mince and the pork, which looks like a copying error, so do not rely on the ± values."
+    },
+    "mazumder-2023/ratio-no-mushroom": {
+      "note": "Contains no mushroom: half of it is chickpea flour. It is not the pork sample."
+    },
+    "mazumder-2023/ratio-best": {
+      "note": "Also holds soy protein isolate, wheat gluten and chickpea flour. Tasters were told a meat replacement was being developed, and gave pork 8.05 overall. Mushroom printed as \"Pleurotus sajor-caju\", a growers' name for this species; the species was not tested."
+    },
+    "mazumder-2023/ratio-all-mushroom": {
+      "note": "Half mushroom, with soy protein isolate and wheat gluten. Tasters were told a meat replacement was being developed. Mushroom printed as \"Pleurotus sajor-caju\", a growers' name for this species; the species was not tested."
+    },
+    "husain-2020/control-texture": {
+      "note": "A shop-bought chicken nugget with no mushroom. The cm printed for springiness cannot be right for a piece 0.5 cm thick, so compare only within this study."
+    },
+    "husain-2020/a-60-texture": {
+      "note": "Also holds chickpea flour and textured vegetable protein. The cm printed for springiness cannot be right, so compare only within this study. Mushroom printed as \"Pleurotus sajor-caju\", a growers' name for this species; the species was not tested."
+    },
+    "husain-2020/b-55-texture": {
+      "note": "Also holds chickpea flour and textured vegetable protein. The cm printed for springiness cannot be right, so compare only within this study. Mushroom printed as \"Pleurotus sajor-caju\", a growers' name for this species; the species was not tested."
+    },
+    "husain-2020/c-50-texture": {
+      "note": "Also holds chickpea flour and textured vegetable protein. The cm printed for springiness cannot be right, so compare only within this study. Mushroom printed as \"Pleurotus sajor-caju\", a growers' name for this species; the species was not tested."
+    },
+    "husain-2020/d-45-texture": {
+      "note": "Also holds chickpea flour and textured vegetable protein. The cm printed for springiness cannot be right, so compare only within this study. Mushroom printed as \"Pleurotus sajor-caju\", a growers' name for this species; the species was not tested."
+    },
+    "husain-2020/nugget": {
+      "note": "Contains chicken stock powder, so it is not meat-free, and this study had no taste test. Mushroom printed as \"Pleurotus sajor-caju\", a growers' name for this species; the species was not tested."
+    },
+    "wanrosli-2011/control": {
+      "note": "Contains no mushroom; 54% of it is chicken breast."
+    },
+    "wanrosli-2011/patty-25": {
+      "note": "A chicken patty with 13.5% mushroom, not a meat-free one; springiness did not differ significantly. Mushroom printed as \"Pleurotus sajor-caju\", a growers' name for this species; the species was not tested."
+    },
+    "wanrosli-2011/patty-50": {
+      "note": "Equal parts chicken and mushroom, not a meat-free patty; springiness did not differ significantly. Mushroom printed as \"Pleurotus sajor-caju\", a growers' name for this species; the species was not tested."
+    },
+    "wanrosli-2011/patty": {
+      "note": "A chicken patty with some mushroom, not a meat-free one, and this study had no taste test. Mushroom printed as \"Pleurotus sajor-caju\", a growers' name for this species; the species was not tested."
+    },
+    "wanrosli-2011/cap": {
+      "note": "Fully grown mushrooms picked out by size for a cooking study, so not a typical size; printed as \"Pleurotus sajor-caju\", a growers' name for this species; the species was not tested."
+    },
+    "wanrosli-2014/cmp": {
+      "note": "Measured in rats on 75% chicken with 25% mushroom, so not the digestibility of the mushroom; all-chicken gave 86.39%. Mushroom bought at a market and printed as \"Pleurotus sajor-caju\", a growers' name for this species; the species was not tested."
+    },
+    "wanrosli-2014/cp-control": {
+      "note": "Contains no mushroom: an all-chicken patty measured in rats, for comparison."
+    },
+    "yahya-2020/a-control-texture": {
+      "note": "Contains no mushroom. The units printed for gumminess and chewiness cannot be right, so compare only within this study."
+    },
+    "yahya-2020/c-30-texture": {
+      "note": "A chicken sausage with 30% of the meat replaced. The units printed for gumminess and chewiness cannot be right, so compare only within this study. Mushroom printed as \"Pleurotus sajor-caju\", a growers' name for this species; the species was not tested."
+    },
+    "yahya-2020/d-45-texture": {
+      "note": "A chicken sausage with 45% of the meat replaced. The units printed for gumminess and chewiness cannot be right, so compare only within this study. Mushroom printed as \"Pleurotus sajor-caju\", a growers' name for this species; the species was not tested."
+    },
+    "yahya-2020/e-60-texture": {
+      "note": "A chicken sausage with 60% of the meat replaced. The units printed for gumminess and chewiness cannot be right, so compare only within this study. Mushroom printed as \"Pleurotus sajor-caju\", a growers' name for this species; the species was not tested."
+    },
+    "yahya-2020/a-control-sensory": {
+      "note": "Contains no mushroom: a plain chicken breast sausage that scored only 3.43 of 7 for juiciness, so it is an easy one to beat."
+    },
+    "yahya-2020/d-45-sensory": {
+      "note": "Contains chicken. Beat the plain chicken sausage on smell, texture, juiciness and overall, but not on colour, flavour or mouthfeel. Mushroom printed as \"Pleurotus sajor-caju\", a growers' name for this species; the species was not tested."
+    },
+    "yahya-2020/e-60-sensory": {
+      "note": "Contains chicken. Beat the plain chicken sausage only on texture and juiciness, and lost on colour. Mushroom printed as \"Pleurotus sajor-caju\", a growers' name for this species; the species was not tested."
+    },
+    "yahya-2020/sausage": {
+      "note": "A chicken sausage with some mushroom, not a meat-free one. Mushroom printed as \"Pleurotus sajor-caju\", a growers' name for this species; the species was not tested."
+    },
+    "song-2026/jinxiu-size": {
+      "note": "One Chinese variety, picked when caps reach 3 to 5 cm; another study used fully grown mushrooms with caps of 9 to 11 cm."
+    },
+    "yu-2026/harvest-size": {
+      "note": "A picking rule for one Chinese variety, not a measurement; another study used fully grown mushrooms with caps of 9 to 11 cm."
+    },
+    "yu-2026/cap-texture": {
+      "note": "This light treatment made caps 80% harder than continuous white light did, so do not take these as typical; no spread or test settings are given."
+    }
+  },
+  "notes": [
+    "NAMING RULE: papers that print Pleurotus sajor-caju for the cultivated oyster mushroom are kept here, on the evidence of oruk-2021 (one commercial culture, microscope and DNA, 99% match). NOT UNANIMOUS: Shnyreva et al. 2012 (10.1134/s1022795412110105, abstract only) found full reproductive isolation between the two in crossing tests, while DNA (ITS and IGS) could not tell them apart. Oruk also cites Kashangura 2006 (separate species) and Chiu 1998 (a variety).",
+    "NAMING, how sure each paper is: strongest is husain-2020, whose stems come from Nas Agro Farm, Selangor, the farm that supplied the spawn kalinowska-2026 calls P. pulmonarius. gogavekar-2014 (spawn from a national mushroom project), yahya-2020 (named supplier) and wanrosli-2011 (state board) used cultivated grey oyster mushroom. wanrosli-2014 and mazumder-2023 bought theirs at a market, so not two but three papers rest on a market sample. None tested the species. No kept paper describes a ring on the stem, the mark of Lentinus sajor-caju.",
+    "NAMING, mazumder-2023 kept: the Latin name is the only evidence, but nothing found contradicts it, and Table 5 describes an oyster mushroom (shell-shaped cap, stem to the side). Two Thai papers from one research group (PMC10252922, PMC10572116) list P. sajor-caju ('Het-Bhutan') and P. pulmonarius ('Het-Nang-Fa') as separate market mushrooms, so some doubt remains.",
+    "NAMING, cuptapun-2010, weighed twice. An earlier version of this review said 'Nang Rom' normally means P. ostreatus; that went too far, because it rested on Thai Wikipedia alone. English Wikipedia (uncited) gives P. pulmonarius for 'Nang Rom' and sajor-caju for 'Nang Fa'. Mongkontanawat and Wongekalak 2015 (J. Agric. Technol. 11(8): 2227-2237) give 'Nang Fa' for P. sajor-caju; PMC10252922 and PMC10572116 give it for P. pulmonarius. No source found pairs 'Nang Rom' with sajor-caju as this paper does, and no peer-reviewed one says which species it is. It is not shown to be P. ostreatus, but it is not safely this species either, so all sets stay out. Unlike mazumder-2023 and wanrosli-2014, this paper prints a local name that casts doubt on its Latin one.",
+    "cuptapun-2010, if the species is ever settled: the rat assay has no other fault. The amino acids could return except methionine + cystine, because the text speaks of a deficiency while the table prints 55 mg/g against a pattern of 35. The composition could return with a caution about its 7.57% water; other kept sets have the same basis problem. Tryptophan as limiting could return with the 1972 pattern stated. The PDCAAS and amino acid score would still fail on the pattern.",
+    "cuptapun-2010, internal conflicts: PDCAAS range is 0.32 to 0.45 in the abstract and 0.38 to 0.45 in the text and Table 7; true digestibility is 47.32 to 52.16 in the abstract and 43.38 to 52.16 in Table 4.",
+    "NO VERIFIED PDCAAS OR DIAAS for this species after this review. In grn-1220-notice the paragraph compares the amino acids with WHO 2002 but does not say that pattern gave the score, and the 1.176 cannot be traced to a named amino acid.",
+    "grn-1220-notice, Table 2.12: fibre and total carbohydrates share mean and SD (61.95, 2.22). The minimum and maximum of total carbohydrates (57.8, 68.0) equal fibre plus carbohydrates, so the mean and SD of total carbohydrates look like the copied cells and the fibre value stands. Total carbohydrates is not in our rows. The table is headed dry basis, yet it lists 4.28% moisture and the row adds up to about 102. Batches grown differently held 27.70% fibre.",
+    "wanrosli-2014, digestibility: true digestibility cannot be lower than apparent, so one column is wrong. The apparent column mixes a percentage with grams (1.6 and 2.8% give 98.26). The true column can be rebuilt from the paper's intake and faecal nitrogen for the chicken rows (78.72 and 86.39), so those two stay. The beef row cannot. The paper's claim that mushroom did not affect digestibility rests on the faulty column. No significance is given for the true column.",
+    "wanrosli-2014, protein efficiency: all four groups, casein included, are printed about a fifth below weight gain divided by protein eaten. The order of the groups holds, but the numbers do not, and weight gain itself did not differ significantly between the patties.",
+    "wanrosli-2011: the 25% row passes the gumminess and chewiness check (13.20 x 0.37; 4.75 x 0.36); the control and 50% rows fail on gumminess. Hardness and cohesiveness are kept, though the error could sit there. The text says both that mushroom patties were springier (P<0.05) and that springiness was not affected; Table 3 shows no significant difference.",
+    "husain-2020: chewiness follows from hardness x cohesiveness x springiness in every column except D, where only the 0.48 in the text fits. Springiness behaves as a ratio although cm is printed; the pieces were 0.5 cm thick. The text and abstract call the hardness of all nuggets similar to the control, but Table 2 marks D as different. No SDs are printed.",
+    "husain-2020, companion paper (Malaysian Applied Biology 49(3): 61-69): 110 tasters scored the best mushroom nugget 4.19 against 6.99 for chicken. It is left out because it names no species, but it is the only taste evidence on these nuggets and it is negative.",
+    "yahya-2020: gumminess and chewiness follow from the table only if chewiness is in kg x cm, so the printed kg/mm2 and kg/mm are wrong while the numbers hold. Significance letters in Table 5 come from Fisher's LSD, a lenient test. The text says odour did not change, but the letters say B and D differ from the control.",
+    "mazumder-2023: in Table 10 all six SDs of the plant-based mince equal those of the pork, and four of them also appear for pork in Table 7, from a different panel (46 against 120). The means are kept. The gap between the mushroom mince and pork (8.17 and 8.50) is called significant, which cannot be checked while the SDs are in doubt.",
+    "DISAGREEMENT, protein of the dried mushroom: 17.4 to 22.3% (kalinowska-2026, factor not stated), 24.79% (mazumder-2023, 5.99), 26.30% (jiang-2025, not stated), 29.3% (gogavekar-2014, not stated). huang-2024 reports 34.05 to 53.35% with 6.25, left out because it is mostly in a graph and far above the 19 to 25 g of amino acids in the same mushrooms. All kept sets stay; growing material and factor both matter.",
+    "DISAGREEMENT, methionine: huang-2024 found 0.21 to 0.29 g/100 g, jiang-2025 did not detect it with nearly the same acid method. Total amino acids agree well (19.13 and 19.20). No limiting amino acid is verified.",
+    "DISAGREEMENT, size: caps of 48.99 mm (song-2026), 3 to 5 cm (yu-2026, harvest rule), 6 cm (mazumder-2023) and 9 to 11 cm (wanrosli-2011, selected). This is mostly harvest stage and variety. DISAGREEMENT, spores: 7.5-11 x 3-4.5 µm (oruk-2021) against 6-8 x 2.5-3.5 µm (putra-2024). All stay.",
+    "kalinowska-2026: the text says all toxic metals except chromium are within the limits, but its cadmium for sawdust (0.725 µg/g) is above the 0.5 mg/kg it quotes. The paper does not say whether the limits apply to fresh or dried mushroom.",
+    "yu-2026: the other light treatments are only in a figure. The text says this treatment raised cap hardness by 80.0% over continuous white light. One author is the legal representative of a mushroom company.",
+    "RESOLUTION: a third blind reading settled the units of cuptapun-2010 (amino acids: two of three copied the printed 'mg/gm of protein', so the draft was changed), grn-1220-notice, wanrosli-2014, mazumder-2023 and yahya-2020. The numbers were never in dispute. The third reading replaced the second in verify/.",
+    "OPEN at the time of this review: eu-de-pulmonarius-2025/mycelium-novel, husain-2020/nugget, jiang-2025/colour, mendham-2026/dried and oruk-2021/commercial-sample show as mismatch or edited because their wording was cut back after the second reading. A fresh reader reads every fact again after this review.",
+    "ACCESS: this review opened the originals, except that the regulations.gov and mendhammushrooms.com pages refused the download; for those two it read copies saved by earlier readers the same day. The ATCC and GBIF pages were not reopened. Shnyreva 2012 was read as an abstract.",
+    "LADDER: composition has proof (jiang-2025, huang-2024, kalinowska-2026 under the current name). Tested has proof, best from the meat-free mince of mazumder-2023, but every tested food was made with mushroom printed as P. sajor-caju; none used the mycelium. Approved has no proof: the FDA review ended without a clearance and the EU calls the mycelium a novel food. On sale is half met: mendham-2026 is a dried mushroom, not a protein food. Strain listings prove no step."
+  ]
+}

@@ -1,0 +1,71 @@
+{
+ "reader": "second reader (blind verification)",
+ "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3730573/fullTextXML",
+ "sets": {
+  "moonmoon-2010/pe-1-size": {
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "record": {
+    "strain_or_product": "Pe-1 (native to Bangladesh)",
+    "conditions": "sawdust (SD) substrate with wheat bran and rice husk in 900 ml bottles; cropping at 13–22 °C, 70–85% relative humidity, about 180–250 lux; one flush",
+    "method": "not stated; mean ± SEM (n = 10)"
+   },
+   "rows": {
+    "stem_length": {
+     "value": 8,
+     "unit": "cm",
+     "quote": "LS (cm) | 8.0 ± 0.61"
+    },
+    "stem_diameter": {
+     "value": 3.05,
+     "unit": "cm",
+     "quote": "DS (cm) | 3.05 ± 0.17"
+    },
+    "cap_thickness": {
+     "value": 1.83,
+     "unit": "cm",
+     "quote": "TP (cm) | 1.83 ± 0.12"
+    },
+    "cap_diameter": {
+     "value": 6.83,
+     "unit": "cm",
+     "quote": "DP (cm) | 6.83 ± 0.4a,b"
+    }
+   },
+   "record_agrees": true
+  },
+  "moonmoon-2010/pe-2-size": {
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "record": {
+    "strain_or_product": "Pe-2 (collected strain from China)",
+    "conditions": "sawdust (SD) substrate with wheat bran and rice husk in 900 ml bottles; cropping at 13–22 °C, 70–85% relative humidity, about 180–250 lux; one flush",
+    "method": "not stated; mean ± SEM (n = 10)"
+   },
+   "rows": {
+    "stem_length": {
+     "value": 8,
+     "unit": "cm",
+     "quote": "LS (cm) | 8.0 ± 0.20"
+    },
+    "stem_diameter": {
+     "value": 2.7,
+     "unit": "cm",
+     "quote": "DS (cm) | 2.7 ± 0.18"
+    },
+    "cap_thickness": {
+     "value": 1.43,
+     "unit": "cm",
+     "quote": "TP (cm) | 1.43 ± 0.22"
+    },
+    "cap_diameter": {
+     "value": 7.13,
+     "unit": "cm",
+     "quote": "DP (cm) | 7.13 ± 0.35a"
+    }
+   },
+   "record_agrees": true
+  }
+ },
+ "facts": {}
+}

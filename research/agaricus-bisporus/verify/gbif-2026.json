@@ -1,0 +1,77 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://api.gbif.org/v1/species/5243447",
+  "sets": {},
+  "facts": {
+    "gbif-2026/accepted-name": {
+      "found": true,
+      "value": "Agaricus bisporus (J.E.Lange) Imbach, status ACCEPTED",
+      "record": {
+        "authority": "(J.E.Lange) Imbach"
+      },
+      "quote": "\"scientificName\":\"Agaricus bisporus (J.E.Lange) Imbach\"",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    },
+    "gbif-2026/kingdom": {
+      "found": true,
+      "value": "Fungi",
+      "record": {
+        "rank": "kingdom"
+      },
+      "quote": "\"kingdom\":\"Fungi\"",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    },
+    "gbif-2026/phylum": {
+      "found": true,
+      "value": "Basidiomycota",
+      "record": {
+        "rank": "phylum"
+      },
+      "quote": "\"phylum\":\"Basidiomycota\"",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    },
+    "gbif-2026/class": {
+      "found": true,
+      "value": "Agaricomycetes",
+      "record": {
+        "rank": "class"
+      },
+      "quote": "\"class\":\"Agaricomycetes\"",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    },
+    "gbif-2026/order": {
+      "found": true,
+      "value": "Agaricales",
+      "record": {
+        "rank": "order"
+      },
+      "quote": "\"order\":\"Agaricales\"",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    },
+    "gbif-2026/family": {
+      "found": true,
+      "value": "Agaricaceae",
+      "record": {
+        "rank": "family"
+      },
+      "quote": "\"family\":\"Agaricaceae\"",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    },
+    "gbif-2026/genus": {
+      "found": true,
+      "value": "Agaricus",
+      "record": {
+        "rank": "genus"
+      },
+      "quote": "\"genus\":\"Agaricus\"",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    }
+  }
+}

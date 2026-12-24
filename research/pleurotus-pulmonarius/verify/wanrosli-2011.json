@@ -1,0 +1,157 @@
+{
+  "reader": "verifier (second reader, blind)",
+  "read_at": "https://web.archive.org/web/2id_/http://eprints.usm.my/32643/1/CP_colour_tex_cooking_IFRJ-2010-240_MUHA.pdf",
+  "sets": {
+    "wanrosli-2011/control": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "control chicken patty, no mushroom, 54.0% chicken breast; pan-fried 7-8 min to an internal temperature of 72 ± 1°C, cut to 2×2×0.5 cm",
+        "instrument": "Texture Analyser TA-XT2 (Stable Micro Systems, Surrey, UK)",
+        "test_settings": "compressed to 70% of original height, cylindrical probe of 10 cm diameter, compression load 25 kg, cross-head speed 20 cm/min",
+        "comparison_samples": "chicken patties with 0 (control), 25 and 50% ground oyster mushroom"
+      },
+      "rows": {
+        "hardness": {
+          "value": 22.96,
+          "unit": "kg",
+          "sd": 1.82,
+          "quote": "Hardness (kg) | 0 (control) 22.96±1.82a | 25 13.20± 1.07b | 50 11.20± 1.69b"
+        },
+        "cohesiveness": {
+          "value": 0.46,
+          "unit": "mm/mm",
+          "sd": 0.02,
+          "quote": "Cohesiveness (mm/mm) | 0 (control) 0.46±0.02a | 25 0.37±0.04b | 50 0.32±0.03b"
+        },
+        "springiness": {
+          "value": 0.35,
+          "unit": "mm/mm",
+          "sd": 0.06,
+          "quote": "Springiness (mm/mm) | 0 (control) 0.35±0.06a | 25 0.36±0.04a | 50 0.40±0.03a"
+        },
+        "gumminess": {
+          "value": 8.06,
+          "unit": "kg",
+          "sd": 0.9,
+          "quote": "Gumminess (kg) | 0 (control) 8.06±0.90a | 25 4.75±0.61b | 50 4.46±0.63b"
+        },
+        "chewiness": {
+          "value": 2.87,
+          "unit": "kgsmm-1",
+          "sd": 0.79,
+          "quote": "Chewiness (kgsmm-1) | 0 (control) 2.87±0.79a | 25 1.72±0.41b | 50 1.78±0.29b"
+        }
+      }
+    },
+    "wanrosli-2011/patty-25": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "chicken patty at the 25% mushroom level: 40.5% chicken breast, 13.5% ground mushroom; pan-fried 7-8 min to an internal temperature of 72 ± 1°C, cut to 2×2×0.5 cm",
+        "instrument": "Texture Analyser TA-XT2 (Stable Micro Systems, Surrey, UK)",
+        "test_settings": "compressed to 70% of original height, cylindrical probe of 10 cm diameter, compression load 25 kg, cross-head speed 20 cm/min",
+        "comparison_samples": "chicken patties with 0 (control), 25 and 50% ground oyster mushroom"
+      },
+      "rows": {
+        "hardness": {
+          "value": 13.2,
+          "unit": "kg",
+          "sd": 1.07,
+          "quote": "Hardness (kg) | 0 (control) 22.96±1.82a | 25 13.20± 1.07b | 50 11.20± 1.69b"
+        },
+        "cohesiveness": {
+          "value": 0.37,
+          "unit": "mm/mm",
+          "sd": 0.04,
+          "quote": "Cohesiveness (mm/mm) | 0 (control) 0.46±0.02a | 25 0.37±0.04b | 50 0.32±0.03b"
+        },
+        "springiness": {
+          "value": 0.36,
+          "unit": "mm/mm",
+          "sd": 0.04,
+          "quote": "Springiness (mm/mm) | 0 (control) 0.35±0.06a | 25 0.36±0.04a | 50 0.40±0.03a"
+        },
+        "gumminess": {
+          "value": 4.75,
+          "unit": "kg",
+          "sd": 0.61,
+          "quote": "Gumminess (kg) | 0 (control) 8.06±0.90a | 25 4.75±0.61b | 50 4.46±0.63b"
+        },
+        "chewiness": {
+          "value": 1.72,
+          "unit": "kgsmm-1",
+          "sd": 0.41,
+          "quote": "Chewiness (kgsmm-1) | 0 (control) 2.87±0.79a | 25 1.72±0.41b | 50 1.78±0.29b"
+        }
+      }
+    },
+    "wanrosli-2011/patty-50": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "chicken patty at the 50% mushroom level: 27.0% chicken breast, 27.0% ground mushroom; pan-fried 7-8 min to an internal temperature of 72 ± 1°C, cut to 2×2×0.5 cm",
+        "instrument": "Texture Analyser TA-XT2 (Stable Micro Systems, Surrey, UK)",
+        "test_settings": "compressed to 70% of original height, cylindrical probe of 10 cm diameter, compression load 25 kg, cross-head speed 20 cm/min",
+        "comparison_samples": "chicken patties with 0 (control), 25 and 50% ground oyster mushroom"
+      },
+      "rows": {
+        "hardness": {
+          "value": 11.2,
+          "unit": "kg",
+          "sd": 1.69,
+          "quote": "Hardness (kg) | 0 (control) 22.96±1.82a | 25 13.20± 1.07b | 50 11.20± 1.69b"
+        },
+        "cohesiveness": {
+          "value": 0.32,
+          "unit": "mm/mm",
+          "sd": 0.03,
+          "quote": "Cohesiveness (mm/mm) | 0 (control) 0.46±0.02a | 25 0.37±0.04b | 50 0.32±0.03b"
+        },
+        "springiness": {
+          "value": 0.4,
+          "unit": "mm/mm",
+          "sd": 0.03,
+          "quote": "Springiness (mm/mm) | 0 (control) 0.35±0.06a | 25 0.36±0.04a | 50 0.40±0.03a"
+        },
+        "gumminess": {
+          "value": 4.46,
+          "unit": "kg",
+          "sd": 0.63,
+          "quote": "Gumminess (kg) | 0 (control) 8.06±0.90a | 25 4.75±0.61b | 50 4.46±0.63b"
+        },
+        "chewiness": {
+          "value": 1.78,
+          "unit": "kgsmm-1",
+          "sd": 0.29,
+          "quote": "Chewiness (kgsmm-1) | 0 (control) 2.87±0.79a | 25 1.72±0.41b | 50 1.78±0.29b"
+        }
+      }
+    },
+    "wanrosli-2011/cap": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "Oyster mushroom (Pleurotus sajor-caju) supplied by the National Kenaf and Tobacco Board of Malaysia, Bachok, Kelantan",
+        "conditions": "fully-grown mushrooms; growing conditions not stated",
+        "method": "not stated"
+      },
+      "rows": {
+        "cap_diameter": {
+          "min": 9,
+          "max": 11,
+          "unit": "cm",
+          "quote": "Fully-grown mushrooms with the pileus cap diameters between 9 to11 cm were used throughout the study."
+        }
+      }
+    }
+  },
+  "facts": {
+    "wanrosli-2011/patty": {
+      "found": true,
+      "value": "Chicken patties in which 0, 25 or 50% of the chicken breast was replaced by blanched, chopped (ground) fresh oyster mushroom (0, 13.5 and 27.0% of the formulation). Lightness, yellowness, hardness and chewiness decreased; redness did not change.",
+      "quote": "In summary, the addition of oyster mushroom in chicken patties has decreased the lightness, yellowness, hardness and chewiness while no changes were noted in the redness of the patties.",
+      "agrees": true
+    }
+  }
+}

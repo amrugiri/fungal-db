@@ -1,0 +1,24 @@
+{
+  "reader": "verifier, final reading",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3365027/fullTextXML",
+  "sets": {
+    "echauri-espinosa-2012/wild-type": {
+      "material": "mycelium",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "WT; Table 1 gives no strain number (Table 2 lists FGSC2225, mat A Wildtype)",
+        "conditions": "VMM (Vogel's minimal medium) plates, incubated at 28°C for 24 h",
+        "method": "Lateral branches of 30 leading hyphae counted in the first 100 µm from the tip, on images taken with a stereomicroscope at a magnification of 400×; experiments performed as triplicates; mean ± standard error"
+      },
+      "rows": {
+        "branch_frequency": {
+          "value": 0.3,
+          "unit": "Branches 100 µm−1",
+          "quote": "WT | 13.5±0.6 | 43.5±5 | 1.5 | 0.3±0.03"
+        }
+      },
+      "read_on": "2026-12-23-final"
+    }
+  },
+  "facts": {}
+}

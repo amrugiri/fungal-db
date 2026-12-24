@@ -1,0 +1,13 @@
+{
+  "reader": "verifier (second reader, blind); facts re-read against the source, with the draft open, in a final wording read (Claude agent)",
+  "read_at": "https://www.atcc.org/products/42149",
+  "sets": {},
+  "facts": {
+    "atcc-42149/strain": {
+      "found": true,
+      "value": "ATCC 42149, RIB40, listed as Aspergillus flavus var. oryzae with former name Aspergillus oryzae (Ahlburg) Cohn; genome sequenced; application: food production research",
+      "quote": "Aspergillus flavus var. oryzae (Ahlb.) Kurtzman, M.J. Smiley, Robnett & Wicklow 42149 … Strain designation RIB40 … Genome sequenced strain Yes Former name Aspergillus oryzae (Ahlburg) Cohn … Applications Food production research",
+      "agrees": true
+    }
+  }
+}

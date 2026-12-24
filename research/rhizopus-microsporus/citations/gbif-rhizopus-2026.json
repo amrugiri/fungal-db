@@ -1,0 +1,16 @@
+{
+  "id": "gbif-rhizopus-2026",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2026-12-23",
+  "findings": [
+    "Opened the record through the GBIF API (https://api.gbif.org/v1/species/3386522, HTTP 200). scientificName 'Rhizopus microsporus Tiegh.', taxonomicStatus ACCEPTED, kingdom Fungi, phylum Mucoromycota, class Mucoromycetes, order Mucorales, family Rhizopodaceae, genus Rhizopus. All match the source's facts. The synonym list for key 3386522 includes key 3386534 'Rhizopus oligosporus Saito' and key 3386533 'Rhizopus microsporus var. oligosporus (Saito) Schipper & Stalpers', both SYNONYM, as the source says.",
+    "The record gives publishedIn '(1875). Annls Sci. Nat., Bot., Sér. 6 1: 83.' The API record has no date of its own; 'year 2026' is the read date. Not peer reviewed (database). The source's 'GBIF Secretariat' author is a convention for the backbone, not a named author."
+  ]
+}

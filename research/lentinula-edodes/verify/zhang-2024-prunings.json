@@ -1,0 +1,34 @@
+{
+  "reader": "verifier (final reading of the wording); earlier reading of the numbers: verifier (second reader, blind)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11637878/fullTextXML",
+  "sets": {
+    "zhang-2024-prunings/control-score": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "strain Anxiang-2, grown on the control substrate (80% Quercus sawdust, 17% bran, 1% sucrose, 1% CaCO3, 1% gypsum)",
+        "reference_pattern": "FAO/WHO 1973 revised pattern",
+        "age_group": "not stated",
+        "digestibility_method": "none, score not corrected for digestibility",
+        "subjects": "none (calculated from amino acid analysis)",
+        "funding": "Agricultural Collaborative Innovation and Extension Alliance Project of Shaanxi Province (LM202209), Science and Technology Research and Development Program Project of Ankang City (AK2023-NYZC-01), Qinghai Provincial Natural Science Youth Fund Project (2023-ZJ-968Q)"
+      },
+      "rows": {
+        "amino_acid_score": {
+          "value": 0.715,
+          "unit": "none",
+          "quote": "Table 9, CK, Met+ Cys, AAS: 0.715"
+        }
+      },
+      "record_agrees": true
+    }
+  },
+  "facts": {
+    "zhang-2024-prunings/limiting": {
+      "found": true,
+      "value": "By amino acid score against the FAO/WHO pattern, methionine + cysteine is first limiting and lysine second in all treatments; 17 amino acids are reported, tryptophan is not among them",
+      "quote": "According to the AAS, Met-Cys was the primary limiting amino acid across all treatments, ranging from 66.1 to 75.7%, while lysine was the second most limiting amino acid, ranging from 77.6 to 84%.",
+      "agrees": true
+    }
+  }
+}

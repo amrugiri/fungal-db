@@ -1,0 +1,54 @@
+{
+  "source": {
+    "id": "fda-grn-945",
+    "kind": "regulatory",
+    "authors": "US Food and Drug Administration",
+    "year": 2022,
+    "title": "Response letter, GRAS Notice No. GRN 000945",
+    "venue": "FDA Center for Food Safety and Applied Nutrition",
+    "doi": null,
+    "url": "https://www.fda.gov/media/158580/download",
+    "access": "full_text",
+    "read_at": "https://www.fda.gov/media/158580/download",
+    "funding": null
+  },
+  "sets": [],
+  "facts": [
+    {
+      "id": "fda-grn-945/approval",
+      "field": "approval",
+      "value": "FDA had no questions about the GRAS conclusion for fungal protein from F. venenatum",
+      "record": {
+        "jurisdiction": "United States",
+        "identifier": "GRN 000945",
+        "date": "2022-04-22",
+        "outcome_words": "we have no questions at this time",
+        "strain_or_product": "fungal protein from F. venenatum (3F BIO), strain IMI145425; up to 94% of the final food, excluding meat and poultry products and infant formula"
+      },
+      "quote": "Based on the information that 3F BIO provided, as well as other information available to FDA, we have no questions at this time regarding 3F BIO’s conclusion that fungal protein is GRAS under its intended conditions of use.",
+      "locator": "pp. 1 and 3; signature date p. 4"
+    },
+    {
+      "id": "fda-grn-945/production",
+      "field": "production",
+      "value": "Continuous aerobic fermentation at 30 °C and pH 6 for up to 30 days, rapid heating to cut RNA below 2%, then centrifuging to a paste of about 25% biomass and 75% water",
+      "record": {
+        "form": "frozen paste, about 25% biomass and 75% water",
+        "process": "continuous aerobic fermentation, heat step for RNA, centrifugation"
+      },
+      "quote": "After fermentation is complete, the fermentation medium containing the mycelial biomass is rapidly heated to reduce RNA content to <2% (w/w) and inactivate the production organism. The resulting slurry is further heated and centrifuged to yield a paste with an approximate composition of 25% biomass and 75% water.",
+      "locator": "pp. 1-2"
+    },
+    {
+      "id": "fda-grn-945/allergy",
+      "field": "safety_note",
+      "value": "Allergic reactions are possible but very rare, as reported by the notifier",
+      "record": {
+        "material": "biomass_ingredient"
+      },
+      "quote": "allergic reactions are possible but very rare",
+      "locator": "p. 3, first paragraph"
+    }
+  ],
+  "rejected": []
+}

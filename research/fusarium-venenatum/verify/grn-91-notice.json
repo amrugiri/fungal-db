@@ -1,0 +1,251 @@
+{
+  "reader": "second reader (blind)",
+  "read_at": "https://web.archive.org/web/20121018222514id_/http://www.accessdata.fda.gov/scripts/fcn/gras_notices/grn000091.pdf",
+  "sets": {
+    "grn-91-notice/pdcaas": {
+      "material": "biomass_ingredient",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "myco-protein (Marlow Foods), Fusarium venenatum",
+        "reference_pattern": "FAO/WHO 2-5 year old essential amino acid requirement pattern",
+        "age_group": "2-5 years (reference pattern)",
+        "digestibility_method": "digestibility factor of 78 percent; method not stated with the score",
+        "subjects": "not stated",
+        "funding": "not stated; calculated from Marlow Foods data"
+      },
+      "rows": {
+        "pdcaas": {
+          "value": 0.91,
+          "unit": "",
+          "quote": "The PDCAAS for myco-protein is 0.91 based on a digestibility factor of 78 percent for myco-protein."
+        }
+      }
+    },
+    "grn-91-notice/composition": {
+      "material": "biomass_ingredient",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "mycoprotein (Marlow Foods, Quorn), Fusarium venenatum ATCC PTA-2684",
+        "protein_method": "Crude Protein (Total Nitrogen x 6.25); nitrogen assay not stated",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": {
+        "protein": {
+          "min": 52,
+          "max": 59,
+          "unit": "g/100 g",
+          "quote": "Analyses (gm/100 gm dry cell wt): Crude Protein (Total Nitrogen x 6.25) 52-59"
+        },
+        "rna": {
+          "min": 0.5,
+          "max": 2,
+          "unit": "g/100 g",
+          "quote": "Analyses (gm/100 gm dry cell wt): RNA 0.5-2"
+        },
+        "fat": {
+          "min": 12,
+          "max": 14,
+          "unit": "g/100 g",
+          "quote": "Analyses (gm/100 gm dry cell wt): Total lipid 12-14"
+        },
+        "fibre": {
+          "min": 22,
+          "max": 28,
+          "unit": "g/100 g",
+          "quote": "Analyses (gm/100 gm dry cell wt): Dietary fiber 22-28"
+        },
+        "ash": {
+          "min": 3,
+          "max": 4,
+          "unit": "g/100 g",
+          "quote": "Analyses (gm/100 gm dry cell wt): Ash 3-4"
+        }
+      }
+    },
+    "grn-91-notice/cell-wall": {
+      "material": "biomass_ingredient",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "mycoprotein (Marlow Foods, Quorn), Fusarium venenatum ATCC PTA-2684",
+        "protein_method": "not applicable",
+        "nitrogen_factor": "not applicable"
+      },
+      "rows": {
+        "chitin": {
+          "value": 12,
+          "unit": "g/100 g",
+          "quote": "gm/100gm cell dry weight: Chitin (poly-N-acetyl glucosamine) 12"
+        },
+        "beta_glucan": {
+          "value": 22,
+          "unit": "g/100 g",
+          "quote": "gm/100gm cell dry weight: β-1:3 and β-1:6 glucans 22"
+        }
+      }
+    },
+    "grn-91-notice/minerals": {
+      "material": "biomass_ingredient",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "mycoprotein (Marlow Foods, Quorn), Fusarium venenatum ATCC PTA-2684",
+        "protein_method": "not applicable",
+        "nitrogen_factor": "not applicable"
+      },
+      "rows": {
+        "phosphorus": {
+          "min": 9000,
+          "max": 12000,
+          "unit": "mg/kg",
+          "quote": "Mineral Analysis mg/kg: Phosphorus 9000-12000"
+        },
+        "zinc": {
+          "min": 300,
+          "max": 450,
+          "unit": "mg/kg",
+          "quote": "Mineral Analysis mg/kg: Zinc 300-450"
+        },
+        "sodium": {
+          "min": 100,
+          "max": 300,
+          "unit": "mg/kg",
+          "quote": "Mineral Analysis mg/kg: Sodium 100-300"
+        },
+        "potassium": {
+          "min": 3000,
+          "max": 5000,
+          "unit": "mg/kg",
+          "quote": "Mineral Analysis mg/kg: Potassium 3000-5000"
+        },
+        "riboflavin": {
+          "value": 9,
+          "unit": "mg/kg",
+          "quote": "Vitamin Analysis mg/kg: Riboflavin B2 9"
+        }
+      }
+    },
+    "grn-91-notice/amino": {
+      "material": "biomass_ingredient",
+      "basis": "per_100g_protein",
+      "record": {
+        "strain_or_product": "mycoprotein (Marlow Foods, Quorn), Fusarium venenatum ATCC PTA-2684",
+        "hydrolysis_method": "not stated"
+      },
+      "rows": {
+        "lysine": {
+          "value": 8.3,
+          "unit": "g/100 g",
+          "quote": "Amino-acid Analysis of Myco-protein (gm/100gm protein): Lysine 8.3"
+        },
+        "methionine": {
+          "value": 2.1,
+          "unit": "g/100 g",
+          "quote": "Amino-acid Analysis of Myco-protein (gm/100gm protein): Methionine 2.1"
+        },
+        "cysteine": {
+          "value": 0.8,
+          "unit": "g/100 g",
+          "quote": "Amino-acid Analysis of Myco-protein (gm/100gm protein): Cystine 0.8"
+        },
+        "threonine": {
+          "value": 5.5,
+          "unit": "g/100 g",
+          "quote": "Amino-acid Analysis of Myco-protein (gm/100gm protein): Threonine 5.5"
+        },
+        "tryptophan": {
+          "value": 1.6,
+          "unit": "g/100 g",
+          "quote": "Amino-acid Analysis of Myco-protein (gm/100gm protein): Tryptophan 1.6"
+        },
+        "valine": {
+          "value": 6.2,
+          "unit": "g/100 g",
+          "quote": "Amino-acid Analysis of Myco-protein (gm/100gm protein): Valine 6.2"
+        },
+        "leucine": {
+          "value": 8.6,
+          "unit": "g/100 g",
+          "quote": "Amino-acid Analysis of Myco-protein (gm/100gm protein): Leucine 8.6"
+        },
+        "isoleucine": {
+          "value": 5.2,
+          "unit": "g/100 g",
+          "quote": "Amino-acid Analysis of Myco-protein (gm/100gm protein): Isoleucine 5.2"
+        },
+        "phenylalanine": {
+          "value": 4.9,
+          "unit": "g/100 g",
+          "quote": "Amino-acid Analysis of Myco-protein (gm/100gm protein): Phenylalanine 4.9"
+        },
+        "histidine": {
+          "value": 3.5,
+          "unit": "g/100 g",
+          "quote": "Amino-acid Analysis of Myco-protein (gm/100gm protein): Histidine 3.5"
+        },
+        "arginine": {
+          "value": 7.3,
+          "unit": "g/100 g",
+          "quote": "Amino-acid Analysis of Myco-protein (gm/100gm protein): Arginine 7.3"
+        },
+        "tyrosine": {
+          "value": 4.0,
+          "unit": "g/100 g",
+          "quote": "Amino-acid Analysis of Myco-protein (gm/100gm protein): Tyrosine 4.0"
+        },
+        "aspartic_acid": {
+          "value": 10.3,
+          "unit": "g/100 g",
+          "quote": "Amino-acid Analysis of Myco-protein (gm/100gm protein): Aspartic Acid 10.3"
+        },
+        "serine": {
+          "value": 5.1,
+          "unit": "g/100 g",
+          "quote": "Amino-acid Analysis of Myco-protein (gm/100gm protein): Serine 5.1"
+        },
+        "glutamic_acid": {
+          "value": 12.5,
+          "unit": "g/100 g",
+          "quote": "Amino-acid Analysis of Myco-protein (gm/100gm protein): Glutamic Acid 12.5"
+        },
+        "proline": {
+          "value": 4.5,
+          "unit": "g/100 g",
+          "quote": "Amino-acid Analysis of Myco-protein (gm/100gm protein): Proline 4.5"
+        },
+        "glycine": {
+          "value": 4.3,
+          "unit": "g/100 g",
+          "quote": "Amino-acid Analysis of Myco-protein (gm/100gm protein): Glycine 4.3"
+        },
+        "alanine": {
+          "value": 6.3,
+          "unit": "g/100 g",
+          "quote": "Amino-acid Analysis of Myco-protein (gm/100gm protein): Alanine 6.3"
+        }
+      }
+    },
+    "grn-91-notice/hyphae": {
+      "material": "biomass_ingredient",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "mycoprotein (Marlow Foods, Quorn), Fusarium venenatum ATCC PTA-2684",
+        "conditions": "not stated",
+        "method": "not stated"
+      },
+      "rows": {
+        "hyphal_length": {
+          "min": 400,
+          "max": 700,
+          "unit": "µ",
+          "quote": "Length 400-700 µ"
+        },
+        "hypha_diameter": {
+          "min": 3,
+          "max": 5,
+          "unit": "µ",
+          "quote": "Diameter 3-5 µ"
+        }
+      }
+    }
+  },
+  "facts": {}
+}

@@ -1,0 +1,328 @@
+{
+ "source": {
+  "id": "boin-2016",
+  "kind": "journal",
+  "authors": "Boin EASF, Azevedo CMAM, Nunes JMSA, Guerra MM",
+  "year": 2016,
+  "title": "Consumer Acceptability and Descriptive Characterization of Fresh and Dried King Oyster (Pleurotus eryngii) and Hedgehog (Hydnum repandum) Mushrooms",
+  "venue": "Journal of Food Research 5(4), 55",
+  "doi": "10.5539/jfr.v5n4p55",
+  "url": "https://doi.org/10.5539/jfr.v5n4p55",
+  "access": "full_text",
+  "read_at": "https://ccsenet.org/journal/index.php/jfr/article/download/59557/32814",
+  "funding": "COMPETE/QREN/EU, projects Value MicotecTruf (24845/2012) and Fruit ECO-Drying Line (23266/2012); Estoril Higher Institute for Tourism and Hotel Studies. Two authors work at BLC3 Association, which grew part of the mushrooms"
+ },
+ "sets": [
+  {
+   "id": "boin-2016/raw-fresh",
+   "kind": "sensory_panel",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 4, column 'Fresh Pleurotus eryngii'",
+   "record": {
+    "preparation": "Raw, fresh mushrooms; aroma smelled and texture touched, not eaten",
+    "panel_size": "8",
+    "panel_type": "semi-trained judges, QDA",
+    "scale_min": "0",
+    "scale_max": "10",
+    "scale_words": "10 cm unstructured line; higher means the descriptor was perceived as stronger",
+    "comparison_samples": "dried raw P. eryngii"
+   },
+   "rows": [
+    {
+     "key": "difference_of_color",
+     "value": 8.1,
+     "unit": "score",
+     "sd": 1.0,
+     "quote": "Difference of color 8.1 ± 1.0b,A Difference of color 6.2 ± 2.7a,A"
+    },
+    {
+     "key": "gill_definition",
+     "value": 9.0,
+     "unit": "score",
+     "sd": 0.7,
+     "quote": "Gill definition 9.0 ± 0.7a"
+    },
+    {
+     "key": "cap_definition",
+     "value": 8.1,
+     "unit": "score",
+     "sd": 1.6,
+     "quote": "Cap definition 8.1 ± 1.6b"
+    },
+    {
+     "key": "velvet_touch",
+     "value": 8.1,
+     "unit": "score",
+     "sd": 1.4,
+     "quote": "Velvet touch 8.1 ± 1.4ab"
+    },
+    {
+     "key": "stem_hardness",
+     "value": 7.2,
+     "unit": "score",
+     "sd": 1.5,
+     "quote": "Stem hardness 7.2 ± 1.5b"
+    },
+    {
+     "key": "intensity_of_aroma",
+     "value": 3.5,
+     "unit": "score",
+     "sd": 2.8,
+     "quote": "Intensity of aroma 3.5 ± 2.8c"
+    }
+   ]
+  },
+  {
+   "id": "boin-2016/cooked-fresh",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 6, column 'Fresh P. eryngii'",
+   "record": {
+    "preparation": "Fresh P. eryngii slices sautéed with olive oil and salt (1:10:100 salt:oil:mushroom)",
+    "panel_size": "8",
+    "panel_type": "semi-trained judges, QDA",
+    "scale_min": "0",
+    "scale_max": "10",
+    "scale_words": "10 cm unstructured line; higher means the descriptor was perceived as stronger",
+    "comparison_samples": "dried P. eryngii; hedgehog mushroom (Hydnum repandum), fresh and dried"
+   },
+   "rows": [
+    {
+     "key": "intensity_of_aroma",
+     "value": 2.0,
+     "unit": "score",
+     "sd": 1.5,
+     "quote": "Intensity of aroma 4.2 ± 2.3a 4.7 ± 2.4a 2.0 ± 1.5b 2.0 ± 1.6b"
+    },
+    {
+     "key": "hardness",
+     "value": 5.7,
+     "unit": "score",
+     "sd": 3.0,
+     "quote": "Hardness 5.1 ± 2.3a 5.7 ± 2.8a 5.7 ± 3.0a 6.6 ± 2.3a"
+    },
+    {
+     "key": "umami",
+     "value": 6.0,
+     "unit": "score",
+     "sd": 2.3,
+     "quote": "Umami 6.0 ± 2.9a 5.3 ± 3.7a 6.0 ± 2.3a 3.7 ± 2.4a"
+    },
+    {
+     "key": "wateriness",
+     "value": 4.8,
+     "unit": "score",
+     "sd": 3.0,
+     "quote": "Wateriness 4.7 ± 3.6a 3.4 ± 3.0a 4.8 ± 3.0a 4.2 ± 2.9a"
+    },
+    {
+     "key": "chewiness",
+     "value": 3.7,
+     "unit": "score",
+     "sd": 2.3,
+     "quote": "Chewiness 4.8 ± 2.9a 4.1 ± 2.5a 3.7 ± 2.3a 4.6 ± 3.0a"
+    },
+    {
+     "key": "toughness",
+     "value": 3.9,
+     "unit": "score",
+     "sd": 2.6,
+     "quote": "Toughness 3.2 ± 2.8b 5.9 ± 2.4a 3.9 ± 2.6b 6.4 ± 2.6a"
+    },
+    {
+     "key": "bitter_aftertaste",
+     "value": 1.9,
+     "unit": "score",
+     "sd": 1.7,
+     "quote": "Bitter aftertaste 6.8 ± 2.9a 6.3 ± 2.9a 1.9 ± 1.7b 2.1 ± 2.4b"
+    },
+    {
+     "key": "umami_aftertaste",
+     "value": 3.2,
+     "unit": "score",
+     "sd": 2.6,
+     "quote": "Umami aftertaste 4.2 ± 2.4a 3.7 ± 2.6a 3.2 ± 2.6a 3.0 ± 2.1a"
+    }
+   ]
+  },
+  {
+   "id": "boin-2016/cooked-dried",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 6, column 'Dried P. eryngii'",
+   "record": {
+    "preparation": "Hot-air dried P. eryngii, rehydrated 30 min in 80 °C water, sautéed with olive oil and salt (1:10:100 salt:oil:mushroom)",
+    "panel_size": "8",
+    "panel_type": "semi-trained judges, QDA",
+    "scale_min": "0",
+    "scale_max": "10",
+    "scale_words": "10 cm unstructured line; higher means the descriptor was perceived as stronger",
+    "comparison_samples": "fresh P. eryngii; hedgehog mushroom (Hydnum repandum), fresh and dried"
+   },
+   "rows": [
+    {
+     "key": "intensity_of_aroma",
+     "value": 2.0,
+     "unit": "score",
+     "sd": 1.6,
+     "quote": "Intensity of aroma 4.2 ± 2.3a 4.7 ± 2.4a 2.0 ± 1.5b 2.0 ± 1.6b"
+    },
+    {
+     "key": "hardness",
+     "value": 6.6,
+     "unit": "score",
+     "sd": 2.3,
+     "quote": "Hardness 5.1 ± 2.3a 5.7 ± 2.8a 5.7 ± 3.0a 6.6 ± 2.3a"
+    },
+    {
+     "key": "umami",
+     "value": 3.7,
+     "unit": "score",
+     "sd": 2.4,
+     "quote": "Umami 6.0 ± 2.9a 5.3 ± 3.7a 6.0 ± 2.3a 3.7 ± 2.4a"
+    },
+    {
+     "key": "wateriness",
+     "value": 4.2,
+     "unit": "score",
+     "sd": 2.9,
+     "quote": "Wateriness 4.7 ± 3.6a 3.4 ± 3.0a 4.8 ± 3.0a 4.2 ± 2.9a"
+    },
+    {
+     "key": "chewiness",
+     "value": 4.6,
+     "unit": "score",
+     "sd": 3.0,
+     "quote": "Chewiness 4.8 ± 2.9a 4.1 ± 2.5a 3.7 ± 2.3a 4.6 ± 3.0a"
+    },
+    {
+     "key": "toughness",
+     "value": 6.4,
+     "unit": "score",
+     "sd": 2.6,
+     "quote": "Toughness 3.2 ± 2.8b 5.9 ± 2.4a 3.9 ± 2.6b 6.4 ± 2.6a"
+    },
+    {
+     "key": "bitter_aftertaste",
+     "value": 2.1,
+     "unit": "score",
+     "sd": 2.4,
+     "quote": "Bitter aftertaste 6.8 ± 2.9a 6.3 ± 2.9a 1.9 ± 1.7b 2.1 ± 2.4b"
+    },
+    {
+     "key": "umami_aftertaste",
+     "value": 3.0,
+     "unit": "score",
+     "sd": 2.1,
+     "quote": "Umami aftertaste 4.2 ± 2.4a 3.7 ± 2.6a 3.2 ± 2.6a 3.0 ± 2.1a"
+    }
+   ]
+  },
+  {
+   "id": "boin-2016/liking-fresh",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 5, Pleurotus eryngii, column 'Fresh' (medians; leave out purchase decision, which has another scale)",
+   "record": {
+    "preparation": "Fresh P. eryngii slices sautéed with olive oil and salt (1:10:100 salt:oil:mushroom)",
+    "panel_size": "20",
+    "panel_type": "untrained judges; values are medians",
+    "scale_min": "1",
+    "scale_max": "9",
+    "scale_words": "1 dislike extremely, 5 neither like nor dislike, 9 like extremely",
+    "comparison_samples": "dried P. eryngii; hedgehog mushroom (Hydnum repandum), fresh and dried"
+   },
+   "rows": [
+    {
+     "key": "appearance",
+     "value": 7.0,
+     "unit": "score",
+     "quote": "Appearance (1.0-9.0) 7.0 (6.0; 7.0)ab 6.0 (5.0; 7.0)b 7.0 (7.0; 8.0)a 7.0 (6.75; 8.0)a"
+    },
+    {
+     "key": "aroma",
+     "value": 7.0,
+     "unit": "score",
+     "quote": "Aroma (1.0-9.0) 6.5 (6.0; 7.0)a 6.0 (4.75; 7.0)a 7.0 (6.0; 7.0)a 6.0 (5.0; 7.25)a"
+    },
+    {
+     "key": "texture",
+     "value": 7.0,
+     "unit": "score",
+     "quote": "Texture (1.0-9.0) 7.0 (6.0; 8.0)a 6.0 (3.0; 6.0)c 7.0 (6.0; 8.0)ab 6.5 (4.0; 8.0)b"
+    },
+    {
+     "key": "flavor",
+     "value": 7.0,
+     "unit": "score",
+     "quote": "Flavor (1.0-9.0) 6.0 (5.5; 7.0)b 4.0 (2.0; 5.25)c 7.0 (6.0; 8.0)a 7.0 (6.0; 7.25)ab"
+    },
+    {
+     "key": "global_acceptance",
+     "value": 7.0,
+     "unit": "score",
+     "quote": "Global acceptance (1.0-9.0) 6.5 (5.0; 7.0)b 4.5 (3.0; 6.0)c 7.0 (6.0; 8.0)a 7.0 (6.0; 7.25)ab"
+    }
+   ]
+  },
+  {
+   "id": "boin-2016/liking-dried",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 5, Pleurotus eryngii, column 'Dried' (medians; leave out purchase decision, which has another scale)",
+   "record": {
+    "preparation": "Hot-air dried P. eryngii, rehydrated 30 min in 80 °C water, sautéed with olive oil and salt (1:10:100 salt:oil:mushroom)",
+    "panel_size": "20",
+    "panel_type": "untrained judges; values are medians",
+    "scale_min": "1",
+    "scale_max": "9",
+    "scale_words": "1 dislike extremely, 5 neither like nor dislike, 9 like extremely",
+    "comparison_samples": "fresh P. eryngii; hedgehog mushroom (Hydnum repandum), fresh and dried"
+   },
+   "rows": [
+    {
+     "key": "appearance",
+     "value": 7.0,
+     "unit": "score",
+     "quote": "Appearance (1.0-9.0) 7.0 (6.0; 7.0)ab 6.0 (5.0; 7.0)b 7.0 (7.0; 8.0)a 7.0 (6.75; 8.0)a"
+    },
+    {
+     "key": "aroma",
+     "value": 6.0,
+     "unit": "score",
+     "quote": "Aroma (1.0-9.0) 6.5 (6.0; 7.0)a 6.0 (4.75; 7.0)a 7.0 (6.0; 7.0)a 6.0 (5.0; 7.25)a"
+    },
+    {
+     "key": "texture",
+     "value": 6.5,
+     "unit": "score",
+     "quote": "Texture (1.0-9.0) 7.0 (6.0; 8.0)a 6.0 (3.0; 6.0)c 7.0 (6.0; 8.0)ab 6.5 (4.0; 8.0)b"
+    },
+    {
+     "key": "flavor",
+     "value": 7.0,
+     "unit": "score",
+     "quote": "Flavor (1.0-9.0) 6.0 (5.5; 7.0)b 4.0 (2.0; 5.25)c 7.0 (6.0; 8.0)a 7.0 (6.0; 7.25)ab"
+    },
+    {
+     "key": "global_acceptance",
+     "value": 7.0,
+     "unit": "score",
+     "quote": "Global acceptance (1.0-9.0) 6.5 (5.0; 7.0)b 4.5 (3.0; 6.0)c 7.0 (6.0; 8.0)a 7.0 (6.0; 7.25)ab"
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "rejected": [
+  {
+   "what": "Triangle test of fresh and dried mushroom in risotto",
+   "why": "judges could not tell them apart (p=0.273, 8 judges), but the test asked about any difference, and no field holds that"
+  }
+ ]
+}

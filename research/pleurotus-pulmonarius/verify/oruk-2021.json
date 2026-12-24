@@ -1,0 +1,76 @@
+{
+  "reader": "verifier (second reader, blind)",
+  "read_at": "https://dergipark.org.tr/en/download/article-file/1445162",
+  "sets": {
+    "oruk-2021/spores": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "commercial culture obtained as Pleurotus sajor-caju (Fr.) Sing., from Hacettepe University; identified as P. pulmonarius (99%)",
+        "conditions": "cultivated by the authors, following Zadrazil (1978); mounted in 5% KOH",
+        "method": "light microscope (Leica D500), measured with Leica ICC50HD camera and Leica LAS EZ 3.4.0"
+      },
+      "rows": {
+        "spore_length": {
+          "min": 7.5,
+          "max": 11,
+          "unit": "µm",
+          "quote": "P. pulmonarius türünün bazidiyosporları 7.5-11×3-4.5 µm boyutlarındadır"
+        },
+        "spore_width": {
+          "min": 3,
+          "max": 4.5,
+          "unit": "µm",
+          "quote": "P. pulmonarius türünün bazidiyosporları 7.5-11×3-4.5 µm boyutlarındadır"
+        }
+      }
+    }
+  },
+  "facts": {
+    "oruk-2021/misapplied-name": {
+      "found": true,
+      "value": "Pleurotus sajor-caju: growers generally market P. pulmonarius under this wrong name; the true P. sajor-caju is a separate species, Lentinus sajor-caju",
+      "quote": "Pleurotus pulmonarius genellikle mantar üreticileri tarafından hatalı adla “P. sajor-caju” adı altında pazarlanmaktadır.",
+      "agrees": true
+    },
+    "oruk-2021/commercial-sample": {
+      "found": true,
+      "value": "One commercial cultivated mushroom sample obtained as P. sajor-caju was confirmed as P. pulmonarius (99%) by its micro- and macroscopic features and molecular analysis",
+      "quote": "With this study, it was confirmed that the species studied was actually P. pulmonarius (99%) in the micro-macroscopic properties (absence of annulus in the stipe, hyphal system monomitic, basidiospore 7.5-11×3-4.5 µm) and molecular analysis of the commercial cultivated mushroom sample obtained as P. sajor-caju.",
+      "agrees": true
+    },
+    "oruk-2021/common-names": {
+      "found": true,
+      "value": "Indian Oyster, Italian Oyster, Phoenix Mushroom, Lung Oyster",
+      "quote": "Pleurotus pulmonarius, yaygın olarak ‘’Indian Oyster, Italian Oyster, Phoenix Mushroom, Lung Oyster’’ olarak adlandırılmaktadır.",
+      "agrees": true
+    },
+    "oruk-2021/no-ring": {
+      "found": true,
+      "value": "No ring (annulus) is seen on the stem at any stage; young L. sajor-caju carries a ring that can soon disappear",
+      "record": {
+        "structure": "stem"
+      },
+      "quote": "L. sajor-caju türüne ait genç örneklerin sap üzerinde çabuk kaybolabilir özellikte bir annulus taşımasına karşılık, P. pulmonarius türünde hiçbir evrede annulus görülmemesi ile makroskobik bakımdan ayırt edilebilirler",
+      "agrees": true
+    },
+    "oruk-2021/hyphae": {
+      "found": true,
+      "value": "Hyphal system monomitic (dimitic in L. sajor-caju)",
+      "record": {
+        "structure": "hyphae"
+      },
+      "quote": "Mikroskobik olarak ise L. sajor-caju türünde hifsel sistem dimitik özellik gösterirken, P. pulmonarius’ta monomitik özelliktedir",
+      "agrees": true
+    },
+    "oruk-2021/like-ostreatus": {
+      "found": true,
+      "value": "Looks like P. ostreatus but differs in habitat, microscopic features and temperature requirements",
+      "record": {
+        "structure": "whole fruiting body (appearance)"
+      },
+      "quote": "Görünüş olarak P. ostreatus türüne benzemekte, fakat habitat ve mikroskobik özellikleri ile sıcaklık istekleri bakımından farklılıklar göstermektedir.",
+      "agrees": true
+    }
+  }
+}

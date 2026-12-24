@@ -1,0 +1,33 @@
+{
+  "reader": "verifier (second reader, blind)",
+  "read_at": "https://impfood.mfds.go.kr/CFCMM02F02",
+  "sets": {},
+  "facts": {
+    "mfds-schizophyllum-2026/dried": {
+      "found": true,
+      "value": "S. commune mycelium culture (process ends in drying), one company, temporarily recognised for fruit and vegetable drinks and mixed drinks at 0.105 g or less per 100 g",
+      "record": {
+        "jurisdiction": "Republic of Korea",
+        "identifier": "제2019-6호",
+        "date": "2019.11.27.",
+        "outcome_words": "한시적인정식품원료 (temporarily recognised food ingredient)",
+        "strain_or_product": "치마버섯 균사체 배양물, (주)큐젠바이오텍; strain not stated"
+      },
+      "quote": "과채음료, 혼합음료 : 0.105g 이하",
+      "agrees": true
+    },
+    "mfds-schizophyllum-2026/liquid": {
+      "found": true,
+      "value": "S. commune mycelium culture (liquid), one company, temporarily recognised for fruit and vegetable drinks at 0.95 g or less and mixed drinks at 2.63 g or less per 100 g",
+      "record": {
+        "jurisdiction": "Republic of Korea",
+        "identifier": "제2022-9호",
+        "date": "2022.12.19.",
+        "outcome_words": "한시적인정식품원료 (temporarily recognised food ingredient)",
+        "strain_or_product": "치마버섯 균사체 배양물(액상), (주)큐젠바이오텍; strain not stated"
+      },
+      "quote": "원료명치마버섯 균사체 배양물(액상)(Schizophyllum commune) [...] 과·채음료 : 0.95g아하 [...] 혼합음료 : 2.63g 이하",
+      "agrees": true
+    }
+  }
+}

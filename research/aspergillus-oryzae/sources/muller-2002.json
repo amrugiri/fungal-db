@@ -1,0 +1,110 @@
+{
+  "source": {
+    "id": "muller-2002",
+    "kind": "journal",
+    "authors": "Müller C, McIntyre M, Hansen K, Nielsen J",
+    "year": 2002,
+    "title": "Metabolic Engineering of the Morphology of Aspergillus oryzae by Altering Chitin Synthesis",
+    "venue": "Applied and Environmental Microbiology 68(4): 1827-1836",
+    "doi": "10.1128/AEM.68.4.1827-1836.2002",
+    "url": "https://doi.org/10.1128/AEM.68.4.1827-1836.2002",
+    "access": "full_text",
+    "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC123896/",
+    "funding": "Novozymes A/S; one author worked there"
+  },
+  "sets": [
+    {
+      "id": "muller-2002/hyphae",
+      "kind": "dimensions",
+      "material": "mycelium",
+      "basis": "not_applicable",
+      "locator": "Table 2, row A1560. The ± is a 95% confidence interval. branch_frequency is the apical column",
+      "record": {
+        "strain_or_product": "A. oryzae A1560 (originally IFO 4177), wild type",
+        "conditions": "submerged batch culture, glucose medium, 30 °C, sampled after 23 h of cultivation, during exponential growth",
+        "method": "fluorescence microscopy and image analysis; more than 165 hyphal elements; diameter taken in the middle of the second subapical compartment; branches counted per apical compartment"
+      },
+      "rows": [
+        {
+          "key": "hyphal_growth_unit",
+          "value": 97,
+          "unit": "µm tip−1",
+          "quote": "A1560 | 97 ± 7 | 3.32 ± 0.05 | 0.26 | 0.06"
+        },
+        {
+          "key": "hypha_diameter",
+          "value": 3.32,
+          "unit": "µm",
+          "quote": "A1560 | 97 ± 7 | 3.32 ± 0.05 | 0.26 | 0.06"
+        },
+        {
+          "key": "branch_frequency",
+          "value": 0.26,
+          "unit": "branches/compartment",
+          "quote": "A1560 | 97 ± 7 | 3.32 ± 0.05 | 0.26 | 0.06"
+        }
+      ]
+    },
+    {
+      "id": "muller-2002/subapical",
+      "kind": "dimensions",
+      "material": "mycelium",
+      "basis": "not_applicable",
+      "locator": "Table 2, row A1560, subapical column, for branch_frequency; text above Fig. 3 for compartment_length (30 ± 10 µm, meaning of ± not stated)",
+      "record": {
+        "strain_or_product": "A. oryzae A1560 (originally IFO 4177), wild type",
+        "conditions": "submerged batch culture, glucose medium, 30 °C; branch frequency sampled after 23 h of cultivation, during exponential growth; sampling time for compartment length not stated",
+        "method": "image analysis; branch frequency is the average number of branches in three to seven subapical compartments, more than 165 hyphal elements measured; compartment length measured in about 100 subapical compartments of each of three strains, reported together"
+      },
+      "rows": [
+        {
+          "key": "branch_frequency",
+          "value": 0.06,
+          "unit": "branches/compartment",
+          "quote": "A1560 | 97 ± 7 | 3.32 ± 0.05 | 0.26 | 0.06"
+        },
+        {
+          "key": "compartment_length",
+          "value": 30,
+          "unit": "µm",
+          "quote": "For all three strains, the subapical compartments had a length of 30 ± 10 μm, and the distance from a subapical branch to the septum closest to the apical compartment was 10 ± 7 μm."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "muller-2002/branches",
+      "field": "morphology",
+      "value": "In strain A1560, branches form mainly in the tip compartment of the hypha",
+      "record": {
+        "structure": "hyphal branches"
+      },
+      "quote": "the wild-type (A1560) strain had branches mainly in the apical compartment",
+      "locator": "Results, text on Table 2"
+    },
+    {
+      "id": "muller-2002/clumps",
+      "field": "morphology",
+      "value": "In a stirred tank, the hyphae of strain A1560 tangle into clumps more than 150 µm across",
+      "record": {
+        "structure": "hyphal clumps"
+      },
+      "quote": "Later, in the wild-type cultivation, these developed into large inseparable clumps with diameters of more than 150 μm.",
+      "locator": "Results, \"Macroscopic morphology\""
+    },
+    {
+      "id": "muller-2002/strain",
+      "field": "strain",
+      "value": "A1560, originally named IFO 4177: the wild-type strain whose hyphae were measured in this study",
+      "record": {
+        "collection": "IFO",
+        "number": "IFO 4177",
+        "used_for": "study of hyphal growth and α-amylase production"
+      },
+      "quote": "The A. oryzae strain A1560 (originally named IFO 4177) was donated by Novozymes A/S.",
+      "locator": "Materials and Methods, \"Strains\""
+    }
+  ],
+  "rejected": []
+}

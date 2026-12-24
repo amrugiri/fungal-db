@@ -1,0 +1,25 @@
+{
+  "reader": "verifier (second reader, blind)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12206706/fullTextXML",
+  "sets": {},
+  "facts": {
+    "xue-2025/airways": {
+      "found": true,
+      "value": "Its role in human disease is uncommon; infections mainly target the respiratory tract, because released basidiospores are inhaled",
+      "record": {
+        "material": "airborne basidiospores"
+      },
+      "quote": "The associated mycotic infections mainly targets the respiratory tract, owing to the fact that the pathogen releases basidiospores into the atmosphere which are subsequently inhaled (2).",
+      "agrees": true
+    },
+    "xue-2025/healthy-people": {
+      "found": true,
+      "value": "Immunocompetent individuals are rarely affected, but people without underlying disease or immunodeficiency can still be affected",
+      "record": {
+        "material": "not stated"
+      },
+      "quote": "It not yet clear which people are susceptible to S. commune, although people without previous underlying diseases and immunodeficiencies can still be affected. [...] While immunocompetent individuals are rarely affected, prolonged humidifier use may aerosolize environmental fungi",
+      "agrees": true
+    }
+  }
+}

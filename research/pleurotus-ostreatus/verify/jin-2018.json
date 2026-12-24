@@ -1,0 +1,179 @@
+{
+  "reader": "second reader (blind verifier agent, claude-opus-5-6)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6037074/fullTextXML",
+  "sets": {
+    "jin-2018/label-dry": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "P. ostreatus strain from the Mushroom Engineering Center of Shanxi Agricultural University; strain number not stated; grown on corncob control substrate",
+        "protein_method": "Kjeldahl",
+        "nitrogen_factor": "4.38"
+      },
+      "rows": {
+        "protein": {
+          "value": 18.35,
+          "unit": "g/100 g",
+          "quote": "Table 2, CC (control): Crude protein (g/100 g) | 18.35 ± 0.52c"
+        },
+        "fat": {
+          "value": 2.58,
+          "unit": "g/100 g",
+          "quote": "Table 2, CC (control): Crude fat (g/100 g) | 2.58 ± 0.17a"
+        },
+        "ash": {
+          "value": 7.82,
+          "unit": "g/100 g",
+          "quote": "Table 2, CC (control): Ash (g/100 g) | 7.82 ± 0.28c"
+        },
+        "carbohydrate": {
+          "value": 71.26,
+          "unit": "g/100 g",
+          "quote": "Table 2, CC (control): Total carbohydrate (g/100 g) | 71.26 ± 0.68a"
+        },
+        "energy": {
+          "value": 1618.55,
+          "unit": "kJ/100 g",
+          "quote": "Table 2, CC (control): Energy (kJ/100 g) | 1618.55 ± 6.53a"
+        },
+        "sodium": {
+          "value": 615,
+          "unit": "mg/kg",
+          "quote": "Table 4, CC (control): Na (mg/kg) | 615 ± 3±2c"
+        },
+        "potassium": {
+          "value": 19496,
+          "unit": "mg/kg",
+          "quote": "Table 4, CC (control): K (mg/kg) | 19,496 ± 1989a"
+        },
+        "iron": {
+          "value": 86.39,
+          "unit": "mg/kg",
+          "quote": "Table 4, CC (control): Fe (mg/kg) | 86.39 ± 14.43b"
+        },
+        "zinc": {
+          "value": 49.53,
+          "unit": "mg/kg",
+          "quote": "Table 4, CC (control): Zn (mg/kg) | 49.53 ± 5.63ab"
+        }
+      }
+    },
+    "jin-2018/moisture-fresh": {
+      "material": "fruiting_body",
+      "basis": "fresh_weight",
+      "record": {
+        "strain_or_product": "P. ostreatus strain from the Mushroom Engineering Center of Shanxi Agricultural University; strain number not stated; grown on corncob control substrate",
+        "protein_method": "Kjeldahl",
+        "nitrogen_factor": "4.38"
+      },
+      "rows": {
+        "moisture": {
+          "value": 90.27,
+          "unit": "g/100 g",
+          "quote": "Table 2, CC (control): Moisture (g/100 g) | 90.27 ± 1.30a; Means are expressed on a dry weight basis, except moisture, which is expressed as fresh weight."
+        }
+      }
+    },
+    "jin-2018/amino-acids": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "P. ostreatus strain from the Mushroom Engineering Center of Shanxi Agricultural University; strain number not stated; grown on corncob control substrate",
+        "hydrolysis_method": "6 mol/L HCl, 22 h at 110 ± 1 °C, GB 5009.124-2016"
+      },
+      "rows": {
+        "cysteine": {
+          "value": 0.13,
+          "unit": "g/100 g",
+          "quote": "Table 3 (g/100 g dry weight), CC (control): Cys | 0.13 ± 0.02d"
+        },
+        "tryptophan": {
+          "value": 0.12,
+          "unit": "g/100 g",
+          "quote": "Table 3 (g/100 g dry weight), CC (control): Trp | 0.12 ± 0.02b"
+        },
+        "aspartic_acid": {
+          "value": 1.06,
+          "unit": "g/100 g",
+          "quote": "Table 3 (g/100 g dry weight), CC (control): Asp | 1.06 ± 0.11c"
+        },
+        "threonine": {
+          "value": 0.56,
+          "unit": "g/100 g",
+          "quote": "Table 3 (g/100 g dry weight), CC (control): Thr | 0.56 ± 0.07c"
+        },
+        "serine": {
+          "value": 0.64,
+          "unit": "g/100 g",
+          "quote": "Table 3 (g/100 g dry weight), CC (control): Ser | 0.64 ± 0.07b"
+        },
+        "glutamic_acid": {
+          "value": 2.26,
+          "unit": "g/100 g",
+          "quote": "Table 3 (g/100 g dry weight), CC (control): Glu | 2.26 ± 0.13b"
+        },
+        "proline": {
+          "value": 0.45,
+          "unit": "g/100 g",
+          "quote": "Table 3 (g/100 g dry weight), CC (control): Pro | 0.45 ± 0.07c"
+        },
+        "glycine": {
+          "value": 0.65,
+          "unit": "g/100 g",
+          "quote": "Table 3 (g/100 g dry weight), CC (control): Gly | 0.65 ± 0.03b"
+        },
+        "alanine": {
+          "value": 0.98,
+          "unit": "g/100 g",
+          "quote": "Table 3 (g/100 g dry weight), CC (control): Ala | 0.98 ± 0.06c"
+        },
+        "valine": {
+          "value": 0.7,
+          "unit": "g/100 g",
+          "quote": "Table 3 (g/100 g dry weight), CC (control): Val | 0.70 ± 0.02b"
+        },
+        "methionine": {
+          "value": 1.59,
+          "unit": "g/100 g",
+          "quote": "Table 3 (g/100 g dry weight), CC (control): Met | 1.59 ± 0.14a"
+        },
+        "isoleucine": {
+          "value": 0.36,
+          "unit": "g/100 g",
+          "quote": "Table 3 (g/100 g dry weight), CC (control): Ile | 0.36 ± 0.03c"
+        },
+        "leucine": {
+          "value": 0.73,
+          "unit": "g/100 g",
+          "quote": "Table 3 (g/100 g dry weight), CC (control): Leu | 0.73 ± 0.05b"
+        },
+        "tyrosine": {
+          "value": 0.39,
+          "unit": "g/100 g",
+          "quote": "Table 3 (g/100 g dry weight), CC (control): Tyr | 0.39 ± 0.08b"
+        },
+        "phenylalanine": {
+          "value": 0.55,
+          "unit": "g/100 g",
+          "quote": "Table 3 (g/100 g dry weight), CC (control): Phe | 0.55 ± 0.08b"
+        },
+        "lysine": {
+          "value": 0.65,
+          "unit": "g/100 g",
+          "quote": "Table 3 (g/100 g dry weight), CC (control): Lys | 0.65 ± 0.10c"
+        },
+        "histidine": {
+          "value": 0.24,
+          "unit": "g/100 g",
+          "quote": "Table 3 (g/100 g dry weight), CC (control): His | 0.24 ± 0.00c"
+        },
+        "arginine": {
+          "value": 0.72,
+          "unit": "g/100 g",
+          "quote": "Table 3 (g/100 g dry weight), CC (control): Arg | 0.72 ± 0.08b"
+        }
+      }
+    }
+  },
+  "facts": {}
+}

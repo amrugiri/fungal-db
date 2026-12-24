@@ -1,0 +1,54 @@
+{
+ "source": {
+  "id": "liu-2026-cadmium",
+  "kind": "journal",
+  "authors": "Liu P, Wang X, Chen W, Yang Y",
+  "year": 2026,
+  "title": "Integrating Speciation Analysis and Bioaccessibility to Reassess Cadmium Exposure Risk from Six Mushrooms",
+  "venue": "Toxics 14(1):66",
+  "doi": "10.3390/toxics14010066",
+  "url": "https://doi.org/10.3390/toxics14010066",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12846066/fullTextXML",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "liu-2026-cadmium/cadmium",
+   "field": "safety_note",
+   "value": "Cadmium: 3.84 mg/kg in A. blazei powder, the highest of six mushrooms tested (dry or fresh weight not stated)",
+   "record": {
+    "material": "fruiting_body"
+   },
+   "quote": "Notably, A. blazei exhibited the highest cadmium concentration (3.84 mg/kg), which was significantly greater than that found in M. esculenta (1.31 mg/kg). The cadmium levels in the other four species were all below 1.0 mg/kg.",
+   "locator": "Section 3.1"
+  },
+  {
+   "id": "liu-2026-cadmium/cap-stem",
+   "field": "safety_note",
+   "value": "Cadmium gathers in the cap: 7.65 mg/kg against 2.58 mg/kg in the stem (dry or fresh weight not stated)",
+   "record": {
+    "material": "cap and stem"
+   },
+   "quote": "the cap (7.65 mg/kg) accumulating nearly three times more cadmium than the stipe (2.58 mg/kg)",
+   "locator": "Section 3.4"
+  },
+  {
+   "id": "liu-2026-cadmium/bioaccessible",
+   "field": "safety_note",
+   "value": "In a test-tube digestion, 5.73% of the cadmium in A. blazei was released",
+   "record": {
+    "material": "fruiting_body"
+   },
+   "quote": "A. blazei | 5.73 ± 0.04 | 28.32 ± 0.69 b | 26.36 ± 1.18 b | 8.47 ± 0.78 b | 42.50 ± 1.29 d*",
+   "locator": "Table 2"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Protein before and after digestion",
+   "why": "Bradford dye test, reads low, and it is not a digestibility"
+  }
+ ]
+}

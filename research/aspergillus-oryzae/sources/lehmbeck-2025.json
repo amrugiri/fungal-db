@@ -1,0 +1,43 @@
+{
+  "source": {
+    "id": "lehmbeck-2025",
+    "kind": "review",
+    "authors": "Lehmbeck J, Andersen B, Sáez-Sáez J, Frisvad JC, Arnau J",
+    "year": 2025,
+    "title": "Mycotoxin-free Aspergillus oryzae strain lineage for alternative and novel protein production at industrial scale",
+    "venue": "Applied Microbiology and Biotechnology 109: 94",
+    "doi": "10.1007/s00253-025-13482-6",
+    "url": "https://doi.org/10.1007/s00253-025-13482-6",
+    "access": "full_text",
+    "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11993488/fullTextXML",
+    "funding": null
+  },
+  "sets": [],
+  "facts": [
+    {
+      "id": "lehmbeck-2025/toxins",
+      "field": "safety_note",
+      "value": "Wild-type strains have the potential to make three mycotoxins: aflatoxins, cyclopiazonic acid and 3-nitropropionic acid. One industrial lineage has lost the genes for all three",
+      "record": {
+        "material": "wild-type strains; the review is about one industrial strain lineage"
+      },
+      "quote": "A. oryzae wild-type strains have the potential to produce three different mycotoxins (aflatoxins (AFL), cyclopiazonic acid (CPA), and 3-nitropropionic acid (3-NPA)). … a strain (BECh1) that contained a large chromosomal deletion comprising both AFL and CPA gene clusters … this A. oryzae lineage contains an additional large deletion that encompasses the 3-NPA biosynthetic genes npaA and npaB, thereby rendering the strains unable to produce any mycotoxin.",
+      "locator": "Abstract"
+    },
+    {
+      "id": "lehmbeck-2025/enzymes",
+      "field": "regulatory_note",
+      "value": "Eight FDA GRAS notices cover enzymes made with one A. oryzae lineage; the first listed is aspartic proteinase, GRN 34",
+      "record": {
+        "jurisdiction": "United States",
+        "identifier": "GRN 34",
+        "date": "2000",
+        "outcome_words": "obtained FDA GRAS status",
+        "strain_or_product": "aspartic proteinase from an A. oryzae production strain"
+      },
+      "quote": "Proteins produced in the A. oryzae lineage that have obtained FDA GRAS status in the USA … Aspartic proteinase | GRN 34 (2000)",
+      "locator": "Table 2"
+    }
+  ],
+  "rejected": []
+}

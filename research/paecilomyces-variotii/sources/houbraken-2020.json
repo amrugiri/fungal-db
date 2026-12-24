@@ -1,0 +1,49 @@
+{
+ "source": {
+  "id": "houbraken-2020",
+  "kind": "journal",
+  "authors": "Houbraken J, Kocsubé S, Visagie CM, Yilmaz N, Wang XC, Meijer M, Kraak B, Hubka V, Bensch K, Samson RA, Frisvad JC",
+  "year": 2020,
+  "title": "Classification of Aspergillus, Penicillium, Talaromyces and related genera (Eurotiales): An overview of families, genera, subgenera, sections, series and species",
+  "venue": "Studies in Mycology",
+  "doi": "10.1016/j.simyco.2020.05.002",
+  "url": "https://doi.org/10.1016/j.simyco.2020.05.002",
+  "access": "full_text",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7426331/",
+  "funding": "Hungarian Research Fund (OTKA K115690); Danish National Research Foundation"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "houbraken-2020/family",
+   "field": "lineage",
+   "value": "Family Thermoascaceae, with Thermoascus the only other genus",
+   "record": {
+    "rank": "family"
+   },
+   "quote": "the Thermoascaceae two (Paecilomyces, Thermoascus)",
+   "locator": "Results, families of the Eurotiales"
+  },
+  {
+   "id": "houbraken-2020/priority",
+   "field": "accepted_name",
+   "value": "Paecilomyces is the name to use, not Byssochlamys, and P. variotii is its type species",
+   "record": {
+    "authority": "Houbraken et al. 2020, following Rossman et al. 2016"
+   },
+   "quote": "With the introduction of a single name nomenclature system, Paecilomyces got priority over Byssochlamys (Rossman et al. 2016).",
+   "locator": "Notes under Paecilomyces"
+  },
+  {
+   "id": "houbraken-2020/phialides",
+   "field": "morphology",
+   "value": "In the genus Paecilomyces, irregularly branched conidiophores bear phialides with an inflated base that narrows abruptly to a thin neck, with olive-brown conidia in chains",
+   "record": {
+    "structure": "conidiophores, phialides and conidia"
+   },
+   "quote": "Paecilomyces is nowadays characterised by producing irregularly branched conidiophores bearing phialides with an inflated base and abruptly narrowing to a thin neck and producing olive-brown conidia in chains.",
+   "locator": "Notes under Paecilomyces"
+  }
+ ],
+ "rejected": []
+}

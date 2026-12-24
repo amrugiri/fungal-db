@@ -1,0 +1,187 @@
+{
+ "source": {
+  "id": "qi-2026",
+  "kind": "journal",
+  "authors": "Qi Z, Qian K, Jia P, Shi L, Wu D, Wang L, Li X, Li Y, Zhang B",
+  "year": 2026,
+  "title": "Integrative Taxonomy of Agaricus subgen. Pseudochitonia in Arid Northwestern China: Species Diversity and Habitat-Associated Morphological Differentiation",
+  "venue": "Journal of Fungi",
+  "doi": "10.3390/jof12070512",
+  "url": "https://doi.org/10.3390/jof12070512",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13412518/fullTextXML",
+  "funding": "National Natural Science Foundation of China (32570017) and other Chinese public programmes"
+ },
+ "sets": [
+  {
+   "id": "qi-2026/fruiting-body",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Taxonomy section, description of Agaricus bisporus, first paragraph (pileus, stipe, lamellae)",
+   "record": {
+    "strain_or_product": "Wild A. bisporus collections from Xinjiang, China",
+    "conditions": "wild, collected 2023 to 2025",
+    "method": "described from fresh specimens; ranges as printed"
+   },
+   "rows": [
+    {
+     "key": "cap_diameter",
+     "min": 37,
+     "max": 107,
+     "unit": "mm",
+     "quote": "Pileus 37–107 mm diam."
+    },
+    {
+     "key": "stem_length",
+     "min": 35,
+     "max": 87,
+     "unit": "mm",
+     "quote": "Stipe 35–87 × 6–19 mm, subcylindrical, solid"
+    },
+    {
+     "key": "stem_diameter",
+     "min": 6,
+     "max": 19,
+     "unit": "mm",
+     "quote": "Stipe 35–87 × 6–19 mm, subcylindrical, solid"
+    },
+    {
+     "key": "gill_depth",
+     "min": 4,
+     "max": 5,
+     "unit": "mm",
+     "quote": "Lamellae free, moderately crowded, unequal, with 2–4 series of lamellulae, 4–5 mm wide; edge smooth; initially white to pale pink, becoming pale brown to dark brown."
+    }
+   ]
+  },
+  {
+   "id": "qi-2026/microscopy",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Taxonomy section, description of Agaricus bisporus, second paragraph (basidiospores; pileipellis hyphae). Main range, without the extremes in brackets",
+   "record": {
+    "strain_or_product": "Wild A. bisporus collections from Xinjiang, China",
+    "conditions": "dried specimens rehydrated and mounted in 5% KOH",
+    "method": "light microscope; 300 spores from 16 fruiting bodies of 10 collections; hypha_diameter is for the cap skin"
+   },
+   "rows": [
+    {
+     "key": "spore_length",
+     "min": 6.2,
+     "max": 7,
+     "unit": "μm",
+     "quote": "Basidiospores [300/16/10] (6–)6.2–7(–7.5) × 5–5.8(–6) μm"
+    },
+    {
+     "key": "spore_width",
+     "min": 5,
+     "max": 5.8,
+     "unit": "μm",
+     "quote": "Basidiospores [300/16/10] (6–)6.2–7(–7.5) × 5–5.8(–6) μm"
+    },
+    {
+     "key": "hypha_diameter",
+     "min": 4,
+     "max": 15,
+     "unit": "μm",
+     "quote": "Pileipellis a cutis composed of cylindrical, hyaline, frequently branched hyphae 4–15 μm wide"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "qi-2026/accepted-name",
+   "field": "accepted_name",
+   "value": "Agaricus bisporus (J.E. Lange) Imbach",
+   "record": {
+    "authority": "(J.E. Lange) Imbach, Mitt. naturf. Ges. Luzern 15: 15 (1946)"
+   },
+   "quote": "Agaricus bisporus (J.E. Lange) Imbach, Mitt. naturf. Ges. Luzern 15: 15 (1946).",
+   "locator": "Taxonomy section, description of Agaricus bisporus"
+  },
+  {
+   "id": "qi-2026/section",
+   "field": "lineage",
+   "value": "Agaricus subgen. Pseudochitonia sect. Bivelares",
+   "record": {
+    "rank": "subgenus and section"
+   },
+   "quote": "Agaricus subgen. Pseudochitonia sect. Bivelares.",
+   "locator": "Taxonomy section, description of Agaricus bisporus"
+  },
+  {
+   "id": "qi-2026/cap",
+   "field": "morphology",
+   "value": "Cap starts as a half-sphere with an inrolled edge and flattens to slightly domed; white to dirty white, smooth or with brown scales",
+   "record": {
+    "structure": "cap"
+   },
+   "quote": "initially hemispherical to convex, white to dirty white (1A1), smooth or with inconspicuous brown scales; margin incurved with remnants of universal veil; at maturity, plano-convex, dirty white",
+   "locator": "Taxonomy section, description of Agaricus bisporus"
+  },
+  {
+   "id": "qi-2026/gills",
+   "field": "morphology",
+   "value": "Gills do not touch the stem, are fairly crowded, have 2 to 4 series of shorter gills between them, and turn from white or pale pink to dark brown",
+   "record": {
+    "structure": "gills"
+   },
+   "quote": "Lamellae free, moderately crowded, unequal, with 2–4 series of lamellulae, 4–5 mm wide; edge smooth; initially white to pale pink, becoming pale brown to dark brown.",
+   "locator": "Taxonomy section, description of Agaricus bisporus"
+  },
+  {
+   "id": "qi-2026/stem",
+   "field": "morphology",
+   "value": "Stem nearly cylindrical and solid, with a rounded base",
+   "record": {
+    "structure": "stem"
+   },
+   "quote": "Stipe 35–87 × 6–19 mm, subcylindrical, solid; base subglobose to 22 mm wide",
+   "locator": "Taxonomy section, description of Agaricus bisporus"
+  },
+  {
+   "id": "qi-2026/ring",
+   "field": "morphology",
+   "value": "One membranous ring around the middle of the stem, hanging down",
+   "record": {
+    "structure": "ring"
+   },
+   "quote": "Annulus median, single- to pseudo-double-layered, membranous, persistent, 5–8 mm wide, 2–3 mm thick, descending, broadly attached to stipe",
+   "locator": "Taxonomy section, description of Agaricus bisporus"
+  },
+  {
+   "id": "qi-2026/flesh",
+   "field": "morphology",
+   "value": "Flesh white, 7 to 10 mm thick; the flesh of the gills turns pale red when cut, cap and stem flesh do not change",
+   "record": {
+    "structure": "flesh"
+   },
+   "quote": "Context white, 7–10 mm thick, fleshy, lamellar context turning pale red when cut, pileus and stipe context otherwise unchanged",
+   "locator": "Taxonomy section, description of Agaricus bisporus"
+  },
+  {
+   "id": "qi-2026/basidia",
+   "field": "morphology",
+   "value": "Spore-bearing cells are club-shaped and mostly carry two spores",
+   "record": {
+    "structure": "basidia"
+   },
+   "quote": "Basidia (18–)20–26(–27) × (5.5–)6–7.5(–8) μm, clavate, with 2-sterigmata … especially in its predominantly two-spored basidia",
+   "locator": "Taxonomy section, description of Agaricus bisporus; Notes on the same species"
+  },
+  {
+   "id": "qi-2026/spores",
+   "field": "morphology",
+   "value": "Spores smooth, dark brown, nearly round to broadly oval, thick-walled",
+   "record": {
+    "structure": "spores"
+   },
+   "quote": "mostly subglobose to broadly ellipsoid, rarely ellipsoid, dark brown, wall thick, apiculus small",
+   "locator": "Taxonomy section, description of Agaricus bisporus"
+  }
+ ],
+ "rejected": []
+}

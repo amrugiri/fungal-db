@@ -1,0 +1,49 @@
+{
+  "reader": "citation verifier, second reader (blind)",
+  "read_at": "https://api.gbif.org/v1/species/5248508",
+  "sets": {},
+  "facts": {
+    "gbif-2026-hericium/accepted-name": {
+      "found": true,
+      "value": "Hericium erinaceus (Bull.) Pers., status ACCEPTED",
+      "quote": "\"scientificName\":\"Hericium erinaceus (Bull.) Pers.\" … \"taxonomicStatus\":\"ACCEPTED\"",
+      "agrees": true
+    },
+    "gbif-2026-hericium/kingdom": {
+      "found": true,
+      "value": "Fungi",
+      "quote": "\"kingdom\":\"Fungi\"",
+      "agrees": true
+    },
+    "gbif-2026-hericium/phylum": {
+      "found": true,
+      "value": "Basidiomycota",
+      "quote": "\"phylum\":\"Basidiomycota\"",
+      "agrees": true
+    },
+    "gbif-2026-hericium/class": {
+      "found": true,
+      "value": "Agaricomycetes",
+      "quote": "\"class\":\"Agaricomycetes\"",
+      "agrees": true
+    },
+    "gbif-2026-hericium/order": {
+      "found": true,
+      "value": "Russulales",
+      "quote": "\"order\":\"Russulales\"",
+      "agrees": true
+    },
+    "gbif-2026-hericium/family": {
+      "found": true,
+      "value": "Hericiaceae",
+      "quote": "\"family\":\"Hericiaceae\"",
+      "agrees": true
+    },
+    "gbif-2026-hericium/genus": {
+      "found": true,
+      "value": "Hericium",
+      "quote": "\"genus\":\"Hericium\"",
+      "agrees": true
+    }
+  }
+}

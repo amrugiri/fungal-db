@@ -1,0 +1,45 @@
+{
+ "source": {
+  "id": "myforest-2026",
+  "kind": "product_page",
+  "authors": "MyForest Foods",
+  "year": 2026,
+  "title": "MyBacon",
+  "venue": "MyForest Foods website, read 2026-12-23",
+  "doi": null,
+  "url": "https://myforestfoods.com/mybacon",
+  "access": "full_text",
+  "read_at": "https://myforestfoods.com/mybacon",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "myforest-2026/mybacon",
+   "field": "product",
+   "value": "MyBacon",
+   "record": {
+    "company": "MyForest Foods",
+    "product_type": "plant-based bacon made from sheets of oyster mushroom mycelium",
+    "date_read": "2026-12-23",
+    "species_note": "The page says oyster mushroom; the maker's EU application EFSA-ID-2022-001240 names the species as Pleurotus ostreatus"
+   },
+   "quote": "Package ingredient statement: Organic oyster mushroom mycelium, organic coconut oil, organic sugar, natural flavor, salt.",
+   "locator": "https://myforestfoods.com/mybacon, ingredient statement"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "MyPork",
+   "why": "Its ingredient statement says only 'organic mushroom mycelium'"
+  },
+  {
+   "what": "Dunk's Vegan Oyster Mushroom Jerky (dunksmushrooms.com)",
+   "why": "The maker's page says 'oyster mushrooms' and nowhere names the species"
+  },
+  {
+   "what": "Nutrition panel figures",
+   "why": "A maker's page can support a product, not measurements"
+  }
+ ]
+}

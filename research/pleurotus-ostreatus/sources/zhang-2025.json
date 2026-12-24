@@ -1,0 +1,140 @@
+{
+ "source": {
+  "id": "zhang-2025",
+  "kind": "journal",
+  "authors": "Yan Zhang et al.",
+  "year": 2025,
+  "title": "Enhancing the yield, fruiting body traits, and nutritional properties of five major edible fungi through the exploitation of ginger straw substrate",
+  "venue": "Frontiers in Nutrition",
+  "doi": "10.3389/fnut.2025.1583716",
+  "url": "https://doi.org/10.3389/fnut.2025.1583716",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12122320/fullTextXML",
+  "funding": "Mushroom Technology System of Shandong Province (SDAIT-07-06); National Key Research and Development Program (2023YFD1201602); others"
+ },
+ "sets": [
+  {
+   "id": "zhang-2025/dimensions-p1",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 3, row P1 (0) (no ginger straw)",
+   "record": {
+    "strain_or_product": "P. ostreatus P1 (CCMSSC 00374)",
+    "columns": "Group, BE (%), Length of stipe (mm), Diameter of cap (mm), Thickness of cap (mm), Water content (%)",
+    "conditions": "grown on cottonseed hull substrate",
+    "method": "vernier calipers, fresh fruiting bodies"
+   },
+   "rows": [
+    {
+     "key": "stem_length",
+     "value": 49.85,
+     "unit": "mm",
+     "sd": 1.16,
+     "quote": "P1 (0) | 108.64 ± 13.3 c | 49.85 ± 1.16 def | 47.03 ± 2.69 de | 2.06 ± 0.32 c | 92.46 ± 0.62 a"
+    },
+    {
+     "key": "cap_diameter",
+     "value": 47.03,
+     "unit": "mm",
+     "sd": 2.69,
+     "quote": "P1 (0) | 108.64 ± 13.3 c | 49.85 ± 1.16 def | 47.03 ± 2.69 de | 2.06 ± 0.32 c | 92.46 ± 0.62 a"
+    },
+    {
+     "key": "cap_thickness",
+     "value": 2.06,
+     "unit": "mm",
+     "sd": 0.32,
+     "quote": "P1 (0) | 108.64 ± 13.3 c | 49.85 ± 1.16 def | 47.03 ± 2.69 de | 2.06 ± 0.32 c | 92.46 ± 0.62 a"
+    }
+   ]
+  },
+  {
+   "id": "zhang-2025/dimensions-p4",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 3, row P4(0) (no ginger straw)",
+   "record": {
+    "strain_or_product": "P. ostreatus P4 (CCMSSC 0406)",
+    "columns": "Group, BE (%), Length of stipe (mm), Diameter of cap (mm), Thickness of cap (mm), Water content (%)",
+    "conditions": "grown on cottonseed hull substrate",
+    "method": "vernier calipers, fresh fruiting bodies"
+   },
+   "rows": [
+    {
+     "key": "stem_length",
+     "value": 52.98,
+     "unit": "mm",
+     "sd": 14.35,
+     "quote": "P4(0) | 88.85 ± 1.67 d | 52.98 ± 14.35 de | 54.69 ± 7.06 c | 2.95 ± 1.29bc | 91.03 ± 0.29 b"
+    },
+    {
+     "key": "cap_diameter",
+     "value": 54.69,
+     "unit": "mm",
+     "sd": 7.06,
+     "quote": "P4(0) | 88.85 ± 1.67 d | 52.98 ± 14.35 de | 54.69 ± 7.06 c | 2.95 ± 1.29bc | 91.03 ± 0.29 b"
+    },
+    {
+     "key": "cap_thickness",
+     "value": 2.95,
+     "unit": "mm",
+     "sd": 1.29,
+     "quote": "P4(0) | 88.85 ± 1.67 d | 52.98 ± 14.35 de | 54.69 ± 7.06 c | 2.95 ± 1.29bc | 91.03 ± 0.29 b"
+    }
+   ]
+  },
+  {
+   "id": "zhang-2025/dimensions-p7",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 3, row P7(0) (no ginger straw)",
+   "record": {
+    "strain_or_product": "P. ostreatus P7 (Jilin Agricultural University)",
+    "columns": "Group, BE (%), Length of stipe (mm), Diameter of cap (mm), Thickness of cap (mm), Water content (%)",
+    "conditions": "grown on cottonseed hull substrate",
+    "method": "vernier calipers, fresh fruiting bodies"
+   },
+   "rows": [
+    {
+     "key": "stem_length",
+     "value": 66.19,
+     "unit": "mm",
+     "sd": 2.5,
+     "quote": "P7(0) | 82.78 ± 5.96 de | 66.19 ± 2.5 bcd | 80.11 ± 0.44 a | 3.31 ± 0.02 a | 90.86 ± 1.22bc"
+    },
+    {
+     "key": "cap_diameter",
+     "value": 80.11,
+     "unit": "mm",
+     "sd": 0.44,
+     "quote": "P7(0) | 82.78 ± 5.96 de | 66.19 ± 2.5 bcd | 80.11 ± 0.44 a | 3.31 ± 0.02 a | 90.86 ± 1.22bc"
+    },
+    {
+     "key": "cap_thickness",
+     "value": 3.31,
+     "unit": "mm",
+     "sd": 0.02,
+     "quote": "P7(0) | 82.78 ± 5.96 de | 66.19 ± 2.5 bcd | 80.11 ± 0.44 a | 3.31 ± 0.02 a | 90.86 ± 1.22bc"
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "rejected": [
+  {
+   "what": "Mushrooms grown on ginger straw",
+   "why": "Treated samples; only controls are kept"
+  },
+  {
+   "what": "Amino acids and scores, Tables 4 and 5",
+   "why": "Not copied; amino acids are covered by three papers"
+  },
+  {
+   "what": "P3 and P6 control rows",
+   "why": "Three strains are enough to show the range"
+  }
+ ]
+}

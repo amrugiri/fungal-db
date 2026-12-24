@@ -1,0 +1,46 @@
+{
+ "source": {
+  "id": "zhang-2026-white",
+  "kind": "journal",
+  "authors": "Zhang S, Cui B, Cui S, Wei S, Wang S, Jia K, Ke C",
+  "year": 2026,
+  "title": "Comparative metabolomics reveals the nutritional merit and metabolic basis of a naturally occurring white variant in Flammulina filiformis",
+  "venue": "Foods 15(8), 1373",
+  "doi": "10.3390/foods15081373",
+  "url": "https://doi.org/10.3390/foods15081373",
+  "access": "full_text",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13114368/",
+  "funding": "none: \"This research received no external funding\""
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "zhang-2026-white/stem-fibres",
+   "field": "morphology",
+   "value": "Thick fibrous bundles in the yellow strain JSH17; finer, more tightly packed fibres in the white strain CN-01",
+   "record": {
+    "structure": "stem flesh"
+   },
+   "quote": "Its stipe (sampled 1 cm from the pileus) was composed of thick, fibrous bundles, while the stipe base consisted of a network structure interwoven with finer fibers. … Both the stipe and stipe base of CN-01 were composed of finer, more tightly arranged fibers, resulting in overall smaller pores.",
+   "locator": "Section 3.2, text on Figure 2"
+  },
+  {
+   "id": "zhang-2026-white/cn01",
+   "field": "strain",
+   "value": "CN-01, a natural white variant from Nanping, China, confirmed as F. filiformis by its ITS sequence",
+   "record": {
+    "collection": "none given: supplied by Fuzhou Jiashu Biotechnology",
+    "number": "CN-01",
+    "used_for": "comparison of white and yellow enoki"
+   },
+   "quote": "The white variant strain CN-01 was collected using the same method in Nanping (China, longitude 118.0777547, latitude 27.3864812). … confirming that both belong to the species Flammulina filiformis.",
+   "locator": "Sections 2.1 and 3.1"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Table 1, free amino acids in mg/g",
+   "why": "no basis is printed, and totals of 191.75 and 211.05 mg/g are about as large as all the protein other papers find in dried enoki"
+  }
+ ]
+}

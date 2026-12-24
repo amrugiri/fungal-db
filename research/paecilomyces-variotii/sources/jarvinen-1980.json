@@ -1,0 +1,52 @@
+{
+ "source": {
+  "id": "jarvinen-1980",
+  "kind": "journal",
+  "authors": "Järvinen R, Savonen R, Ahlström A, Alaviuhkola T",
+  "year": 1980,
+  "title": "Physiological effects of Pekilo single cell protein on pigs",
+  "venue": "Journal of the Scientific Agricultural Society of Finland (now Agricultural and Food Science)",
+  "doi": "10.23986/afsci.72026",
+  "url": "https://doi.org/10.23986/afsci.72026",
+  "access": "full_text",
+  "read_at": "https://journal.fi/afs/article/download/72026/33822",
+  "funding": "SITU Group, representatives of several Finnish companies, mainly in the paper and pulp industry"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "jarvinen-1980/sows",
+   "field": "safety_note",
+   "value": "Pigs fed a diet with 13 to 15 % Pekilo through growth, gestation and lactation, almost a year, showed no detrimental effects on the measures taken",
+   "record": {
+    "material": "biomass_ingredient, Pekilo grown on sulphite spent liquor, given as pig feed"
+   },
+   "quote": "The use of Pekilo biomass as protein supplement in the diet of breeding sows was found to have no detrimental effects as assessed on the basis of weight gain, feed consumption, feed efficiency, reproductive performance and certain blood and urine parameters.",
+   "locator": "Abstract, p. 14"
+  },
+  {
+   "id": "jarvinen-1980/feed-1971",
+   "field": "regulatory_note",
+   "value": "Finland approved Pekilo as an addition to livestock feed in 1971; its use as human food still needed research",
+   "record": {
+    "jurisdiction": "Finland",
+    "identifier": "not stated",
+    "date": "1971",
+    "outcome_words": "The addition of Pekilo to livestock feed was approved in Finland in 1971",
+    "strain_or_product": "Pekilo biomass"
+   },
+   "quote": "The addition of Pekilo to livestock feed was approved in Finland in 1971 (cf. Forss 1974). Its acceptability for human concumption still requires much research work, particularly as regards its long term effects.",
+   "locator": "p. 15"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Table 1: Pekilo A and B, crude protein 49.1 and 47.8 %",
+   "why": "The table prints neither dry nor fresh basis."
+  },
+  {
+   "what": "Nucleic acid 10 to 11 % of dry matter",
+   "why": "Quoted from Salo 1979, a symposium report that is not openly available."
+  }
+ ]
+}

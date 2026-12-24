@@ -1,0 +1,52 @@
+{
+ "source": {
+  "id": "eu-nfc-14703",
+  "kind": "regulatory",
+  "authors": "European Commission",
+  "year": 2025,
+  "title": "Agaricus subrufescens Peck, entry POL-NF-14703",
+  "venue": "EU Novel Food status Catalogue, read 2026-12-23",
+  "doi": null,
+  "url": "https://ec.europa.eu/food/food-feed-portal/screen/novel-food-catalogue/search/details/POL-NF-14703",
+  "access": "full_text",
+  "read_at": "https://ec.europa.eu/food/food-feed-portal/backend/api/policy-items/POL-NF-14703",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "eu-nfc-14703/fruiting-body",
+   "field": "regulatory_note",
+   "value": "The mushroom itself is not a novel food in the EU",
+   "record": {
+    "jurisdiction": "European Union",
+    "identifier": "POL-NF-14703",
+    "date": "2025-10-31",
+    "outcome_words": "NOT_NOVEL_IN_FOOD",
+    "strain_or_product": "Fruiting body"
+   },
+   "quote": "NFCItemPart: Fruiting body … NFCStatusCode: NOT_NOVEL_IN_FOOD",
+   "locator": "Status fields; date is creationDate"
+  },
+  {
+   "id": "eu-nfc-14703/mycelium",
+   "field": "regulatory_note",
+   "value": "Dried mycelium powder is a novel food in the EU and is not yet authorised",
+   "record": {
+    "jurisdiction": "European Union",
+    "identifier": "POL-NF-14703",
+    "date": "2025-10-31",
+    "outcome_words": "NOT_YET_AUTHORISED_NOVEL_FOOD",
+    "strain_or_product": "Dehydrated mycelium powder"
+   },
+   "quote": "NFCItemPart: Dehydrated mycelium powder … NFCStatusCode: NOT_YET_AUTHORISED_NOVEL_FOOD … Therefore, Agaricus subrufescens Peck dehydrated mycelium powder is considered a novel food.",
+   "locator": "Status fields and description"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Entry POL-NF-00443",
+   "why": "A search result gave it for this mushroom, but it is L-theanine"
+  }
+ ]
+}

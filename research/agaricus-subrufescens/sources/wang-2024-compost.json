@@ -1,0 +1,35 @@
+{
+ "source": {
+  "id": "wang-2024-compost",
+  "kind": "journal",
+  "authors": "Wang C, Wang D, Li C, Ge Z, Hao L, Albasher G, Feng F, Sun Y, Lyu Y, Zheng S",
+  "year": 2024,
+  "title": "Microbial communities during the composting process of Agaricus subrufescens and their effects on mushroom agronomic and nutritional qualities",
+  "venue": "Frontiers in Microbiology 15:1471638",
+  "doi": "10.3389/fmicb.2024.1471638",
+  "url": "https://doi.org/10.3389/fmicb.2024.1471638",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11604460/fullTextXML",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "wang-2024-compost/china-output",
+   "field": "production",
+   "value": "Grown on an industrial scale; China harvested 128,000 tons in 2022, by the China Edible Fungi Association’s count",
+   "record": {
+    "form": "fruiting_body",
+    "process": "Cultivation on fermented compost"
+   },
+   "quote": "According to the statistics of China Edible Fungi Association (CEFA), the annual output of A. subrufescens reached 128,000 tons in 2022. … cultivated on compost based on two-phase process",
+   "locator": "Introduction; Discussion"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Protein 27.42 and 32.56%",
+   "why": "Neither the basis nor the nitrogen factor is printed"
+  }
+ ]
+}

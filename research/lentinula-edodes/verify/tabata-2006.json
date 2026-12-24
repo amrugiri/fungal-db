@@ -1,0 +1,399 @@
+{
+  "reader": "verifier (final reading of the wording); earlier reading of the numbers: verifier (second reader, blind)",
+  "read_at": "https://www.jstage.jst.go.jp/article/fstr/12/4/12_4_252/_pdf",
+  "sets": {
+    "tabata-2006/sawdust-fresh": {
+      "material": "fruiting_body",
+      "basis": "fresh_weight",
+      "record": {
+        "strain_or_product": "Hokken No. 600 seed (Hokken Co., Tochigi, Japan), cultivated on sawdust substrate of Quercus acutissima with rice bran",
+        "protein_method": "semi-micro Kjeldahl method",
+        "nitrogen_factor": "4.53"
+      },
+      "rows": {
+        "moisture": {
+          "value": 92.56,
+          "unit": "%",
+          "sd": 1.02,
+          "quote": "Table 1, Sawdust-shiitake: Moisture 92.56 ± 1.02"
+        },
+        "protein": {
+          "value": 1.35,
+          "unit": "%",
+          "sd": 0.012,
+          "quote": "Table 1, Sawdust-shiitake: Protein 1.35 ± 0.012"
+        },
+        "fat": {
+          "value": 0.2,
+          "unit": "%",
+          "sd": 0.003,
+          "quote": "Table 1, Sawdust-shiitake: Fat 0.20 ± 0.003"
+        },
+        "ash": {
+          "value": 0.47,
+          "unit": "%",
+          "sd": 0.005,
+          "quote": "Table 1, Sawdust-shiitake: Ash 0.47 ± 0.005"
+        },
+        "carbohydrate": {
+          "value": 5.42,
+          "unit": "%",
+          "sd": 0.26,
+          "quote": "Table 1, Sawdust-shiitake: Carbohydrate 5.42 ± 0.260"
+        }
+      },
+      "record_agrees": true
+    },
+    "tabata-2006/sawdust-dry": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Hokken No. 600 seed (Hokken Co., Tochigi, Japan), cultivated on sawdust substrate of Quercus acutissima with rice bran",
+        "protein_method": "semi-micro Kjeldahl method",
+        "nitrogen_factor": "4.53"
+      },
+      "rows": {
+        "protein": {
+          "value": 18.15,
+          "unit": "%",
+          "sd": 0.15,
+          "quote": "Table 1, in parenthesis (dry basis), Sawdust-shiitake: Protein 18.15 ± 0.15"
+        },
+        "fat": {
+          "value": 2.69,
+          "unit": "%",
+          "sd": 0.04,
+          "quote": "Table 1, in parenthesis (dry basis), Sawdust-shiitake: Fat 2.69 ± 0.04"
+        },
+        "ash": {
+          "value": 6.32,
+          "unit": "%",
+          "sd": 0.06,
+          "quote": "Table 1, in parenthesis (dry basis), Sawdust-shiitake: Ash 6.32 ± 0.06"
+        },
+        "carbohydrate": {
+          "value": 72.84,
+          "unit": "%",
+          "sd": 0.08,
+          "quote": "Table 1, in parenthesis (dry basis), Sawdust-shiitake: Carbohydrate 72.84 ± 0.08"
+        }
+      },
+      "record_agrees": true
+    },
+    "tabata-2006/sawdust-taste": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "method": "fruit bodies oven-dried and powdered; free amino acids by HPLC with fluorescence detection (o-phthalaldehyde); 5'-GMP by hot water extraction and HPLC with UV detection at 260 nm"
+      },
+      "rows": {
+        "alanine": {
+          "value": 1.3,
+          "unit": "mg/g",
+          "sd": 0.02,
+          "quote": "Table 2, Sawdust-shiitake: L-alanine 1.30 ± 0.02"
+        },
+        "arginine": {
+          "value": 3.41,
+          "unit": "mg/g",
+          "sd": 0.04,
+          "quote": "Table 2, Sawdust-shiitake: L-arginine 3.41 ± 0.04"
+        },
+        "aspartic_acid": {
+          "value": 0.55,
+          "unit": "mg/g",
+          "sd": 0.009,
+          "quote": "Table 2, Sawdust-shiitake: L-aspartic acid 0.55 ± 0.009"
+        },
+        "glutamic_acid": {
+          "value": 5.07,
+          "unit": "mg/g",
+          "sd": 0.13,
+          "quote": "Table 2, Sawdust-shiitake: L-glutamic acid 5.07 ± 0.13"
+        },
+        "glycine": {
+          "value": 0.67,
+          "unit": "mg/g",
+          "sd": 0.02,
+          "quote": "Table 2, Sawdust-shiitake: glycine 0.67 ± 0.02"
+        },
+        "histidine": {
+          "value": 0.5,
+          "unit": "mg/g",
+          "sd": 0.02,
+          "quote": "Table 2, Sawdust-shiitake: L-histidine 0.50 ± 0.02"
+        },
+        "isoleucine": {
+          "value": 0.25,
+          "unit": "mg/g",
+          "sd": 0.006,
+          "quote": "Table 2, Sawdust-shiitake: L-isoleucine 0.25 ± 0.006"
+        },
+        "leucine": {
+          "value": 0.28,
+          "unit": "mg/g",
+          "sd": 0.004,
+          "quote": "Table 2, Sawdust-shiitake: L-leucine 0.28 ± 0.004"
+        },
+        "lysine": {
+          "value": 1.55,
+          "unit": "mg/g",
+          "sd": 0.03,
+          "quote": "Table 2, Sawdust-shiitake: L-lysine 1.55 ± 0.03"
+        },
+        "proline": {
+          "value": 0.16,
+          "unit": "mg/g",
+          "sd": 0.01,
+          "quote": "Table 2, Sawdust-shiitake: L-proline 0.16 ± 0.01"
+        },
+        "phenylalanine": {
+          "value": 0.28,
+          "unit": "mg/g",
+          "sd": 0.005,
+          "quote": "Table 2, Sawdust-shiitake: L-phenylalanine 0.28 ± 0.005"
+        },
+        "serine": {
+          "value": 1.04,
+          "unit": "mg/g",
+          "sd": 0.03,
+          "quote": "Table 2, Sawdust-shiitake: L-serine 1.04 ± 0.03"
+        },
+        "threonine": {
+          "value": 0.87,
+          "unit": "mg/g",
+          "sd": 0.03,
+          "quote": "Table 2, Sawdust-shiitake: L-threonine 0.87 ± 0.03"
+        },
+        "tryptophan": {
+          "value": 0.1,
+          "unit": "mg/g",
+          "sd": 0.002,
+          "quote": "Table 2, Sawdust-shiitake: L-tryptophan 0.10 ± 0.002"
+        },
+        "tyrosine": {
+          "value": 0.45,
+          "unit": "mg/g",
+          "sd": 0.01,
+          "quote": "Table 2, Sawdust-shiitake: L-tyrosine 0.45 ± 0.01"
+        },
+        "valine": {
+          "value": 0.7,
+          "unit": "mg/g",
+          "sd": 0.007,
+          "quote": "Table 2, Sawdust-shiitake: L-valine 0.70 ± 0.007"
+        },
+        "total": {
+          "value": 17.18,
+          "unit": "mg/g",
+          "sd": 0.03,
+          "quote": "Table 2, Sawdust-shiitake: Total 17.18 ± 0.03"
+        },
+        "gmp": {
+          "value": 0.51,
+          "unit": "mg/g",
+          "sd": 0.01,
+          "quote": "Table 4, Sawdust-shiitake: 5'-GMP 0.51 ± 0.01"
+        }
+      },
+      "record_agrees": true
+    },
+    "tabata-2006/log-fresh": {
+      "material": "fruiting_body",
+      "basis": "fresh_weight",
+      "record": {
+        "strain_or_product": "Hokken No. 600 seed (Hokken Co., Tochigi, Japan), cultivated on logs of Quercus acutissima",
+        "protein_method": "semi-micro Kjeldahl method",
+        "nitrogen_factor": "4.53"
+      },
+      "rows": {
+        "moisture": {
+          "value": 91.32,
+          "unit": "%",
+          "sd": 0.91,
+          "quote": "Table 1, Log-shiitake: Moisture 91.32 ± 0.91"
+        },
+        "protein": {
+          "value": 1.35,
+          "unit": "%",
+          "sd": 0.013,
+          "quote": "Table 1, Log-shiitake: Protein 1.35 ± 0.013"
+        },
+        "fat": {
+          "value": 0.26,
+          "unit": "%",
+          "sd": 0.007,
+          "quote": "Table 1, Log-shiitake: Fat 0.26 ± 0.007"
+        },
+        "ash": {
+          "value": 0.48,
+          "unit": "%",
+          "sd": 0.006,
+          "quote": "Table 1, Log-shiitake: Ash 0.48 ± 0.006"
+        },
+        "carbohydrate": {
+          "value": 6.59,
+          "unit": "%",
+          "sd": 0.234,
+          "quote": "Table 1, Log-shiitake: Carbohydrate 6.59 ± 0.234"
+        }
+      },
+      "record_agrees": true
+    },
+    "tabata-2006/log-dry": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Hokken No. 600 seed (Hokken Co., Tochigi, Japan), cultivated on logs of Quercus acutissima",
+        "protein_method": "semi-micro Kjeldahl method",
+        "nitrogen_factor": "4.53"
+      },
+      "rows": {
+        "protein": {
+          "value": 15.55,
+          "unit": "%",
+          "sd": 0.14,
+          "quote": "Table 1, in parenthesis (dry basis), Log-shiitake: Protein 15.55 ± 0.14"
+        },
+        "fat": {
+          "value": 3.0,
+          "unit": "%",
+          "sd": 0.07,
+          "quote": "Table 1, in parenthesis (dry basis), Log-shiitake: Fat 3.00 ± 0.07"
+        },
+        "ash": {
+          "value": 5.53,
+          "unit": "%",
+          "sd": 0.06,
+          "quote": "Table 1, in parenthesis (dry basis), Log-shiitake: Ash 5.53 ± 0.06"
+        },
+        "carbohydrate": {
+          "value": 75.92,
+          "unit": "%",
+          "sd": 0.09,
+          "quote": "Table 1, in parenthesis (dry basis), Log-shiitake: Carbohydrate 75.92 ± 0.09"
+        }
+      },
+      "record_agrees": true
+    },
+    "tabata-2006/log-taste": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "method": "fruit bodies oven-dried and powdered; free amino acids by HPLC with fluorescence detection (o-phthalaldehyde); 5'-GMP by hot water extraction and HPLC with UV detection at 260 nm"
+      },
+      "rows": {
+        "alanine": {
+          "value": 0.77,
+          "unit": "mg/g",
+          "sd": 0.02,
+          "quote": "Table 2, Log-shiitake: L-alanine 0.77 ± 0.02"
+        },
+        "arginine": {
+          "value": 2.13,
+          "unit": "mg/g",
+          "sd": 0.04,
+          "quote": "Table 2, Log-shiitake: L-arginine 2.13 ± 0.04"
+        },
+        "aspartic_acid": {
+          "value": 0.59,
+          "unit": "mg/g",
+          "sd": 0.03,
+          "quote": "Table 2, Log-shiitake: L-aspartic acid 0.59 ± 0.03"
+        },
+        "glutamic_acid": {
+          "value": 3.03,
+          "unit": "mg/g",
+          "sd": 0.14,
+          "quote": "Table 2, Log-shiitake: L-glutamic acid 3.03 ± 0.14"
+        },
+        "glycine": {
+          "value": 0.56,
+          "unit": "mg/g",
+          "sd": 0.02,
+          "quote": "Table 2, Log-shiitake: glycine 0.56 ± 0.02"
+        },
+        "histidine": {
+          "value": 0.66,
+          "unit": "mg/g",
+          "sd": 0.01,
+          "quote": "Table 2, Log-shiitake: L-histidine 0.66 ± 0.01"
+        },
+        "isoleucine": {
+          "value": 0.21,
+          "unit": "mg/g",
+          "sd": 0.003,
+          "quote": "Table 2, Log-shiitake: L-isoleucine 0.21 ± 0.003"
+        },
+        "leucine": {
+          "value": 0.23,
+          "unit": "mg/g",
+          "sd": 0.004,
+          "quote": "Table 2, Log-shiitake: L-leucine 0.23 ± 0.004"
+        },
+        "lysine": {
+          "value": 1.94,
+          "unit": "mg/g",
+          "sd": 0.04,
+          "quote": "Table 2, Log-shiitake: L-lysine 1.94 ± 0.04"
+        },
+        "proline": {
+          "value": 0.12,
+          "unit": "mg/g",
+          "sd": 0.006,
+          "quote": "Table 2, Log-shiitake: L-proline 0.12 ± 0.006"
+        },
+        "phenylalanine": {
+          "value": 0.38,
+          "unit": "mg/g",
+          "sd": 0.006,
+          "quote": "Table 2, Log-shiitake: L-phenylalanine 0.38 ± 0.006"
+        },
+        "serine": {
+          "value": 1.21,
+          "unit": "mg/g",
+          "sd": 0.05,
+          "quote": "Table 2, Log-shiitake: L-serine 1.21 ± 0.05"
+        },
+        "threonine": {
+          "value": 1.19,
+          "unit": "mg/g",
+          "sd": 0.05,
+          "quote": "Table 2, Log-shiitake: L-threonine 1.19 ± 0.05"
+        },
+        "tryptophan": {
+          "value": 0.2,
+          "unit": "mg/g",
+          "sd": 0.007,
+          "quote": "Table 2, Log-shiitake: L-tryptophan 0.20 ± 0.007"
+        },
+        "tyrosine": {
+          "value": 0.75,
+          "unit": "mg/g",
+          "sd": 0.004,
+          "quote": "Table 2, Log-shiitake: L-tyrosine 0.75 ± 0.004"
+        },
+        "valine": {
+          "value": 0.51,
+          "unit": "mg/g",
+          "sd": 0.006,
+          "quote": "Table 2, Log-shiitake: L-valine 0.51 ± 0.006"
+        },
+        "total": {
+          "value": 14.48,
+          "unit": "mg/g",
+          "sd": 0.03,
+          "quote": "Table 2, Log-shiitake: Total 14.48 ± 0.03"
+        },
+        "gmp": {
+          "value": 0.58,
+          "unit": "mg/g",
+          "sd": 0.01,
+          "quote": "Table 4, Log-shiitake: 5'-GMP 0.58 ± 0.01"
+        }
+      },
+      "record_agrees": true
+    }
+  },
+  "facts": {}
+}

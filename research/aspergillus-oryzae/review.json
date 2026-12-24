@@ -1,0 +1,64 @@
+{
+  "rejected": {},
+  "notes": [
+    "Protein of the same strain (CBS 819.72) grown on glucose differs a lot between papers. As the sum of amino acids it is 37.9% (wang-2023, 24 h), 25.4% (rousta-2022, 48 h) and 18.4% (hoxha-2025, 48 h, half the glucose of Wang). As nitrogen times 6.25 it is 41.73% (uwineza-2023, 48 h). Growing time, medium and method all differ, and nitrogen times 6.25 also counts nitrogen that is not protein. All four stay.",
+    "Hoxha 2025 misquotes Wang 2023: its text gives 45.1% for A. oryzae and 37.9% for N. intermedia. Wang's own Table 1 has them the other way round, so 37.9% for A. oryzae is right.",
+    "Oat-grown biomass is 37% protein in rousta-2021 (Kjeldahl, factor 6.25) and 23.5% in rousta-2022 (sum of amino acids). Both were grown on 30 g/L oat flour in a 1200 L airlift reactor. The methods differ, so the two figures cannot be compared directly.",
+    "Fat in glucose-grown CBS 819.72 is 8.4% in rousta-2022 and 2.35% in uwineza-2023. Ash is 5.17% and 6.19%. Both stay. Uwineza's crude protein, crude fibre, fat and ash add up to more than 100%, which suggests that some nitrogen in the cell wall is counted twice.",
+    "Methionine: Hoxha's text says every fungus met the adult requirement when grown on grape marc. Its own Table 1 gives A. oryzae on grape marc 1.51% of amino acids, below the 1.6% required. Only the wine-lees biomass of A. oryzae met it (1.84%).",
+    "Methionine in glucose-grown CBS 819.72 is 1.48% of amino acids in hoxha-2025 and 1.06% in wang-2023. Tryptophan was not measured in any amino acid set here, so it cannot be ruled out as limiting.",
+    "The glucose-grown biomass in hoxha-2025 came from a single cultivation (n = 1). The printed ± shows repeat analysis, not variation between batches. Rousta 2022 also analysed one sample in triplicate.",
+    "The oat-grown biomass had vegetable oil added to the reactor, so its 22.8% fat should not be read as fat made by the fungus.",
+    "Aflatoxins: frisvad-2019 says A. oryzae does not produce them, and separates it from A. flavus partly on that ground. lehmbeck-2025 says wild-type strains have the potential to. One describes what cultures make, the other what they might make. Both stay.",
+    "Cyclopiazonic acid depends on the strain. Frisvad 2019, Table 3, lists NRRL 484 among the strains that produced it, and ATCC says NRRL 484 is ATCC 10124, the strain in the gamarra-castillo-2022 burger. That paper only checked for fluorescence on coconut agar, which is a screen for aflatoxins, not for cyclopiazonic acid.",
+    "Hyphal width: muller-2002 measured 3.32 µm in strain A1560 after 23 h in liquid culture. itani-2025 saw hyphae of more than 10 µm in some strains as cultures aged on agar. Strain, age and medium differ. Both stay.",
+    "The 30 µm compartment length in muller-2002 is one figure printed for three strains, of which two are engineered mutants. The paper says it holds for all three.",
+    "li-2023-koji contradicts itself on the stalk: one sentence calls the sporophore wall thin and smooth, a later one calls the stipes coarsely roughened. Only 'colourless' is safe.",
+    "Colony colour: li-2023-koji describes strain PNM003 as yellowish-green, while frisvad-2019 says the domesticated species has browner spores in mass than A. flavus. Strain and medium may explain it. Both stay.",
+    "Hardness in gamarra-castillo-2022 barely separates anything: raw and cooked, fungal and beef patties all fall between 65.49 and 66.68 N. That may be a limit of the test and not a real match with meat, so 66.47 N should not be used as proof of a meat-like texture.",
+    "The tasters in rousta-2021 were told which burger was which, so the scores are not from a blind tasting.",
+    "The FDA letter covers biomass grown with added minerals, used as a mineral source at up to 250 mg per serving. It excludes infant and baby foods and foods regulated by the US Department of Agriculture. It does not cover A. oryzae as a main protein ingredient.",
+    "The product on record is a mineral ingredient, not a protein food. Its page advertises 100% of the Daily Value of iron from under a quarter of a gram, while the FDA letter covers 25% per serving in conventional foods. The maker's home page says the products are commercially produced, but neither page gives a price or a place to buy.",
+    "Collections disagree on risk: DSMZ puts DSM 1863 in risk group 2 under German rules, while NBRC lists NBRC 30113 and NBRC 100959 at biosafety level 1."
+  ],
+  "cautions": {
+    "fda-grn-829/approval": {
+      "note": "Covers a mineral-rich powder at up to 250 mg per serving, not a protein ingredient.",
+      "ladder": false
+    },
+    "cura-ultimine-2026/iron": {
+      "note": "An iron supplement ingredient, not a protein food.",
+      "ladder": false
+    },
+    "gamarra-castillo-2022/texture": {
+      "note": "This test could not tell the patties apart: raw or cooked, fungal or meat, all fell between 65.49 and 66.68 N. It does not show a meat-like texture."
+    },
+    "gamarra-castillo-2022/study": {
+      "note": "The strain used, ATCC 10124, is on a published list of strains that made cyclopiazonic acid, a mould toxin. This paper screened only for a different one."
+    },
+    "rousta-2021/study": {
+      "note": "The tasters knew which burger was which."
+    },
+    "rousta-2021/flavour": {
+      "note": "The tasters knew which burger was which."
+    },
+    "rousta-2021/texture": {
+      "note": "The tasters knew which burger was which."
+    },
+    "maini-rekdal-2024/patty": {
+      "note": "This strain was genetically engineered."
+    },
+    "wang-2023/protein": {
+      "note": "Papers on this same strain, grown on glucose, report 18.4 to 41.73% protein. The time it grew and the way protein was counted both differ."
+    },
+    "rousta-2022/pure-composition": {
+      "note": "Papers on this same strain, grown on glucose, report 18.4 to 41.73% protein. The time it grew and the way protein was counted both differ."
+    },
+    "uwineza-2023/glucose": {
+      "note": "Papers on this same strain, grown on glucose, report 18.4 to 41.73% protein. The time it grew and the way protein was counted both differ."
+    },
+    "hoxha-2025/protein": {
+      "note": "Papers on this same strain, grown on glucose, report 18.4 to 41.73% protein. The time it grew and the way protein was counted both differ."
+    }
+  }
+}

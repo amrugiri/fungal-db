@@ -1,0 +1,211 @@
+{
+ "source": {
+  "id": "yue-2022",
+  "kind": "journal",
+  "authors": "Yue Z, Zhang W, Liu W, Xu J, Liu W, Zhang X",
+  "year": 2022,
+  "title": "Effect of Different Light Qualities and Intensities on the Yield and Quality of Facility-Grown Pleurotus eryngii",
+  "venue": "Journal of Fungi 8(12), 1244",
+  "doi": "10.3390/jof8121244",
+  "url": "https://doi.org/10.3390/jof8121244",
+  "access": "full_text",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9786600/",
+  "funding": "Science & Technology Program of Hebei (22327215D, 22326411D); Anhui Major Provincial Science & Technology Project (202203a06020002)"
+ },
+ "sets": [
+  {
+   "id": "yue-2022/white-light-composition",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 5, row 'White light', protein",
+   "record": {
+    "strain_or_product": "Strain Fengyuan No.2, grown under white light (the study's control)",
+    "protein_method": "Kjeldahl",
+    "nitrogen_factor": "4.38"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 15.96,
+     "unit": "g/100 g",
+     "sd": 0.42,
+     "quote": "White light 5.35 ± 0.10 c 15.96 ± 0.42 a 13.27 ± 0.06 b"
+    }
+   ]
+  },
+  {
+   "id": "yue-2022/white-light-amino-acids",
+   "kind": "amino_acids",
+   "material": "fruiting_body",
+   "basis": "per_100g_protein",
+   "locator": "Table 6, column 'White Light'",
+   "record": {
+    "strain_or_product": "Strain Fengyuan No.2, grown under white light (the study's control)",
+    "hydrolysis_method": "acid hydrolysis; tryptophan and cysteine not reported",
+    "note": "The 16 amino acids add up to 58.07% of protein here, but to about 83% from Table 5 of the same paper. The paper does not explain the difference. Do not multiply by the crude protein value."
+   },
+   "rows": [
+    {
+     "key": "valine",
+     "value": 3.48,
+     "unit": "%",
+     "sd": 0.03,
+     "quote": "Val | 3.48 ± 0.03 e | 3.84 ± 0.03 c | 4.40 ± 0.07 a | 4.09 ± 0.13 b | 3.68 ± 0.09 d | 5.00"
+    },
+    {
+     "key": "methionine",
+     "value": 2.25,
+     "unit": "%",
+     "sd": 0.02,
+     "quote": "Met | 2.25 ± 0.02 c | 2.38 ± 0.03 c | 2.55 ± 0.04 b | 2.25 ± 0.06 c | 2.77 ± 0.14 a | 2.20"
+    },
+    {
+     "key": "isoleucine",
+     "value": 2.71,
+     "unit": "%",
+     "sd": 0.02,
+     "quote": "Ile | 2.71 ± 0.02 e | 3.01 ± 0.03 c | 3.35 ± 0.04 a | 3.13 ± 0.06 b | 2.86 ± 0.14 d | 4.00"
+    },
+    {
+     "key": "leucine",
+     "value": 4.69,
+     "unit": "%",
+     "sd": 0,
+     "quote": "Leu | 4.69 ± 0.00 d | 5.10 ± 0.08 c | 5.91 ± 0.03 a | 5.50 ± 0.06 b | 4.65 ± 0.07 d | 7.04"
+    },
+    {
+     "key": "lysine",
+     "value": 4.43,
+     "unit": "%",
+     "sd": 0,
+     "quote": "Lys | 4.43 ± 0.00 d | 4.85 ± 0.05 b | 5.09 ± 0.10 a | 4.62 ± 0.16 c | 4.74 ± 0.11 bc | 5.44"
+    },
+    {
+     "key": "phenylalanine",
+     "value": 2.88,
+     "unit": "%",
+     "sd": 0.02,
+     "quote": "Phe | 2.88 ± 0.02 e | 3.14 ± 0.00 c | 3.47 ± 0.07 a | 3.25 ± 0.06 b | 2.97 ± 0.05 d | 2.80"
+    },
+    {
+     "key": "threonine",
+     "value": 3.16,
+     "unit": "%",
+     "sd": 0,
+     "quote": "Thr | 3.16 ± 0.00 e | 3.43 ± 0.05 c | 3.73 ± 0.07 a | 3.40 ± 0.13 b | 3.36 ± 0.12 d | 4.00"
+    },
+    {
+     "key": "aspartic_acid",
+     "value": 5.44,
+     "unit": "%",
+     "sd": 0,
+     "quote": "Asp | 5.44 ± 0.00 d | 6.06 ± 0.03 c | 7.22 ± 0.20 a | 6.67 ± 0.13 b | 5.88 ± 0.16 c | "
+    },
+    {
+     "key": "tyrosine",
+     "value": 1.49,
+     "unit": "%",
+     "sd": 0.05,
+     "quote": "Tyr | 1.49 ± 0.05 c | 1.69 ± 0.03 b | 1.53 ± 0.07 c | 1.38 ± 0.00 d | 1.97 ± 0.07 a | "
+    },
+    {
+     "key": "serine",
+     "value": 2.76,
+     "unit": "%",
+     "sd": 0,
+     "quote": "Ser | 2.76 ± 0.00 c | 3.12 ± 0.06 b | 3.13 ± 0.00 c | 2.90 ± 0.08 d | 3.30 ± 0.12 a | "
+    },
+    {
+     "key": "glutamic_acid",
+     "value": 10.73,
+     "unit": "%",
+     "sd": 0.11,
+     "quote": "Glu | 10.73 ± 0.11 b | 11.50 ± 0.16 a | 10.16 ± 0.08 c | 9.52 ± 0.03 d | 11.63 ± 0.3 a | "
+    },
+    {
+     "key": "proline",
+     "value": 2.7,
+     "unit": "%",
+     "sd": 0.07,
+     "quote": "Pro | 2.70 ± 0.07 e | 2.99 ± 0.05 c | 3.38 ± 0.10 a | 3.13 ± 0.00 b | 2.86 ± 0.08 d | "
+    },
+    {
+     "key": "glycine",
+     "value": 3.17,
+     "unit": "%",
+     "sd": 0.02,
+     "quote": "Gly | 3.17 ± 0.02 c | 3.50 ± 0.06 b | 3.76 ± 0.10 a | 3.48 ± 0.07 b | 3.39 ± 0.09 b | "
+    },
+    {
+     "key": "alanine",
+     "value": 4.04,
+     "unit": "%",
+     "sd": 0.05,
+     "quote": "Ala | 4.04 ± 0.05 d | 4.51 ± 0.00 b | 4.84 ± 0.10 a | 4.46 ± 0.09 b | 4.26 ± 0.11 c | "
+    },
+    {
+     "key": "histidine",
+     "value": 1.29,
+     "unit": "%",
+     "sd": 0.03,
+     "quote": "His | 1.29 ± 0.03 c | 1.49 ± 0.03 a | 1.44 ± 0.10 ab | 1.31 ± 0.11 bc | 1.41 ± 0.05 abc | "
+    },
+    {
+     "key": "arginine",
+     "value": 2.85,
+     "unit": "%",
+     "sd": 0.09,
+     "quote": "Arg | 2.85 ± 0.09 c | 3.48 ± 0.05 a | 4.09 ± 0.1 b | 3.84 ± 0.13 c | 3.35 ± 0.07 c | "
+    }
+   ]
+  },
+  {
+   "id": "yue-2022/white-light-eaai",
+   "kind": "protein_quality",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 7, row EAAI, column 'White Light'",
+   "record": {
+    "strain_or_product": "Strain Fengyuan No.2, grown under white light (the study's control)",
+    "reference_pattern": "FAO/WHO model, as printed in Table 6 of the paper",
+    "age_group": "not stated",
+    "digestibility_method": "none; calculated from amino acids only",
+    "subjects": "none",
+    "funding": "Hebei and Anhui provincial science programmes",
+    "note": "Worked out from seven essential amino acids; tryptophan and cysteine are missing. Not a PDCAAS."
+   },
+   "rows": [
+    {
+     "key": "essential_amino_acid_index",
+     "value": 80.16,
+     "unit": "%",
+     "quote": "EAAI 80.16 87.36 96.43 88.60 85.71; The EAAI of the samples under the five light treatments ranged from 80.16% to 96.43%"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "yue-2022/limiting",
+   "field": "limiting_amino_acid",
+   "value": "Leucine first and isoleucine second, as the authors state it; under red light their own numbers put isoleucine slightly lower. Tryptophan and cysteine were not reported",
+   "record": {
+    "reference_pattern": "FAO/WHO model, as printed in Table 6 of the paper",
+    "material": "fruiting body"
+   },
+   "quote": "The first limiting amino acid was leucine and the second limiting amino acid was isoleucine. … Ile | 2.71 ± 0.02 e | 3.01 ± 0.03 c | 3.35 ± 0.04 a | 3.13 ± 0.06 b | 2.86 ± 0.14 d | 4.00 … Leu | 4.69 ± 0.00 d | 5.10 ± 0.08 c | 5.91 ± 0.03 a | 5.50 ± 0.06 b | 4.65 ± 0.07 d | 7.04",
+   "locator": "Section 3.5, paragraph after Table 7; Table 6, rows Ile and Leu, against the FAO/WHO Model column"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Table 7, amino acid scores by amino acid",
+   "why": "the row names are shifted: 2.71/4.00 for isoleucine in Table 6 gives the 67.75 printed beside Met, and 4.69/7.04 for leucine gives the 66.62 printed beside Ile. The text (leucine first, isoleucine second) agrees with Table 6"
+  },
+  {
+   "what": "Tables 5 to 7, blue, red, far-red and sunlike light",
+   "why": "only the white-light control is recorded; protein ranged from 10.53 to 15.96 g/100 g dry across lights"
+  }
+ ]
+}

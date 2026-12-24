@@ -1,0 +1,525 @@
+{
+  "reader": "second reader (blind), claude-opus-5-6",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13334399/fullTextXML ; Table S1: https://ars.els-cdn.com/content/image/1-s2.0-S2665927126001887-mmc1.pdf",
+  "sets": {
+    "ariens-2026/biomass-child": {
+      "material": "biomass_ingredient",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "ABUNDA mycoprotein biomass (ENOUGH), Fusarium venenatum, not heat-treated for RNA reduction; strain not stated",
+        "reference_pattern": "FAO requirements of protein intake, child (3-10 years); FAO 2013 report advice cited",
+        "age_group": "children (3-10 years)",
+        "digestibility_method": "In vitro: INFOGEST 2.0 static digestion (oral amylase and gastric lipase omitted), methanol precipitation, ivTD; n = 2. The score is an in vitro DIAAS (ivDIAAS); a proxy using the mean ivTD for methionine, cysteine, tyrosine and tryptophan",
+        "subjects": "none (in vitro)",
+        "funding": "Horizon 2020 PLENITUDE project, Bio-Based Industries Joint Undertaking (BBI JU), European Union, Grant Agreement 838104; one author employed by ENOUGH BV, which provided the products"
+      },
+      "rows": {
+        "diaas": {
+          "value": 83,
+          "unit": "%",
+          "quote": "Subsequently, a simulated in vitro digestion was performed which indicated an ivTD of 79 ± 3% (Fig. 2C) and an ivDIAAS score of 83 ± 3% and 97 ± 4% for child and adult respectively.",
+          "sd": 3
+        },
+        "digestibility": {
+          "value": 79,
+          "unit": "%",
+          "quote": "Subsequently, a simulated in vitro digestion was performed which indicated an ivTD of 79 ± 3% (Fig. 2C) and an ivDIAAS score of 83 ± 3% and 97 ± 4% for child and adult respectively.",
+          "sd": 3
+        }
+      }
+    },
+    "ariens-2026/biomass-adult": {
+      "material": "biomass_ingredient",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "ABUNDA mycoprotein biomass (ENOUGH), Fusarium venenatum, not heat-treated for RNA reduction; strain not stated",
+        "reference_pattern": "FAO requirements of protein intake, adult; FAO 2013 report advice cited",
+        "age_group": "adults",
+        "digestibility_method": "In vitro: INFOGEST 2.0 static digestion (oral amylase and gastric lipase omitted), methanol precipitation, ivTD; n = 2. The score is an in vitro DIAAS (ivDIAAS); a proxy using the mean ivTD for methionine, cysteine, tyrosine and tryptophan",
+        "subjects": "none (in vitro)",
+        "funding": "Horizon 2020 PLENITUDE project, Bio-Based Industries Joint Undertaking (BBI JU), European Union, Grant Agreement 838104; one author employed by ENOUGH BV, which provided the products"
+      },
+      "rows": {
+        "diaas": {
+          "value": 97,
+          "unit": "%",
+          "quote": "Subsequently, a simulated in vitro digestion was performed which indicated an ivTD of 79 ± 3% (Fig. 2C) and an ivDIAAS score of 83 ± 3% and 97 ± 4% for child and adult respectively.",
+          "sd": 4
+        }
+      }
+    },
+    "ariens-2026/chicken-hot-child": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "Myco Chicken hot-eat (ENOUGH), 80.1% ABUNDA mycoprotein, pan-baked",
+        "reference_pattern": "FAO requirements of protein intake, child (3-10 years); FAO 2013 report advice cited",
+        "age_group": "children (3-10 years)",
+        "digestibility_method": "In vitro: INFOGEST 2.0 static digestion (oral amylase and gastric lipase omitted), methanol precipitation, ivTD; n = 2. The score is an in vitro DIAAS (ivDIAAS); a proxy using the mean ivTD for methionine, cysteine, tyrosine and tryptophan",
+        "subjects": "none (in vitro)",
+        "funding": "Horizon 2020 PLENITUDE project, Bio-Based Industries Joint Undertaking (BBI JU), European Union, Grant Agreement 838104; one author employed by ENOUGH BV, which provided the products"
+      },
+      "rows": {
+        "diaas": {
+          "value": 85,
+          "unit": "%",
+          "quote": "Child | His 85% ± 6%",
+          "sd": 6
+        },
+        "digestibility": {
+          "value": 79,
+          "unit": "%",
+          "quote": "Mycoprotein-based fish flakes were digested the least with 56% ± 4%, followed by the chicken-type meat analogues (79% ± 3% and 82% ± 4% for hot-eat and cold-eat respectively).",
+          "sd": 3
+        }
+      }
+    },
+    "ariens-2026/chicken-hot-adult": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "Myco Chicken hot-eat (ENOUGH), 80.1% ABUNDA mycoprotein, pan-baked",
+        "reference_pattern": "FAO requirements of protein intake, adult; FAO 2013 report advice cited",
+        "age_group": "adults",
+        "digestibility_method": "In vitro: INFOGEST 2.0 static digestion (oral amylase and gastric lipase omitted), methanol precipitation, ivTD; n = 2. The score is an in vitro DIAAS (ivDIAAS); a proxy using the mean ivTD for methionine, cysteine, tyrosine and tryptophan",
+        "subjects": "none (in vitro)",
+        "funding": "Horizon 2020 PLENITUDE project, Bio-Based Industries Joint Undertaking (BBI JU), European Union, Grant Agreement 838104; one author employed by ENOUGH BV, which provided the products"
+      },
+      "rows": {
+        "diaas": {
+          "value": 106,
+          "unit": "%",
+          "quote": "Adult | His 106% ± 2%",
+          "sd": 2
+        }
+      }
+    },
+    "ariens-2026/chicken-cold-child": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "Myco Chicken cold-eat (ENOUGH), 73.7% ABUNDA mycoprotein",
+        "reference_pattern": "FAO requirements of protein intake, child (3-10 years); FAO 2013 report advice cited",
+        "age_group": "children (3-10 years)",
+        "digestibility_method": "In vitro: INFOGEST 2.0 static digestion (oral amylase and gastric lipase omitted), methanol precipitation, ivTD; n = 2. The score is an in vitro DIAAS (ivDIAAS); a proxy using the mean ivTD for methionine, cysteine, tyrosine and tryptophan",
+        "subjects": "none (in vitro)",
+        "funding": "Horizon 2020 PLENITUDE project, Bio-Based Industries Joint Undertaking (BBI JU), European Union, Grant Agreement 838104; one author employed by ENOUGH BV, which provided the products"
+      },
+      "rows": {
+        "diaas": {
+          "value": 89,
+          "unit": "%",
+          "quote": "Child | His 89% ± 6%",
+          "sd": 6
+        },
+        "digestibility": {
+          "value": 82,
+          "unit": "%",
+          "quote": "Mycoprotein-based fish flakes were digested the least with 56% ± 4%, followed by the chicken-type meat analogues (79% ± 3% and 82% ± 4% for hot-eat and cold-eat respectively).",
+          "sd": 4
+        }
+      }
+    },
+    "ariens-2026/chicken-cold-adult": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "Myco Chicken cold-eat (ENOUGH), 73.7% ABUNDA mycoprotein",
+        "reference_pattern": "FAO requirements of protein intake, adult; FAO 2013 report advice cited",
+        "age_group": "adults",
+        "digestibility_method": "In vitro: INFOGEST 2.0 static digestion (oral amylase and gastric lipase omitted), methanol precipitation, ivTD; n = 2. The score is an in vitro DIAAS (ivDIAAS); a proxy using the mean ivTD for methionine, cysteine, tyrosine and tryptophan",
+        "subjects": "none (in vitro)",
+        "funding": "Horizon 2020 PLENITUDE project, Bio-Based Industries Joint Undertaking (BBI JU), European Union, Grant Agreement 838104; one author employed by ENOUGH BV, which provided the products"
+      },
+      "rows": {
+        "diaas": {
+          "value": 111,
+          "unit": "%",
+          "quote": "Adult | His 111% ± 8%",
+          "sd": 8
+        }
+      }
+    },
+    "ariens-2026/fish-flakes-child": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "Myco fish flakes (ENOUGH), 98.0% ABUNDA mycoprotein, alginate-based",
+        "reference_pattern": "FAO requirements of protein intake, child (3-10 years); FAO 2013 report advice cited",
+        "age_group": "children (3-10 years)",
+        "digestibility_method": "In vitro: INFOGEST 2.0 static digestion (oral amylase and gastric lipase omitted), methanol precipitation, ivTD; n = 2. The score is an in vitro DIAAS (ivDIAAS); a proxy using the mean ivTD for methionine, cysteine, tyrosine and tryptophan",
+        "subjects": "none (in vitro)",
+        "funding": "Horizon 2020 PLENITUDE project, Bio-Based Industries Joint Undertaking (BBI JU), European Union, Grant Agreement 838104; one author employed by ENOUGH BV, which provided the products"
+      },
+      "rows": {
+        "diaas": {
+          "value": 61,
+          "unit": "%",
+          "quote": "Child | SAA 61% ± 4%",
+          "sd": 4
+        },
+        "digestibility": {
+          "value": 56,
+          "unit": "%",
+          "quote": "Mycoprotein-based fish flakes were digested the least with 56% ± 4%, followed by the chicken-type meat analogues (79% ± 3% and 82% ± 4% for hot-eat and cold-eat respectively).",
+          "sd": 4
+        }
+      }
+    },
+    "ariens-2026/fish-flakes-adult": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "Myco fish flakes (ENOUGH), 98.0% ABUNDA mycoprotein, alginate-based",
+        "reference_pattern": "FAO requirements of protein intake, adult; FAO 2013 report advice cited",
+        "age_group": "adults",
+        "digestibility_method": "In vitro: INFOGEST 2.0 static digestion (oral amylase and gastric lipase omitted), methanol precipitation, ivTD; n = 2. The score is an in vitro DIAAS (ivDIAAS); a proxy using the mean ivTD for methionine, cysteine, tyrosine and tryptophan",
+        "subjects": "none (in vitro)",
+        "funding": "Horizon 2020 PLENITUDE project, Bio-Based Industries Joint Undertaking (BBI JU), European Union, Grant Agreement 838104; one author employed by ENOUGH BV, which provided the products"
+      },
+      "rows": {
+        "diaas": {
+          "value": 71,
+          "unit": "%",
+          "quote": "Adult | SAA 71% ± 5%",
+          "sd": 5
+        }
+      }
+    },
+    "ariens-2026/burger-child": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "Myco burger (ENOUGH), 40.0% ABUNDA mycoprotein, methylcellulose-based, pan-baked",
+        "reference_pattern": "FAO requirements of protein intake, child (3-10 years); FAO 2013 report advice cited",
+        "age_group": "children (3-10 years)",
+        "digestibility_method": "In vitro: INFOGEST 2.0 static digestion (oral amylase and gastric lipase omitted), methanol precipitation, ivTD; n = 2. The score is an in vitro DIAAS (ivDIAAS); a proxy using the mean ivTD for methionine, cysteine, tyrosine and tryptophan",
+        "subjects": "none (in vitro)",
+        "funding": "Horizon 2020 PLENITUDE project, Bio-Based Industries Joint Undertaking (BBI JU), European Union, Grant Agreement 838104; one author employed by ENOUGH BV, which provided the products"
+      },
+      "rows": {
+        "diaas": {
+          "value": 73,
+          "unit": "%",
+          "quote": "Child | SAA 73% ± 2%",
+          "sd": 2
+        },
+        "digestibility": {
+          "value": 92,
+          "unit": "%",
+          "quote": "When digested, the burger-type meat analogue was digested the most efficient with an ivTD of 92% ± 2% (Fig. 4).",
+          "sd": 2
+        }
+      }
+    },
+    "ariens-2026/burger-adult": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "Myco burger (ENOUGH), 40.0% ABUNDA mycoprotein, methylcellulose-based, pan-baked",
+        "reference_pattern": "FAO requirements of protein intake, adult; FAO 2013 report advice cited",
+        "age_group": "adults",
+        "digestibility_method": "In vitro: INFOGEST 2.0 static digestion (oral amylase and gastric lipase omitted), methanol precipitation, ivTD; n = 2. The score is an in vitro DIAAS (ivDIAAS); a proxy using the mean ivTD for methionine, cysteine, tyrosine and tryptophan",
+        "subjects": "none (in vitro)",
+        "funding": "Horizon 2020 PLENITUDE project, Bio-Based Industries Joint Undertaking (BBI JU), European Union, Grant Agreement 838104; one author employed by ENOUGH BV, which provided the products"
+      },
+      "rows": {
+        "diaas": {
+          "value": 86,
+          "unit": "%",
+          "quote": "Adult | SAA 86% ± 2%",
+          "sd": 2
+        }
+      }
+    },
+    "ariens-2026/chicken-cold-composition": {
+      "material": "test_product",
+      "basis": "fresh_weight",
+      "record": {
+        "strain_or_product": "Myco Chicken cold-eat (ENOUGH), 73.7% ABUNDA mycoprotein",
+        "protein_method": "calculated from the recipe ingredient list (Table S1); verified separately by Kjeldahl (Table S2)",
+        "nitrogen_factor": "not stated for the calculated value; 6.25 for the Kjeldahl check"
+      },
+      "rows": {
+        "energy": {
+          "value": 165,
+          "unit": "kcal/100 g",
+          "quote": "Myco Chicken cold-eat | 73.7% | 165 | 8.8 | 1.2 | 6.5 | 0.9 | 15.49 | 6.61 | 0.85"
+        },
+        "fat": {
+          "value": 8.8,
+          "unit": "g/100 g",
+          "quote": "Myco Chicken cold-eat | 73.7% | 165 | 8.8 | 1.2 | 6.5 | 0.9 | 15.49 | 6.61 | 0.85"
+        },
+        "saturated_fat": {
+          "value": 1.2,
+          "unit": "g/100 g",
+          "quote": "Myco Chicken cold-eat | 73.7% | 165 | 8.8 | 1.2 | 6.5 | 0.9 | 15.49 | 6.61 | 0.85"
+        },
+        "carbohydrate": {
+          "value": 6.5,
+          "unit": "g/100 g",
+          "quote": "Myco Chicken cold-eat | 73.7% | 165 | 8.8 | 1.2 | 6.5 | 0.9 | 15.49 | 6.61 | 0.85"
+        },
+        "sugars": {
+          "value": 0.9,
+          "unit": "g/100 g",
+          "quote": "Myco Chicken cold-eat | 73.7% | 165 | 8.8 | 1.2 | 6.5 | 0.9 | 15.49 | 6.61 | 0.85"
+        },
+        "protein": {
+          "value": 15.49,
+          "unit": "g/100 g",
+          "quote": "Myco Chicken cold-eat | 73.7% | 165 | 8.8 | 1.2 | 6.5 | 0.9 | 15.49 | 6.61 | 0.85"
+        },
+        "fibre": {
+          "value": 6.61,
+          "unit": "g/100 g",
+          "quote": "Myco Chicken cold-eat | 73.7% | 165 | 8.8 | 1.2 | 6.5 | 0.9 | 15.49 | 6.61 | 0.85"
+        }
+      }
+    },
+    "ariens-2026/chicken-hot-composition": {
+      "material": "test_product",
+      "basis": "fresh_weight",
+      "record": {
+        "strain_or_product": "Myco Chicken hot-eat (ENOUGH), 80.1% ABUNDA mycoprotein, pan-baked",
+        "protein_method": "calculated from the recipe ingredient list (Table S1); verified separately by Kjeldahl (Table S2)",
+        "nitrogen_factor": "not stated for the calculated value; 6.25 for the Kjeldahl check"
+      },
+      "rows": {
+        "energy": {
+          "value": 149,
+          "unit": "kcal/100 g",
+          "quote": "Myco Chicken hot-eat | 80.1% | 149 | 6.8 | 0.9 | 6.9 | 1.1 | 15.59 | 6.56 | 0.46"
+        },
+        "fat": {
+          "value": 6.8,
+          "unit": "g/100 g",
+          "quote": "Myco Chicken hot-eat | 80.1% | 149 | 6.8 | 0.9 | 6.9 | 1.1 | 15.59 | 6.56 | 0.46"
+        },
+        "saturated_fat": {
+          "value": 0.9,
+          "unit": "g/100 g",
+          "quote": "Myco Chicken hot-eat | 80.1% | 149 | 6.8 | 0.9 | 6.9 | 1.1 | 15.59 | 6.56 | 0.46"
+        },
+        "carbohydrate": {
+          "value": 6.9,
+          "unit": "g/100 g",
+          "quote": "Myco Chicken hot-eat | 80.1% | 149 | 6.8 | 0.9 | 6.9 | 1.1 | 15.59 | 6.56 | 0.46"
+        },
+        "sugars": {
+          "value": 1.1,
+          "unit": "g/100 g",
+          "quote": "Myco Chicken hot-eat | 80.1% | 149 | 6.8 | 0.9 | 6.9 | 1.1 | 15.59 | 6.56 | 0.46"
+        },
+        "protein": {
+          "value": 15.59,
+          "unit": "g/100 g",
+          "quote": "Myco Chicken hot-eat | 80.1% | 149 | 6.8 | 0.9 | 6.9 | 1.1 | 15.59 | 6.56 | 0.46"
+        },
+        "fibre": {
+          "value": 6.56,
+          "unit": "g/100 g",
+          "quote": "Myco Chicken hot-eat | 80.1% | 149 | 6.8 | 0.9 | 6.9 | 1.1 | 15.59 | 6.56 | 0.46"
+        }
+      }
+    },
+    "ariens-2026/burger-composition": {
+      "material": "test_product",
+      "basis": "fresh_weight",
+      "record": {
+        "strain_or_product": "Myco burger (ENOUGH), 40.0% ABUNDA mycoprotein, methylcellulose-based, pan-baked",
+        "protein_method": "calculated from the recipe ingredient list (Table S1); verified separately by Kjeldahl (Table S2)",
+        "nitrogen_factor": "not stated for the calculated value; 6.25 for the Kjeldahl check"
+      },
+      "rows": {
+        "energy": {
+          "value": 246,
+          "unit": "kcal/100 g",
+          "quote": "Myco hamburger | 40.0% | 246 | 17.4 | 6.6 | 6.8 | 0.8 | 16.15 | 5.32 | 1.39"
+        },
+        "fat": {
+          "value": 17.4,
+          "unit": "g/100 g",
+          "quote": "Myco hamburger | 40.0% | 246 | 17.4 | 6.6 | 6.8 | 0.8 | 16.15 | 5.32 | 1.39"
+        },
+        "saturated_fat": {
+          "value": 6.6,
+          "unit": "g/100 g",
+          "quote": "Myco hamburger | 40.0% | 246 | 17.4 | 6.6 | 6.8 | 0.8 | 16.15 | 5.32 | 1.39"
+        },
+        "carbohydrate": {
+          "value": 6.8,
+          "unit": "g/100 g",
+          "quote": "Myco hamburger | 40.0% | 246 | 17.4 | 6.6 | 6.8 | 0.8 | 16.15 | 5.32 | 1.39"
+        },
+        "sugars": {
+          "value": 0.8,
+          "unit": "g/100 g",
+          "quote": "Myco hamburger | 40.0% | 246 | 17.4 | 6.6 | 6.8 | 0.8 | 16.15 | 5.32 | 1.39"
+        },
+        "protein": {
+          "value": 16.15,
+          "unit": "g/100 g",
+          "quote": "Myco hamburger | 40.0% | 246 | 17.4 | 6.6 | 6.8 | 0.8 | 16.15 | 5.32 | 1.39"
+        },
+        "fibre": {
+          "value": 5.32,
+          "unit": "g/100 g",
+          "quote": "Myco hamburger | 40.0% | 246 | 17.4 | 6.6 | 6.8 | 0.8 | 16.15 | 5.32 | 1.39"
+        }
+      }
+    },
+    "ariens-2026/fish-flakes-composition": {
+      "material": "test_product",
+      "basis": "fresh_weight",
+      "record": {
+        "strain_or_product": "Myco fish flakes (ENOUGH), 98.0% ABUNDA mycoprotein, alginate-based",
+        "protein_method": "calculated from the recipe ingredient list (Table S1); verified separately by Kjeldahl (Table S2)",
+        "nitrogen_factor": "not stated for the calculated value; 6.25 for the Kjeldahl check"
+      },
+      "rows": {
+        "energy": {
+          "value": 87,
+          "unit": "kcal/100 g",
+          "quote": "Myco fish flakes | 98.0% | 87 | 1.0 | 0.2 | 8.2 | 1.1 | 12.81 | 6.90 | 0.01"
+        },
+        "fat": {
+          "value": 1,
+          "unit": "g/100 g",
+          "quote": "Myco fish flakes | 98.0% | 87 | 1.0 | 0.2 | 8.2 | 1.1 | 12.81 | 6.90 | 0.01"
+        },
+        "saturated_fat": {
+          "value": 0.2,
+          "unit": "g/100 g",
+          "quote": "Myco fish flakes | 98.0% | 87 | 1.0 | 0.2 | 8.2 | 1.1 | 12.81 | 6.90 | 0.01"
+        },
+        "carbohydrate": {
+          "value": 8.2,
+          "unit": "g/100 g",
+          "quote": "Myco fish flakes | 98.0% | 87 | 1.0 | 0.2 | 8.2 | 1.1 | 12.81 | 6.90 | 0.01"
+        },
+        "sugars": {
+          "value": 1.1,
+          "unit": "g/100 g",
+          "quote": "Myco fish flakes | 98.0% | 87 | 1.0 | 0.2 | 8.2 | 1.1 | 12.81 | 6.90 | 0.01"
+        },
+        "protein": {
+          "value": 12.81,
+          "unit": "g/100 g",
+          "quote": "Myco fish flakes | 98.0% | 87 | 1.0 | 0.2 | 8.2 | 1.1 | 12.81 | 6.90 | 0.01"
+        },
+        "fibre": {
+          "value": 6.9,
+          "unit": "g/100 g",
+          "quote": "Myco fish flakes | 98.0% | 87 | 1.0 | 0.2 | 8.2 | 1.1 | 12.81 | 6.90 | 0.01"
+        }
+      }
+    },
+    "ariens-2026/chicken-cold-protein": {
+      "material": "test_product",
+      "basis": "fresh_weight",
+      "record": {
+        "strain_or_product": "Myco Chicken cold-eat (chicken-type fillet, 73.7% ABUNDA mycoprotein, ENOUGH)",
+        "protein_method": "Kjeldahl",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": {
+        "protein": {
+          "value": 15.6,
+          "unit": "%",
+          "quote": "Table S2. Protein content of ABUNDA® mycoprotein-based meat analogues (fresh weight) as determined by Kjeldahl method and a protein conversion factor of 6.25: Myco Chicken cold-eat 73.7% 15.6 ± 0.6",
+          "sd": 0.6
+        }
+      }
+    },
+    "ariens-2026/chicken-hot-protein": {
+      "material": "test_product",
+      "basis": "fresh_weight",
+      "record": {
+        "strain_or_product": "Myco Chicken hot-eat (chicken-type fillet, 80.1% ABUNDA mycoprotein, ENOUGH)",
+        "protein_method": "Kjeldahl",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": {
+        "protein": {
+          "value": 15.8,
+          "unit": "%",
+          "quote": "Table S2. Protein content of ABUNDA® mycoprotein-based meat analogues (fresh weight) as determined by Kjeldahl method and a protein conversion factor of 6.25: Myco Chicken hot-eat 80.1% 15.8 ± 0.0",
+          "sd": 0.0
+        }
+      }
+    },
+    "ariens-2026/burger-protein": {
+      "material": "test_product",
+      "basis": "fresh_weight",
+      "record": {
+        "strain_or_product": "Myco burger (burger, 40.0% ABUNDA mycoprotein, ENOUGH)",
+        "protein_method": "Kjeldahl",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": {
+        "protein": {
+          "value": 15.1,
+          "unit": "%",
+          "quote": "Table S2. Protein content of ABUNDA® mycoprotein-based meat analogues (fresh weight) as determined by Kjeldahl method and a protein conversion factor of 6.25: Myco burger 40.0% 15.1 ± 0.2",
+          "sd": 0.2
+        }
+      }
+    },
+    "ariens-2026/fish-flakes-protein": {
+      "material": "test_product",
+      "basis": "fresh_weight",
+      "record": {
+        "strain_or_product": "Myco fish flakes (fish flakes, 98.0% ABUNDA mycoprotein, ENOUGH)",
+        "protein_method": "Kjeldahl",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": {
+        "protein": {
+          "value": 12.2,
+          "unit": "%",
+          "quote": "Table S2. Protein content of ABUNDA® mycoprotein-based meat analogues (fresh weight) as determined by Kjeldahl method and a protein conversion factor of 6.25: Myco fish flakes 98.0% 12.2 ± 0.6",
+          "sd": 0.6
+        }
+      }
+    }
+  },
+  "facts": {
+    "ariens-2026/limiting-biomass": {
+      "found": true,
+      "value": "Methionine and cysteine (the sulphur amino acids) limited the in vitro DIAAS of the biomass",
+      "record": {
+        "reference_pattern": "FAO requirements of protein intake for children (3-10 years) and adults",
+        "material": "ABUNDA mycoprotein biomass, not heat-treated for RNA reduction"
+      },
+      "quote": "The SAAs methionine and cysteine were rate limiting the ivDIAAS score (Table 1).",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    },
+    "ariens-2026/limiting-products": {
+      "found": true,
+      "value": "Histidine for the chicken-type analogues; sulphur amino acids for the fish and burger types",
+      "record": {
+        "reference_pattern": "FAO requirements of protein intake for children (3-10 years) and adults",
+        "material": "mycoprotein-based meat analogues made with ABUNDA mycoprotein"
+      },
+      "quote": "After digestion, the rate limiting AA for the chicken-type meat analogues was histidine while for the fish and burger-type product analogues this was the SAA group (Table 2).",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    },
+    "ariens-2026/study": {
+      "found": true,
+      "value": "Four meat analogues made with ABUNDA mycoprotein (cold-eat and hot-eat chicken filet, burger, fish flakes) compared in vitro with their animal counterparts for protein digestibility, ivDIAAS and colonic fermentation",
+      "record": {
+        "product_type": "chicken-type filet (cold-eat and hot-eat), burger, fish flakes",
+        "form_used": "ABUNDA mycoprotein biomass from F. venenatum (printed 'Fusarium venetatum' in Materials)",
+        "inclusion_level": "73.7% (chicken cold-eat), 80.1% (chicken hot-eat), 40.0% (burger), 98.0% (fish flakes)",
+        "main_result": "ivDIAAS slightly lower than the animal counterparts; both chicken-type products met the FAO requirement for adults but not children; fish flakes and burger met it for neither"
+      },
+      "quote": "Mycoprotein-based meat analogues displayed slightly lower ivDIAAS values than their animal-derived counterparts, with only fish- and burger-type analogues failing to meet FAO protein intake requirements for both children and adults.",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    }
+  }
+}

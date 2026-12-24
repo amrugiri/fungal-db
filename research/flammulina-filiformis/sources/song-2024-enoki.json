@@ -1,0 +1,63 @@
+{
+ "source": {
+  "id": "song-2024-enoki",
+  "kind": "journal",
+  "authors": "Song W, Sun M, Lu H, Wang S, Wang R, Shang X, Feng T",
+  "year": 2024,
+  "title": "Variations in key aroma compounds and aroma profiles in yellow and white cultivars of Flammulina filiformis based on gas chromatography-mass spectrometry-olfactometry, aroma recombination, and omission experiments coupled with odor threshold concentrations",
+  "venue": "Foods 13(5), 684",
+  "doi": "10.3390/foods13050684",
+  "url": "https://doi.org/10.3390/foods13050684",
+  "access": "full_text",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10931242/",
+  "funding": "Shanghai Agricultural Science and Technology project (21N11900300); publication fee paid by the Shanghai Academy of Agricultural Sciences"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "song-2024-enoki/white-yellow",
+   "field": "flavour",
+   "value": "The leading aroma note was sweet in the yellow cultivars and green in the white one",
+   "record": {
+    "material": "fruiting body, one white and two yellow cultivars",
+    "how_judged": "ten trained assessors, with GC-MS-olfactometry"
+   },
+   "quote": "Finally, the dominant aroma characteristic was “sweet” for the yellow strain, while it was “green” for the white strain.",
+   "locator": "Abstract; section 2.5 for the panel"
+  },
+  {
+   "id": "song-2024-enoki/octanone",
+   "field": "aroma_compound",
+   "value": "3-Octanone (butter, herb, sweet, mushroom): FD 512 in yellow cultivar F2, 4 in the white cultivar",
+   "record": {
+    "material": "fruiting body, one white and two yellow cultivars",
+    "method": "GC-MS-olfactometry; flavour dilution (FD) factor"
+   },
+   "quote": " | D2 | 3-octanone | 1269 | butter, herb, sweet, mushroom |  | 512 | 4 | MS, O, RI",
+   "locator": "Table 1, row D2"
+  },
+  {
+   "id": "song-2024-enoki/octanol",
+   "field": "aroma_compound",
+   "value": "3-Octanol (mushroom): FD 512 in yellow cultivar F2, 1 in the white cultivar",
+   "record": {
+    "material": "fruiting body, one white and two yellow cultivars",
+    "method": "GC-MS-olfactometry; flavour dilution (FD) factor"
+   },
+   "quote": " | B11 | 3-octanol | 1261 | mushroom |  | 512 | 1 | MS, O, RI",
+   "locator": "Table 1, row B11"
+  },
+  {
+   "id": "song-2024-enoki/pentenol",
+   "field": "aroma_compound",
+   "value": "2-Penten-1-ol (green): FD 32, found only in the white cultivar",
+   "record": {
+    "material": "fruiting body, one white and two yellow cultivars",
+    "method": "GC-MS-olfactometry; flavour dilution (FD) factor"
+   },
+   "quote": " | B18 | 2-penten-1-ol | 1333 | green |  |  | 32 | MS, O, RI",
+   "locator": "Table 1, row B18"
+  }
+ ],
+ "rejected": []
+}

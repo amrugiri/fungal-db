@@ -1,0 +1,73 @@
+{
+ "reader": "verifier (blind second reader)",
+ "read_at": "https://scialert.net/fulltext/?doi=pjbs.2007.3006.3009",
+ "sets": {
+  "abdollahzadeh-2007/wild-iran-size": {
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "record": {
+    "strain_or_product": "fourteen wild populations of the Pleurotus eryngii species-complex, Kurdistan region of Iran",
+    "conditions": "wild, growing on Umbellifers (Ferula, Pimpinella, Prangos), collected 2003-2005",
+    "method": "microscopic features measured with an Olympus BH2 microscope on tissue rehydrated in L4 or KOH 5%; method for cap and stem size not stated"
+   },
+   "rows": {
+    "cap_diameter": {
+     "value": null,
+     "min": 3,
+     "max": 12,
+     "unit": "cm",
+     "quote": "Pileus 3-12 cm, convex then flat, finally centrally depressed"
+    },
+    "stem_length": {
+     "value": null,
+     "min": 4,
+     "max": 7,
+     "unit": "cm",
+     "quote": "Stipe 4-7×1-2.5 cm, sturdy, filled and firm, irregularly cylindrical, attenuate at the base, sometimes radiating, central to eccentric, concolorous with the cap, then smooth and glabrous"
+    },
+    "stem_diameter": {
+     "value": null,
+     "min": 1,
+     "max": 2.5,
+     "unit": "cm",
+     "quote": "Stipe 4-7×1-2.5 cm, sturdy, filled and firm, irregularly cylindrical, attenuate at the base, sometimes radiating, central to eccentric, concolorous with the cap, then smooth and glabrous"
+    },
+    "basidium_width": {
+     "value": null,
+     "min": 6,
+     "max": 12,
+     "unit": "μm",
+     "quote": "Basidia club-shaped, 4-strigmata, 6-12×25-50 μm."
+    },
+    "basidium_length": {
+     "value": null,
+     "min": 25,
+     "max": 50,
+     "unit": "μm",
+     "quote": "Basidia club-shaped, 4-strigmata, 6-12×25-50 μm."
+    }
+   },
+   "record_agrees": true
+  }
+ },
+ "facts": {
+  "abdollahzadeh-2007/gills": {
+   "found": true,
+   "value": "Gills thick, white, curved (arcuate), mixed with short gills (lamellulae), deeply decurrent; no gill length given",
+   "quote": "Lamellae thick, white, arcuate, mixed by lamellulae, deeply decurrent.",
+   "agrees": true
+  },
+  "abdollahzadeh-2007/stem": {
+   "found": true,
+   "value": "Stem sturdy, filled and firm, irregularly cylindrical, narrowing at the base",
+   "quote": "Stipe 4-7χ1-2.5 cm, sturdy, filled and firm, irregularly cylindrical, attenuate at the base",
+   "agrees": true
+  },
+  "abdollahzadeh-2007/basidia": {
+   "found": true,
+   "value": "Basidia club-shaped, with four sterigmata",
+   "quote": "Basidia club-shaped, 4-strigmata, 6-12χ25-50 μm.",
+   "agrees": true
+  }
+ }
+}

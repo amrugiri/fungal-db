@@ -1,0 +1,122 @@
+{
+ "source": {
+  "id": "stefanello-2015",
+  "kind": "journal",
+  "authors": "Stefanello FS, Cavalheiro CP, Ludtke FL, Silva MS, Fries LLM, Kubota EH",
+  "year": 2015,
+  "title": "Oxidative and microbiological stability of fresh pork sausage with added sun mushroom powder",
+  "venue": "Ciência e Agrotecnologia 39(4):381-389",
+  "doi": "10.1590/s1413-70542015000400009",
+  "url": "https://doi.org/10.1590/s1413-70542015000400009",
+  "access": "full_text",
+  "read_at": "https://www.scielo.br/j/cagro/a/TGTCxDLqdhrQWT9CZsSvRff/?format=pdf&lang=en",
+  "funding": null
+ },
+ "sets": [
+  {
+   "id": "stefanello-2015/sausage-4",
+   "kind": "composition",
+   "material": "test_product",
+   "basis": "fresh_weight",
+   "locator": "Table 1, column 4.0% SP",
+   "record": {
+    "strain_or_product": "Raw pork sausage with 4% sun mushroom powder (dried immature Agaricus blazei)",
+    "protein_method": "Kjeldahl",
+    "nitrogen_factor": "not stated"
+   },
+   "rows": [
+    {
+     "key": "moisture",
+     "value": 57.77,
+     "unit": "g(%)",
+     "sd": 0.94,
+     "quote": "Moisture g(%) 61.21 ± 0.71a 58.75 ± 0.85ab 58.60 ± 0.43ab 57.77 ± 0.94b"
+    },
+    {
+     "key": "protein",
+     "value": 20.69,
+     "unit": "g(%)",
+     "sd": 1.52,
+     "quote": "Protein g(%) 18.07 ± 1.30b 18.98 ± 0.80ab 21.18 ± 1.60a 20.69 ± 1.52a"
+    },
+    {
+     "key": "ash",
+     "value": 3.86,
+     "unit": "g(%)",
+     "sd": 0.27,
+     "quote": "Ash g(%) 3.70 ± 0.18a 3.49 ± 0.25a 3.73 ± 0.17a 3.86 ± 0.27a"
+    },
+    {
+     "key": "fat",
+     "value": 13.88,
+     "unit": "g(%)",
+     "sd": 0.9,
+     "quote": "Fat g(%) 12.71 ± 1.32a 12.34 ± 1.33a 12.67 ± 0.67a 13.88 ± 0.90a"
+    }
+   ]
+  },
+  {
+   "id": "stefanello-2015/sausage-control",
+   "kind": "composition",
+   "material": "test_product",
+   "basis": "fresh_weight",
+   "locator": "Table 1, column 0% SP",
+   "record": {
+    "strain_or_product": "Raw pork sausage with no mushroom (control)",
+    "protein_method": "Kjeldahl",
+    "nitrogen_factor": "not stated"
+   },
+   "rows": [
+    {
+     "key": "moisture",
+     "value": 61.21,
+     "unit": "g(%)",
+     "sd": 0.71,
+     "quote": "Moisture g(%) 61.21 ± 0.71a 58.75 ± 0.85ab 58.60 ± 0.43ab 57.77 ± 0.94b"
+    },
+    {
+     "key": "protein",
+     "value": 18.07,
+     "unit": "g(%)",
+     "sd": 1.3,
+     "quote": "Protein g(%) 18.07 ± 1.30b 18.98 ± 0.80ab 21.18 ± 1.60a 20.69 ± 1.52a"
+    },
+    {
+     "key": "ash",
+     "value": 3.7,
+     "unit": "g(%)",
+     "sd": 0.18,
+     "quote": "Ash g(%) 3.70 ± 0.18a 3.49 ± 0.25a 3.73 ± 0.17a 3.86 ± 0.27a"
+    },
+    {
+     "key": "fat",
+     "value": 12.71,
+     "unit": "g(%)",
+     "sd": 1.32,
+     "quote": "Fat g(%) 12.71 ± 1.32a 12.34 ± 1.33a 12.67 ± 0.67a 13.88 ± 0.90a"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "stefanello-2015/sausage",
+   "field": "analogue_study",
+   "value": "Raw pork sausage with 1, 2 or 4% sun mushroom powder (a meat product, not a meat-free analogue)",
+   "record": {
+    "product_type": "pork sausage",
+    "form_used": "powder of dried immature mushrooms",
+    "inclusion_level": "1.0, 2.0 and 4.0%",
+    "main_result": "The fat oxidised more slowly over 35 days at 4°C, and the sausage became darker and less red; it was not tasted"
+   },
+   "quote": "The color of the products was of a decreased redness … It is concluded that sun mushroom was effective in terms of the oxidative stability of pork sausage when added in powdered form at concentrations of 1.0%, 2.0% and 4.0%.",
+   "locator": "Abstract; Tables 3 and 4"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Columns 1.0% and 2.0%",
+   "why": "Between the control and 4% samples, which are kept"
+  }
+ ]
+}

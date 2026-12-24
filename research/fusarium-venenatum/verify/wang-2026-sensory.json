@@ -1,0 +1,446 @@
+{
+  "reader": "second reader (blind), claude-opus-5-6",
+  "read_at": "publisher PDF, supplied by the owner through library access",
+  "sets": {
+    "wang-2026-sensory/texture-raw": {
+      "material": "biomass_ingredient",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "fermenter-grown biomass held at 60 °C for 20-30 min to degrade RNA, centrifuged, filtered, cooled and transported frozen at -20 °C; not cooked (FP)",
+        "instrument": "TMS-Pro Food texture analyzer (FTC, America), cylindrical probe (TMS 25.4 mm Perspex)",
+        "test_settings": "Texture profile analysis; samples 20 × 20 × 10 mm compressed to 50% deformation; pre-test speed 60 mm/min, test speed 1.0 mm/s, trigger force 6 g, post-test speed 5 mm/s, temperature 25 °C",
+        "comparison_samples": "soy protein (SP), cooked soy protein (CSP), cooked pork (CP), and the other F. venenatum sample (FP or CFP)"
+      },
+      "rows": {
+        "hardness": {
+          "value": 61.04,
+          "unit": "N",
+          "sd": 8.84,
+          "quote": "FP 61.04 ± 8.84a 3.29 ± 0.23b 23.71 ± 5.17a 78.63 ± 21.43b"
+        },
+        "springiness": {
+          "value": 3.29,
+          "unit": "mm",
+          "sd": 0.23,
+          "quote": "FP 61.04 ± 8.84a 3.29 ± 0.23b 23.71 ± 5.17a 78.63 ± 21.43b"
+        },
+        "gumminess": {
+          "value": 23.71,
+          "unit": "N",
+          "sd": 5.17,
+          "quote": "FP 61.04 ± 8.84a 3.29 ± 0.23b 23.71 ± 5.17a 78.63 ± 21.43b"
+        },
+        "chewiness": {
+          "value": 78.63,
+          "unit": "N",
+          "sd": 21.43,
+          "quote": "FP 61.04 ± 8.84a 3.29 ± 0.23b 23.71 ± 5.17a 78.63 ± 21.43b"
+        }
+      }
+    },
+    "wang-2026-sensory/texture-cooked": {
+      "material": "biomass_ingredient",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "fermenter-grown biomass held at 60 °C for 20-30 min to degrade RNA, centrifuged, filtered, cooled and transported frozen at -20 °C; then steamed, removed from the steamer after 10 min (CFP)",
+        "instrument": "TMS-Pro Food texture analyzer (FTC, America), cylindrical probe (TMS 25.4 mm Perspex)",
+        "test_settings": "Texture profile analysis; samples 20 × 20 × 10 mm compressed to 50% deformation; pre-test speed 60 mm/min, test speed 1.0 mm/s, trigger force 6 g, post-test speed 5 mm/s, temperature 25 °C",
+        "comparison_samples": "soy protein (SP), cooked soy protein (CSP), cooked pork (CP), and the other F. venenatum sample (FP or CFP)"
+      },
+      "rows": {
+        "hardness": {
+          "value": 49.17,
+          "unit": "N",
+          "sd": 5.69,
+          "quote": "CFP 49.17 ± 5.69ab 3.35 ± 0.35b 23.47 ± 0.86a 78.70 ± 8.77b"
+        },
+        "springiness": {
+          "value": 3.35,
+          "unit": "mm",
+          "sd": 0.35,
+          "quote": "CFP 49.17 ± 5.69ab 3.35 ± 0.35b 23.47 ± 0.86a 78.70 ± 8.77b"
+        },
+        "gumminess": {
+          "value": 23.47,
+          "unit": "N",
+          "sd": 0.86,
+          "quote": "CFP 49.17 ± 5.69ab 3.35 ± 0.35b 23.47 ± 0.86a 78.70 ± 8.77b"
+        },
+        "chewiness": {
+          "value": 78.7,
+          "unit": "N",
+          "sd": 8.77,
+          "quote": "CFP 49.17 ± 5.69ab 3.35 ± 0.35b 23.47 ± 0.86a 78.70 ± 8.77b"
+        }
+      }
+    },
+    "wang-2026-sensory/composition": {
+      "material": "biomass_ingredient",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Fusarium venenatum TB01 (CGMCC No. 20740), biomass from the Tianjin Institute of Industrial Biotechnology. The paper calls it \"wet fruiting body\" and does not state the basis; read as dry weight because the four figures sum to about 94% while Table S1 gives 65.04% moisture",
+        "protein_method": "not stated",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "protein": {
+          "value": 58.6,
+          "unit": "%",
+          "quote": "Its composition comprised 58.60% protein, 29.94% dietary fiber, 4.39% lipids, and 1.10% carbohydrates."
+        },
+        "fibre": {
+          "value": 29.94,
+          "unit": "%",
+          "quote": "Its composition comprised 58.60% protein, 29.94% dietary fiber, 4.39% lipids, and 1.10% carbohydrates."
+        },
+        "fat": {
+          "value": 4.39,
+          "unit": "%",
+          "quote": "Its composition comprised 58.60% protein, 29.94% dietary fiber, 4.39% lipids, and 1.10% carbohydrates."
+        },
+        "carbohydrate": {
+          "value": 1.1,
+          "unit": "%",
+          "quote": "Its composition comprised 58.60% protein, 29.94% dietary fiber, 4.39% lipids, and 1.10% carbohydrates."
+        }
+      }
+    },
+    "wang-2026-sensory/moisture-raw": {
+      "material": "biomass_ingredient",
+      "basis": "fresh_weight",
+      "record": {
+        "strain_or_product": "Fusarium venenatum TB01 (CGMCC No. 20740), biomass from the Tianjin Institute of Industrial Biotechnology; fermenter-grown biomass held at 60 °C for 20-30 min to degrade RNA, centrifuged, filtered, cooled and transported frozen at -20 °C; not cooked (FP). Moisture by GB 5009.3–2016",
+        "protein_method": "not applicable (moisture only)",
+        "nitrogen_factor": "not applicable (moisture only)"
+      },
+      "rows": {
+        "moisture": {
+          "value": 65.04,
+          "unit": "%",
+          "sd": 3.84,
+          "quote": "FP 65.04±3.84a"
+        }
+      }
+    },
+    "wang-2026-sensory/moisture-cooked": {
+      "material": "biomass_ingredient",
+      "basis": "fresh_weight",
+      "record": {
+        "strain_or_product": "Fusarium venenatum TB01 (CGMCC No. 20740), biomass from the Tianjin Institute of Industrial Biotechnology; fermenter-grown biomass held at 60 °C for 20-30 min to degrade RNA, centrifuged, filtered, cooled and transported frozen at -20 °C; then steamed, removed from the steamer after 10 min (CFP). Moisture by GB 5009.3–2016",
+        "protein_method": "not applicable (moisture only)",
+        "nitrogen_factor": "not applicable (moisture only)"
+      },
+      "rows": {
+        "moisture": {
+          "value": 70.17,
+          "unit": "%",
+          "sd": 3.69,
+          "quote": "CFP 70.17±3.69a"
+        }
+      }
+    },
+    "wang-2026-sensory/free-amino-raw": {
+      "material": "biomass_ingredient",
+      "basis": "not_applicable",
+      "record": {
+        "method": "Free amino acids: 2 g of powdered sample extracted with 10% sulphosalicylic acid and 5% trichloroacetic acid, filtered (0.22 μm), quantified with a 30+ Amino Acid Analyzer (Biochrom); mean ± standard deviation, n = 3. Basis not stated: the paper says \"powdered sample\" but not whether µg/g is per dry or fresh weight"
+      },
+      "rows": {
+        "glycine": {
+          "value": 37.75,
+          "unit": "µg/g",
+          "sd": 1.19,
+          "quote": "Glycine 37.75 ± 1.19d 32.49 ± 2.79d"
+        },
+        "alanine": {
+          "value": 690.62,
+          "unit": "µg/g",
+          "sd": 73.62,
+          "quote": "Alanine 690.62 ± 73.62b 533.34 ± 30.65c"
+        },
+        "ornithine": {
+          "value": 460.5,
+          "unit": "µg/g",
+          "sd": 57.13,
+          "quote": "Ornithine 460.5 ± 57.13a 501.2 ± 139.01a"
+        },
+        "valine": {
+          "value": 89.55,
+          "unit": "µg/g",
+          "sd": 8.45,
+          "quote": "Valine 89.55 ± 8.45d /"
+        },
+        "cysteine": {
+          "value": 186.16,
+          "unit": "µg/g",
+          "sd": 49.03,
+          "quote": "Cysteine 186.16 ± 49.03c 349.41 ± 308.64c"
+        },
+        "isoleucine": {
+          "value": 144.48,
+          "unit": "µg/g",
+          "sd": 22.92,
+          "quote": "Isoleucine 144.48 ± 22.92c 147.09 ± 28.08c"
+        },
+        "leucine": {
+          "value": 241,
+          "unit": "µg/g",
+          "sd": 29.95,
+          "quote": "Leucine 241 ± 29.95c 159.58 ± 32.44d"
+        },
+        "lysine": {
+          "value": 682.22,
+          "unit": "µg/g",
+          "sd": 38.5,
+          "quote": "Lysine 682.22 ± 38.5b 655.47 ± 221.55bc"
+        },
+        "arginine": {
+          "value": 1698.67,
+          "unit": "µg/g",
+          "sd": 51.37,
+          "quote": "Arginine 1698.67 ± 51.37b 2149.48 ± 1538.07b"
+        },
+        "tryptophan": {
+          "value": null,
+          "text": "not detected",
+          "unit": "µg/g",
+          "quote": "Tryptophan / /"
+        },
+        "methionine": {
+          "value": null,
+          "text": "not detected",
+          "unit": "µg/g",
+          "quote": "Methionine / /"
+        },
+        "tyrosine": {
+          "value": null,
+          "text": "not detected",
+          "unit": "µg/g",
+          "quote": "Tyrosine / /"
+        },
+        "phenylalanine": {
+          "value": null,
+          "text": "not detected",
+          "unit": "µg/g",
+          "quote": "Phenylalanine / /"
+        }
+      }
+    },
+    "wang-2026-sensory/free-amino-cooked": {
+      "material": "biomass_ingredient",
+      "basis": "not_applicable",
+      "record": {
+        "method": "Free amino acids: 2 g of powdered sample extracted with 10% sulphosalicylic acid and 5% trichloroacetic acid, filtered (0.22 μm), quantified with a 30+ Amino Acid Analyzer (Biochrom); mean ± standard deviation, n = 3. Basis not stated: the paper says \"powdered sample\" but not whether µg/g is per dry or fresh weight"
+      },
+      "rows": {
+        "glycine": {
+          "value": 32.49,
+          "unit": "µg/g",
+          "sd": 2.79,
+          "quote": "Glycine 37.75 ± 1.19d 32.49 ± 2.79d"
+        },
+        "alanine": {
+          "value": 533.34,
+          "unit": "µg/g",
+          "sd": 30.65,
+          "quote": "Alanine 690.62 ± 73.62b 533.34 ± 30.65c"
+        },
+        "ornithine": {
+          "value": 501.2,
+          "unit": "µg/g",
+          "sd": 139.01,
+          "quote": "Ornithine 460.5 ± 57.13a 501.2 ± 139.01a"
+        },
+        "valine": {
+          "value": null,
+          "text": "not detected",
+          "unit": "µg/g",
+          "quote": "Valine 89.55 ± 8.45d /"
+        },
+        "cysteine": {
+          "value": 349.41,
+          "unit": "µg/g",
+          "sd": 308.64,
+          "quote": "Cysteine 186.16 ± 49.03c 349.41 ± 308.64c"
+        },
+        "isoleucine": {
+          "value": 147.09,
+          "unit": "µg/g",
+          "sd": 28.08,
+          "quote": "Isoleucine 144.48 ± 22.92c 147.09 ± 28.08c"
+        },
+        "leucine": {
+          "value": 159.58,
+          "unit": "µg/g",
+          "sd": 32.44,
+          "quote": "Leucine 241 ± 29.95c 159.58 ± 32.44d"
+        },
+        "lysine": {
+          "value": 655.47,
+          "unit": "µg/g",
+          "sd": 221.55,
+          "quote": "Lysine 682.22 ± 38.5b 655.47 ± 221.55bc"
+        },
+        "arginine": {
+          "value": 2149.48,
+          "unit": "µg/g",
+          "sd": 1538.07,
+          "quote": "Arginine 1698.67 ± 51.37b 2149.48 ± 1538.07b"
+        },
+        "tryptophan": {
+          "value": null,
+          "text": "not detected",
+          "unit": "µg/g",
+          "quote": "Tryptophan / /"
+        },
+        "methionine": {
+          "value": null,
+          "text": "not detected",
+          "unit": "µg/g",
+          "quote": "Methionine / /"
+        },
+        "tyrosine": {
+          "value": null,
+          "text": "not detected",
+          "unit": "µg/g",
+          "quote": "Tyrosine / /"
+        },
+        "phenylalanine": {
+          "value": null,
+          "text": "not detected",
+          "unit": "µg/g",
+          "quote": "Phenylalanine / /"
+        }
+      }
+    },
+    "wang-2026-sensory/hyphae": {
+      "material": "biomass_ingredient",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "Fusarium venenatum TB01 (CGMCC No. 20740), biomass from the Tianjin Institute of Industrial Biotechnology",
+        "conditions": "fermenter-grown biomass held at 60 °C for 20-30 min to degrade RNA, centrifuged, filtered, cooled and transported frozen at -20 °C; not cooked (FP)",
+        "method": "Scanning electron microscopy (SU8010, Hitachi), gold-coated powdered sample; number of hyphae measured not stated, and Fig. 2 marks 2.93 μm on a single hypha"
+      },
+      "rows": {
+        "hypha_diameter": {
+          "value": 2.93,
+          "unit": "µm",
+          "quote": "As shown in Fig. 2, FP exhibited a typical irregularly intertwined filamentous network, in which abundant hyphae formed a dense three-dimensional mycelial architecture with an average diameter of 2.93 μm."
+        }
+      }
+    }
+  },
+  "facts": {
+    "wang-2026-sensory/octenol": {
+      "found": true,
+      "value": "1-Octen-3-ol: 6.81 ±1.08 ng/g uncooked (FP), 2.22 ±2.36 ng/g steamed (CFP); described as mushroom, earthy",
+      "record": {
+        "material": "F. venenatum TB01 protein (biomass), uncooked and steamed 10 min",
+        "method": "HS-SPME-GC-MS, internal standard 2-methyl-3-heptanone, triplicate"
+      },
+      "quote": "1-Octen-3-ol 1454 mushroom, earthy 0.005 RI, MS 6.81 ± 1.08cd 2.22 ± 2.36d",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    },
+    "wang-2026-sensory/methylheptanol": {
+      "found": true,
+      "value": "2-Heptanol, 6-methyl-: 21.88 ±3.78 ng/g uncooked (FP), 11.93 ±7.55 ng/g steamed (CFP); described as waxy",
+      "record": {
+        "material": "F. venenatum TB01 protein (biomass), uncooked and steamed 10 min",
+        "method": "HS-SPME-GC-MS, internal standard 2-methyl-3-heptanone, triplicate"
+      },
+      "quote": "2-Heptanol, 6-methyl- 1376 waxy 0.40 RI, MS 21.88 ± 3.78b 11.93 ± 7.55a",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    },
+    "wang-2026-sensory/benzaldehyde": {
+      "found": true,
+      "value": "Benzaldehyde: 15.71 ±1.76 ng/g uncooked (FP), 9.79 ±5.94 ng/g steamed (CFP); described as almond",
+      "record": {
+        "material": "F. venenatum TB01 protein (biomass), uncooked and steamed 10 min",
+        "method": "HS-SPME-GC-MS, internal standard 2-methyl-3-heptanone, triplicate"
+      },
+      "quote": "Benzaldehyde 1538 almond 2.4 RI, MS 15.71 ± 1.76c 9.79 ± 5.94c",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    },
+    "wang-2026-sensory/nonanal": {
+      "found": true,
+      "value": "Nonanal: 11.57 ±3.93 ng/g uncooked (FP), 7.32 ±4.54 ng/g steamed (CFP); described as fatty",
+      "record": {
+        "material": "F. venenatum TB01 protein (biomass), uncooked and steamed 10 min",
+        "method": "HS-SPME-GC-MS, internal standard 2-methyl-3-heptanone, triplicate"
+      },
+      "quote": "Nonanal 1401 fatty 0.32 RI, MS 11.57 ± 3.93b 7.32 ± 4.54b",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    },
+    "wang-2026-sensory/hexanal": {
+      "found": true,
+      "value": "Hexanal: 8.1 ±1.64 ng/g uncooked (FP), 2.59 ±1.93 ng/g steamed (CFP); described as grassy",
+      "record": {
+        "material": "F. venenatum TB01 protein (biomass), uncooked and steamed 10 min",
+        "method": "HS-SPME-GC-MS, internal standard 2-methyl-3-heptanone, triplicate"
+      },
+      "quote": "Hexanal 1087 grassy 0.32 RI, MS 8.1 ± 1.64c 2.59 ± 1.93c",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    },
+    "wang-2026-sensory/octanal": {
+      "found": true,
+      "value": "Octanal: 1.67 ±0.7 ng/g uncooked (FP), 1.01 ±0.53 ng/g steamed (CFP); described as Aldehydic, fatty",
+      "record": {
+        "material": "F. venenatum TB01 protein (biomass), uncooked and steamed 10 min",
+        "method": "HS-SPME-GC-MS, internal standard 2-methyl-3-heptanone, triplicate"
+      },
+      "quote": "Octanal 1296 Aldehydic, fatty 0.052 RI, MS 1.67 ± 0.7b 1.01 ± 0.53b",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    },
+    "wang-2026-sensory/smell": {
+      "found": true,
+      "value": "Relatively low overall odor intensity with mushroom aroma dominant; stays a mild mushroom aroma after steaming",
+      "record": {
+        "material": "F. venenatum TB01 protein (FP), uncooked, and steamed (CFP)",
+        "how_judged": "quantitative descriptive analysis by 12 panelists (six men, six women, aged 22-28), 10-point scale (0-9)"
+      },
+      "quote": "FP exhibited relatively low overall odor intensity, with mushroom aroma as the dominant sensory attribute.",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    },
+    "wang-2026-sensory/chew": {
+      "found": true,
+      "value": "Highest hardness of all samples, but chewiness significantly lower than cooked pork",
+      "record": {
+        "material": "F. venenatum TB01 protein, uncooked (FP)",
+        "how_judged": "instrument: texture profile analysis (TMS-Pro)"
+      },
+      "quote": "Although FP had the highest hardness among all samples, its chewiness was still significantly lower than that of CP.",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    },
+    "wang-2026-sensory/strain": {
+      "found": true,
+      "value": "F. venenatum TB01, isolated by the Tianjin Institute of Industrial Biotechnology, Chinese Academy of Sciences, deposited as CGMCC No. 20740",
+      "record": {
+        "collection": "General Microbiology Center of the China Culture Collection for Microorganisms (CGMCC)",
+        "number": "CGMCC No. 20740",
+        "used_for": "source of the F. venenatum protein whose texture and odour were compared with soy protein and pork"
+      },
+      "quote": "The accession number is CGMCC No. 20740.",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    },
+    "wang-2026-sensory/production": {
+      "found": true,
+      "value": "Flask culture, then fermenter; held at 60 C for 20-30 min to degrade RNA; centrifuged, filtered, cooled, moved frozen at -20 C",
+      "record": {
+        "form": "wet biomass (the paper writes 'wet fruiting body')",
+        "process": "flask then fermenter; 60 C 20-30 min; centrifugation and filtration; cooling; -20 C"
+      },
+      "quote": "After completion of the large-scale cultivation, the temperature was adjusted to 60 ◦C and maintained for 20–30 min to induce RNA degradation.",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    }
+  }
+}

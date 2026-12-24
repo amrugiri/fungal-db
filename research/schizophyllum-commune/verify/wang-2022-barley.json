@@ -1,0 +1,29 @@
+{
+  "reader": "verifier-a (Claude), blind second reading",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9778070/fullTextXML",
+  "sets": {},
+  "facts": {
+    "wang-2022-barley/barley": {
+      "found": true,
+      "value": "Highland barley fermented with S. commune at 25 °C for 12 days, dried and ground; heavy sour and fermented odor, low overall acceptability",
+      "quote": "SC-HB showed a heavy sour and fermented odor with a low overall acceptability.",
+      "record": {
+        "product_type": "solid-state fermented highland barley, dried and ground",
+        "form_used": "living mycelium, liquid strain",
+        "inclusion_level": "liquid strain at 5% of the dry weight of highland barley",
+        "main_result": "heavy sour and fermented odor; low overall acceptability"
+      },
+      "agrees": true
+    },
+    "wang-2022-barley/odour": {
+      "found": true,
+      "value": "Barley fermented with S. commune had a heavy sour and fermented odor, judged by direct sniffing",
+      "quote": "SC-HB showed a heavy sour and fermented odor with a low overall acceptability.",
+      "record": {
+        "material": "test_product (fermented highland barley)",
+        "how_judged": "ten trained food students, direct sniffing, 0–10 point scale"
+      },
+      "agrees": true
+    }
+  }
+}

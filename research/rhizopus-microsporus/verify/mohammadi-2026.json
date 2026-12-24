@@ -1,0 +1,28 @@
+{
+  "reader": "blind second reader (Claude)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13848298/fullTextXML",
+  "sets": {
+    "mohammadi-2026/dry": {
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "R. oligosporus, strain not stated; University of Borås, submerged fermentation in 4-L bioreactors, 30 g/L glucose and 5 g/L yeast extract; dried in an oven at 70 °C for 24 h",
+        "protein_method": "Kjeldahl",
+        "nitrogen_factor": "not stated (ingredient-specific nitrogen-to-protein conversion factors were used, values not given)"
+      },
+      "rows": {
+        "fat": {
+          "value": 5.06,
+          "unit": "%",
+          "quote": "R. oligosporus | 3.17 | 10.10 | 5.06 | 37.53"
+        },
+        "protein": {
+          "value": 37.53,
+          "unit": "%",
+          "quote": "R. oligosporus | 3.17 | 10.10 | 5.06 | 37.53"
+        }
+      }
+    }
+  },
+  "facts": {}
+}

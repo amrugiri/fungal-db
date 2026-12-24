@@ -1,0 +1,272 @@
+{
+  "reader": "blind second reader (Claude)",
+  "read_at": "https://edepot.wur.nl/711510 ; https://ars.els-cdn.com/content/image/1-s2.0-S2666833526000675-mmc1.docx",
+  "sets": {
+    "zwinkels-2026/protein": {
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Rhizopus microsporus var. oligosporus CBS 338.62; liquid culture in 2 L shake flasks on malt extract broth; mycelium lyophilized",
+        "protein_method": "DUMAS method (FlashSmart N/PROTEIN Element analyser), AOAC (2006)",
+        "nitrogen_factor": "4.4"
+      },
+      "rows": {
+        "protein": {
+          "value": 35.9,
+          "unit": "g/100 g DW",
+          "quote": "Crude protein contents ranged from 17.7 g/100 g DW in C. comatus FB to 35.9 g/100 g DW in R. microsporus mycelium (Fig. 3)."
+        }
+      }
+    },
+    "zwinkels-2026/amino-acids-dry": {
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Rhizopus microsporus var. oligosporus CBS 338.62; liquid culture in 2 L shake flasks on malt extract broth; mycelium lyophilized",
+        "hydrolysis_method": "ISO13903 and ISO13904: phenylalanine and tyrosine with acid hydrolysis, tryptophan with alkaline hydrolysis, all other amino acids by oxidation before hydrolysis of the protein"
+      },
+      "rows": {
+        "alanine": {
+          "value": 19.94,
+          "unit": "mg/g DW",
+          "sd": 1.47,
+          "quote": "Alanine | R. microsporus Myc mean 19,94 | sd 1,47"
+        },
+        "arginine": {
+          "value": 16.02,
+          "unit": "mg/g DW",
+          "sd": 1.08,
+          "quote": "Arginine | R. microsporus Myc mean 16,02 | sd 1,08"
+        },
+        "aspartic_acid": {
+          "value": 33.37,
+          "unit": "mg/g DW",
+          "sd": 3.35,
+          "quote": "Aspartic acid | R. microsporus Myc mean 33,37 | sd 3,35"
+        },
+        "cysteine": {
+          "value": 5.45,
+          "unit": "mg/g DW",
+          "sd": 0.81,
+          "quote": "Cysteine | R. microsporus Myc mean 5,45 | sd 0,81"
+        },
+        "glutamic_acid": {
+          "value": 39.1,
+          "unit": "mg/g DW",
+          "sd": 3.29,
+          "quote": "Glutamic acid | R. microsporus Myc mean 39,1 | sd 3,29"
+        },
+        "glycine": {
+          "value": 15.35,
+          "unit": "mg/g DW",
+          "sd": 1.33,
+          "quote": "Glycine | R. microsporus Myc mean 15,35 | sd 1,33"
+        },
+        "histidine": {
+          "value": 10.79,
+          "unit": "mg/g DW",
+          "sd": 0.81,
+          "quote": "Histidine | R. microsporus Myc mean 10,79 | sd 0,81"
+        },
+        "isoleucine": {
+          "value": 15.95,
+          "unit": "mg/g DW",
+          "sd": 1.12,
+          "quote": "Isoleucine | R. microsporus Myc mean 15,95 | sd 1,12"
+        },
+        "leucine": {
+          "value": 23.42,
+          "unit": "mg/g DW",
+          "sd": 1.51,
+          "quote": "Leucine | R. microsporus Myc mean 23,42 | sd 1,51"
+        },
+        "lysine": {
+          "value": 26.36,
+          "unit": "mg/g DW",
+          "sd": 1.39,
+          "quote": "Lysine | R. microsporus Myc mean 26,36 | sd 1,39"
+        },
+        "methionine": {
+          "value": 5.77,
+          "unit": "mg/g DW",
+          "sd": 0.39,
+          "quote": "Methionine | R. microsporus Myc mean 5,77 | sd 0,39"
+        },
+        "phenylalanine": {
+          "value": 13.95,
+          "unit": "mg/g DW",
+          "sd": 1.52,
+          "quote": "Phenylalanine | R. microsporus Myc mean 13,95 | sd 1,52"
+        },
+        "proline": {
+          "value": 12.86,
+          "unit": "mg/g DW",
+          "sd": 0.96,
+          "quote": "Proline | R. microsporus Myc mean 12,86 | sd 0,96"
+        },
+        "serine": {
+          "value": 15.73,
+          "unit": "mg/g DW",
+          "sd": 1.36,
+          "quote": "Serine | R. microsporus Myc mean 15,73 | sd 1,36"
+        },
+        "threonine": {
+          "value": 16.46,
+          "unit": "mg/g DW",
+          "sd": 1.43,
+          "quote": "Threonine | R. microsporus Myc mean 16,46 | sd 1,43"
+        },
+        "tryptophan": {
+          "value": 2.98,
+          "unit": "mg/g DW",
+          "sd": 0.26,
+          "quote": "Tryptophan | R. microsporus Myc mean 2,98 | sd 0,26"
+        },
+        "tyrosine": {
+          "value": 8.36,
+          "unit": "mg/g DW",
+          "sd": 1.17,
+          "quote": "Tyrosine | R. microsporus Myc mean 8,36 | sd 1,17"
+        },
+        "valine": {
+          "value": 17.56,
+          "unit": "mg/g DW",
+          "sd": 1.27,
+          "quote": "Valine | R. microsporus Myc mean 17,56 | sd 1,27"
+        },
+        "total_essential": {
+          "value": 133.25,
+          "unit": "mg/g DW",
+          "sd": 9.44,
+          "quote": "IAAa | R. microsporus Myc mean 133,25 | sd 9,44"
+        }
+      }
+    },
+    "zwinkels-2026/amino-acids-per-g-protein": {
+      "material": "mycelium",
+      "basis": "per_g_protein",
+      "record": {
+        "strain_or_product": "Rhizopus microsporus var. oligosporus CBS 338.62; liquid culture in 2 L shake flasks on malt extract broth; mycelium lyophilized",
+        "hydrolysis_method": "ISO13903 and ISO13904: phenylalanine and tyrosine with acid hydrolysis, tryptophan with alkaline hydrolysis, all other amino acids by oxidation before hydrolysis of the protein",
+        "note": "crude protein calculated with the factor 4.4"
+      },
+      "rows": {
+        "phenylalanine_tyrosine": {
+          "value": 62.2,
+          "unit": "mg/g crude protein",
+          "sd": 3.4,
+          "quote": "R. microsporus | Mycelium | 62,2 | 3,4 | 30,2 | 1,1 | 44,6 | 1,5 | 65,5 | 2,5 | 73,8 | 4,4 | 31,3 | 0,5 | 45,9 | 0,9 | 8,3 | 0,2 | 49,0 | 1,5"
+        },
+        "histidine": {
+          "value": 30.2,
+          "unit": "mg/g crude protein",
+          "sd": 1.1,
+          "quote": "R. microsporus | Mycelium | 62,2 | 3,4 | 30,2 | 1,1 | 44,6 | 1,5 | 65,5 | 2,5 | 73,8 | 4,4 | 31,3 | 0,5 | 45,9 | 0,9 | 8,3 | 0,2 | 49,0 | 1,5"
+        },
+        "isoleucine": {
+          "value": 44.6,
+          "unit": "mg/g crude protein",
+          "sd": 1.5,
+          "quote": "R. microsporus | Mycelium | 62,2 | 3,4 | 30,2 | 1,1 | 44,6 | 1,5 | 65,5 | 2,5 | 73,8 | 4,4 | 31,3 | 0,5 | 45,9 | 0,9 | 8,3 | 0,2 | 49,0 | 1,5"
+        },
+        "leucine": {
+          "value": 65.5,
+          "unit": "mg/g crude protein",
+          "sd": 2.5,
+          "quote": "R. microsporus | Mycelium | 62,2 | 3,4 | 30,2 | 1,1 | 44,6 | 1,5 | 65,5 | 2,5 | 73,8 | 4,4 | 31,3 | 0,5 | 45,9 | 0,9 | 8,3 | 0,2 | 49,0 | 1,5"
+        },
+        "lysine": {
+          "value": 73.8,
+          "unit": "mg/g crude protein",
+          "sd": 4.4,
+          "quote": "R. microsporus | Mycelium | 62,2 | 3,4 | 30,2 | 1,1 | 44,6 | 1,5 | 65,5 | 2,5 | 73,8 | 4,4 | 31,3 | 0,5 | 45,9 | 0,9 | 8,3 | 0,2 | 49,0 | 1,5"
+        },
+        "methionine_cysteine": {
+          "value": 31.3,
+          "unit": "mg/g crude protein",
+          "sd": 0.5,
+          "quote": "R. microsporus | Mycelium | 62,2 | 3,4 | 30,2 | 1,1 | 44,6 | 1,5 | 65,5 | 2,5 | 73,8 | 4,4 | 31,3 | 0,5 | 45,9 | 0,9 | 8,3 | 0,2 | 49,0 | 1,5"
+        },
+        "threonine": {
+          "value": 45.9,
+          "unit": "mg/g crude protein",
+          "sd": 0.9,
+          "quote": "R. microsporus | Mycelium | 62,2 | 3,4 | 30,2 | 1,1 | 44,6 | 1,5 | 65,5 | 2,5 | 73,8 | 4,4 | 31,3 | 0,5 | 45,9 | 0,9 | 8,3 | 0,2 | 49,0 | 1,5"
+        },
+        "tryptophan": {
+          "value": 8.3,
+          "unit": "mg/g crude protein",
+          "sd": 0.2,
+          "quote": "R. microsporus | Mycelium | 62,2 | 3,4 | 30,2 | 1,1 | 44,6 | 1,5 | 65,5 | 2,5 | 73,8 | 4,4 | 31,3 | 0,5 | 45,9 | 0,9 | 8,3 | 0,2 | 49,0 | 1,5"
+        },
+        "valine": {
+          "value": 49.0,
+          "unit": "mg/g crude protein",
+          "sd": 1.5,
+          "quote": "R. microsporus | Mycelium | 62,2 | 3,4 | 30,2 | 1,1 | 44,6 | 1,5 | 65,5 | 2,5 | 73,8 | 4,4 | 31,3 | 0,5 | 45,9 | 0,9 | 8,3 | 0,2 | 49,0 | 1,5"
+        }
+      }
+    },
+    "zwinkels-2026/protein-quality": {
+      "material": "mycelium",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "Rhizopus microsporus var. oligosporus CBS 338.62; liquid culture in 2 L shake flasks on malt extract broth; mycelium lyophilized",
+        "reference_pattern": "FAO (2013), pre-school child (0.5–3 y)",
+        "age_group": "pre-school child (0.5–3 y)",
+        "digestibility_method": "in vitro, Megazyme testkit K-PDCAAS with some adaptions: pepsin 60 min, then trypsin/chymotrypsin mixture 4 h",
+        "subjects": "none (in vitro)",
+        "funding": "Good Food Institute, Alternative protein research grant, contract number 22-FM-NL-FCA-1-310"
+      },
+      "rows": {
+        "pdcaas": {
+          "value": 0.76,
+          "unit": "not stated",
+          "quote": "Fig. 4, R. microsporus, Mycelium: 0.76"
+        },
+        "digestibility": {
+          "value": 77.9,
+          "unit": "%",
+          "quote": "the IVPD of all basidiomycetous mycelia was significantly higher than that of R. microsporus (77.9%; Dunnett, p < 0.0001)"
+        }
+      }
+    },
+    "zwinkels-2026/umami": {
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Rhizopus microsporus var. oligosporus CBS 338.62; liquid culture in 2 L shake flasks on malt extract broth; mycelium lyophilized",
+        "method": "equivalent umami concentration calculated from umami free amino acids (Asp, Glu) and 5'-nucleotides, both measured by UPLC (Yamaguchi et al., 1971, Eq. 1)"
+      },
+      "rows": {
+        "equivalent_umami_concentration": {
+          "value": 23.9,
+          "unit": "g MSG-eq/100 g DW",
+          "quote": "but not than Rhizopus (23.9 g MSG-eq/ 100 g DW, LM, p > 0.05)"
+        }
+      }
+    }
+  },
+  "facts": {
+    "zwinkels-2026/limiting": {
+      "found": true,
+      "value": "Tryptophan: the R. microsporus bar in Fig. 4 is purple (tryptophan in the key), PDCAAS 0.76, below 1.0, so limiting. Supplementary table 3: tryptophan 8.3 mg/g crude protein against 8.5 for children (6m-3y); leucine 65.5 against 66; all others meet the pattern. Crude protein uses the nitrogen factor 4.4",
+      "quote": "Colours indicate the lowest amino acids leucine (red), lysine (green), sulphur amino acids (SAA, blue), and tryptophan (purple). Lowest amino acid is the limiting amino acid when PDCAAS < 1.0 (dotted line).",
+      "record": {
+        "reference_pattern": "FAO (2013), children (6 months – 3 year)",
+        "material": "mycelium"
+      },
+      "agrees": true
+    },
+    "zwinkels-2026/aroma": {
+      "found": true,
+      "value": "Of the heated fungal materials, R. microsporus mycelium had the lowest total alkylpyrazine area; basidiomycetous mycelium had significantly more. The paper describes alkylpyrazines as contributing roasted, nutty and beef-like notes.",
+      "quote": "The lowest total area in heated material was observed in R. microsporus mycelium (6.6*10^4 counts*min), while basidiomycetous mycelium contained significantly more alkylpyrazines (t-test, p < 0.01)",
+      "record": {
+        "material": "mycelium, heated by autoclaving 15 min at 121 °C",
+        "how_judged": "instrument, HS SPME GC-MS; no tasting panel"
+      },
+      "agrees": true
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "reader": "blind second reader (Claude)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3128126/fullTextXML",
+  "sets": {},
+  "facts": {
+    "lackner-2011/starter": {
+      "found": true,
+      "value": "A Burkholderia–Rhizopus association was isolated from a tempe/sufu starter culture in Vietnam; tempe and sufu are fermented with R. microsporus, and rhizoxin is produced during sufu fermentation",
+      "record": {
+        "material": "tempe/sufu starter culture, Vietnam"
+      },
+      "quote": "another Burkholderia–Rhizopus association was isolated from a tempe/sufu starter culture in Vietnam [1]. Tempe and sufu are traditional soy preparations in Asia that are fermented with R. microsporus. It could be demonstrated that rhizoxin is indeed produced during sufu fermentation",
+      "agrees": true
+    },
+    "lackner-2011/bacteria": {
+      "found": true,
+      "value": "Rhizonin, originally isolated from R. microsporus CBS 112285 found on ground nuts in Mozambique, is produced by endobacteria and is highly toxic for mammals",
+      "record": {
+        "material": "R. microsporus CBS 112285, from ground nuts"
+      },
+      "quote": "rhizonin (see Figure 1C), originally isolated from R. microsporus (CBS 112285) is produced by endobacteria as well [7]. … Rhizonin is a cyclopeptide, which is highly toxic for mammals. … The fact that the producing strain was found on ground nuts in Mozambique",
+      "agrees": true
+    }
+  }
+}

@@ -1,0 +1,83 @@
+{
+ "source": {
+  "id": "salo-1981",
+  "kind": "journal",
+  "authors": "Salo M-L, Pekkarinen E",
+  "year": 1981,
+  "title": "Nutritive value for growing pigs of pekilo protein and torula yeast grown in spent sulphite liquour",
+  "venue": "Journal of the Scientific Agricultural Society of Finland (now Agricultural and Food Science)",
+  "doi": "10.23986/afsci.72055",
+  "url": "https://doi.org/10.23986/afsci.72055",
+  "access": "full_text",
+  "read_at": "https://journal.fi/afs/article/download/72055/33851",
+  "funding": null
+ },
+ "sets": [
+  {
+   "id": "salo-1981/composition",
+   "kind": "composition",
+   "material": "biomass_ingredient",
+   "basis": "dry_weight",
+   "locator": "Table 1, Pekilo, % in DM (crude fat 2 = 4 N HCl + ether extract)",
+   "record": {
+    "strain_or_product": "Pekilo from normal industrial production, grown on spent sulphite liquor; strain not stated",
+    "protein_method": "crude protein; method not stated",
+    "nitrogen_factor": "not stated"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 58.3,
+     "unit": "%",
+     "quote": "Pekilo: % in DM … Crude protein 58.3"
+    },
+    {
+     "key": "fat",
+     "value": 4.4,
+     "unit": "%",
+     "quote": "Pekilo: % in DM … Crude fat 2 4.4"
+    },
+    {
+     "key": "ash",
+     "value": 7.1,
+     "unit": "%",
+     "quote": "Pekilo: % in DM … Ash 7.1"
+    }
+   ]
+  },
+  {
+   "id": "salo-1981/digestibility-pigs",
+   "kind": "protein_quality",
+   "material": "biomass_ingredient",
+   "basis": "not_applicable",
+   "locator": "Table 1, Pekilo, digest. %, crude protein",
+   "record": {
+    "strain_or_product": "Pekilo from normal industrial production, grown on spent sulphite liquor; strain not stated",
+    "reference_pattern": "not applicable",
+    "age_group": "not applicable (animal feed trial)",
+    "digestibility_method": "digestibility coefficient of crude protein, 30 % Pekilo in a barley diet",
+    "subjects": "four castrated pigs of 35–50 kg, a feed trial",
+    "funding": "not stated"
+   },
+   "rows": [
+    {
+     "key": "digestibility",
+     "value": 82.7,
+     "unit": "%",
+     "quote": "Pekilo: digest. % … Crude protein 82.7"
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "rejected": [
+  {
+   "what": "Crude fibre 8.4 % and NFE",
+   "why": "Crude fibre is not dietary fibre; no field for NFE."
+  },
+  {
+   "what": "Nitrogen balance 24.4 g N/d",
+   "why": "It belongs to a barley diet with 30 % Pekilo."
+  }
+ ]
+}

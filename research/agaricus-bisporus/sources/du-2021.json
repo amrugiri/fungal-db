@@ -1,0 +1,41 @@
+{
+ "source": {
+  "id": "du-2021",
+  "kind": "journal",
+  "authors": "Du X, Sissons J, Shanks M, Plotto A",
+  "year": 2021,
+  "title": "Aroma and flavor profile of raw and roasted Agaricus bisporus mushrooms using a panel trained with aroma chemicals",
+  "venue": "LWT",
+  "doi": "10.1016/j.lwt.2020.110596",
+  "url": "https://doi.org/10.1016/j.lwt.2020.110596",
+  "access": "abstract",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:%2210.1016/j.lwt.2020.110596%22&format=json&resultType=core",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "du-2021/raw",
+   "field": "flavour",
+   "value": "Raw: mushroom, earthy, hay, soybean, potato and woody. Raw portobello and crimini are stronger than white, with more umami and bitterness",
+   "record": {
+    "material": "fruiting_body",
+    "how_judged": "quantitative descriptive analysis by a trained panel, 16 attributes"
+   },
+   "quote": "All three raw A. bisporus possessed key sensory characters of mushroom, earthy, hay, soybean, potato, and woody aroma and flavors. Raw portobello and crimini had significantly higher (p < 0.05) flavor intensities in mushroom, earthy, dark meat, woody, and cabbage flavors, umami and bitterness taste, than white.",
+   "locator": "Abstract"
+  },
+  {
+   "id": "du-2021/roasted",
+   "field": "flavour",
+   "value": "Roasted: shifts to dark meat, roasted and fried notes, strongest in portobello",
+   "record": {
+    "material": "fruiting_body",
+    "how_judged": "quantitative descriptive analysis by a trained panel, 16 attributes"
+   },
+   "quote": "When roasted, sensory profiles significantly (p < 0.05) shifted to dark meat, roasted, and fried notes, and portobello showed the highest intensity in dark meat flavor.",
+   "locator": "Abstract"
+  }
+ ],
+ "rejected": []
+}

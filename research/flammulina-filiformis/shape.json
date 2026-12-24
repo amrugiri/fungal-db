@@ -1,0 +1,245 @@
+{
+  "structures": [
+    {
+      "name": "whole bunch",
+      "description": "Draw a white cultivated bunch, not a single mushroom: many long, thin stems packed together, each with a small cap, all rising from one base. Every stem and cap size comes from one set, the MN bottles in han-2024: stem 158.74 mm long and 2.89 mm across, cap 11.57 mm across and 2.79 mm thick. About 508 mushrooms grew in one such bottle. The HN and LN sets are checks; do not blend them in. The mushrooms described in ge-2015 were collected in China and have short, brown stems, so that paper is used only for gills, basidia and spores.",
+      "from": [
+        "han-2024-enoki/size-mn#stem_length",
+        "han-2024-enoki/size-mn#stem_diameter",
+        "han-2024-enoki/size-mn#cap_diameter",
+        "han-2024-enoki/size-mn#cap_thickness",
+        "han-2024-enoki/count",
+        "han-2024-enoki/size-hn#stem_length",
+        "han-2024-enoki/size-ln#stem_length",
+        "xie-2025-cutter/stems",
+        "liu-2025-pangenome/white-long"
+      ],
+      "illustrative": [
+        {
+          "what": "White colour",
+          "why": "han-2024 does not give the colour of its strain. The white follows hero-white-bunch.jpg and whole-bunch-with-base.jpg. Yellow and brown cultivated strains also exist: see yellow-and-white-strains.jpg."
+        },
+        {
+          "what": "Number of stems drawn",
+          "why": "The published count is about 508 for one bottle. If the model draws fewer so that it runs smoothly, say so beside it."
+        },
+        {
+          "what": "Width and outline of the bunch",
+          "why": "No verified width for this strain. Let the packed stems set the width, nearly upright as in whole-bunch-with-base.jpg and spreading slightly at the top as in growing-from-bottle.jpg. Print no width."
+        },
+        {
+          "what": "Different heights and cap sizes within the bunch",
+          "why": "han-2024 gives averages. hero-white-bunch.jpg and whole-bunch-with-base.jpg show shorter stems with smaller caps among the tall ones. Vary them by eye around the published average, and print no spread for the drawn stems."
+        },
+        {
+          "what": "Total height",
+          "why": "han-2024 does not say where stem length starts and ends. Set the cap on top of the stem and print no total height."
+        }
+      ]
+    },
+    {
+      "name": "joined base",
+      "description": "At the bottom the stems press together and partly join into one pale mass, then separate as they rise. No source in our set describes or measures this.",
+      "from": [],
+      "illustrative": [
+        {
+          "what": "Stems joined at the base",
+          "why": "section-base-cut-across.jpg shows partly joined stems with small gaps between them, and base-pulled-apart.jpg shows flat bundles of joined stems. Both show a shop-bought bunch whose strain is not named."
+        },
+        {
+          "what": "Height of the joined part",
+          "why": "Not measured. Keep it to a short zone at the bottom, as in whole-bunch-with-base.jpg, and print no number."
+        },
+        {
+          "what": "Growing material under the base",
+          "why": "whole-bunch-with-base.jpg shows brown material still attached. It is not part of the mushroom: leave it out, or label it."
+        },
+        {
+          "what": "Very small mushrooms between the stems",
+          "why": "Seen in base-pulled-apart.jpg. Optional; no count is published in our sources."
+        }
+      ]
+    },
+    {
+      "name": "stem",
+      "description": "A very long, thin, pale cylinder, 158.74 mm long and 2.89 mm across in the MN set. It makes up most of the mushroom. xie-2025 also calls the stems extremely slender, flexible and fragile.",
+      "from": [
+        "han-2024-enoki/size-mn#stem_length",
+        "han-2024-enoki/size-mn#stem_diameter",
+        "xie-2025-cutter/stems",
+        "lee-2025-enoki/outline"
+      ],
+      "illustrative": [
+        {
+          "what": "Even width from top to bottom",
+          "why": "Only one width is published, with no height given for it. The photographs show small changes in width. Use 2.89 mm throughout."
+        },
+        {
+          "what": "Gentle bends",
+          "why": "hero-white-bunch.jpg shows stems that are slightly curved, and a few that are kinked. Bend them a little and leave out the kinks."
+        },
+        {
+          "what": "Filled or hollow centre",
+          "why": "Not settled. No source in our set says, and the holes in section-base-cut-across.jpg could be gaps between stems or hollow centres. Draw the cut stem filled, and say that its centre is not known from our sources. Do not draw a hollow."
+        },
+        {
+          "what": "Fine lines along the surface",
+          "why": "Visible in hero-white-bunch.jpg and stems-and-caps-in-hand.jpg. Show them as faint surface texture only."
+        },
+        {
+          "what": "White fuzz on the lower stem",
+          "why": "Visible in gills-from-below.jpg. Optional, white and very short; print no length. The brown velvety hairs in ge-2015 belong to collected mushrooms and must not be drawn here."
+        }
+      ]
+    },
+    {
+      "name": "stem threads",
+      "description": "The stem is built of fine threads. In the white strain CN-01 they are finer and more tightly packed than in the yellow strain JSH17. Show them only at microscope zoom.",
+      "from": [
+        "zhang-2026-white/stem-fibres"
+      ],
+      "illustrative": [
+        {
+          "what": "Arrangement",
+          "why": "Follow sem-stem-threads.jpg: a dense network of crossing threads with small gaps. The strain is CN-01, not the one that sets the stem size."
+        },
+        {
+          "what": "Thread width and length",
+          "why": "No verified measurement. The image has a scale bar, but do not take a value from it. Print no number."
+        },
+        {
+          "what": "Cross-walls and clamp connections",
+          "why": "Not clear in the kept stem image, and no fact in our set describes them. Leave them out."
+        }
+      ]
+    },
+    {
+      "name": "cap",
+      "description": "A small dome on top of the stem, 11.57 mm across and 2.79 mm thick in the MN set. lee-2025 calls the cap compact and half-ball shaped, but the MN sizes make a shallower dome; keep the published sizes.",
+      "from": [
+        "han-2024-enoki/size-mn#cap_diameter",
+        "han-2024-enoki/size-mn#cap_thickness",
+        "lee-2025-enoki/outline",
+        "liu-2025-pangenome/white-long"
+      ],
+      "illustrative": [
+        {
+          "what": "Where the 2.79 mm applies",
+          "why": "han-2024 does not say where thickness was measured, or whether gills are included. Use it as the full depth of the cap at the centre, and say that this is a choice."
+        },
+        {
+          "what": "Curve of the top and the edge curling under",
+          "why": "Not measured. Follow the outline of section-cap.jpg, made shallower to fit the MN sizes. That cap comes from another paper, which grew a yellow strain."
+        },
+        {
+          "what": "Smooth, slightly shiny white surface",
+          "why": "Follows hero-white-bunch.jpg and caps-from-above.jpg. The brown and yellow colours in ge-2015 describe collected mushrooms."
+        },
+        {
+          "what": "A round cap centred on the stem",
+          "why": "A simplification. The photographs show caps that are often tilted or uneven."
+        }
+      ]
+    },
+    {
+      "name": "cap flesh",
+      "description": "White tissue under a thin skin, thickest near the middle. It turns spongy as the cap widens: gaps between threads grew from 17.9% to 45.6% of the area as caps went from 2 to 17 mm wide.",
+      "from": [
+        "yan-2019-enoki/cap-flesh"
+      ],
+      "illustrative": [
+        {
+          "what": "Flesh thickness",
+          "why": "No separate value. Keep the flesh inside the 2.79 mm cap thickness and thin it towards the edge, as in section-cap.jpg. Print no number."
+        },
+        {
+          "what": "How spongy an 11.57 mm cap is",
+          "why": "The published text gives only the two ends of the range. Draw something between the panels of cap-flesh-gaps.jpg and print no percentage for this cap."
+        },
+        {
+          "what": "How the flesh meets the stem",
+          "why": "The stem is missing from section-cap.jpg. Draw plain white tissue running from one to the other, and label it a simplification."
+        }
+      ]
+    },
+    {
+      "name": "gills",
+      "description": "Thin plates under the cap, crowded, yellowish or cream, notched where they meet the stem, with two to three tiers of shorter gills between the long ones. This description is of mushrooms collected in China, not of the cultivated white form.",
+      "from": [
+        "ge-2015-flammulina/gills"
+      ],
+      "illustrative": [
+        {
+          "what": "Number, spacing and thickness",
+          "why": "Not measured. Match the look of gills-from-below.jpg and print no count."
+        },
+        {
+          "what": "Gill depth",
+          "why": "Not measured. section-cap.jpg shows them as a curved band on each side of the stem. Fit them inside the cap in the same proportion, and print no number."
+        },
+        {
+          "what": "Colour",
+          "why": "Cream to white follows gills-from-below.jpg and agrees with \"yellowish or cream\" in ge-2015."
+        },
+        {
+          "what": "How open the cap is",
+          "why": "The caps in gills-from-below.jpg are wide open. In a packed bunch the gills are mostly hidden, so show them in the underside and cut views."
+        }
+      ]
+    },
+    {
+      "name": "hymenium",
+      "description": "The layer of upright cells on the gill faces that carries the basidia. Show it only at microscope zoom.",
+      "from": [
+        "ge-2015-flammulina/spores#basidium_length"
+      ],
+      "illustrative": [
+        {
+          "what": "Basidia standing side by side on the gill face",
+          "why": "General knowledge of gilled mushrooms. No open image of this layer was found for this species, so label it as general."
+        },
+        {
+          "what": "Thickness of the layer and number of cells",
+          "why": "Not measured in our sources. Print no number."
+        },
+        {
+          "what": "Other cell types",
+          "why": "No verified fact in our set describes them. Leave them out."
+        }
+      ]
+    },
+    {
+      "name": "basidia",
+      "description": "Narrow, club-shaped cells, 22 to 27 μm long and 4 to 5.5 μm wide, each carrying four spores. Measured on mushrooms collected in China.",
+      "from": [
+        "ge-2015-flammulina/spores#basidium_length",
+        "ge-2015-flammulina/spores#basidium_width"
+      ],
+      "illustrative": [
+        {
+          "what": "Four short points holding the spores",
+          "why": "The quoted line says \"4-spored\" but does not describe the points. No open image was found. Draw four short, evenly spaced points, and label the drawing as made from a written description."
+        }
+      ]
+    },
+    {
+      "name": "spores",
+      "description": "Smooth, colourless, thin-walled, ellipsoid to oblong, 5.5 to 7.5 μm long and 2.5 to 3.5 μm wide. Measured on mushrooms collected in China.",
+      "from": [
+        "ge-2015-flammulina/spores#spore_length",
+        "ge-2015-flammulina/spores#spore_width",
+        "ge-2015-flammulina/spore-shape"
+      ],
+      "illustrative": [
+        {
+          "what": "Exact outline",
+          "why": "No open micrograph of spores named Flammulina filiformis was found. Draw a smooth, long oval within the published range. The spore images on Commons are filed under F. velutipes, so do not trace them."
+        },
+        {
+          "what": "Contents of the spore",
+          "why": "Not described in our set. Leave the inside empty."
+        }
+      ]
+    }
+  ]
+}

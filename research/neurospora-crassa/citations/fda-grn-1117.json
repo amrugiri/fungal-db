@@ -1,0 +1,16 @@
+{
+  "id": "fda-grn-1117",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2026-12-23",
+  "findings": [
+    "Letter PDF opened (251,507 bytes; the FDA inventory lists it as 246 kB). It reads \"Re: GRAS Notice No. GRN 001117\", addressed to Keller and Heckman for BMC, uses the term \"mycelial biomass from N. crassa Bstr 26\" and describes the FSIS review.",
+    "The FDA GRAS inventory entry for GRN 1117 gives notifier The Better Meat Co. and date of closure Jul 9, 2024, so 2024 and the source file dates of 2024-07-09 agree. I could not read the letter date from the PDF itself because my PDF text extraction dropped some characters; the date comes from the inventory page."
+  ]
+}

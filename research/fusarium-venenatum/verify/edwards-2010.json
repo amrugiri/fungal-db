@@ -1,0 +1,42 @@
+{
+  "reader": "second reader (blind), claude-opus-5-6",
+  "read_at": "https://web.archive.org/web/20250214152158id_/https://www.cambridge.org/core/journals/proceedings-of-the-nutrition-society/article/protein-quality-of-mycoprotein/442F6CBA18C7C41E085D20A5DC71D4B3",
+  "sets": {
+    "edwards-2010/pdcaas": {
+      "material": "biomass_ingredient",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "Mycoprotein from Fusarium venenatum, RNA reduced (main ingredient of Quorn foods); strain not stated",
+        "reference_pattern": "WHO (2007) Technical Report Series No. 935, cited for the PDCAAS method; pattern not named",
+        "age_group": "not stated",
+        "digestibility_method": "Small-bowel (ileal) digestibility in ileostomy subjects, nitrogen figure lowered by the authors to around 86% for possible digestion of glucosamine nitrogen",
+        "subjects": "5 female ileostomy subjects",
+        "funding": "not stated"
+      },
+      "rows": {
+        "pdcaas": {
+          "value": 0.996,
+          "unit": "",
+          "quote": "Therefore, the true protein digestibility may have been a little lower at around 86%. Using this more cautious figure gives a PDCAAS of 0.996, confirming the high protein quality of mycoprotein."
+        },
+        "digestibility": {
+          "value": 86,
+          "unit": "%",
+          "quote": "Therefore, the true protein digestibility may have been a little lower at around 86%. Using this more cautious figure gives a PDCAAS of 0.996, confirming the high protein quality of mycoprotein."
+        }
+      }
+    }
+  },
+  "facts": {
+    "edwards-2010/limiting": {
+      "found": true,
+      "value": "Methionine and cysteine are the first limiting amino acids in mycoprotein",
+      "quote": "Methionine and cysteine are the first limiting amino acids in mycoprotein and using the above nitrogen digestibility figure to calculate the protein digestibility corrected amino acid score (PDCAAS) ( 3 ) gives a value in excess of 1.0.",
+      "record": {
+        "reference_pattern": "WHO (2007) Technical Report Series No. 935, cited for the PDCAAS method; pattern not named",
+        "material": "biomass_ingredient"
+      },
+      "agrees": true
+    }
+  }
+}

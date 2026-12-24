@@ -1,0 +1,13 @@
+{
+  "reader": "verifier (second reader, blind); facts re-read against the source, with the draft open, in a final wording read (Claude agent)",
+  "read_at": "https://www.dsmz.de/collection/catalogue/details/culture/DSM-1863",
+  "sets": {},
+  "facts": {
+    "dsm-1863/strain": {
+      "found": true,
+      "value": "DSM 1863 = ATCC 56747 = CMI 283863 = IMI 283863 = NRRL 3488, isolated from miso koji; no use is stated",
+      "quote": "Name: Aspergillus oryzae (Ahlburg) Cohn DSM No.: 1863 … Other collection no. or WDCM no.: ATCC 56747,CMI 283863,IMI 283863,NRRL 3488 Isolated from: Miso koji",
+      "agrees": true
+    }
+  }
+}

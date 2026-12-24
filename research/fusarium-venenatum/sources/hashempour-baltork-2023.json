@@ -1,0 +1,232 @@
+{
+  "source": {
+    "id": "hashempour-baltork-2023",
+    "kind": "journal",
+    "authors": "Hashempour-Baltork F, Jannat B, Dadgarnejad M, Mirza Alizadeh A, Khosravi-Darani K, Hosseini H",
+    "year": 2023,
+    "title": "Mycoprotein as chicken meat substitute in nugget formulation: Physicochemical and sensorial characterization",
+    "venue": "Food Science & Nutrition 11, 4289-4295",
+    "doi": "10.1002/fsn3.3354",
+    "url": "https://doi.org/10.1002/fsn3.3354",
+    "access": "full_text",
+    "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10345705/fullTextXML",
+    "funding": "Halal Research Center of IRI and the National Nutrition and Food Technology Research Institute, Iran"
+  },
+  "sets": [
+    {
+      "id": "hashempour-baltork-2023/texture-plain",
+      "kind": "texture",
+      "material": "test_product",
+      "basis": "not_applicable",
+      "locator": "Table 4, row \"Mycoprotein nugget\"",
+      "record": {
+        "preparation": "fried breaded nugget; core 70% F. venenatum mycoprotein with 6.3% texturized soy protein",
+        "instrument": "Stable Micro Systems TA.XT plus texture analyser",
+        "test_settings": "2 mm/s crosshead speed, 50% strain, 20 g contact force, batter removed",
+        "comparison_samples": "chicken nugget (control): hardness 1.41 kg, springiness 0.73 mm, cohesiveness 0.58, chewiness 0.59 kg.mm"
+      },
+      "rows": [
+        {
+          "key": "hardness",
+          "value": 1.15,
+          "unit": "kg",
+          "sd": 0.08,
+          "quote": "Mycoprotein nugget | 1.15 ± 0.08b | 0.61 ± 0.09b | 0.42 ± 0.14b | 0.30 ± 0.17c"
+        },
+        {
+          "key": "springiness",
+          "value": 0.61,
+          "unit": "mm",
+          "sd": 0.09,
+          "quote": "Mycoprotein nugget | 1.15 ± 0.08b | 0.61 ± 0.09b | 0.42 ± 0.14b | 0.30 ± 0.17c"
+        },
+        {
+          "key": "cohesiveness",
+          "value": 0.42,
+          "unit": "",
+          "sd": 0.14,
+          "quote": "Mycoprotein nugget | 1.15 ± 0.08b | 0.61 ± 0.09b | 0.42 ± 0.14b | 0.30 ± 0.17c"
+        },
+        {
+          "key": "chewiness",
+          "value": 0.3,
+          "unit": "kg.mm",
+          "sd": 0.17,
+          "quote": "Mycoprotein nugget | 1.15 ± 0.08b | 0.61 ± 0.09b | 0.42 ± 0.14b | 0.30 ± 0.17c"
+        }
+      ]
+    },
+    {
+      "id": "hashempour-baltork-2023/texture-carrageenan",
+      "kind": "texture",
+      "material": "test_product",
+      "basis": "not_applicable",
+      "locator": "Table 4, row \"Optimized sample\"",
+      "record": {
+        "preparation": "fried breaded nugget; core 70% F. venenatum mycoprotein, less the 0.5% carrageenan taken out of that share, with 6.3% texturized soy protein",
+        "instrument": "Stable Micro Systems TA.XT plus texture analyser",
+        "test_settings": "2 mm/s crosshead speed, 50% strain, 20 g contact force, batter removed",
+        "comparison_samples": "chicken nugget (control): hardness 1.41 kg, springiness 0.73 mm, cohesiveness 0.58, chewiness 0.59 kg.mm"
+      },
+      "rows": [
+        {
+          "key": "hardness",
+          "value": 1.37,
+          "unit": "kg",
+          "sd": 0.12,
+          "quote": "Optimized sample** | 1.37 ± 0.12a | 0.70 ± 0.19a | 0.56 ± 0.12a | 0.53 ± 0.21a"
+        },
+        {
+          "key": "springiness",
+          "value": 0.7,
+          "unit": "mm",
+          "sd": 0.19,
+          "quote": "Optimized sample** | 1.37 ± 0.12a | 0.70 ± 0.19a | 0.56 ± 0.12a | 0.53 ± 0.21a"
+        },
+        {
+          "key": "cohesiveness",
+          "value": 0.56,
+          "unit": "",
+          "sd": 0.12,
+          "quote": "Optimized sample** | 1.37 ± 0.12a | 0.70 ± 0.19a | 0.56 ± 0.12a | 0.53 ± 0.21a"
+        },
+        {
+          "key": "chewiness",
+          "value": 0.53,
+          "unit": "kg.mm",
+          "sd": 0.21,
+          "quote": "Optimized sample** | 1.37 ± 0.12a | 0.70 ± 0.19a | 0.56 ± 0.12a | 0.53 ± 0.21a"
+        }
+      ]
+    },
+    {
+      "id": "hashempour-baltork-2023/nugget-plain",
+      "kind": "composition",
+      "material": "test_product",
+      "basis": "fresh_weight",
+      "locator": "Table 6, row \"Mycoprotein nugget\"",
+      "record": {
+        "strain_or_product": "fried breaded nugget; core 70% F. venenatum mycoprotein with 6.3% texturized soy protein",
+        "protein_method": "official methods (AOCS, 2017); method not named",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": [
+        {
+          "key": "moisture",
+          "value": 56.1,
+          "unit": "%",
+          "sd": 1.8,
+          "quote": "Mycoprotein nugget | 56.1 ± 1.8b | 24.5 ± 0.8b | 13.00 ± 1.08b | 2.02 ± 0.8c | 3.70 ± 1.02b"
+        },
+        {
+          "key": "protein",
+          "value": 24.5,
+          "unit": "%",
+          "sd": 0.8,
+          "quote": "Mycoprotein nugget | 56.1 ± 1.8b | 24.5 ± 0.8b | 13.00 ± 1.08b | 2.02 ± 0.8c | 3.70 ± 1.02b"
+        },
+        {
+          "key": "fat",
+          "value": 13.0,
+          "unit": "%",
+          "sd": 1.08,
+          "quote": "Mycoprotein nugget | 56.1 ± 1.8b | 24.5 ± 0.8b | 13.00 ± 1.08b | 2.02 ± 0.8c | 3.70 ± 1.02b"
+        },
+        {
+          "key": "ash",
+          "value": 2.02,
+          "unit": "%",
+          "sd": 0.8,
+          "quote": "Mycoprotein nugget | 56.1 ± 1.8b | 24.5 ± 0.8b | 13.00 ± 1.08b | 2.02 ± 0.8c | 3.70 ± 1.02b"
+        }
+      ]
+    },
+    {
+      "id": "hashempour-baltork-2023/nugget-carrageenan",
+      "kind": "composition",
+      "material": "test_product",
+      "basis": "fresh_weight",
+      "locator": "Table 6, row \"Optimized sample\"",
+      "record": {
+        "strain_or_product": "fried breaded nugget; core 70% F. venenatum mycoprotein, less the 0.5% carrageenan taken out of that share, with 6.3% texturized soy protein",
+        "protein_method": "official methods (AOCS, 2017); method not named",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": [
+        {
+          "key": "moisture",
+          "value": 57.9,
+          "unit": "%",
+          "sd": 1.9,
+          "quote": "Optimized sample** | 57.9 ± 1.9a, * | 24.1 ± 1.0b | 13.2 ± 1.2b | 2.1 ± 0.5b | 3.00 ± 1.05c"
+        },
+        {
+          "key": "protein",
+          "value": 24.1,
+          "unit": "%",
+          "sd": 1.0,
+          "quote": "Optimized sample** | 57.9 ± 1.9a, * | 24.1 ± 1.0b | 13.2 ± 1.2b | 2.1 ± 0.5b | 3.00 ± 1.05c"
+        },
+        {
+          "key": "fat",
+          "value": 13.2,
+          "unit": "%",
+          "sd": 1.2,
+          "quote": "Optimized sample** | 57.9 ± 1.9a, * | 24.1 ± 1.0b | 13.2 ± 1.2b | 2.1 ± 0.5b | 3.00 ± 1.05c"
+        },
+        {
+          "key": "ash",
+          "value": 2.1,
+          "unit": "%",
+          "sd": 0.5,
+          "quote": "Optimized sample** | 57.9 ± 1.9a, * | 24.1 ± 1.0b | 13.2 ± 1.2b | 2.1 ± 0.5b | 3.00 ± 1.05c"
+        }
+      ]
+    },
+    {
+      "id": "hashempour-baltork-2023/panel-optimum",
+      "kind": "sensory_panel",
+      "material": "test_product",
+      "basis": "not_applicable",
+      "locator": "Table 2, standard order 12 (the formula chosen as best); panel described in \"Sensory evaluation\". Key overall_acceptability",
+      "record": {
+        "preparation": "fried mycoprotein nugget with 0.5% carrageenan, no added soy protein isolate or phosphate",
+        "panel_size": "11",
+        "panel_type": "trained consumers aged 30 to 40",
+        "scale_min": "1",
+        "scale_max": "7",
+        "scale_words": "1 disliked much, 7 liked much",
+        "comparison_samples": "the other 13 mycoprotein nugget formulas in the design; scores 3 to 5; the same formula also appears as order 3, scored 5"
+      },
+      "rows": [
+        {
+          "key": "overall_acceptability",
+          "value": 5.1,
+          "unit": "",
+          "quote": "12 | 0 | 0.5 | 0 | 5.1"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "hashempour-baltork-2023/study",
+      "field": "analogue_study",
+      "value": "Chicken breast in a fried nugget was fully replaced by mycoprotein, and three binding agents were tested for their effect on sensory properties.",
+      "record": {
+        "product_type": "nugget",
+        "form_used": "heat-treated F. venenatum biomass",
+        "inclusion_level": "70% (Table 1); the binding agents were taken out of the mycoprotein share",
+        "main_result": "With 0.5% carrageenan, hardness, springiness, cohesiveness and chewiness did not differ from the chicken nugget; without it all four were lower."
+      },
+      "quote": "The texture attributes including hardness, springiness, cohesiveness, and chewiness of the optimized sample (1.37 kg, 0.70 mm, 0.56, and 0.53 kg.mm) had no significant difference (p > .05) compared to control.",
+      "locator": "Abstract; Table 1; Table 4"
+    }
+  ],
+  "rejected": [
+    {
+      "what": "Colour values (Table 5)",
+      "why": "No key in the dictionary; the control lightness also differs between the abstract (79.10) and the table (70.1)."
+    }
+  ]
+}

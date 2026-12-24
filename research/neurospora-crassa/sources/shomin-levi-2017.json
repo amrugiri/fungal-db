@@ -1,0 +1,44 @@
+{
+ "source": {
+  "id": "shomin-levi-2017",
+  "kind": "journal",
+  "authors": "Shomin-Levi H, Yarden O",
+  "year": 2017,
+  "title": "The Neurospora crassa PP2A Regulatory Subunits RGB1 and B56 Are Required for Proper Growth and Development and Interact with the NDR Kinase COT1",
+  "venue": "Frontiers in Microbiology",
+  "doi": "10.3389/fmicb.2017.01694",
+  "url": "https://doi.org/10.3389/fmicb.2017.01694",
+  "access": "full_text",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5591878/",
+  "funding": "Israel Science Foundation"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "shomin-levi-2017/branch-spacing",
+   "field": "morphology",
+   "value": "In the wild type, branches along leading hyphae at the edge of a colony were 143 µm apart",
+   "record": {
+    "structure": "branches"
+   },
+   "quote": "The mutations also affected the branching distances in the leading hyphae at the periphery of the colony, with significantly shorter distances between branches in the rgb-1RIP mutant (90 μm) and longer distances in the Δb56 mutant (188 μm), when compared to the wild type (143 μm).",
+   "locator": "Results, first section (Figures 2 and 3)"
+  },
+  {
+   "id": "shomin-levi-2017/conidia-kinds",
+   "field": "morphology",
+   "value": "The fungus makes three kinds of conidia: macroconidia from aerial hyphae, smaller microconidia with one nucleus directly from hyphae, and arthroconidia from hyphal segments",
+   "record": {
+    "structure": "conidia"
+   },
+   "quote": "N. crassa produces three types of conidia via three different sporulation pathways: macroconidia that develop from aerial hyphae, microconidia, which are smaller, uninuclear conidia, that develop directly from hyphae, usually during stress conditions, and arthroconidia, which develop from hyphal segments",
+   "locator": "Discussion, paragraph on conidiation"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "rgb-1 and Δb56 values",
+   "why": "Mutants."
+  }
+ ]
+}

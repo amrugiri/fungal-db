@@ -1,0 +1,82 @@
+{
+ "source": {
+  "id": "vandam-2024",
+  "kind": "journal",
+  "authors": "Loes van Dam et al.",
+  "year": 2024,
+  "title": "GastronOmics: Edibility and safety of mycelium of the oyster mushroom Pleurotus ostreatus",
+  "venue": "Current Research in Food Science",
+  "doi": "10.1016/j.crfs.2024.100866",
+  "url": "https://doi.org/10.1016/j.crfs.2024.100866",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11490876/fullTextXML",
+  "funding": "Novo Nordisk Foundation (NNF20CC0035580) and the Good Food Institute"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "vandam-2024/mycelium-flavour",
+   "field": "flavour",
+   "value": "Fungal, umami, salty, mild and nutty; chewy and soft",
+   "record": {
+    "material": "mycelium",
+    "how_judged": "check-all-that-apply, 72 untrained consumers, bare mycelium on edible agar at room temperature"
+   },
+   "quote": "The CATA assessment shows a relatively high score for fungi-related attributes (Fig. 5E). Other descriptors include umami and salty, chewy, soft, mild, and nutty.",
+   "locator": "Culinary application and sensory analysis section"
+  },
+  {
+   "id": "vandam-2024/mycelium-liking",
+   "field": "flavour",
+   "value": "Most tasters scored overall liking 7 on a 1-9 scale",
+   "record": {
+    "material": "mycelium",
+    "how_judged": "9-point hedonic scale (1 = extremely dislike, 9 = extremely like), 72 untrained consumers"
+   },
+   "quote": "Most subjects rated the sample a 5 for willingness to eat (1–7 scale), and a 7 for overall liking (1–9 scale)",
+   "locator": "Culinary application and sensory analysis section"
+  },
+  {
+   "id": "vandam-2024/mycotoxins",
+   "field": "safety_note",
+   "value": "No regulated mycotoxins detected in fruiting body or mycelium of strain M2191",
+   "record": {
+    "material": "fruiting_body and mycelium"
+   },
+   "quote": "No regulated mycotoxins were detected in either the fruiting body nor the mycelium.",
+   "locator": "Abstract"
+  },
+  {
+   "id": "vandam-2024/peptide-toxins",
+   "field": "safety_note",
+   "value": "The fruiting body makes the peptide toxins ostreatin, ostreolysin and pleurotolysin A/B; their genes are expressed less in the mycelium",
+   "record": {
+    "material": "fruiting_body and mycelium"
+   },
+   "quote": "P. ostreatus is known to produce four peptide toxins, Ostreatin, Ostreolysin and Pleurotoysin A/B. These were found to be lower in the mycelium compared to fruiting bodies, which are already considered safe for consumption.",
+   "locator": "Abstract; gene expression from the section on peptide toxin discovery"
+  },
+  {
+   "id": "vandam-2024/strain-m2191",
+   "field": "strain",
+   "value": "P. ostreatus M2191 (Mycelia NV, Belgium)",
+   "record": {
+    "collection": "Mycelia NV (commercial spawn company)",
+    "number": "M2191",
+    "used_for": "mycelium as food; genome sequenced"
+   },
+   "quote": "Winter oyster mushroom Pleurotus ostreatus (P. ostreatus) was obtained from Mycelia.be (strain M2191, Mycelia NV, BE 0427321424)",
+   "locator": "Methods, strain and media"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Protein content, Fig. 4C",
+   "why": "Relative FTIR reading shown only as a graph"
+  },
+  {
+   "what": "PDCAAS 0.91 in the discussion",
+   "why": "For Fusarium mycoprotein, from Miller and Dwyer 2001"
+  }
+ ]
+}

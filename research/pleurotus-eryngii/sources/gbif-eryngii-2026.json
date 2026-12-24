@@ -1,0 +1,89 @@
+{
+ "source": {
+  "id": "gbif-eryngii-2026",
+  "kind": "taxonomy_db",
+  "authors": "GBIF Secretariat",
+  "year": 2026,
+  "title": "Pleurotus eryngii (DC.) Quél., taxon 9075265",
+  "venue": "GBIF Backbone Taxonomy, read 2026-12-23",
+  "doi": null,
+  "url": "https://www.gbif.org/species/9075265",
+  "access": "full_text",
+  "read_at": "https://api.gbif.org/v1/species/9075265",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "gbif-eryngii-2026/accepted-name",
+   "field": "accepted_name",
+   "value": "Pleurotus eryngii (DC.) Quél.",
+   "record": {
+    "authority": "(DC.) Quél."
+   },
+   "quote": "\"scientificName\":\"Pleurotus eryngii (DC.) Quél.\" … \"taxonomicStatus\":\"ACCEPTED\"",
+   "locator": "fields scientificName and taxonomicStatus"
+  },
+  {
+   "id": "gbif-eryngii-2026/kingdom",
+   "field": "lineage",
+   "value": "Fungi",
+   "record": {
+    "rank": "kingdom"
+   },
+   "quote": "\"kingdom\":\"Fungi\"",
+   "locator": "field kingdom"
+  },
+  {
+   "id": "gbif-eryngii-2026/phylum",
+   "field": "lineage",
+   "value": "Basidiomycota",
+   "record": {
+    "rank": "phylum"
+   },
+   "quote": "\"phylum\":\"Basidiomycota\"",
+   "locator": "field phylum"
+  },
+  {
+   "id": "gbif-eryngii-2026/class",
+   "field": "lineage",
+   "value": "Agaricomycetes",
+   "record": {
+    "rank": "class"
+   },
+   "quote": "\"class\":\"Agaricomycetes\"",
+   "locator": "field class"
+  },
+  {
+   "id": "gbif-eryngii-2026/order",
+   "field": "lineage",
+   "value": "Agaricales",
+   "record": {
+    "rank": "order"
+   },
+   "quote": "\"order\":\"Agaricales\"",
+   "locator": "field order"
+  },
+  {
+   "id": "gbif-eryngii-2026/family",
+   "field": "lineage",
+   "value": "Pleurotaceae",
+   "record": {
+    "rank": "family"
+   },
+   "quote": "\"family\":\"Pleurotaceae\"",
+   "locator": "field family"
+  },
+  {
+   "id": "gbif-eryngii-2026/genus",
+   "field": "lineage",
+   "value": "Pleurotus",
+   "record": {
+    "rank": "genus"
+   },
+   "quote": "\"genus\":\"Pleurotus\"",
+   "locator": "field genus"
+  }
+ ],
+ "rejected": []
+}

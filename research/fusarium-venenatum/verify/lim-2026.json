@@ -1,0 +1,23 @@
+{
+  "reader": "second reader (blind), claude-opus-5-6",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13836554/fullTextXML",
+  "sets": {
+    "lim-2026/protein": {
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Fusarium venenatum KACC 49784",
+        "protein_method": "Kjeldahl method following AOAC procedures",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": {
+        "protein": {
+          "value": 49.32,
+          "unit": "%",
+          "quote": "18 | Fusarium venenatum | KACC 49784 | 49.32 ± 0.47"
+        }
+      }
+    }
+  },
+  "facts": {}
+}

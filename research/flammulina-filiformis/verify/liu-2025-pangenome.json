@@ -1,0 +1,19 @@
+{
+  "reader": "verifier (blind second reading)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12536602/fullTextXML",
+  "sets": {},
+  "facts": {
+    "liu-2025-pangenome/name-enoki": {
+      "found": true,
+      "value": "Enoki mushroom, also called winter mushroom or gold needle mushroom.",
+      "quote": "The enoki mushroom, Flammulina filiformis, is also called winter mushroom or gold needle mushroom",
+      "agrees": true
+    },
+    "liu-2025-pangenome/white-long": {
+      "found": true,
+      "value": "In its natural state a yellow cap with a relatively short stipe; domestication resulted in a variety with a white cap and long stipe. Structures described: cap and stipe.",
+      "quote": "In its natural state, F. filiformis exhibits a yellow cap color with a relatively short stipe, but domestication has resulted in the emergence of a white cap and long stipe variety [12].",
+      "agrees": true
+    }
+  }
+}

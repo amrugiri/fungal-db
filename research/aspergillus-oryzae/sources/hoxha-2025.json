@@ -1,0 +1,186 @@
+{
+  "source": {
+    "id": "hoxha-2025",
+    "kind": "journal",
+    "authors": "Hoxha L, Wang R, Taherzadeh MJ, Undeland I",
+    "year": 2025,
+    "title": "In vitro protein digestion and mineral accessibility of edible filamentous fungi cultivated on winery and distillery by-products",
+    "venue": "Food Bioscience 73: 107711",
+    "doi": "10.1016/j.fbio.2025.107711",
+    "url": "https://doi.org/10.1016/j.fbio.2025.107711",
+    "access": "full_text",
+    "read_at": "https://hb.diva-portal.org/smash/get/diva2:2010065/FULLTEXT01.pdf",
+    "funding": "European Commission, Horizon Europe Marie Skłodowska-Curie (101105437, BionovFOOD); FORMAS (2023-02018)"
+  },
+  "sets": [
+    {
+      "id": "hoxha-2025/protein",
+      "kind": "composition",
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "locator": "Table 1, substrate SYN, fungi AO, column \"Total amino acids (% dw)\"",
+      "record": {
+        "strain_or_product": "A. oryzae var. oryzae CBS 819.72, grown submerged on synthetic glucose medium (SYN) for 48 h, oven-dried at 70 °C",
+        "protein_method": "sum of amino acids after acid hydrolysis (tryptophan not measured)",
+        "nitrogen_factor": "none: protein is the sum of amino acids"
+      },
+      "rows": [
+        {
+          "key": "protein",
+          "value": 18.4,
+          "unit": "% dw",
+          "sd": 0.69,
+          "quote": "SYN | AO | 18.4 ± 0.69de"
+        }
+      ]
+    },
+    {
+      "id": "hoxha-2025/amino",
+      "kind": "amino_acids",
+      "material": "mycelium",
+      "basis": "per_100g_protein",
+      "locator": "Table 1, substrate SYN, fungi AO, \"Amino acid profile (% total AA)\"",
+      "record": {
+        "strain_or_product": "A. oryzae var. oryzae CBS 819.72, grown submerged on synthetic glucose medium (SYN) for 48 h, oven-dried at 70 °C",
+        "hydrolysis_method": "6 M HCl, 110 °C, 24 h; only essential amino acids are printed; tryptophan not measured"
+      },
+      "rows": [
+        {
+          "key": "lysine",
+          "value": 8.9,
+          "unit": "% total AA",
+          "sd": 0.23,
+          "quote": "SYN | AO | Lysine 8.9 ± 0.23"
+        },
+        {
+          "key": "histidine",
+          "value": 2.67,
+          "unit": "% total AA",
+          "sd": 0.05,
+          "quote": "SYN | AO | Histidine 2.67 ± 0.05"
+        },
+        {
+          "key": "threonine",
+          "value": 6.22,
+          "unit": "% total AA",
+          "sd": 0.02,
+          "quote": "SYN | AO | Threonine 6.22 ± 0.02"
+        },
+        {
+          "key": "valine",
+          "value": 6.77,
+          "unit": "% total AA",
+          "sd": 0.37,
+          "quote": "SYN | AO | Valine 6.77 ± 0.37"
+        },
+        {
+          "key": "methionine",
+          "value": 1.48,
+          "unit": "% total AA",
+          "sd": 0.08,
+          "quote": "SYN | AO | Methionine 1.48 ± 0.08"
+        },
+        {
+          "key": "isoleucine",
+          "value": 5.2,
+          "unit": "% total AA",
+          "sd": 0.04,
+          "quote": "SYN | AO | Isoleucine 5.2 ± 0.04"
+        },
+        {
+          "key": "leucine",
+          "value": 8.29,
+          "unit": "% total AA",
+          "sd": 0.12,
+          "quote": "SYN | AO | Leucine 8.29 ± 0.12"
+        },
+        {
+          "key": "phenylalanine",
+          "value": 5.1,
+          "unit": "% total AA",
+          "sd": 0.05,
+          "quote": "SYN | AO | Phenylalanine 5.1 ± 0.05"
+        },
+        {
+          "key": "total_essential",
+          "value": 44.62,
+          "unit": "% total AA",
+          "sd": 0.79,
+          "quote": "SYN | AO | Essential AA 44.62 ± 0.79"
+        }
+      ]
+    },
+    {
+      "id": "hoxha-2025/minerals",
+      "kind": "composition",
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "locator": "Table 2, substrate SYN, fungi AO; section 3.2 states the unit as mg/100 g dw",
+      "record": {
+        "strain_or_product": "A. oryzae var. oryzae CBS 819.72, grown submerged on synthetic glucose medium (SYN) for 48 h, oven-dried at 70 °C",
+        "protein_method": "not in this table",
+        "nitrogen_factor": "not in this table"
+      },
+      "rows": [
+        {
+          "key": "phosphorus",
+          "value": 990.6,
+          "unit": "mg/100 g",
+          "sd": 6.05,
+          "quote": "SYN | AO | P 990.6 ± 6.05"
+        },
+        {
+          "key": "calcium",
+          "value": 6.5,
+          "unit": "mg/100 g",
+          "sd": 0.43,
+          "quote": "SYN | AO | Ca 6.5 ± 0.43"
+        },
+        {
+          "key": "magnesium",
+          "value": 104.1,
+          "unit": "mg/100 g",
+          "sd": 0.57,
+          "quote": "SYN | AO | Mg 104.1 ± 0.57"
+        },
+        {
+          "key": "iron",
+          "value": 3.3,
+          "unit": "mg/100 g",
+          "sd": 0.03,
+          "quote": "SYN | AO | Fe 3.3 ± 0.03"
+        },
+        {
+          "key": "zinc",
+          "value": 8,
+          "unit": "mg/100 g",
+          "sd": 0.03,
+          "quote": "SYN | AO | Zn 8 ± 0.03"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "hoxha-2025/limiting",
+      "field": "limiting_amino_acid",
+      "value": "Methionine: 1.48% of amino acids in glucose-grown biomass, below the adult requirement of 1.6%. It was the only essential amino acid measured that fell short; tryptophan was not measured",
+      "record": {
+        "reference_pattern": "FAO/WHO adult requirement (FAO, 2007): methionine 16 mg/g protein",
+        "material": "mycelium of A. oryzae CBS 819.72, grown on synthetic glucose medium"
+      },
+      "quote": "the amino acid profiles of the fungal biomass fulfill FAO/WHO essential amino acid requirements, except for methionine, which only met or surpassed the requirement when the fungi were cultivated on wine lees and grape marc. … [Table 1] SYN | AO | Methionine 1.48 ± 0.08 … Adult amino acid requirement (%protein) | Methionine 1.6",
+      "locator": "Section 3.1; Table 1, row SYN AO and last row; tryptophan in section 2.6"
+    }
+  ],
+  "rejected": [
+    {
+      "what": "A. oryzae grown on wine lees, grape marc and vinasse (Tables 1 and 2)",
+      "why": "Grown on side streams that hold solids. The paper says unfermented solids stayed in the biomass of R. oryzae on vinasse, and does not say whether A. oryzae was free of them, so these values may not be the fungus alone."
+    },
+    {
+      "what": "Degree of hydrolysis and mineral accessibility",
+      "why": "Values are in bar charts, not printed for A. oryzae on glucose."
+    }
+  ]
+}

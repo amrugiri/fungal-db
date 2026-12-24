@@ -1,0 +1,31 @@
+{
+  "reader": "verifier (blind second reading)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10931242/fullTextXML",
+  "sets": {},
+  "facts": {
+    "song-2024-enoki/white-yellow": {
+      "found": true,
+      "value": "Dominant aroma “sweet” for the yellow strain and “green” for the white strain; three cultivars (F1, F2 yellow, F3 white); panel of 10 trained sensory assessors, with GC-MS-O.",
+      "quote": "Finally, the dominant aroma characteristic was “sweet” for the yellow strain, while it was “green” for the white strain. … The sensory panel comprised 10 sensory assessors",
+      "agrees": true
+    },
+    "song-2024-enoki/octanone": {
+      "found": true,
+      "value": "3-octanone: butter, herb, sweet, mushroom; FD factor 512 in F2 (yellow), 4 in F3 (white), F1 blank.",
+      "quote": "D2 | 3-octanone | 1269 | butter, herb, sweet, mushroom | | 512 | 4 | MS, O, RI",
+      "agrees": true
+    },
+    "song-2024-enoki/octanol": {
+      "found": true,
+      "value": "3-octanol: mushroom; FD factor 512 in F2 (yellow), 1 in F3 (white), F1 blank.",
+      "quote": "B11 | 3-octanol | 1261 | mushroom | | 512 | 1 | MS, O, RI",
+      "agrees": true
+    },
+    "song-2024-enoki/pentenol": {
+      "found": true,
+      "value": "2-penten-1-ol: green; FD factor 32 in F3 (white), F1 and F2 blank; a key aroma compound unique to F3.",
+      "quote": "B18 | 2-penten-1-ol | 1333 | green | | | 32 | MS, O, RI … 2-Penten-1-ol was a key aroma compound unique to F3.",
+      "agrees": true
+    }
+  }
+}

@@ -1,0 +1,95 @@
+{
+ "source": {
+  "id": "petrosillo-2026",
+  "kind": "journal",
+  "authors": "Elena Petrosillo et al.",
+  "year": 2026,
+  "title": "Functional and nutritional evaluation of Pleurotus ostreatus for food and cellular agriculture applications",
+  "venue": "Discover Food 6: 171",
+  "doi": "10.1007/s44187-026-00952-7",
+  "url": "https://doi.org/10.1007/s44187-026-00952-7",
+  "access": "full_text",
+  "read_at": "https://air.unimi.it/bitstream/2434/1232147/5/s44187-026-00952-7-1.pdf",
+  "funding": "Italian Ministry of University and Research (NRRP), European Union NextGenerationEU"
+ },
+ "sets": [
+  {
+   "id": "petrosillo-2026/mycelium-dry",
+   "kind": "composition",
+   "material": "mycelium",
+   "basis": "dry_weight",
+   "locator": "Table 2, row FB",
+   "record": {
+    "strain_or_product": "Freeze-dried mycelium of P. ostreatus DEF630 (University of Milan), shaken culture in potato dextrose broth, 24 °C, 15 days",
+    "columns": "DM (g/100 g), CP, Ashes, CF (g/100 g DM), DM digestibility (%), CP digestibility (%)",
+    "protein_method": "Kjeldahl (AOAC 2001.11)",
+    "nitrogen_factor": "not stated",
+    "note": "Fibre is crude fibre; deviations are standard errors, so they are not stored as sd"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 21.33,
+     "unit": "g/100 g",
+     "quote": "FB 10.79 ± 0.42a 21.33 ± 0.21a 4.93 ± 1.36a 19.05 ± 0.42 69.35 ± 1.36a 81.71 ± 0.40a"
+    },
+    {
+     "key": "ash",
+     "value": 4.93,
+     "unit": "g/100 g",
+     "quote": "FB 10.79 ± 0.42a 21.33 ± 0.21a 4.93 ± 1.36a 19.05 ± 0.42 69.35 ± 1.36a 81.71 ± 0.40a"
+    },
+    {
+     "key": "fibre",
+     "value": 19.05,
+     "unit": "g/100 g",
+     "quote": "FB 10.79 ± 0.42a 21.33 ± 0.21a 4.93 ± 1.36a 19.05 ± 0.42 69.35 ± 1.36a 81.71 ± 0.40a"
+    }
+   ]
+  },
+  {
+   "id": "petrosillo-2026/mycelium-digestibility",
+   "kind": "protein_quality",
+   "material": "mycelium",
+   "basis": "not_applicable",
+   "locator": "Table 2, row FB, CP digestibility",
+   "record": {
+    "strain_or_product": "Freeze-dried mycelium of P. ostreatus DEF630 (University of Milan), shaken culture in potato dextrose broth, 24 °C, 15 days",
+    "columns": "DM (g/100 g), CP, Ashes, CF (g/100 g DM), DM digestibility (%), CP digestibility (%)",
+    "reference_pattern": "none (digestibility only)",
+    "age_group": "not applicable",
+    "digestibility_method": "In vitro INFOGEST 2.0, undigested protein by Kjeldahl",
+    "subjects": "none (in vitro)",
+    "funding": "public (Italian Ministry of University and Research, EU)"
+   },
+   "rows": [
+    {
+     "key": "digestibility",
+     "value": 81.71,
+     "unit": "%",
+     "quote": "FB 10.79 ± 0.42a 21.33 ± 0.21a 4.93 ± 1.36a 19.05 ± 0.42 69.35 ± 1.36a 81.71 ± 0.40a"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "petrosillo-2026/strain-def630",
+   "field": "strain",
+   "value": "P. ostreatus DEF630, isolated from a wild fruiting body on aspen, Brescia province, Italy",
+   "record": {
+    "collection": "Plant Pathology Laboratory, University of Milan",
+    "number": "DEF630",
+    "used_for": "mycelium for food and cell culture media"
+   },
+   "quote": "Carpophores of Pleurotus ostreatus DEF630 naturally growing on an aspen tree were collected in a forest in Brescia province",
+   "locator": "Section 2.2.1"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Dry matter 10.79 g/100 g",
+   "why": "Dry matter of fresh mycelium; no key, and converting it to moisture is not allowed"
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+  "reader": "verifier (final reading of the wording); numbers read blind by an earlier verifier",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8687056/fullTextXML",
+  "sets": {
+    "looney-2021/spores": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "not stated",
+        "conditions": "not stated",
+        "method": "cited from Pegler (1983), not measured in this study"
+      },
+      "rows": {
+        "spore_length": {
+          "min": 5,
+          "max": 6.5,
+          "unit": "μm",
+          "quote": "Microscopic characters are similar between the two species with similar size of the basidiospores, 5–6.5(–7) × 3–3.7 μm in L. edodes and general shape of cheilocystidia, also clavate without any apical appendages in L. edodes (Pegler 1983)."
+        },
+        "spore_width": {
+          "min": 3,
+          "max": 3.7,
+          "unit": "μm",
+          "quote": "Microscopic characters are similar between the two species with similar size of the basidiospores, 5–6.5(–7) × 3–3.7 μm in L. edodes and general shape of cheilocystidia, also clavate without any apical appendages in L. edodes (Pegler 1983)."
+        }
+      },
+      "record_agrees": true
+    }
+  },
+  "facts": {
+    "looney-2021/spore-shape": {
+      "found": true,
+      "value": "Spores of L. edodes are slightly more ovoid than those of L. madagasikarensis, Q = 1.78, as reported by Pegler (1983)",
+      "quote": "However, basidiospores of L. edodes are slightly more ovoid (Q = 1.78) as reported by Pegler (1983)",
+      "agrees": true
+    },
+    "looney-2021/gill-edge-cells": {
+      "found": true,
+      "value": "Cheilocystidia of L. edodes are clavate and have no apical appendages, citing Pegler (1983)",
+      "quote": "general shape of cheilocystidia, also clavate without any apical appendages in L. edodes (Pegler 1983).",
+      "agrees": true
+    },
+    "looney-2021/wild-cap": {
+      "found": true,
+      "value": "L. edodes has a dark vinaceous brown pileus more than 5 cm in diameter, citing Pegler (1983)",
+      "quote": "Morphologically, L. madagasikarensis closely resembles L. edodes in pileus color and the robust aspect of the basidiomata, which also has a dark vinaceous brown and > 5 cm diam pileus (Pegler 1983).",
+      "agrees": true
+    }
+  }
+}

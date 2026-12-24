@@ -1,0 +1,351 @@
+{
+  "reader": "verifier (third independent reader)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10253215/fullTextXML",
+  "sets": {
+    "mazumder-2023/mushroom-composition": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Pleurotus sajor-caju (PSC) mushrooms, bought from the local fresh market (Bandu, Chiang Rai, Thailand); strain not stated",
+        "protein_method": "Kjeldahl method",
+        "nitrogen_factor": "5.99"
+      },
+      "rows": {
+        "ash": {
+          "value": 7.85,
+          "unit": "%",
+          "sd": 0.09,
+          "quote": "Table 5, Nutritional properties (% dry weight): Ash | 7.85 ± 0.09"
+        },
+        "protein": {
+          "value": 24.79,
+          "unit": "%",
+          "sd": 0.9,
+          "quote": "Table 5, Nutritional properties (% dry weight): Protein | 24.79 ± 0.9"
+        },
+        "fat": {
+          "value": 1.15,
+          "unit": "%",
+          "sd": 0.08,
+          "quote": "Table 5, Nutritional properties (% dry weight): Fat | 1.15 ± 0.08"
+        },
+        "fibre": {
+          "value": 43.75,
+          "unit": "%",
+          "sd": 3.5,
+          "quote": "Table 5, Nutritional properties (% dry weight): Dietary fiber | 43.75 ± 3.50"
+        }
+      }
+    },
+    "mazumder-2023/size": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "Pleurotus sajor-caju (PSC) mushrooms, bought from the local fresh market (Bandu, Chiang Rai, Thailand); strain not stated",
+        "conditions": "market mushrooms; Weight/Age 28 to 35 g/25 to 30 days",
+        "method": "not stated"
+      },
+      "rows": {
+        "cap_diameter": {
+          "value": 6,
+          "unit": "cm",
+          "quote": "Table 5, Size: Stalk length: 2.8 cm; stalk diameter: 1.1 cm; diameter of cap = 6 cm."
+        },
+        "stem_length": {
+          "value": 2.8,
+          "unit": "cm",
+          "quote": "Table 5, Size: Stalk length: 2.8 cm; stalk diameter: 1.1 cm; diameter of cap = 6 cm."
+        },
+        "stem_diameter": {
+          "value": 1.1,
+          "unit": "cm",
+          "quote": "Table 5, Size: Stalk length: 2.8 cm; stalk diameter: 1.1 cm; diameter of cap = 6 cm."
+        }
+      }
+    },
+    "mazumder-2023/mince-sensory": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "cooked mushroom-based minced meat substitute (MMMS): 37.5% PSC mushrooms, 12.5% chickpea flour, 0.2% beetroot extract, 5% canola oil, with water, soy protein isolate, wheat gluten and yeast extract",
+        "panel_size": "120",
+        "panel_type": "untrained panelists",
+        "scale_min": "1",
+        "scale_max": "9",
+        "scale_words": "1 = extremely dislike and 9 = extremely like (9-point hedonic scale)",
+        "comparison_samples": "cooked commercial plant-based minced meat (CPBMM); cooked pork minced meat (PMM)"
+      },
+      "rows": {
+        "overall_acceptability": {
+          "value": 8.17,
+          "unit": "score",
+          "sd": 1.57,
+          "quote": "Table 10, Sensory, Cooked MMMS: Overall acceptability | 8.17 ± 1.57"
+        },
+        "texture": {
+          "value": 7.9,
+          "unit": "score",
+          "sd": 2.07,
+          "quote": "Table 10, Sensory, Cooked MMMS: Texture | 7.90 ± 2.07"
+        },
+        "appearance": {
+          "value": 8.03,
+          "unit": "score",
+          "sd": 1.64,
+          "quote": "Table 10, Sensory, Cooked MMMS: Appearance | 8.03 ± 1.64"
+        },
+        "aroma": {
+          "value": 7.33,
+          "unit": "score",
+          "sd": 1.73,
+          "quote": "Table 10, Sensory, Cooked MMMS: Aroma | 7.33 ± 1.73"
+        },
+        "taste": {
+          "value": 7.57,
+          "unit": "score",
+          "sd": 2.05,
+          "quote": "Table 10, Sensory, Cooked MMMS: Taste | 7.57 ± 2.05"
+        },
+        "colour": {
+          "value": 7.75,
+          "unit": "score",
+          "sd": 1.31,
+          "quote": "Table 10, Sensory, Cooked MMMS: Color | 7.75 ± 1.31"
+        }
+      }
+    },
+    "mazumder-2023/plant-mince-sensory": {
+      "material": "commercial_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "cooked commercial plant-based minced meat (CPBMM); brand not stated; no mushroom",
+        "panel_size": "120",
+        "panel_type": "untrained panelists",
+        "scale_min": "1",
+        "scale_max": "9",
+        "scale_words": "1 = extremely dislike and 9 = extremely like (9-point hedonic scale)",
+        "comparison_samples": "cooked MMMS; cooked pork minced meat (PMM)"
+      },
+      "rows": {
+        "overall_acceptability": {
+          "value": 8.01,
+          "unit": "score",
+          "sd": 1.59,
+          "quote": "Table 10, Sensory, Cooked CPBMM: Overall acceptability | 8.01 ± 1.59"
+        },
+        "texture": {
+          "value": 7.85,
+          "unit": "score",
+          "sd": 1.68,
+          "quote": "Table 10, Sensory, Cooked CPBMM: Texture | 7.85 ± 1.68"
+        },
+        "appearance": {
+          "value": 7.83,
+          "unit": "score",
+          "sd": 1.6,
+          "quote": "Table 10, Sensory, Cooked CPBMM: Appearance | 7.83 ± 1.60"
+        },
+        "aroma": {
+          "value": 7.27,
+          "unit": "score",
+          "sd": 1.57,
+          "quote": "Table 10, Sensory, Cooked CPBMM: Aroma | 7.27 ± 1.57"
+        },
+        "taste": {
+          "value": 7.4,
+          "unit": "score",
+          "sd": 1.7,
+          "quote": "Table 10, Sensory, Cooked CPBMM: Taste | 7.40 ± 1.70"
+        },
+        "colour": {
+          "value": 7.6,
+          "unit": "score",
+          "sd": 1.52,
+          "quote": "Table 10, Sensory, Cooked CPBMM: Color | 7.60 ± 1.52"
+        }
+      }
+    },
+    "mazumder-2023/pork-sensory": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "cooked pork minced meat (PMM); source not stated; no mushroom",
+        "panel_size": "120",
+        "panel_type": "untrained panelists",
+        "scale_min": "1",
+        "scale_max": "9",
+        "scale_words": "1 = extremely dislike and 9 = extremely like (9-point hedonic scale)",
+        "comparison_samples": "cooked MMMS; cooked commercial plant-based minced meat (CPBMM)"
+      },
+      "rows": {
+        "overall_acceptability": {
+          "value": 8.5,
+          "unit": "score",
+          "sd": 1.59,
+          "quote": "Table 10, Sensory, Cooked PMM: Overall acceptability | 8.50 ± 1.59"
+        },
+        "texture": {
+          "value": 8.27,
+          "unit": "score",
+          "sd": 1.68,
+          "quote": "Table 10, Sensory, Cooked PMM: Texture | 8.27 ± 1.68"
+        },
+        "appearance": {
+          "value": 8.3,
+          "unit": "score",
+          "sd": 1.6,
+          "quote": "Table 10, Sensory, Cooked PMM: Appearance | 8.30 ± 1.60"
+        },
+        "aroma": {
+          "value": 8.27,
+          "unit": "score",
+          "sd": 1.57,
+          "quote": "Table 10, Sensory, Cooked PMM: Aroma | 8.27 ± 1.57"
+        },
+        "taste": {
+          "value": 8.1,
+          "unit": "score",
+          "sd": 1.7,
+          "quote": "Table 10, Sensory, Cooked PMM: Taste | 8.10 ± 1.70"
+        },
+        "colour": {
+          "value": 8.2,
+          "unit": "score",
+          "sd": 1.52,
+          "quote": "Table 10, Sensory, Cooked PMM: Color | 8.20 ± 1.52"
+        }
+      }
+    },
+    "mazumder-2023/ratio-no-mushroom": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "0% PSC mushroom, 50% chickpea flour, 28% distilled water, 10% isolated soy protein, 4.8% vital wheat gluten, 0.2% beetroot extract, 5% canola oil, 2% yeast extract; minced and baked at 150 °C for half an hour",
+        "panel_size": "46",
+        "panel_type": "untrained panelists",
+        "scale_min": "1",
+        "scale_max": "9",
+        "scale_words": "1 = extremely dislike and 9 = extremely like (9-point hedonic scale)",
+        "comparison_samples": "PSC mushroom to chickpea flour 0:50, 12.5:37.5, 25:25, 37.5:12.5 and 50:0; pork minced meat"
+      },
+      "rows": {
+        "overall_acceptability": {
+          "value": 4.44,
+          "unit": "score",
+          "sd": 1.64,
+          "quote": "Table 7, Sensory, 0:50: Overall acceptability | 4.44 ± 1.64"
+        },
+        "appearance": {
+          "value": 5.24,
+          "unit": "score",
+          "sd": 1.74,
+          "quote": "Table 7, Sensory, 0:50: Appearance | 5.24 ± 1.74"
+        },
+        "aroma": {
+          "value": 5.53,
+          "unit": "score",
+          "sd": 1.5,
+          "quote": "Table 7, Sensory, 0:50: Aroma | 5.53 ± 1.50"
+        },
+        "texture": {
+          "value": 3.03,
+          "unit": "score",
+          "sd": 1.7,
+          "quote": "Table 7, Sensory, 0:50: Texture | 3.03 ± 1.70"
+        }
+      }
+    },
+    "mazumder-2023/ratio-best": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "37.5% PSC mushroom, 12.5% chickpea flour, 28% distilled water, 10% isolated soy protein, 4.8% vital wheat gluten, 0.2% beetroot extract, 5% canola oil, 2% yeast extract; minced and baked at 150 °C for half an hour",
+        "panel_size": "46",
+        "panel_type": "untrained panelists",
+        "scale_min": "1",
+        "scale_max": "9",
+        "scale_words": "1 = extremely dislike and 9 = extremely like (9-point hedonic scale)",
+        "comparison_samples": "PSC mushroom to chickpea flour 0:50, 12.5:37.5, 25:25, 37.5:12.5 and 50:0; pork minced meat"
+      },
+      "rows": {
+        "overall_acceptability": {
+          "value": 7.24,
+          "unit": "score",
+          "sd": 0.89,
+          "quote": "Table 7, Sensory, 37.5:12.5: Overall acceptability | 7.24 ± 0.89"
+        },
+        "appearance": {
+          "value": 7.21,
+          "unit": "score",
+          "sd": 1.17,
+          "quote": "Table 7, Sensory, 37.5:12.5: Appearance | 7.21 ± 1.17"
+        },
+        "aroma": {
+          "value": 7.11,
+          "unit": "score",
+          "sd": 1.25,
+          "quote": "Table 7, Sensory, 37.5:12.5: Aroma | 7.11 ± 1.25"
+        },
+        "texture": {
+          "value": 7.65,
+          "unit": "score",
+          "sd": 1.0,
+          "quote": "Table 7, Sensory, 37.5:12.5: Texture | 7.65 ± 1.00"
+        }
+      }
+    },
+    "mazumder-2023/ratio-all-mushroom": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "50% PSC mushroom, 0% chickpea flour, 28% distilled water, 10% isolated soy protein, 4.8% vital wheat gluten, 0.2% beetroot extract, 5% canola oil, 2% yeast extract; minced and baked at 150 °C for half an hour",
+        "panel_size": "46",
+        "panel_type": "untrained panelists",
+        "scale_min": "1",
+        "scale_max": "9",
+        "scale_words": "1 = extremely dislike and 9 = extremely like (9-point hedonic scale)",
+        "comparison_samples": "PSC mushroom to chickpea flour 0:50, 12.5:37.5, 25:25, 37.5:12.5 and 50:0; pork minced meat"
+      },
+      "rows": {
+        "overall_acceptability": {
+          "value": 6.24,
+          "unit": "score",
+          "sd": 1.6,
+          "quote": "Table 7, Sensory, 50:0: Overall acceptability | 6.24 ± 1.60"
+        },
+        "appearance": {
+          "value": 6.0,
+          "unit": "score",
+          "sd": 1.78,
+          "quote": "Table 7, Sensory, 50:0: Appearance | 6.00 ± 1.78"
+        },
+        "aroma": {
+          "value": 7.04,
+          "unit": "score",
+          "sd": 1.32,
+          "quote": "Table 7, Sensory, 50:0: Aroma | 7.04 ± 1.32"
+        },
+        "texture": {
+          "value": 6.24,
+          "unit": "score",
+          "sd": 1.92,
+          "quote": "Table 7, Sensory, 50:0: Texture | 6.24 ± 1.92"
+        }
+      }
+    }
+  },
+  "facts": {
+    "mazumder-2023/mince": {
+      "found": true,
+      "value": "Minced meat substitute of blanched, minced, part-dried P. sajor-caju (37.5%) with chickpea flour (12.5%), soy protein isolate, wheat gluten, canola oil (5%) and beetroot extract. Of the oil levels 0-5%, 5% gave the highest acceptability. 37.5:12.5 scored highest of the mushroom:chickpea ratios (7.24 overall). Cooked, the optimised mince scored 8.17 overall against 8.01 for a commercial plant-based mince and 8.50 for pork.",
+      "quote": "The result suggested that the formulation containing 5% w/w canola oil significantly (p < 0.05) exhibited the highest consumer acceptability, whereas that with 0% canola oil exhibited the lowest consumer acceptability.",
+      "agrees": true
+    },
+    "mazumder-2023/shape": {
+      "found": true,
+      "value": "Cap a fleshy shell or spatula-shaped; stalk lateral (short or long) or central; gills are lengthy ridges and furrows under the cap.",
+      "quote": "Cap is a fleshy shell or is spatula-shaped (pileus); stipe (stalk) is lateral (short or long) or central; gills (lamellae) are lengthy ridges and furrow underneath the pileus.",
+      "agrees": true
+    }
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "reader": "verifier (second reader, blind)",
+  "read_at": "https://manu40.magtech.com.cn/Jwxb/CN/PDF/10.13346/j.mycosystema.150080",
+  "sets": {
+    "ge-2015-flammulina/spores": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "Flammulina velutipes var. filiformis, Chinese collections (holotype HKAS 83890, Kunming)",
+        "conditions": "herbarium collections from China; 52 spores from 3 basidiomata of 3 collections",
+        "method": "microscopy"
+      },
+      "rows": {
+        "spore_length": {
+          "min": 5.5,
+          "max": 7.5,
+          "unit": "μm",
+          "quote": "Basidiospores (Fig. 5a) [52/3/3] 5.5–7.5(8) × 2.5–3.5μm (x = 6.63 ± 0.74 × 3.02 ± 0.27μm)"
+        },
+        "spore_width": {
+          "min": 2.5,
+          "max": 3.5,
+          "unit": "μm",
+          "quote": "Basidiospores (Fig. 5a) [52/3/3] 5.5–7.5(8) × 2.5–3.5μm (x = 6.63 ± 0.74 × 3.02 ± 0.27μm)"
+        },
+        "basidium_length": {
+          "min": 22,
+          "max": 27,
+          "unit": "μm",
+          "quote": "Basidia (Fig. 5b) 22–27 × 4–5.5μm"
+        },
+        "basidium_width": {
+          "min": 4,
+          "max": 5.5,
+          "unit": "μm",
+          "quote": "Basidia (Fig. 5b) 22–27 × 4–5.5μm"
+        }
+      }
+    },
+    "ge-2015-flammulina/wild-form": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "Flammulina velutipes var. filiformis, Chinese collections (holotype HKAS 83890, Kunming)",
+        "conditions": "collections from China, on broad-leaved trees",
+        "method": "species description; measuring method not stated on the page"
+      },
+      "rows": {
+        "cap_diameter": {
+          "min": 1.5,
+          "max": 4.5,
+          "unit": "cm",
+          "quote": "Pileus 1.5–4.5cm in diam."
+        },
+        "stem_length": {
+          "min": 1.5,
+          "max": 8,
+          "unit": "cm",
+          "quote": "Stipe central, 1.5–8 × 0.2–0.6cm"
+        },
+        "stem_diameter": {
+          "min": 0.2,
+          "max": 0.6,
+          "unit": "cm",
+          "quote": "Stipe central, 1.5–8 × 0.2–0.6cm"
+        }
+      }
+    }
+  },
+  "facts": {
+    "ge-2015-flammulina/cultivated": {
+      "found": true,
+      "value": "Several cultivated strains commonly used in the Flammulina industry in China were included and all were found to be F. velutipes var. filiformis.",
+      "quote": "In this study we have included several cultivated strains that are commonly used in Flammulina industry in China and found that these strains are all F. velutipes var. filiformis (Fig. 3, clade C).",
+      "agrees": true
+    },
+    "ge-2015-flammulina/ccmssc": {
+      "found": true,
+      "value": "Listed as additional material examined under F. velutipes var. filiformis: China Center for Mushroom Spawn Standards and Control, strains CCMSSC04549, 04550, 04551, 04553, 04554, 04555. The list gives no use.",
+      "quote": "China Center for Mushroom Spawn Standards and Control, strain CCMSSC04549, CCMSSC04550, CCMSSC04551, CCMSSC04553, CCMSSC04554, CCMSSC04555.",
+      "agrees": true
+    },
+    "ge-2015-flammulina/stem-hairs": {
+      "found": true,
+      "value": "Stipe whitish near the apex, becoming brown to dark brown downward, densely covered with brown velvety hairs.",
+      "quote": "whitish near the apex, becoming brown to dark brown downward, densely covered with brown velvety hairs.",
+      "agrees": true
+    },
+    "ge-2015-flammulina/gills": {
+      "found": true,
+      "value": "Lamellae emarginately adnate, crowded, yellowish or cream, edge even; lamellulae in 2–3 tiers (printed “tires”).",
+      "quote": "Lamellae emarginately adnate, crowded, yellowish or cream, edge even; lamellulae 2–3 tires.",
+      "agrees": true
+    },
+    "ge-2015-flammulina/cap": {
+      "found": true,
+      "value": "Pileus convex to applanate; surface smooth, shining, greasy; subviscid to viscid when wet.",
+      "quote": "convex to applanate; surface smooth, shining, greasy … subviscid to viscid when wet",
+      "agrees": true
+    },
+    "ge-2015-flammulina/spore-shape": {
+      "found": true,
+      "value": "Basidiospores ellipsoid to oblong ellipsoid, smooth, hyaline, thin-walled.",
+      "quote": "ellipsoid to oblong ellipsoid, smooth, hyaline, thin-walled",
+      "agrees": true
+    }
+  }
+}

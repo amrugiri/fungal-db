@@ -1,0 +1,37 @@
+{
+  "reader": "verifier (second reader, blind)",
+  "read_at": "https://api.gbif.org/v1/species/5241128",
+  "sets": {},
+  "facts": {
+    "gbif-schizophyllum-2026/name": {
+      "found": true,
+      "value": "Schizophyllum commune Fr., accepted",
+      "record": {
+        "authority": "Fr."
+      },
+      "quote": "\"scientificName\":\"Schizophyllum commune Fr.\"",
+      "agrees": true
+    },
+    "gbif-schizophyllum-2026/lineage": {
+      "found": true,
+      "value": "Fungi, Basidiomycota, Agaricomycetes, Agaricales, Schizophyllaceae, Schizophyllum; record rank SPECIES",
+      "record": {
+        "rank": "kingdom to genus"
+      },
+      "quote": "\"kingdom\":\"Fungi\",\"phylum\":\"Basidiomycota\",\"order\":\"Agaricales\",\"family\":\"Schizophyllaceae\",\"genus\":\"Schizophyllum\" [...] \"class\":\"Agaricomycetes\"",
+      "agrees": true
+    },
+    "gbif-schizophyllum-2026/common": {
+      "found": true,
+      "value": "Common Porecrust, Split gill fungus",
+      "quote": "\"vernacularName\":\"Common Porecrust, Split gill fungus\"",
+      "agrees": true
+    },
+    "gbif-schizophyllum-2026/synonym": {
+      "found": true,
+      "value": "Schizophyllum alneum (L.) J.Schröt. is listed with taxonomicStatus SYNONYM",
+      "quote": "\"scientificName\":\"Schizophyllum alneum (L.) J.Schröt.\" [...] \"taxonomicStatus\":\"SYNONYM\"",
+      "agrees": true
+    }
+  }
+}

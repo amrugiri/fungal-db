@@ -1,0 +1,167 @@
+{
+  "reader": "claude-opus-5-6, blind second reader",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10890702/fullTextXML",
+  "sets": {
+    "wang-2024/composition": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "P. ostreatus “HeiPing 17-1”, control treatment (CK), first flush (FF)",
+        "protein_method": "Automatic Kjeltec nitrogen analyzer (Kjeltec8400, FOSS)",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "protein": {
+          "value": 24.07,
+          "unit": "%",
+          "quote": "CK | FF | 24.07 ± 0.21 Ab | 9.65 ± 0.60 Ab | 18.11 ± 0.29 Aa | 1.39 ± 0.07 Aa"
+        },
+        "fibre": {
+          "value": 18.11,
+          "unit": "%",
+          "quote": "CK | FF | 24.07 ± 0.21 Ab | 9.65 ± 0.60 Ab | 18.11 ± 0.29 Aa | 1.39 ± 0.07 Aa"
+        },
+        "fat": {
+          "value": 1.39,
+          "unit": "%",
+          "quote": "CK | FF | 24.07 ± 0.21 Ab | 9.65 ± 0.60 Ab | 18.11 ± 0.29 Aa | 1.39 ± 0.07 Aa"
+        }
+      }
+    },
+    "wang-2024/amino-acids": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "P. ostreatus “HeiPing 17-1”, control treatment (CK), first flush (FF)",
+        "hydrolysis_method": "6 mol/L HCl with 5 mg/mL phenol, 110 °C for 22 h; automatic amino acid analyzer (L-8800, Hitachi)"
+      },
+      "rows": {
+        "glutamic_acid": {
+          "value": 29.91,
+          "unit": "mg/g",
+          "quote": "a,f Glu | 29.91 ± 3.56 Ab | 27.07 ± 0.49 ABb | 25.24 ± 0.82 Ba | 43.67 ± 0.72 Aa | 29.97 ± 0.10 Ba | 25.02 ± 0.79 Ca"
+        },
+        "valine": {
+          "value": 19.51,
+          "unit": "mg/g",
+          "quote": "c,e Val | 19.51± 5.88 Ab | 19.46 ± 2.40 Aa | 15.27 ± 0.50 Ab | 29.91 ± 0.37 Aa | 18.55 ± 0.06 Ba | 17.92 ± 0.54 Ca"
+        },
+        "aspartic_acid": {
+          "value": 17.04,
+          "unit": "mg/g",
+          "quote": "a,f Asp | 17.04 ± 1.98 Ab | 17.78 ± 0.32 Ab | 13.94 ± 0.46 Bb | 29.68 ± 0.42 Aa | 20.45 ± 0.08 Ba | 17.46 ± 0.56 Ca"
+        },
+        "serine": {
+          "value": 10.87,
+          "unit": "mg/g",
+          "quote": "b,f Ser | 10.87 ± 1.26 Ab | 10.74 ± 0.22 Ab | 9.89 ± 0.33 Aa | 15.17 ± 0.06 Aa | 12.35 ± 0.07 Ba | 7.87 ± 0.25 Cb"
+        },
+        "leucine": {
+          "value": 10.64,
+          "unit": "mg/g",
+          "quote": "c,e Leu | 10.64 ± 1.35 Ab | 10.41 ± 0.12 Ab | 10.20 ± 0.35 Aa | 18.51 ± 0.29 Aa | 12.43 ± 0.05 Ba | 10.51 ± 0.33 Ca"
+        },
+        "arginine": {
+          "value": 10.04,
+          "unit": "mg/g",
+          "quote": "c,f Arg | 10.04 ± 1.22 Ab | 9.98 ± 0.21 Ab | 8.48 ± 0.30 Bb | 16.58 ± 0.28 Aa | 11.34 ± 0.03 Ba | 9.77 ± 0.31 Ca"
+        },
+        "alanine": {
+          "value": 9.6,
+          "unit": "mg/g",
+          "quote": "b,f Ala | 9.60 ± 1.17 Ab | 9.30 ± 0.17 Ab | 9.01 ± 0.30 Aa | 15.79 ± 0.17 Aa | 10.73 ± 0.05 Ba | 9.45 ± 0.29 Ca"
+        },
+        "lysine": {
+          "value": 9.09,
+          "unit": "mg/g",
+          "quote": "d,e Lys | 9.09 ± 1.12 Ab | 8.95 ± 0.17 Ab | 8.20 ± 0.28 Ab | 15.56 ± 0.23 Aa | 10.46 ± 0.03 Ba | 9.21 ± 0.29 Ca"
+        },
+        "glycine": {
+          "value": 7.44,
+          "unit": "mg/g",
+          "quote": "b,f Gly | 7.44 ± 0.90 Ab | 7.25 ± 0.13 Ab | 7.27 ± 0.24 Aa | 12.28 ± 0.10 Aa | 8.22 ± 0.04 Ba | 7.18 ± 0.21 Ca"
+        },
+        "threonine": {
+          "value": 7.19,
+          "unit": "mg/g",
+          "quote": "b,e Thr | 7.19 ± 0.82 Ab | 6.99 ± 0.13 Ab | 6.42 ± 0.20 Aa | 10.83 ± 0.15 Aa | 7.98 ± 0.03 Ba | 6.21 ± 0.19 Ca"
+        },
+        "phenylalanine": {
+          "value": 6.88,
+          "unit": "mg/g",
+          "quote": "c,e Phe | 6.88 ± 0.84 Ab | 6.66 ± 0.13 Ab | 6.25 ± 0.20 Ab | 11.47 ± 0.15 Aa | 7.87 ± 0.02 Ba | 6.79 ± 0.21 Ca"
+        },
+        "proline": {
+          "value": 6.41,
+          "unit": "mg/g",
+          "quote": "b,f Pro | 6.41 ± 0.87 Ab | 6.48 ± 0.12 Ab | 6.09 ± 0.21 Ab | 11.60 ± 0.24 Aa | 7.62 ± 0.03 Ba | 6.41 ± 0.23 Ca"
+        },
+        "isoleucine": {
+          "value": 6.16,
+          "unit": "mg/g",
+          "quote": "c,e Ile | 6.16 ± 0.76 Ab | 5.97 ± 0.08 Ab | 5.82 ± 0.20 Ab | 11.37 ± 0.18 Aa | 6.97 ± 0.03 Ba | 6.55 ± 0.20 Ca"
+        },
+        "tyrosine": {
+          "value": 4.51,
+          "unit": "mg/g",
+          "quote": "d,f Tyr | 4.51 ± 0.55 Ab | 4.09 ± 0.11 Ab | 2.83 ± 0.12 Bb | 5.57 ± 0.08 Aa | 5.01 ± 0.02 Ba | 3.27 ± 0.11 Ca"
+        },
+        "methionine": {
+          "value": 4.27,
+          "unit": "mg/g",
+          "quote": "c,e Met | 4.27 ± 0.80 Aa | 3.61 ± 0.86 Ab | 4.18 ± 0.17 Aa | 3.41 ± 0.08 Bb | 7.19 ± 0.07 Aa | 1.89 ± 0.06 Cb"
+        },
+        "histidine": {
+          "value": 3.77,
+          "unit": "mg/g",
+          "quote": "c,e His | 3.77 ± 0.46 Ab | 3.43 ± 0.08 Ab | 2.82 ± 0.09 Bb | 6.44 ± 0.06 Aa | 4.27 ± 0.04 Ba | 3.85 ± 0.14 Ca"
+        },
+        "cysteine": {
+          "value": 0.56,
+          "unit": "mg/g",
+          "quote": "f Cys | 0.56 ± 0.05 Aa | 0.57 ± 0.01 ABb | 0.45 ± 0.01 Ba | 0.58 ± 0.01 Ba | 0.66 ± 0.01 Aa | 0.39 ± 0.01 Ca"
+        }
+      }
+    },
+    "wang-2024/umami": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "method": "5′-nucleotides by HPLC (254 nm diode array detector, C18 column) on dried mushroom powder; EUC calculated from umami amino acids (Glu, Asp) and umami 5′-nucleotides"
+      },
+      "rows": {
+        "amp_5": {
+          "value": 3.028,
+          "unit": "mg/g",
+          "quote": "5′-AMP | 3.028 ± 0.085 Ab | 3.159 ± 0.097 Ab | 2.856 ± 0.012 Ba | 3.710 ± 0.155 Aa | 3.850 ± 0.071 Aa | 2.986 ± 0.064 Ba"
+        },
+        "gmp_5": {
+          "value": 0.014,
+          "unit": "mg/g",
+          "quote": "5′-GMP | 0.014 ± 0.001 Ba | 0.018 ± 0.001 Ab | 0.003 ± 0.000 Ca | 0.015 ± 0.001 Ba | 0.027 ± 0.001 Aa | 0.003 ± 0.000 Ca"
+        },
+        "imp_5": {
+          "value": 0.003,
+          "unit": "mg/g",
+          "quote": "5′-IMP | 0.003 ± 0.000 Aa | 0.002 ± 0.000 Cb | 0.002 ± 0.000 Ba | 0.003 ± 0.000 Aa | 0.002 ± 0.000 Ba | 0.002 ± 0.000 Ba"
+        },
+        "ump_5": {
+          "value": 0.526,
+          "unit": "mg/g",
+          "quote": "5′-UMP | 0.526 ± 0.18 Aa | 0.308 ± 0.003 Ba | 0.296 ± 0.015 Ba | 0.255 ± 0.001 Ab | 0.209 ± 0.009 Bb | 0.144 ± 0.016 Cb"
+        },
+        "total_5_nucleotides": {
+          "value": 3.57,
+          "unit": "mg/g",
+          "quote": "Total | 3.570 ± 0.079 Ab | 3.486 ± 0.098 Ab | 3.157 ± 0.026 Bb | 3.983 ± 0.156 Aa | 4.087 ± 0.081 Aa | 3.135 ± 0.053 Bb"
+        },
+        "equivalent_umami_concentration": {
+          "value": 219.79,
+          "unit": "g MSG/100 g",
+          "quote": "EUC(g MSG/100 g) | 219.79 ± 17.91 Ab | 211.90 ± 7.61 Ab | 167.42 ± 4.78 Ba | 394.68 ± 11.71 Aa | 290.85 ± 4.67 Ba | 175.40 ± 6.48 Ca"
+        }
+      }
+    }
+  },
+  "facts": {}
+}

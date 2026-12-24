@@ -1,0 +1,263 @@
+{
+  "reader": "third-reader (independent blind reading)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8028285/fullTextXML",
+  "sets": {
+    "efsa-2021/powder-batch-1": {
+      "material": "biomass_ingredient",
+      "basis": "as_sold",
+      "record": {
+        "strain_or_product": "Vitamin D2 mushroom powder (UV-treated whole Agaricus bisporus fruiting body powder), MBio, Monaghan Mushrooms, batch #1; strain not stated",
+        "protein_method": "Dumas (N × 6.25)",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": {
+        "vitamin_d2": {
+          "value": 591,
+          "unit": "μg/g",
+          "quote": "Vitamin D2 (μg/g) | 591 | 580 | 595 | 593 | 589 | HPLC‐PDAa (In‐house method)"
+        },
+        "moisture": {
+          "value": 4.27,
+          "unit": "g/100 g",
+          "quote": "Moisture (g/100 g) | 4.27 | 4.19 | 4.11 | 4.51 | 4.25 | Gravimetry method"
+        },
+        "ash": {
+          "value": 9.1,
+          "unit": "g/100 g",
+          "quote": "Ash (g/100 g) | 9.1 | 9.2 | 9.4 | 9.4 | 9.2 | Gravimetry method"
+        },
+        "protein": {
+          "value": 30.5,
+          "unit": "g/100 g",
+          "quote": "Crude protein (g/100 g) | 30.5 | 30.9 | 30.5 | 30.6 | 30.5 | Dumas (N × 6.25)"
+        },
+        "fat": {
+          "value": 3.2,
+          "unit": "g/100 g",
+          "quote": "Total fat (g/100 g) | 3.2 | 3.5 | 2.8 | 2.6 | 3.6 | Acid hydrolysis and gravimetry"
+        },
+        "carbohydrate": {
+          "value": 34.3,
+          "unit": "g/100 g",
+          "quote": "Carbohydrates (available) g/100 g | 34.3 | 33.3 | 34.3 | 33.3 | 32.3 | Calculation"
+        },
+        "fibre": {
+          "value": 18.7,
+          "unit": "g/100 g",
+          "quote": "Total dietary fibre g/100 g | 18.7 | 18.8 | 18.9 | 19.6 | 20.2 | Enzymatic‐gravimetry (AOAC 991.43)"
+        }
+      }
+    },
+    "efsa-2021/powder-batch-2": {
+      "material": "biomass_ingredient",
+      "basis": "as_sold",
+      "record": {
+        "strain_or_product": "Vitamin D2 mushroom powder (UV-treated whole Agaricus bisporus fruiting body powder), MBio, Monaghan Mushrooms, batch #2; strain not stated",
+        "protein_method": "Dumas (N × 6.25)",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": {
+        "vitamin_d2": {
+          "value": 580,
+          "unit": "μg/g",
+          "quote": "Vitamin D2 (μg/g) | 591 | 580 | 595 | 593 | 589 | HPLC‐PDAa (In‐house method)"
+        },
+        "moisture": {
+          "value": 4.19,
+          "unit": "g/100 g",
+          "quote": "Moisture (g/100 g) | 4.27 | 4.19 | 4.11 | 4.51 | 4.25 | Gravimetry method"
+        },
+        "ash": {
+          "value": 9.2,
+          "unit": "g/100 g",
+          "quote": "Ash (g/100 g) | 9.1 | 9.2 | 9.4 | 9.4 | 9.2 | Gravimetry method"
+        },
+        "protein": {
+          "value": 30.9,
+          "unit": "g/100 g",
+          "quote": "Crude protein (g/100 g) | 30.5 | 30.9 | 30.5 | 30.6 | 30.5 | Dumas (N × 6.25)"
+        },
+        "fat": {
+          "value": 3.5,
+          "unit": "g/100 g",
+          "quote": "Total fat (g/100 g) | 3.2 | 3.5 | 2.8 | 2.6 | 3.6 | Acid hydrolysis and gravimetry"
+        },
+        "carbohydrate": {
+          "value": 33.3,
+          "unit": "g/100 g",
+          "quote": "Carbohydrates (available) g/100 g | 34.3 | 33.3 | 34.3 | 33.3 | 32.3 | Calculation"
+        },
+        "fibre": {
+          "value": 18.8,
+          "unit": "g/100 g",
+          "quote": "Total dietary fibre g/100 g | 18.7 | 18.8 | 18.9 | 19.6 | 20.2 | Enzymatic‐gravimetry (AOAC 991.43)"
+        }
+      }
+    },
+    "efsa-2021/powder-batch-3": {
+      "material": "biomass_ingredient",
+      "basis": "as_sold",
+      "record": {
+        "strain_or_product": "Vitamin D2 mushroom powder (UV-treated whole Agaricus bisporus fruiting body powder), MBio, Monaghan Mushrooms, batch #3; strain not stated",
+        "protein_method": "Dumas (N × 6.25)",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": {
+        "vitamin_d2": {
+          "value": 595,
+          "unit": "μg/g",
+          "quote": "Vitamin D2 (μg/g) | 591 | 580 | 595 | 593 | 589 | HPLC‐PDAa (In‐house method)"
+        },
+        "moisture": {
+          "value": 4.11,
+          "unit": "g/100 g",
+          "quote": "Moisture (g/100 g) | 4.27 | 4.19 | 4.11 | 4.51 | 4.25 | Gravimetry method"
+        },
+        "ash": {
+          "value": 9.4,
+          "unit": "g/100 g",
+          "quote": "Ash (g/100 g) | 9.1 | 9.2 | 9.4 | 9.4 | 9.2 | Gravimetry method"
+        },
+        "protein": {
+          "value": 30.5,
+          "unit": "g/100 g",
+          "quote": "Crude protein (g/100 g) | 30.5 | 30.9 | 30.5 | 30.6 | 30.5 | Dumas (N × 6.25)"
+        },
+        "fat": {
+          "value": 2.8,
+          "unit": "g/100 g",
+          "quote": "Total fat (g/100 g) | 3.2 | 3.5 | 2.8 | 2.6 | 3.6 | Acid hydrolysis and gravimetry"
+        },
+        "carbohydrate": {
+          "value": 34.3,
+          "unit": "g/100 g",
+          "quote": "Carbohydrates (available) g/100 g | 34.3 | 33.3 | 34.3 | 33.3 | 32.3 | Calculation"
+        },
+        "fibre": {
+          "value": 18.9,
+          "unit": "g/100 g",
+          "quote": "Total dietary fibre g/100 g | 18.7 | 18.8 | 18.9 | 19.6 | 20.2 | Enzymatic‐gravimetry (AOAC 991.43)"
+        }
+      }
+    },
+    "efsa-2021/powder-batch-4": {
+      "material": "biomass_ingredient",
+      "basis": "as_sold",
+      "record": {
+        "strain_or_product": "Vitamin D2 mushroom powder (UV-treated whole Agaricus bisporus fruiting body powder), MBio, Monaghan Mushrooms, batch #4; strain not stated",
+        "protein_method": "Dumas (N × 6.25)",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": {
+        "vitamin_d2": {
+          "value": 593,
+          "unit": "μg/g",
+          "quote": "Vitamin D2 (μg/g) | 591 | 580 | 595 | 593 | 589 | HPLC‐PDAa (In‐house method)"
+        },
+        "moisture": {
+          "value": 4.51,
+          "unit": "g/100 g",
+          "quote": "Moisture (g/100 g) | 4.27 | 4.19 | 4.11 | 4.51 | 4.25 | Gravimetry method"
+        },
+        "ash": {
+          "value": 9.4,
+          "unit": "g/100 g",
+          "quote": "Ash (g/100 g) | 9.1 | 9.2 | 9.4 | 9.4 | 9.2 | Gravimetry method"
+        },
+        "protein": {
+          "value": 30.6,
+          "unit": "g/100 g",
+          "quote": "Crude protein (g/100 g) | 30.5 | 30.9 | 30.5 | 30.6 | 30.5 | Dumas (N × 6.25)"
+        },
+        "fat": {
+          "value": 2.6,
+          "unit": "g/100 g",
+          "quote": "Total fat (g/100 g) | 3.2 | 3.5 | 2.8 | 2.6 | 3.6 | Acid hydrolysis and gravimetry"
+        },
+        "carbohydrate": {
+          "value": 33.3,
+          "unit": "g/100 g",
+          "quote": "Carbohydrates (available) g/100 g | 34.3 | 33.3 | 34.3 | 33.3 | 32.3 | Calculation"
+        },
+        "fibre": {
+          "value": 19.6,
+          "unit": "g/100 g",
+          "quote": "Total dietary fibre g/100 g | 18.7 | 18.8 | 18.9 | 19.6 | 20.2 | Enzymatic‐gravimetry (AOAC 991.43)"
+        }
+      }
+    },
+    "efsa-2021/powder-batch-5": {
+      "material": "biomass_ingredient",
+      "basis": "as_sold",
+      "record": {
+        "strain_or_product": "Vitamin D2 mushroom powder (UV-treated whole Agaricus bisporus fruiting body powder), MBio, Monaghan Mushrooms, batch #5; strain not stated",
+        "protein_method": "Dumas (N × 6.25)",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": {
+        "vitamin_d2": {
+          "value": 589,
+          "unit": "μg/g",
+          "quote": "Vitamin D2 (μg/g) | 591 | 580 | 595 | 593 | 589 | HPLC‐PDAa (In‐house method)"
+        },
+        "moisture": {
+          "value": 4.25,
+          "unit": "g/100 g",
+          "quote": "Moisture (g/100 g) | 4.27 | 4.19 | 4.11 | 4.51 | 4.25 | Gravimetry method"
+        },
+        "ash": {
+          "value": 9.2,
+          "unit": "g/100 g",
+          "quote": "Ash (g/100 g) | 9.1 | 9.2 | 9.4 | 9.4 | 9.2 | Gravimetry method"
+        },
+        "protein": {
+          "value": 30.5,
+          "unit": "g/100 g",
+          "quote": "Crude protein (g/100 g) | 30.5 | 30.9 | 30.5 | 30.6 | 30.5 | Dumas (N × 6.25)"
+        },
+        "fat": {
+          "value": 3.6,
+          "unit": "g/100 g",
+          "quote": "Total fat (g/100 g) | 3.2 | 3.5 | 2.8 | 2.6 | 3.6 | Acid hydrolysis and gravimetry"
+        },
+        "carbohydrate": {
+          "value": 32.3,
+          "unit": "g/100 g",
+          "quote": "Carbohydrates (available) g/100 g | 34.3 | 33.3 | 34.3 | 33.3 | 32.3 | Calculation"
+        },
+        "fibre": {
+          "value": 20.2,
+          "unit": "g/100 g",
+          "quote": "Total dietary fibre g/100 g | 18.7 | 18.8 | 18.9 | 19.6 | 20.2 | Enzymatic‐gravimetry (AOAC 991.43)"
+        }
+      }
+    }
+  },
+  "facts": {
+    "efsa-2021/common-names": {
+      "found": true,
+      "value": "white button mushroom, champignon de Paris, cremini, chestnut mushrooms; when fully developed, Portobello mushroom",
+      "quote": "Various common synonyms for this mushroom are white button mushroom, champignon de Paris, cremini, chestnut mushrooms and, when fully developed, Portobello mushroom.",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    },
+    "efsa-2021/production": {
+      "found": true,
+      "value": "Cultivated A. bisporus made into powder by drying, milling and controlled UV irradiation of the powder",
+      "record": {
+        "form": "whole fruiting body mushroom powder",
+        "process": "drying, milling, controlled UV exposure of the powder; identity section says sliced, dried, milled and UV irradiated"
+      },
+      "quote": "The mushrooms used in the production of vitamin D2 mushroom powder are cultivated Agaricus bisporus. The process includes drying, milling and the controlled exposure of the mushroom powder to UV irradiation.",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    },
+    "efsa-2021/agaritine": {
+      "found": true,
+      "value": "Agaritine, a phenylhydrazine derivative, occurs naturally in A. bisporus at 80 to 1,730 mg/kg fresh weight (citing OECD 2007); processing at high temperatures reduced it by 20–75%; the applicant did not measure it in the powder, and the Panel had no concern at the proposed uses",
+      "quote": "Agaritine concentrations range in Agaricus bisporus between 80 and 1,730 mg/kg fresh weight of mushrooms (OECD, 2007). Mushroom processing at high temperatures was found to reduce the levels of agaritine by 20–75% (Roupas et al., 2010).",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    }
+  }
+}

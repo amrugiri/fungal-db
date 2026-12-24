@@ -1,0 +1,60 @@
+{
+  "reader": "second reader (blind verifier agent, claude-opus-5-6)",
+  "read_at": "https://air.unimi.it/bitstream/2434/1232147/5/s44187-026-00952-7-1.pdf",
+  "sets": {
+    "petrosillo-2026/mycelium-dry": {
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Pleurotus ostreatus DEF630, freeze-dried mycelium from shaken culture in potato dextrose broth, 24 °C, 15 days",
+        "protein_method": "Kjeldahl (AOAC 2001.11, 2023)",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "protein": {
+          "value": 21.33,
+          "unit": "g/100 g",
+          "quote": "Table 2: FB | DM (g/100 g) 10.79 ± 0.42a | CP (g/100 g DM) 21.33 ± 0.21a | Ashes (g/100 g DM) 4.93 ± 1.36a | CF (g/100 g DM) 19.05 ± 0.42 | DM digestibility (%) 69.35 ± 1.36a | CP digestibility (%) 81.71 ± 0.40a"
+        },
+        "ash": {
+          "value": 4.93,
+          "unit": "g/100 g",
+          "quote": "Table 2: FB | DM (g/100 g) 10.79 ± 0.42a | CP (g/100 g DM) 21.33 ± 0.21a | Ashes (g/100 g DM) 4.93 ± 1.36a | CF (g/100 g DM) 19.05 ± 0.42 | DM digestibility (%) 69.35 ± 1.36a | CP digestibility (%) 81.71 ± 0.40a"
+        },
+        "fibre": {
+          "value": 19.05,
+          "unit": "g/100 g",
+          "quote": "Table 2: FB | DM (g/100 g) 10.79 ± 0.42a | CP (g/100 g DM) 21.33 ± 0.21a | Ashes (g/100 g DM) 4.93 ± 1.36a | CF (g/100 g DM) 19.05 ± 0.42 | DM digestibility (%) 69.35 ± 1.36a | CP digestibility (%) 81.71 ± 0.40a; CF: Crude fibre"
+        }
+      }
+    },
+    "petrosillo-2026/mycelium-digestibility": {
+      "material": "mycelium",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "Pleurotus ostreatus DEF630, freeze-dried mycelium from shaken culture in potato dextrose broth, 24 °C, 15 days",
+        "reference_pattern": "none",
+        "age_group": "none",
+        "digestibility_method": "in vitro, Infogest 2.0; crude protein left in the undigested fraction by Kjeldahl",
+        "subjects": "none (in vitro)",
+        "funding": "Italian Ministry of University and Research (NRRP), funded by the European Union – NextGenerationEU"
+      },
+      "rows": {
+        "digestibility": {
+          "value": 81.71,
+          "unit": "%",
+          "quote": "Table 2: FB | DM (g/100 g) 10.79 ± 0.42a | CP (g/100 g DM) 21.33 ± 0.21a | Ashes (g/100 g DM) 4.93 ± 1.36a | CF (g/100 g DM) 19.05 ± 0.42 | DM digestibility (%) 69.35 ± 1.36a | CP digestibility (%) 81.71 ± 0.40a"
+        }
+      }
+    }
+  },
+  "facts": {
+    "petrosillo-2026/strain-def630": {
+      "found": true,
+      "value": "DEF630, isolated from wild carpophores on an aspen tree in Brescia province, Italy",
+      "quote": "The fungus was isolated on PDA, morphologically characterized, and maintained in the collection of the Plant Pathology Laboratory, University of Milan, Italy.",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    }
+  }
+}

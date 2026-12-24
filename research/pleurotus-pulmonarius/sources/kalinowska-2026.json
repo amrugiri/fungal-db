@@ -1,0 +1,186 @@
+{
+ "source": {
+  "id": "kalinowska-2026",
+  "kind": "journal",
+  "authors": "Monika Kalinowska, Marzena Smolewska, Ewelina Gołębiewska, Aneta Ignaciuk, Grzegorz Świderski, Małgorzata Zawadzka, Ewa Zapora, Maria Saeed, Wala Karar, Lalita Ambigai Sivasamugham, Prakash Balu, Geetha Subramaniam",
+  "year": 2026,
+  "title": "Substrate-Driven Modulation of Nutritional Composition and Bioactive Compound Profile in Pleurotus pulmonarius Cultivated on Diversified Agri-Waste",
+  "venue": "Foods 15(13): 2404",
+  "doi": "10.3390/foods15132404",
+  "url": "https://doi.org/10.3390/foods15132404",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13362493/fullTextXML",
+  "access": "full_text",
+  "funding": "National Science Centre (NCN), Poland, 2021/43/B/NZ9/03102; INTI International University, INTI-FHLS-01-11-2024"
+ },
+ "sets": [
+  {
+   "id": "kalinowska-2026/sawdust-protein",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 9, row PpS",
+   "record": {
+    "strain_or_product": "P. pulmonarius from spawn of NasAgro farm, Selangor, Malaysia, grown on rubberwood sawdust (PpS, control)",
+    "protein_method": "Kjeldahl (section 2.5)",
+    "nitrogen_factor": "not stated"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 173.77,
+     "unit": "mg/g",
+     "sd": 0.452,
+     "quote": "PpS 173.77 ± 0.452 a"
+    }
+   ]
+  },
+  {
+   "id": "kalinowska-2026/sawdust-minerals",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 4, column PpS",
+   "record": {
+    "strain_or_product": "P. pulmonarius from spawn of NasAgro farm, Selangor, Malaysia, grown on rubberwood sawdust (PpS, control)",
+    "protein_method": "not applicable, minerals only (ICP-MS and FAAS)",
+    "nitrogen_factor": "not stated"
+   },
+   "rows": [
+    {
+     "key": "magnesium",
+     "value": 0.695,
+     "unit": "mg/g",
+     "sd": 0.002,
+     "quote": "Mg mg/g 0.695 ± 0.002 a 0.714 ± 0.009 b 0.642 ± 0.004 c 0.653 ± 0.007 d"
+    },
+    {
+     "key": "calcium",
+     "value": 0.691,
+     "unit": "mg/g",
+     "sd": 0.003,
+     "quote": "Ca mg/g 0.691 ± 0.003 a 0.681 ± 0.001 b 0.524 ± 0.002 c 0.565 ± 0.001 d"
+    },
+    {
+     "key": "sodium",
+     "value": 0.126,
+     "unit": "mg/g",
+     "sd": 0.001,
+     "quote": "Na mg/g 0.126 ± 0.001 a 0.615 ± 0.002 b 0.122 ± 0.002 c 0.105 ± 0.001 d"
+    },
+    {
+     "key": "potassium",
+     "value": 29.043,
+     "unit": "mg/g",
+     "sd": 0.203,
+     "quote": "K mg/g 29.043 ± 0.203 a 23.103 ± 0.023 b 24.398 ± 0.293 c 19.790 ± 0.100 d"
+    },
+    {
+     "key": "iron",
+     "value": 109.206,
+     "unit": "µg/g",
+     "sd": 0.983,
+     "quote": "Fe µg/g 109.206 ± 0.983 a 127.917 ± 1.535 b 120.620 ± 0.724 c 85.503 ± 0.513 d"
+    },
+    {
+     "key": "zinc",
+     "value": 40.426,
+     "unit": "µg/g",
+     "sd": 0.283,
+     "quote": "Zn µg/g 40.426 ± 0.283 a 54.075 ± 0.270 b 51.801 ± 0.259 c 35.096 ± 0.632 d"
+    }
+   ]
+  },
+  {
+   "id": "kalinowska-2026/coconut-protein",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 9, row PpC",
+   "record": {
+    "strain_or_product": "P. pulmonarius from spawn of NasAgro farm, Selangor, Malaysia, grown on coconut waste (PpC)",
+    "protein_method": "Kjeldahl (section 2.5)",
+    "nitrogen_factor": "not stated"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 223.3,
+     "unit": "mg/g",
+     "sd": 1.541,
+     "quote": "PpC 223.30 ± 1.541 b"
+    }
+   ]
+  },
+  {
+   "id": "kalinowska-2026/coconut-minerals",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 4, column PpC",
+   "record": {
+    "strain_or_product": "P. pulmonarius from spawn of NasAgro farm, Selangor, Malaysia, grown on coconut waste (PpC)",
+    "protein_method": "not applicable, minerals only (ICP-MS and FAAS)",
+    "nitrogen_factor": "not stated"
+   },
+   "rows": [
+    {
+     "key": "magnesium",
+     "value": 0.714,
+     "unit": "mg/g",
+     "sd": 0.009,
+     "quote": "Mg mg/g 0.695 ± 0.002 a 0.714 ± 0.009 b 0.642 ± 0.004 c 0.653 ± 0.007 d"
+    },
+    {
+     "key": "calcium",
+     "value": 0.681,
+     "unit": "mg/g",
+     "sd": 0.001,
+     "quote": "Ca mg/g 0.691 ± 0.003 a 0.681 ± 0.001 b 0.524 ± 0.002 c 0.565 ± 0.001 d"
+    },
+    {
+     "key": "sodium",
+     "value": 0.615,
+     "unit": "mg/g",
+     "sd": 0.002,
+     "quote": "Na mg/g 0.126 ± 0.001 a 0.615 ± 0.002 b 0.122 ± 0.002 c 0.105 ± 0.001 d"
+    },
+    {
+     "key": "potassium",
+     "value": 23.103,
+     "unit": "mg/g",
+     "sd": 0.023,
+     "quote": "K mg/g 29.043 ± 0.203 a 23.103 ± 0.023 b 24.398 ± 0.293 c 19.790 ± 0.100 d"
+    },
+    {
+     "key": "iron",
+     "value": 127.917,
+     "unit": "µg/g",
+     "sd": 1.535,
+     "quote": "Fe µg/g 109.206 ± 0.983 a 127.917 ± 1.535 b 120.620 ± 0.724 c 85.503 ± 0.513 d"
+    },
+    {
+     "key": "zinc",
+     "value": 54.075,
+     "unit": "µg/g",
+     "sd": 0.27,
+     "quote": "Zn µg/g 40.426 ± 0.283 a 54.075 ± 0.270 b 51.801 ± 0.259 c 35.096 ± 0.632 d"
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "rejected": [
+  {
+   "what": "Table 6, total carbohydrates",
+   "why": "A colour test that also counts part of the fibre; not comparable with the carbohydrate of the other sets"
+  },
+  {
+   "what": "Tables 5, 7 and 8",
+   "why": "Single fatty acids, sugars and phenolics: no keys, or not about protein food"
+  },
+  {
+   "what": "Paddy husk columns",
+   "why": "Two further substrates; the control and the highest-protein one are kept"
+  }
+ ]
+}

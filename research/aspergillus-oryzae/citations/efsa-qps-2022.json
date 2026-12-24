@@ -1,0 +1,20 @@
+{
+  "id": "efsa-qps-2022",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": true,
+  "checked_at": "2026-12-23",
+  "findings": [
+    "Crossref DOI record found; title, first author, year, journal, volume and pages or article number agree with the source file; author list agrees (same names, same order).",
+    "Crossref: no update-to, no updated-by, and filter=updates:<doi> returns 0 items. Europe PMC lists no correction or retraction link.",
+    "Author list differs: the source file gives only 'EFSA Panel on Biological Hazards (BIOHAZ)'. Crossref gives the panel plus 27 named people, first listed Koutsoumanis K. Corporate first author is acceptable; flagged as a difference.",
+    "Title differs only in hyphen characters (Crossref uses U+2010 in 'QPS-recommended'); same words.",
+    "Crossref has no article number or pages for this record; '7045' in the source venue string was not compared with Crossref. Volume 20, issue 1, year 2022 agree.",
+    "peer_reviewed is true because Crossref types it journal-article in EFSA Journal. This is a Panel scientific opinion and I did not confirm the journal's review process on its own page. Kind 'regulatory' in the source file kept."
+  ]
+}

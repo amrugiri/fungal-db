@@ -22,3 +22,9 @@ dev.db
 
 # v1 leftovers in this working tree
 .env.example
+
+# papers supplied for research are never published
+*.pdf
+
+# 3D trials and stills, not used by the site
+/public/proto-3d/

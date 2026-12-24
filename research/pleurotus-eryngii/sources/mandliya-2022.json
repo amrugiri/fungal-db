@@ -1,0 +1,37 @@
+{
+ "source": {
+  "id": "mandliya-2022",
+  "kind": "journal",
+  "authors": "Mandliya S, Pratap-Singh A, Vishwakarma S, Dalbhagat CG, Mishra HN",
+  "year": 2022,
+  "title": "Incorporation of Mycelium (Pleurotus eryngii) in Pea Protein Based Low Moisture Meat Analogue: Effect on Its Physicochemical, Rehydration and Structural Properties",
+  "venue": "Foods 11(16), 2476",
+  "doi": "10.3390/foods11162476",
+  "url": "https://doi.org/10.3390/foods11162476",
+  "access": "full_text",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9407581/",
+  "funding": "Ministry of Food Processing Industries, India (Q-11/9/2018-R&D); Natural Sciences and Engineering Research Council of Canada (RGPIN-2018-04735)"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "mandliya-2022/extruded-pea-mycelium",
+   "field": "analogue_study",
+   "value": "Dry extruded meat analogue of pea protein isolate with 0 to 40% king oyster mycelium",
+   "record": {
+    "product_type": "low-moisture extruded meat analogue",
+    "form_used": "freeze-dried, ground mycelium (25% protein), extruded with pea protein isolate at a die temperature of 140 °C",
+    "inclusion_level": "0, 10, 20, 30 and 40% w/w",
+    "main_result": "Water holding rose from 259.85% with no mycelium to 469.37% at 30%, then fell to 192.51% at 40%, where the pieces broke up in water"
+   },
+   "quote": "S0 | 259.85 ± 19.18 c | 2.81 ± 0.20 c … S30 | 469.37 ± 16.14 a | 4.14 ± 0.10 a; S40 | 192.51 ± 28.35 d | 2.62 ± 0.27 c … the WHC at 40% mycelium was found to be the least, due to structure disintegration during rehydration",
+   "locator": "Table 3 and section 3.3.1"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Table 1, protein of the blends",
+   "why": "measured before extrusion at 30% moisture; no nitrogen factor or clear basis"
+  }
+ ]
+}

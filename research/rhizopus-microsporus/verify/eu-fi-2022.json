@@ -1,0 +1,39 @@
+{
+  "reader": "blind second reader (Claude)",
+  "read_at": "https://food.ec.europa.eu/document/download/b82bdb07-930b-49f8-9830-b218aadc11b1_en?filename=novel-food_consult-status_4204527_0.pdf",
+  "sets": {},
+  "facts": {
+    "eu-fi-2022/not-novel": {
+      "found": true,
+      "value": "Dried mycelium powder of R. oligosporus from submerged liquid fermentation is not novel food, since the mycelium was widely consumed in the EU before 15 May 1997 as part of tempeh",
+      "record": {
+        "jurisdiction": "European Union (recipient Member State: Finnish Food Authority)",
+        "identifier": "Ares(2022)4204527",
+        "date": "2022-06-07",
+        "outcome_words": "Not novel.",
+        "strain_or_product": "dried mycelium powder of Rhizopus oligosporus, inactivated, harvested, washed, freeze-dried; no strain named"
+      },
+      "quote": "The mycelium of Rhizopus oligosporus has been widely consumed in the EU already before 15 May 1997 as part of Tempeh, a traditional food from Indonesian origin. … Dried mycelium powder of Rhizopus oligosporus is not novel food.",
+      "agrees": true
+    },
+    "eu-fi-2022/toxins": {
+      "found": true,
+      "value": "The data provided showed that the fermentation does not produce rhizoxin or rhizonins in the end product",
+      "record": {
+        "material": "dried mycelium powder from submerged liquid fermentation; no strain named"
+      },
+      "quote": "the data provided showed that the fermentation of Rhizopus oligosporus does not produce undesirable substances (mycotoxins rhizoxin or rhizonins) in the end product.",
+      "agrees": true
+    },
+    "eu-fi-2022/fibre": {
+      "found": true,
+      "value": "The dried mycelium powder had more insoluble fiber than the mycelium in tempeh; the authority did not consider the increase a significant change",
+      "record": {
+        "form": "dried mycelium powder",
+        "process": "submerged liquid fermentation, then inactivated, harvested, washed and freeze-dried"
+      },
+      "quote": "an increase in insoluble fiber content was demonstrated.",
+      "agrees": true
+    }
+  }
+}

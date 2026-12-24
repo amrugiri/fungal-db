@@ -1,0 +1,18 @@
+{
+  "id": "lackner-2011",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": true,
+  "checked_at": "2026-12-23",
+  "findings": [
+    "Crossref: title and the two authors agree. PLoS Pathogens 7(6), e1002096, issued 2011-06-30. No difference. Type is journal-article although the source calls it a review (a review article in the journal, not a different kind of record).",
+    "Crossref has no update-to or updated-by on this DOI, and the query works?filter=updates:<doi> returns 0 records. No retraction, correction or expression of concern found.",
+    "read_at is Europe PMC full text PMC3128126; its title and authors agree.",
+    "Peer review: the PLOS Pathogens journal-information page does not use the words 'peer-reviewed' but links 'Editorial and Peer Review Process' and 'Guidelines for Reviewers'. Set true on that and the established publisher; the process page itself was not read."
+  ]
+}

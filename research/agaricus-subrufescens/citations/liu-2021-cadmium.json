@@ -1,0 +1,18 @@
+{
+  "id": "liu-2021-cadmium",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": true,
+  "checked_at": "2026-12-23",
+  "findings": [
+    "Crossref record found (type journal-article); title, first author, year agree. No update-to or updated-by field, and the Crossref filter updates:<doi> returns 0 results; Europe PMC lists no retraction or correction.",
+    "AUTHOR LIST INCOMPLETE without saying so: the record lists 6 authors (Liu L, Chen H, Yuan J, Wang Y, Weng B, Liu P). Crossref and Europe PMC list 7. The seventh, Li G (Guoxue Li), is missing, and the record does not say 'et al.' or mark the list as shortened. First author is correct.",
+    "Crossref relation 'has-preprint' 10.21203/rs.3.rs-119919/v1 (Research Square). The journal article, not the preprint, is the source, so peer_reviewed is true. Do not cite the preprint.",
+    "Scientific Reports is single anonymous peer reviewed per DOAJ. Received 2 Dec 2020, accepted 22 Mar 2021."
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "reader": "second reader (blind verification)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9224743/fullTextXML",
+  "sets": {
+    "almeida-2022/as-16-01": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "commercial Brazilian strain AS 16/01, controlled environment",
+        "protein_method": "macro-Kjeldahl (N × 4.38), AOAC",
+        "nitrogen_factor": "4.38"
+      },
+      "rows": {
+        "fat": {
+          "value": 1.73,
+          "unit": "g/100 g dw",
+          "sd": 0.01,
+          "quote": "Fat | 1.96 ± 0.03 a | 1.8 ± 0.1 b | 1.54 ± 0.05 d | 1.42 ± 0.04 e | 1.9 ± 0.1 a | 1.94 ± 0.02 a | 1.47 ± 0.02 e | 1.6 ± 0.1 c | 1.44 ± 0.04 e | 1.6 ± 0.1 c | 1.73 ± 0.01 b | 1.93 ± 0.04 a"
+        },
+        "protein": {
+          "value": 35.8,
+          "unit": "g/100 g dw",
+          "sd": 0.1,
+          "quote": "Proteins | 29 ± 1 b | 26.8 ± 0.1 c | 27 ± 1 c | 22.3 ± 0.2 g | 28.83 ± 0.04 b | 25.0 ± 0.1 e | 26.7 ± 0.4 c | 22.46 ± 0.01 g | 24.5 ± 0.4 f | 18.8 ± 0.2 h | 35.8 ± 0.1 a | 25.6 ± 0.2 d"
+        },
+        "ash": {
+          "value": 9.0,
+          "unit": "g/100 g dw",
+          "sd": 0.3,
+          "quote": "Ash | 10 ± 1 b | 9.4 ± 0.1 c | 9.3 ± 0.3 c | 8.1 ± 0.2 f | 10.66 ± 0.03 a | 8.67 ± 0.05 e | 8.4 ± 0.3 f | 7.2 ± 0.3 h | 7.5 ± 0.2 g | 7.13 ± 0.02 h | 9.0 ± 0.3 d | 7.3 ± 0.2 gh"
+        },
+        "carbohydrate": {
+          "value": 53.4,
+          "unit": "g/100 g dw",
+          "sd": 0.3,
+          "quote": "Carbohydrates | 59 ± 1 i | 62.0 ± 0.1 h | 62.3 ± 0.6 h | 68.11 ± 0.03 c | 58.6 ± 0.1 j | 64.4 ± 0.1 f | 63.4 ± 0.1 g | 68.8 ± 0.1 b | 66.6 ± 0.5 d | 72.6 ± 0.2 a | 53.4 ± 0.3 k | 65.2 ± 0.1 e"
+        },
+        "energy": {
+          "value": 373,
+          "unit": "Kcal/100 g dw",
+          "sd": 1,
+          "quote": "Energy (Kcal/100 g dw) | 368 ± 2 g | 371 ± 1 f | 370 ± 1 f | 375 ± 1 c,d | 367.0 ± 0.5 h | 375.0 ± 0.1 c | 374 ± 1 d | 380 ± 1 a | 377.1 ± 0.5 b | 379.3 ± 0.3 a | 373 ± 1 e | 380 ± 1 a"
+        },
+        "sugars": {
+          "value": 29.4,
+          "unit": "g/100 g dw",
+          "sd": 0.2,
+          "quote": "Sum | 20.9 ± 0.2 h | 27.1 ± 0.1 g | 29.5 ± 0.2 e | 31.9 ± 0.2 d | 19.63 ± 0.04 i | 17.3 ± 0.5 j | 28.8 ± 0.5 f | 33.09 ± 0.02 c | 35.2 ± 0.3 b | 43.1 ± 0.4 a | 29.4 ± 0.2 e | 31.9 ± 0.5 d"
+        }
+      }
+    },
+    "almeida-2022/as-19-01": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "commercial Brazilian strain AS 19/01, controlled environment",
+        "protein_method": "macro-Kjeldahl (N × 4.38), AOAC",
+        "nitrogen_factor": "4.38"
+      },
+      "rows": {
+        "fat": {
+          "value": 1.6,
+          "unit": "g/100 g dw",
+          "sd": 0.1,
+          "quote": "Fat | 1.96 ± 0.03 a | 1.8 ± 0.1 b | 1.54 ± 0.05 d | 1.42 ± 0.04 e | 1.9 ± 0.1 a | 1.94 ± 0.02 a | 1.47 ± 0.02 e | 1.6 ± 0.1 c | 1.44 ± 0.04 e | 1.6 ± 0.1 c | 1.73 ± 0.01 b | 1.93 ± 0.04 a"
+        },
+        "protein": {
+          "value": 18.8,
+          "unit": "g/100 g dw",
+          "sd": 0.2,
+          "quote": "Proteins | 29 ± 1 b | 26.8 ± 0.1 c | 27 ± 1 c | 22.3 ± 0.2 g | 28.83 ± 0.04 b | 25.0 ± 0.1 e | 26.7 ± 0.4 c | 22.46 ± 0.01 g | 24.5 ± 0.4 f | 18.8 ± 0.2 h | 35.8 ± 0.1 a | 25.6 ± 0.2 d"
+        },
+        "ash": {
+          "value": 7.13,
+          "unit": "g/100 g dw",
+          "sd": 0.02,
+          "quote": "Ash | 10 ± 1 b | 9.4 ± 0.1 c | 9.3 ± 0.3 c | 8.1 ± 0.2 f | 10.66 ± 0.03 a | 8.67 ± 0.05 e | 8.4 ± 0.3 f | 7.2 ± 0.3 h | 7.5 ± 0.2 g | 7.13 ± 0.02 h | 9.0 ± 0.3 d | 7.3 ± 0.2 gh"
+        },
+        "carbohydrate": {
+          "value": 72.6,
+          "unit": "g/100 g dw",
+          "sd": 0.2,
+          "quote": "Carbohydrates | 59 ± 1 i | 62.0 ± 0.1 h | 62.3 ± 0.6 h | 68.11 ± 0.03 c | 58.6 ± 0.1 j | 64.4 ± 0.1 f | 63.4 ± 0.1 g | 68.8 ± 0.1 b | 66.6 ± 0.5 d | 72.6 ± 0.2 a | 53.4 ± 0.3 k | 65.2 ± 0.1 e"
+        },
+        "energy": {
+          "value": 379.3,
+          "unit": "Kcal/100 g dw",
+          "sd": 0.3,
+          "quote": "Energy (Kcal/100 g dw) | 368 ± 2 g | 371 ± 1 f | 370 ± 1 f | 375 ± 1 c,d | 367.0 ± 0.5 h | 375.0 ± 0.1 c | 374 ± 1 d | 380 ± 1 a | 377.1 ± 0.5 b | 379.3 ± 0.3 a | 373 ± 1 e | 380 ± 1 a"
+        },
+        "sugars": {
+          "value": 43.1,
+          "unit": "g/100 g dw",
+          "sd": 0.4,
+          "quote": "Sum | 20.9 ± 0.2 h | 27.1 ± 0.1 g | 29.5 ± 0.2 e | 31.9 ± 0.2 d | 19.63 ± 0.04 i | 17.3 ± 0.5 j | 28.8 ± 0.5 f | 33.09 ± 0.02 c | 35.2 ± 0.3 b | 43.1 ± 0.4 a | 29.4 ± 0.2 e | 31.9 ± 0.5 d"
+        }
+      }
+    }
+  },
+  "facts": {
+    "almeida-2022/names": {
+      "found": true,
+      "value": "Sun mushroom in Brazil, himematsutake in Japan, almond mushroom in the USA",
+      "quote": "This species has common names such as “sun mushroom” in Brazil, “himematsutake” in Japan, and “almond mushroom” in the USA",
+      "agrees": true
+    }
+  }
+}

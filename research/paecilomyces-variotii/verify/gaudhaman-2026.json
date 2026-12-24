@@ -1,0 +1,97 @@
+{
+  "reader": "verifier (second reader, blind; Claude agent)",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13269171/",
+  "sets": {
+    "gaudhaman-2026/amino-acids": {
+      "material": "biomass_ingredient",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "P. variotii KCL-24, produced by Enifer (Oy, Espoo, Finland)",
+        "hydrolysis_method": "not stated (liquid chromatography with tandem mass spectrometry, by Eurofins)"
+      },
+      "rows": {
+        "arginine": {
+          "value": 34.6,
+          "unit": "g/kg",
+          "quote": "Table 2, P. variotii (g kg−1 of DM): Arginine 34.6"
+        },
+        "histidine": {
+          "value": 11.2,
+          "unit": "g/kg",
+          "quote": "Table 2, P. variotii (g kg−1 of DM): Histidine 11.2"
+        },
+        "isoleucine": {
+          "value": 21.6,
+          "unit": "g/kg",
+          "quote": "Table 2, P. variotii (g kg−1 of DM): Isoleucine 21.6"
+        },
+        "leucine": {
+          "value": 38.9,
+          "unit": "g/kg",
+          "quote": "Table 2, P. variotii (g kg−1 of DM): Leucine 38.9"
+        },
+        "lysine": {
+          "value": 38.0,
+          "unit": "g/kg",
+          "quote": "Table 2, P. variotii (g kg−1 of DM): Lysine 38.0"
+        },
+        "methionine": {
+          "value": 8.4,
+          "unit": "g/kg",
+          "quote": "Table 2, P. variotii (g kg−1 of DM): Methionine 8.4"
+        },
+        "phenylalanine": {
+          "value": 20.7,
+          "unit": "g/kg",
+          "quote": "Table 2, P. variotii (g kg−1 of DM): Phenylalanine 20.7"
+        },
+        "threonine": {
+          "value": 24.4,
+          "unit": "g/kg",
+          "quote": "Table 2, P. variotii (g kg−1 of DM): Threonine 24.4"
+        },
+        "valine": {
+          "value": 25.9,
+          "unit": "g/kg",
+          "quote": "Table 2, P. variotii (g kg−1 of DM): Valine 25.9"
+        },
+        "alanine": {
+          "value": 37.3,
+          "unit": "g/kg",
+          "quote": "Table 2, P. variotii (g kg−1 of DM): Alanine 37.3"
+        },
+        "aspartic_acid": {
+          "value": 46.9,
+          "unit": "g/kg",
+          "quote": "Table 2, P. variotii (g kg−1 of DM): Aspartic acid 46.9"
+        },
+        "cysteine": {
+          "value": 5.4,
+          "unit": "g/kg",
+          "quote": "Table 2, P. variotii (g kg−1 of DM): Cystein + cystine 5.4"
+        },
+        "glutamic_acid": {
+          "value": 62.9,
+          "unit": "g/kg",
+          "quote": "Table 2, P. variotii (g kg−1 of DM): Glutamic acid 62.9"
+        },
+        "glycine": {
+          "value": 26.3,
+          "unit": "g/kg",
+          "quote": "Table 2, P. variotii (g kg−1 of DM): Glycine 26.3"
+        },
+        "proline": {
+          "value": 25.8,
+          "unit": "g/kg",
+          "quote": "Table 2, P. variotii (g kg−1 of DM): Proline 25.8"
+        },
+        "serine": {
+          "value": 25.0,
+          "unit": "g/kg",
+          "quote": "Table 2, P. variotii (g kg−1 of DM): Serine 25.0"
+        }
+      }
+    }
+  },
+  "facts": {}
+}

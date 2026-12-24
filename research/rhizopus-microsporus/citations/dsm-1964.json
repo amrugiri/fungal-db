@@ -1,0 +1,16 @@
+{
+  "id": "dsm-1964",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2026-12-23",
+  "findings": [
+    "Opened the page itself (https://www.dsmz.de/collection/catalogue/details/culture/DSM-1964, HTTP 200). It reads 'Rhizopus microsporus var. oligosporus DSM 1964', 'DSM No.: 1964', 'Date of sampling: before 17.11.1980', 'country of origin unknown', 'Tempeh starter culture. (Medium 129, 30°C). Risk group: 2 (classification according to German TRBA)'. The source's strain number, 'tempeh starter culture' and 'risk group 2' all match.",
+    "The page text has a fragment ('Rhizopus oligosporus ).') just before 'Tempeh starter culture', so the verbatim quote in the source starts at 'Tempeh starter culture'. 'Year 2026' is the read date; the page has no publication date. Not peer reviewed (catalogue)."
+  ]
+}

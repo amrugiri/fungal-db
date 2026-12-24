@@ -1,0 +1,17 @@
+{
+  "id": "efsa-2021",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2026-12-23",
+  "findings": [
+    "Crossref record for the DOI matches the source record on title, first author and year; no update-to or updated-by, and no works with filter=updates:<doi>, so no retraction, correction or concern is recorded in Crossref.",
+    "First author in the source record and in Crossref is the corporate author \"EFSA Panel on Nutrition, Novel Foods and Food Allergens (NDA)\", followed by Turck and 25 more panel members. Crossref issued 2021-04.",
+    "peer_reviewed is false because this is a regulator scientific opinion and the task treats regulator records as not peer-reviewed, although it is published in the EFSA Journal; the journal description was not checked by this agent."
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "reader": "claude-opus-5-6, blind second reader",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11490876/fullTextXML",
+  "sets": {},
+  "facts": {
+    "vandam-2024/mycelium-flavour": {
+      "found": true,
+      "value": "High score for fungi-related attributes; other descriptors include umami, salty, chewy, soft, mild and nutty",
+      "record": {
+        "material": "mycelium",
+        "how_judged": "Check-all-that-apply with 30 attributes, 72 untrained consumers"
+      },
+      "quote": "The CATA assessment shows a relatively high score for fungi-related attributes (Fig. 5E). Other descriptors include umami and salty, chewy, soft, mild, and nutty.",
+      "agrees": true
+    },
+    "vandam-2024/mycelium-liking": {
+      "found": true,
+      "value": "Most subjects rated overall liking 7 on a 1–9 scale and willingness to eat 5 on a 1–7 scale; tasting did not significantly change liking",
+      "record": {
+        "material": "mycelium",
+        "how_judged": "9-point hedonic scale for liking, 7-point scale for willingness to eat, 72 untrained consumers"
+      },
+      "quote": "Most subjects rated the sample a 5 for willingness to eat (1–7 scale), and a 7 for overall liking (1–9 scale), indicating a general openness to the sample (Fig. 5B–C).",
+      "agrees": true
+    },
+    "vandam-2024/mycotoxins": {
+      "found": true,
+      "value": "No regulated mycotoxins detected in fruiting body or mycelium of strain M2191",
+      "quote": "No regulated mycotoxins were detected in either the fruiting body nor the mycelium.",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    },
+    "vandam-2024/peptide-toxins": {
+      "found": true,
+      "value": "P. ostreatus is known to produce four peptide toxins, Ostreatin, Ostreolysin and Pleurotolysin A/B; in strain M2191 expression of all toxin genes was 35 to 150,000 times lower in the mycelium than in the fruiting bodies (gene expression by RT-qPCR, not toxin amount)",
+      "quote": "Yet, P. ostreatus is known to produce four peptide toxins, Ostreatin, Ostreolysin and Pleurotoysin A/B. These were found to be lower in the mycelium compared to fruiting bodies, which are already considered safe for consumption.",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    },
+    "vandam-2024/strain-m2191": {
+      "found": true,
+      "value": "M2191 (Mycelia NV, Belgium), winter oyster mushroom",
+      "quote": "Winter oyster mushroom Pleurotus ostreatus (P. ostreatus) was obtained from Mycelia.be (strain M2191, Mycelia NV, BE 0427321424)",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "reader": "verifier (second reader, blind); facts re-read against the source, with the draft open, in a final wording read (Claude agent)",
+  "read_at": "https://www.atcc.org/products/10124",
+  "sets": {},
+  "facts": {
+    "atcc-10124/strain": {
+      "found": true,
+      "value": "ATCC 10124, strain designation NRRL 484 [3538, CBS 113.32, DSM 818]; application: organic acid production; produces kojic acid",
+      "quote": "Aspergillus oryzae (Ahlburg) Cohn 10124 … Strain designation NRRL 484 [3538, CBS 113.32, DSM 818] … Applications Organic acid production … Specific applications produces kojic acid",
+      "agrees": true
+    }
+  }
+}

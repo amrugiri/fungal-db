@@ -1,0 +1,89 @@
+{
+ "source": {
+  "id": "gbif-5253986",
+  "kind": "taxonomy_db",
+  "authors": "GBIF Secretariat",
+  "year": 2026,
+  "title": "Neurospora crassa Shear & B.O.Dodge, taxon 5253986",
+  "venue": "GBIF Backbone Taxonomy, read 2026-12-23",
+  "doi": null,
+  "url": "https://www.gbif.org/species/5253986",
+  "access": "full_text",
+  "read_at": "https://api.gbif.org/v1/species/5253986",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "gbif-5253986/accepted-name",
+   "field": "accepted_name",
+   "value": "Neurospora crassa Shear & B.O.Dodge",
+   "record": {
+    "authority": "Shear & B.O.Dodge"
+   },
+   "quote": "\"scientificName\":\"Neurospora crassa Shear & B.O.Dodge\" … \"taxonomicStatus\":\"ACCEPTED\"",
+   "locator": "fields scientificName and taxonomicStatus"
+  },
+  {
+   "id": "gbif-5253986/kingdom",
+   "field": "lineage",
+   "value": "Fungi",
+   "record": {
+    "rank": "kingdom"
+   },
+   "quote": "\"kingdom\":\"Fungi\"",
+   "locator": "field kingdom"
+  },
+  {
+   "id": "gbif-5253986/phylum",
+   "field": "lineage",
+   "value": "Ascomycota",
+   "record": {
+    "rank": "phylum"
+   },
+   "quote": "\"phylum\":\"Ascomycota\"",
+   "locator": "field phylum"
+  },
+  {
+   "id": "gbif-5253986/class",
+   "field": "lineage",
+   "value": "Sordariomycetes",
+   "record": {
+    "rank": "class"
+   },
+   "quote": "\"class\":\"Sordariomycetes\"",
+   "locator": "field class"
+  },
+  {
+   "id": "gbif-5253986/order",
+   "field": "lineage",
+   "value": "Sordariales",
+   "record": {
+    "rank": "order"
+   },
+   "quote": "\"order\":\"Sordariales\"",
+   "locator": "field order"
+  },
+  {
+   "id": "gbif-5253986/family",
+   "field": "lineage",
+   "value": "Sordariaceae",
+   "record": {
+    "rank": "family"
+   },
+   "quote": "\"family\":\"Sordariaceae\"",
+   "locator": "field family"
+  },
+  {
+   "id": "gbif-5253986/genus",
+   "field": "lineage",
+   "value": "Neurospora",
+   "record": {
+    "rank": "genus"
+   },
+   "quote": "\"genus\":\"Neurospora\"",
+   "locator": "field genus"
+  }
+ ],
+ "rejected": []
+}

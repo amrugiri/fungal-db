@@ -1,0 +1,200 @@
+{
+ "source": {
+  "id": "cuptapun-2010",
+  "kind": "journal",
+  "authors": "Yaovadee Cuptapun, Duangchan Hengsawadi, Wanpen Mesomya, Sompoch Yaieiam",
+  "year": 2010,
+  "title": "Quality and Quantity of Protein in Certain Kinds of Edible Mushroom in Thailand",
+  "venue": "Kasetsart Journal (Natural Science) 44(4): 664-670",
+  "doi": null,
+  "url": "https://li01.tci-thaijo.org/index.php/anres/article/download/244974/167466",
+  "access": "full_text",
+  "read_at": "https://li01.tci-thaijo.org/index.php/anres/article/download/244974/167466",
+  "funding": "Kasetsart University Research and Development Institute (KURDI)"
+ },
+ "sets": [
+  {
+   "id": "cuptapun-2010/amino-acids",
+   "kind": "amino_acids",
+   "material": "fruiting_body",
+   "basis": "per_g_protein",
+   "locator": "Table 2, column Hoom mushroom",
+   "record": {
+    "strain_or_product": "Hoom mushroom or Shitake (Lentinus edodes), bought at Saphan Mai market, Bangkok; washed, boiled 10 min, dried at 60 °C",
+    "hydrolysis_method": "not stated; HPLC, method of Petritis et al. (2002)"
+   },
+   "rows": [
+    {
+     "key": "isoleucine",
+     "value": 37,
+     "unit": "mg/g protein",
+     "quote": "Isoleucine 38 36 36 37 41 40"
+    },
+    {
+     "key": "leucine",
+     "value": 53,
+     "unit": "mg/g protein",
+     "quote": "Leucine 57 59 56 53 97 70"
+    },
+    {
+     "key": "lysine",
+     "value": 41,
+     "unit": "mg/g protein",
+     "quote": "Lysine 40 38 38 41 71 55"
+    },
+    {
+     "key": "methionine_cysteine",
+     "value": 60,
+     "unit": "mg/g protein",
+     "quote": "Methionine+Cystine 55 54 50 60 44 35"
+    },
+    {
+     "key": "phenylalanine_tyrosine",
+     "value": 54,
+     "unit": "mg/g protein",
+     "quote": "Phenylalanine+Tyrosine 58 58 59 54 101 60"
+    },
+    {
+     "key": "threonine",
+     "value": 50,
+     "unit": "mg/g protein",
+     "quote": "Threonine 49 43 48 50 44 40"
+    },
+    {
+     "key": "tryptophan",
+     "value": 6,
+     "unit": "mg/g protein",
+     "quote": "Tryptophan 7 *(70) 6 *(60) 7 *(70) 6 *(60) - 10"
+    },
+    {
+     "key": "valine",
+     "value": 48,
+     "unit": "mg/g protein",
+     "quote": "Valine 53 58 66 48 53 50"
+    }
+   ]
+  },
+  {
+   "id": "cuptapun-2010/rat-assay",
+   "kind": "protein_quality",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 4, row Hoom mushroom (rat nitrogen balance; C-PER is the corrected protein efficiency ratio)",
+   "record": {
+    "strain_or_product": "Hoom mushroom or Shitake (Lentinus edodes), bought at Saphan Mai market, Bangkok; washed, boiled 10 min, dried at 60 °C",
+    "reference_pattern": "none (nitrogen balance; casein as control)",
+    "age_group": "weanling rats",
+    "digestibility_method": "In vivo true digestibility, rats, AOAC (2000)",
+    "subjects": "8 male Sprague-Dawley rats per group, 28 days",
+    "funding": "Kasetsart University Research and Development Institute",
+    "comparison": "Casein in the same test: C-PER 2.50 (set by definition), NPU 75.27, BV 85.98, TD 87.49"
+   },
+   "rows": [
+    {
+     "key": "protein_efficiency_ratio",
+     "value": 1.29,
+     "sd": 0.19,
+     "unit": "none",
+     "quote": "Hoom mushroom 1.29 ± 0.19b 40.20 ± 1.74b 77.18 ± 2.73ab 52.16 ± 3.43b"
+    },
+    {
+     "key": "net_protein_utilisation",
+     "value": 40.2,
+     "sd": 1.74,
+     "unit": "%",
+     "quote": "Hoom mushroom 1.29 ± 0.19b 40.20 ± 1.74b 77.18 ± 2.73ab 52.16 ± 3.43b"
+    },
+    {
+     "key": "biological_value",
+     "value": 77.18,
+     "sd": 2.73,
+     "unit": "%",
+     "quote": "Hoom mushroom 1.29 ± 0.19b 40.20 ± 1.74b 77.18 ± 2.73ab 52.16 ± 3.43b"
+    },
+    {
+     "key": "digestibility",
+     "value": 52.16,
+     "sd": 3.43,
+     "unit": "%",
+     "quote": "Hoom mushroom 1.29 ± 0.19b 40.20 ± 1.74b 77.18 ± 2.73ab 52.16 ± 3.43b"
+    }
+   ]
+  },
+  {
+   "id": "cuptapun-2010/in-vitro-digestibility",
+   "kind": "protein_quality",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 6, row Hoom mushroom or Shitake, column In-vitro digestibility",
+   "record": {
+    "strain_or_product": "Hoom mushroom or Shitake (Lentinus edodes), bought at Saphan Mai market, Bangkok; washed, boiled 10 min, dried at 60 °C",
+    "reference_pattern": "none (digestibility only)",
+    "age_group": "not applicable",
+    "digestibility_method": "In vitro: pH drop with a multienzyme mixture, Hsu et al. (1977) and Satterlee et al. (1979), read at 10 min",
+    "subjects": "none (in vitro)",
+    "funding": "Kasetsart University Research and Development Institute"
+   },
+   "rows": [
+    {
+     "key": "digestibility",
+     "value": 63.69,
+     "sd": 5.31,
+     "unit": "%",
+     "quote": "Hoom mushroom or Shitake 63.69 ± 5.31b 52.16 ± 3.43b"
+    }
+   ]
+  },
+  {
+   "id": "cuptapun-2010/pdcaas",
+   "kind": "protein_quality",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 7, row Hoom mushroom or Shitake",
+   "record": {
+    "strain_or_product": "Hoom mushroom or Shitake (Lentinus edodes), bought at Saphan Mai market, Bangkok; washed, boiled 10 min, dried at 60 °C",
+    "reference_pattern": "Conflicting in the paper: the methods name FAO/WHO/UNU (1985), 2-5 year old child; the scores in Table 5 match the FAO/WHO 1972 column of Table 2 (tryptophan 6/10 = 0.60)",
+    "age_group": "2-5 year old child, as the methods say",
+    "digestibility_method": "In vitro: pH drop with a multienzyme mixture, Hsu et al. (1977) and Satterlee et al. (1979), read at 10 min",
+    "subjects": "none (in vitro)",
+    "funding": "Kasetsart University Research and Development Institute"
+   },
+   "rows": [
+    {
+     "key": "pdcaas",
+     "value": 0.38,
+     "unit": "none",
+     "quote": "Hoom mushroom or Shitake 63.69 ± 5.31b 0.60 0.38b"
+    },
+    {
+     "key": "amino_acid_score",
+     "value": 0.6,
+     "unit": "none",
+     "quote": "Hoom mushroom or Shitake 63.69 ± 5.31b 0.60 0.38b"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "cuptapun-2010/limiting",
+   "field": "limiting_amino_acid",
+   "value": "Tryptophan",
+   "record": {
+    "reference_pattern": "FAO/WHO 1972, as printed in Table 2 (the methods name FAO/WHO/UNU 1985)",
+    "material": "fruiting_body"
+   },
+   "quote": "tryptophan was the limiting amino acid in all the samples.",
+   "locator": "Results and Discussion, on Table 2"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Composition, Table 1, shiitake row",
+   "why": "The abstract calls it dry weight, but the row counts 7.45% moisture and adds up to 100, so it is powder as analysed; the nitrogen factor is not stated"
+  },
+  {
+   "what": "The other three mushrooms",
+   "why": "other species"
+  }
+ ]
+}

@@ -1,0 +1,302 @@
+{
+ "source": {
+  "id": "wang-2024-oat",
+  "kind": "journal",
+  "authors": "Wang R, Rousta N, Mahboubi A, Fristedt R, Undeland I, Sandberg AS, Taherzadeh MJ",
+  "year": 2024,
+  "title": "In vitro protein digestibility and mineral accessibility of edible filamentous fungi cultivated in oat flour",
+  "venue": "NFS Journal 36, 100189",
+  "doi": "10.1016/j.nfs.2024.100189",
+  "url": "https://doi.org/10.1016/j.nfs.2024.100189",
+  "access": "full_text",
+  "read_at": "https://hb.diva-portal.org/smash/get/diva2:1900857/FULLTEXT01",
+  "funding": "FORMAS Swedish Research Council, project 2023-02018"
+ },
+ "sets": [
+  {
+   "id": "wang-2024-oat/glucose-total-amino-acids",
+   "kind": "amino_acids",
+   "material": "mycelium",
+   "basis": "dry_weight",
+   "locator": "Table 1, column GluRO, row Total amino acid (% dw)",
+   "record": {
+    "strain_or_product": "R. microsporus var. oligosporus CBS 112586, 26 L bubble column, glucose medium (GluRO)",
+    "hydrolysis_method": "6 M HCl, 110 °C, 24 h, LC/MS; tryptophan, methionine and cysteine not quantified"
+   },
+   "rows": [
+    {
+     "key": "total",
+     "value": 39.07,
+     "unit": "% dw",
+     "sd": 1.12,
+     "quote": "Total amino acid (% dw): GluRO 39.07 ± 1.12"
+    }
+   ]
+  },
+  {
+   "id": "wang-2024-oat/glucose-amino-acid-profile",
+   "kind": "amino_acids",
+   "material": "mycelium",
+   "basis": "not_applicable",
+   "locator": "Table 1, column GluRO, rows given as % of total amino acids (neither a weight nor a protein basis: file as not_applicable, unit % of total amino acids)",
+   "record": {
+    "strain_or_product": "R. microsporus var. oligosporus CBS 112586, 26 L bubble column, glucose medium (GluRO)",
+    "hydrolysis_method": "6 M HCl, 110 °C, 24 h, LC/MS; tryptophan, methionine and cysteine not quantified"
+   },
+   "rows": [
+    {
+     "key": "total_essential",
+     "value": 43.45,
+     "unit": "% of total amino acids",
+     "sd": 0.53,
+     "quote": "Essential amino acids (% total AA): GluRO 43.45 ± 0.53"
+    },
+    {
+     "key": "lysine",
+     "value": 8.4,
+     "unit": "% of total amino acids",
+     "sd": 0.33,
+     "quote": "Lysine (% total AA): GluRO 8.4 ± 0.33"
+    },
+    {
+     "key": "leucine",
+     "value": 9.09,
+     "unit": "% of total amino acids",
+     "sd": 0.1,
+     "quote": "Leucine (% total AA): GluRO 9.09 ± 0.1"
+    },
+    {
+     "key": "isoleucine",
+     "value": 6.83,
+     "unit": "% of total amino acids",
+     "sd": 0.13,
+     "quote": "Isoleucine (% total AA): GluRO 6.83 ± 0.13"
+    },
+    {
+     "key": "phenylalanine",
+     "value": 4.33,
+     "unit": "% of total amino acids",
+     "sd": 0.14,
+     "quote": "Phenylalanine (% total AA): GluRO 4.33 ± 0.14"
+    },
+    {
+     "key": "valine",
+     "value": 7.89,
+     "unit": "% of total amino acids",
+     "sd": 0.17,
+     "quote": "Valine (% total AA): GluRO 7.89 ± 0.17"
+    },
+    {
+     "key": "histidine",
+     "value": 1.57,
+     "unit": "% of total amino acids",
+     "sd": 0.37,
+     "quote": "Histidine (% total AA): GluRO 1.57 ± 0.37"
+    },
+    {
+     "key": "threonine",
+     "value": 5.36,
+     "unit": "% of total amino acids",
+     "sd": 0.21,
+     "quote": "Threonine (% total AA): GluRO 5.36 ± 0.21"
+    }
+   ]
+  },
+  {
+   "id": "wang-2024-oat/glucose-minerals",
+   "kind": "composition",
+   "material": "mycelium",
+   "basis": "dry_weight",
+   "locator": "Table 1, column GluRO, Mineral content (mg/100 g dw)",
+   "record": {
+    "strain_or_product": "R. microsporus var. oligosporus CBS 112586, 26 L bubble column, glucose medium (GluRO)",
+    "protein_method": "not applicable, minerals only",
+    "nitrogen_factor": "not applicable"
+   },
+   "rows": [
+    {
+     "key": "calcium",
+     "value": 612.5,
+     "unit": "mg/100 g dw",
+     "sd": 10.2,
+     "quote": "Ca: GluRO 612.5 ± 10.2"
+    },
+    {
+     "key": "magnesium",
+     "value": 228.2,
+     "unit": "mg/100 g dw",
+     "sd": 19.2,
+     "quote": "Mg: GluRO 228.2 ± 19.2"
+    },
+    {
+     "key": "iron",
+     "value": 2.95,
+     "unit": "mg/100 g dw",
+     "sd": 0.74,
+     "quote": "Fe: GluRO 2.95 ± 0.74"
+    },
+    {
+     "key": "zinc",
+     "value": 19.76,
+     "unit": "mg/100 g dw",
+     "sd": 3.42,
+     "quote": "Zn: GluRO 19.76 ± 3.42"
+    }
+   ]
+  },
+  {
+   "id": "wang-2024-oat/oat-total-amino-acids",
+   "kind": "amino_acids",
+   "material": "mycelium",
+   "basis": "dry_weight",
+   "locator": "Table 1, column OatRO, row Total amino acid (% dw)",
+   "record": {
+    "strain_or_product": "R. microsporus var. oligosporus CBS 112586, 26 L bubble column, oat flour medium (OatRO); may hold leftover oat particles",
+    "hydrolysis_method": "6 M HCl, 110 °C, 24 h, LC/MS; tryptophan, methionine and cysteine not quantified"
+   },
+   "rows": [
+    {
+     "key": "total",
+     "value": 21.8,
+     "unit": "% dw",
+     "sd": 1.32,
+     "quote": "Total amino acid (% dw): OatRO 21.8 ± 1.32"
+    }
+   ]
+  },
+  {
+   "id": "wang-2024-oat/oat-amino-acid-profile",
+   "kind": "amino_acids",
+   "material": "mycelium",
+   "basis": "not_applicable",
+   "locator": "Table 1, column OatRO, rows given as % of total amino acids (neither a weight nor a protein basis: file as not_applicable, unit % of total amino acids)",
+   "record": {
+    "strain_or_product": "R. microsporus var. oligosporus CBS 112586, 26 L bubble column, oat flour medium (OatRO); may hold leftover oat particles",
+    "hydrolysis_method": "6 M HCl, 110 °C, 24 h, LC/MS; tryptophan, methionine and cysteine not quantified"
+   },
+   "rows": [
+    {
+     "key": "total_essential",
+     "value": 46.5,
+     "unit": "% of total amino acids",
+     "sd": 0.32,
+     "quote": "Essential amino acids (% total AA): OatRO 46.5 ± 0.32"
+    },
+    {
+     "key": "lysine",
+     "value": 8.34,
+     "unit": "% of total amino acids",
+     "sd": 0.23,
+     "quote": "Lysine (% total AA): OatRO 8.34 ± 0.23"
+    },
+    {
+     "key": "leucine",
+     "value": 9.28,
+     "unit": "% of total amino acids",
+     "sd": 0.1,
+     "quote": "Leucine (% total AA): OatRO 9.28 ± 0.1"
+    },
+    {
+     "key": "isoleucine",
+     "value": 6.92,
+     "unit": "% of total amino acids",
+     "sd": 0.05,
+     "quote": "Isoleucine (% total AA): OatRO 6.92 ± 0.05"
+    },
+    {
+     "key": "phenylalanine",
+     "value": 4.92,
+     "unit": "% of total amino acids",
+     "sd": 0.09,
+     "quote": "Phenylalanine (% total AA): OatRO 4.92 ± 0.09"
+    },
+    {
+     "key": "valine",
+     "value": 7.67,
+     "unit": "% of total amino acids",
+     "sd": 0.25,
+     "quote": "Valine (% total AA): OatRO 7.67 ± 0.25"
+    },
+    {
+     "key": "histidine",
+     "value": 2.09,
+     "unit": "% of total amino acids",
+     "sd": 0.17,
+     "quote": "Histidine (% total AA): OatRO 2.09 ± 0.17"
+    },
+    {
+     "key": "threonine",
+     "value": 5.76,
+     "unit": "% of total amino acids",
+     "sd": 0.15,
+     "quote": "Threonine (% total AA): OatRO 5.76 ± 0.15"
+    }
+   ]
+  },
+  {
+   "id": "wang-2024-oat/oat-minerals",
+   "kind": "composition",
+   "material": "mycelium",
+   "basis": "dry_weight",
+   "locator": "Table 1, column OatRO, Mineral content (mg/100 g dw)",
+   "record": {
+    "strain_or_product": "R. microsporus var. oligosporus CBS 112586, 26 L bubble column, oat flour medium (OatRO); may hold leftover oat particles",
+    "protein_method": "not applicable, minerals only",
+    "nitrogen_factor": "not applicable"
+   },
+   "rows": [
+    {
+     "key": "calcium",
+     "value": 369.9,
+     "unit": "mg/100 g dw",
+     "sd": 9.67,
+     "quote": "Ca: OatRO 369.9 ± 9.67"
+    },
+    {
+     "key": "magnesium",
+     "value": 179.2,
+     "unit": "mg/100 g dw",
+     "sd": 4.55,
+     "quote": "Mg: OatRO 179.2 ± 4.55"
+    },
+    {
+     "key": "iron",
+     "value": 9.58,
+     "unit": "mg/100 g dw",
+     "sd": 0.27,
+     "quote": "Fe: OatRO 9.58 ± 0.27"
+    },
+    {
+     "key": "zinc",
+     "value": 16.11,
+     "unit": "mg/100 g dw",
+     "sd": 0.43,
+     "quote": "Zn: OatRO 16.11 ± 0.43"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "wang-2024-oat/medium",
+   "field": "production",
+   "value": "Total amino acids were 39 % of dry weight when grown on glucose medium and about 21.8 % when grown on oat flour alone",
+   "record": {
+    "form": "mycelium",
+    "process": "submerged, 26 L bubble column, 35 °C, 24 h"
+   },
+   "quote": "when oat flour was utilized as the fermentation substrate (OatRO), the total amino acid content of the fungi was significantly reduced from 39 % to about 21.8 %",
+   "locator": "Section 3.1"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Degree of hydrolysis 27.2 % (GluRO) and 29.4 % (OatRO); amino acid accessibility 64.3 % and 55.1 %",
+   "why": "INFOGEST measures of bonds cut or amino acids released, not protein digestibility as used in PDCAAS. The record has no key for them."
+  },
+  {
+   "what": "Phytic acid, copper",
+   "why": "No key in data/fields.json."
+  }
+ ]
+}

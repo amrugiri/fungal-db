@@ -1,0 +1,20 @@
+{
+  "reader": "verifier (blind second reader)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11854285/fullTextXML",
+  "sets": {},
+  "facts": {
+    "li-2025-sausage/study": {
+      "found": true,
+      "value": "Harbin red sausage with 0, 25, 50, 75 and 100% of lean pork replaced by mycoprotein; the 25% sausage ranked first, not significantly different from all-pork",
+      "record": {
+        "product_type": "Harbin red sausage (smoked)",
+        "form_used": "dry mycoprotein powder mixed 3 parts to 7 parts water, from Tianjin Institute of Industrial Biotechnology",
+        "inclusion_level": "0, 25, 50, 75, 100% replacement of lean pork",
+        "main_result": "preference ranking by 10 reviewers: rank sums 25% 12.5, 0% 19.5, 75% 33, 50% 39, 100% 48; protein rose and fat, ash, water fell"
+      },
+      "quote": "it was found that there was no significant difference in the preference of tasters for either Mp2 or Mp1 (level of significance of 0.01)",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    }
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "reader": "verifier (final reading of the wording); earlier reading of the numbers: verifier (second reader, blind)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13858157/fullTextXML",
+  "sets": {
+    "oh-2026/st1-composition": {
+      "material": "test_product",
+      "basis": "fresh_weight",
+      "record": {
+        "strain_or_product": "ST1 hybrid sausage (backfat 0% and mycelium 15%), cooked; strain not stated",
+        "protein_method": "Kjeldahl, AOAC 928.08",
+        "nitrogen_factor": "5.4"
+      },
+      "rows": {
+        "moisture": {
+          "value": 62.91,
+          "unit": "%",
+          "quote": "Moisture | 62.64 ± 0.44 a | 62.91 ± 0.85 a | 60.89 ± 0.59 b | 57.92 ± 0.72 c | 53.83 ± 0.42 d",
+          "sd": 0.85
+        },
+        "protein": {
+          "value": 23.77,
+          "unit": "%",
+          "quote": "Protein | 19.65 ± 0.85 b | 23.77 ± 0.50 a | 24.17 ± 0.68 a | 23.87 ± 0.51 a | 23.45 ± 0.29 a",
+          "sd": 0.5
+        },
+        "fat": {
+          "value": null,
+          "text": "not detected",
+          "unit": "%",
+          "quote": "Fat | 14.11 ± 0.12 a | ND | 0.38 ± 0.94 d | 4.53 ± 0.98 c | 8.09 ± 0.70 b"
+        },
+        "ash": {
+          "value": 1.97,
+          "unit": "%",
+          "quote": "Ash | 2.00 ± 0.05 a | 1.97 ± 0.02 a | 1.98 ± 0.12 a | 1.98 ± 0.19 a | 1.93 ± 0.05 a",
+          "sd": 0.02
+        },
+        "carbohydrate": {
+          "value": 11.35,
+          "unit": "%",
+          "quote": "Carbohydrate | 1.60 ± 0.97 | 11.35 ± 0.99 | 12.58 ± 1.31 | 11.70 ± 1.33 | 12.70 ± 0.87",
+          "sd": 0.99
+        }
+      },
+      "record_agrees": true
+    },
+    "oh-2026/st1-texture": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "ST1 hybrid sausage: 15% L. edodes mycelium (wet), 75% plant-based dough (isolated soy protein, wheat gluten, corn starch, water), 10% ice, no pork backfat, 1.2% salt, 1.0% sugar; natural hog casing, steam-cooked 30 min at 80 °C to a core of 70 °C; cut into 10 mm cubes",
+        "instrument": "texture analyzer (TA 1, Lloyd, Phoenix, AZ, USA), 20 mm cylindrical probe",
+        "test_settings": "two-cycle compression at room temperature; pre-test, test and post-test speeds 2.0, 2.0 and 5.0 mm/s; maximum load 2 kg; compression distance 8.0 mm (80% of height); trigger force 5 g; 10 cubes per formulation",
+        "comparison_samples": "pork sausage (control), ST2, ST3 and ST4"
+      },
+      "rows": {
+        "hardness": {
+          "value": 0.36,
+          "unit": "kgf",
+          "quote": "Hardness (kgf) | 0.95 ± 0.22 a | 0.36 ± 0.02 b | 0.34 ± 0.01 b | 0.32 ± 0.02 b | 0.30 ± 0.03 b",
+          "sd": 0.02
+        },
+        "springiness": {
+          "value": 0.47,
+          "unit": "none",
+          "quote": "Springiness | 0.53 ± 0.10 a | 0.47 ± 0.09 ab | 0.42 ± 0.08 ab | 0.41 ± 0.05 ab | 0.39 ± 0.07 b",
+          "sd": 0.09
+        },
+        "gumminess": {
+          "value": 0.15,
+          "unit": "kgf",
+          "quote": "Gumminess (kgf) | 0.62 ± 0.17 a | 0.15 ± 0.03 b | 0.11 ± 0.03 b | 0.09 ± 0.02 b | 0.08 ± 0.05 b",
+          "sd": 0.03
+        },
+        "chewiness": {
+          "value": 0.07,
+          "unit": "kgf",
+          "quote": "Chewiness (kgf) | 0.32 ± 0.09 a | 0.07 ± 0.02 b | 0.05 ± 0.02 b | 0.04 ± 0.01 b | 0.03 ± 0.02 b",
+          "sd": 0.02
+        },
+        "cohesiveness": {
+          "value": 0.42,
+          "unit": "none",
+          "quote": "Cohesiveness | 0.65 ± 0.09 a | 0.42 ± 0.08 b | 0.34 ± 0.09 bc | 0.30 ± 0.06 bc | 0.27 ± 0.15 c",
+          "sd": 0.08
+        }
+      },
+      "record_agrees": true
+    },
+    "oh-2026/st1-sensory": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "ST1 hybrid sausage: 15% L. edodes mycelium (wet), 75% plant-based dough (isolated soy protein, wheat gluten, corn starch, water), 10% ice, no pork backfat, 1.2% salt, 1.0% sugar; natural hog casing, steam-cooked 30 min at 80 °C to a core of 70 °C; reheated to a core of 70 °C, two 1 cm cubes per sample",
+        "panel_size": "15",
+        "panel_type": "university students (7 men, 8 women, 20–24 years old) after a training session of about 1 h; served blind",
+        "scale_min": "1 is not printed; the source says \"a 9-point scale\"",
+        "scale_max": "9",
+        "scale_words": "firmness and juiciness as intensity, higher = firmer, juicier; color, flavor, overall acceptability as liking, higher = more favorable; higher off-flavor = less noticeable off-flavor",
+        "comparison_samples": "pork sausage (control), ST2, ST3 and ST4"
+      },
+      "rows": {
+        "color": {
+          "value": 7.25,
+          "unit": "score",
+          "quote": "Color | 8.88 ± 0.35 a | 7.25 ± 0.71 b | 7.13 ± 0.35 b | 7.38 ± 0.52 b | 7.25 ± 0.46 b",
+          "sd": 0.71
+        },
+        "perceived_firmness": {
+          "value": 7.25,
+          "unit": "score",
+          "quote": "Perceived firmness | 8.69 ± 0.46 a | 7.25 ± 0.89 b | 7.38 ± 0.74 b | 7.20 ± 0.45 b | 7.13 ± 0.99 b",
+          "sd": 0.89
+        },
+        "flavor": {
+          "value": 8.33,
+          "unit": "score",
+          "quote": "Flavor | 8.25 ± 0.50 a | 8.33 ± 0.58 a | 8.33 ± 0.58 a | 7.67 ± 0.58 a | 7.33 ± 0.58 a",
+          "sd": 0.58
+        },
+        "off_flavor": {
+          "value": 8.33,
+          "unit": "score",
+          "quote": "Off-flavor | 8.75 ± 0.50 a | 8.33 ± 0.58 a | 8.17 ± 0.29 a | 8.00 ± 1.00 a | 7.67 ± 0.58 a",
+          "sd": 0.58
+        },
+        "juiciness": {
+          "value": 8.0,
+          "unit": "score",
+          "quote": "Juiciness | 6.75 ± 0.50 b | 8.00 ± 0.82 a | 8.20 ± 0.45 a | 7.83 ± 0.75 a | 7.50 ± 0.50 ab",
+          "sd": 0.82
+        },
+        "overall_acceptability": {
+          "value": 7.42,
+          "unit": "score",
+          "quote": "Overall acceptability | 8.10 ± 0.55 a | 7.42 ± 0.49 b | 7.93 ± 0.19 ab | 7.33 ± 0.52 b | 7.33 ± 0.58 b",
+          "sd": 0.49
+        }
+      },
+      "record_agrees": true
+    },
+    "oh-2026/mycelium-composition": {
+      "material": "mycelium",
+      "basis": "fresh_weight",
+      "record": {
+        "strain_or_product": "L. edodes mycelium made by submerged fermentation, supplied by Ohsooup Co., Ltd.; strain not stated",
+        "protein_method": "not stated for the mycelium",
+        "nitrogen_factor": "not stated for the mycelium"
+      },
+      "rows": {
+        "moisture": {
+          "value": 81.0,
+          "unit": "%",
+          "quote": "Prior to use in the experiments, the L. edodes mycelium was analyzed and found to contain 81.00% moisture, 5.10% crude protein, 0.10% crude fat, and 2.78% crude ash (wet basis), with a pH of 4.98."
+        },
+        "protein": {
+          "value": 5.1,
+          "unit": "%",
+          "quote": "Prior to use in the experiments, the L. edodes mycelium was analyzed and found to contain 81.00% moisture, 5.10% crude protein, 0.10% crude fat, and 2.78% crude ash (wet basis), with a pH of 4.98."
+        },
+        "fat": {
+          "value": 0.1,
+          "unit": "%",
+          "quote": "Prior to use in the experiments, the L. edodes mycelium was analyzed and found to contain 81.00% moisture, 5.10% crude protein, 0.10% crude fat, and 2.78% crude ash (wet basis), with a pH of 4.98."
+        },
+        "ash": {
+          "value": 2.78,
+          "unit": "%",
+          "quote": "Prior to use in the experiments, the L. edodes mycelium was analyzed and found to contain 81.00% moisture, 5.10% crude protein, 0.10% crude fat, and 2.78% crude ash (wet basis), with a pH of 4.98."
+        }
+      },
+      "record_agrees": true
+    }
+  },
+  "facts": {
+    "oh-2026/backfat": {
+      "found": true,
+      "value": "Sausages on a soy and wheat protein dough with 15, 10 or 5% wet L. edodes mycelium and 0, 5 or 10% pork backfat; 10% mycelium with 5% backfat was juicier than the pork control and not significantly different in overall acceptability; single batch, 15 students",
+      "quote": "ST2 received a higher juiciness score than the pork control (8.20 vs. 6.75; p < 0.05), whereas overall acceptability did not differ significantly (7.93 vs. 8.10; p > 0.05), which does not establish sensory equivalence.",
+      "agrees": true
+    }
+  }
+}

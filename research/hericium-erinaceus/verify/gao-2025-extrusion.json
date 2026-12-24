@@ -1,0 +1,200 @@
+{
+  "reader": "source-verifier, blind second reading",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12523884/fullTextXML",
+  "sets": {
+    "gao-2025-extrusion/extrudate-0": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Soy protein isolate with 0% (w/w) Lion's mane mushroom powder, high-moisture twin-screw extrusion (zones 30 to 140 °C, 300 rpm, cooling die 30 °C); fresh extrudate",
+        "instrument": "TA-XT Plus texture analyzer (Stable Micro Systems); P/36R probe for TPA, HDP/BS probe for fibrous degree",
+        "test_settings": "10 mm × 10 mm × 4 mm blocks; compressed twice to 75% of original height; pre-test 2.0 mm/s, test 1.0 mm/s, post-test 2.0 mm/s; fibrous degree is a shear force ratio at 75% pressure distance; five replicates",
+        "comparison_samples": "0, 10, 20, 30 and 40% LMM"
+      },
+      "rows": {
+        "fibrousness": {
+          "value": 1.05,
+          "unit": "none",
+          "sd": 0.03,
+          "quote": "0 | 1.05 ± 0.03 d | 7044.55 ± 144.10 a | 0.96 ± 0.02 a | 5394.12 ± 298.25 a"
+        },
+        "hardness": {
+          "value": 7044.55,
+          "unit": "g",
+          "sd": 144.1,
+          "quote": "0 | 1.05 ± 0.03 d | 7044.55 ± 144.10 a | 0.96 ± 0.02 a | 5394.12 ± 298.25 a"
+        },
+        "springiness": {
+          "value": 0.96,
+          "unit": "none",
+          "sd": 0.02,
+          "quote": "0 | 1.05 ± 0.03 d | 7044.55 ± 144.10 a | 0.96 ± 0.02 a | 5394.12 ± 298.25 a"
+        },
+        "chewiness": {
+          "value": 5394.12,
+          "unit": "g",
+          "sd": 298.25,
+          "quote": "0 | 1.05 ± 0.03 d | 7044.55 ± 144.10 a | 0.96 ± 0.02 a | 5394.12 ± 298.25 a"
+        }
+      }
+    },
+    "gao-2025-extrusion/extrudate-10": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Soy protein isolate with 10% (w/w) Lion's mane mushroom powder, high-moisture twin-screw extrusion (zones 30 to 140 °C, 300 rpm, cooling die 30 °C); fresh extrudate",
+        "instrument": "TA-XT Plus texture analyzer (Stable Micro Systems); P/36R probe for TPA, HDP/BS probe for fibrous degree",
+        "test_settings": "10 mm × 10 mm × 4 mm blocks; compressed twice to 75% of original height; pre-test 2.0 mm/s, test 1.0 mm/s, post-test 2.0 mm/s; fibrous degree is a shear force ratio at 75% pressure distance; five replicates",
+        "comparison_samples": "0, 10, 20, 30 and 40% LMM"
+      },
+      "rows": {
+        "fibrousness": {
+          "value": 1.28,
+          "unit": "none",
+          "sd": 0.01,
+          "quote": "10 | 1.28 ± 0.01 b | 6501.09 ± 314.92 b | 0.94 ± 0.01 a | 4750.47 ± 211.31 b"
+        },
+        "hardness": {
+          "value": 6501.09,
+          "unit": "g",
+          "sd": 314.92,
+          "quote": "10 | 1.28 ± 0.01 b | 6501.09 ± 314.92 b | 0.94 ± 0.01 a | 4750.47 ± 211.31 b"
+        },
+        "springiness": {
+          "value": 0.94,
+          "unit": "none",
+          "sd": 0.01,
+          "quote": "10 | 1.28 ± 0.01 b | 6501.09 ± 314.92 b | 0.94 ± 0.01 a | 4750.47 ± 211.31 b"
+        },
+        "chewiness": {
+          "value": 4750.47,
+          "unit": "g",
+          "sd": 211.31,
+          "quote": "10 | 1.28 ± 0.01 b | 6501.09 ± 314.92 b | 0.94 ± 0.01 a | 4750.47 ± 211.31 b"
+        }
+      }
+    },
+    "gao-2025-extrusion/extrudate-20": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Soy protein isolate with 20% (w/w) Lion's mane mushroom powder, high-moisture twin-screw extrusion (zones 30 to 140 °C, 300 rpm, cooling die 30 °C); fresh extrudate",
+        "instrument": "TA-XT Plus texture analyzer (Stable Micro Systems); P/36R probe for TPA, HDP/BS probe for fibrous degree",
+        "test_settings": "10 mm × 10 mm × 4 mm blocks; compressed twice to 75% of original height; pre-test 2.0 mm/s, test 1.0 mm/s, post-test 2.0 mm/s; fibrous degree is a shear force ratio at 75% pressure distance; five replicates",
+        "comparison_samples": "0, 10, 20, 30 and 40% LMM"
+      },
+      "rows": {
+        "fibrousness": {
+          "value": 1.54,
+          "unit": "none",
+          "sd": 0.01,
+          "quote": "20 | 1.54 ± 0.01 a | 5574.34 ± 506.08 c | 0.95 ± 0.03 a | 4092.60 ± 294.57 c"
+        },
+        "hardness": {
+          "value": 5574.34,
+          "unit": "g",
+          "sd": 506.08,
+          "quote": "20 | 1.54 ± 0.01 a | 5574.34 ± 506.08 c | 0.95 ± 0.03 a | 4092.60 ± 294.57 c"
+        },
+        "springiness": {
+          "value": 0.95,
+          "unit": "none",
+          "sd": 0.03,
+          "quote": "20 | 1.54 ± 0.01 a | 5574.34 ± 506.08 c | 0.95 ± 0.03 a | 4092.60 ± 294.57 c"
+        },
+        "chewiness": {
+          "value": 4092.6,
+          "unit": "g",
+          "sd": 294.57,
+          "quote": "20 | 1.54 ± 0.01 a | 5574.34 ± 506.08 c | 0.95 ± 0.03 a | 4092.60 ± 294.57 c"
+        }
+      }
+    },
+    "gao-2025-extrusion/extrudate-30": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Soy protein isolate with 30% (w/w) Lion's mane mushroom powder, high-moisture twin-screw extrusion (zones 30 to 140 °C, 300 rpm, cooling die 30 °C); fresh extrudate",
+        "instrument": "TA-XT Plus texture analyzer (Stable Micro Systems); P/36R probe for TPA, HDP/BS probe for fibrous degree",
+        "test_settings": "10 mm × 10 mm × 4 mm blocks; compressed twice to 75% of original height; pre-test 2.0 mm/s, test 1.0 mm/s, post-test 2.0 mm/s; fibrous degree is a shear force ratio at 75% pressure distance; five replicates",
+        "comparison_samples": "0, 10, 20, 30 and 40% LMM"
+      },
+      "rows": {
+        "fibrousness": {
+          "value": 1.26,
+          "unit": "none",
+          "sd": 0.05,
+          "quote": "30 | 1.26 ± 0.05 b | 4691.55 ± 383.83 d | 0.92 ± 0.04 a | 3192.07 ± 242.24 d"
+        },
+        "hardness": {
+          "value": 4691.55,
+          "unit": "g",
+          "sd": 383.83,
+          "quote": "30 | 1.26 ± 0.05 b | 4691.55 ± 383.83 d | 0.92 ± 0.04 a | 3192.07 ± 242.24 d"
+        },
+        "springiness": {
+          "value": 0.92,
+          "unit": "none",
+          "sd": 0.04,
+          "quote": "30 | 1.26 ± 0.05 b | 4691.55 ± 383.83 d | 0.92 ± 0.04 a | 3192.07 ± 242.24 d"
+        },
+        "chewiness": {
+          "value": 3192.07,
+          "unit": "g",
+          "sd": 242.24,
+          "quote": "30 | 1.26 ± 0.05 b | 4691.55 ± 383.83 d | 0.92 ± 0.04 a | 3192.07 ± 242.24 d"
+        }
+      }
+    },
+    "gao-2025-extrusion/extrudate-40": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Soy protein isolate with 40% (w/w) Lion's mane mushroom powder, high-moisture twin-screw extrusion (zones 30 to 140 °C, 300 rpm, cooling die 30 °C); fresh extrudate",
+        "instrument": "TA-XT Plus texture analyzer (Stable Micro Systems); P/36R probe for TPA, HDP/BS probe for fibrous degree",
+        "test_settings": "10 mm × 10 mm × 4 mm blocks; compressed twice to 75% of original height; pre-test 2.0 mm/s, test 1.0 mm/s, post-test 2.0 mm/s; fibrous degree is a shear force ratio at 75% pressure distance; five replicates",
+        "comparison_samples": "0, 10, 20, 30 and 40% LMM"
+      },
+      "rows": {
+        "fibrousness": {
+          "value": 1.19,
+          "unit": "none",
+          "sd": 0.02,
+          "quote": "40 | 1.19 ± 0.02 c | 3665.08 ± 417.57 e | 0.94 ± 0.06 a | 2536.08 ± 395.64 e"
+        },
+        "hardness": {
+          "value": 3665.08,
+          "unit": "g",
+          "sd": 417.57,
+          "quote": "40 | 1.19 ± 0.02 c | 3665.08 ± 417.57 e | 0.94 ± 0.06 a | 2536.08 ± 395.64 e"
+        },
+        "springiness": {
+          "value": 0.94,
+          "unit": "none",
+          "sd": 0.06,
+          "quote": "40 | 1.19 ± 0.02 c | 3665.08 ± 417.57 e | 0.94 ± 0.06 a | 2536.08 ± 395.64 e"
+        },
+        "chewiness": {
+          "value": 2536.08,
+          "unit": "g",
+          "sd": 395.64,
+          "quote": "40 | 1.19 ± 0.02 c | 3665.08 ± 417.57 e | 0.94 ± 0.06 a | 2536.08 ± 395.64 e"
+        }
+      }
+    }
+  },
+  "facts": {
+    "gao-2025-extrusion/extruded-analogue": {
+      "found": true,
+      "value": "High-moisture extrudates of soy protein isolate with 0, 10, 20, 30 and 40% (w/w) purchased lion's mane powder; fibrous degree peaked at 1.54 with 20%, against 1.05 with none; 30% and more compromised structural integrity",
+      "quote": "Optimal incorporation of 20% LMM significantly enhanced product quality by acting as a secondary phase … achieving a peak fibrous degree of 1.54 … excessive addition (≥30%) compromised structural integrity",
+      "agrees": true
+    },
+    "gao-2025-extrusion/octenol": {
+      "found": true,
+      "value": "1-Octen-3-ol, mushroom flavour: relative odour activity value 18.043 with 20% lion's mane powder and 2.874 without, on a scale where the strongest contributor is 100 and a higher value means a greater contribution to the overall flavour; HS-SPME-GC-MS",
+      "quote": "3 | 1-Octen-3-ol | 0.007 | mushroom flavor | 18.043 ** | 2.874 **",
+      "agrees": true
+    }
+  }
+}

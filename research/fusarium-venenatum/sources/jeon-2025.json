@@ -1,0 +1,46 @@
+{
+  "source": {
+    "id": "jeon-2025",
+    "kind": "journal",
+    "authors": "Jeon H, Shin S, Winarto J, Lee S, Kang K, Song DG, Son H",
+    "year": 2025,
+    "title": "Genetic Ablation of the Conidiogenesis Regulator Enhances Mycoprotein Production",
+    "venue": "Journal of Agricultural and Food Chemistry 73(18), 11466-11476",
+    "doi": "10.1021/acs.jafc.5c02722",
+    "url": "https://doi.org/10.1021/acs.jafc.5c02722",
+    "access": "full_text",
+    "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12063167/fullTextXML",
+    "funding": "KIST intramural grant; IPET/MAFRA RS-2024-00398300; Cooperative Research Program for Agriculture Science and Technology Development, Korea"
+  },
+  "sets": [],
+  "facts": [
+    {
+      "id": "jeon-2025/conidia",
+      "field": "morphology",
+      "value": "Conidia of 2 to 6 cells emerge one after another from phialides on the hyphae",
+      "record": {
+        "structure": "conidia and phialides"
+      },
+      "quote": "Microscopic images revealed that the wild-type strain formed normal phialides from the hyphae, with conidia (2–6 cells) continuously emerging from mature phialides (Figure 2F).",
+      "locator": "Results, text on Figure 2"
+    },
+    {
+      "id": "jeon-2025/strain",
+      "field": "strain",
+      "value": "Wild-type strain KACC 49797",
+      "record": {
+        "collection": "KACC",
+        "number": "KACC 49797",
+        "used_for": "gene knockout and mycoprotein research"
+      },
+      "quote": "The F. venenatum wild-type strain KACC 49797 was used for generating knockout mutants.",
+      "locator": "Methods, first paragraph"
+    }
+  ],
+  "rejected": [
+    {
+      "what": "Amino acid profile",
+      "why": "Relative changes in a figure; the wild-type profile is taken from the group's earlier study."
+    }
+  ]
+}

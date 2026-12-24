@@ -1,0 +1,96 @@
+{
+  "source": {
+    "id": "gamarra-castillo-2022",
+    "kind": "journal",
+    "authors": "Gamarra-Castillo O, Echeverry-Montaña N, Marbello-Santrich A, Hernández-Carrión M, Restrepo S",
+    "year": 2022,
+    "title": "Meat Substitute Development from Fungal Protein (Aspergillus oryzae)",
+    "venue": "Foods 11(19): 2940",
+    "doi": "10.3390/foods11192940",
+    "url": "https://doi.org/10.3390/foods11192940",
+    "access": "full_text",
+    "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9563988/fullTextXML",
+    "funding": "No external funding"
+  },
+  "sets": [
+    {
+      "id": "gamarra-castillo-2022/burger",
+      "kind": "composition",
+      "material": "test_product",
+      "basis": "fresh_weight",
+      "locator": "Table 6, column \"Portion of 100 g (g)\"; the selected formulation is named in section 3.8 and Table 1",
+      "record": {
+        "strain_or_product": "burger patty with 55% A. oryzae ATCC 10124 biomass, quinoa flour 20%, carboxymethyl cellulose, beet extract, oils and seasoning (formulation QCR)",
+        "protein_method": "Kjeldahl",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": [
+        {
+          "key": "moisture",
+          "value": 57.38,
+          "unit": "g",
+          "quote": "Moisture | 57.38 ± 2.166 | 57.38 | --"
+        },
+        {
+          "key": "protein",
+          "value": 13.13,
+          "unit": "g",
+          "quote": "Protein | 13.13 ± 0.625 | 13.13 | 26"
+        },
+        {
+          "key": "ash",
+          "value": 8.85,
+          "unit": "g",
+          "quote": "Ash | 8.85 ± 0.634 | 8.85 | --"
+        }
+      ]
+    },
+    {
+      "id": "gamarra-castillo-2022/texture",
+      "kind": "texture",
+      "material": "test_product",
+      "basis": "not_applicable",
+      "locator": "Table 5, row QCR, \"Hardness [N]\", Cooked; settings in section 2.8",
+      "record": {
+        "preparation": "cooked burger patty with 55% A. oryzae ATCC 10124 biomass, quinoa flour 20%, carboxymethyl cellulose, beet extract, oils and seasoning (formulation QCR)",
+        "instrument": "TA.HDplusC texture analyser, Stable Micro Systems",
+        "test_settings": "1 cm cube, 35 mm flat plate, 1 mm/min, 75% deformation, 5 g load",
+        "comparison_samples": "cooked supermarket burger of animal meat (control): 66.68 N; all eight fungal formulas fell between 66.37 and 66.62 N"
+      },
+      "rows": [
+        {
+          "key": "hardness",
+          "value": 66.47,
+          "unit": "N",
+          "sd": 0.06,
+          "quote": "QCR | 91.87 a * ± 0.18% | 65.64 c ± 0.06 | 66.47 a,b ± 0.06"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "gamarra-castillo-2022/study",
+      "field": "analogue_study",
+      "value": "A barbecue-style burger patty was made with A. oryzae biomass in place of meat, and eight formulas were compared with a supermarket burger",
+      "record": {
+        "product_type": "burger patty",
+        "form_used": "A. oryzae ATCC 10124 biomass, heat-treated to lower RNA, then centrifuged",
+        "inclusion_level": "55% of the patty by weight",
+        "main_result": "Carboxymethyl cellulose, quinoa flour and beet extract were chosen as the best mix; no human panel tasted it (an electronic tongue was used)"
+      },
+      "quote": "Mycoprotein | Not required | 55.00%; Due to the great similarity between the QCR formulation and the control, it is concluded that the QCR formulation was the preferred formulation.",
+      "locator": "Table 1; sections 2.5, 2.9 and 3.8"
+    }
+  ],
+  "rejected": [
+    {
+      "what": "Fat, carbohydrate, energy and fibre of the patty (Table 6, section 3.9)",
+      "why": "Not measured: the lipid content was calculated from an assumed 3% in the biomass, carbohydrate is what was left over, and the fibre figure is theoretical."
+    },
+    {
+      "what": "Protein of the biomass on six media (Table 3, 11.8 to 30.5%)",
+      "why": "The paper does not print whether the percentage is of dry or wet biomass."
+    }
+  ]
+}

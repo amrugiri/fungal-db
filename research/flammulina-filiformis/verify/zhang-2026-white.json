@@ -1,0 +1,19 @@
+{
+  "reader": "verifier (second reader, blind)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13114368/fullTextXML",
+  "sets": {},
+  "facts": {
+    "zhang-2026-white/stem-fibres": {
+      "found": true,
+      "value": "Stipe of yellow strain JSH17, sampled 1 cm from the pileus: thick, fibrous bundles. Stipe and stipe base of white strain CN-01: finer, more tightly arranged fibers.",
+      "quote": "Its stipe (sampled 1 cm from the pileus) was composed of thick, fibrous bundles … Both the stipe and stipe base of CN-01 were composed of finer, more tightly arranged fibers, resulting in overall smaller pores.",
+      "agrees": true
+    },
+    "zhang-2026-white/cn01": {
+      "found": true,
+      "value": "CN-01, a natural white variant strain collected in Nanping, China, provided by Fuzhou Jiashu Biotechnology, confirmed by ITS sequence as Flammulina filiformis; compared with yellow strain JSH17.",
+      "quote": "The white variant strain CN-01 was collected using the same method in Nanping … confirming that both belong to the species Flammulina filiformis.",
+      "agrees": true
+    }
+  }
+}

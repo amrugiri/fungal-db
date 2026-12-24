@@ -1,0 +1,197 @@
+{
+  "reader": "verifier (blind second reading)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13858602/fullTextXML",
+  "sets": {
+    "vatthanakul-2026/control-texture": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Pork-chicken frankfurter with 2% salt and no enoki mushroom powder; cooked in a water bath at 70 °C for 15 min",
+        "instrument": "TA.XT Plus Texture Analyzer (Stable Micro Systems, Godalming, UK), P/50 cylindrical probe",
+        "test_settings": "Double compression of cylinders 1.5 cm in height and 2.0 cm in diameter; pre-test and test speed 1.5 mm/s, compression distance 5 mm, post-test speed 10 mm/s",
+        "comparison_samples": "Enoki:salt ratios 0:100 (control), 25:75, 50:50, 75:25 and 100:0"
+      },
+      "rows": {
+        "hardness": {
+          "value": 6691.3,
+          "unit": "g",
+          "quote": "0:100 (Control) 6.42 b ± 0.06 0.05 e ± 0.14 6691.30 a ± 418.55 0.93 ab ± 0.06 4782.87 ab ± 613.33 4487.34 ab ± 825.65"
+        },
+        "springiness": {
+          "value": 0.93,
+          "unit": "",
+          "quote": "0:100 (Control) 6.42 b ± 0.06 0.05 e ± 0.14 6691.30 a ± 418.55 0.93 ab ± 0.06 4782.87 ab ± 613.33 4487.34 ab ± 825.65"
+        },
+        "chewiness": {
+          "value": 4487.34,
+          "unit": "g",
+          "quote": "0:100 (Control) 6.42 b ± 0.06 0.05 e ± 0.14 6691.30 a ± 418.55 0.93 ab ± 0.06 4782.87 ab ± 613.33 4487.34 ab ± 825.65"
+        }
+      }
+    },
+    "vatthanakul-2026/half-salt-texture": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Pork-chicken frankfurter with 50% of the 2% salt replaced by enoki mushroom powder; cooked in a water bath at 70 °C for 15 min",
+        "instrument": "TA.XT Plus Texture Analyzer (Stable Micro Systems, Godalming, UK), P/50 cylindrical probe",
+        "test_settings": "Double compression of cylinders 1.5 cm in height and 2.0 cm in diameter; pre-test and test speed 1.5 mm/s, compression distance 5 mm, post-test speed 10 mm/s",
+        "comparison_samples": "Enoki:salt ratios 0:100 (control), 25:75, 50:50, 75:25 and 100:0"
+      },
+      "rows": {
+        "hardness": {
+          "value": 5338.54,
+          "unit": "g",
+          "quote": "50:50 6.52 ab ± 0.17 2.80 a ± 0.21 5338.54 b ± 372.04 0.95 a ± 0.03 3843.26 bc ± 652.77 3665.23 bc ± 712.24"
+        },
+        "springiness": {
+          "value": 0.95,
+          "unit": "",
+          "quote": "50:50 6.52 ab ± 0.17 2.80 a ± 0.21 5338.54 b ± 372.04 0.95 a ± 0.03 3843.26 bc ± 652.77 3665.23 bc ± 712.24"
+        },
+        "chewiness": {
+          "value": 3665.23,
+          "unit": "g",
+          "quote": "50:50 6.52 ab ± 0.17 2.80 a ± 0.21 5338.54 b ± 372.04 0.95 a ± 0.03 3843.26 bc ± 652.77 3665.23 bc ± 712.24"
+        }
+      }
+    },
+    "vatthanakul-2026/no-salt-texture": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Pork-chicken frankfurter with all of the 2% salt replaced by enoki mushroom powder; cooked in a water bath at 70 °C for 15 min",
+        "instrument": "TA.XT Plus Texture Analyzer (Stable Micro Systems, Godalming, UK), P/50 cylindrical probe",
+        "test_settings": "Double compression of cylinders 1.5 cm in height and 2.0 cm in diameter; pre-test and test speed 1.5 mm/s, compression distance 5 mm, post-test speed 10 mm/s",
+        "comparison_samples": "Enoki:salt ratios 0:100 (control), 25:75, 50:50, 75:25 and 100:0"
+      },
+      "rows": {
+        "hardness": {
+          "value": 4054.52,
+          "unit": "g",
+          "quote": "100:0 6.60 a ± 0.12 2.57 b ± 0.35 4054.52 c ± 57.74 0.88 b ± 0.03 2626.40 d ± 562.13 2299.73 d ± 459.30"
+        },
+        "springiness": {
+          "value": 0.88,
+          "unit": "",
+          "quote": "100:0 6.60 a ± 0.12 2.57 b ± 0.35 4054.52 c ± 57.74 0.88 b ± 0.03 2626.40 d ± 562.13 2299.73 d ± 459.30"
+        },
+        "chewiness": {
+          "value": 2299.73,
+          "unit": "g",
+          "quote": "100:0 6.60 a ± 0.12 2.57 b ± 0.35 4054.52 c ± 57.74 0.88 b ± 0.03 2626.40 d ± 562.13 2299.73 d ± 459.30"
+        }
+      }
+    },
+    "vatthanakul-2026/control-panel": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Pork-chicken frankfurter with 2% salt and no enoki mushroom powder; cooked in a water bath at 70 °C for 15 min; served at room temperature",
+        "panel_size": 55,
+        "panel_type": "consumers who regularly consumed pork–chicken frankfurters, including 10 panelists from the earlier formulation selection",
+        "scale_min": 1,
+        "scale_max": 9,
+        "scale_words": "9-point hedonic scale (1 = extremely dislike; 9 = extremely like)",
+        "comparison_samples": "Seven formulations: control without enoki powder, and 25:75 and 50:50 enoki powder:salt with powder irradiated at 0, 1 and 3 kGy"
+      },
+      "rows": {
+        "appearance": {
+          "value": 7.02,
+          "unit": "",
+          "sd": 1.19,
+          "quote": "0:100, no enoki powder * 7.02 ± 1.19 7.00 ab ± 1.29 6.13 ± 1.56 5.69 c ± 1.88 6.80 a ± 1.46 6.15 b ± 1.63"
+        },
+        "colour": {
+          "value": 7,
+          "unit": "",
+          "sd": 1.29,
+          "quote": "0:100, no enoki powder * 7.02 ± 1.19 7.00 ab ± 1.29 6.13 ± 1.56 5.69 c ± 1.88 6.80 a ± 1.46 6.15 b ± 1.63"
+        },
+        "aroma": {
+          "value": 6.13,
+          "unit": "",
+          "sd": 1.56,
+          "quote": "0:100, no enoki powder * 7.02 ± 1.19 7.00 ab ± 1.29 6.13 ± 1.56 5.69 c ± 1.88 6.80 a ± 1.46 6.15 b ± 1.63"
+        },
+        "taste": {
+          "value": 5.69,
+          "unit": "",
+          "sd": 1.88,
+          "quote": "0:100, no enoki powder * 7.02 ± 1.19 7.00 ab ± 1.29 6.13 ± 1.56 5.69 c ± 1.88 6.80 a ± 1.46 6.15 b ± 1.63"
+        },
+        "texture": {
+          "value": 6.8,
+          "unit": "",
+          "sd": 1.46,
+          "quote": "0:100, no enoki powder * 7.02 ± 1.19 7.00 ab ± 1.29 6.13 ± 1.56 5.69 c ± 1.88 6.80 a ± 1.46 6.15 b ± 1.63"
+        },
+        "overall_liking": {
+          "value": 6.15,
+          "unit": "",
+          "sd": 1.63,
+          "quote": "0:100, no enoki powder * 7.02 ± 1.19 7.00 ab ± 1.29 6.13 ± 1.56 5.69 c ± 1.88 6.80 a ± 1.46 6.15 b ± 1.63"
+        }
+      }
+    },
+    "vatthanakul-2026/half-salt-panel": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Pork-chicken frankfurter with 50% of the 2% salt replaced by enoki mushroom powder (non-irradiated, 0 kGy); cooked in a water bath at 70 °C for 15 min; served at room temperature",
+        "panel_size": 55,
+        "panel_type": "consumers who regularly consumed pork–chicken frankfurters, including 10 panelists from the earlier formulation selection",
+        "scale_min": 1,
+        "scale_max": 9,
+        "scale_words": "9-point hedonic scale (1 = extremely dislike; 9 = extremely like)",
+        "comparison_samples": "Seven formulations: control without enoki powder, and 25:75 and 50:50 enoki powder:salt with powder irradiated at 0, 1 and 3 kGy"
+      },
+      "rows": {
+        "appearance": {
+          "value": 7,
+          "unit": "",
+          "sd": 1.04,
+          "quote": "50:50, 0 kGy 7.00 ± 1.04 7.15 a ± 1.22 6.45 ± 1.66 6.33 b ± 1.83 6.27 a ± 1.72 6.25 ab ± 1.59"
+        },
+        "colour": {
+          "value": 7.15,
+          "unit": "",
+          "sd": 1.22,
+          "quote": "50:50, 0 kGy 7.00 ± 1.04 7.15 a ± 1.22 6.45 ± 1.66 6.33 b ± 1.83 6.27 a ± 1.72 6.25 ab ± 1.59"
+        },
+        "aroma": {
+          "value": 6.45,
+          "unit": "",
+          "sd": 1.66,
+          "quote": "50:50, 0 kGy 7.00 ± 1.04 7.15 a ± 1.22 6.45 ± 1.66 6.33 b ± 1.83 6.27 a ± 1.72 6.25 ab ± 1.59"
+        },
+        "taste": {
+          "value": 6.33,
+          "unit": "",
+          "sd": 1.83,
+          "quote": "50:50, 0 kGy 7.00 ± 1.04 7.15 a ± 1.22 6.45 ± 1.66 6.33 b ± 1.83 6.27 a ± 1.72 6.25 ab ± 1.59"
+        },
+        "texture": {
+          "value": 6.27,
+          "unit": "",
+          "sd": 1.72,
+          "quote": "50:50, 0 kGy 7.00 ± 1.04 7.15 a ± 1.22 6.45 ± 1.66 6.33 b ± 1.83 6.27 a ± 1.72 6.25 ab ± 1.59"
+        },
+        "overall_liking": {
+          "value": 6.25,
+          "unit": "",
+          "sd": 1.59,
+          "quote": "50:50, 0 kGy 7.00 ± 1.04 7.15 a ± 1.22 6.45 ± 1.66 6.33 b ± 1.83 6.27 a ± 1.72 6.25 ab ± 1.59"
+        }
+      }
+    }
+  },
+  "facts": {
+    "vatthanakul-2026/study": {
+      "found": true,
+      "value": "Pork–chicken frankfurters with 25, 50, 75 or 100% of the 2% salt replaced by oven-dried, ground enoki powder. At 50:50 hardness was 5338.54 g against 6691.30 g in the control, significantly lower; overall liking of the non-irradiated 50:50 sausage was 6.25 ab against 6.15 b for the control on a 9-point scale, not significantly different.",
+      "quote": "In contrast, the 50:50 formulation exhibited significantly lower hardness than the control (5338.54 vs. 6691.30 g, respectively; p ≤ 0.05) … 0:100, no enoki powder * | 7.02 ± 1.19 | 7.00 ab ± 1.29 | 6.13 ± 1.56 | 5.69 c ± 1.88 | 6.80 a ± 1.46 | 6.15 b ± 1.63 … 50:50, 0 kGy | 7.00 ± 1.04 | 7.15 a ± 1.22 | 6.45 ± 1.66 | 6.33 b ± 1.83 | 6.27 a ± 1.72 | 6.25 ab ± 1.59",
+      "agrees": true
+    }
+  }
+}

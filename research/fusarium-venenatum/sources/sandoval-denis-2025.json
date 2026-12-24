@@ -1,0 +1,102 @@
+{
+  "source": {
+    "id": "sandoval-denis-2025",
+    "kind": "journal",
+    "authors": "Sandoval-Denis M, Costa MM, Broders K, Becker Y, Maier W, Yurkov A, Kermode A, Buddie AG, Ryan MJ, Schumacher RK, Groenewald JZ, Crous PW",
+    "year": 2025,
+    "title": "An integrative re-evaluation of the Fusarium sambucinum species complex",
+    "venue": "Studies in Mycology 110, 1-110",
+    "doi": "10.3114/sim.2025.110.01",
+    "url": "https://doi.org/10.3114/sim.2025.110.01",
+    "access": "full_text",
+    "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12068374/",
+    "funding": "not stated"
+  },
+  "sets": [
+    {
+      "id": "sandoval-denis-2025/macroconidia",
+      "kind": "dimensions",
+      "material": "mycelium",
+      "basis": "not_applicable",
+      "locator": "Entry \"Fusarium venenatum Nirenberg\", Notes",
+      "record": {
+        "strain_or_product": "species entry; no strain is named for this average",
+        "conditions": "carnation leaf agar, 22–24 °C, 12/12 h near UV light/dark cycle (the paper's general methods; not repeated in the entry)",
+        "method": "average; at least 30 measurements per fungal structure (the paper's general methods; not repeated in the entry)"
+      },
+      "rows": [
+        {
+          "key": "macroconidium_length",
+          "value": 44.5,
+          "unit": "µm",
+          "quote": "With up to 9-septate macroconidia averaging 44.5 µm long, its typical terminal chains of chlamydospores, and lacking microconidia, F. venenatum differs from F. sambucinum"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "sandoval-denis-2025/name",
+      "field": "accepted_name",
+      "value": "Fusarium venenatum",
+      "record": {
+        "authority": "Nirenberg, Mycopathologia 129: 136. 1995"
+      },
+      "quote": "Fusarium venenatum Nirenberg, Mycopathologia 129: 136. 1995.",
+      "locator": "Entry heading"
+    },
+    {
+      "id": "sandoval-denis-2025/clade",
+      "field": "lineage",
+      "value": "Fusarium sambucinum species complex, Sambucinum clade",
+      "record": {
+        "rank": "species complex"
+      },
+      "quote": "Both Fusarium sambucinum and F. venenatum are nested within the Sambucinum clade of FSAMSC but are well-resolved phylogenetically.",
+      "locator": "Entry, Notes"
+    },
+    {
+      "id": "sandoval-denis-2025/type-strain",
+      "field": "strain",
+      "value": "Ex-type strain CBS 458.93 = BBA 64537 = FRC R-9186 = NRRL 26228, from wheat, Austria",
+      "record": {
+        "collection": "CBS (Westerdijk Institute)",
+        "number": "CBS 458.93",
+        "used_for": "ex-type strain of the species"
+      },
+      "quote": "holotype CBS 458.93, a metabolically inactive culture, ex-type strain CBS 458.93 = BBA 64537 = FRC R-9186 = NRRL 26228",
+      "locator": "Entry, Typus"
+    },
+    {
+      "id": "sandoval-denis-2025/dsm-strain",
+      "field": "strain",
+      "value": "NRRL 22196 = BBA 65031 = DSM 116036 = FRC R-9187, from maize, Germany",
+      "record": {
+        "collection": "DSMZ",
+        "number": "DSM 116036",
+        "used_for": "additional material examined"
+      },
+      "quote": "Germany , from Zea mays , before 2 Feb. 1992, unknown collector, dep. H.I. Nirenberg , culture NRRL 22196 = BBA 65031 = DSM 116036 = FRC R-9187.",
+      "locator": "Entry, Additional materials examined"
+    },
+    {
+      "id": "sandoval-denis-2025/spores",
+      "field": "morphology",
+      "value": "Macroconidia with up to 9 septa, chlamydospores in terminal chains, no microconidia",
+      "record": {
+        "structure": "conidia and chlamydospores"
+      },
+      "quote": "With up to 9-septate macroconidia averaging 44.5 µm long, its typical terminal chains of chlamydospores, and lacking microconidia, F. venenatum differs from F. sambucinum",
+      "locator": "Entry, Notes"
+    },
+    {
+      "id": "sandoval-denis-2025/quorn-name",
+      "field": "common_name",
+      "value": "Quorn (commercial mycoprotein); its strains were first assigned to F. graminearum",
+      "record": {},
+      "quote": "The strains involved in the production of the commercial mycoprotein Quorn, originally assigned to F. graminearum , were later identified as F. venenatum by O’Donnell et al . (1998a).",
+      "locator": "Entry, last paragraph"
+    }
+  ],
+  "rejected": []
+}

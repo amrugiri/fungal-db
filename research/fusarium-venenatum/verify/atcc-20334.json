@@ -1,0 +1,19 @@
+{
+  "reader": "verifier (blind second reader)",
+  "read_at": "https://www.atcc.org/products/20334",
+  "sets": {},
+  "facts": {
+    "atcc-20334/strain": {
+      "found": true,
+      "value": "ATCC 20334: I 0/5 [A 3/5, IMI 145425, NRRL 25417]; not a type strain; soil, United Kingdom",
+      "record": {
+        "collection": "ATCC",
+        "number": "20334",
+        "used_for": "Applications: agricultural research, food production research; produces edible mycoprotein, single-cell protein SCP, alkaline protease; transformation host"
+      },
+      "quote": "I 0/5 [A 3/5, IMI 145425, NRRL 25417]",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    }
+  }
+}

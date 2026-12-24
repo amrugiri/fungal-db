@@ -1,0 +1,163 @@
+{
+ "source": {
+  "id": "sridonpai-2023",
+  "kind": "journal",
+  "authors": "Sridonpai P, Suthipibul P, Boonyingsathit K, Chimkerd C, Jittinandana S, Judprasong K",
+  "year": 2023,
+  "title": "Vitamin D content in commonly consumed mushrooms in Thailand and its true retention after household cooking",
+  "venue": "Foods 12(11), 2141",
+  "doi": "10.3390/foods12112141",
+  "url": "https://doi.org/10.3390/foods12112141",
+  "access": "full_text",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10252922/",
+  "funding": "Mahidol University (research budget, fiscal year 2022)"
+ },
+ "sets": [
+  {
+   "id": "sridonpai-2023/raw",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "fresh_weight",
+   "locator": "Table 4 (moisture) and Table 5 (ergosterol, vitamin D2), Enokitake mushroom, Raw",
+   "record": {
+    "strain_or_product": "enoki from three markets in Thailand, raw",
+    "protein_method": "not applicable: moisture, ergosterol and vitamin D2 only",
+    "nitrogen_factor": "not applicable",
+    "note": "per 100 g edible portion, wet weight; moisture in g, ergosterol and vitamin D2 in µg"
+   },
+   "rows": [
+    {
+     "key": "moisture",
+     "value": 90.44,
+     "unit": "g/100 g",
+     "sd": 0.81,
+     "quote": "Enokitake mushroom(Flammulina velutipes) | Raw | 85 ± 2 | - | 90.44 ± 0.81"
+    },
+    {
+     "key": "ergosterol",
+     "value": 9943,
+     "unit": "µg/100 g",
+     "sd": 2159,
+     "quote": "Enokitake mushroom | Raw | 9943 ± 2159 | 0.06 ± 0.01 | -"
+    },
+    {
+     "key": "vitamin_d2",
+     "value": 0.06,
+     "unit": "µg/100 g",
+     "sd": 0.01,
+     "quote": "Enokitake mushroom | Raw | 9943 ± 2159 | 0.06 ± 0.01 | -"
+    }
+   ]
+  },
+  {
+   "id": "sridonpai-2023/boiled",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "fresh_weight",
+   "locator": "Table 4 (moisture) and Table 5 (ergosterol, vitamin D2), Enokitake mushroom, Boiled",
+   "record": {
+    "strain_or_product": "enoki from three markets in Thailand, boiled",
+    "protein_method": "not applicable: moisture, ergosterol and vitamin D2 only",
+    "nitrogen_factor": "not applicable",
+    "note": "per 100 g edible portion, wet weight; moisture in g, ergosterol and vitamin D2 in µg"
+   },
+   "rows": [
+    {
+     "key": "moisture",
+     "value": 90.58,
+     "unit": "g/100 g",
+     "sd": 0.77,
+     "quote": "Boiled | 85 ± 4 | 0.75 ± 0.04 | 90.58 ± 0.77"
+    },
+    {
+     "key": "ergosterol",
+     "value": 11037,
+     "unit": "µg/100 g",
+     "sd": 4317,
+     "quote": "(Flammulina velutipes) | Boiled | 11,037 ± 4317 | 0.06 ± 0.01 | 84.5 ± 14.0"
+    },
+    {
+     "key": "vitamin_d2",
+     "value": 0.06,
+     "unit": "µg/100 g",
+     "sd": 0.01,
+     "quote": "(Flammulina velutipes) | Boiled | 11,037 ± 4317 | 0.06 ± 0.01 | 84.5 ± 14.0"
+    }
+   ]
+  },
+  {
+   "id": "sridonpai-2023/stir-fried",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "fresh_weight",
+   "locator": "Table 4 (moisture) and Table 5 (ergosterol, vitamin D2), Enokitake mushroom, Stir-fried",
+   "record": {
+    "strain_or_product": "enoki from three markets in Thailand, stir-fried in soybean oil",
+    "protein_method": "not applicable: moisture, ergosterol and vitamin D2 only",
+    "nitrogen_factor": "not applicable",
+    "note": "per 100 g edible portion, wet weight; moisture in g, ergosterol and vitamin D2 in µg"
+   },
+   "rows": [
+    {
+     "key": "moisture",
+     "value": 83.68,
+     "unit": "g/100 g",
+     "sd": 0.58,
+     "quote": "Stir-fried | 89 ± 2 | 0.92 ± 0.03 | 83.68 ± 0.58"
+    },
+    {
+     "key": "ergosterol",
+     "value": 13140,
+     "unit": "µg/100 g",
+     "sd": 1923,
+     "quote": " | Stir-fried | 13,140 ± 1923 | 0.07 ± 0.01 | 97.8 ± 3.9"
+    },
+    {
+     "key": "vitamin_d2",
+     "value": 0.07,
+     "unit": "µg/100 g",
+     "sd": 0.01,
+     "quote": " | Stir-fried | 13,140 ± 1923 | 0.07 ± 0.01 | 97.8 ± 3.9"
+    }
+   ]
+  },
+  {
+   "id": "sridonpai-2023/grilled",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "fresh_weight",
+   "locator": "Table 4 (moisture) and Table 5 (ergosterol, vitamin D2), Enokitake mushroom, Grilled",
+   "record": {
+    "strain_or_product": "enoki from three markets in Thailand, grilled",
+    "protein_method": "not applicable: moisture, ergosterol and vitamin D2 only",
+    "nitrogen_factor": "not applicable",
+    "note": "per 100 g edible portion, wet weight; moisture in g, ergosterol and vitamin D2 in µg"
+   },
+   "rows": [
+    {
+     "key": "moisture",
+     "value": 87.9,
+     "unit": "g/100 g",
+     "sd": 1.73,
+     "quote": "Grilled | 88 ± 1 | 0.88 ± 0.09 | 87.90 ± 1.73"
+    },
+    {
+     "key": "ergosterol",
+     "value": 13687,
+     "unit": "µg/100 g",
+     "sd": 3209,
+     "quote": " | Grilled | 13,687 ± 3209 | 0.06 ± 0.01 | 84.2 ± 13.6"
+    },
+    {
+     "key": "vitamin_d2",
+     "value": 0.06,
+     "unit": "µg/100 g",
+     "sd": 0.01,
+     "quote": " | Grilled | 13,687 ± 3209 | 0.06 ± 0.01 | 84.2 ± 13.6"
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "rejected": []
+}

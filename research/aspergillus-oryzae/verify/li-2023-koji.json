@@ -1,0 +1,31 @@
+{
+  "reader": "verifier (second reader, blind); facts re-read against the source, with the draft open, in a final wording read (Claude agent)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10074850/fullTextXML",
+  "sets": {},
+  "facts": {
+    "li-2023-koji/head": {
+      "found": true,
+      "value": "Strain PNM003: conidial heads typically radiate or biseriate, some with phialides borne directly on the vesicle (uniseriate)",
+      "quote": "Conidial heads were typically radiate or biseriate, with some heads having phialides borne directly on the vesicle (uniseriate).",
+      "agrees": true
+    },
+    "li-2023-koji/stipe": {
+      "found": true,
+      "value": "Strain PNM003: conidiophore stipes hyaline and coarsely roughened",
+      "quote": "Conidiophore stipes were hyaline and coarsely roughened.",
+      "agrees": true
+    },
+    "li-2023-koji/conidia": {
+      "found": true,
+      "value": "Strain PNM003: conidia subglobose to globose",
+      "quote": "Conidia were subglobose to globose.",
+      "agrees": true
+    },
+    "li-2023-koji/colony": {
+      "found": true,
+      "value": "Strain PNM003: yellowish-green, short mycelium after culture on a PDA plate",
+      "quote": "Strain PN has yellowish-green, short mycelium after being cultured on a PDA plate.",
+      "agrees": true
+    }
+  }
+}

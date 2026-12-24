@@ -1,0 +1,162 @@
+{
+ "source": {
+  "id": "jennessen-2008",
+  "kind": "journal",
+  "authors": "Jennessen J, Schnürer J, Olsson J, Samson RA, Dijksterhuis J",
+  "year": 2008,
+  "title": "Morphological characteristics of sporangiospores of the tempe fungus Rhizopus oligosporus differentiate it from other taxa of the R. microsporus group",
+  "venue": "Mycological Research 112, 547-563",
+  "doi": "10.1016/j.mycres.2007.11.006",
+  "url": "https://doi.org/10.1016/j.mycres.2007.11.006",
+  "access": "full_text",
+  "read_at": "https://wi.knaw.nl/images/ResearchGroups/Publications/2008Jennessen0001.pdf",
+  "funding": "FORMAS (Sweden); Swedish University of Agricultural Sciences (travel grant)"
+ },
+ "sets": [
+  {
+   "id": "jennessen-2008/spores-337-62",
+   "kind": "dimensions",
+   "material": "mycelium",
+   "basis": "not_applicable",
+   "locator": "Table 2, LM images: mean breadth (spore_width) and mean length with S.D., in µm (the text layer of the PDF may show mm)",
+   "record": {
+    "strain_or_product": "R. oligosporus CBS 337.62",
+    "conditions": "malt extract agar, 30 °C",
+    "method": "DIC light microscopy, at least 150 spores"
+   },
+   "rows": [
+    {
+     "key": "spore_width",
+     "value": 6.3,
+     "unit": "µm",
+     "sd": 1.3,
+     "quote": "R. oligosporus CBS 337.62: Mean breadth 6.3 (1.3)"
+    },
+    {
+     "key": "spore_length",
+     "value": 8.9,
+     "unit": "µm",
+     "sd": 4.0,
+     "quote": "R. oligosporus CBS 337.62: Mean length 8.9 (4)"
+    }
+   ]
+  },
+  {
+   "id": "jennessen-2008/spores-338-62",
+   "kind": "dimensions",
+   "material": "mycelium",
+   "basis": "not_applicable",
+   "locator": "Table 2, LM images: mean breadth (spore_width) and mean length with S.D., in µm (the text layer of the PDF may show mm)",
+   "record": {
+    "strain_or_product": "R. oligosporus CBS 338.62",
+    "conditions": "malt extract agar, 30 °C",
+    "method": "DIC light microscopy, at least 150 spores"
+   },
+   "rows": [
+    {
+     "key": "spore_width",
+     "value": 5.6,
+     "unit": "µm",
+     "sd": 0.87,
+     "quote": "R. oligosporus CBS 338.62: Mean breadth 5.6 (0.87)"
+    },
+    {
+     "key": "spore_length",
+     "value": 7.0,
+     "unit": "µm",
+     "sd": 2.3,
+     "quote": "R. oligosporus CBS 338.62: Mean length 7.0 (2.3)"
+    }
+   ]
+  },
+  {
+   "id": "jennessen-2008/spores-112586",
+   "kind": "dimensions",
+   "material": "mycelium",
+   "basis": "not_applicable",
+   "locator": "Table 2, LM images: mean breadth (spore_width) and mean length with S.D., in µm (the text layer of the PDF may show mm)",
+   "record": {
+    "strain_or_product": "R. oligosporus CBS 112586",
+    "conditions": "malt extract agar, 30 °C",
+    "method": "DIC light microscopy, at least 150 spores"
+   },
+   "rows": [
+    {
+     "key": "spore_width",
+     "value": 5.3,
+     "unit": "µm",
+     "sd": 0.66,
+     "quote": "R. oligosporus CBS 112586: Mean breadth 5.3 (0.66)"
+    },
+    {
+     "key": "spore_length",
+     "value": 7.7,
+     "unit": "µm",
+     "sd": 3.0,
+     "quote": "R. oligosporus CBS 112586: Mean length 7.7 (3)"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "jennessen-2008/irregular-spores",
+   "field": "morphology",
+   "value": "Between 10 and 31 % of the spores of R. oligosporus strains are irregular in shape, against less than 5 % in most other taxa",
+   "record": {
+    "structure": "sporangiospores"
+   },
+   "quote": "Most Rhizopus taxa had less than 5 % irregular spores, whereas R. oligosporus strains had between 10 and 31 % irregular spores",
+   "locator": "p. 557"
+  },
+  {
+   "id": "jennessen-2008/spore-surface",
+   "field": "morphology",
+   "value": "Spores of R. oligosporus carry ridges and valleys that do not run in parallel, with plateaus that are sometimes granular",
+   "record": {
+    "structure": "sporangiospore surface"
+   },
+   "quote": "R. oligosporus also differed by having spores with non-parallel valleys and ridges, and plateaus that sometimes were granular.",
+   "locator": "p. 561"
+  },
+  {
+   "id": "jennessen-2008/sporangia",
+   "field": "morphology",
+   "value": "Three R. oligosporus sporangia shown measured 80, 120 and 40 µm across",
+   "record": {
+    "structure": "sporangia"
+   },
+   "quote": "The sporangia of R. oligosporus in Fig 1 had diameters of 80, 120, and 40 µm",
+   "locator": "p. 553"
+  },
+  {
+   "id": "jennessen-2008/common-name",
+   "field": "common_name",
+   "value": "tempe fungus",
+   "quote": "sporangiospores of the tempe fungus Rhizopus oligosporus",
+   "locator": "Title, p. 547"
+  },
+  {
+   "id": "jennessen-2008/strain-112586",
+   "field": "strain",
+   "value": "CBS 112586, the same strain as ATCC 60826, NRRL 5905 and NRRL A-11129, from tempe in Indonesia",
+   "record": {
+    "collection": "CBS (Centraalbureau voor Schimmelcultures)",
+    "number": "112586",
+    "used_for": "commonly used in solid-state fermentations (p. 560)"
+   },
+   "quote": "R. oligosporus CBS 112586 ATCC 60826, NRRL 5905, NRRL A-11129 Tempe, Indonesia",
+   "locator": "Table 1, p. 548"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "The other seven R. oligosporus strains in Table 2",
+   "why": "Three were copied: the strain of the formal description and the two used in food studies."
+  },
+  {
+   "what": "Spores up to 43 µm",
+   "why": "The longest single irregular spore, not a typical size."
+  }
+ ]
+}

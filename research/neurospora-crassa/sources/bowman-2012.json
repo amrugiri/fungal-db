@@ -1,0 +1,44 @@
+{
+ "source": {
+  "id": "bowman-2012",
+  "kind": "journal",
+  "authors": "Bowman BJ, Abreu S, Johl JK, Bowman EJ",
+  "year": 2012,
+  "title": "The pmr Gene, Encoding a Ca2+-ATPase, Is Required for Calcium and Manganese Homeostasis and Normal Development of Hyphae and Conidia in Neurospora crassa",
+  "venue": "Eukaryotic Cell",
+  "doi": "10.1128/EC.00105-12",
+  "url": "https://doi.org/10.1128/EC.00105-12",
+  "access": "full_text",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3486030/",
+  "funding": "US National Institutes of Health"
+ },
+ "sets": [
+  {
+   "id": "bowman-2012/wild-type-conidia",
+   "kind": "dimensions",
+   "material": "mycelium",
+   "basis": "not_applicable",
+   "locator": "Results, paragraph on conidia of the Δpmr strain, wild type only (Fig. 5)",
+   "record": {
+    "strain_or_product": "conidia of wild-type strain 74A",
+    "conditions": "Vogel's medium with 2% agar and 2% sucrose, 3 days at 30 °C then 7 to 10 days at room temperature",
+    "method": "average; conidia suspended in water and photographed to measure the diameter (Fig. 5)"
+   },
+   "rows": [
+    {
+     "key": "conidium_diameter",
+     "value": 4.9,
+     "unit": "µm",
+     "quote": "The conidia from the wild type had an average diameter of 4.9 μm"
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "rejected": [
+  {
+   "what": "Δpmr conidia 9.5 µm",
+   "why": "A mutant."
+  }
+ ]
+}

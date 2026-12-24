@@ -1,0 +1,16 @@
+{
+  "reader": "verifier (second reader, blind)",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7879145/ (publisher XML copy)",
+  "sets": {},
+  "facts": {
+    "sprute-2021/infections": {
+      "found": true,
+      "value": "An analysis of unpublished FungiScope registry cases of invasive P. variotii infection and all cases reported in the literature identified 59 cases. Overall mortality was 28.8%, and death was attributed to P. variotii in 10 cases. The authors conclude that it causes life-threatening infections, especially in immunocompromised and critically ill patients with indwelling devices",
+      "record": {
+        "material": "Patients with P. variotii infection (registry and literature cases); not a food"
+      },
+      "quote": "P. variotii causes life-threatening infections, especially in immunocompromised and critically ill patients with indwelling devices.",
+      "agrees": true
+    }
+  }
+}

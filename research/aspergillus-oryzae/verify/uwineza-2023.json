@@ -1,0 +1,35 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10543868/fullTextXML",
+  "sets": {
+    "uwineza-2023/glucose": {
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "record": {
+        "material": "mycelium",
+        "basis": "dry_weight",
+        "strain_or_product": "Aspergillus oryzae var. oryzae CBS 819.72; washed, oven-dried (70 °C) biomass grown 48 h on synthetic glucose medium (30 g/L D-glucose, 5 g/L yeast extract)",
+        "protein_method": "Kjeldahl, crude protein (AOAC 954.01)",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": {
+        "protein": {
+          "value": 41.73,
+          "unit": "% DM",
+          "quote": "CP, % DM, AO_ Glu.: 41.73"
+        },
+        "fat": {
+          "value": 2.35,
+          "unit": "% DM",
+          "quote": "Fat, % DM, AO_ Glu.: 2.35"
+        },
+        "ash": {
+          "value": 6.19,
+          "unit": "% DM",
+          "quote": "Ash, % DM, AO_ Glu.: 6.19"
+        }
+      }
+    }
+  },
+  "facts": {}
+}

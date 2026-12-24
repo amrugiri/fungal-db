@@ -1,0 +1,44 @@
+{
+ "source": {
+  "id": "eu-paecilomyces-2022",
+  "kind": "regulatory",
+  "authors": "Finnish Food Authority; published by the European Commission",
+  "year": 2022,
+  "title": "Application for consultation to determine the status of a novel food: Biomass of Paecilomyces variotii",
+  "venue": "European Commission, novel food status consultations (Ref. Ares(2022)6069216)",
+  "doi": null,
+  "url": "https://food.ec.europa.eu/system/files/2022-09/novel-food_consult-status_paecilomyces-variotii.pdf",
+  "access": "full_text",
+  "read_at": "https://food.ec.europa.eu/system/files/2022-09/novel-food_consult-status_paecilomyces-variotii.pdf",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "eu-paecilomyces-2022/novel",
+   "field": "regulatory_note",
+   "value": "Biomass of P. variotii is a novel food in the EU: before 15 May 1997 it was not used as human food there, only as feed",
+   "record": {
+    "jurisdiction": "European Union",
+    "identifier": "Ref. Ares(2022)6069216",
+    "date": "01/09/2022",
+    "outcome_words": "Biomass of Paecilomyces variotii is novel food.",
+    "strain_or_product": "Biomass of Paecilomyces variotii"
+   },
+   "quote": "the biomass of Paecilomyces variotii fungus has not been used for human consumption in the EU before 15 May 1997, but only as feed.",
+   "locator": "Reasons statement and conclusion"
+  },
+  {
+   "id": "eu-paecilomyces-2022/history",
+   "field": "production",
+   "value": "Made and marketed in Finland as PEKILO feed for chickens, pigs and cows; production stopped in 1991",
+   "record": {
+    "form": "feed biomass",
+    "process": "not stated"
+   },
+   "quote": "Paecilomyces variotii is a fungus, which has been previously produced and marketed as feed product for chicken, pigs, and cows in Finland with a brand name PEKILO®. The production of the feed stopped in 1991.",
+   "locator": "Name and description of the food"
+  }
+ ],
+ "rejected": []
+}

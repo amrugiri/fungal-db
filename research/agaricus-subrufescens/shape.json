@@ -1,0 +1,291 @@
+{
+  "structures": [
+    {
+      "name": "whole mushroom",
+      "description": "Draw the cultivated mushroom, and say so on the model. Cap width (3.56 cm), cap thickness (2.51 cm), stem length (6.62 cm) and stem width (1.47 cm) all come from one set: strain J1, cultivated with no cadmium added (liu-2021-cadmium). Strain J77 is a second cultivated set for comparison, not to be blended in. Wild mushrooms have a longer, slimmer stem (9 to 16 cm by 0.7 to 1.4 cm) with a narrow hollow; show them only as a separate, labelled wild form. Do not reuse a button mushroom shape: here the stem is longer than the cap is wide, the closed cap is a tall bell or barrel, brown scales lie on a pale ground, the veil is patched underneath, and each basidium carries four spores.",
+      "from": [
+        "liu-2021-cadmium/size-j1#cap_diameter",
+        "liu-2021-cadmium/size-j1#cap_thickness",
+        "liu-2021-cadmium/size-j1#stem_length",
+        "liu-2021-cadmium/size-j1#stem_diameter",
+        "liu-2021-cadmium/size-j77#cap_diameter",
+        "liu-2021-cadmium/size-j77#cap_thickness",
+        "liu-2021-cadmium/size-j77#stem_length",
+        "liu-2021-cadmium/size-j77#stem_diameter",
+        "zied-2017/size-immature#cap_diameter",
+        "zied-2017/size-mature#cap_diameter",
+        "rozsa-2019/size#cap_diameter",
+        "rozsa-2019/size#stem_length",
+        "rozsa-2019/size#stem_diameter",
+        "medel-ortiz-2022/size#stem_length",
+        "medel-ortiz-2022/size#stem_diameter",
+        "liu-2021-cadmium/strains"
+      ],
+      "illustrative": [
+        {
+          "what": "The veil just starting to tear",
+          "why": "The J1 paper calls the measured mushrooms mature, with caps still closed, and says nothing of the veil. veil-covering-gills.jpg shows a veil starting to tear, in another strain."
+        },
+        {
+          "what": "An older, open mushroom",
+          "why": "zied-2017 gives a cap width of 60 to 100 mm for mature mushrooms, but no matching stem or cap thickness. Do not stretch the J1 model to that width. Use open-caps.jpg and stages-and-gill-colour.jpg as pictures instead."
+        },
+        {
+          "what": "Details from several strains on one body",
+          "why": "The size is J1, the cap scales and veil follow M7700 photographs, and the cut half follows J51. No open source shows all of these for one strain. The model must say it combines them."
+        },
+        {
+          "what": "A gently curved stem and slightly uneven outline",
+          "why": "strain-j1.jpg shows curved stems and uneven caps. No source measures the curve."
+        }
+      ]
+    },
+    {
+      "name": "cap",
+      "description": "A thick, fleshy cap, half-round at first and then domed, centred on the stem: 3.56 cm wide and 2.51 cm thick in strain J1. Another cultivated description gives 5 to 11 cm across. Wild caps start conical and end nearly flat, and their edge extends past the gills.",
+      "from": [
+        "liu-2021-cadmium/size-j1#cap_diameter",
+        "liu-2021-cadmium/size-j1#cap_thickness",
+        "rozsa-2019/size#cap_diameter",
+        "rozsa-2019/cap",
+        "medel-ortiz-2022/cap",
+        "liu-2021-cadmium/strains"
+      ],
+      "illustrative": [
+        {
+          "what": "The exact curve of the cap",
+          "why": "Only width and thickness are measured. Trace strain-j1.jpg for the bell-shaped to domed J1 outline. The barrel shape in hero-cultivated-cluster.jpg belongs to M7700 and the flat top in strain-j77.jpg to J77."
+        },
+        {
+          "what": "What cap thickness covers",
+          "why": "liu-2021-cadmium does not say where the caliper was placed. Treating it as the full height of the cap is our reading, supported by the tall caps in strain-j1.jpg."
+        },
+        {
+          "what": "Scraps of veil on the cap edge",
+          "why": "rozsa-2019/cap says pieces of veil stick to the edge, and gills-and-torn-veil.jpg shows them. Their number and size are not measured."
+        }
+      ]
+    },
+    {
+      "name": "cap surface",
+      "description": "Fine brown fibres and small scales on a pale ground. In wild mushrooms they gather into a dense reddish-brown centre. Cultivated caps range from white or creamy yellow to light or dark brown. At microscope zoom the wild cap skin is made of threads divided by cross-walls.",
+      "from": [
+        "medel-ortiz-2022/cap",
+        "rozsa-2019/cap",
+        "liu-2021-cadmium/strains"
+      ],
+      "illustrative": [
+        {
+          "what": "Size, number and pattern of the scales",
+          "why": "Not measured. Follow young-single.jpg and hero-cultivated-cluster.jpg, both cultivated."
+        },
+        {
+          "what": "Cap colour",
+          "why": "No colour measurement. Brown follows strain-j1.jpg and young-single.jpg; J77 is called white in liu-2021-cadmium/strains and looks cream in strain-j77.jpg."
+        },
+        {
+          "what": "Threads in the cap skin",
+          "why": "cap-skin-threads.jpg shows them in a wild mushroom. Their width and the skin thickness are not checked rows, so print no number and label the view as wild."
+        }
+      ]
+    },
+    {
+      "name": "flesh, cut half",
+      "description": "Firm white flesh fills the cap above the gills and runs into the stem. It sometimes yellows slightly when cut, as described in wild mushrooms.",
+      "from": [
+        "medel-ortiz-2022/flesh",
+        "rozsa-2019/cap"
+      ],
+      "illustrative": [
+        {
+          "what": "Flesh thickness above the gills",
+          "why": "Not measured. Trace section-cultivated.jpg for proportion only: it shows strain J51 under unlabelled selenium treatments. Print no thickness."
+        },
+        {
+          "what": "No visible line between cap and stem flesh",
+          "why": "section-cultivated.jpg shows continuous white tissue."
+        },
+        {
+          "what": "Yellowing",
+          "why": "stems-yellowing.jpg shows it strongly at the base of cultivated stems. Its timing and extent in a cut half are not measured, so leave the cut half white."
+        },
+        {
+          "what": "Threads inside the flesh",
+          "why": "No kept image or fact shows them. Leave them out."
+        }
+      ]
+    },
+    {
+      "name": "gills",
+      "description": "Thin, crowded plates under the cap that do not touch the stem, with many short gills between the long ones. They are 8 to 10 mm deep in cultivated mushrooms with caps of 5 to 11 cm, and 0.6 to 0.8 cm deep in wild ones. They turn from white to pale pink and finally dark brown.",
+      "from": [
+        "rozsa-2019/size#gill_depth",
+        "medel-ortiz-2022/size#gill_depth",
+        "medel-ortiz-2022/gills"
+      ],
+      "illustrative": [
+        {
+          "what": "Gill depth in the J1-sized model",
+          "why": "The 8 to 10 mm belongs to a description of strain M7700 with wider caps. No source gives gill depth for J1. Trace the gill pocket in section-cultivated.jpg and print no depth for the model."
+        },
+        {
+          "what": "Number, thickness and spacing of the gills",
+          "why": "Not measured. Match the crowding in gills-and-torn-veil.jpg and never print a count."
+        },
+        {
+          "what": "Lengths and order of the short gills",
+          "why": "medel-ortiz-2022/gills says they are numerous, in wild mushrooms, but gives no lengths."
+        },
+        {
+          "what": "Gap between gills and stem",
+          "why": "The gills are described as free, with no gap width. Follow section-cultivated.jpg and stages-and-gill-colour.jpg."
+        },
+        {
+          "what": "Pale gills in the model",
+          "why": "Pale gills suit the closed stage. Pink follows gills-and-torn-veil.jpg and dark brown follows the ripe mushroom in stages-and-gill-colour.jpg; use those only for older stages."
+        }
+      ]
+    },
+    {
+      "name": "stem",
+      "description": "A thick, white, cylindrical column, 6.62 cm long, 1.47 cm wide and solid in strain J1. Not every cultivated stem is solid: J77 is hollow. Another cultivated description gives 6 to 13 cm by 1 to 3 cm. It yellows where touched. Wild stems are 9 to 16 cm by 0.7 to 1.4 cm, with a narrow hollow and often a swollen base.",
+      "from": [
+        "liu-2021-cadmium/size-j1#stem_length",
+        "liu-2021-cadmium/size-j1#stem_diameter",
+        "rozsa-2019/size#stem_length",
+        "rozsa-2019/size#stem_diameter",
+        "rozsa-2019/stem",
+        "medel-ortiz-2022/size#stem_length",
+        "medel-ortiz-2022/size#stem_diameter",
+        "medel-ortiz-2022/stem",
+        "liu-2021-cadmium/strains"
+      ],
+      "illustrative": [
+        {
+          "what": "A filled stem with no hollow",
+          "why": "The J1 stem is called solid in liu-2021-cadmium/strains, and rozsa-2019/stem says filled in for M7700. J77 is hollow, and some stems in section-cultivated.jpg (J51) show a thin slit, so do not claim that every cultivated stem is solid. The channel in section-wild.jpg belongs only to the wild form."
+        },
+        {
+          "what": "Where along the stem the width was measured",
+          "why": "liu-2021-cadmium does not say. Use 1.47 cm for the middle of the stem."
+        },
+        {
+          "what": "A slightly wider base",
+          "why": "young-single.jpg and strain-j1.jpg show it. The bulb width in medel-ortiz-2022/stem (1.6 to 2.6 cm) is from wild mushrooms and must not size this model."
+        },
+        {
+          "what": "A cut base without soil",
+          "why": "strain-j1.jpg shows cut bases. An uncut base carries casing soil, as in veil-covering-gills.jpg."
+        }
+      ]
+    },
+    {
+      "name": "veil and ring",
+      "description": "A white veil covers the young gills. When it breaks, a ring stays on the stem and scraps stay on the cap edge. In wild mushrooms the ring hangs in the upper third of the stem; it is double, thin and fragile, smooth to cobwebby above, with woolly patches arranged in rays below.",
+      "from": [
+        "rozsa-2019/stem",
+        "rozsa-2019/cap",
+        "medel-ortiz-2022/ring"
+      ],
+      "illustrative": [
+        {
+          "what": "Veil still mostly attached in the model",
+          "why": "It fits the chosen closed stage and follows veil-covering-gills.jpg. A full hanging ring belongs to an older mushroom, as in gills-and-torn-veil.jpg."
+        },
+        {
+          "what": "Woolly patches on the underside",
+          "why": "Described in wild mushrooms. veil-underside.jpg shows them clearly, and gills-and-torn-veil.jpg shows a similar rough surface in a cultivated one. Patch size is not measured."
+        },
+        {
+          "what": "Width, thickness and exact height of the ring",
+          "why": "No source here measures them for cultivated mushrooms. Attach it just below the gills, as in gills-and-torn-veil.jpg, and print no size."
+        }
+      ]
+    },
+    {
+      "name": "hymenium",
+      "description": "The spore-bearing layer on the gills, made of club-shaped cells packed side by side. Show it only at microscope zoom, labelled as seen in a wild mushroom.",
+      "from": [
+        "medel-ortiz-2022/spores"
+      ],
+      "illustrative": [
+        {
+          "what": "Cells packed in one continuous layer",
+          "why": "basidia-gill-surface.jpg shows them side by side in a wild mushroom. It is a squashed, stained mount, so the true order may be neater."
+        },
+        {
+          "what": "Thickness of the layer and number of cells",
+          "why": "Not measured. Print no number."
+        },
+        {
+          "what": "The layer on both faces of each gill",
+          "why": "General knowledge of gilled mushrooms. No kept image shows both faces, so label it as general or show one face."
+        },
+        {
+          "what": "Round sterile cells on the gill edge",
+          "why": "gill-edge-cells.jpg shows them in a wild mushroom. They have no checked size here; draw them only on the edge and print no number."
+        },
+        {
+          "what": "Tissue inside the gill",
+          "why": "No open image of this species that shows it clearly was found. Leave it out."
+        }
+      ]
+    },
+    {
+      "name": "basidia",
+      "description": "Club-shaped, thin-walled, colourless cells that each carry four spores, 13 to 18 μm long and 5.5 to 8 μm wide. All of this was measured in wild mushrooms; no cultivated source here gives it.",
+      "from": [
+        "medel-ortiz-2022/microscopy#basidium_length",
+        "medel-ortiz-2022/microscopy#basidium_width",
+        "medel-ortiz-2022/spores"
+      ],
+      "illustrative": [
+        {
+          "what": "Wild cell sizes used in a cultivated model",
+          "why": "No cultivated measurement was found. The microscope view must carry the label \"measured in wild mushrooms\"."
+        },
+        {
+          "what": "Four small horns, one under each spore",
+          "why": "The source says four-spored. basidia-gill-surface.jpg shows pointed horns on some cells, but not all four clearly on one cell. Their length and spacing are not measured."
+        },
+        {
+          "what": "Colour",
+          "why": "The source says colourless. The red in basidia-gill-surface.jpg is stain and must not be copied."
+        }
+      ]
+    },
+    {
+      "name": "spores",
+      "description": "Oval, brown, thick-walled spores. In cultivated mushrooms they are given as 6 to 8 by 4 to 5 microns (rozsa-2019). In wild ones they are smaller, 4.6 to 6.2 by 3 to 4.5 μm (medel-ortiz-2022). Never merge the two ranges.",
+      "from": [
+        "rozsa-2019/size#spore_length",
+        "rozsa-2019/size#spore_width",
+        "medel-ortiz-2022/microscopy#spore_length",
+        "medel-ortiz-2022/microscopy#spore_width",
+        "medel-ortiz-2022/spores"
+      ],
+      "illustrative": [
+        {
+          "what": "Which spore size to draw",
+          "why": "Beside the wild basidia, use the wild spore size so both come from the same study. If a loose spore is shown for the cultivated mushroom, use the cultivated size and label it."
+        },
+        {
+          "what": "Smooth surface",
+          "why": "spores.jpg and spore-close-up.jpg show a smooth outline. No verified fact states it."
+        },
+        {
+          "what": "Wall thickness",
+          "why": "The source says thick-walled without a number. spore-close-up.jpg shows a clear wall; print no thickness."
+        },
+        {
+          "what": "Brown colour",
+          "why": "Brown is from the descriptions. The purple and pink in the micrographs come from the stain. No exact shade is measured."
+        },
+        {
+          "what": "Number and position of loose spores",
+          "why": "Not measured. At the closed stage, show few or none: stages-and-gill-colour.jpg shows dark, ripe gills only on an older mushroom."
+        }
+      ]
+    }
+  ]
+}

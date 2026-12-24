@@ -1,0 +1,59 @@
+{
+ "source": {
+  "id": "jennessen-2005",
+  "kind": "journal",
+  "authors": "Jennessen J, Nielsen KF, Houbraken J, Lyhne EK, Schnürer J, Frisvad JC, Samson RA",
+  "year": 2005,
+  "title": "Secondary Metabolite and Mycotoxin Production by the Rhizopus microsporus Group",
+  "venue": "Journal of Agricultural and Food Chemistry 53, 1833-1840",
+  "doi": "10.1021/jf048147n",
+  "url": "https://doi.org/10.1021/jf048147n",
+  "access": "full_text",
+  "read_at": "https://wi.knaw.nl/images/ResearchGroups/Publications/2005Jennessen0001.pdf",
+  "funding": "FORMAS (Sweden); Swedish University of Agricultural Sciences; Danish Technical Research Council; Center for Advanced Food Studies (LMC)"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "jennessen-2005/toxins-microsporus",
+   "field": "safety_note",
+   "value": "All four strains named R. microsporus (from soil, human tissue and groundnuts) made rhizoxins, and one of them also made rhizonins",
+   "record": {
+    "material": "lab cultures of CBS 699.68, CBS 700.68, CBS 308.87 and CBS 112285"
+   },
+   "quote": "Rhizoxins were produced by all four R. microsporus strains, whereas only one strain produced rhizonins.",
+   "locator": "Abstract; strains in Table 1"
+  },
+  {
+   "id": "jennessen-2005/toxins-oligosporus",
+   "field": "safety_note",
+   "value": "None of the six R. oligosporus strains tested (all from tempeh) made rhizoxins or rhizonins",
+   "record": {
+    "material": "lab cultures of CBS 112586, 112587, 112588, 112589, ATCC 48109 and ATCC 64063"
+   },
+   "quote": "The six R. oligosporus and four R. chinensis strains investigated did not produce any of these two classes of metabolites.",
+   "locator": "Abstract; strains in Table 1"
+  },
+  {
+   "id": "jennessen-2005/tempeh-time",
+   "field": "safety_note",
+   "value": "The authors judge the toxins unlikely in a 24 h tempeh fermentation, since the R. oligosporus strains made none in 5 to 21 days",
+   "record": {
+    "material": "lab cultures of six R. oligosporus strains on agar media, brown rice and maize; no tempeh was tested"
+   },
+   "quote": "Because toxins were not produced within 5-21 days of incubation, they are not likely to be produced during a 24 h tempeh fermentation process.",
+   "locator": "Results and Discussion, last part"
+  },
+  {
+   "id": "jennessen-2005/infection-oligosporus",
+   "field": "safety_note",
+   "value": "Up to 2005, the authors counted one human infection from which R. oligosporus had been isolated, and thought that strain may have been a degenerated R. microsporus",
+   "record": {
+    "material": "R. oligosporus, the tempeh mould"
+   },
+   "quote": "It has only once been isolated from a human case of zygomycosis (12), but the strain involved may be a degenerated strain of R. microsporus.",
+   "locator": "Introduction, p. 1833"
+  }
+ ],
+ "rejected": []
+}

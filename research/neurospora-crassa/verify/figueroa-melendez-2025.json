@@ -1,0 +1,31 @@
+{
+  "reader": "verifier, final reading",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12367309/fullTextXML",
+  "sets": {
+    "figueroa-melendez-2025/wild-type": {
+      "material": "mycelium",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "wild-type strain FGSC9718",
+        "conditions": "Vogel's minimal medium (VMM) with 1.5% sucrose, 30°C; for microscopy, conidia were inoculated on VMM 1.5% agar plates and incubated overnight at 30°C",
+        "method": "DIC microscopy; diameter on 25 randomly selected hyphae; interseptal distances (N = 50) from randomly selected hyphae at varying distances from the hyphal tip; measured on micrographs with FV10-ASW 4.0.2.9 software. ± not labelled in the text; the Figure 4 legend says error bars represent SD"
+      },
+      "rows": {
+        "hypha_diameter": {
+          "value": 8.46,
+          "unit": "μm",
+          "sd": 0.7,
+          "quote": "Notably, the hyphae of the SEC-10-GFP homokaryon strain displayed a larger hyphal diameter (11.8±0.7 μm, N  =  25) than the wild-type strain (8.46±0.7 μm, N  =  25)"
+        },
+        "compartment_length": {
+          "value": 92,
+          "unit": "μm",
+          "sd": 1,
+          "quote": "when compared with the wild-type strain (Figure 4, A and E; interseptal distance: 92±1 μm; N = 50)"
+        }
+      },
+      "read_on": "2026-12-23-final"
+    }
+  },
+  "facts": {}
+}

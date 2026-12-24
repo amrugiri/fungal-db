@@ -1,0 +1,25 @@
+{
+  "reader": "verifier (second reader, blind)",
+  "read_at": "https://api.gbif.org/v1/species/2598185",
+  "sets": {},
+  "facts": {
+    "gbif-paecilomyces-2026/name": {
+      "found": true,
+      "value": "Paecilomyces variotii Bainier, status accepted",
+      "record": {
+        "authority": "GBIF Backbone Taxonomy; name author Bainier"
+      },
+      "quote": "\"scientificName\":\"Paecilomyces variotii Bainier\" … \"taxonomicStatus\":\"ACCEPTED\"",
+      "agrees": true
+    },
+    "gbif-paecilomyces-2026/lineage": {
+      "found": true,
+      "value": "Fungi, Ascomycota, Eurotiomycetes, Eurotiales, Aspergillaceae, Paecilomyces",
+      "record": {
+        "rank": "kingdom, phylum, class, order, family, genus"
+      },
+      "quote": "\"kingdom\":\"Fungi\",\"phylum\":\"Ascomycota\",\"order\":\"Eurotiales\",\"family\":\"Aspergillaceae\",\"genus\":\"Paecilomyces\" … \"class\":\"Eurotiomycetes\"",
+      "agrees": true
+    }
+  }
+}

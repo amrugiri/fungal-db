@@ -1,0 +1,160 @@
+{
+ "source": {
+  "id": "rozsa-2019",
+  "kind": "journal",
+  "authors": "Rózsa S, Măniuțiu DN, Poșta G, Gocan TM, Andreica I, Bogdan I, Rózsa M, Lazăr V",
+  "year": 2019,
+  "title": "Influence of the Culture Substrate on the Agaricus blazei Murrill Mushrooms Vitamins Content",
+  "venue": "Plants 8(9):316",
+  "doi": "10.3390/plants8090316",
+  "url": "https://doi.org/10.3390/plants8090316",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6783847/fullTextXML",
+  "funding": null
+ },
+ "sets": [
+  {
+   "id": "rozsa-2019/size",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Section 4.1",
+   "record": {
+    "strain_or_product": "M7700, printed as Agaricus blazei Murrill",
+    "conditions": "Cultivated, Romania",
+    "method": "not stated"
+   },
+   "rows": [
+    {
+     "key": "cap_diameter",
+     "min": 5,
+     "max": 11,
+     "unit": "cm",
+     "quote": "The cap is thick, fleshy, hard, small to large in size, 5–11 cm in diameter"
+    },
+    {
+     "key": "gill_depth",
+     "min": 8,
+     "max": 10,
+     "unit": "mm",
+     "quote": "The lamellas are free, dense, 8–10 mm wide"
+    },
+    {
+     "key": "stem_length",
+     "min": 6,
+     "max": 13,
+     "unit": "cm",
+     "quote": "The length is 6–13 cm and the diameter is 1–3 cm"
+    },
+    {
+     "key": "stem_diameter",
+     "min": 1,
+     "max": 3,
+     "unit": "cm",
+     "quote": "The length is 6–13 cm and the diameter is 1–3 cm"
+    },
+    {
+     "key": "spore_length",
+     "min": 6,
+     "max": 8,
+     "unit": "microns",
+     "quote": "Basidiospores are dark brown, up to 6–8 × 4–5 microns"
+    },
+    {
+     "key": "spore_width",
+     "min": 4,
+     "max": 5,
+     "unit": "microns",
+     "quote": "Basidiospores are dark brown, up to 6–8 × 4–5 microns"
+    }
+   ]
+  },
+  {
+   "id": "rozsa-2019/vitamins-v1",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 1, row V1",
+   "record": {
+    "strain_or_product": "M7700, printed as Agaricus blazei Murrill, on classical horse-manure compost with no added protein (V1)",
+    "protein_method": "not measured",
+    "nitrogen_factor": "not applicable"
+   },
+   "rows": [
+    {
+     "key": "ergosterol",
+     "value": 87.33,
+     "unit": "mg 100 g−1 dm",
+     "quote": "V1 | 87.33bc | 18.50b | 1030c | 4983b | 579d | 518h | 43.00e"
+    },
+    {
+     "key": "vitamin_c",
+     "value": 18.5,
+     "unit": "mg 100 g−1 dm",
+     "quote": "V1 | 87.33bc | 18.50b | 1030c | 4983b | 579d | 518h | 43.00e"
+    },
+    {
+     "key": "riboflavin",
+     "value": 4983.0,
+     "unit": "μg 100 g−1 dm",
+     "quote": "V1 | 87.33bc | 18.50b | 1030c | 4983b | 579d | 518h | 43.00e"
+    },
+    {
+     "key": "folate",
+     "value": 579.0,
+     "unit": "μg 100 g−1 dm",
+     "quote": "V1 | 87.33bc | 18.50b | 1030c | 4983b | 579d | 518h | 43.00e"
+    },
+    {
+     "key": "niacin",
+     "value": 43.0,
+     "unit": "mg 100 g−1 dm",
+     "quote": "V1 | 87.33bc | 18.50b | 1030c | 4983b | 579d | 518h | 43.00e"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "rozsa-2019/stem",
+   "field": "morphology",
+   "value": "Cultivated stem short and thick, solid, cylindrical and white, yellowing where touched; a ring is left on it after the veil breaks",
+   "record": {
+    "structure": "stem and ring"
+   },
+   "quote": "The stipe is short and thick, like a column, filled in, cylindrical, has a white color, and is attached to a mycelian base … On the touch by hand, the leg of the mushroom becomes yellow … A ring remains of the leg after the velvet breaks",
+   "locator": "Section 4.1"
+  },
+  {
+   "id": "rozsa-2019/cap",
+   "field": "morphology",
+   "value": "Cultivated cap thick and fleshy, half-round then domed, white, creamy yellow or light to dark brown, with pieces of veil stuck to the edge",
+   "record": {
+    "structure": "cap"
+   },
+   "quote": "The cap is thick, fleshy, hard, small to large in size, 5–11 cm in diameter, semi-globular at the beginning semi-globular then convex, smooth on the edges with pores in the center, white, yellow-creamy like an almond, or light brown to dark brown. On the edge of the hat are stuck pieces of veil.",
+   "locator": "Section 4.1"
+  },
+  {
+   "id": "rozsa-2019/flavour",
+   "field": "flavour",
+   "value": "Almond flavour (cultivated strain M7700)",
+   "record": {
+    "material": "cap",
+    "how_judged": "Described by the authors, no panel"
+   },
+   "quote": "It has an almond flavor",
+   "locator": "Section 4.1"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Vitamin B12, 518 μg per 100 g",
+   "why": "Hundreds of times any plausible value; Japan Food Research Laboratories found none in KA21"
+  },
+  {
+   "what": "Rows V2 to V12",
+   "why": "The same strain on eleven other composts"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+  "reader": "verifier (second reader, blind; Claude agent)",
+  "read_at": "https://journal.fi/afs/article/download/72055/33851",
+  "sets": {
+    "salo-1981/composition": {
+      "material": "biomass_ingredient",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Pekilo protein (Paecilomyces varioti), normal industrial production on spent sulphite liquor; strain not stated",
+        "protein_method": "crude protein; method not stated",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "protein": {
+          "value": 58.3,
+          "unit": "%",
+          "quote": "Table 1, Pekilo, % in DM: Crude protein 58.3"
+        },
+        "fat": {
+          "value": 4.4,
+          "unit": "%",
+          "quote": "Table 1, Pekilo, % in DM: Crude fat 2 4.4 (2 Crude fat = 4 N HCl + ether extract)"
+        },
+        "ash": {
+          "value": 7.1,
+          "unit": "%",
+          "quote": "Table 1, Pekilo, % in DM: Ash 7.1"
+        }
+      }
+    },
+    "salo-1981/digestibility-pigs": {
+      "material": "biomass_ingredient",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "Pekilo protein (Paecilomyces varioti), normal industrial production on spent sulphite liquor; strain not stated",
+        "reference_pattern": "not applicable",
+        "age_group": "growing pigs, 35–50 kg",
+        "digestibility_method": "Digestibility trial with 30 % Pekilo in a barley-based diet; 10-day preliminary and 7-day collection period; details cited to Salo and Alaviuhkola 1980",
+        "subjects": "four castrated pigs",
+        "funding": "not stated"
+      },
+      "rows": {
+        "digestibility": {
+          "value": 82.7,
+          "unit": "%",
+          "quote": "Table 1, Pekilo, digest. %: Crude protein 82.7"
+        }
+      }
+    }
+  },
+  "facts": {}
+}

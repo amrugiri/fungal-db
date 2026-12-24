@@ -1,0 +1,41 @@
+{
+ "source": {
+  "id": "tagkouli-2021",
+  "kind": "journal",
+  "authors": "Tagkouli D, Bekiaris G, Pantazi S, Anastasopoulou ME, Koutrotsios G, Mallouchos A, Zervakis GI, Kalogeropoulos N",
+  "year": 2021,
+  "title": "Volatile Profiling of Pleurotus eryngii and Pleurotus ostreatus Mushrooms Cultivated on Agricultural and Agro-Industrial By-Products",
+  "venue": "Foods 10(6), 1287",
+  "doi": "10.3390/foods10061287",
+  "url": "https://doi.org/10.3390/foods10061287",
+  "access": "full_text",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8226524/",
+  "funding": "European Union and Greek national funds, programme Competitiveness, Entrepreneurship and Innovation (T1EDK-02560)"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "tagkouli-2021/octenol-raw",
+   "field": "aroma_compound",
+   "value": "1-Octen-3-ol: 491.6 ± 208.5 μg/g fresh weight raw, 178.3 ± 29.1 after roasting at 180 °C for 10 min",
+   "record": {
+    "material": "fruiting body, strain CS3, grown on wheat straw",
+    "method": "HS-SPME-GC-MS, as equivalents of 4-methyl-2-pentanol"
+   },
+   "quote": "1-octen-3-ol | 9.27 | 491.6 ± 208.5 | 178.3 ± 29.1 * | 341.4 ± 131.5 | 90.19 ± 16.59",
+   "locator": "Table 3, P. eryngii, raw and roasted"
+  },
+  {
+   "id": "tagkouli-2021/roasted-3-methylbutanal",
+   "field": "aroma_compound",
+   "value": "3-Methylbutanal: not detected raw, 14.94 ± 2.35 μg/g fresh weight after roasting at 180 °C for 10 min",
+   "record": {
+    "material": "fruiting body, strain CS3, grown on wheat straw",
+    "method": "HS-SPME-GC-MS, as equivalents of 4-methyl-2-pentanol"
+   },
+   "quote": "3-methylbutanal | 3.29 | n.d. | 14.94 ± 2.35 | n.d. | 7.10 ± 1.55",
+   "locator": "Table 3, P. eryngii, raw and roasted"
+  }
+ ],
+ "rejected": []
+}

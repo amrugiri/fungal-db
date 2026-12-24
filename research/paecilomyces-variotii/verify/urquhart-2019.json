@@ -1,0 +1,16 @@
+{
+  "reader": "verifier (second reader, blind)",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6600887/ (publisher XML copy)",
+  "sets": {},
+  "facts": {
+    "urquhart-2019/viriditoxin": {
+      "found": true,
+      "value": "Strains CBS 101075 and CBS 144490 produce viriditoxin (compound 1); deleting vdtA abolished it in both",
+      "record": {
+        "material": "culture filtrates of CBS 101075 and CBS 144490"
+      },
+      "quote": "The deletion of vdtA, in both P. variotii strains CBS 101075 and CBS 144490, abolished the production of 1 and related derivatives 2 and 3 in the culture filtrates of the strains",
+      "agrees": true
+    }
+  }
+}

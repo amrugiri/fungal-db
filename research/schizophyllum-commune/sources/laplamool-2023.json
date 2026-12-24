@@ -1,0 +1,413 @@
+{
+ "source": {
+  "id": "laplamool-2023",
+  "kind": "journal",
+  "authors": "Laplamool T, Suwonsichon S, Sittiketgorn S, Soontrunnarudrungsri A",
+  "year": 2023,
+  "title": "Sensory Flavor Profile of Split Gill Mushroom (Schizophyllum commune) Extract and Its Enhancement Effect on Taste Perception in Salt Solution and Seasoned Clear Soup",
+  "venue": "Foods 12(20), 3745",
+  "doi": "10.3390/foods12203745",
+  "url": "https://doi.org/10.3390/foods12203745",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10606386/fullTextXML",
+  "funding": "Kasetsart University Research and Development Institute (KURDI), FF(KU)12.65"
+ },
+ "sets": [
+  {
+   "id": "laplamool-2023/extract-panel",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 2; panel in section 2.3.1. A pressed liquid extract, not the whole mushroom",
+   "record": {
+    "preparation": "split gill mushroom extract: dried mushroom washed, steamed 5 min, sprayed with water and pressed; salt content 0.60-0.62%",
+    "panel_size": "9",
+    "panel_type": "highly trained descriptive panelists",
+    "scale_min": "0",
+    "scale_max": "15",
+    "scale_words": "0 none, 15 extremely high",
+    "comparison_samples": "none: one product, two batches, scored against reference foods"
+   },
+   "rows": [
+    {
+     "key": "mushroom_identity",
+     "value": 7.48,
+     "unit": "",
+     "sd": 0.8,
+     "quote": "Mushroom identity | 7.48 ± 0.80 | Meaty | 6.65 ± 0.72"
+    },
+    {
+     "key": "meaty",
+     "value": 6.65,
+     "unit": "",
+     "sd": 0.72,
+     "quote": "Mushroom identity | 7.48 ± 0.80 | Meaty | 6.65 ± 0.72"
+    },
+    {
+     "key": "briny",
+     "value": 4.85,
+     "unit": "",
+     "sd": 0.83,
+     "quote": "Briny | 4.85 ± 0.83 | Earthy | 2.97 ± 0.75"
+    },
+    {
+     "key": "earthy",
+     "value": 2.97,
+     "unit": "",
+     "sd": 0.75,
+     "quote": "Briny | 4.85 ± 0.83 | Earthy | 2.97 ± 0.75"
+    },
+    {
+     "key": "bitter_aromatic",
+     "value": 5.85,
+     "unit": "",
+     "sd": 0.73,
+     "quote": "Bitter aromatic | 5.85 ± 0.73 | Musty | 5.69 ± 0.72"
+    },
+    {
+     "key": "musty",
+     "value": 5.69,
+     "unit": "",
+     "sd": 0.72,
+     "quote": "Bitter aromatic | 5.85 ± 0.73 | Musty | 5.69 ± 0.72"
+    },
+    {
+     "key": "sour_aromatic",
+     "value": 1.91,
+     "unit": "",
+     "sd": 0.64,
+     "quote": "Sour aromatic | 1.91 ± 0.64 | Woody | 2.67 ± 0.73"
+    },
+    {
+     "key": "woody",
+     "value": 2.67,
+     "unit": "",
+     "sd": 0.73,
+     "quote": "Sour aromatic | 1.91 ± 0.64 | Woody | 2.67 ± 0.73"
+    },
+    {
+     "key": "sweet_aromatic",
+     "value": 1.38,
+     "unit": "",
+     "sd": 0.48,
+     "quote": "Sweet aromatic | 1.38 ± 0.48 | Dry | 2.72 ± 0.68"
+    },
+    {
+     "key": "dry",
+     "value": 2.72,
+     "unit": "",
+     "sd": 0.68,
+     "quote": "Sweet aromatic | 1.38 ± 0.48 | Dry | 2.72 ± 0.68"
+    },
+    {
+     "key": "dark_brown",
+     "value": 7.3,
+     "unit": "",
+     "sd": 0.49,
+     "quote": "Dark brown | 7.30 ± 0.49"
+    },
+    {
+     "key": "sweet",
+     "value": 1.62,
+     "unit": "",
+     "sd": 0.59,
+     "quote": "Sweet | 1.62 ± 0.59 | Astringent | 1.54 ± 0.34"
+    },
+    {
+     "key": "astringent",
+     "value": 1.54,
+     "unit": "",
+     "sd": 0.34,
+     "quote": "Sweet | 1.62 ± 0.59 | Astringent | 1.54 ± 0.34"
+    },
+    {
+     "key": "sour",
+     "value": 1.18,
+     "unit": "",
+     "sd": 0.35,
+     "quote": "Sour | 1.18 ± 0.35"
+    },
+    {
+     "key": "salty",
+     "value": 7.26,
+     "unit": "",
+     "sd": 0.82,
+     "quote": "Salty | 7.26 ± 0.82"
+    },
+    {
+     "key": "bitter",
+     "value": 2.83,
+     "unit": "",
+     "sd": 0.78,
+     "quote": "Bitter | 2.83 ± 0.78"
+    },
+    {
+     "key": "umami",
+     "value": 4.14,
+     "unit": "",
+     "sd": 0.49,
+     "quote": "Umami | 4.14 ± 0.49"
+    }
+   ]
+  },
+  {
+   "id": "laplamool-2023/extract-taste-compounds",
+   "kind": "taste_compounds",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 3, printed per 100 g of the liquid extract, so neither a dry nor a fresh mushroom basis. Keys as printed, with 5_cmp, 5_amp, 5_gmp, 5_ump and equivalent_umami_concentration",
+   "record": {
+    "method": "free amino acids by amino acid analyser, 5'-nucleotides by HPLC; umami concentration calculated"
+   },
+   "rows": [
+    {
+     "key": "glutamic_acid",
+     "value": 426.47,
+     "unit": "mg/100 g extract",
+     "sd": 8.3,
+     "quote": "Glutamic acid | 426.47 ± 8.30 | Valine | 129.88 ± 2.03"
+    },
+    {
+     "key": "valine",
+     "value": 129.88,
+     "unit": "mg/100 g extract",
+     "sd": 2.03,
+     "quote": "Glutamic acid | 426.47 ± 8.30 | Valine | 129.88 ± 2.03"
+    },
+    {
+     "key": "aspartic_acid",
+     "value": 198.56,
+     "unit": "mg/100 g extract",
+     "sd": 1.41,
+     "quote": "Aspartic acid | 198.56 ± 1.41 | Glycine | 123.20 ± 1.62"
+    },
+    {
+     "key": "glycine",
+     "value": 123.2,
+     "unit": "mg/100 g extract",
+     "sd": 1.62,
+     "quote": "Aspartic acid | 198.56 ± 1.41 | Glycine | 123.20 ± 1.62"
+    },
+    {
+     "key": "arginine",
+     "value": 182.16,
+     "unit": "mg/100 g extract",
+     "sd": 0.66,
+     "quote": "Arginine | 182.16 ± 0.66 | Threonine | 107.86 ± 1.69"
+    },
+    {
+     "key": "threonine",
+     "value": 107.86,
+     "unit": "mg/100 g extract",
+     "sd": 1.69,
+     "quote": "Arginine | 182.16 ± 0.66 | Threonine | 107.86 ± 1.69"
+    },
+    {
+     "key": "alanine",
+     "value": 167.99,
+     "unit": "mg/100 g extract",
+     "sd": 3.52,
+     "quote": "Alanine | 167.99 ± 3.52 | Serine | 106.26 ± 1.46"
+    },
+    {
+     "key": "serine",
+     "value": 106.26,
+     "unit": "mg/100 g extract",
+     "sd": 1.46,
+     "quote": "Alanine | 167.99 ± 3.52 | Serine | 106.26 ± 1.46"
+    },
+    {
+     "key": "lysine",
+     "value": 133.1,
+     "unit": "mg/100 g extract",
+     "sd": 0.11,
+     "quote": "Lysine | 133.10 ± 0.11 | Isoleucine | 80.28 ± 1.04"
+    },
+    {
+     "key": "isoleucine",
+     "value": 80.28,
+     "unit": "mg/100 g extract",
+     "sd": 1.04,
+     "quote": "Lysine | 133.10 ± 0.11 | Isoleucine | 80.28 ± 1.04"
+    },
+    {
+     "key": "leucine",
+     "value": 129.99,
+     "unit": "mg/100 g extract",
+     "sd": 2.26,
+     "quote": "Leucine | 129.99 ± 2.26 | Histidine | 60.17 ± 0.25"
+    },
+    {
+     "key": "histidine",
+     "value": 60.17,
+     "unit": "mg/100 g extract",
+     "sd": 0.25,
+     "quote": "Leucine | 129.99 ± 2.26 | Histidine | 60.17 ± 0.25"
+    },
+    {
+     "key": "5_cmp",
+     "value": 121.3,
+     "unit": "mg/100 g extract",
+     "sd": 0.65,
+     "quote": "5′-CMP | 121.30 ± 0.65"
+    },
+    {
+     "key": "5_amp",
+     "value": 29.78,
+     "unit": "mg/100 g extract",
+     "sd": 1.51,
+     "quote": "5′-AMP | 29.78 ± 1.51"
+    },
+    {
+     "key": "5_gmp",
+     "value": 8.39,
+     "unit": "mg/100 g extract",
+     "sd": 1.34,
+     "quote": "5′-GMP | 8.39 ± 1.34"
+    },
+    {
+     "key": "5_ump",
+     "value": 4.32,
+     "unit": "mg/100 g extract",
+     "sd": 1.83,
+     "quote": "5′-UMP | 4.32 ± 1.83"
+    },
+    {
+     "key": "equivalent_umami_concentration",
+     "value": 14.8,
+     "unit": "g MSG/100 g extract",
+     "sd": 2.83,
+     "quote": "Equivalent umami concentration (EUC) (g MSG/100 g extract) | 14.80 ± 2.83"
+    }
+   ]
+  },
+  {
+   "id": "laplamool-2023/soup-control",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 5, 0% salt reduction, no extract; panel in section 2.4.2",
+   "record": {
+    "preparation": "clear chicken soup with 0.32% added salt, no mushroom extract (control)",
+    "panel_size": "9",
+    "panel_type": "highly trained descriptive panelists",
+    "scale_min": "0",
+    "scale_max": "15",
+    "scale_words": "0 none, 15 extremely high",
+    "comparison_samples": "the other soups in Table 5"
+   },
+   "rows": [
+    {
+     "key": "salty",
+     "value": 5.0,
+     "unit": "",
+     "sd": 0.57,
+     "quote": "Salty | 0 | 5.00 ± 0.57 ab | - | - | - | -"
+    },
+    {
+     "key": "umami",
+     "value": 1.51,
+     "unit": "",
+     "sd": 0.43,
+     "quote": "Umami | 0 | 1.51 ± 0.43 h | - | - | - | -"
+    }
+   ]
+  },
+  {
+   "id": "laplamool-2023/soup-less-salt",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 5, 31.25% salt reduction, 0% extract; panel in section 2.4.2",
+   "record": {
+    "preparation": "clear chicken soup with 0.22% added salt, no mushroom extract",
+    "panel_size": "9",
+    "panel_type": "highly trained descriptive panelists",
+    "scale_min": "0",
+    "scale_max": "15",
+    "scale_words": "0 none, 15 extremely high",
+    "comparison_samples": "the other soups in Table 5, including the regular-salt control without extract"
+   },
+   "rows": [
+    {
+     "key": "salty",
+     "value": 3.65,
+     "unit": "",
+     "sd": 0.64,
+     "quote": "31.25 | 3.65 ± 0.64 h | 4.19 ± 0.68 fg | 4.49 ± 0.71 e | 4.96 ± 0.86 abc | 5.00 ± 0.77 ab"
+    },
+    {
+     "key": "umami",
+     "value": 1.31,
+     "unit": "",
+     "sd": 0.4,
+     "quote": "31.25 | 1.31 ± 0.40 h | 2.22 ± 0.55 f | 2.46 ± 0.35 def | 2.67 ± 0.54 abcd | 2.87 ± 0.60 a"
+    }
+   ]
+  },
+  {
+   "id": "laplamool-2023/soup-less-salt-extract",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 5, 31.25% salt reduction, 12.5% extract; panel in section 2.4.2",
+   "record": {
+    "preparation": "clear chicken soup with 0.22% added salt and 12.5% split gill mushroom extract",
+    "panel_size": "9",
+    "panel_type": "highly trained descriptive panelists",
+    "scale_min": "0",
+    "scale_max": "15",
+    "scale_words": "0 none, 15 extremely high",
+    "comparison_samples": "the other soups in Table 5, including the regular-salt control without extract"
+   },
+   "rows": [
+    {
+     "key": "salty",
+     "value": 5.0,
+     "unit": "",
+     "sd": 0.77,
+     "quote": "31.25 | 3.65 ± 0.64 h | 4.19 ± 0.68 fg | 4.49 ± 0.71 e | 4.96 ± 0.86 abc | 5.00 ± 0.77 ab"
+    },
+    {
+     "key": "umami",
+     "value": 2.87,
+     "unit": "",
+     "sd": 0.6,
+     "quote": "31.25 | 1.31 ± 0.40 h | 2.22 ± 0.55 f | 2.46 ± 0.35 def | 2.67 ± 0.54 abcd | 2.87 ± 0.60 a"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "laplamool-2023/salt-soup",
+   "field": "analogue_study",
+   "value": "Chicken soup with less added salt and a split gill mushroom extract.",
+   "record": {
+    "product_type": "reduced-salt clear chicken soup",
+    "form_used": "pressed extract of the steamed fruiting body",
+    "inclusion_level": "5 to 12.5% of the soup",
+    "main_result": "with 12.5% extract, soups with 18.75 to 31.25% less added salt were rated as salty as the control"
+   },
+   "quote": "It should also be noted that all reduced-salt soups (18.75–31.25% salt reduction) with 12.5% of SGME were rated as salty as (p > 0.05) the control soup with regular salt content.",
+   "locator": "section 3.2.2"
+  },
+  {
+   "id": "laplamool-2023/flavour",
+   "field": "flavour",
+   "value": "The extract tasted salty and umami, with mushroom, bitter aromatic, dark brown, meaty and musty notes at moderate strength.",
+   "record": {
+    "material": "pressed extract of the steamed fruiting body",
+    "how_judged": "nine highly trained panelists, 15 cm line scale"
+   },
+   "quote": "Mushroom identity, bitter aromatic, dark brown, meaty, and musty aromatic notes were perceived at moderate intensity levels (score 5.0–10.0 on a 15-point scale), while briny, sour aromatic, sweet aromatic, earthy, woody, and dry aromatic notes were detected at lower intensity levels (score < 5 on a 15-point scale). For taste, SGME was described as salty and umami.",
+   "locator": "section 3.1"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "umami concentrations of 0.1 and 149.85 g MSG per 100 g dry mushroom",
+   "why": "Quoted from two other papers, not measured here."
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "source": {
+  "id": "wimbasara-2025",
+  "kind": "journal",
+  "authors": "Wimbasara DF, Wikandari R, Setiowati AD, Sar T, Taherzadeh MJ",
+  "year": 2025,
+  "title": "Texture Improvement of Filamentous Fungi Burger Derived from Biomass of Rhizopus oligosporus: Impact of Binding Agent on Physical, Sensory, and Microstructure",
+  "venue": "Trends in Sciences 22(3), 8731",
+  "doi": "10.48048/tis.2025.8731",
+  "url": "https://doi.org/10.48048/tis.2025.8731",
+  "access": "full_text",
+  "read_at": "https://hb.diva-portal.org/smash/get/diva2:2010220/FULLTEXT01",
+  "funding": "Vetenskapsrådet, Sweden"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "wimbasara-2025/burger-study",
+   "field": "analogue_study",
+   "value": "Burger patty made from R. oligosporus biomass",
+   "record": {
+    "product_type": "burger patty",
+    "form_used": "pressed mycelium from a 1,200 L airlift bioreactor, frozen and thawed",
+    "inclusion_level": "not stated",
+    "main_result": "10% modified tapioca starch raised instrument hardness by 105.15% and cut cooking loss by 46.05%"
+   },
+   "quote": "the addition of 10 % modified tapioca starch improved the patty structure, decreasing cooking loss by 46.05 %, while increasing hardness by 105.15 %, and chewiness by 83.55 %",
+   "locator": "Abstract; recipe on p. 3"
+  },
+  {
+   "id": "wimbasara-2025/burger-texture",
+   "field": "texture_note",
+   "value": "The panels named the fibrous and firm texture of the patty as its most appealing feature",
+   "record": {
+    "material": "test_product",
+    "how_judged": "written comments from 60 untrained consumer panelists"
+   },
+   "quote": "The panels also stated that the fibrous and firm texture of R. oligosporus patty was the most appealing feature.",
+   "locator": "p. 12, last paragraph"
+  },
+  {
+   "id": "wimbasara-2025/burger-softness",
+   "field": "texture_note",
+   "value": "The authors describe filamentous fungal biomass in general as naturally soft, unlike the texture of authentic meat",
+   "record": {
+    "material": "mycelium",
+    "how_judged": "authors' general statement about filamentous fungi, not measured"
+   },
+   "quote": "the intrinsic texture of filamentous fungal biomass is naturally soft, rendering it dissimilar to the texture of authentic meat",
+   "locator": "Introduction, p. 2"
+  },
+  {
+   "id": "wimbasara-2025/scale",
+   "field": "production",
+   "value": "Grown in a 1,200 L airlift bioreactor on 30 g/L oat flour at 35 °C for 48 h",
+   "record": {
+    "form": "mycelium",
+    "process": "submerged, 1,200 L airlift bioreactor, oat flour and cooking oil"
+   },
+   "quote": "Fermentation was performed at 35 °C for 48 h without pH modulation and aeration rate was 0.45 vvm.",
+   "locator": "p. 3, R. oligosporus biomass fermentation setup"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Hardness, cohesiveness, chewiness, cooking loss and panel scores (Figures 2 to 10)",
+   "why": "Shown only as bars without printed numbers. The 7-point panel scale also has no stated end words."
+  }
+ ]
+}

@@ -1,0 +1,201 @@
+{
+ "source": {
+  "id": "ketnawa-2023",
+  "kind": "journal",
+  "authors": "Ketnawa S, Rawdkuen S",
+  "year": 2023,
+  "title": "Properties of Texturized Vegetable Proteins from Edible Mushrooms by Using Single-Screw Extruder",
+  "venue": "Foods 12(6), 1269",
+  "doi": "10.3390/foods12061269",
+  "url": "https://doi.org/10.3390/foods12061269",
+  "access": "full_text",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10048080/",
+  "funding": "Mae Fah Luang University postdoctoral fellowship, Reinventing University Program Fund (652A04045/2565), Ministry of Higher Education, Science, Research, and Innovation, Thailand"
+ },
+ "sets": [
+  {
+   "id": "ketnawa-2023/amino-acids",
+   "kind": "amino_acids",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 3, column 'King Oyster'",
+   "record": {
+    "strain_or_product": "King Oyster (Pleurotus eryngii), dried mushroom powder; mushrooms bought at Makro, Chiang Rai, Thailand",
+    "hydrolysis_method": "in-house method TE-CH-372, amino acid analyser; hydrolysis not described"
+   },
+   "rows": [
+    {
+     "key": "histidine",
+     "value": 526.39,
+     "unit": "mg/100 g",
+     "quote": "Histidine | 526.39 | 726.05"
+    },
+    {
+     "key": "isoleucine",
+     "value": 858.9,
+     "unit": "mg/100 g",
+     "quote": "Isoleucine | 858.90 | 970.69"
+    },
+    {
+     "key": "leucine",
+     "value": 1617.33,
+     "unit": "mg/100 g",
+     "quote": "Leucine | 1617.33 | 1897.47"
+    },
+    {
+     "key": "lysine",
+     "value": 1329.64,
+     "unit": "mg/100 g",
+     "quote": "Lysine | 1329.64 | 1575.17"
+    },
+    {
+     "key": "methionine",
+     "value": 217.77,
+     "unit": "mg/100 g",
+     "quote": "Methionine | 217.77 | 287.18"
+    },
+    {
+     "key": "phenylalanine",
+     "value": 901.33,
+     "unit": "mg/100 g",
+     "quote": "Phenylalanine | 901.33 | 1275.33"
+    },
+    {
+     "key": "threonine",
+     "value": 1081.28,
+     "unit": "mg/100 g",
+     "quote": "Threonine | 1081.28 | 1367.32"
+    },
+    {
+     "key": "tryptophan",
+     "value": 261.18,
+     "unit": "mg/100 g",
+     "quote": "Tryptophan | 261.18 | 418.61"
+    },
+    {
+     "key": "valine",
+     "value": 1398.37,
+     "unit": "mg/100 g",
+     "quote": "Valine | 1398.37 | 1685.61"
+    },
+    {
+     "key": "glutamic_acid",
+     "value": 2855.36,
+     "unit": "mg/100 g",
+     "quote": "Glutamic acid | 2855.36 | 6302.33"
+    },
+    {
+     "key": "aspartic_acid",
+     "value": 1747.43,
+     "unit": "mg/100 g",
+     "quote": "Aspartic acid | 1747.43 | 2331.38"
+    },
+    {
+     "key": "alanine",
+     "value": 1700.02,
+     "unit": "mg/100 g",
+     "quote": "Alanine | 1700.02 | 2045.82"
+    },
+    {
+     "key": "glycine",
+     "value": 1084.61,
+     "unit": "mg/100 g",
+     "quote": "Glycine | 1084.61 | 1329.72"
+    },
+    {
+     "key": "proline",
+     "value": 890.07,
+     "unit": "mg/100 g",
+     "quote": "Proline | 890.07 | 1011.94"
+    },
+    {
+     "key": "serine",
+     "value": 1126.27,
+     "unit": "mg/100 g",
+     "quote": "Serine | 1126.27 | 1508.64"
+    },
+    {
+     "key": "tyrosine",
+     "value": 598.82,
+     "unit": "mg/100 g",
+     "quote": "Tyrosine | 598.82 | 830.67"
+    },
+    {
+     "key": "arginine",
+     "value": 907.38,
+     "unit": "mg/100 g",
+     "quote": "Arginine | 907.38 | 1217.31"
+    },
+    {
+     "key": "cysteine",
+     "value": null,
+     "text": "not detected",
+     "unit": "mg/100 g",
+     "quote": "Cystine | ND | ND … ND = not detected."
+    }
+   ]
+  },
+  {
+   "id": "ketnawa-2023/sai-aua-acceptability",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Section 3.5 text on Figure 7, Sai-aua TVP-KO, overall acceptability",
+   "record": {
+    "preparation": "Northern Thai sausage (Sai-aua): 80% soaked king oyster and soy texturized protein, 15% chilli paste, 5% seasoning; steamed 5 min, grilled at 140 °C for 12 min",
+    "panel_size": "30",
+    "panel_type": "untrained panelists",
+    "scale_min": "1",
+    "scale_max": "9",
+    "scale_words": "1 strongly dislike, 9 strongly like",
+    "comparison_samples": "same sausage with phoenix mushroom TVP (5.20), commercial TVP (4.20), and a commercial plant-based Sai-aua (5.65)"
+   },
+   "rows": [
+    {
+     "key": "overall_acceptability",
+     "value": 5.95,
+     "unit": "score",
+     "sd": 0.93,
+     "quote": "Sai-aua TVP-KO gained the best overall acceptability, followed by Sai-aua TVP-PH and Sai-aua TVP-Com with the score of 5.95 ± 0.93, 5.20 ± 0.62, and 4.20 ± 0.81, respectively whereas 5.65 ± 0.26 for commercial plant-based Sai-aua"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "ketnawa-2023/extruded-tvp",
+   "field": "analogue_study",
+   "value": "Protein pieces made with king oyster mushroom on a single-screw extruder, then dried, and tested in a Thai-style sausage",
+   "record": {
+    "product_type": "texturized vegetable protein, used in a plant-based Sai-aua sausage",
+    "form_used": "mushroom, extruded with soy protein isolate, wheat flour or gluten, chickpea flour and oil",
+    "inclusion_level": "30 to 35 g mushroom per 100 g of mix (Table 1)",
+    "main_result": "The sausage with king oyster scored highest for overall acceptability of the four, but the authors say texture, juiciness and firmness still need work"
+   },
+   "quote": "Mushroom: Split gill/King Oyster/Pheonix 17 30–35 … However, the texture, juiciness, and firmness of Sai-aua from TVP analogs need to be improved in future work.",
+   "locator": "Table 1, and the text on Figure 7"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Table 2, king oyster powder composition",
+   "why": "the paper calls it dry basis in the text, but moisture (8.16) is counted in the total of 100, so it is not dry weight"
+  },
+  {
+   "what": "Table 4, composition of the extruded pieces",
+   "why": "headed \"wt%, dry basis\", but moisture (8.27) is counted in the total of 100, so the printed basis cannot be right"
+  },
+  {
+   "what": "Methionine called the \"very limiting amino acid\"",
+   "why": "no reference pattern is given"
+  },
+  {
+   "what": "Figure 5, texture of the extruded pieces",
+   "why": "shown only as a graph"
+  },
+  {
+   "what": "King oyster jerky, 10.1016/j.crfs.2025.101058 (Chaffee and Ardoin 2025; 152 consumers, 9-point scale, instrument texture)",
+   "why": "the paper never gives a Latin name for the \"king oyster\" product"
+  }
+ ]
+}

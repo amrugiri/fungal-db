@@ -1,0 +1,64 @@
+{
+  "reader": "blind second reader (Claude)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9922012/fullTextXML",
+  "sets": {
+    "wikandari-2023/wet": {
+      "material": "mycelium",
+      "basis": "fresh_weight",
+      "record": {
+        "strain_or_product": "R. oligosporus isolated from traditional tempeh starter cultures, Yogyakarta Province, identified using a molecular method; shake flask on residual water of tempeh processing with yeast extract",
+        "protein_method": "micro-Kjeldahl",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "protein": {
+          "value": 19.44,
+          "unit": "%",
+          "quote": "Protein (wb) | 19.44"
+        }
+      }
+    },
+    "wikandari-2023/dry": {
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "R. oligosporus isolated from traditional tempeh starter cultures, Yogyakarta Province, identified using a molecular method; shake flask on residual water of tempeh processing with yeast extract",
+        "protein_method": "not applicable",
+        "nitrogen_factor": "not applicable",
+        "note": "crude fiber"
+      },
+      "rows": {
+        "fat": {
+          "value": 1.56,
+          "unit": "%",
+          "quote": "Lipid (db) | 1.56"
+        },
+        "fibre": {
+          "value": 8.51,
+          "unit": "%",
+          "quote": "Crude fiber (db) | 8.51"
+        }
+      }
+    },
+    "wikandari-2023/digestibility": {
+      "material": "mycelium",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "R. oligosporus isolated from traditional tempeh starter cultures, Yogyakarta Province, identified using a molecular method; shake flask on residual water of tempeh processing with yeast extract",
+        "reference_pattern": "not applicable",
+        "age_group": "not applicable",
+        "digestibility_method": "in vitro, 2% pepsin at pH 2, 37 °C for 2 h; no other enzyme",
+        "subjects": "none (in vitro)",
+        "funding": "Faculty of Agricultural Technology, Gadjah Mada University; World Class Professor Program, Directorate General of Higher Education, Research, and Technology, Indonesia"
+      },
+      "rows": {
+        "digestibility": {
+          "value": 45.48,
+          "unit": "%",
+          "quote": "Protein digestibility | 45.48"
+        }
+      }
+    }
+  },
+  "facts": {}
+}

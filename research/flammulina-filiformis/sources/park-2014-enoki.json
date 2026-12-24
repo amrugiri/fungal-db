@@ -1,0 +1,31 @@
+{
+ "source": {
+  "id": "park-2014-enoki",
+  "kind": "journal",
+  "authors": "Park YJ, Baek JH, Lee S, Kim C, Rhee H, Kim H, Seo JS, Park HR, Yoon DE, Nam JY, Kim HI, Kim JG, Yoon H, Kang HW, Cho JY, Song ES, Sung GH, Yoo YB, Lee CS, Lee BM, Kong WS",
+  "year": 2014,
+  "title": "Whole genome and global gene expression analyses of the model mushroom Flammulina velutipes reveal a high capacity for lignocellulose degradation",
+  "venue": "PLoS ONE 9(4), e93560",
+  "doi": "10.1371/journal.pone.0093560",
+  "url": "https://doi.org/10.1371/journal.pone.0093560",
+  "access": "full_text",
+  "read_at": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0093560",
+  "funding": "Next-Generation BioGreen 21 Program, Rural Development Administration, Korea (PJ008216); several authors were employed by Macrogen Inc."
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "park-2014-enoki/kacc42780",
+   "field": "strain",
+   "value": "KACC 42780, a single-nucleus strain used for the published genome, named F. velutipes in the paper",
+   "record": {
+    "collection": "Korean Agricultural Culture Collection (KACC)",
+    "number": "KACC 42780",
+    "used_for": "genome sequencing"
+   },
+   "quote": "F. velutipes KACC42780 monokaryotic strain and F. velutipes KACC43778 dikaryotic strain were used for genome sequencing and transcriptome analysis, respectively.",
+   "locator": "Materials and Methods, Strains and Culture Conditions"
+  }
+ ],
+ "rejected": []
+}

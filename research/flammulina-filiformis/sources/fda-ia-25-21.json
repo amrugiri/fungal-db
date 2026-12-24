@@ -1,0 +1,53 @@
+{
+ "source": {
+  "id": "fda-ia-25-21",
+  "kind": "regulatory",
+  "authors": "U.S. Food and Drug Administration",
+  "year": 2026,
+  "title": "Import Alert 25-21: Detention without physical examination of enoki mushrooms from the Republic of Korea and China due to Listeria monocytogenes",
+  "venue": "FDA import alert, published 6 November 2026",
+  "doi": null,
+  "url": "https://www.accessdata.fda.gov/cms_ia/importalert_1177.html",
+  "access": "full_text",
+  "read_at": "https://www.accessdata.fda.gov/cms_ia/importalert_1177.html",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "fda-ia-25-21/detention",
+   "field": "regulatory_note",
+   "value": "FDA import offices may hold raw enoki from the Republic of Korea and China without a physical examination, except from firms on the Green List, because of Listeria",
+   "record": {
+    "jurisdiction": "United States",
+    "identifier": "Import Alert 25-21",
+    "date": "2026-11-06",
+    "outcome_words": "Divisions may detain without physical examination",
+    "strain_or_product": "raw and raw fresh refrigerated enoki, including frozen, sliced, chopped or diced, from the Republic of Korea and China"
+   },
+   "quote": "Divisions may detain without physical examination, all raw and raw fresh refrigerated enoki mushrooms (also known as enokitake, seafood, ***needle, snow white mushrooms,*** futu, or lily), including frozen, sliced, chopped, or diced enoki mushrooms, offered for importation from the countries of the Republic of Korea and China, except from those firms identified on the Green List of this Import Alert.",
+   "locator": "Guidance, first paragraph"
+  },
+  {
+   "id": "fda-ia-25-21/recalls",
+   "field": "safety_note",
+   "value": "State sampling of shop enoki from October 2020 to January 2023 found Listeria and led to 18 recalls in the United States since 2021",
+   "record": {
+    "material": "enoki mushrooms from shops in the United States"
+   },
+   "quote": "From October 2020 through January 2023, state public health authorities conducted sampling of enoki mushrooms from retail locations. L. monocytogenes was detected in multiple state samples, which led to 18 recalls of enoki mushrooms in the U.S. since 2021.",
+   "locator": "Reason for Alert, third paragraph"
+  },
+  {
+   "id": "fda-ia-25-21/outbreak-2016",
+   "field": "safety_note",
+   "value": "A Listeria outbreak from 2016 to 2020 linked to Korean enoki caused 36 US cases, 31 hospital stays and four deaths",
+   "record": {
+    "material": "enoki mushrooms from the Republic of Korea"
+   },
+   "quote": "The outbreak accounted for a total of 36 U.S. clinical cases reported across 17 states, 12 cases in Canada, and six cases in Australia. The 36 U.S. cases yielded 31 hospitalizations and four deaths.",
+   "locator": "Reason for Alert, second paragraph"
+  }
+ ],
+ "rejected": []
+}

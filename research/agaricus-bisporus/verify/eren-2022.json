@@ -1,0 +1,50 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9604975/fullTextXML",
+  "sets": {
+    "eren-2022/control-size": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "White button mushroom (Agaricus bisporus L.), commercial mycelium belonging to the company Sypra; Control (water only, no bacteria)",
+        "conditions": "Grown on compost with cover soil; measured after harvest, before storage; n = 4",
+        "method": "Digital caliper; cap and stem at the widest part after removing the cap from the stem; cap height between bottom and top side with the cap on a flat plane"
+      },
+      "rows": {
+        "cap_diameter": {
+          "value": 48.6,
+          "unit": "mm",
+          "quote": "Control | 16.46 ± 0.65 ns 2 | 158.90 ± 24.70 ab 3 | 2604.00 ± 391.00 ab | 18.60 ± 2.79 ab | 48.60 ± 2.10 ns | 23.53 ± 1.75 ns | 18.68 ± 0.82 ns"
+        },
+        "cap_thickness": {
+          "value": 23.53,
+          "unit": "mm",
+          "quote": "Control | 16.46 ± 0.65 ns 2 | 158.90 ± 24.70 ab 3 | 2604.00 ± 391.00 ab | 18.60 ± 2.79 ab | 48.60 ± 2.10 ns | 23.53 ± 1.75 ns | 18.68 ± 0.82 ns"
+        },
+        "stem_diameter": {
+          "value": 18.68,
+          "unit": "mm",
+          "quote": "Control | 16.46 ± 0.65 ns 2 | 158.90 ± 24.70 ab 3 | 2604.00 ± 391.00 ab | 18.60 ± 2.79 ab | 48.60 ± 2.10 ns | 23.53 ± 1.75 ns | 18.68 ± 0.82 ns"
+        }
+      }
+    },
+    "eren-2022/control-firmness": {
+      "material": "cap",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Raw cap, thin layer removed from the upper part; Control, 0 days in cold storage at 1 °C + 2 days on shelf",
+        "instrument": "Fruit Texture Analyzer, GS-15 (GÜSS Manufacturing Ltd.)",
+        "test_settings": "Probe having a 7.9 mm diameter; speed and depth not stated",
+        "comparison_samples": "Mushrooms grown with AL, BM, FA or TT bacteria; storage periods 5 + 2, 10 + 2 and 15 + 2 days"
+      },
+      "rows": {
+        "firmness": {
+          "value": 26.95,
+          "unit": "N",
+          "quote": "Control | 26.95 ± 0.81 BC,a 2 | 28.01 ± 0.42 C,a | 22.23 ± 0.63 B,b | 22.69 ± 0.51 A,b | 24.97 ± 0.81 BC 3"
+        }
+      }
+    }
+  },
+  "facts": {}
+}

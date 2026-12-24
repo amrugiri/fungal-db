@@ -1,0 +1,307 @@
+{
+ "source": {
+  "id": "banerjee-2020",
+  "kind": "journal",
+  "authors": "Banerjee DK, Das AK, Banerjee R, Pateiro M, Nanda PK, Gadekar YP, Biswas S, McClements DJ, Lorenzo JM",
+  "year": 2020,
+  "title": "Application of enoki mushroom (Flammulina velutipes) stem wastes as functional ingredients in goat meat nuggets",
+  "venue": "Foods 9(4), 432",
+  "doi": "10.3390/foods9040432",
+  "url": "https://doi.org/10.3390/foods9040432",
+  "access": "full_text",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7231162/",
+  "funding": "none: \"This research work received no external funding\""
+ },
+ "sets": [
+  {
+   "id": "banerjee-2020/stem-waste",
+   "kind": "composition",
+   "material": "stem",
+   "basis": "dry_weight",
+   "locator": "Table 2, \"Proximate Composition (g/100 g Dry Matter)\"",
+   "record": {
+    "strain_or_product": "mushroom stem waste from the harvesting and processing area of an enoki facility, dried at 50 °C and ground",
+    "protein_method": "AOAC methods; details not stated",
+    "nitrogen_factor": "not stated"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 13.5,
+     "unit": "g/100 g",
+     "quote": "Protein | 13.5 ± 0.7"
+    },
+    {
+     "key": "fat",
+     "value": 1.47,
+     "unit": "g/100 g",
+     "quote": "Fat | 1.47 ± 0.04"
+    },
+    {
+     "key": "ash",
+     "value": 8.24,
+     "unit": "g/100 g",
+     "quote": "Ash | 8.24 ± 0.05"
+    },
+    {
+     "key": "fibre",
+     "value": 32.3,
+     "unit": "g/100 g",
+     "quote": "Total dietary fiber | 32.3 ± 0.9"
+    }
+   ]
+  },
+  {
+   "id": "banerjee-2020/control-texture",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 3, Textural Parameters, column Control",
+   "record": {
+    "preparation": "steamed goat meat nugget, no enoki",
+    "instrument": "TA.XT2i/25, Stable Micro Systems",
+    "test_settings": "2 cm cube, two compressions, 80% of original height, 2 mm/s, P75 probe; ± is the standard error, n = 6",
+    "comparison_samples": "nuggets with 2, 4 and 6% enoki stem powder"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 42.42,
+     "unit": "N/cm2",
+     "quote": "Hardness (N/cm2) | 42.42 ± 1.86 | 38.40 ± 1.92 | 36.33 ± 2.08 | 34.33 ± 2.12"
+    },
+    {
+     "key": "springiness",
+     "value": 0.86,
+     "unit": "cm",
+     "quote": "Springiness (cm) | 0.86 ± 0.01 | 0.84 ± 0.02 | 0.83 ± 0.02 | 0.83 ± 0.02"
+    },
+    {
+     "key": "cohesiveness",
+     "value": 0.48,
+     "unit": "",
+     "quote": "Cohesiveness | 0.48 ± 0.02 | 0.47 ± 0.01 | 0.45 ± 0.01 | 0.44 ± 0.01"
+    },
+    {
+     "key": "gumminess",
+     "value": 14.79,
+     "unit": "N/cm2",
+     "quote": "Gumminess (N/cm2) | 14.79 ± 1.04 | 13.42 ± 1.22 | 12.83 ± 1.34 | 12.08 ± 1.57"
+    },
+    {
+     "key": "chewiness",
+     "value": 14.05,
+     "unit": "N/cm",
+     "quote": "Chewiness (N/cm) | 14.05 ± 0.82 a | 13.14 ± 0.78 ab | 11.75 ± 0.91 b | 9.46 ± 0.84 b"
+    }
+   ]
+  },
+  {
+   "id": "banerjee-2020/nugget-4pct-texture",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 3, Textural Parameters, column T4",
+   "record": {
+    "preparation": "steamed goat meat nugget with 4% enoki stem-waste powder replacing goat meat",
+    "instrument": "TA.XT2i/25, Stable Micro Systems",
+    "test_settings": "2 cm cube, two compressions, 80% of original height, 2 mm/s, P75 probe; ± is the standard error, n = 6",
+    "comparison_samples": "control nugget without enoki: 42.42 N/cm2"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 36.33,
+     "unit": "N/cm2",
+     "quote": "Hardness (N/cm2) | 42.42 ± 1.86 | 38.40 ± 1.92 | 36.33 ± 2.08 | 34.33 ± 2.12"
+    },
+    {
+     "key": "springiness",
+     "value": 0.83,
+     "unit": "cm",
+     "quote": "Springiness (cm) | 0.86 ± 0.01 | 0.84 ± 0.02 | 0.83 ± 0.02 | 0.83 ± 0.02"
+    },
+    {
+     "key": "cohesiveness",
+     "value": 0.45,
+     "unit": "",
+     "quote": "Cohesiveness | 0.48 ± 0.02 | 0.47 ± 0.01 | 0.45 ± 0.01 | 0.44 ± 0.01"
+    },
+    {
+     "key": "gumminess",
+     "value": 12.83,
+     "unit": "N/cm2",
+     "quote": "Gumminess (N/cm2) | 14.79 ± 1.04 | 13.42 ± 1.22 | 12.83 ± 1.34 | 12.08 ± 1.57"
+    },
+    {
+     "key": "chewiness",
+     "value": 11.75,
+     "unit": "N/cm",
+     "quote": "Chewiness (N/cm) | 14.05 ± 0.82 a | 13.14 ± 0.78 ab | 11.75 ± 0.91 b | 9.46 ± 0.84 b"
+    }
+   ]
+  },
+  {
+   "id": "banerjee-2020/nugget-6pct-texture",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 3, Textural Parameters, column T6",
+   "record": {
+    "preparation": "steamed goat meat nugget with 6% enoki stem-waste powder replacing goat meat",
+    "instrument": "TA.XT2i/25, Stable Micro Systems",
+    "test_settings": "2 cm cube, two compressions, 80% of original height, 2 mm/s, P75 probe; ± is the standard error, n = 6",
+    "comparison_samples": "control nugget without enoki: 42.42 N/cm2"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 34.33,
+     "unit": "N/cm2",
+     "quote": "Hardness (N/cm2) | 42.42 ± 1.86 | 38.40 ± 1.92 | 36.33 ± 2.08 | 34.33 ± 2.12"
+    },
+    {
+     "key": "springiness",
+     "value": 0.83,
+     "unit": "cm",
+     "quote": "Springiness (cm) | 0.86 ± 0.01 | 0.84 ± 0.02 | 0.83 ± 0.02 | 0.83 ± 0.02"
+    },
+    {
+     "key": "cohesiveness",
+     "value": 0.44,
+     "unit": "",
+     "quote": "Cohesiveness | 0.48 ± 0.02 | 0.47 ± 0.01 | 0.45 ± 0.01 | 0.44 ± 0.01"
+    },
+    {
+     "key": "gumminess",
+     "value": 12.08,
+     "unit": "N/cm2",
+     "quote": "Gumminess (N/cm2) | 14.79 ± 1.04 | 13.42 ± 1.22 | 12.83 ± 1.34 | 12.08 ± 1.57"
+    },
+    {
+     "key": "chewiness",
+     "value": 9.46,
+     "unit": "N/cm",
+     "quote": "Chewiness (N/cm) | 14.05 ± 0.82 a | 13.14 ± 0.78 ab | 11.75 ± 0.91 b | 9.46 ± 0.84 b"
+    }
+   ]
+  },
+  {
+   "id": "banerjee-2020/control-panel",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 4, column Control",
+   "record": {
+    "preparation": "goat meat nugget, no enoki, warmed in a microwave",
+    "panel_size": "n = 30 in the table; number of people not stated",
+    "panel_type": "not stated",
+    "scale_min": "1",
+    "scale_max": "8",
+    "scale_words": "1 extremely poor, 8 excellent",
+    "comparison_samples": "control and nuggets with 2, 4 and 6% enoki stem powder; ± is the standard error"
+   },
+   "rows": [
+    {
+     "key": "appearance",
+     "value": 7.03,
+     "unit": "",
+     "quote": "Appearance | 7.03 ± 0.12 | 7.07 ± 0.10 | 7.00 ± 0.14 | 6.94 ± 0.12"
+    },
+    {
+     "key": "texture",
+     "value": 6.88,
+     "unit": "",
+     "quote": "Texture | 6.88 ± 0.13 | 6.92 ± 0.16 | 7.01 ± 0.10 | 6.96 ± 0.14"
+    },
+    {
+     "key": "flavour",
+     "value": 6.84,
+     "unit": "",
+     "quote": "Flavor | 6.84 ± 0.10 | 6.90 ± 0.18 | 6.86 ± 0.16 | 6.80 ± 0.14"
+    },
+    {
+     "key": "juiciness",
+     "value": 6.74,
+     "unit": "",
+     "quote": "Juiciness | 6.74 ± 0.11 | 6.89 ± 0.13 | 6.98 ± 0.12 | 6.95 ± 0.12"
+    },
+    {
+     "key": "overall_acceptability",
+     "value": 6.87,
+     "unit": "",
+     "quote": "Overall acceptability | 6.87 ± 0.14 | 6.90 ± 0.16 | 6.98 ± 0.18 | 6.84 ± 0.20"
+    }
+   ]
+  },
+  {
+   "id": "banerjee-2020/nugget-4pct-panel",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 4, column T4",
+   "record": {
+    "preparation": "goat meat nugget with 4% enoki stem-waste powder, warmed in a microwave",
+    "panel_size": "n = 30 in the table; number of people not stated",
+    "panel_type": "not stated",
+    "scale_min": "1",
+    "scale_max": "8",
+    "scale_words": "1 extremely poor, 8 excellent",
+    "comparison_samples": "control and nuggets with 2, 4 and 6% enoki stem powder; ± is the standard error"
+   },
+   "rows": [
+    {
+     "key": "appearance",
+     "value": 7.0,
+     "unit": "",
+     "quote": "Appearance | 7.03 ± 0.12 | 7.07 ± 0.10 | 7.00 ± 0.14 | 6.94 ± 0.12"
+    },
+    {
+     "key": "texture",
+     "value": 7.01,
+     "unit": "",
+     "quote": "Texture | 6.88 ± 0.13 | 6.92 ± 0.16 | 7.01 ± 0.10 | 6.96 ± 0.14"
+    },
+    {
+     "key": "flavour",
+     "value": 6.86,
+     "unit": "",
+     "quote": "Flavor | 6.84 ± 0.10 | 6.90 ± 0.18 | 6.86 ± 0.16 | 6.80 ± 0.14"
+    },
+    {
+     "key": "juiciness",
+     "value": 6.98,
+     "unit": "",
+     "quote": "Juiciness | 6.74 ± 0.11 | 6.89 ± 0.13 | 6.98 ± 0.12 | 6.95 ± 0.12"
+    },
+    {
+     "key": "overall_acceptability",
+     "value": 6.98,
+     "unit": "",
+     "quote": "Overall acceptability | 6.87 ± 0.14 | 6.90 ± 0.16 | 6.98 ± 0.18 | 6.84 ± 0.20"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "banerjee-2020/study",
+   "field": "analogue_study",
+   "value": "Goat meat nuggets with 2, 4 or 6% enoki stem powder in place of some meat: taste scores did not differ, and chewiness fell as more was added",
+   "record": {
+    "product_type": "meat nugget with part of the meat replaced",
+    "form_used": "dried, ground stem waste from an enoki plant",
+    "inclusion_level": "2, 4 and 6%, with goat meat cut from 71% to 69, 67 and 65%",
+    "main_result": "Hardness 42.42 N/cm2 without enoki and 34.33 with 6%, not a significant change; chewiness 14.05 and 9.46 N/cm, a significant drop"
+   },
+   "quote": "Although various textural parameters like hardness, springiness, cohesiveness, and gumminess of the nuggets decreased slightly, the reduction was not statistically significant. However, the chewiness of treated nuggets decreased significantly (p < 0.05) with an increased level of mushroom powder addition. … Again, the inclusion of MSW did not negatively affect the color and sensory attributes of treated meat nuggets.",
+   "locator": "Section 3.4; Abstract; Tables 1 and 3"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Moisture 12.9, Table 2",
+   "why": "printed inside a dry matter table, where it cannot belong"
+  }
+ ]
+}

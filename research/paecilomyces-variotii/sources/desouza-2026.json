@@ -1,0 +1,233 @@
+{
+ "source": {
+  "id": "desouza-2026",
+  "kind": "journal",
+  "authors": "de Souza RBMDS, Fernandes EL, Santos LNA, da Silva Lima L, Silva HL, de Oliveira SG, Félix AP",
+  "year": 2026,
+  "title": "Effects of a single-cell protein source from Paecilomyces variotii on diet digestibility and palatability and intestinal functionality of adult dogs",
+  "venue": "Frontiers in Veterinary Science",
+  "doi": "10.3389/fvets.2026.1787800",
+  "url": "https://doi.org/10.3389/fvets.2026.1787800",
+  "access": "full_text",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13292639/",
+  "funding": "FS Fueling Sustainability, São Paulo, Brazil, which also provided the material"
+ },
+ "sets": [
+  {
+   "id": "desouza-2026/composition",
+   "kind": "composition",
+   "material": "biomass_ingredient",
+   "basis": "dry_weight",
+   "locator": "Table 3, SCP column",
+   "record": {
+    "strain_or_product": "PEKILO, P. variotii KCL-24, Enifer (pet food trial material; growth medium not stated)",
+    "protein_method": "not stated: manufacturer's data (Enifer)",
+    "nitrogen_factor": "not stated"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 657.5,
+     "unit": "g/kg",
+     "quote": "Crude protein 657.50"
+    },
+    {
+     "key": "fat",
+     "value": 37.2,
+     "unit": "g/kg",
+     "quote": "Ether extract 37.20"
+    },
+    {
+     "key": "fibre",
+     "value": 229.4,
+     "unit": "g/kg",
+     "quote": "Total dietary fiber 229.40"
+    },
+    {
+     "key": "ash",
+     "value": 75,
+     "unit": "g/kg",
+     "quote": "Ash 75.00"
+    },
+    {
+     "key": "calcium",
+     "value": 0.4,
+     "unit": "g/kg",
+     "quote": "Calcium 0.40"
+    },
+    {
+     "key": "phosphorus",
+     "value": 16.2,
+     "unit": "g/kg",
+     "quote": "Phosphorous 16.20"
+    }
+   ]
+  },
+  {
+   "id": "desouza-2026/amino-acids",
+   "kind": "amino_acids",
+   "material": "biomass_ingredient",
+   "basis": "dry_weight",
+   "locator": "Table 3, SCP column, amino acids",
+   "record": {
+    "strain_or_product": "PEKILO, P. variotii KCL-24, Enifer (pet food trial material; growth medium not stated)",
+    "hydrolysis_method": "not stated: manufacturer's data (Enifer)"
+   },
+   "rows": [
+    {
+     "key": "aspartic_acid",
+     "value": 47.6,
+     "unit": "g/kg",
+     "quote": "Aspartic acid 47.60"
+    },
+    {
+     "key": "glutamic_acid",
+     "value": 60.26,
+     "unit": "g/kg",
+     "quote": "Glutamic acid 60.26"
+    },
+    {
+     "key": "serine",
+     "value": 25.6,
+     "unit": "g/kg",
+     "quote": "Serine 25.60"
+    },
+    {
+     "key": "glycine",
+     "value": 28.35,
+     "unit": "g/kg",
+     "quote": "Glycine 28.35"
+    },
+    {
+     "key": "histidine",
+     "value": 11.82,
+     "unit": "g/kg",
+     "quote": "Histidine 11.82"
+    },
+    {
+     "key": "arginine",
+     "value": 39.1,
+     "unit": "g/kg",
+     "quote": "Arginine 39.10"
+    },
+    {
+     "key": "threonine",
+     "value": 25.18,
+     "unit": "g/kg",
+     "quote": "Threonine 25.18"
+    },
+    {
+     "key": "alanine",
+     "value": 34.06,
+     "unit": "g/kg",
+     "quote": "Alanine 34.06"
+    },
+    {
+     "key": "proline",
+     "value": 20.11,
+     "unit": "g/kg",
+     "quote": "Proline 20.11"
+    },
+    {
+     "key": "tyrosine",
+     "value": 17.76,
+     "unit": "g/kg",
+     "quote": "Tyrosine 17.76"
+    },
+    {
+     "key": "valine",
+     "value": 26.33,
+     "unit": "g/kg",
+     "quote": "Valine 26.33"
+    },
+    {
+     "key": "methionine",
+     "value": 8.69,
+     "unit": "g/kg",
+     "quote": "Methionine 8.69"
+    },
+    {
+     "key": "cysteine",
+     "value": 4.11,
+     "unit": "g/kg",
+     "quote": "Cystine 4.11"
+    },
+    {
+     "key": "isoleucine",
+     "value": 21.97,
+     "unit": "g/kg",
+     "quote": "Isoleucine 21.97"
+    },
+    {
+     "key": "leucine",
+     "value": 38.31,
+     "unit": "g/kg",
+     "quote": "Leucine 38.31"
+    },
+    {
+     "key": "phenylalanine",
+     "value": 21.79,
+     "unit": "g/kg",
+     "quote": "Phenylalanine 21.79"
+    },
+    {
+     "key": "lysine",
+     "value": 39.25,
+     "unit": "g/kg",
+     "quote": "Lysine 39.25"
+    },
+    {
+     "key": "total",
+     "value": 470.25,
+     "unit": "g/kg",
+     "quote": "Total aminoacids sum 470.25"
+    }
+   ]
+  },
+  {
+   "id": "desouza-2026/digestibility-dogs",
+   "kind": "protein_quality",
+   "material": "biomass_ingredient",
+   "basis": "not_applicable",
+   "locator": "Table 9, crude protein",
+   "record": {
+    "strain_or_product": "PEKILO, P. variotii KCL-24, Enifer (pet food trial material; growth medium not stated)",
+    "reference_pattern": "not applicable",
+    "age_group": "not applicable (animal feed trial)",
+    "digestibility_method": "apparent total tract digestibility, total faecal collection, substitution method with 20 % test ingredient",
+    "subjects": "adult Beagle dogs, six per diet, a pet food trial",
+    "funding": "FS Fueling Sustainability"
+   },
+   "rows": [
+    {
+     "key": "digestibility",
+     "value": 83.9,
+     "unit": "%",
+     "quote": "Crude protein 83.9 ± 1.26"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "desouza-2026/mycotoxins",
+   "field": "safety_note",
+   "value": "The maker's own data for this ingredient list fumonisins (B1 + B2) at 520 mcg/kg, deoxynivalenol at 150 mcg/kg and ochratoxin at 2.01 mcg/kg dry matter; aflatoxins, T-2 toxin and zearalenone were below the limit of quantification",
+   "record": {
+    "material": "biomass_ingredient, PEKILO (Enifer), manufacturer's data"
+   },
+   "quote": "Total aflatoxins (B1 + B2 + G1 + G2) <2.00 (LQ2) | Fumonisins (B1 + B2) 520.00 | Deoxynivalenol 150.00 | Ochratoxin 2.01 | Trichothecenes (T-2) <25.00 (LQ2) | Zearalenone <20.00 (LQ2) … 1 Manufacturer’s data (Enifer, Espoo, Finland). 2 LQ, Limit of quantification.",
+   "locator": "Table 3, mycotoxin rows and footnote 1"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Standard error 1.26 on protein digestibility",
+   "why": "It is a standard error, not a standard deviation, so it stays in the quote only."
+  },
+  {
+   "what": "Palatability: first choice and intake ratio",
+   "why": "Dogs choosing between feeds, not a human sensory panel."
+  }
+ ]
+}

@@ -1,0 +1,326 @@
+{
+  "reader": "second reader (blind verification)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5610804/fullTextXML",
+  "sets": {
+    "zied-2017/whole-immature": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "A. subrufescens strain ABL 99/30",
+        "protein_method": "Kjeldahl, total nitrogen x 4.38",
+        "nitrogen_factor": "4.38"
+      },
+      "rows": {
+        "protein": {
+          "value": 31.4,
+          "unit": "%",
+          "quote": "Imm. Wh. Mush. | 10.01bc | 89.99b | 7.17b | 31.40b | 7.93b | 5.40c | 1.80c | 58.87d | 53.47d | 357.03c | 15.06ab | 36.21b | 21.15c | 7.21a | 7.95ab"
+        },
+        "ash": {
+          "value": 7.93,
+          "unit": "%",
+          "quote": "Imm. Wh. Mush. | 10.01bc | 89.99b | 7.17b | 31.40b | 7.93b | 5.40c | 1.80c | 58.87d | 53.47d | 357.03c | 15.06ab | 36.21b | 21.15c | 7.21a | 7.95ab"
+        },
+        "fibre": {
+          "value": 5.4,
+          "unit": "%",
+          "quote": "Imm. Wh. Mush. | 10.01bc | 89.99b | 7.17b | 31.40b | 7.93b | 5.40c | 1.80c | 58.87d | 53.47d | 357.03c | 15.06ab | 36.21b | 21.15c | 7.21a | 7.95ab"
+        },
+        "fat": {
+          "value": 1.8,
+          "unit": "%",
+          "quote": "Imm. Wh. Mush. | 10.01bc | 89.99b | 7.17b | 31.40b | 7.93b | 5.40c | 1.80c | 58.87d | 53.47d | 357.03c | 15.06ab | 36.21b | 21.15c | 7.21a | 7.95ab"
+        },
+        "carbohydrate": {
+          "value": 58.87,
+          "unit": "%",
+          "quote": "Imm. Wh. Mush. | 10.01bc | 89.99b | 7.17b | 31.40b | 7.93b | 5.40c | 1.80c | 58.87d | 53.47d | 357.03c | 15.06ab | 36.21b | 21.15c | 7.21a | 7.95ab"
+        },
+        "energy": {
+          "value": 357.03,
+          "unit": "kcal 100 g−1 DM",
+          "quote": "Imm. Wh. Mush. | 10.01bc | 89.99b | 7.17b | 31.40b | 7.93b | 5.40c | 1.80c | 58.87d | 53.47d | 357.03c | 15.06ab | 36.21b | 21.15c | 7.21a | 7.95ab"
+        }
+      }
+    },
+    "zied-2017/whole-mature": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "A. subrufescens strain ABL 99/30",
+        "protein_method": "Kjeldahl, total nitrogen x 4.38",
+        "nitrogen_factor": "4.38"
+      },
+      "rows": {
+        "protein": {
+          "value": 26.67,
+          "unit": "%",
+          "quote": "Mat. Wh. Mush. | 9.37d | 90.18b | 6.09c | 26.67c | 7.52c | 5.78a | 2.56b | 62.80c | 57.02c | 360.64b | 13.94bc | 35.94b | 22.00bc | 6.80ab | 7.25bc"
+        },
+        "ash": {
+          "value": 7.52,
+          "unit": "%",
+          "quote": "Mat. Wh. Mush. | 9.37d | 90.18b | 6.09c | 26.67c | 7.52c | 5.78a | 2.56b | 62.80c | 57.02c | 360.64b | 13.94bc | 35.94b | 22.00bc | 6.80ab | 7.25bc"
+        },
+        "fibre": {
+          "value": 5.78,
+          "unit": "%",
+          "quote": "Mat. Wh. Mush. | 9.37d | 90.18b | 6.09c | 26.67c | 7.52c | 5.78a | 2.56b | 62.80c | 57.02c | 360.64b | 13.94bc | 35.94b | 22.00bc | 6.80ab | 7.25bc"
+        },
+        "fat": {
+          "value": 2.56,
+          "unit": "%",
+          "quote": "Mat. Wh. Mush. | 9.37d | 90.18b | 6.09c | 26.67c | 7.52c | 5.78a | 2.56b | 62.80c | 57.02c | 360.64b | 13.94bc | 35.94b | 22.00bc | 6.80ab | 7.25bc"
+        },
+        "carbohydrate": {
+          "value": 62.8,
+          "unit": "%",
+          "quote": "Mat. Wh. Mush. | 9.37d | 90.18b | 6.09c | 26.67c | 7.52c | 5.78a | 2.56b | 62.80c | 57.02c | 360.64b | 13.94bc | 35.94b | 22.00bc | 6.80ab | 7.25bc"
+        },
+        "energy": {
+          "value": 360.64,
+          "unit": "kcal 100 g−1 DM",
+          "quote": "Mat. Wh. Mush. | 9.37d | 90.18b | 6.09c | 26.67c | 7.52c | 5.78a | 2.56b | 62.80c | 57.02c | 360.64b | 13.94bc | 35.94b | 22.00bc | 6.80ab | 7.25bc"
+        }
+      }
+    },
+    "zied-2017/cap-immature": {
+      "material": "cap",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "A. subrufescens strain ABL 99/30",
+        "protein_method": "Kjeldahl, total nitrogen x 4.38",
+        "nitrogen_factor": "4.38"
+      },
+      "rows": {
+        "protein": {
+          "value": 36.83,
+          "unit": "%",
+          "quote": "Imm. Pilei | 9.88c | 90.12b | 8.41a | 36.83a | 8.44a | 5.39c | 1.76c | 52.97f | 47.58f | 352.27d | 17.37a | 41.29a | 23.92ab | 7.15ab | 10.32a"
+        },
+        "ash": {
+          "value": 8.44,
+          "unit": "%",
+          "quote": "Imm. Pilei | 9.88c | 90.12b | 8.41a | 36.83a | 8.44a | 5.39c | 1.76c | 52.97f | 47.58f | 352.27d | 17.37a | 41.29a | 23.92ab | 7.15ab | 10.32a"
+        },
+        "fibre": {
+          "value": 5.39,
+          "unit": "%",
+          "quote": "Imm. Pilei | 9.88c | 90.12b | 8.41a | 36.83a | 8.44a | 5.39c | 1.76c | 52.97f | 47.58f | 352.27d | 17.37a | 41.29a | 23.92ab | 7.15ab | 10.32a"
+        },
+        "fat": {
+          "value": 1.76,
+          "unit": "%",
+          "quote": "Imm. Pilei | 9.88c | 90.12b | 8.41a | 36.83a | 8.44a | 5.39c | 1.76c | 52.97f | 47.58f | 352.27d | 17.37a | 41.29a | 23.92ab | 7.15ab | 10.32a"
+        },
+        "carbohydrate": {
+          "value": 52.97,
+          "unit": "%",
+          "quote": "Imm. Pilei | 9.88c | 90.12b | 8.41a | 36.83a | 8.44a | 5.39c | 1.76c | 52.97f | 47.58f | 352.27d | 17.37a | 41.29a | 23.92ab | 7.15ab | 10.32a"
+        },
+        "energy": {
+          "value": 352.27,
+          "unit": "kcal 100 g−1 DM",
+          "quote": "Imm. Pilei | 9.88c | 90.12b | 8.41a | 36.83a | 8.44a | 5.39c | 1.76c | 52.97f | 47.58f | 352.27d | 17.37a | 41.29a | 23.92ab | 7.15ab | 10.32a"
+        }
+      }
+    },
+    "zied-2017/cap-mature": {
+      "material": "cap",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "A. subrufescens strain ABL 99/30",
+        "protein_method": "Kjeldahl, total nitrogen x 4.38",
+        "nitrogen_factor": "4.38"
+      },
+      "rows": {
+        "protein": {
+          "value": 31.1,
+          "unit": "%",
+          "quote": "Mat. Pilei | 8.81e | 91.19a | 7.10b | 31.10b | 8.04b | 5.73ab | 3.12a | 57.75e | 52.02e | 360.82b | 16.13ab | 42.35a | 26.22a | 6.99ab | 9.22ab"
+        },
+        "ash": {
+          "value": 8.04,
+          "unit": "%",
+          "quote": "Mat. Pilei | 8.81e | 91.19a | 7.10b | 31.10b | 8.04b | 5.73ab | 3.12a | 57.75e | 52.02e | 360.82b | 16.13ab | 42.35a | 26.22a | 6.99ab | 9.22ab"
+        },
+        "fibre": {
+          "value": 5.73,
+          "unit": "%",
+          "quote": "Mat. Pilei | 8.81e | 91.19a | 7.10b | 31.10b | 8.04b | 5.73ab | 3.12a | 57.75e | 52.02e | 360.82b | 16.13ab | 42.35a | 26.22a | 6.99ab | 9.22ab"
+        },
+        "fat": {
+          "value": 3.12,
+          "unit": "%",
+          "quote": "Mat. Pilei | 8.81e | 91.19a | 7.10b | 31.10b | 8.04b | 5.73ab | 3.12a | 57.75e | 52.02e | 360.82b | 16.13ab | 42.35a | 26.22a | 6.99ab | 9.22ab"
+        },
+        "carbohydrate": {
+          "value": 57.75,
+          "unit": "%",
+          "quote": "Mat. Pilei | 8.81e | 91.19a | 7.10b | 31.10b | 8.04b | 5.73ab | 3.12a | 57.75e | 52.02e | 360.82b | 16.13ab | 42.35a | 26.22a | 6.99ab | 9.22ab"
+        },
+        "energy": {
+          "value": 360.82,
+          "unit": "kcal 100 g−1 DM",
+          "quote": "Mat. Pilei | 8.81e | 91.19a | 7.10b | 31.10b | 8.04b | 5.73ab | 3.12a | 57.75e | 52.02e | 360.82b | 16.13ab | 42.35a | 26.22a | 6.99ab | 9.22ab"
+        }
+      }
+    },
+    "zied-2017/stem-immature": {
+      "material": "stem",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "A. subrufescens strain ABL 99/30",
+        "protein_method": "Kjeldahl, total nitrogen x 4.38",
+        "nitrogen_factor": "4.38"
+      },
+      "rows": {
+        "protein": {
+          "value": 24.55,
+          "unit": "%",
+          "quote": "Imm. Stipes | 10.17b | 89.83bc | 5.61d | 24.55d | 7.29d | 5.41bc | 1.85c | 66.31b | 60.90b | 363.03ab | 12.16cd | 29.82c | 17.66d | 7.29a | 4.98cd"
+        },
+        "ash": {
+          "value": 7.29,
+          "unit": "%",
+          "quote": "Imm. Stipes | 10.17b | 89.83bc | 5.61d | 24.55d | 7.29d | 5.41bc | 1.85c | 66.31b | 60.90b | 363.03ab | 12.16cd | 29.82c | 17.66d | 7.29a | 4.98cd"
+        },
+        "fibre": {
+          "value": 5.41,
+          "unit": "%",
+          "quote": "Imm. Stipes | 10.17b | 89.83bc | 5.61d | 24.55d | 7.29d | 5.41bc | 1.85c | 66.31b | 60.90b | 363.03ab | 12.16cd | 29.82c | 17.66d | 7.29a | 4.98cd"
+        },
+        "fat": {
+          "value": 1.85,
+          "unit": "%",
+          "quote": "Imm. Stipes | 10.17b | 89.83bc | 5.61d | 24.55d | 7.29d | 5.41bc | 1.85c | 66.31b | 60.90b | 363.03ab | 12.16cd | 29.82c | 17.66d | 7.29a | 4.98cd"
+        },
+        "carbohydrate": {
+          "value": 66.31,
+          "unit": "%",
+          "quote": "Imm. Stipes | 10.17b | 89.83bc | 5.61d | 24.55d | 7.29d | 5.41bc | 1.85c | 66.31b | 60.90b | 363.03ab | 12.16cd | 29.82c | 17.66d | 7.29a | 4.98cd"
+        },
+        "energy": {
+          "value": 363.03,
+          "unit": "kcal 100 g−1 DM",
+          "quote": "Imm. Stipes | 10.17b | 89.83bc | 5.61d | 24.55d | 7.29d | 5.41bc | 1.85c | 66.31b | 60.90b | 363.03ab | 12.16cd | 29.82c | 17.66d | 7.29a | 4.98cd"
+        }
+      }
+    },
+    "zied-2017/stem-mature": {
+      "material": "stem",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "A. subrufescens strain ABL 99/30",
+        "protein_method": "Kjeldahl, total nitrogen x 4.38",
+        "nitrogen_factor": "4.38"
+      },
+      "rows": {
+        "protein": {
+          "value": 18.91,
+          "unit": "%",
+          "quote": "Mat. Stipes | 10.50a | 89.50c | 4.32e | 18.91e | 6.68e | 5.94a | 1.59c | 72.82a | 66.88a | 364.91a | 10.10d | 24.69d | 14.58e | 6.54b | 3.71d"
+        },
+        "ash": {
+          "value": 6.68,
+          "unit": "%",
+          "quote": "Mat. Stipes | 10.50a | 89.50c | 4.32e | 18.91e | 6.68e | 5.94a | 1.59c | 72.82a | 66.88a | 364.91a | 10.10d | 24.69d | 14.58e | 6.54b | 3.71d"
+        },
+        "fibre": {
+          "value": 5.94,
+          "unit": "%",
+          "quote": "Mat. Stipes | 10.50a | 89.50c | 4.32e | 18.91e | 6.68e | 5.94a | 1.59c | 72.82a | 66.88a | 364.91a | 10.10d | 24.69d | 14.58e | 6.54b | 3.71d"
+        },
+        "fat": {
+          "value": 1.59,
+          "unit": "%",
+          "quote": "Mat. Stipes | 10.50a | 89.50c | 4.32e | 18.91e | 6.68e | 5.94a | 1.59c | 72.82a | 66.88a | 364.91a | 10.10d | 24.69d | 14.58e | 6.54b | 3.71d"
+        },
+        "carbohydrate": {
+          "value": 72.82,
+          "unit": "%",
+          "quote": "Mat. Stipes | 10.50a | 89.50c | 4.32e | 18.91e | 6.68e | 5.94a | 1.59c | 72.82a | 66.88a | 364.91a | 10.10d | 24.69d | 14.58e | 6.54b | 3.71d"
+        },
+        "energy": {
+          "value": 364.91,
+          "unit": "kcal 100 g−1 DM",
+          "quote": "Mat. Stipes | 10.50a | 89.50c | 4.32e | 18.91e | 6.68e | 5.94a | 1.59c | 72.82a | 66.88a | 364.91a | 10.10d | 24.69d | 14.58e | 6.54b | 3.71d"
+        }
+      }
+    },
+    "zied-2017/moisture-immature": {
+      "material": "fruiting_body",
+      "basis": "fresh_weight",
+      "record": {
+        "strain_or_product": "A. subrufescens strain ABL 99/30",
+        "protein_method": "Kjeldahl, total nitrogen x 4.38",
+        "nitrogen_factor": "4.38"
+      },
+      "rows": {
+        "moisture": {
+          "value": 89.99,
+          "unit": "%",
+          "quote": "Imm. Wh. Mush. | 10.01bc | 89.99b | 7.17b | 31.40b | 7.93b | 5.40c | 1.80c | 58.87d | 53.47d | 357.03c | 15.06ab | 36.21b | 21.15c | 7.21a | 7.95ab"
+        }
+      }
+    },
+    "zied-2017/moisture-mature": {
+      "material": "fruiting_body",
+      "basis": "fresh_weight",
+      "record": {
+        "strain_or_product": "A. subrufescens strain ABL 99/30",
+        "protein_method": "Kjeldahl, total nitrogen x 4.38",
+        "nitrogen_factor": "4.38"
+      },
+      "rows": {
+        "moisture": {
+          "value": 90.18,
+          "unit": "%",
+          "quote": "Mat. Wh. Mush. | 9.37d | 90.18b | 6.09c | 26.67c | 7.52c | 5.78a | 2.56b | 62.80c | 57.02c | 360.64b | 13.94bc | 35.94b | 22.00bc | 6.80ab | 7.25bc"
+        }
+      }
+    },
+    "zied-2017/size-immature": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "A. subrufescens strain ABL 99/30",
+        "conditions": "immature; second flush; 50 mushrooms per stage; wheat straw and chicken manure compost, climate-controlled chamber",
+        "method": "not stated (approximate diameters)"
+      },
+      "rows": {
+        "cap_diameter": {
+          "min": 30,
+          "max": 55,
+          "unit": "mm",
+          "quote": "The immature mushrooms had the pilei with approximately 30 to 55 mm of diameter and the mature mushroom had the pilei with approximately 60 to 100 mm of diameter (Figures 1(b) and 1(c))."
+        }
+      }
+    },
+    "zied-2017/size-mature": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "A. subrufescens strain ABL 99/30",
+        "conditions": "mature, with immature spores; second flush; 50 mushrooms per stage; wheat straw and chicken manure compost, climate-controlled chamber",
+        "method": "not stated (approximate diameters)"
+      },
+      "rows": {
+        "cap_diameter": {
+          "min": 60,
+          "max": 100,
+          "unit": "mm",
+          "quote": "The immature mushrooms had the pilei with approximately 30 to 55 mm of diameter and the mature mushroom had the pilei with approximately 60 to 100 mm of diameter (Figures 1(b) and 1(c))."
+        }
+      }
+    }
+  },
+  "facts": {
+    "zied-2017/young-veil": {
+      "found": true,
+      "value": "Immature mushrooms have closed caps with the veil not broken (\"without lamella break\")",
+      "quote": "blue arrow refers to immature mushrooms with closed pilei without lamella break",
+      "agrees": true
+    }
+  }
+}

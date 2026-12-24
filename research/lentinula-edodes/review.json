@@ -1,0 +1,131 @@
+{
+  "rejected": {
+    "clark-2022/fermented-child": "Not a score for shiitake. The protein tested is pea and rice protein fermented by shiitake mycelium, and FDA's letter on this maker's pea and rice ingredient (fda-grn-848) puts shiitake mycelium below 0.1%; filed here, the site would show it as the PDCAAS and DIAAS of Lentinula edodes.",
+    "clark-2022/fermented-adult": "Not a score for shiitake. The protein tested is pea and rice protein fermented by shiitake mycelium, and FDA's letter on this maker's pea and rice ingredient (fda-grn-848) puts shiitake mycelium below 0.1%; filed here, the site would show it as the PDCAAS and DIAAS of Lentinula edodes.",
+    "clark-2022/fermented-limiting": "Not a limiting amino acid of shiitake: it describes pea and rice protein fermented by shiitake mycelium.",
+    "cuptapun-2010/pdcaas": "The reference pattern is contradictory: the methods name FAO/WHO/UNU 1985 for a 2-5 year old child, but the score of 0.60 was worked out with the FAO/WHO 1972 pattern (tryptophan 6 out of 10), so neither the score nor the PDCAAS of 0.38 has a safe pattern.",
+    "cuptapun-2010/amino-acids#methionine_cysteine": "The paper contradicts itself: 60 mg/g would be 1.71 times the pattern, yet the text blames poor rat growth on a deficiency of sulphur amino acids; it is also more than twice the value behind the score in zhang-2024-prunings (25.03).",
+    "mau-2021/fresh-cap-free-amino-acids#methionine": "Not believable: 5.14 mg/g of free methionine is about 50 times the 0.10 mg/g in zhang-2021-drying, and more than all the methionine, free and bound, in zhang-2024-prunings (0.44 g/100 g). The same table finds none in the stem, which points to a wrongly named peak.",
+    "mau-2021/fresh-stem-free-amino-acids#tryptophan": "Not believable: 3.48 mg/g of free tryptophan is 13 times the cap value in the same table and 17 to 35 times the whole mushroom in tabata-2006 (0.10 and 0.20). The paper does not explain it, and a wrongly named peak is likely.",
+    "oh-2025/mycelium-90-texture#springiness": "The unit cannot be right: the paper prints %, but its own gumminess and chewiness only work out if this number is a plain ratio, so showing it as a percentage would be a hundred times too low.",
+    "oh-2025/mycelium-90-texture#cohesiveness": "The unit cannot be right: the paper prints %, but its own gumminess and chewiness only work out if this number is a plain ratio, so showing it as a percentage would be a hundred times too low.",
+    "oh-2025/mycelium-50-texture#springiness": "The unit cannot be right: the paper prints %, but its own gumminess and chewiness only work out if this number is a plain ratio, so showing it as a percentage would be a hundred times too low.",
+    "oh-2025/mycelium-50-texture#cohesiveness": "The unit cannot be right: the paper prints %, but its own gumminess and chewiness only work out if this number is a plain ratio, so showing it as a percentage would be a hundred times too low.",
+    "oh-2025/mycelium-20-texture#springiness": "The unit cannot be right: the paper prints %, but its own gumminess and chewiness only work out if this number is a plain ratio, so showing it as a percentage would be a hundred times too low.",
+    "oh-2025/mycelium-20-texture#cohesiveness": "The unit cannot be right: the paper prints %, but its own gumminess and chewiness only work out if this number is a plain ratio, so showing it as a percentage would be a hundred times too low."
+  },
+  "notes": [
+    "clark-2022: if the owner decides to show these scores, the label already starts 'Pea and rice protein fermented by shiitake mycelium, not shiitake protein', because the site cuts the text at the first bracket. Never show them as the PDCAAS or DIAAS of shiitake.",
+    "PROTEIN QUALITY: no PDCAAS or DIAAS for shiitake itself passes, and the page should say so. What remains is one rat study, one test-tube digestibility and one chemical score.",
+    "DISAGREEMENT, digestibility in cuptapun-2010: 52.16% in rats and 63.69% in the test tube, for the same boiled and dried mushroom. Show the rat value first; the paper also quotes 76.3% from an older rat study that is not in our files.",
+    "DISAGREEMENT, limiting amino acid: cuptapun-2010 names tryptophan, while zhang-2024-prunings and yu-2023 name methionine + cysteine but did not measure tryptophan. So tryptophan is not ruled out by the other two, and mushroom and mycelium must be kept apart.",
+    "cuptapun-2010: the species is safe for these rows, because the paper names the mushroom both 'Hoom mushroom or Shitake' and Lentinus edodes; the doubt in the oyster mushroom review was about another Thai name. The limiting amino acid stays because the pattern actually used is recorded and tryptophan has the lowest score in Table 5.",
+    "DISAGREEMENT, protein: tabata-2006 gives 18.15% (sawdust) and 15.55% (logs) of dry weight with factor 4.53, and mau-2021 gives 18.5% (cap) and 15.5% (stem) with factor 4.38. reis-2012 gives only 0.89 g per 100 g fresh at 79.78% moisture, which is far lower on a dry basis; do not use it as the headline.",
+    "DISAGREEMENT, water in fresh shiitake: 92.56% and 91.32% in tabata-2006, 79.78% in reis-2012. The reis-2012 mushrooms were retail packs and may have dried in store, so all their fresh-weight values depend on that lower water content.",
+    "DISAGREEMENT, 5'-GMP: mau-2021 finds 1.76 mg/g in fresh caps and 1.14 in fresh stems, tabata-2006 only 0.51 and 0.58 in oven-dried whole mushrooms. The part, the drying and the method all differ.",
+    "UMAMI: the scores in mau-2021 are calculated correctly from its free amino acids and nucleotides, but nobody tasted anything. In chun-2020-lexicon trained tasters gave shiitake broth only 0.5 to 1.5 out of 15 for umami, and 2.7 to 3.9 for bitter, so do not present the calculated score as a taste.",
+    "mau-2021, blanching: five minutes in boiling water cuts the calculated umami score from 315 to 30.4 in caps and from 106 to 56.3 in stems. Keep fresh and blanched apart; blanched is the only cooked form on file with a protein, fat and ash table.",
+    "mau-2021/fresh-stem-free-amino-acids: 'not detected' for methionine and tyrosine is doubtful, because the same column has an unbelievable tryptophan value. Do not say that stems lack these amino acids.",
+    "Free amino acids (mau-2021, tabata-2006, zhang-2021-drying) affect taste. They are not the amino acid profile of the protein and must not share a chart with cuptapun-2010 or yu-2023.",
+    "zhang-2021-drying: use with care, because three other tables or rows in this paper were left out as impossible or unclear. The glutamic acid values kept here (2.76 to 3.33 mg/g) fit tabata-2006 (3.03 and 5.07).",
+    "chun-2020-lexicon: the tasters scored broth, not the mushroom, and the broths differ in strength: 200 g fresh, 30 g dried or 10 g powder per litre. The scores do not show whether fresh, dried or powdered shiitake tastes stronger gram for gram.",
+    "chun-2020-patties: this is a pork product with 4% shiitake powder and a panel of five giving one agreed score. It shows what the powder does in meat, not how a meat-free product tastes.",
+    "DISAGREEMENT inside chun-2020-patties: the conclusion says pork identity did not change with added shiitake, but Table 3 falls from 7.0 to 5.0 at 4% and 3.0 at 6%. Our summary rightly leaves that claim out.",
+    "oh-2025: hardness, gumminess and chewiness agree with each other. The deviations for gumminess and chewiness are almost as large as the values in the 90% sausage, so treat small differences as noise.",
+    "oh-2025 and oh-2026 use similar instruments, but hardness must not be compared between them: the slices and cubes differ in size. Their sensory scales also differ (1 to 10, and 9 points with no stated start), so they must not share an axis.",
+    "oh-2026/st1-composition: nearly all of the 23.77% protein comes from soy and wheat gluten, not from the 15% wet mycelium. Never show it as shiitake protein.",
+    "oh-2026/mycelium-composition: 5.1% protein is for wet mycelium with 81% water, and its nitrogen factor is not stated. The 5.4 in the same paper is for the sausages and must not be attached to it.",
+    "yuan-2021: the product is mostly soy protein with 15% shiitake powder, and the authors chose another mushroom. Hardness (83.17 g) was read with a 4 mm probe and must not be compared with other studies.",
+    "guo-2023: aroma differs strongly between two strains, so no single aroma stands for shiitake stems. The samples were fresh and held at 55 °C; they do not describe dried or cooked shiitake.",
+    "DISAGREEMENT, size: elsebaaly-2024 has caps of 5.3 cm on stems 3.2 cm long and 0.9 cm thick; mau-2021 has caps of 38.37 mm on stems 21.19 mm long and 11.27 mm thick, picked for small size. A 3D model should take cap and stem from one study and name it.",
+    "looney-2021: the spore and cap details are Pegler's from 1983, repeated in a paper about another species, and each record says so. Gill depth, gill spacing and the stem's surface have no source on file.",
+    "nette-2026: one patient's case with a short review, enough for a warning but not for how often it happens. 145 °C is hotter than boiling water, so the paper gives no support for calling boiled or blanched shiitake safe from this rash.",
+    "APPROVALS: eu-2023, fda-grn-848, fda-grn-1125 and fsanz-2025 concern pea or rice protein fermented by shiitake mycelium, and each value says so. An FDA 'no questions' letter is not an FDA approval, and the page should keep the letter's own words.",
+    "eu-2017 is the only clearance on file for something made from shiitake alone, and it is a watery extract for small doses, not a protein. No regulator on file has cleared shiitake mycelium as a protein food.",
+    "fsanz-2025: the report says the change takes effect on gazettal, and no gazette notice is in our files. The remark on the fruiting body's long history of use is correctly filed as a note, not an approval.",
+    "PRODUCTS: the Fable pages say shiitake and give no Latin name; shiitake is the common name of L. edodes in gbif-2537743, so the link is fair but the page should show it. The Fable claims about firmer stems are the maker's own, not a measurement.",
+    "LADDER, composition: solid proof from tabata-2006, mau-2021 and reis-2012 for the mushroom, with cuptapun-2010 for amino acids. For mycelium there is yu-2023 (amino acids) and one line in oh-2026.",
+    "LADDER, tested: real proof from oh-2025, a meat-free sausage with up to 90% wet mycelium. In oh-2026, yuan-2021, hisham-2025 and chun-2020-patties shiitake is a minor ingredient, and the last is a pork product.",
+    "LADDER, approved: proof is narrow. It rests on the EU extract and on shiitake mycelium used to ferment pea and rice protein, so the page must not read as a clearance of shiitake protein.",
+    "LADDER, on sale: proof from fable-riblet-2026 (72% mushroom, sold through distributors) and fable-faq-2026 (made from shiitake stems). Both are made from the mushroom; no shiitake mycelium food on sale is on file.",
+    "REMOVED, pans-2026 (Pan's Original Mushroom Jerky): the first reader and the reviewer opened the page and saw a price and a cart button, but the citation checker and the last reader were refused (HTTP 429) every time. It can come back once both can open it.",
+    "CORRECTIONS after review: the reviewer's wording changes for hisham-2025, oh-2025, chun-2020-patties, chun-2020-lexicon, fda-grn-848, nette-2026, zhang-2024-prunings, yu-2023 and reis-2012 were applied. No measured value changed.",
+    "CORRECTIONS from the readers: looney-2021 spore shape is now a comparison; the guo-2023 sulphur share (32.2 and 42.9%) was dropped because the paper's own figure shows it for the cap flesh only; clark-2022, hisham-2025 and looney-2021 funding was corrected; the five-year limit in eu-2023 and the product types of the Fable pages were reworded."
+  ],
+  "cautions": {
+    "eu-2017/mycelial-extract": {
+      "note": "A watery extract taken in small amounts, not a protein food.",
+      "ladder": false
+    },
+    "eu-2023/fermented-protein": {
+      "note": "The protein is from pea or rice. Shiitake mycelium only ferments it.",
+      "ladder": false
+    },
+    "fda-grn-848/grn-848": {
+      "note": "The protein is from pea or rice. Shiitake mycelium only ferments it.",
+      "ladder": false
+    },
+    "fda-grn-1125/grn-1125": {
+      "note": "The protein is from pea or rice. Shiitake mycelium only ferments it.",
+      "ladder": false
+    },
+    "fsanz-2025/processing-aid": {
+      "note": "Cleared for making another protein, not as a food itself.",
+      "ladder": false
+    },
+    "cuptapun-2010/rat-assay": {
+      "note": "In the same rat test, casein scored 2.50 for protein efficiency against shiitake's 1.29."
+    },
+    "cuptapun-2010/limiting": {
+      "note": "Two other papers name methionine + cysteine, but they did not measure tryptophan."
+    },
+    "reis-2012/shiitake-fresh": {
+      "note": "These retail packs held less water than other papers report (79.78% against about 92%), so they may have dried in store."
+    },
+    "oh-2026/st1-composition": {
+      "note": "Nearly all this protein comes from soy and wheat gluten, not from the mycelium."
+    },
+    "oh-2026/mycelium-composition": {
+      "note": "Wet mycelium, 81% water. The paper does not say how protein was counted."
+    },
+    "yuan-2021/texture-le": {
+      "note": "Mostly soy protein, with 15% shiitake powder. Do not compare this hardness with other studies."
+    },
+    "oh-2025/mycelium-90-texture": {
+      "note": "The spread for gumminess and chewiness is almost as large as the values, so small differences mean little."
+    },
+    "chun-2020-lexicon/fresh-broth": {
+      "note": "Tasters scored broth, not the mushroom, and the three broths differ in strength."
+    },
+    "chun-2020-lexicon/dried-broth": {
+      "note": "Tasters scored broth, not the mushroom, and the three broths differ in strength."
+    },
+    "chun-2020-lexicon/powder-broth": {
+      "note": "Tasters scored broth, not the mushroom, and the three broths differ in strength."
+    },
+    "chun-2020-patties/patty-4": {
+      "note": "A pork patty with 4% shiitake powder. Five trained tasters agreed one score between them."
+    },
+    "chun-2020-patties/patty": {
+      "note": "A pork product, not a meat-free one."
+    },
+    "nette-2026/heat": {
+      "note": "145 °C is hotter than boiling water, so this does not show that boiled shiitake is safe from the rash."
+    },
+    "fable-faq-2026/stems": {
+      "note": "The firmer texture is the maker's claim. We found no published measurement."
+    },
+    "mau-2021/blanched-cap-nucleotides": {
+      "note": "The umami score is worked out from chemistry. Nobody tasted these samples."
+    },
+    "mau-2021/fresh-cap-nucleotides": {
+      "note": "The umami score is worked out from chemistry. Nobody tasted these samples."
+    },
+    "mau-2021/fresh-stem-nucleotides": {
+      "note": "The umami score is worked out from chemistry. Nobody tasted these samples."
+    },
+    "mau-2021/blanched-stem-nucleotides": {
+      "note": "The umami score is worked out from chemistry. Nobody tasted these samples."
+    }
+  }
+}

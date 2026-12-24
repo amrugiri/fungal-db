@@ -1,0 +1,157 @@
+{
+ "source": {
+  "id": "ge-2015-flammulina",
+  "kind": "journal",
+  "authors": "Ge ZW, Liu XB, Zhao K, Yang ZL",
+  "year": 2015,
+  "title": "Species diversity of Flammulina in China: new varieties and a new record",
+  "venue": "Mycosystema 34(4), 589-603",
+  "doi": "10.13346/j.mycosystema.150080",
+  "url": "https://manu40.magtech.com.cn/Jwxb/CN/10.13346/j.mycosystema.150080",
+  "access": "full_text",
+  "read_at": "https://manu40.magtech.com.cn/Jwxb/CN/PDF/10.13346/j.mycosystema.150080",
+  "funding": "National Basic Research Program of China (2014CB138305); National Natural Science Foundation of China (31270074)"
+ },
+ "sets": [
+  {
+   "id": "ge-2015-flammulina/spores",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "p. 598, description of F. velutipes var. filiformis: spores and basidia",
+   "record": {
+    "strain_or_product": "F. velutipes var. filiformis (now F. filiformis), collections from China including the type, HKAS 83890",
+    "conditions": "fruiting bodies collected in China; the type is from Kunming Botanical Garden, Yunnan",
+    "method": "description of the new variety; sizes outside the usual range are in brackets in the paper"
+   },
+   "rows": [
+    {
+     "key": "spore_length",
+     "min": 5.5,
+     "max": 7.5,
+     "unit": "µm",
+     "quote": "Basidiospores (Fig. 5a) [52/3/3] 5.5–7.5(8) × 2.5–3.5µm (x = 6.63 ± 0.74 × 3.02 ± 0.27µm), Q = (1.83) 1.86–2.4(2.6) (Q = 2.20 ± 0.22), ellipsoid to oblong ellipsoid, smooth, hyaline, thin-walled"
+    },
+    {
+     "key": "spore_width",
+     "min": 2.5,
+     "max": 3.5,
+     "unit": "µm",
+     "quote": "Basidiospores (Fig. 5a) [52/3/3] 5.5–7.5(8) × 2.5–3.5µm (x = 6.63 ± 0.74 × 3.02 ± 0.27µm), Q = (1.83) 1.86–2.4(2.6) (Q = 2.20 ± 0.22), ellipsoid to oblong ellipsoid, smooth, hyaline, thin-walled"
+    },
+    {
+     "key": "basidium_length",
+     "min": 22,
+     "max": 27,
+     "unit": "µm",
+     "quote": "Basidia (Fig. 5b) 22–27 × 4–5.5µm, narrowly clavate, hyaline, thin-walled, 4-spored"
+    },
+    {
+     "key": "basidium_width",
+     "min": 4,
+     "max": 5.5,
+     "unit": "µm",
+     "quote": "Basidia (Fig. 5b) 22–27 × 4–5.5µm, narrowly clavate, hyaline, thin-walled, 4-spored"
+    }
+   ]
+  },
+  {
+   "id": "ge-2015-flammulina/wild-form",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "p. 598, description of F. velutipes var. filiformis: cap and stem",
+   "record": {
+    "strain_or_product": "F. velutipes var. filiformis (now F. filiformis), collections from China including the type, HKAS 83890",
+    "conditions": "fruiting bodies collected in China; the type is from Kunming Botanical Garden, Yunnan",
+    "method": "description of the new variety; sizes outside the usual range are in brackets in the paper"
+   },
+   "rows": [
+    {
+     "key": "cap_diameter",
+     "min": 1.5,
+     "max": 4.5,
+     "unit": "cm",
+     "quote": "Pileus 1.5–4.5cm in diam., convex to applanate"
+    },
+    {
+     "key": "stem_length",
+     "min": 1.5,
+     "max": 8,
+     "unit": "cm",
+     "quote": "Stipe central, 1.5–8 × 0.2–0.6cm, subcylindrical, subequal to slightly attenuate upward, whitish near the apex, becoming brown to dark brown downward, densely covered with brown velvety hairs."
+    },
+    {
+     "key": "stem_diameter",
+     "min": 0.2,
+     "max": 0.6,
+     "unit": "cm",
+     "quote": "Stipe central, 1.5–8 × 0.2–0.6cm, subcylindrical, subequal to slightly attenuate upward, whitish near the apex, becoming brown to dark brown downward, densely covered with brown velvety hairs."
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "ge-2015-flammulina/cultivated",
+   "field": "synonym",
+   "value": "Flammulina velutipes var. filiformis. Several cultivated strains commonly used in China were all found to belong to it",
+   "record": {},
+   "quote": "In this study we have included several cultivated strains that are commonly used in Flammulina industry in China and found that these strains are all F. velutipes var. filiformis (Fig. 3, clade C).",
+   "locator": "Discussion, paragraph on cultivated strains"
+  },
+  {
+   "id": "ge-2015-flammulina/ccmssc",
+   "field": "strain",
+   "value": "Six strains, CCMSSC04549, 04550, 04551, 04553, 04554 and 04555, examined and listed under F. velutipes var. filiformis",
+   "record": {
+    "collection": "China Center for Mushroom Spawn Standards and Control (CCMSSC)",
+    "number": "CCMSSC04549, CCMSSC04550, CCMSSC04551, CCMSSC04553, CCMSSC04554, CCMSSC04555",
+    "used_for": "not stated in the list"
+   },
+   "quote": "China Center for Mushroom Spawn Standards and Control, strain CCMSSC04549, CCMSSC04550, CCMSSC04551, CCMSSC04553, CCMSSC04554, CCMSSC04555.",
+   "locator": "pp. 598-599, Additional material examined, under F. velutipes var. filiformis"
+  },
+  {
+   "id": "ge-2015-flammulina/stem-hairs",
+   "field": "morphology",
+   "value": "Whitish near the top, brown to dark brown below, densely covered with brown velvety hairs",
+   "record": {
+    "structure": "stem"
+   },
+   "quote": "Stipe central, 1.5–8 × 0.2–0.6cm, subcylindrical, subequal to slightly attenuate upward, whitish near the apex, becoming brown to dark brown downward, densely covered with brown velvety hairs.",
+   "locator": "p. 598, description of F. velutipes var. filiformis"
+  },
+  {
+   "id": "ge-2015-flammulina/gills",
+   "field": "morphology",
+   "value": "Notched where they meet the stem, crowded, yellowish or cream, with two to three tiers of shorter gills between",
+   "record": {
+    "structure": "gills"
+   },
+   "quote": "Lamellae emarginately adnate, crowded, yellowish or cream, edge even; lamellulae 2–3 tires.",
+   "locator": "p. 598, description of F. velutipes var. filiformis"
+  },
+  {
+   "id": "ge-2015-flammulina/cap",
+   "field": "morphology",
+   "value": "Convex to flat, smooth and shiny, sticky when wet",
+   "record": {
+    "structure": "cap"
+   },
+   "quote": "convex to applanate; surface smooth, shining, greasy, center brown to yellowish brown, elsewhere ochraceous brown or brownish, yellowish, cream to nearly white, hygrophanous, subviscid to viscid when wet, margin (2–3mm) transparently sulcate",
+   "locator": "p. 598, description of F. velutipes var. filiformis"
+  },
+  {
+   "id": "ge-2015-flammulina/spore-shape",
+   "field": "morphology",
+   "value": "Ellipsoid to oblong ellipsoid, smooth, colourless, thin-walled",
+   "record": {
+    "structure": "spores"
+   },
+   "quote": "Basidiospores (Fig. 5a) [52/3/3] 5.5–7.5(8) × 2.5–3.5µm (x = 6.63 ± 0.74 × 3.02 ± 0.27µm), Q = (1.83) 1.86–2.4(2.6) (Q = 2.20 ± 0.22), ellipsoid to oblong ellipsoid, smooth, hyaline, thin-walled",
+   "locator": "p. 598, description of F. velutipes var. filiformis"
+  }
+ ],
+ "rejected": []
+}

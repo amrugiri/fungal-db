@@ -1,0 +1,142 @@
+{
+ "reader": "second reader (blind verification)",
+ "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9786600/fullTextXML",
+ "sets": {
+  "yue-2022/white-light-composition": {
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "record": {
+    "strain_or_product": "P. eryngii test strain \"Fengyuan No.2\", Anhui Fengyuan Food Co., Bengbu, China; white light (CK) treatment, 4500 K",
+    "protein_method": "Kjeldahl",
+    "nitrogen_factor": "4.38"
+   },
+   "rows": {
+    "protein": {
+     "value": 15.96,
+     "unit": "g/100 g",
+     "quote": "White light | 5.35 ± 0.10 c | 15.96 ± 0.42 a | 13.27 ± 0.06 b"
+    }
+   },
+   "record_agrees": true
+  },
+  "yue-2022/white-light-amino-acids": {
+   "material": "fruiting_body",
+   "basis": "per_100g_protein",
+   "record": {
+    "strain_or_product": "P. eryngii test strain \"Fengyuan No.2\", Anhui Fengyuan Food Co., Bengbu, China; white light (CK) treatment, 4500 K",
+    "hydrolysis_method": "acid hydrolysis"
+   },
+   "rows": {
+    "valine": {
+     "value": 3.48,
+     "unit": "%",
+     "quote": "Val | 3.48 ± 0.03 e"
+    },
+    "methionine": {
+     "value": 2.25,
+     "unit": "%",
+     "quote": "Met | 2.25 ± 0.02 c"
+    },
+    "isoleucine": {
+     "value": 2.71,
+     "unit": "%",
+     "quote": "Ile | 2.71 ± 0.02 e"
+    },
+    "leucine": {
+     "value": 4.69,
+     "unit": "%",
+     "quote": "Leu | 4.69 ± 0.00 d"
+    },
+    "lysine": {
+     "value": 4.43,
+     "unit": "%",
+     "quote": "Lys | 4.43 ± 0.00 d"
+    },
+    "phenylalanine": {
+     "value": 2.88,
+     "unit": "%",
+     "quote": "Phe | 2.88 ± 0.02 e"
+    },
+    "threonine": {
+     "value": 3.16,
+     "unit": "%",
+     "quote": "Thr | 3.16 ± 0.00 e"
+    },
+    "aspartic_acid": {
+     "value": 5.44,
+     "unit": "%",
+     "quote": "Asp | 5.44 ± 0.00 d"
+    },
+    "tyrosine": {
+     "value": 1.49,
+     "unit": "%",
+     "quote": "Tyr | 1.49 ± 0.05 c"
+    },
+    "serine": {
+     "value": 2.76,
+     "unit": "%",
+     "quote": "Ser | 2.76 ± 0.00 c"
+    },
+    "glutamic_acid": {
+     "value": 10.73,
+     "unit": "%",
+     "quote": "Glu | 10.73 ± 0.11 b"
+    },
+    "proline": {
+     "value": 2.7,
+     "unit": "%",
+     "quote": "Pro | 2.70 ± 0.07 e"
+    },
+    "glycine": {
+     "value": 3.17,
+     "unit": "%",
+     "quote": "Gly | 3.17 ± 0.02 c"
+    },
+    "alanine": {
+     "value": 4.04,
+     "unit": "%",
+     "quote": "Ala | 4.04 ± 0.05 d"
+    },
+    "histidine": {
+     "value": 1.29,
+     "unit": "%",
+     "quote": "His | 1.29 ± 0.03 c"
+    },
+    "arginine": {
+     "value": 2.85,
+     "unit": "%",
+     "quote": "Arg | 2.85 ± 0.09 c"
+    }
+   },
+   "record_agrees": true
+  },
+  "yue-2022/white-light-eaai": {
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "record": {
+    "strain_or_product": "P. eryngii test strain \"Fengyuan No.2\", Anhui Fengyuan Food Co., Bengbu, China; white light (CK) treatment, 4500 K",
+    "reference_pattern": "FAO/WHO Model (last column of Table 6)",
+    "age_group": "not stated",
+    "digestibility_method": "not stated",
+    "subjects": "not stated",
+    "funding": "Science & Technology Program of Hebei (grant no. 22327215D and no. 22326411D); Plan for Anhui Major Provincial Science & Technology Project (202203a06020002)"
+   },
+   "rows": {
+    "essential_amino_acid_index": {
+     "value": 80.16,
+     "unit": "%",
+     "quote": "EAAI | 80.16 | 87.36 | 96.43 | 88.60 | 85.71"
+    }
+   },
+   "record_agrees": true
+  }
+ },
+ "facts": {
+  "yue-2022/limiting": {
+   "found": true,
+   "value": "Authors: leucine first limiting, isoleucine second. Table 6 against the FAO/WHO column gives the same order except under red light, where isoleucine (3.35 of 4.00) is just below leucine (5.91 of 7.04). Tryptophan and cysteine do not appear in the paper",
+   "quote": "The first limiting amino acid was leucine and the second limiting amino acid was isoleucine. … Ile | 2.71 ± 0.02 e | 3.01 ± 0.03 c | 3.35 ± 0.04 a | 3.13 ± 0.06 b | 2.86 ± 0.14 d | 4.00 … Leu | 4.69 ± 0.00 d | 5.10 ± 0.08 c | 5.91 ± 0.03 a | 5.50 ± 0.06 b | 4.65 ± 0.07 d | 7.04",
+   "agrees": true
+  }
+ }
+}

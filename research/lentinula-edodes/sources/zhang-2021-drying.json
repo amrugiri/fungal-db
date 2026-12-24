@@ -1,0 +1,117 @@
+{
+ "source": {
+  "id": "zhang-2021-drying",
+  "kind": "journal",
+  "authors": "Zhang L, Dong X, Feng X, Ibrahim SA, Huang W, Liu Y",
+  "year": 2021,
+  "title": "Effects of Drying Process on the Volatile and Non-Volatile Flavor Compounds of Lentinula edodes",
+  "venue": "Foods",
+  "doi": "10.3390/foods10112836",
+  "url": "https://doi.org/10.3390/foods10112836",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8622265/fullTextXML",
+  "funding": "Natural Science Foundation of China (31601434); Agricultural Science and Technology Innovation Center of Hubei Province; Hubei Agriculture Research System"
+ },
+ "sets": [
+  {
+   "id": "zhang-2021-drying/fresh-umami",
+   "kind": "taste_compounds",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 3, column F, umami amino acids (basis: text of the section on free amino acids)",
+   "record": {
+    "method": "Free amino acids, amino acid analyser",
+    "sample": "Shiitake (cap and stem) from a market in Wuhan, China; fresh"
+   },
+   "rows": [
+    {
+     "key": "aspartic_acid",
+     "value": 0.56,
+     "unit": "mg/g",
+     "quote": "Umami Taste Amino Acids | Asp b | 0.56 ± 0.01 B | 1.57 ± 0.001 A | 0.10 ± 0.01 C | 0.10 ± 0.001 C",
+     "sd": 0.01
+    },
+    {
+     "key": "glutamic_acid",
+     "value": 3.33,
+     "unit": "mg/g",
+     "quote": "Glu | 3.33 ± 0.02 A | 2.40 ± 0.001 C | 3.26 ± 0.01 A | 2.76 ± 0.003 B",
+     "sd": 0.02
+    }
+   ]
+  },
+  {
+   "id": "zhang-2021-drying/hot-air-dried-umami",
+   "kind": "taste_compounds",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 3, column HAD, umami amino acids (basis: text of the section on free amino acids)",
+   "record": {
+    "method": "Free amino acids, amino acid analyser",
+    "sample": "Shiitake (cap and stem) from a market in Wuhan, China; hot-air dried at 50 °C"
+   },
+   "rows": [
+    {
+     "key": "aspartic_acid",
+     "value": 0.1,
+     "unit": "mg/g",
+     "quote": "Umami Taste Amino Acids | Asp b | 0.56 ± 0.01 B | 1.57 ± 0.001 A | 0.10 ± 0.01 C | 0.10 ± 0.001 C",
+     "sd": 0.01
+    },
+    {
+     "key": "glutamic_acid",
+     "value": 3.26,
+     "unit": "mg/g",
+     "quote": "Glu | 3.33 ± 0.02 A | 2.40 ± 0.001 C | 3.26 ± 0.01 A | 2.76 ± 0.003 B",
+     "sd": 0.01
+    }
+   ]
+  },
+  {
+   "id": "zhang-2021-drying/sun-dried-umami",
+   "kind": "taste_compounds",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 3, column ND, umami amino acids (basis: text of the section on free amino acids)",
+   "record": {
+    "method": "Free amino acids, amino acid analyser",
+    "sample": "Shiitake (cap and stem) from a market in Wuhan, China; dried outdoors in sunlight for about 3 days"
+   },
+   "rows": [
+    {
+     "key": "aspartic_acid",
+     "value": 0.1,
+     "unit": "mg/g",
+     "quote": "Umami Taste Amino Acids | Asp b | 0.56 ± 0.01 B | 1.57 ± 0.001 A | 0.10 ± 0.01 C | 0.10 ± 0.001 C",
+     "sd": 0.001
+    },
+    {
+     "key": "glutamic_acid",
+     "value": 2.76,
+     "unit": "mg/g",
+     "quote": "Glu | 3.33 ± 0.02 A | 2.40 ± 0.001 C | 3.26 ± 0.01 A | 2.76 ± 0.003 B",
+     "sd": 0.003
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "rejected": [
+  {
+   "what": "Organic acids, Table 2",
+   "why": "Succinic acid of 645 mg/g and a total of 876 mg/g are impossible"
+  },
+  {
+   "what": "Threonine and the totals, Table 3",
+   "why": "Threonine of 14.89 mg/g is 6 to 17 times the values in mau-2021 and tabata-2006 and drives the total"
+  },
+  {
+   "what": "5'-Nucleotides, Table 4",
+   "why": "No basis is printed for this table"
+  },
+  {
+   "what": "Freeze-dried column",
+   "why": "Not a form sold to cooks as usual; fresh, hot-air and sun drying cover the question"
+  }
+ ]
+}

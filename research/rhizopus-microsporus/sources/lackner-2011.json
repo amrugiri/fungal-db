@@ -1,0 +1,39 @@
+{
+ "source": {
+  "id": "lackner-2011",
+  "kind": "review",
+  "authors": "Lackner G, Hertweck C",
+  "year": 2011,
+  "title": "Impact of Endofungal Bacteria on Infection Biology, Food Safety, and Drug Development",
+  "venue": "PLoS Pathogens 7(6), e1002096",
+  "doi": "10.1371/journal.ppat.1002096",
+  "url": "https://doi.org/10.1371/journal.ppat.1002096",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3128126/fullTextXML",
+  "funding": "No specific funding"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "lackner-2011/starter",
+   "field": "safety_note",
+   "value": "A tempe and sufu starter culture from Vietnam held R. microsporus with toxin-making bacteria inside it, and rhizoxin was produced during sufu fermentation",
+   "record": {
+    "material": "tempe and sufu starter culture, Vietnam"
+   },
+   "quote": "another Burkholderia–Rhizopus association was isolated from a tempe/sufu starter culture in Vietnam [1]. … It could be demonstrated that rhizoxin is indeed produced during sufu fermentation",
+   "locator": "Section on food safety"
+  },
+  {
+   "id": "lackner-2011/bacteria",
+   "field": "safety_note",
+   "value": "Rhizonin, first isolated from R. microsporus strain CBS 112285 (from groundnuts, Mozambique), is highly toxic for mammals; it is made by bacteria living inside the fungus",
+   "record": {
+    "material": "R. microsporus strain CBS 112285, not a tempeh strain"
+   },
+   "quote": "rhizonin (see Figure 1C), originally isolated from R. microsporus (CBS 112285) is produced by endobacteria as well … Rhizonin is a cyclopeptide, which is highly toxic for mammals. … the producing strain was found on ground nuts in Mozambique",
+   "locator": "Section on endobacteria as producers of mycotoxins and food safety"
+  }
+ ],
+ "rejected": []
+}

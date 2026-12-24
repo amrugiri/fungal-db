@@ -1,0 +1,49 @@
+{
+  "reader": "blind second reader (Claude)",
+  "read_at": "https://hb.diva-portal.org/smash/get/diva2:2010220/FULLTEXT01",
+  "sets": {},
+  "facts": {
+    "wimbasara-2025/burger-study": {
+      "found": true,
+      "value": "Burger patties made from R. oligosporus biomass with a spice premix, with and without binding agents",
+      "quote": "the addition of 10 % modified tapioca starch improved the patty structure, decreasing cooking loss by 46.05 %, while increasing hardness by 105.15 %, and chewiness by 83.55 %.",
+      "record": {
+        "product_type": "burger patty",
+        "form_used": "biomass from a 1,200 L airlift bioreactor, pressed, stored in a freezer, thawed and pressed again by hand (p. 3)",
+        "inclusion_level": "not stated",
+        "main_result": "10 % modified tapioca starch raised hardness (texture profile analysis) by 105.15 % and lowered cooking loss by 46.05 %"
+      },
+      "agrees": true
+    },
+    "wimbasara-2025/burger-texture": {
+      "found": true,
+      "value": "In their comments the panels named the fibrous and firm texture of the R. oligosporus patty as the most appealing feature",
+      "quote": "The panels also stated that the fibrous and firm texture of R. oligosporus patty was the most appealing feature.",
+      "record": {
+        "material": "test_product (R. oligosporus patty)",
+        "how_judged": "comment section of an online form, 60 nontrained consumer panels"
+      },
+      "agrees": true
+    },
+    "wimbasara-2025/burger-softness": {
+      "found": true,
+      "value": "Filamentous fungal biomass, as a general statement, is naturally soft, which makes it unlike the texture of authentic meat",
+      "quote": "the intrinsic texture of filamentous fungal biomass is naturally soft, rendering it dissimilar to the texture of authentic meat.",
+      "record": {
+        "material": "mycelium (filamentous fungal biomass in general)",
+        "how_judged": "authors' general statement in the introduction, not a measurement"
+      },
+      "agrees": true
+    },
+    "wimbasara-2025/scale": {
+      "found": true,
+      "value": "Grown in a 1,200 L airlift bioreactor on 30 g/L oat flour with 1.5 L cooking oil, at 35 °C for 48 h",
+      "quote": "Fermentation was performed at 35 °C for 48 h without pH modulation and aeration rate was 0.45 vvm.",
+      "record": {
+        "form": "fungal biomass (mycelium)",
+        "process": "submerged fermentation, 1,200 L airlift bioreactor (also called bubble column reactor), oat flour and cooking oil"
+      },
+      "agrees": true
+    }
+  }
+}

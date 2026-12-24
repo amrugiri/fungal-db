@@ -1,0 +1,62 @@
+{
+  "reader": "second reader, blind (Claude agent); facts re-read against the source, with the draft open, in a final wording read (Claude agent)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9563988/fullTextXML",
+  "sets": {
+    "gamarra-castillo-2022/burger": {
+      "material": "test_product",
+      "basis": "fresh_weight",
+      "record": {
+        "material": "test_product",
+        "basis": "fresh_weight",
+        "strain_or_product": "burger patty, QCR formulation (quinoa flour, CMC, beet extract) with 55.00% w/w mycoprotein from A. oryzae ATCC 10124; raw or cooked not stated for this table",
+        "protein_method": "Kjeldahl (AOAC)",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": {
+        "moisture": {
+          "value": 57.38,
+          "unit": "g",
+          "quote": "Moisture, Proportion 57.38 ± 2.166, Portion of 100g (g): 57.38"
+        },
+        "protein": {
+          "value": 13.13,
+          "unit": "g",
+          "quote": "Protein, Proportion 13.13 ± 0.625, Portion of 100g (g): 13.13"
+        },
+        "ash": {
+          "value": 8.85,
+          "unit": "g",
+          "quote": "Ash, Proportion 8.85 ± 0.634, Portion of 100g (g): 8.85"
+        }
+      }
+    },
+    "gamarra-castillo-2022/texture": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "material": "test_product",
+        "basis": "not_applicable",
+        "preparation": "QCR burger formulation (quinoa flour, CMC, beet extract; 55.00% mycoprotein), cooked 10 min per side in a non-stick pan to 75 °C internal, rested 15 min; 1 cm cube",
+        "instrument": "texture analyzer TA.HDplusC, Stable Micro Systems",
+        "test_settings": "axial compression, 35 mm flat adapter, 1 mm/min, 75% deformation, 5 g load",
+        "comparison_samples": "animal-derived burger meat (Deli Gourmet) control, cooked 66.68 ± 0.01 N; seven other fungal formulations"
+      },
+      "rows": {
+        "hardness": {
+          "value": 66.47,
+          "unit": "N",
+          "sd": 0.06,
+          "quote": "QCR, Hardness [N], Cooked: 66.47 ± 0.06"
+        }
+      }
+    }
+  },
+  "facts": {
+    "gamarra-castillo-2022/study": {
+      "found": true,
+      "value": "Eight barbecue-style patty formulas, each with 55.00% w/w A. oryzae ATCC 10124 biomass that had been heat-treated to reduce RNA and centrifuged, were compared with supermarket burger meat of animal origin. The formula with quinoa flour, carboxymethyl cellulose and beet extract (QCR) was preferred. Taste was profiled with an electronic tongue; a sensory analysis with consumers is left to future research.",
+      "quote": "Mycoprotein | Not required | 55.00% … Due to the great similarity between the QCR formulation and the control, it is concluded that the QCR formulation was the preferred formulation.",
+      "agrees": true
+    }
+  }
+}

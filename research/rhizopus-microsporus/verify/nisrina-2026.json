@@ -1,0 +1,104 @@
+{
+  "reader": "blind second reader (Claude)",
+  "read_at": "https://www.ijfsab.com/index.php/fsab/article/download/574/275/",
+  "sets": {
+    "nisrina-2026/nugget": {
+      "material": "test_product",
+      "basis": "fresh_weight",
+      "record": {
+        "strain_or_product": "breaded mycoprotein nugget, steamed 15 min, then coated with batter and breadcrumbs; 63-65% R. oligosporus mycoprotein (from Raprima tempeh starter) with white bread, onion, tapioca flour, corn starch and seasonings",
+        "protein_method": "micro-Kjeldahl",
+        "nitrogen_factor": "not stated",
+        "note": "crude fiber; whether the analysed nuggets were fried is not stated"
+      },
+      "rows": {
+        "moisture": {
+          "value": 50.17,
+          "unit": "%",
+          "sd": 0.29,
+          "quote": "Mycoprotein nugget 50.17 ± 0.29c 3.88 ± 0.52a 18.50 ± 0.08c 0.53 ± 0.04c 1.73 ± 0.25a 46.34 ± 1.77b"
+        },
+        "ash": {
+          "value": 3.88,
+          "unit": "%",
+          "sd": 0.52,
+          "quote": "Mycoprotein nugget 50.17 ± 0.29c 3.88 ± 0.52a 18.50 ± 0.08c 0.53 ± 0.04c 1.73 ± 0.25a 46.34 ± 1.77b"
+        },
+        "protein": {
+          "value": 18.5,
+          "unit": "%",
+          "sd": 0.08,
+          "quote": "Mycoprotein nugget 50.17 ± 0.29c 3.88 ± 0.52a 18.50 ± 0.08c 0.53 ± 0.04c 1.73 ± 0.25a 46.34 ± 1.77b"
+        },
+        "fibre": {
+          "value": 1.73,
+          "unit": "%",
+          "sd": 0.25,
+          "quote": "Mycoprotein nugget 50.17 ± 0.29c 3.88 ± 0.52a 18.50 ± 0.08c 0.53 ± 0.04c 1.73 ± 0.25a 46.34 ± 1.77b"
+        }
+      }
+    },
+    "nisrina-2026/nugget-digestibility": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "breaded mycoprotein nugget, steamed 15 min, then coated with batter and breadcrumbs; 63-65% R. oligosporus mycoprotein (from Raprima tempeh starter) with white bread, onion, tapioca flour, corn starch and seasonings",
+        "reference_pattern": "not applicable",
+        "age_group": "not applicable",
+        "digestibility_method": "in vitro, pepsin at pH 2, 37 °C for 6 h; no other enzyme",
+        "subjects": "none (in vitro)",
+        "funding": "Vetenskapsrådet, Sweden; Prototype Program, Directorate General of Higher Education, Research, and Technology, Indonesia"
+      },
+      "rows": {
+        "digestibility": {
+          "value": 46.34,
+          "unit": "%",
+          "sd": 1.77,
+          "quote": "Mycoprotein nugget 50.17 ± 0.29c 3.88 ± 0.52a 18.50 ± 0.08c 0.53 ± 0.04c 1.73 ± 0.25a 46.34 ± 1.77b"
+        }
+      }
+    },
+    "nisrina-2026/nugget-springiness": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "mycoprotein nuggets without binder and with sodium tripolyphosphate (0.1, 0.3%), methylcellulose (2, 4%) or modified tapioca starch (7, 10%)",
+        "instrument": "Texture Profile Analyzer, Ametek Lloyd TA1 Series",
+        "test_settings": "(2 × 2 × 1.5) cm3, compressed to 50% of the sample height, 0.50 mm/s, wait time 0.50 s, preload force 1 N, preload speed 300 mm/min",
+        "comparison_samples": "seven mycoprotein recipes compared with each other in Fig. 4C (no binder, and three binders at two levels each); no vegan or chicken nugget in this test"
+      },
+      "rows": {
+        "springiness": {
+          "min": 0.67,
+          "max": 0.68,
+          "unit": "not stated",
+          "quote": "the addition of binding agents did not significantly affect the springiness of mycoprotein nuggets, ranging between 0.67-0.68 (Fig. 4C)"
+        }
+      }
+    }
+  },
+  "facts": {
+    "nisrina-2026/nugget-study": {
+      "found": true,
+      "value": "Breaded nuggets were made with R. oligosporus mycoprotein",
+      "quote": "The overall liking of mycoprotein was comparable to vegan nugget, but remained lower than chicken nugget.",
+      "record": {
+        "product_type": "nugget, coated with batter and breadcrumbs",
+        "form_used": "fungal biomass from a 50 L stirred-tank reactor, washed, pressed and frozen; thawed and pressed again before use",
+        "inclusion_level": "63-65%",
+        "main_result": "overall liking comparable to the vegan nugget (soy protein isolate meat substitute) and lower than chicken; 10% modified tapioca starch gave the most significant increase in hardness and chewiness"
+      },
+      "agrees": true
+    },
+    "nisrina-2026/nugget-liking": {
+      "found": true,
+      "value": "Hedonic scores for each attribute (color, taste, hardness, cohesiveness, springiness, chewiness, overall liking) were comparable to the vegan nugget and significantly lower than the chicken nugget",
+      "quote": "the hedonic scores of mycoprotein nugget for each attribute were comparable to vegan nugget, but significantly lower than those of chicken nugget (Fig. 3).",
+      "record": {
+        "material": "test_product (mycoprotein nugget)",
+        "how_judged": "80 untrained panelists, 7-point hedonic scale from extremely dislike (1) to extremely like (7)"
+      },
+      "agrees": true
+    }
+  }
+}

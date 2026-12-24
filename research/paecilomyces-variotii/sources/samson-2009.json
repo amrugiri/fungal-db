@@ -1,0 +1,91 @@
+{
+ "source": {
+  "id": "samson-2009",
+  "kind": "journal",
+  "authors": "Samson RA, Houbraken J, Varga J, Frisvad JC",
+  "year": 2009,
+  "title": "Polyphasic taxonomy of the heat resistant ascomycete genus Byssochlamys and its Paecilomyces anamorphs",
+  "venue": "Persoonia",
+  "doi": "10.3767/003158509X418925",
+  "url": "https://doi.org/10.3767/003158509X418925",
+  "access": "full_text",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2789542/",
+  "funding": null
+ },
+ "sets": [
+  {
+   "id": "samson-2009/conidia",
+   "kind": "dimensions",
+   "material": "mycelium",
+   "basis": "not_applicable",
+   "locator": "Table 3, B. spectabilis row, conidial length column (printed as length × width)",
+   "record": {
+    "strain_or_product": "Byssochlamys spectabilis (P. variotii), several isolates",
+    "conditions": "asexual state examined on MEA and hay agar; the table does not say which medium or temperature the sizes come from",
+    "method": "micromorphological examination; the paper does not say how the range was built"
+   },
+   "rows": [
+    {
+     "key": "spore_length",
+     "min": 3.3,
+     "max": 6.1,
+     "unit": "µm",
+     "quote": "B. spectabilis | 3.3–6.1 × 1.5–4.4"
+    },
+    {
+     "key": "spore_width",
+     "min": 1.5,
+     "max": 4.4,
+     "unit": "µm",
+     "quote": "B. spectabilis | 3.3–6.1 × 1.5–4.4"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "samson-2009/synonym",
+   "field": "synonym",
+   "value": "Byssochlamys spectabilis, the name given to the sexual form",
+   "record": {},
+   "quote": "Byssochlamys spectabilis (Udagawa & Shoji Suzuki) Houbraken & Samson … Anamorph. Paecilomyces variotii Bainier",
+   "locator": "Taxonomy, Byssochlamys spectabilis"
+  },
+  {
+   "id": "samson-2009/viriditoxin",
+   "field": "safety_note",
+   "value": "All investigated isolates made viriditoxin; whether it is also made in food is unknown",
+   "record": {
+    "material": "mycelium, laboratory cultures of B. spectabilis (P. variotii) isolates"
+   },
+   "quote": "The extrolite viriditoxin was produced by all investigated isolates. Whether this extrolite is also produced in foodstuffs is unknown.",
+   "locator": "Taxonomy, Byssochlamys spectabilis, notes"
+  },
+  {
+   "id": "samson-2009/conidiophores",
+   "field": "morphology",
+   "value": "Conidiophores are irregularly branched; conidia are ellipsoidal or cylindrical with cut-off ends, often pale yellow-brown",
+   "record": {
+    "structure": "conidiophores and conidia"
+   },
+   "quote": "The conidiophores are irregularly branched and ellipsoidal and/or cylindrical; truncate conidia are formed, which are often pale yellow brown.",
+   "locator": "Taxonomy, Byssochlamys spectabilis"
+  },
+  {
+   "id": "samson-2009/hyphae",
+   "field": "morphology",
+   "value": "Fresh isolates often have broad, thick-walled hyphae",
+   "record": {
+    "structure": "hyphae"
+   },
+   "quote": "Often broad, thick-walled hyphae are present in fresh isolates.",
+   "locator": "Taxonomy, Byssochlamys spectabilis"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Ascospores 5.2–6.8 × 3.5–4.5 µm",
+   "why": "The fields hold one spore type, and the ascospores appear only when two mating types meet."
+  }
+ ]
+}

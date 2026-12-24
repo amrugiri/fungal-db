@@ -1,0 +1,49 @@
+{
+ "reader": "verifier (blind second reader)",
+ "read_at": "https://api.gbif.org/v1/species/9075265",
+ "sets": {},
+ "facts": {
+  "gbif-eryngii-2026/accepted-name": {
+   "found": true,
+   "value": "Pleurotus eryngii (DC.) Quél., status ACCEPTED",
+   "quote": "\"scientificName\":\"Pleurotus eryngii (DC.) Quél.\" … \"taxonomicStatus\":\"ACCEPTED\"",
+   "agrees": true
+  },
+  "gbif-eryngii-2026/kingdom": {
+   "found": true,
+   "value": "Fungi",
+   "quote": "\"kingdom\":\"Fungi\"",
+   "agrees": true
+  },
+  "gbif-eryngii-2026/phylum": {
+   "found": true,
+   "value": "Basidiomycota",
+   "quote": "\"phylum\":\"Basidiomycota\"",
+   "agrees": true
+  },
+  "gbif-eryngii-2026/class": {
+   "found": true,
+   "value": "Agaricomycetes",
+   "quote": "\"class\":\"Agaricomycetes\"",
+   "agrees": true
+  },
+  "gbif-eryngii-2026/order": {
+   "found": true,
+   "value": "Agaricales",
+   "quote": "\"order\":\"Agaricales\"",
+   "agrees": true
+  },
+  "gbif-eryngii-2026/family": {
+   "found": true,
+   "value": "Pleurotaceae",
+   "quote": "\"family\":\"Pleurotaceae\"",
+   "agrees": true
+  },
+  "gbif-eryngii-2026/genus": {
+   "found": true,
+   "value": "Pleurotus",
+   "quote": "\"genus\":\"Pleurotus\"",
+   "agrees": true
+  }
+ }
+}

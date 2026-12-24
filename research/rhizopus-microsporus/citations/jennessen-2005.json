@@ -1,0 +1,18 @@
+{
+  "id": "jennessen-2005",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": true,
+  "checked_at": "2026-12-23",
+  "findings": [
+    "Crossref: title agrees (Crossref carries HTML italics tags around Rhizopus microsporus), seven authors agree in order, J. Agric. Food Chem. 53(5), 1833-1840, issued 2005-02-12 online and 2005-03-01 in print. No difference.",
+    "Crossref has no update-to or updated-by on this DOI, and the query works?filter=updates:<doi> returns 0 records. No retraction, correction or expression of concern found.",
+    "read_at is a copy at wi.knaw.nl (Westerdijk Institute); the file contains the DOI 10.1021/jf048147n and the author name. I did not extract its title text.",
+    "Peer review: the ACS journal page returned 403 and was not read. Set true because this is an established publisher journal with a Crossref journal-article record."
+  ]
+}

@@ -1,0 +1,110 @@
+{
+ "source": {
+  "id": "yu-2023",
+  "kind": "journal",
+  "authors": "Yu CX, Zhang YR, Ren YF, Zhao Y, Song XX, Yang HL, Chen MJ",
+  "year": 2023,
+  "title": "Composition and contents of fatty acids and amino acids in the mycelia of Lentinula edodes",
+  "venue": "Food Science & Nutrition",
+  "doi": "10.1002/fsn3.3392",
+  "url": "https://doi.org/10.1002/fsn3.3392",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10345669/fullTextXML",
+  "funding": "China Agriculture Research System (CARS20)"
+ },
+ "sets": [
+  {
+   "id": "yu-2023/strain-18-amino-acids",
+   "kind": "amino_acids",
+   "material": "mycelium",
+   "basis": "per_g_protein",
+   "locator": "Table 4, column 18",
+   "record": {
+    "strain_or_product": "Strain 18, the main cultivated strain in Pingquan, Hebei; mycelium shaken 14 days in potato dextrose broth",
+    "hydrolysis_method": "6 mol/L HCl, 22-24 h; the acid could destroy tryptophan, so it was not detected",
+    "note": "The paper prints mg/g protein, but the numbers fit its total of 17 amino acids (21.62%), so protein here means the sum of the amino acids. The total covers the seven groups listed, without histidine and tryptophan."
+   },
+   "rows": [
+    {
+     "key": "threonine",
+     "value": 46.53,
+     "unit": "mg/g protein",
+     "quote": "Thr | 46.53 ± 0.13 | 50.32 ± 0.44 | 40 | 51",
+     "sd": 0.13
+    },
+    {
+     "key": "lysine",
+     "value": 88.2,
+     "unit": "mg/g protein",
+     "quote": "Lys | 88.20 ± 0.43 | 122.04 ± 2.93 | 55 | 64",
+     "sd": 0.43
+    },
+    {
+     "key": "leucine",
+     "value": 59.6,
+     "unit": "mg/g protein",
+     "quote": "Leu | 59.60 ± 0.09 | 52.97 ± 0.23 | 70 | 88",
+     "sd": 0.09
+    },
+    {
+     "key": "isoleucine",
+     "value": 28.88,
+     "unit": "mg/g protein",
+     "quote": "Ile | 28.88 ± 0.11 | 31.59 ± 0.83 | 40 | 66",
+     "sd": 0.11
+    },
+    {
+     "key": "methionine_cysteine",
+     "value": 22.84,
+     "unit": "mg/g protein",
+     "quote": "Met + Cys | 22.84 ± 0.61 | 31.88 ± 0.69 | 35 | 55",
+     "sd": 0.61
+    },
+    {
+     "key": "phenylalanine_tyrosine",
+     "value": 63.27,
+     "unit": "mg/g protein",
+     "quote": "Phe+Tyr | 63.27 ± 0.26 | 57.77 ± 0.81 | 60 | 100",
+     "sd": 0.26
+    },
+    {
+     "key": "valine",
+     "value": 48.6,
+     "unit": "mg/g protein",
+     "quote": "Val | 48.60 ± 0.04 | 51.81 ± 1.16 | 50 | 73",
+     "sd": 0.04
+    },
+    {
+     "key": "total_essential",
+     "value": 357.92,
+     "unit": "mg/g protein",
+     "quote": "Total | 357.92 ± 0.42 | 398.38 ± 4.52 | 350 | 497",
+     "sd": 0.42
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "yu-2023/limiting",
+   "field": "limiting_amino_acid",
+   "value": "Methionine + cysteine, in mycelium of strain 18; tryptophan was not measured",
+   "record": {
+    "reference_pattern": "WHO/FAO pattern as printed in Table 4: Thr 40, Lys 55, Leu 70, Ile 40, Met+Cys 35, Phe+Tyr 60, Val 50",
+    "material": "mycelium"
+   },
+   "quote": "According to the AAS values, Met + Cys was the first‐limiting amino acid in strain 18, while Leu was the first‐limiting amino acid in strain 18N44 (Table 5).",
+   "locator": "Section on amino acid scores, text on Table 5"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Table 2, amino acids in %",
+   "why": "The basis is not printed"
+  },
+  {
+   "what": "Strain 18N44",
+   "why": "A heat-tolerant mutant made by mutagenesis, with half the amino acids; it does not stand for the species"
+  }
+ ]
+}

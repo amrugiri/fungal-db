@@ -1,0 +1,138 @@
+{
+ "reader": "second reader (blind verification)",
+ "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10048080/fullTextXML",
+ "sets": {
+  "ketnawa-2023/amino-acids": {
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "record": {
+    "strain_or_product": "King Oyster (Pleurotus eryngii, KO) from Rayong mushroom farm and VV Biotec. Co., Ltd., Rayong, Thailand, distributed by the supermarket Makro, Chiang Rai; dried mushroom powder",
+    "hydrolysis_method": "not stated; in-house method TE-CH-372 based on the Official Journal of the European communities, L257/16, by amino acid analyzer technique"
+   },
+   "rows": {
+    "histidine": {
+     "value": 526.39,
+     "unit": "mg/100 g",
+     "quote": "Histidine | 526.39 | 726.05"
+    },
+    "isoleucine": {
+     "value": 858.9,
+     "unit": "mg/100 g",
+     "quote": "Isoleucine | 858.90 | 970.69"
+    },
+    "leucine": {
+     "value": 1617.33,
+     "unit": "mg/100 g",
+     "quote": "Leucine | 1617.33 | 1897.47"
+    },
+    "lysine": {
+     "value": 1329.64,
+     "unit": "mg/100 g",
+     "quote": "Lysine | 1329.64 | 1575.17"
+    },
+    "methionine": {
+     "value": 217.77,
+     "unit": "mg/100 g",
+     "quote": "Methionine | 217.77 | 287.18"
+    },
+    "phenylalanine": {
+     "value": 901.33,
+     "unit": "mg/100 g",
+     "quote": "Phenylalanine | 901.33 | 1275.33"
+    },
+    "threonine": {
+     "value": 1081.28,
+     "unit": "mg/100 g",
+     "quote": "Threonine | 1081.28 | 1367.32"
+    },
+    "tryptophan": {
+     "value": 261.18,
+     "unit": "mg/100 g",
+     "quote": "Tryptophan | 261.18 | 418.61"
+    },
+    "valine": {
+     "value": 1398.37,
+     "unit": "mg/100 g",
+     "quote": "Valine | 1398.37 | 1685.61"
+    },
+    "glutamic_acid": {
+     "value": 2855.36,
+     "unit": "mg/100 g",
+     "quote": "Glutamic acid | 2855.36 | 6302.33"
+    },
+    "aspartic_acid": {
+     "value": 1747.43,
+     "unit": "mg/100 g",
+     "quote": "Aspartic acid | 1747.43 | 2331.38"
+    },
+    "alanine": {
+     "value": 1700.02,
+     "unit": "mg/100 g",
+     "quote": "Alanine | 1700.02 | 2045.82"
+    },
+    "glycine": {
+     "value": 1084.61,
+     "unit": "mg/100 g",
+     "quote": "Glycine | 1084.61 | 1329.72"
+    },
+    "proline": {
+     "value": 890.07,
+     "unit": "mg/100 g",
+     "quote": "Proline | 890.07 | 1011.94"
+    },
+    "serine": {
+     "value": 1126.27,
+     "unit": "mg/100 g",
+     "quote": "Serine | 1126.27 | 1508.64"
+    },
+    "tyrosine": {
+     "value": 598.82,
+     "unit": "mg/100 g",
+     "quote": "Tyrosine | 598.82 | 830.67"
+    },
+    "arginine": {
+     "value": 907.38,
+     "unit": "mg/100 g",
+     "quote": "Arginine | 907.38 | 1217.31"
+    },
+    "cysteine": {
+     "value": null,
+     "text": "not detected",
+     "unit": "mg/100 g",
+     "quote": "Cystine | ND | ND … ND = not detected."
+    }
+   },
+   "record_agrees": true
+  },
+  "ketnawa-2023/sai-aua-acceptability": {
+   "material": "test_product",
+   "basis": "not_applicable",
+   "record": {
+    "preparation": "Soaked TVP-KO (80 wt%) mixed with Sai-aua chili paste (15 wt%) and seasoning (5 wt%), filled into cellulose casings, steamed for 5 min then grilled at 140 °C for 12 min; warmed at 140 °C for 5 min before assessment, cut into 1.5 cm slices",
+    "panel_size": "30",
+    "panel_type": "untrained panelists (15 females and 15 males, aged 18–65 years)",
+    "scale_min": "1",
+    "scale_max": "9",
+    "scale_words": "9-point hedonic scale; '9' corresponded to 'strongly like' and '1' corresponded to 'strongly dislike'",
+    "comparison_samples": "Sai-aua TVP-PH 5.20 ± 0.62; Sai-aua TVP-Com 4.20 ± 0.81; commercial plant-based Sai-aua 5.65 ± 0.26"
+   },
+   "rows": {
+    "overall_acceptability": {
+     "value": 5.95,
+     "unit": "score",
+     "sd": 0.93,
+     "quote": "Sai-aua TVP-KO gained the best overall acceptability, followed by Sai-aua TVP-PH and Sai-aua TVP-Com with the score of 5.95 ± 0.93, 5.20 ± 0.62, and 4.20 ± 0.81, respectively whereas 5.65 ± 0.26 for commercial plant-based Sai-aua (Figure 7)."
+    }
+   },
+   "record_agrees": true
+  }
+ },
+ "facts": {
+  "ketnawa-2023/extruded-tvp": {
+   "found": true,
+   "value": "Texturized vegetable protein with 30–35 g mushroom per 100 g mix, plus soy protein isolate, wheat flour or gluten, chickpea flour and oil, shaped by single-screw cold extrusion and oven dried; used in Sai-aua sausage, where the king oyster version scored highest of four; texture, juiciness and firmness need improving",
+   "quote": "Mushroom: Split gill/King Oyster/Pheonix | 17 | 30–35 … Sai-aua TVP-KO gained the best overall acceptability … However, the texture, juiciness, and firmness of Sai-aua from TVP analogs need to be improved in future work.",
+   "agrees": true
+  }
+ }
+}

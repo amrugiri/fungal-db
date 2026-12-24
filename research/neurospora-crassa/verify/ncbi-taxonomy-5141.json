@@ -1,0 +1,15 @@
+{
+  "reader": "verifier, final reading",
+  "read_at": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=taxonomy&id=5141&retmode=xml",
+  "sets": {},
+  "facts": {
+    "ncbi-taxonomy-5141/synonym": {
+      "found": true,
+      "value": "Chrysonilia crassa",
+      "quote": "<Synonym>Chrysonilia crassa</Synonym>",
+      "record": {},
+      "read_on": "2026-12-23-final",
+      "agrees": true
+    }
+  }
+}

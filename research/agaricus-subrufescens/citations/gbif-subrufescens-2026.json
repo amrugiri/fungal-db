@@ -1,0 +1,17 @@
+{
+  "id": "gbif-subrufescens-2026",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2026-12-23",
+  "findings": [
+    "Record read as JSON from api.gbif.org/v1/species/5243460. Key 5243460, scientificName 'Agaricus subrufescens Peck', taxonomicStatus ACCEPTED, lineage Fungi > Basidiomycota > Agaricomycetes > Agaricales > Agaricaceae > Agaricus, as quoted. All seven facts match.",
+    "Year 2026 is the read date. The record shows lastCrawled and lastInterpreted 2023-08-22, so the content is older than the year in the record. Source dataset key d7dddbf4-2cf0-4f39-9b2a-bb099caae36c.",
+    "Database record, not peer reviewed."
+  ]
+}

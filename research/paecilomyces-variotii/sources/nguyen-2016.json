@@ -1,0 +1,68 @@
+{
+ "source": {
+  "id": "nguyen-2016",
+  "kind": "journal",
+  "authors": "Nguyen TTT, Paul NC, Lee HB",
+  "year": 2016,
+  "title": "Characterization of Paecilomyces variotii and Talaromyces amestolkiae in Korea Based on the Morphological Characteristics and Multigene Phylogenetic Analyses",
+  "venue": "Mycobiology",
+  "doi": "10.5941/MYCO.2016.44.4.248",
+  "url": "https://doi.org/10.5941/MYCO.2016.44.4.248",
+  "access": "full_text",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5287157/",
+  "funding": "Korean Ministry of Environment (NIBR); National Institute of Animal Science, Republic of Korea"
+ },
+ "sets": [
+  {
+   "id": "nguyen-2016/conidia",
+   "kind": "dimensions",
+   "material": "mycelium",
+   "basis": "not_applicable",
+   "locator": "Results, description of isolate EML-DG33-1, conidia",
+   "record": {
+    "strain_or_product": "isolate EML-DG33-1, from rat dung, Korea",
+    "conditions": "malt extract agar, 25 °C",
+    "method": "light microscopy"
+   },
+   "rows": [
+    {
+     "key": "spore_length",
+     "min": 4.0,
+     "max": 6.0,
+     "unit": "µm",
+     "quote": "Conidia were ellipsoidal to cylindrical in chains, yellow in color, and measured 4.0~6.0 × 2.5~4.5 µm (Fig. 4K)."
+    },
+    {
+     "key": "spore_width",
+     "min": 2.5,
+     "max": 4.5,
+     "unit": "µm",
+     "quote": "Conidia were ellipsoidal to cylindrical in chains, yellow in color, and measured 4.0~6.0 × 2.5~4.5 µm (Fig. 4K)."
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "nguyen-2016/phialides",
+   "field": "morphology",
+   "value": "Phialides are club-shaped with a long neck, up to seven in a whorl, 8.5 to 20.5 µm long",
+   "record": {
+    "structure": "phialides"
+   },
+   "quote": "Phialides were club-shaped with a long neck, with up to seven in a whorl, and measured 8.5~20.5 µm in length (Fig. 3H).",
+   "locator": "Results, description of isolate EML-DG33-1"
+  },
+  {
+   "id": "nguyen-2016/chains",
+   "field": "morphology",
+   "value": "Conidia are ellipsoidal to cylindrical, yellow, and form chains",
+   "record": {
+    "structure": "chains of conidia"
+   },
+   "quote": "Conidia were ellipsoidal to cylindrical in chains, yellow in color, and measured 4.0~6.0 × 2.5~4.5 µm (Fig. 4K).",
+   "locator": "Results, description of isolate EML-DG33-1"
+  }
+ ],
+ "rejected": []
+}

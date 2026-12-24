@@ -1,0 +1,43 @@
+{
+ "source": {
+  "id": "fsc-2009-agaricus",
+  "kind": "regulatory",
+  "authors": "Food Safety Commission of Japan",
+  "year": 2009,
+  "title": "Evaluation kya20060213001: product containing Agaricus blazei Murrill, Kirin cell-wall-broken agaricus granules (キリン細胞壁破砕アガリクス顆粒)",
+  "venue": "Food Safety Commission of Japan, evaluation record",
+  "doi": null,
+  "url": "https://www.fsc.go.jp/fsciis/evaluationDocument/show/kya20060213001",
+  "access": "full_text",
+  "read_at": "https://www.fsc.go.jp/fsciis/evaluationDocument/show/kya20060213001",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "fsc-2009-agaricus/kirin",
+   "field": "regulatory_note",
+   "value": "Japan could not complete its safety assessment of one product made with this mushroom, for lack of data; it had no confirmation that the product was harmless",
+   "record": {
+    "jurisdiction": "Japan",
+    "identifier": "kya20060213001",
+    "date": "2009-04-30",
+    "outcome_words": "食品健康影響評価を行うことは困難であるとの結論に至った (concluded that an assessment was difficult)",
+    "strain_or_product": "キリン細胞壁破砕アガリクス顆粒 (Kirin cell-wall-broken agaricus granules)"
+   },
+   "quote": "厚生労働省から提出された資料では、データが不足していることから、食品衛生法第7 条第2 項の規定に基づき、本食品を食品として販売することを禁止することについて、食品健康影響評価を行うことは困難であるとの結論に至った。 … 本食品について、人の健康を損なうおそれがない旨の確証は得られていない",
+   "locator": "評価結果の要約 (summary of result); 評価結果通知日 (date)"
+  },
+  {
+   "id": "fsc-2009-agaricus/rat-test",
+   "field": "safety_note",
+   "value": "Japan’s Food Safety Commission noted that one granule product made from this mushroom promoted tumours in a rat test. It judged that neither the product nor agaritine damages genes in the body to a troubling degree",
+   "record": {
+    "material": "commercial_product, Kirin cell-wall-broken agaricus granules"
+   },
+   "quote": "本食品及びアガリチンは生体内において問題となるような遺伝毒性はないと判断したが、ラットを用いた中期多臓器発がん性試験において認められた発がん促進作用について安全性の評価を行うための追加データは得られていない。",
+   "locator": "評価結果の要約 (summary of result)"
+  }
+ ],
+ "rejected": []
+}

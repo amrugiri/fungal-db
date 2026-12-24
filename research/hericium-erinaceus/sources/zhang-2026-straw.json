@@ -1,0 +1,327 @@
+{
+ "source": {
+  "id": "zhang-2026-straw",
+  "kind": "journal",
+  "authors": "Zhang Y, Wang Y, Wang Q, Li Z, Li Z",
+  "year": 2026,
+  "title": "Impact of Ginger Straw on Cultivation and Quality of Pleurotus geesteranus and Hericium erinaceus",
+  "venue": "Foods",
+  "doi": "10.3390/foods15050898",
+  "url": "https://doi.org/10.3390/foods15050898",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12985026/fullTextXML",
+  "funding": "Mushroom Technology System of Shandong Province (SDAIT-07-06); National Key Research and Development Program (2023YFD1201602); National Natural Science Foundation of China (32302636)"
+ },
+ "sets": [
+  {
+   "id": "zhang-2026-straw/amino-acids-h4",
+   "kind": "amino_acids",
+   "material": "fruiting_body",
+   "basis": "per_100g_protein",
+   "locator": "Table 8, column H4(0); the text of the same section gives the basis",
+   "record": {
+    "strain_or_product": "strain H4 (CCMSSC 02821), grown on cottonseed hull substrate",
+    "hydrolysis_method": "GB 5009.124-2016; not described further"
+   },
+   "rows": [
+    {
+     "key": "threonine",
+     "value": 5.6,
+     "unit": "%",
+     "sd": 0.58,
+     "quote": "Thr | 5.6 ± 0.58 a | 5.27 ± 0.16 a | 5.54 ± 0.76 a | 5.65 ± 0.58 a | 5.29 ± 0.37 a | 5.28 ± 0.17 a"
+    },
+    {
+     "key": "valine",
+     "value": 10.19,
+     "unit": "%",
+     "sd": 0.83,
+     "quote": "Val | 10.19 ± 0.83 a | 9.57 ± 0.19 ab | 9.71 ± 0.69 a | 9.26 ± 0.79 ab | 8.41 ± 0.24 b | 9.36 ± 0.77 ab"
+    },
+    {
+     "key": "methionine_cysteine",
+     "value": 1.47,
+     "unit": "%",
+     "sd": 0.28,
+     "quote": "Met+Cys | 1.47 ± 0.28 a | 2.73 ± 0.98 a | 1.59 ± 0.26 a | 1.49 ± 0.07 a | 1.73 ± 0.35 a | 2.06 ± 1.4 a"
+    },
+    {
+     "key": "isoleucine",
+     "value": 8.28,
+     "unit": "%",
+     "sd": 1.04,
+     "quote": "Ile | 8.28 ± 1.04 ab | 8.98 ± 1.01 a | 8.26 ± 0.27 ab | 7.19 ± 0.32 bc | 5.97 ± 0.69 c | 7.06 ± 0.54 bc"
+    },
+    {
+     "key": "leucine",
+     "value": 9.98,
+     "unit": "%",
+     "sd": 0.61,
+     "quote": "Leu | 9.98 ± 0.61 a | 9.49 ± 0.71 a | 9.87 ± 0.32 a | 9.5 ± 0.23 a | 9.3 ± 0.02 a | 9.25 ± 0.54 a"
+    },
+    {
+     "key": "phenylalanine_tyrosine",
+     "value": 12.45,
+     "unit": "%",
+     "sd": 0.18,
+     "quote": "Phe+Tyr | 12.45 ± 0.18 a | 10.57 ± 0.68 bc | 11.44 ± 0.66 b | 10.89 ± 0.72 b | 9.62 ± 0.47 c | 10.94 ± 0.41 b"
+    },
+    {
+     "key": "lysine",
+     "value": 4.64,
+     "unit": "%",
+     "sd": 0.94,
+     "quote": "Lys | 4.64 ± 0.94 a | 5.38 ± 0.33 a | 5.72 ± 1.39 a | 5.86 ± 0.64 a | 5.25 ± 0.29 a | 5.64 ± 0.27 a"
+    },
+    {
+     "key": "total_essential",
+     "value": 52.56,
+     "unit": "%",
+     "sd": 0.87,
+     "quote": "Total | 52.56 ± 0.87 a | 51.81 ± 2.5 ab | 51.99 ± 2.07 ab | 49.69 ± 1.25 ab | 45.42 ± 0.64 b | 49.45 ± 0.74 c"
+    }
+   ]
+  },
+  {
+   "id": "zhang-2026-straw/score-h4",
+   "kind": "protein_quality",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 9, column H4(0), row Met+Cys (the limiting amino acids)",
+   "record": {
+    "strain_or_product": "strain H4 (CCMSSC 02821), grown on cottonseed hull substrate",
+    "reference_pattern": "FAO/WHO as cited by the paper: Thr 4, Val 5, Met+Cys 3.5, Ile 3.5, Leu 7, Phe+Tyr 6, Lys 5.5 (% of protein)",
+    "age_group": "not stated",
+    "digestibility_method": "not stated; this is an amino acid score, not corrected for digestibility",
+    "subjects": "not stated",
+    "funding": "Mushroom Technology System of Shandong Province (SDAIT-07-06); National Key Research and Development Program (2023YFD1201602); National Natural Science Foundation of China (32302636)"
+   },
+   "rows": [
+    {
+     "key": "amino_acid_score",
+     "value": 0.42,
+     "unit": "none",
+     "sd": 0.08,
+     "quote": "Met+Cys | 0.42 ± 0.08 a | 0.78 ± 0.28 a | 0.45 ± 0.07 a | 0.43 ± 0.02 a | 0.49 ± 0.1 a | 0.59 ± 0.04 a"
+    }
+   ]
+  },
+  {
+   "id": "zhang-2026-straw/amino-acids-h9",
+   "kind": "amino_acids",
+   "material": "fruiting_body",
+   "basis": "per_100g_protein",
+   "locator": "Table 8, column H9(0); the text of the same section gives the basis",
+   "record": {
+    "strain_or_product": "strain H9 (2607, Jilin Agricultural University), grown on cottonseed hull substrate",
+    "hydrolysis_method": "GB 5009.124-2016; not described further"
+   },
+   "rows": [
+    {
+     "key": "threonine",
+     "value": 5.54,
+     "unit": "%",
+     "sd": 0.76,
+     "quote": "Thr | 5.6 ± 0.58 a | 5.27 ± 0.16 a | 5.54 ± 0.76 a | 5.65 ± 0.58 a | 5.29 ± 0.37 a | 5.28 ± 0.17 a"
+    },
+    {
+     "key": "valine",
+     "value": 9.71,
+     "unit": "%",
+     "sd": 0.69,
+     "quote": "Val | 10.19 ± 0.83 a | 9.57 ± 0.19 ab | 9.71 ± 0.69 a | 9.26 ± 0.79 ab | 8.41 ± 0.24 b | 9.36 ± 0.77 ab"
+    },
+    {
+     "key": "methionine_cysteine",
+     "value": 1.59,
+     "unit": "%",
+     "sd": 0.26,
+     "quote": "Met+Cys | 1.47 ± 0.28 a | 2.73 ± 0.98 a | 1.59 ± 0.26 a | 1.49 ± 0.07 a | 1.73 ± 0.35 a | 2.06 ± 1.4 a"
+    },
+    {
+     "key": "isoleucine",
+     "value": 8.26,
+     "unit": "%",
+     "sd": 0.27,
+     "quote": "Ile | 8.28 ± 1.04 ab | 8.98 ± 1.01 a | 8.26 ± 0.27 ab | 7.19 ± 0.32 bc | 5.97 ± 0.69 c | 7.06 ± 0.54 bc"
+    },
+    {
+     "key": "leucine",
+     "value": 9.87,
+     "unit": "%",
+     "sd": 0.32,
+     "quote": "Leu | 9.98 ± 0.61 a | 9.49 ± 0.71 a | 9.87 ± 0.32 a | 9.5 ± 0.23 a | 9.3 ± 0.02 a | 9.25 ± 0.54 a"
+    },
+    {
+     "key": "phenylalanine_tyrosine",
+     "value": 11.44,
+     "unit": "%",
+     "sd": 0.66,
+     "quote": "Phe+Tyr | 12.45 ± 0.18 a | 10.57 ± 0.68 bc | 11.44 ± 0.66 b | 10.89 ± 0.72 b | 9.62 ± 0.47 c | 10.94 ± 0.41 b"
+    },
+    {
+     "key": "lysine",
+     "value": 5.72,
+     "unit": "%",
+     "sd": 1.39,
+     "quote": "Lys | 4.64 ± 0.94 a | 5.38 ± 0.33 a | 5.72 ± 1.39 a | 5.86 ± 0.64 a | 5.25 ± 0.29 a | 5.64 ± 0.27 a"
+    },
+    {
+     "key": "total_essential",
+     "value": 51.99,
+     "unit": "%",
+     "sd": 2.07,
+     "quote": "Total | 52.56 ± 0.87 a | 51.81 ± 2.5 ab | 51.99 ± 2.07 ab | 49.69 ± 1.25 ab | 45.42 ± 0.64 b | 49.45 ± 0.74 c"
+    }
+   ]
+  },
+  {
+   "id": "zhang-2026-straw/score-h9",
+   "kind": "protein_quality",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 9, column H9(0), row Met+Cys (the limiting amino acids)",
+   "record": {
+    "strain_or_product": "strain H9 (2607, Jilin Agricultural University), grown on cottonseed hull substrate",
+    "reference_pattern": "FAO/WHO as cited by the paper: Thr 4, Val 5, Met+Cys 3.5, Ile 3.5, Leu 7, Phe+Tyr 6, Lys 5.5 (% of protein)",
+    "age_group": "not stated",
+    "digestibility_method": "not stated; this is an amino acid score, not corrected for digestibility",
+    "subjects": "not stated",
+    "funding": "Mushroom Technology System of Shandong Province (SDAIT-07-06); National Key Research and Development Program (2023YFD1201602); National Natural Science Foundation of China (32302636)"
+   },
+   "rows": [
+    {
+     "key": "amino_acid_score",
+     "value": 0.45,
+     "unit": "none",
+     "sd": 0.07,
+     "quote": "Met+Cys | 0.42 ± 0.08 a | 0.78 ± 0.28 a | 0.45 ± 0.07 a | 0.43 ± 0.02 a | 0.49 ± 0.1 a | 0.59 ± 0.04 a"
+    }
+   ]
+  },
+  {
+   "id": "zhang-2026-straw/amino-acids-h10",
+   "kind": "amino_acids",
+   "material": "fruiting_body",
+   "basis": "per_100g_protein",
+   "locator": "Table 8, column H10(0); the text of the same section gives the basis",
+   "record": {
+    "strain_or_product": "strain H10 (2608, Jilin Agricultural University), grown on cottonseed hull substrate",
+    "hydrolysis_method": "GB 5009.124-2016; not described further"
+   },
+   "rows": [
+    {
+     "key": "threonine",
+     "value": 5.29,
+     "unit": "%",
+     "sd": 0.37,
+     "quote": "Thr | 5.6 ± 0.58 a | 5.27 ± 0.16 a | 5.54 ± 0.76 a | 5.65 ± 0.58 a | 5.29 ± 0.37 a | 5.28 ± 0.17 a"
+    },
+    {
+     "key": "valine",
+     "value": 8.41,
+     "unit": "%",
+     "sd": 0.24,
+     "quote": "Val | 10.19 ± 0.83 a | 9.57 ± 0.19 ab | 9.71 ± 0.69 a | 9.26 ± 0.79 ab | 8.41 ± 0.24 b | 9.36 ± 0.77 ab"
+    },
+    {
+     "key": "methionine_cysteine",
+     "value": 1.73,
+     "unit": "%",
+     "sd": 0.35,
+     "quote": "Met+Cys | 1.47 ± 0.28 a | 2.73 ± 0.98 a | 1.59 ± 0.26 a | 1.49 ± 0.07 a | 1.73 ± 0.35 a | 2.06 ± 1.4 a"
+    },
+    {
+     "key": "isoleucine",
+     "value": 5.97,
+     "unit": "%",
+     "sd": 0.69,
+     "quote": "Ile | 8.28 ± 1.04 ab | 8.98 ± 1.01 a | 8.26 ± 0.27 ab | 7.19 ± 0.32 bc | 5.97 ± 0.69 c | 7.06 ± 0.54 bc"
+    },
+    {
+     "key": "leucine",
+     "value": 9.3,
+     "unit": "%",
+     "sd": 0.02,
+     "quote": "Leu | 9.98 ± 0.61 a | 9.49 ± 0.71 a | 9.87 ± 0.32 a | 9.5 ± 0.23 a | 9.3 ± 0.02 a | 9.25 ± 0.54 a"
+    },
+    {
+     "key": "phenylalanine_tyrosine",
+     "value": 9.62,
+     "unit": "%",
+     "sd": 0.47,
+     "quote": "Phe+Tyr | 12.45 ± 0.18 a | 10.57 ± 0.68 bc | 11.44 ± 0.66 b | 10.89 ± 0.72 b | 9.62 ± 0.47 c | 10.94 ± 0.41 b"
+    },
+    {
+     "key": "lysine",
+     "value": 5.25,
+     "unit": "%",
+     "sd": 0.29,
+     "quote": "Lys | 4.64 ± 0.94 a | 5.38 ± 0.33 a | 5.72 ± 1.39 a | 5.86 ± 0.64 a | 5.25 ± 0.29 a | 5.64 ± 0.27 a"
+    },
+    {
+     "key": "total_essential",
+     "value": 45.42,
+     "unit": "%",
+     "sd": 0.64,
+     "quote": "Total | 52.56 ± 0.87 a | 51.81 ± 2.5 ab | 51.99 ± 2.07 ab | 49.69 ± 1.25 ab | 45.42 ± 0.64 b | 49.45 ± 0.74 c"
+    }
+   ]
+  },
+  {
+   "id": "zhang-2026-straw/score-h10",
+   "kind": "protein_quality",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 9, column H10(0), row Met+Cys (the limiting amino acids)",
+   "record": {
+    "strain_or_product": "strain H10 (2608, Jilin Agricultural University), grown on cottonseed hull substrate",
+    "reference_pattern": "FAO/WHO as cited by the paper: Thr 4, Val 5, Met+Cys 3.5, Ile 3.5, Leu 7, Phe+Tyr 6, Lys 5.5 (% of protein)",
+    "age_group": "not stated",
+    "digestibility_method": "not stated; this is an amino acid score, not corrected for digestibility",
+    "subjects": "not stated",
+    "funding": "Mushroom Technology System of Shandong Province (SDAIT-07-06); National Key Research and Development Program (2023YFD1201602); National Natural Science Foundation of China (32302636)"
+   },
+   "rows": [
+    {
+     "key": "amino_acid_score",
+     "value": 0.49,
+     "unit": "none",
+     "sd": 0.1,
+     "quote": "Met+Cys | 0.42 ± 0.08 a | 0.78 ± 0.28 a | 0.45 ± 0.07 a | 0.43 ± 0.02 a | 0.49 ± 0.1 a | 0.59 ± 0.04 a"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "zhang-2026-straw/limiting-met-cys",
+   "field": "limiting_amino_acid",
+   "value": "Methionine and cysteine",
+   "record": {
+    "reference_pattern": "FAO/WHO, as cited by the paper",
+    "material": "fruiting_body"
+   },
+   "quote": "The results showed that methionine and cystine were the first limiting amino acids in the fruiting bodies of H. erinaceus (Table 9).",
+   "locator": "Section on amino acid content of H. erinaceus fruiting bodies, before Table 8"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Crude protein, fat, fibre, ash and minerals of H. erinaceus",
+   "why": "shown only in bar charts and a heat map"
+  },
+  {
+   "what": "Essential amino acid index of 1.33 to 1.36",
+   "why": "the way it was worked out is not given, and other papers print the index as a percentage"
+  },
+  {
+   "what": "Columns H4(15), H9(15), H10(15)",
+   "why": "mushrooms grown on ginger straw, an experimental substrate"
+  },
+  {
+   "what": "“Diameter of cap”, 57 to 73 mm",
+   "why": "this mushroom has no cap; the paper does not say what was measured"
+  }
+ ]
+}

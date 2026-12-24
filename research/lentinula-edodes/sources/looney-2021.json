@@ -1,0 +1,83 @@
+{
+ "source": {
+  "id": "looney-2021",
+  "kind": "journal",
+  "authors": "Looney BP, Buyck B, Menolli N, Randrianjohany E, Hibbett D",
+  "year": 2021,
+  "title": "Lentinula madagasikarensis sp. nov., a relative of shiitake mushrooms from Madagascar",
+  "venue": "Fungal Systematics and Evolution",
+  "doi": "10.3114/fuse.2021.08.01",
+  "url": "https://doi.org/10.3114/fuse.2021.08.01",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8687056/fullTextXML",
+  "funding": "National Geographic Society (7921-05); National Science Foundation, USA (DEB-1456588)"
+ },
+ "sets": [
+  {
+   "id": "looney-2021/spores",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Notes under the description of L. madagasikarensis, comparison with L. edodes",
+   "record": {
+    "strain_or_product": "Lentinula edodes, as described by Pegler (1983); specimens not named here",
+    "conditions": "not stated",
+    "method": "Quoted by this paper from Pegler's 1983 monograph, not measured again; rare spores reach 7 μm"
+   },
+   "rows": [
+    {
+     "key": "spore_length",
+     "min": 5,
+     "max": 6.5,
+     "unit": "μm",
+     "quote": "Microscopic characters are similar between the two species with similar size of the basidiospores, 5–6.5(–7) × 3–3.7 μm in L. edodes and general shape of cheilocystidia, also clavate without any apical appendages in L. edodes (Pegler 1983). However, basidiospores of L. edodes are slightly more ovoid (Q = 1.78) as reported by Pegler (1983)"
+    },
+    {
+     "key": "spore_width",
+     "min": 3,
+     "max": 3.7,
+     "unit": "μm",
+     "quote": "Microscopic characters are similar between the two species with similar size of the basidiospores, 5–6.5(–7) × 3–3.7 μm in L. edodes and general shape of cheilocystidia, also clavate without any apical appendages in L. edodes (Pegler 1983). However, basidiospores of L. edodes are slightly more ovoid (Q = 1.78) as reported by Pegler (1983)"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "looney-2021/spore-shape",
+   "field": "morphology",
+   "value": "Spores slightly more ovoid than those of Lentinula madagasikarensis (Q = 1.78, citing Pegler 1983)",
+   "record": {
+    "structure": "spores"
+   },
+   "quote": "Microscopic characters are similar between the two species with similar size of the basidiospores, 5–6.5(–7) × 3–3.7 μm in L. edodes and general shape of cheilocystidia, also clavate without any apical appendages in L. edodes (Pegler 1983). However, basidiospores of L. edodes are slightly more ovoid (Q = 1.78) as reported by Pegler (1983)",
+   "locator": "Notes, comparison with L. edodes"
+  },
+  {
+   "id": "looney-2021/gill-edge-cells",
+   "field": "morphology",
+   "value": "Cells on the gill edge (cheilocystidia) are club-shaped, without a tip appendage (citing Pegler 1983)",
+   "record": {
+    "structure": "cheilocystidia (gill edge)"
+   },
+   "quote": "Microscopic characters are similar between the two species with similar size of the basidiospores, 5–6.5(–7) × 3–3.7 μm in L. edodes and general shape of cheilocystidia, also clavate without any apical appendages in L. edodes (Pegler 1983). However, basidiospores of L. edodes are slightly more ovoid (Q = 1.78) as reported by Pegler (1983)",
+   "locator": "Notes, comparison with L. edodes"
+  },
+  {
+   "id": "looney-2021/wild-cap",
+   "field": "morphology",
+   "value": "Cap dark wine-brown and more than 5 cm wide (citing Pegler 1983)",
+   "record": {
+    "structure": "cap"
+   },
+   "quote": "Morphologically, L. madagasikarensis closely resembles L. edodes in pileus color and the robust aspect of the basidiomata, which also has a dark vinaceous brown and > 5 cm diam pileus (Pegler 1983).",
+   "locator": "Notes, comparison with L. edodes"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Every measurement of L. madagasikarensis",
+   "why": "another species"
+  }
+ ]
+}

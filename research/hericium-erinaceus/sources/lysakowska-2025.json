@@ -1,0 +1,433 @@
+{
+ "source": {
+  "id": "lysakowska-2025",
+  "kind": "journal",
+  "authors": "Łysakowska P, Sobota A, Wirkijowska A, Ivanišová E",
+  "year": 2025,
+  "title": "Lion’s Mane (Hericium erinaceus (Bull.) Pers.) as a functional component for wheat bread production: influence on physicochemical, antioxidant, and sensory properties",
+  "venue": "International Agrophysics",
+  "doi": "10.31545/intagr/194613",
+  "url": "https://doi.org/10.31545/intagr/194613",
+  "access": "full_text",
+  "read_at": "http://www.international-agrophysics.org/pdf-194613-116946?filename=Lion_s+Mane+_Hericium.pdf",
+  "funding": null
+ },
+ "sets": [
+  {
+   "id": "lysakowska-2025/powder-proximate",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 7, row 'LM powder'; % d.m. is printed over the ash column, and section 3.6 gives d.m. for the powder's ash, protein and fibre and for the fat column of the flour and breads",
+   "record": {
+    "strain_or_product": "Powdered lion's mane fruiting body, NatVita, Poland",
+    "protein_method": "Kjeldahl",
+    "nitrogen_factor": "5.7"
+   },
+   "rows": [
+    {
+     "key": "ash",
+     "value": 5.8,
+     "unit": "% d.m.",
+     "sd": 0.1,
+     "quote": "LM powder 5.3B± 5.80B± 21.16B± 1.92B± 54.44B± 47.14B± 7.3 B± 11.38A± 256.32± 0.14 0.1 0.01 0.09 0.11 0.38 0.49 0.05 0.05A"
+    },
+    {
+     "key": "protein",
+     "value": 21.16,
+     "unit": "% d.m.",
+     "sd": 0.01,
+     "quote": "LM powder 5.3B± 5.80B± 21.16B± 1.92B± 54.44B± 47.14B± 7.3 B± 11.38A± 256.32± 0.14 0.1 0.01 0.09 0.11 0.38 0.49 0.05 0.05A"
+    },
+    {
+     "key": "fat",
+     "value": 1.92,
+     "unit": "% d.m.",
+     "sd": 0.09,
+     "quote": "LM powder 5.3B± 5.80B± 21.16B± 1.92B± 54.44B± 47.14B± 7.3 B± 11.38A± 256.32± 0.14 0.1 0.01 0.09 0.11 0.38 0.49 0.05 0.05A"
+    },
+    {
+     "key": "fibre",
+     "value": 54.44,
+     "unit": "% d.m.",
+     "sd": 0.11,
+     "quote": "LM powder 5.3B± 5.80B± 21.16B± 1.92B± 54.44B± 47.14B± 7.3 B± 11.38A± 256.32± 0.14 0.1 0.01 0.09 0.11 0.38 0.49 0.05 0.05A"
+    }
+   ]
+  },
+  {
+   "id": "lysakowska-2025/powder-minerals",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 8, row 'LM powder', with the table footnote on basis",
+   "record": {
+    "strain_or_product": "Powdered lion's mane fruiting body, NatVita, Poland",
+    "protein_method": "not applicable, minerals only",
+    "nitrogen_factor": "not applicable, minerals only"
+   },
+   "rows": [
+    {
+     "key": "phosphorus",
+     "value": 412,
+     "unit": "mg 100 g-1",
+     "sd": 68,
+     "quote": "LM powder 412B±68 48.0B±0.2 2440.00B±11 6.76B±0.12 1.68B±0.08 1.11B±0.18 0.0121A±0.0005"
+    },
+    {
+     "key": "magnesium",
+     "value": 48.0,
+     "unit": "mg 100 g-1",
+     "sd": 0.2,
+     "quote": "LM powder 412B±68 48.0B±0.2 2440.00B±11 6.76B±0.12 1.68B±0.08 1.11B±0.18 0.0121A±0.0005"
+    },
+    {
+     "key": "potassium",
+     "value": 2440.0,
+     "unit": "mg 100 g-1",
+     "sd": 11,
+     "quote": "LM powder 412B±68 48.0B±0.2 2440.00B±11 6.76B±0.12 1.68B±0.08 1.11B±0.18 0.0121A±0.0005"
+    },
+    {
+     "key": "iron",
+     "value": 6.76,
+     "unit": "mg 100 g-1",
+     "sd": 0.12,
+     "quote": "LM powder 412B±68 48.0B±0.2 2440.00B±11 6.76B±0.12 1.68B±0.08 1.11B±0.18 0.0121A±0.0005"
+    },
+    {
+     "key": "zinc",
+     "value": 1.68,
+     "unit": "mg 100 g-1",
+     "sd": 0.08,
+     "quote": "LM powder 412B±68 48.0B±0.2 2440.00B±11 6.76B±0.12 1.68B±0.08 1.11B±0.18 0.0121A±0.0005"
+    }
+   ]
+  },
+  {
+   "id": "lysakowska-2025/bread-con",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 6, row CON",
+   "record": {
+    "preparation": "Wheat bread with no mushroom (control)",
+    "panel_size": 11,
+    "panel_type": "trained panellists",
+    "scale_min": "not stated",
+    "scale_max": 5,
+    "scale_words": "five-point scale; the ends are not described",
+    "comparison_samples": "the same bread with 0, 3, 6, 9 and 12% lion's mane powder"
+   },
+   "rows": [
+    {
+     "key": "appearance",
+     "value": 4.45,
+     "unit": "score",
+     "sd": 0.5,
+     "quote": "CON 4.45a ± 0.5 4.36a ± 0.57 4.27a ± 0.71 4.18a ± 0.75 4.55b ± 0.42 4.36"
+    },
+    {
+     "key": "smell",
+     "value": 4.36,
+     "unit": "score",
+     "sd": 0.57,
+     "quote": "CON 4.45a ± 0.5 4.36a ± 0.57 4.27a ± 0.71 4.18a ± 0.75 4.55b ± 0.42 4.36"
+    },
+    {
+     "key": "colour",
+     "value": 4.27,
+     "unit": "score",
+     "sd": 0.71,
+     "quote": "CON 4.45a ± 0.5 4.36a ± 0.57 4.27a ± 0.71 4.18a ± 0.75 4.55b ± 0.42 4.36"
+    },
+    {
+     "key": "flexibility",
+     "value": 4.18,
+     "unit": "score",
+     "sd": 0.75,
+     "quote": "CON 4.45a ± 0.5 4.36a ± 0.57 4.27a ± 0.71 4.18a ± 0.75 4.55b ± 0.42 4.36"
+    },
+    {
+     "key": "taste",
+     "value": 4.55,
+     "unit": "score",
+     "sd": 0.42,
+     "quote": "CON 4.45a ± 0.5 4.36a ± 0.57 4.27a ± 0.71 4.18a ± 0.75 4.55b ± 0.42 4.36"
+    },
+    {
+     "key": "overall_rating",
+     "value": 4.36,
+     "unit": "score",
+     "quote": "CON 4.45a ± 0.5 4.36a ± 0.57 4.27a ± 0.71 4.18a ± 0.75 4.55b ± 0.42 4.36"
+    }
+   ]
+  },
+  {
+   "id": "lysakowska-2025/bread-bs3",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 6, row BS3",
+   "record": {
+    "preparation": "Wheat bread with 3% of the flour replaced by lion's mane fruiting body powder",
+    "panel_size": 11,
+    "panel_type": "trained panellists",
+    "scale_min": "not stated",
+    "scale_max": 5,
+    "scale_words": "five-point scale; the ends are not described",
+    "comparison_samples": "the same bread with 0, 3, 6, 9 and 12% lion's mane powder"
+   },
+   "rows": [
+    {
+     "key": "appearance",
+     "value": 4.45,
+     "unit": "score",
+     "sd": 0.86,
+     "quote": "BS3 4.45a ± 0.86 4.27a ± 0.88 4.36a ± 0.88 4.00a ± 0.88 4.00ab ± 0.88 4.22"
+    },
+    {
+     "key": "smell",
+     "value": 4.27,
+     "unit": "score",
+     "sd": 0.88,
+     "quote": "BS3 4.45a ± 0.86 4.27a ± 0.88 4.36a ± 0.88 4.00a ± 0.88 4.00ab ± 0.88 4.22"
+    },
+    {
+     "key": "colour",
+     "value": 4.36,
+     "unit": "score",
+     "sd": 0.88,
+     "quote": "BS3 4.45a ± 0.86 4.27a ± 0.88 4.36a ± 0.88 4.00a ± 0.88 4.00ab ± 0.88 4.22"
+    },
+    {
+     "key": "flexibility",
+     "value": 4.0,
+     "unit": "score",
+     "sd": 0.88,
+     "quote": "BS3 4.45a ± 0.86 4.27a ± 0.88 4.36a ± 0.88 4.00a ± 0.88 4.00ab ± 0.88 4.22"
+    },
+    {
+     "key": "taste",
+     "value": 4.0,
+     "unit": "score",
+     "sd": 0.88,
+     "quote": "BS3 4.45a ± 0.86 4.27a ± 0.88 4.36a ± 0.88 4.00a ± 0.88 4.00ab ± 0.88 4.22"
+    },
+    {
+     "key": "overall_rating",
+     "value": 4.22,
+     "unit": "score",
+     "quote": "BS3 4.45a ± 0.86 4.27a ± 0.88 4.36a ± 0.88 4.00a ± 0.88 4.00ab ± 0.88 4.22"
+    }
+   ]
+  },
+  {
+   "id": "lysakowska-2025/bread-bs6",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 6, row BS6",
+   "record": {
+    "preparation": "Wheat bread with 6% of the flour replaced by lion's mane fruiting body powder",
+    "panel_size": 11,
+    "panel_type": "trained panellists",
+    "scale_min": "not stated",
+    "scale_max": 5,
+    "scale_words": "five-point scale; the ends are not described",
+    "comparison_samples": "the same bread with 0, 3, 6, 9 and 12% lion's mane powder"
+   },
+   "rows": [
+    {
+     "key": "appearance",
+     "value": 4.18,
+     "unit": "score",
+     "sd": 0.77,
+     "quote": "BS6 4.18a ± 0.77 3.64a ± 0.75 4.27a ± 0.50 3.64a ± 0.67 3.91ab ± 0.75 3.93"
+    },
+    {
+     "key": "smell",
+     "value": 3.64,
+     "unit": "score",
+     "sd": 0.75,
+     "quote": "BS6 4.18a ± 0.77 3.64a ± 0.75 4.27a ± 0.50 3.64a ± 0.67 3.91ab ± 0.75 3.93"
+    },
+    {
+     "key": "colour",
+     "value": 4.27,
+     "unit": "score",
+     "sd": 0.5,
+     "quote": "BS6 4.18a ± 0.77 3.64a ± 0.75 4.27a ± 0.50 3.64a ± 0.67 3.91ab ± 0.75 3.93"
+    },
+    {
+     "key": "flexibility",
+     "value": 3.64,
+     "unit": "score",
+     "sd": 0.67,
+     "quote": "BS6 4.18a ± 0.77 3.64a ± 0.75 4.27a ± 0.50 3.64a ± 0.67 3.91ab ± 0.75 3.93"
+    },
+    {
+     "key": "taste",
+     "value": 3.91,
+     "unit": "score",
+     "sd": 0.75,
+     "quote": "BS6 4.18a ± 0.77 3.64a ± 0.75 4.27a ± 0.50 3.64a ± 0.67 3.91ab ± 0.75 3.93"
+    },
+    {
+     "key": "overall_rating",
+     "value": 3.93,
+     "unit": "score",
+     "quote": "BS6 4.18a ± 0.77 3.64a ± 0.75 4.27a ± 0.50 3.64a ± 0.67 3.91ab ± 0.75 3.93"
+    }
+   ]
+  },
+  {
+   "id": "lysakowska-2025/bread-bs9",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 6, row BS9",
+   "record": {
+    "preparation": "Wheat bread with 9% of the flour replaced by lion's mane fruiting body powder",
+    "panel_size": 11,
+    "panel_type": "trained panellists",
+    "scale_min": "not stated",
+    "scale_max": 5,
+    "scale_words": "five-point scale; the ends are not described",
+    "comparison_samples": "the same bread with 0, 3, 6, 9 and 12% lion's mane powder"
+   },
+   "rows": [
+    {
+     "key": "appearance",
+     "value": 3.91,
+     "unit": "score",
+     "sd": 0.74,
+     "quote": "BS9 3.91a ± 0.74 4.18a ± 0.75 4.27a ± 0.67 3.55a ± 0.86 3.18ab ± 0.57 3.82"
+    },
+    {
+     "key": "smell",
+     "value": 4.18,
+     "unit": "score",
+     "sd": 0.75,
+     "quote": "BS9 3.91a ± 0.74 4.18a ± 0.75 4.27a ± 0.67 3.55a ± 0.86 3.18ab ± 0.57 3.82"
+    },
+    {
+     "key": "colour",
+     "value": 4.27,
+     "unit": "score",
+     "sd": 0.67,
+     "quote": "BS9 3.91a ± 0.74 4.18a ± 0.75 4.27a ± 0.67 3.55a ± 0.86 3.18ab ± 0.57 3.82"
+    },
+    {
+     "key": "flexibility",
+     "value": 3.55,
+     "unit": "score",
+     "sd": 0.86,
+     "quote": "BS9 3.91a ± 0.74 4.18a ± 0.75 4.27a ± 0.67 3.55a ± 0.86 3.18ab ± 0.57 3.82"
+    },
+    {
+     "key": "taste",
+     "value": 3.18,
+     "unit": "score",
+     "sd": 0.57,
+     "quote": "BS9 3.91a ± 0.74 4.18a ± 0.75 4.27a ± 0.67 3.55a ± 0.86 3.18ab ± 0.57 3.82"
+    },
+    {
+     "key": "overall_rating",
+     "value": 3.82,
+     "unit": "score",
+     "quote": "BS9 3.91a ± 0.74 4.18a ± 0.75 4.27a ± 0.67 3.55a ± 0.86 3.18ab ± 0.57 3.82"
+    }
+   ]
+  },
+  {
+   "id": "lysakowska-2025/bread-bs12",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 6, row BS12",
+   "record": {
+    "preparation": "Wheat bread with 12% of the flour replaced by lion's mane fruiting body powder",
+    "panel_size": 11,
+    "panel_type": "trained panellists",
+    "scale_min": "not stated",
+    "scale_max": 5,
+    "scale_words": "five-point scale; the ends are not described",
+    "comparison_samples": "the same bread with 0, 3, 6, 9 and 12% lion's mane powder"
+   },
+   "rows": [
+    {
+     "key": "smell",
+     "value": 3.73,
+     "unit": "score",
+     "sd": 0.88,
+     "quote": "BS12 4..36a ± 0.95 3.73a ± 0.88 4.27a ± 0.43 3.73a ± 0.54 2.82a ± 0.86 3.78"
+    },
+    {
+     "key": "colour",
+     "value": 4.27,
+     "unit": "score",
+     "sd": 0.43,
+     "quote": "BS12 4..36a ± 0.95 3.73a ± 0.88 4.27a ± 0.43 3.73a ± 0.54 2.82a ± 0.86 3.78"
+    },
+    {
+     "key": "flexibility",
+     "value": 3.73,
+     "unit": "score",
+     "sd": 0.54,
+     "quote": "BS12 4..36a ± 0.95 3.73a ± 0.88 4.27a ± 0.43 3.73a ± 0.54 2.82a ± 0.86 3.78"
+    },
+    {
+     "key": "taste",
+     "value": 2.82,
+     "unit": "score",
+     "sd": 0.86,
+     "quote": "BS12 4..36a ± 0.95 3.73a ± 0.88 4.27a ± 0.43 3.73a ± 0.54 2.82a ± 0.86 3.78"
+    },
+    {
+     "key": "overall_rating",
+     "value": 3.78,
+     "unit": "score",
+     "quote": "BS12 4..36a ± 0.95 3.73a ± 0.88 4.27a ± 0.43 3.73a ± 0.54 2.82a ± 0.86 3.78"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "lysakowska-2025/bread",
+   "field": "analogue_study",
+   "value": "Wheat bread with part of the flour replaced by lion's mane powder",
+   "record": {
+    "product_type": "wheat bread",
+    "form_used": "powdered fruiting body",
+    "inclusion_level": "3, 6, 9 and 12% of the flour",
+    "main_result": "Taste fell as the level rose, from 4.55 for the control to 2.82 at 12% (Table 6; the text prints 4.54 and 2.81); only the 12% bread differed significantly from the control in taste"
+   },
+   "quote": "The most significant differences were noticed in the taste category, where the control sample received the highest rating (4.54), while sample BS12 (with the highest mushroom addition) obtained a relatively low rating (2.81).",
+   "locator": "Section 3.5; Table 6, column Taste"
+  },
+  {
+   "id": "lysakowska-2025/common-names",
+   "field": "common_name",
+   "value": "Lion's Mane, Yamabushitake, Hóutóugū",
+   "record": {},
+   "quote": "Hericium erinaceus (Bull.) Pers., known colloquially as Lion’s Mane, Yamabushitake, or Hóutóugū",
+   "locator": "Introduction, page 1"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Digestible carbohydrate (11.38) and energy (256.32) of the powder",
+   "why": "carbohydrate was worked out by difference with the powder's water counted in, so it does not share the dry basis of the other columns; energy is per wet weight"
+  },
+  {
+   "what": "Texture of the breads (Table 4)",
+   "why": "the published table repeats the hardness values under other column heads, so the columns cannot be trusted"
+  },
+  {
+   "what": "Appearance of the 12% bread",
+   "why": "printed as “4..36”"
+  }
+ ]
+}

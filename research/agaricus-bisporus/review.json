@@ -1,0 +1,77 @@
+{
+  "rejected": {
+    "wang-2025/p25-texture#gumminess": "Gumminess is hardness times cohesiveness, but the printed 67.33 N does not match 76.80 N times 0.47; the whole row fails this check.",
+    "wang-2025/p25-texture#chewiness": "Chewiness is built from gumminess and springiness, both rejected here, and the printed 100.95 mJ does not follow from the table's own hardness, cohesiveness and springiness.",
+    "wang-2025/p25-texture#springiness": "The samples were 10 mm high and pressed by 5 mm, and no single meaning of springiness in mm allows both 6.43 and 0.22 in one row; the printed 6.43 mm cannot be relied on.",
+    "wang-2025/p50-texture#gumminess": "Gumminess is hardness times cohesiveness, but the printed 56.43 N does not match 53.0 N times 0.34, and it is higher than the hardness itself, which cannot be right; the whole row fails this check.",
+    "wang-2025/p50-texture#chewiness": "Chewiness is built from gumminess and springiness, both rejected here, and the printed 32.43 mJ does not follow from the table's own hardness, cohesiveness and springiness.",
+    "wang-2025/p50-texture#springiness": "The samples were 10 mm high and pressed by 5 mm, and no single meaning of springiness in mm allows both 6.43 and 0.22 in one row; the printed 5.39 mm cannot be relied on.",
+    "wang-2025/p75-texture#gumminess": "Gumminess is hardness times cohesiveness, but the printed 52.90 N does not match 18.40 N times 0.32, and it is higher than the hardness itself, which cannot be right; the whole row fails this check.",
+    "wang-2025/p75-texture#chewiness": "Chewiness is built from gumminess and springiness, both rejected here, and the printed 11.58 mJ does not follow from the table's own hardness, cohesiveness and springiness.",
+    "wang-2025/p75-texture#springiness": "The samples were 10 mm high and pressed by 5 mm, and no single meaning of springiness in mm allows both 6.43 and 0.22 in one row; the printed 3.70 mm cannot be relied on.",
+    "wang-2025/p100-texture#gumminess": "Gumminess is hardness times cohesiveness, but the printed 2.73 N does not match 3.30 N times 0.22; the whole row fails this check.",
+    "wang-2025/p100-texture#chewiness": "Chewiness is built from gumminess and springiness, both rejected here, and the printed 0.57 mJ does not follow from the table's own hardness, cohesiveness and springiness.",
+    "wang-2025/p100-texture#springiness": "The samples were 10 mm high and pressed by 5 mm, and no single meaning of springiness in mm allows both 6.43 and 0.22 in one row; this cell (0.22 ± 0.02 c) is also identical to the cohesiveness cell, so it looks like a copying slip in the paper; the printed 0.22 mm cannot be relied on.",
+    "wang-2025/p25-composition#fibre": "0.05% fibre is far too low for a patty that is 19% mushroom stalk: the same table gives 1.32% at 57% stalk and 1.76% at 76%, so the figure is probably a misprint in the paper.",
+    "wang-2025/p50-composition#fibre": "0.08% fibre is far too low for a patty that is 38% mushroom stalk: the same table gives 1.32% at 57% stalk and 1.76% at 76%, so the figure is probably a misprint in the paper.",
+    "hollweg-2024/m5-composition": "The source does not print the basis; fresh weight was inferred. Held back until the source or its authors confirm it.",
+    "hollweg-2024/m10-composition": "The source does not print the basis; fresh weight was inferred. Held back until the source or its authors confirm it.",
+    "hollweg-2024/m15-composition": "The source does not print the basis; fresh weight was inferred. Held back until the source or its authors confirm it.",
+    "hollweg-2024/m20-composition": "The source does not print the basis; fresh weight was inferred. Held back until the source or its authors confirm it.",
+    "wang-2025/p25-composition": "The source does not print the basis; fresh weight was inferred. Held back until the source or its authors confirm it.",
+    "wang-2025/p50-composition": "The source does not print the basis; fresh weight was inferred. Held back until the source or its authors confirm it.",
+    "wang-2025/p75-composition": "The source does not print the basis; fresh weight was inferred. Held back until the source or its authors confirm it.",
+    "wang-2025/p100-composition": "The source does not print the basis; fresh weight was inferred. Held back until the source or its authors confirm it."
+  },
+  "notes": [
+    "DISAGREEMENT, protein: with the same factor (4.38), jablonskarys-2025 gives 35.8% and bernas-2010 31.3% of dry weight, while reis-2012 gives 1.23 and 1.29 g per 100 g fresh at about 91% moisture, which is much lower on a dry basis. efsa-2021 gives 30.5 to 30.9 g per 100 g of powder with factor 6.25, so it cannot be compared directly with the others. All stay.",
+    "DISAGREEMENT, sucrose: davila-2022 reports 34.83 and 44.00 mg/g in two commercial powders. reis-2012 (Table 3) found no sucrose in white or brown A. bisporus, but did find trehalose. Davila did not list trehalose among its sugar standards, so a mix-up of the two is possible but not shown. Both stay.",
+    "DISAGREEMENT, limiting amino acids: bernas-2010 found none, but its own introduction says earlier studies most often name methionine and cysteine, and valine for A. bisporus (Dabbour and Takruri 2002; Shah et al. 1997). Tryptophan was not measured.",
+    "DISAGREEMENT, free amino acids: the two davila-2022 powders differ widely (glutamine 2,070.91 against 86.62 mg/100 g; tyrosine 4.13 against 54.56), so no one powder stands for the species. The 0.00 for methionine in powder 1 is as printed and should not be read as proof of absence.",
+    "DISAGREEMENT, size: qi-2026 describes wild mushrooms (cap 37 to 107 mm, stem 6 to 19 mm wide). eren-2022 measured cultivated ones (cap 48.6 mm, stem 18.68 mm). The 30 to 60 mm cap in ding-2026 is a general statement in a robotics paper, not a measurement; prefer eren-2022 for a cultivated model. Cap thickness agrees well: 23.53 and 24.2 mm.",
+    "Carbohydrate means different things: total by difference including fibre in bernas-2010 and reis-2012, digestible in jablonskarys-2025, available in efsa-2021. Do not compare them as one quantity.",
+    "bernas-2010, per 100 g protein: here protein is the sum of the amino acids found, not nitrogen times 4.38 (the paper derives a factor of 2.46). These values must not be multiplied by the 31.3% crude protein, and the 'no limiting amino acid' result rests on the same definition.",
+    "bernas-2010/amino-acids-protein-exogenous is kept although Table 3 prints the unit as 'g/16 g protein'. That unit cannot be right (the ten values add up to 40.58 g), while the paper's text says per 100 g protein and the fresh-weight column agrees with that. The page should show the per 100 g protein basis and mention the misprint.",
+    "davila-2022, basis: Tables 1 and 2 are headed dry matter and are filed that way. Table 3 has the same heading but counts moisture as a part, so the paper may be reporting powder as it is. Moisture is about 6%, so the effect would be small.",
+    "wang-2025 needs care as a whole: its amino acid table is impossible, gumminess, chewiness and springiness fail basic checks, and two fibre values do not fit. Hardness and cohesiveness are kept because they are plausible and fit the text, but nothing in the paper confirms them. The patties were cooked before analysis, which the sets do not say.",
+    "wang-2025/patty quotes acceptability scores of 8.10 and 7.65 without the scale. The paper used a 10-point scale (1 = extremely undesirable, 10 = extremely desirable) and 30 trained panellists from the authors' university. The researcher should add this; the scores must not sit beside 9-point scores.",
+    "hollweg-2024: the percentages are shares of the hydrated soy protein, which is 65.3% of the control recipe, not shares of the burger. The methods text can also be read as shares of the whole recipe, so the exact mushroom content is not certain. Composition was measured right after production, before grilling. In Table 2 the significance marks do not fit the letters printed beside the scores.",
+    "wong-2019: colour was liked significantly less at 20% and 30% mushroom than at 10%, and at 20% with less salt it scored below the all-beef control. The study fact does not mention this. The work was partly funded by mushroom industry groups, as the source record says.",
+    "eu-2021/vitamin-d2-powder: the powder is approved as a vitamin D source. In meat analogues the limit is 2.1 μg vitamin D2 per 100 g of food, which is only milligrams of powder, so this is not approval as a protein ingredient. The applicant's exclusive period ended on 19 December 2026, so the wording needs updating.",
+    "fda-2022/grn-997 and eu-2017/chitosan cover chitosan, an extract, not the mushroom or its protein. The FDA letter says it is not an affirmation that chitosan is GRAS, so the page should say 'FDA had no questions', never 'FDA approved'.",
+    "LADDER: composition has solid proof. Tested has proof from hollweg-2024, wang-2025 and wong-2019, but all three are mushroom mixed into soy or meat; the only mycelium meat analogue (kim-2011) is a draft read from its abstract. Approved has proof for UV-treated fresh mushrooms and vitamin D2 powder in the EU, not for a protein ingredient or mycelium. On sale rests on one maker's page.",
+    "franklinfarms-2026 is weak proof for 'on sale': a soy burger with portabella as fourth ingredient, no Latin name, no price or named shop, and a 2023 copyright line. The species link relies on efsa-2021, which lists Portobello as a name for A. bisporus. A product that names the species or is mainly mushroom would be better.",
+    "RESOLUTION, material, by majority of three independent readings (numbers, units and basis agreed in all): jablonskarys-2025 fermented sets = test_product (readings: test_product, fruiting_body, test_product); davila-2022 all four sets = commercial_product (commercial_product, fruiting_body, commercial_product); efsa-2021 five batches = biomass_ingredient (biomass_ingredient, fruiting_body, biomass_ingredient). The third reading replaced the second in verify/.",
+    "RESOLUTION, material: ding-2026/mature-cap = fruiting_body (readings: cap, fruiting_body, fruiting_body). The source file was corrected and the third reading replaced the second.",
+    "RESOLUTION, qi-2026/flesh: the second reader disagreed because the draft said 'flesh near the gills'; the source says the lamellar context, the flesh of the gills. The draft was corrected and the third reader agreed. After that reading 'Cap flesh' was shortened to 'Flesh', because the source says only 'context'.",
+    "CORRECTIONS outside the number check, from the readers' and reviewer's remarks: wang-2025 protein method and factor (Kjeldahl, N x 6.25), the scale behind its acceptability scores, and the cooking of the patties; hollweg-2024 share of soy protein in the recipe; eu-2021 exclusivity date; dsm-3056 use; ding-2026 and qi-2026 record wording. No measured value changed.",
+    "RE-READING 2026-12-23b, franklinfarms-2026/portabella-burger: 'soy burger' and 'mainly soy' removed. The page lists water first, gives no amounts and calls it a veggie burger. A new reader agrees.",
+    "RE-READING 2026-12-23b, qi-2026/basidia: 'two spores each' cut back to 'mostly carry two spores', because the paper says 'predominantly two-spored'; that phrase was added to the quote. A new reader agrees.",
+    "RE-READING 2026-12-23b, hollweg-2024/burger: 'button mushroom' replaced by A. bisporus, because the paper does not say button; the share is now of the hydrated texturized soy protein. A new reader agrees.",
+    "RE-READING 2026-12-23b, wang-2025/patty: 'button mushroom' replaced by A. bisporus, because the paper never uses that name. A new reader agrees.",
+    "RE-READING 2026-12-23b, hollweg-2024, all eight sets: 'Mostly soy, not mushroom' removed from the record, because it was our conclusion. The 65.3% share of hydrated soy protein in the control stays. A new reader agrees.",
+    "RE-READING 2026-12-23b, eren-2022/control-size: 'market size' changed to 'desired size', and 'untreated control' to 'control treated with only water', the paper's own words. A new reader agrees.",
+    "RE-READING 2026-12-23b, eren-2022/control-firmness: 'untreated control' changed to 'control treated with only water'. A new reader agrees. The paper gives the shelf temperature as 7 °C in Section 2.2 and 20 °C elsewhere.",
+    "RE-READING 2026-12-23b, efsa-2021/agaritine: locator corrected to Section 3.7.5.",
+    "RE-READING 2026-12-23b, wong-2019/patty: locator extended, because the form and amounts are not in the abstract.",
+    "shape.json: basidia now 'mostly' two-spored, to match qi-2026."
+  ],
+  "cautions": {
+    "eu-2017/uv-mushrooms": {
+      "note": "Covers the UV treatment of mushrooms, not a protein ingredient.",
+      "ladder": false
+    },
+    "eu-2017/chitosan": {
+      "note": "Covers an extracted fibre for supplements, not the mushroom.",
+      "ladder": false
+    },
+    "eu-2021/vitamin-d2-powder": {
+      "note": "Covers the powder as a source of vitamin D2, not of protein.",
+      "ladder": false
+    },
+    "fda-2022/grn-997": {
+      "note": "Covers an extracted fibre used against microbes, not the mushroom.",
+      "ladder": false
+    }
+  }
+}

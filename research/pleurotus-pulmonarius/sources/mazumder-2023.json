@@ -1,0 +1,448 @@
+{
+ "source": {
+  "id": "mazumder-2023",
+  "kind": "journal",
+  "authors": "Md. Anisur Rahman Mazumder, Shanipa Sukchot, Piyawan Phonphimai, Sunantha Ketnawa, Manat Chaijan, Lutz Grossmann, Saroat Rawdkuen",
+  "year": 2023,
+  "title": "Mushroom–Legume-Based Minced Meat: Physico-Chemical and Sensory Properties",
+  "venue": "Foods 12(11): 2094",
+  "doi": "10.3390/foods12112094",
+  "url": "https://doi.org/10.3390/foods12112094",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10253215/fullTextXML",
+  "access": "full_text",
+  "funding": "Mae Fah Luang University; Office of the Permanent Secretary of the Ministry of Higher Education, Science, Research and Innovation, Thailand"
+ },
+ "sets": [
+  {
+   "id": "mazumder-2023/mushroom-composition",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 5, Nutritional properties (% dry weight); factor in section 2.4.1",
+   "record": {
+    "strain_or_product": "Pleurotus sajor-caju mushrooms bought at a fresh market in Bandu, Chiang Rai, Thailand",
+    "protein_method": "Kjeldahl, AOAC 2019",
+    "nitrogen_factor": "5.99"
+   },
+   "rows": [
+    {
+     "key": "ash",
+     "value": 7.85,
+     "unit": "%",
+     "sd": 0.09,
+     "quote": "Ash 7.85 ± 0.09 -"
+    },
+    {
+     "key": "protein",
+     "value": 24.79,
+     "unit": "%",
+     "sd": 0.9,
+     "quote": "Protein 24.79 ± 0.9 -"
+    },
+    {
+     "key": "fat",
+     "value": 1.15,
+     "unit": "%",
+     "sd": 0.08,
+     "quote": "Fat 1.15 ± 0.08 -"
+    },
+    {
+     "key": "fibre",
+     "value": 43.75,
+     "unit": "%",
+     "sd": 3.5,
+     "quote": "Dietary fiber 43.75 ± 3.50 -"
+    }
+   ]
+  },
+  {
+   "id": "mazumder-2023/size",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 5, Morphology, row Size",
+   "record": {
+    "strain_or_product": "Pleurotus sajor-caju mushrooms bought at a fresh market in Bandu, Chiang Rai, Thailand",
+    "conditions": "bought at a market; 25 to 30 days old, 28 to 35 g",
+    "method": "not stated"
+   },
+   "rows": [
+    {
+     "key": "cap_diameter",
+     "value": 6,
+     "unit": "cm",
+     "quote": "Stalk length: 2.8 cm; stalk diameter: 1.1 cm; diameter of cap = 6 cm."
+    },
+    {
+     "key": "stem_length",
+     "value": 2.8,
+     "unit": "cm",
+     "quote": "Stalk length: 2.8 cm; stalk diameter: 1.1 cm; diameter of cap = 6 cm."
+    },
+    {
+     "key": "stem_diameter",
+     "value": 1.1,
+     "unit": "cm",
+     "quote": "Stalk length: 2.8 cm; stalk diameter: 1.1 cm; diameter of cap = 6 cm."
+    }
+   ]
+  },
+  {
+   "id": "mazumder-2023/mince-sensory",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 10, Sensory properties, column Cooked MMMS; panel in section 2.6",
+   "record": {
+    "preparation": "mushroom mince: 37.5 % P. sajor-caju, 12.5 % chickpea flour, 10 % soy protein isolate, 4.8 % wheat gluten, 5 % canola oil, 0.2 % beetroot extract; cooked",
+    "panel_size": "120",
+    "panel_type": "untrained consumers; told beforehand that new products were being developed to replace minced meat",
+    "scale_min": "1",
+    "scale_max": "9",
+    "scale_words": "1 = extremely dislike, 9 = extremely like",
+    "comparison_samples": "the mushroom mince, a commercial plant-based mince and pork mince, all cooked"
+   },
+   "rows": [
+    {
+     "key": "overall_acceptability",
+     "value": 8.17,
+     "unit": "score",
+     "sd": 1.57,
+     "quote": "Overall acceptability ND 8.17 ± 1.57 b ND 8.01 ± 1.59 b ND 8.50 ± 1.59 a"
+    },
+    {
+     "key": "texture",
+     "value": 7.9,
+     "unit": "score",
+     "sd": 2.07,
+     "quote": "Texture ND 7.90 ± 2.07 b ND 7.85 ± 1.68 b ND 8.27 ± 1.68 a"
+    },
+    {
+     "key": "appearance",
+     "value": 8.03,
+     "unit": "score",
+     "sd": 1.64,
+     "quote": "Appearance ND 8.03 ± 1.64 ab ND 7.83 ± 1.60 b ND 8.30 ± 1.60 a"
+    },
+    {
+     "key": "aroma",
+     "value": 7.33,
+     "unit": "score",
+     "sd": 1.73,
+     "quote": "Aroma ND 7.33 ± 1.73 b ND 7.27 ± 1.57 b ND 8.27 ± 1.57 a"
+    },
+    {
+     "key": "taste",
+     "value": 7.57,
+     "unit": "score",
+     "sd": 2.05,
+     "quote": "Taste ND 7.57 ± 2.05 b ND 7.40 ± 1.70 b ND 8.10 ± 1.70 a"
+    },
+    {
+     "key": "colour",
+     "value": 7.75,
+     "unit": "score",
+     "sd": 1.31,
+     "quote": "Color ND 7.75 ± 1.31 b ND 7.60 ± 1.52 b ND 8.20 ± 1.52 a"
+    }
+   ]
+  },
+  {
+   "id": "mazumder-2023/plant-mince-sensory",
+   "kind": "sensory_panel",
+   "material": "commercial_product",
+   "basis": "not_applicable",
+   "locator": "Table 10, Sensory properties, column Cooked CPBMM; panel in section 2.6",
+   "record": {
+    "preparation": "COMPARISON without this mushroom: commercial plant-based minced meat, cooked",
+    "panel_size": "120",
+    "panel_type": "untrained consumers; told beforehand that new products were being developed to replace minced meat",
+    "scale_min": "1",
+    "scale_max": "9",
+    "scale_words": "1 = extremely dislike, 9 = extremely like",
+    "comparison_samples": "the mushroom mince, a commercial plant-based mince and pork mince, all cooked"
+   },
+   "rows": [
+    {
+     "key": "overall_acceptability",
+     "value": 8.01,
+     "unit": "score",
+     "sd": 1.59,
+     "quote": "Overall acceptability ND 8.17 ± 1.57 b ND 8.01 ± 1.59 b ND 8.50 ± 1.59 a"
+    },
+    {
+     "key": "texture",
+     "value": 7.85,
+     "unit": "score",
+     "sd": 1.68,
+     "quote": "Texture ND 7.90 ± 2.07 b ND 7.85 ± 1.68 b ND 8.27 ± 1.68 a"
+    },
+    {
+     "key": "appearance",
+     "value": 7.83,
+     "unit": "score",
+     "sd": 1.6,
+     "quote": "Appearance ND 8.03 ± 1.64 ab ND 7.83 ± 1.60 b ND 8.30 ± 1.60 a"
+    },
+    {
+     "key": "aroma",
+     "value": 7.27,
+     "unit": "score",
+     "sd": 1.57,
+     "quote": "Aroma ND 7.33 ± 1.73 b ND 7.27 ± 1.57 b ND 8.27 ± 1.57 a"
+    },
+    {
+     "key": "taste",
+     "value": 7.4,
+     "unit": "score",
+     "sd": 1.7,
+     "quote": "Taste ND 7.57 ± 2.05 b ND 7.40 ± 1.70 b ND 8.10 ± 1.70 a"
+    },
+    {
+     "key": "colour",
+     "value": 7.6,
+     "unit": "score",
+     "sd": 1.52,
+     "quote": "Color ND 7.75 ± 1.31 b ND 7.60 ± 1.52 b ND 8.20 ± 1.52 a"
+    }
+   ]
+  },
+  {
+   "id": "mazumder-2023/pork-sensory",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 10, Sensory properties, column Cooked PMM; panel in section 2.6",
+   "record": {
+    "preparation": "CONTROL without mushroom: pork minced meat, cooked",
+    "panel_size": "120",
+    "panel_type": "untrained consumers; told beforehand that new products were being developed to replace minced meat",
+    "scale_min": "1",
+    "scale_max": "9",
+    "scale_words": "1 = extremely dislike, 9 = extremely like",
+    "comparison_samples": "the mushroom mince, a commercial plant-based mince and pork mince, all cooked"
+   },
+   "rows": [
+    {
+     "key": "overall_acceptability",
+     "value": 8.5,
+     "unit": "score",
+     "sd": 1.59,
+     "quote": "Overall acceptability ND 8.17 ± 1.57 b ND 8.01 ± 1.59 b ND 8.50 ± 1.59 a"
+    },
+    {
+     "key": "texture",
+     "value": 8.27,
+     "unit": "score",
+     "sd": 1.68,
+     "quote": "Texture ND 7.90 ± 2.07 b ND 7.85 ± 1.68 b ND 8.27 ± 1.68 a"
+    },
+    {
+     "key": "appearance",
+     "value": 8.3,
+     "unit": "score",
+     "sd": 1.6,
+     "quote": "Appearance ND 8.03 ± 1.64 ab ND 7.83 ± 1.60 b ND 8.30 ± 1.60 a"
+    },
+    {
+     "key": "aroma",
+     "value": 8.27,
+     "unit": "score",
+     "sd": 1.57,
+     "quote": "Aroma ND 7.33 ± 1.73 b ND 7.27 ± 1.57 b ND 8.27 ± 1.57 a"
+    },
+    {
+     "key": "taste",
+     "value": 8.1,
+     "unit": "score",
+     "sd": 1.7,
+     "quote": "Taste ND 7.57 ± 2.05 b ND 7.40 ± 1.70 b ND 8.10 ± 1.70 a"
+    },
+    {
+     "key": "colour",
+     "value": 8.2,
+     "unit": "score",
+     "sd": 1.52,
+     "quote": "Color ND 7.75 ± 1.31 b ND 7.60 ± 1.52 b ND 8.20 ± 1.52 a"
+    }
+   ]
+  },
+  {
+   "id": "mazumder-2023/ratio-no-mushroom",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 7, Sensory attributes, column 0:50; panel in section 2.6",
+   "record": {
+    "preparation": "CONTROL without mushroom: 0 % mushroom, 50 % chickpea flour, 10 % soy protein isolate, 4.8 % wheat gluten",
+    "panel_size": "46",
+    "panel_type": "untrained consumers; told beforehand that new products were being developed to replace minced meat",
+    "scale_min": "1",
+    "scale_max": "9",
+    "scale_words": "1 = extremely dislike, 9 = extremely like",
+    "comparison_samples": "minces with mushroom to chickpea flour of 0:50, 12.5:37.5, 25:25, 37.5:12.5 and 50:0, and pork mince"
+   },
+   "rows": [
+    {
+     "key": "overall_acceptability",
+     "value": 4.44,
+     "unit": "score",
+     "sd": 1.64,
+     "quote": "Sensory attributes Overall acceptability 4.44 ± 1.64 e 5.09 ± 1.65 d 5.47 ± 1.86 d 7.24 ± 0.89 b 6.24 ± 1.60 c 8.05 ± 1.59 a"
+    },
+    {
+     "key": "appearance",
+     "value": 5.24,
+     "unit": "score",
+     "sd": 1.74,
+     "quote": "Appearance 5.24 ± 1.74 c 5.18 ± 1.64 c 5.53 ± 1.86 c 7.21 ± 1.17 b 6.00 ± 1.78 c 8.10 ± 1.68 a"
+    },
+    {
+     "key": "aroma",
+     "value": 5.53,
+     "unit": "score",
+     "sd": 1.5,
+     "quote": "Aroma 5.53 ± 1.50 e 6.06 ± 1.40 d 6.77 ± 1.27 c 7.11 ± 1.25 b 7.04 ± 1.32 b 8.30 ± 1.60 a"
+    },
+    {
+     "key": "texture",
+     "value": 3.03,
+     "unit": "score",
+     "sd": 1.7,
+     "quote": "Texture 3.03 ± 1.70 f 4.26 ± 1.94 e 5.41 ± 1.97 d 7.65 ± 1.00 b 6.24 ± 1.92 c 8.07 ± 1.57 a"
+    }
+   ]
+  },
+  {
+   "id": "mazumder-2023/ratio-best",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 7, Sensory attributes, column 37.5:12.5; panel in section 2.6",
+   "record": {
+    "preparation": "37.5 % mushroom, 12.5 % chickpea flour, 10 % soy protein isolate, 4.8 % wheat gluten",
+    "panel_size": "46",
+    "panel_type": "untrained consumers; told beforehand that new products were being developed to replace minced meat",
+    "scale_min": "1",
+    "scale_max": "9",
+    "scale_words": "1 = extremely dislike, 9 = extremely like",
+    "comparison_samples": "minces with mushroom to chickpea flour of 0:50, 12.5:37.5, 25:25, 37.5:12.5 and 50:0, and pork mince"
+   },
+   "rows": [
+    {
+     "key": "overall_acceptability",
+     "value": 7.24,
+     "unit": "score",
+     "sd": 0.89,
+     "quote": "Sensory attributes Overall acceptability 4.44 ± 1.64 e 5.09 ± 1.65 d 5.47 ± 1.86 d 7.24 ± 0.89 b 6.24 ± 1.60 c 8.05 ± 1.59 a"
+    },
+    {
+     "key": "appearance",
+     "value": 7.21,
+     "unit": "score",
+     "sd": 1.17,
+     "quote": "Appearance 5.24 ± 1.74 c 5.18 ± 1.64 c 5.53 ± 1.86 c 7.21 ± 1.17 b 6.00 ± 1.78 c 8.10 ± 1.68 a"
+    },
+    {
+     "key": "aroma",
+     "value": 7.11,
+     "unit": "score",
+     "sd": 1.25,
+     "quote": "Aroma 5.53 ± 1.50 e 6.06 ± 1.40 d 6.77 ± 1.27 c 7.11 ± 1.25 b 7.04 ± 1.32 b 8.30 ± 1.60 a"
+    },
+    {
+     "key": "texture",
+     "value": 7.65,
+     "unit": "score",
+     "sd": 1.0,
+     "quote": "Texture 3.03 ± 1.70 f 4.26 ± 1.94 e 5.41 ± 1.97 d 7.65 ± 1.00 b 6.24 ± 1.92 c 8.07 ± 1.57 a"
+    }
+   ]
+  },
+  {
+   "id": "mazumder-2023/ratio-all-mushroom",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 7, Sensory attributes, column 50:0; panel in section 2.6",
+   "record": {
+    "preparation": "50 % mushroom, no chickpea flour, 10 % soy protein isolate, 4.8 % wheat gluten",
+    "panel_size": "46",
+    "panel_type": "untrained consumers; told beforehand that new products were being developed to replace minced meat",
+    "scale_min": "1",
+    "scale_max": "9",
+    "scale_words": "1 = extremely dislike, 9 = extremely like",
+    "comparison_samples": "minces with mushroom to chickpea flour of 0:50, 12.5:37.5, 25:25, 37.5:12.5 and 50:0, and pork mince"
+   },
+   "rows": [
+    {
+     "key": "overall_acceptability",
+     "value": 6.24,
+     "unit": "score",
+     "sd": 1.6,
+     "quote": "Sensory attributes Overall acceptability 4.44 ± 1.64 e 5.09 ± 1.65 d 5.47 ± 1.86 d 7.24 ± 0.89 b 6.24 ± 1.60 c 8.05 ± 1.59 a"
+    },
+    {
+     "key": "appearance",
+     "value": 6.0,
+     "unit": "score",
+     "sd": 1.78,
+     "quote": "Appearance 5.24 ± 1.74 c 5.18 ± 1.64 c 5.53 ± 1.86 c 7.21 ± 1.17 b 6.00 ± 1.78 c 8.10 ± 1.68 a"
+    },
+    {
+     "key": "aroma",
+     "value": 7.04,
+     "unit": "score",
+     "sd": 1.32,
+     "quote": "Aroma 5.53 ± 1.50 e 6.06 ± 1.40 d 6.77 ± 1.27 c 7.11 ± 1.25 b 7.04 ± 1.32 b 8.30 ± 1.60 a"
+    },
+    {
+     "key": "texture",
+     "value": 6.24,
+     "unit": "score",
+     "sd": 1.92,
+     "quote": "Texture 3.03 ± 1.70 f 4.26 ± 1.94 e 5.41 ± 1.97 d 7.65 ± 1.00 b 6.24 ± 1.92 c 8.07 ± 1.57 a"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "mazumder-2023/mince",
+   "field": "analogue_study",
+   "value": "Meat-free mince of mushroom, chickpea flour, soy protein isolate and wheat gluten",
+   "record": {
+    "product_type": "minced meat substitute",
+    "form_used": "mushroom, blanched, minced and part-dried to 65 % moisture",
+    "inclusion_level": "0 to 50 % of the mix; 37.5 % in the best version",
+    "main_result": "The version with 37.5 % mushroom and 12.5 % chickpea flour was liked best of the ratios; cooked, it scored 8.17 of 9 against 8.50 for pork"
+   },
+   "quote": "For this part of the study, 37.5% w/w PSC mushrooms and 12.5% w/w CF were utilized as these were determined to be the optimum concentrations in the previous section.",
+   "locator": "Section 3.4 on canola oil; scores in Tables 7 and 10"
+  },
+  {
+   "id": "mazumder-2023/shape",
+   "field": "morphology",
+   "value": "A fleshy shell-shaped or spatula-shaped cap on a stem set to the side or in the centre, with gills as long ridges and furrows underneath",
+   "record": {
+    "structure": "whole mushroom"
+   },
+   "quote": "Shape Cap is a fleshy shell or is spatula-shaped (pileus); stipe (stalk) is lateral (short or long) or central; gills (lamellae) are lengthy ridges and furrow underneath the pileus. -",
+   "locator": "Table 5, row Shape"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Table 5, essential amino acids (g/100 g sample)",
+   "why": "Measured on a protein precipitated from the mushroom, and the basis is not clear: the values cannot be per 100 g of mushroom that is 24.79 % protein"
+  },
+  {
+   "what": "Tables 7 and 10, protein, fat, ash and moisture of the minces",
+   "why": "The text says dry basis, but the columns add up to 100 with moisture included and the pork value (20.17 %) is a fresh-weight one"
+  },
+  {
+   "what": "Tables 7 and 10, hardness and chewiness",
+   "why": "Printed as about 2,000 to 9,400 N for a small soft patty under a 36 mm probe; the unit is probably wrong, so the texture rows are left out"
+  }
+ ]
+}

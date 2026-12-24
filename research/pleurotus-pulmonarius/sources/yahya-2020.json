@@ -1,0 +1,455 @@
+{
+ "source": {
+  "id": "yahya-2020",
+  "kind": "journal",
+  "authors": "Faridah Yahya, Hun Tze Ting",
+  "year": 2020,
+  "title": "Effect of Different Ratios of Chicken Meat to Fresh Osyter Mushroom (Pleurotus sajor-caju) on the Physicochemical Properties and Sensory Acceptability of Sausages",
+  "venue": "International Journal on Food, Agriculture, and Natural Resources 1(1): 7-14",
+  "doi": "10.46676/ij-fanres.v1i1.2",
+  "url": "https://doi.org/10.46676/ij-fanres.v1i1.2",
+  "read_at": "https://drive.google.com/uc?id=1_ip_QKCM1CITZVb_5p34tb48Uq9ERlo_&export=download",
+  "access": "full_text",
+  "funding": "Universiti Malaysia Terengganu, laboratory equipment and financial support"
+ },
+ "sets": [
+  {
+   "id": "yahya-2020/a-control-texture",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 3, row A",
+   "record": {
+    "preparation": "CONTROL without mushroom, sausage A: 100 % chicken meat; boiled 3 min",
+    "instrument": "Texture Analyzer TA-XT 2 (Stable Micro Systems)",
+    "test_settings": "compression plate P/75, 1.5 cm slices, load cell 30 kg, pre-test and post-test speed 3.00 mm/s, strain 50%, 2 s between compressions",
+    "comparison_samples": "sausages with 0, 15, 30, 45 and 60 % mushroom",
+    "columns": "Hardness (kg), Springiness (mm), Cohesiveness (ratio), Gumminess (kg/mm2), Chewiness (kg/mm)"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 4.57,
+     "unit": "kg",
+     "sd": 0.28,
+     "quote": "A 4.57±0.28a 9.12±0.14a 0.71±0.01a 3.24±0.16a 2.97±0.11a"
+    },
+    {
+     "key": "springiness",
+     "value": 9.12,
+     "unit": "mm",
+     "sd": 0.14,
+     "quote": "A 4.57±0.28a 9.12±0.14a 0.71±0.01a 3.24±0.16a 2.97±0.11a"
+    },
+    {
+     "key": "cohesiveness",
+     "value": 0.71,
+     "unit": "ratio",
+     "sd": 0.01,
+     "quote": "A 4.57±0.28a 9.12±0.14a 0.71±0.01a 3.24±0.16a 2.97±0.11a"
+    },
+    {
+     "key": "gumminess",
+     "value": 3.24,
+     "unit": "kg/mm2",
+     "sd": 0.16,
+     "quote": "A 4.57±0.28a 9.12±0.14a 0.71±0.01a 3.24±0.16a 2.97±0.11a"
+    },
+    {
+     "key": "chewiness",
+     "value": 2.97,
+     "unit": "kg/mm",
+     "sd": 0.11,
+     "quote": "A 4.57±0.28a 9.12±0.14a 0.71±0.01a 3.24±0.16a 2.97±0.11a"
+    }
+   ]
+  },
+  {
+   "id": "yahya-2020/a-control-sensory",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 5, column A",
+   "record": {
+    "preparation": "CONTROL without mushroom, sausage A: 100 % chicken meat; boiled 3 min",
+    "panel_size": "35",
+    "panel_type": "randomly selected university students",
+    "scale_min": "1",
+    "scale_max": "7",
+    "scale_words": "1 = dislike extremely, 7 = like extremely",
+    "comparison_samples": "sausages with 0, 15, 30, 45 and 60 % mushroom, served with 3-digit codes in random order"
+   },
+   "rows": [
+    {
+     "key": "colour",
+     "value": 4.87,
+     "unit": "score",
+     "sd": 1.53,
+     "quote": "Colour 4.87 ± 1.53a 4.57 ± 1.36ab 4.63 ± 1.29ab 4.46 ± 1.46ab 4.20 ± 1.28b"
+    },
+    {
+     "key": "odour",
+     "value": 4.54,
+     "unit": "score",
+     "sd": 1.09,
+     "quote": "Odour 4.54 ± 1.09b 5.14 ± 1.12a 5.00 ± 1.35ab 5.23 ± 1.22a 4.80 ± 1.53ab"
+    },
+    {
+     "key": "texture",
+     "value": 3.77,
+     "unit": "score",
+     "sd": 1.48,
+     "quote": "Texture 3.77 ± 1.48b 4.69 ± 1.30a 4.71 ± 1.27a 4.91 ± 1.40a 4.63 ± 1.63a"
+    },
+    {
+     "key": "juiciness",
+     "value": 3.43,
+     "unit": "score",
+     "sd": 1.55,
+     "quote": "Juiciness 3.43 ± 1.55c 4.11 ± 1.68b 4.63 ± 1.22ab 4.80 ± 1.53ab 5.31 ± 1.51a"
+    },
+    {
+     "key": "flavour",
+     "value": 4.94,
+     "unit": "score",
+     "sd": 1.31,
+     "quote": "Flavour 4.94 ± 1.31a 4.74 ± 1.27a 4.71 ± 1.32a 5.09 ± 1.38a 4.74 ± 1.54a"
+    },
+    {
+     "key": "mouthfeel",
+     "value": 4.6,
+     "unit": "score",
+     "sd": 1.58,
+     "quote": "Mouthfeel 4.60 ± 1.58a 4.74 ± 1.36a 5.03 ± 1.22a 4.94 ± 1.33a 4.71 ± 1.51a"
+    },
+    {
+     "key": "overall_acceptability",
+     "value": 4.51,
+     "unit": "score",
+     "sd": 1.58,
+     "quote": "Overall acceptability 4.51 ± 1.58b 4.86 ± 1.12ab 4.94 ± 1.16ab 5.20 ± 1.13a 5.00 ± 1.39ab"
+    }
+   ]
+  },
+  {
+   "id": "yahya-2020/c-30-texture",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 3, row C",
+   "record": {
+    "preparation": "sausage C: 70 % chicken, 30 % fresh oyster mushroom (Pleurotus sajor-caju), as shares of the chicken and mushroom part; boiled 3 min",
+    "instrument": "Texture Analyzer TA-XT 2 (Stable Micro Systems)",
+    "test_settings": "compression plate P/75, 1.5 cm slices, load cell 30 kg, pre-test and post-test speed 3.00 mm/s, strain 50%, 2 s between compressions",
+    "comparison_samples": "sausages with 0, 15, 30, 45 and 60 % mushroom",
+    "columns": "Hardness (kg), Springiness (mm), Cohesiveness (ratio), Gumminess (kg/mm2), Chewiness (kg/mm)"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 1.62,
+     "unit": "kg",
+     "sd": 0.02,
+     "quote": "C 1.62±0.02b 8.43±0.29b 0.52±0.01b 0.83±0.01c 0.70±0.02c"
+    },
+    {
+     "key": "springiness",
+     "value": 8.43,
+     "unit": "mm",
+     "sd": 0.29,
+     "quote": "C 1.62±0.02b 8.43±0.29b 0.52±0.01b 0.83±0.01c 0.70±0.02c"
+    },
+    {
+     "key": "cohesiveness",
+     "value": 0.52,
+     "unit": "ratio",
+     "sd": 0.01,
+     "quote": "C 1.62±0.02b 8.43±0.29b 0.52±0.01b 0.83±0.01c 0.70±0.02c"
+    },
+    {
+     "key": "gumminess",
+     "value": 0.83,
+     "unit": "kg/mm2",
+     "sd": 0.01,
+     "quote": "C 1.62±0.02b 8.43±0.29b 0.52±0.01b 0.83±0.01c 0.70±0.02c"
+    },
+    {
+     "key": "chewiness",
+     "value": 0.7,
+     "unit": "kg/mm",
+     "sd": 0.02,
+     "quote": "C 1.62±0.02b 8.43±0.29b 0.52±0.01b 0.83±0.01c 0.70±0.02c"
+    }
+   ]
+  },
+  {
+   "id": "yahya-2020/d-45-texture",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 3, row D",
+   "record": {
+    "preparation": "sausage D: 55 % chicken, 45 % fresh oyster mushroom (Pleurotus sajor-caju), as shares of the chicken and mushroom part; boiled 3 min",
+    "instrument": "Texture Analyzer TA-XT 2 (Stable Micro Systems)",
+    "test_settings": "compression plate P/75, 1.5 cm slices, load cell 30 kg, pre-test and post-test speed 3.00 mm/s, strain 50%, 2 s between compressions",
+    "comparison_samples": "sausages with 0, 15, 30, 45 and 60 % mushroom",
+    "columns": "Hardness (kg), Springiness (mm), Cohesiveness (ratio), Gumminess (kg/mm2), Chewiness (kg/mm)"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 1.13,
+     "unit": "kg",
+     "sd": 0.1,
+     "quote": "D 1.13±0.10c 8.40±0.03b 0.50±0.03bc 0.57±0.09d 0.48±0.07d"
+    },
+    {
+     "key": "springiness",
+     "value": 8.4,
+     "unit": "mm",
+     "sd": 0.03,
+     "quote": "D 1.13±0.10c 8.40±0.03b 0.50±0.03bc 0.57±0.09d 0.48±0.07d"
+    },
+    {
+     "key": "cohesiveness",
+     "value": 0.5,
+     "unit": "ratio",
+     "sd": 0.03,
+     "quote": "D 1.13±0.10c 8.40±0.03b 0.50±0.03bc 0.57±0.09d 0.48±0.07d"
+    },
+    {
+     "key": "gumminess",
+     "value": 0.57,
+     "unit": "kg/mm2",
+     "sd": 0.09,
+     "quote": "D 1.13±0.10c 8.40±0.03b 0.50±0.03bc 0.57±0.09d 0.48±0.07d"
+    },
+    {
+     "key": "chewiness",
+     "value": 0.48,
+     "unit": "kg/mm",
+     "sd": 0.07,
+     "quote": "D 1.13±0.10c 8.40±0.03b 0.50±0.03bc 0.57±0.09d 0.48±0.07d"
+    }
+   ]
+  },
+  {
+   "id": "yahya-2020/d-45-sensory",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 5, column D",
+   "record": {
+    "preparation": "sausage D: 55 % chicken, 45 % fresh oyster mushroom (Pleurotus sajor-caju), as shares of the chicken and mushroom part; boiled 3 min",
+    "panel_size": "35",
+    "panel_type": "randomly selected university students",
+    "scale_min": "1",
+    "scale_max": "7",
+    "scale_words": "1 = dislike extremely, 7 = like extremely",
+    "comparison_samples": "sausages with 0, 15, 30, 45 and 60 % mushroom, served with 3-digit codes in random order"
+   },
+   "rows": [
+    {
+     "key": "colour",
+     "value": 4.46,
+     "unit": "score",
+     "sd": 1.46,
+     "quote": "Colour 4.87 ± 1.53a 4.57 ± 1.36ab 4.63 ± 1.29ab 4.46 ± 1.46ab 4.20 ± 1.28b"
+    },
+    {
+     "key": "odour",
+     "value": 5.23,
+     "unit": "score",
+     "sd": 1.22,
+     "quote": "Odour 4.54 ± 1.09b 5.14 ± 1.12a 5.00 ± 1.35ab 5.23 ± 1.22a 4.80 ± 1.53ab"
+    },
+    {
+     "key": "texture",
+     "value": 4.91,
+     "unit": "score",
+     "sd": 1.4,
+     "quote": "Texture 3.77 ± 1.48b 4.69 ± 1.30a 4.71 ± 1.27a 4.91 ± 1.40a 4.63 ± 1.63a"
+    },
+    {
+     "key": "juiciness",
+     "value": 4.8,
+     "unit": "score",
+     "sd": 1.53,
+     "quote": "Juiciness 3.43 ± 1.55c 4.11 ± 1.68b 4.63 ± 1.22ab 4.80 ± 1.53ab 5.31 ± 1.51a"
+    },
+    {
+     "key": "flavour",
+     "value": 5.09,
+     "unit": "score",
+     "sd": 1.38,
+     "quote": "Flavour 4.94 ± 1.31a 4.74 ± 1.27a 4.71 ± 1.32a 5.09 ± 1.38a 4.74 ± 1.54a"
+    },
+    {
+     "key": "mouthfeel",
+     "value": 4.94,
+     "unit": "score",
+     "sd": 1.33,
+     "quote": "Mouthfeel 4.60 ± 1.58a 4.74 ± 1.36a 5.03 ± 1.22a 4.94 ± 1.33a 4.71 ± 1.51a"
+    },
+    {
+     "key": "overall_acceptability",
+     "value": 5.2,
+     "unit": "score",
+     "sd": 1.13,
+     "quote": "Overall acceptability 4.51 ± 1.58b 4.86 ± 1.12ab 4.94 ± 1.16ab 5.20 ± 1.13a 5.00 ± 1.39ab"
+    }
+   ]
+  },
+  {
+   "id": "yahya-2020/e-60-texture",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 3, row E",
+   "record": {
+    "preparation": "sausage E: 40 % chicken, 60 % fresh oyster mushroom (Pleurotus sajor-caju), as shares of the chicken and mushroom part; boiled 3 min",
+    "instrument": "Texture Analyzer TA-XT 2 (Stable Micro Systems)",
+    "test_settings": "compression plate P/75, 1.5 cm slices, load cell 30 kg, pre-test and post-test speed 3.00 mm/s, strain 50%, 2 s between compressions",
+    "comparison_samples": "sausages with 0, 15, 30, 45 and 60 % mushroom",
+    "columns": "Hardness (kg), Springiness (mm), Cohesiveness (ratio), Gumminess (kg/mm2), Chewiness (kg/mm)"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 0.83,
+     "unit": "kg",
+     "sd": 0.04,
+     "quote": "E 0.83±0.04c 7.69±0.22c 0.47±0.01c 0.39±0.03d 0.30±0.03e"
+    },
+    {
+     "key": "springiness",
+     "value": 7.69,
+     "unit": "mm",
+     "sd": 0.22,
+     "quote": "E 0.83±0.04c 7.69±0.22c 0.47±0.01c 0.39±0.03d 0.30±0.03e"
+    },
+    {
+     "key": "cohesiveness",
+     "value": 0.47,
+     "unit": "ratio",
+     "sd": 0.01,
+     "quote": "E 0.83±0.04c 7.69±0.22c 0.47±0.01c 0.39±0.03d 0.30±0.03e"
+    },
+    {
+     "key": "gumminess",
+     "value": 0.39,
+     "unit": "kg/mm2",
+     "sd": 0.03,
+     "quote": "E 0.83±0.04c 7.69±0.22c 0.47±0.01c 0.39±0.03d 0.30±0.03e"
+    },
+    {
+     "key": "chewiness",
+     "value": 0.3,
+     "unit": "kg/mm",
+     "sd": 0.03,
+     "quote": "E 0.83±0.04c 7.69±0.22c 0.47±0.01c 0.39±0.03d 0.30±0.03e"
+    }
+   ]
+  },
+  {
+   "id": "yahya-2020/e-60-sensory",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 5, column E",
+   "record": {
+    "preparation": "sausage E: 40 % chicken, 60 % fresh oyster mushroom (Pleurotus sajor-caju), as shares of the chicken and mushroom part; boiled 3 min",
+    "panel_size": "35",
+    "panel_type": "randomly selected university students",
+    "scale_min": "1",
+    "scale_max": "7",
+    "scale_words": "1 = dislike extremely, 7 = like extremely",
+    "comparison_samples": "sausages with 0, 15, 30, 45 and 60 % mushroom, served with 3-digit codes in random order"
+   },
+   "rows": [
+    {
+     "key": "colour",
+     "value": 4.2,
+     "unit": "score",
+     "sd": 1.28,
+     "quote": "Colour 4.87 ± 1.53a 4.57 ± 1.36ab 4.63 ± 1.29ab 4.46 ± 1.46ab 4.20 ± 1.28b"
+    },
+    {
+     "key": "odour",
+     "value": 4.8,
+     "unit": "score",
+     "sd": 1.53,
+     "quote": "Odour 4.54 ± 1.09b 5.14 ± 1.12a 5.00 ± 1.35ab 5.23 ± 1.22a 4.80 ± 1.53ab"
+    },
+    {
+     "key": "texture",
+     "value": 4.63,
+     "unit": "score",
+     "sd": 1.63,
+     "quote": "Texture 3.77 ± 1.48b 4.69 ± 1.30a 4.71 ± 1.27a 4.91 ± 1.40a 4.63 ± 1.63a"
+    },
+    {
+     "key": "juiciness",
+     "value": 5.31,
+     "unit": "score",
+     "sd": 1.51,
+     "quote": "Juiciness 3.43 ± 1.55c 4.11 ± 1.68b 4.63 ± 1.22ab 4.80 ± 1.53ab 5.31 ± 1.51a"
+    },
+    {
+     "key": "flavour",
+     "value": 4.74,
+     "unit": "score",
+     "sd": 1.54,
+     "quote": "Flavour 4.94 ± 1.31a 4.74 ± 1.27a 4.71 ± 1.32a 5.09 ± 1.38a 4.74 ± 1.54a"
+    },
+    {
+     "key": "mouthfeel",
+     "value": 4.71,
+     "unit": "score",
+     "sd": 1.51,
+     "quote": "Mouthfeel 4.60 ± 1.58a 4.74 ± 1.36a 5.03 ± 1.22a 4.94 ± 1.33a 4.71 ± 1.51a"
+    },
+    {
+     "key": "overall_acceptability",
+     "value": 5.0,
+     "unit": "score",
+     "sd": 1.39,
+     "quote": "Overall acceptability 4.51 ± 1.58b 4.86 ± 1.12ab 4.94 ± 1.16ab 5.20 ± 1.13a 5.00 ± 1.39ab"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "yahya-2020/sausage",
+   "field": "analogue_study",
+   "value": "Chicken sausage with 15 to 60 % of the chicken replaced by fresh mushroom",
+   "record": {
+    "product_type": "chicken sausage (meat blend)",
+    "form_used": "fresh mushroom, ground with the chicken",
+    "inclusion_level": "15, 30, 45 or 60 % of the meat part",
+    "main_result": "Hardness and protein fell as mushroom rose; the version with 45 % mushroom had the highest overall score, but not significantly above the other mushroom versions"
+   },
+   "quote": "Chicken sausage with 45% of fresh oyster mushroom was the most acceptable formulation with providing fat-lowering and fiber-improving effects when compared to the control sausage.",
+   "locator": "Abstract, last sentence; Tables 3, 4 and 5"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Table 4, moisture, ash, fat, protein and carbohydrate of the sausages",
+   "why": "The paper prints neither fresh nor dry weight. Protein fell from 15.69 % with no mushroom to 9.19 % with 60 % mushroom"
+  },
+  {
+   "what": "Calories in Table 2",
+   "why": "Bomb calorimeter values that rise and fall without pattern (208.79 to 393.22 kcal/100 g); the authors count fibre energy in them"
+  },
+  {
+   "what": "Crude fibre, Figure 1",
+   "why": "Only shown in a graph"
+  },
+  {
+   "what": "Row B (15 % mushroom)",
+   "why": "Left out for length; Tables 3 to 5 print it"
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+  "reader": "verifier, final reading",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4011870/fullTextXML",
+  "sets": {
+    "delgado-alvarez-2014/septum-spacing": {
+      "material": "mycelium",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "N. crassa tagged with Lifeact-GFP (Table 1: mat a his-3+::Pccg-1-lifeact-egfp+)",
+        "conditions": "Mature leading hyphae of N. crassa. Grown on Vogel's minimal medium (VMM); growth temperature for the imaged cultures not stated",
+        "method": "Measured from time-series of the Lifeact-GFP strain, live-cell laser scanning confocal microscopy, inverted agar block method; mean ± standard error, n = 36"
+      },
+      "rows": {
+        "compartment_length": {
+          "value": 93,
+          "unit": "µm",
+          "quote": "Septum formation occurred at more or less regular intervals (93±2 µm, n = 36) (mean ± standard error) along the hyphal tube (Fig. 1A, Movie S1)."
+        }
+      },
+      "read_on": "2026-12-23-final"
+    },
+    "delgado-alvarez-2014/tip-compartment": {
+      "material": "mycelium",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "N. crassa tagged with Lifeact-GFP (Table 1: mat a his-3+::Pccg-1-lifeact-egfp+)",
+        "conditions": "Apical compartment (the segment between the tip and the nearest septum) of mature leading hyphae. Grown on Vogel's minimal medium (VMM); growth temperature for the imaged cultures not stated; length when a new septum started to develop",
+        "method": "Measured from time-series of the Lifeact-GFP strain, live-cell laser scanning confocal microscopy, inverted agar block method; 250±5 µm, n = 10"
+      },
+      "rows": {
+        "compartment_length": {
+          "value": 250,
+          "unit": "µm",
+          "quote": "When the apical compartment (the segment between the tip and the nearest septum) reached a critical length (250±5 µm; n = 10) a new septum started to develop."
+        }
+      },
+      "read_on": "2026-12-23-final"
+    }
+  },
+  "facts": {
+    "delgado-alvarez-2014/septal-pore": {
+      "found": true,
+      "value": "Hyphae are compartmentalized by cross walls that retain a central pore through which cytoplasm and organelles including nuclei flow freely",
+      "quote": "These cells are compartmentalized by cross walls that retain a central pore through which cytoplasm and organelles including nuclei flow freely.",
+      "record": {
+        "structure": "cross walls (septa) of hyphae"
+      },
+      "read_on": "2026-12-23-final",
+      "agrees": true
+    },
+    "delgado-alvarez-2014/new-septum": {
+      "found": true,
+      "value": "The distance from the apex to the new septation site was 165±3 µm (n = 50); septation splits the leading hyphal compartment into two unequal segments, the apical one being about 2.5 × longer",
+      "quote": "The distance from the apex to the new septation site was 165±3 µm (n = 50); septation splits the leading hyphal compartment into two unequal segments, the apical one being about 2.5 × longer (Fig. 1C).",
+      "record": {
+        "structure": "new septum in the leading hyphal compartment"
+      },
+      "read_on": "2026-12-23-final",
+      "agrees": true
+    }
+  }
+}

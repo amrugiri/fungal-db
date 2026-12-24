@@ -1,86 +1,56 @@
-# Fungal DB — spec
+# Mycoprot
 
-An open, explorable field guide and database for learning about fungi, in which every statement shows its source and how well it has been checked.
+A database of fungi that matter for protein foods, for scientists, product developers and researchers who want to build a mycoprotein or a meat analogue and need numbers they can trust.
 
-v2 starts from scratch. It keeps the spirit of v1, the citation-backed mycoprotein database on `main`, and none of its code or data.
+It covers macroscopic species (mushrooms) and microscopic ones (moulds and yeasts), and puts nutrition, protein quality, taste and texture first.
 
-## Who it is for
+## What a species page answers
 
-Two readers on one page:
+In this order:
 
-- **Curious learners** (the public and students) arrive through stories, pictures and plain answers.
-- **Researchers and R&D teams** arrive for numbers, comparisons and sources.
+1. **What is it?** A real photograph or micrograph, the name, and one line on why it matters for protein food.
+2. **How good is the protein?** Protein by dry weight, PDCAAS, DIAAS, the full amino acid profile, and the limiting amino acids.
+3. **What does it taste and feel like?** Panel scores and instrument measurements, drawn on axes.
+4. **What is in it?** A nutrition label.
+5. **Can it be a product?** The evidence ladder, products on sale, product types it has been tested in, approvals.
+6. **Where do I get it?** Strains, collection numbers and catalogue links (ATCC, NRRL, CBS, DSMZ).
+7. **What does it look like inside?** A 3D model to turn, zoom, cut open, and view from the top, side and underneath.
+8. **Taxonomy** sits at the side, complete but quiet.
 
-Every page leads with the story. The full evidence is one action away and is never hidden.
+Two or three species can be selected and compared side by side.
 
-## Principles carried over from v1
+## Rules
 
-1. **Every factual claim has a source.** A DOI, a PMID, a patent or a culture-collection catalogue page. Wikipedia and other encyclopaedias are leads, never sources.
-2. **Copy numbers; never estimate them.** A value enters only when it appears in a table or a sentence of the source, with its table or page, its units and its basis (fresh or dry weight, fruiting body or mycelium, method). If there is no number, the field stays empty.
-3. **One source, one basis.** Wet-weight and dry-weight figures are never mixed in one row.
-4. **Mark uncertainty in the open.** Missing data is shown as missing, never as zero. Conflicting sources are both shown.
-5. **Scores need a protocol.** Taste or texture scales appear only when a named panel protocol reported that scale.
-6. **Images are licensed.** Only public domain or CC-licensed images, each recorded with its licence, author and source page.
-7. **Not safety advice.** Edibility and regulatory status vary by species, strain and processing. The site is for learning and research.
+1. **Published or absent.** Every value was copied from a source, with the exact quote and its table or page. Where nothing has passed checking, the page says "No verified value". Nothing is estimated, averaged or converted. If an inferred value is ever unavoidable, it is not a measurement: it needs the owner's agreement, its own label, and its reasoning printed beside it.
+2. **Peer-reviewed by default.** Three kinds of fact never appear in journals, so they come from the official record and are labelled so: strain listings (the collection's own page), approvals (the regulator's own document) and products on sale (the maker's own page, with the date it was read).
+3. **One set, one basis.** Numbers are stored as sets: one table, from one source, on one material and one basis. Fresh and dry values never share a set. Fruiting body, mycelium and finished ingredient are different materials.
+4. **Protein carries its factor.** Crude protein is nitrogen times a factor (6.25, 4.38 and others). The factor is stored and shown, and a value without one says "factor not stated". Two protein values with different factors are not directly comparable, and Compare says so.
+5. **PDCAAS and DIAAS carry their reference pattern, digestibility method and strain or product.** A score measured on an ingredient belongs to the ingredient, not to every strain of the species.
+6. **Sensory scores keep their own scale.** A chart shows one study. Scores from different panels never share an axis.
+7. **Suitability is a ladder, not a score.** The step is the highest one with proof:
+   1. Composition: nutrition data exists.
+   2. Tested: a paper made and measured a food product with it.
+   3. Approved: a regulator has cleared it for food.
+   4. On sale: a product can be bought.
+   Each step shows its source. Steps can be skipped; the page shows which ones have proof. A step proved only by something that is not a protein food, such as a vitamin powder or an extract, is shown as half met, with the reason.
+8. **3D models are illustrations.** Their proportions come from published dimensions where they exist. Every model says it is an illustration, lists the measurements behind it, and gives a reason for each part no source measures. A part with no support is left out. If a tool generates a surface from a photograph, the page names the photograph and says which sides the tool invented. Generated images never stand in for a photograph.
+9. **Images are licensed.** CC0, CC BY, CC BY-SA or public domain, with creator, licence and source page.
+10. **Only verified values are public.** Drafts never reach the site.
+11. **Not advice** on eating or foraging.
 
-## What is new in v2
+## How a value gets in
 
-### The claim is the unit
+1. **Research.** Find the source, read the full text, copy the set.
+2. **Citation check.** The source exists, matches its record, and is not retracted.
+3. **Blind verification.** A second reader gets the question and the table number, not the answer, and copies the values again.
+4. **Status, by script.** `scripts/check.mjs` compares the two readings. A value is `verified` only if the source resolved, is not retracted, and both readings agree. No person or agent sets this by hand.
+5. **Evidence review.** A reviewer rejects values that are copied correctly but filed wrongly: wrong material, wrong strain, wrong species name, wrong basis.
+6. **Load.** `scripts/load.mjs` writes the verified values to Supabase.
 
-v1 attached citations to whole sections. v2 records each **claim** on its own:
+## Storage
 
-| Field | Meaning |
-|---|---|
-| subject | the species (or concept) the claim is about |
-| field | what it states (protein, spore-print colour, approval in the EU, …) |
-| value + unit | the statement or number as copied |
-| basis | fresh/dry, part, method, sample |
-| sources | one or more source IDs |
-| locator | table, figure or page in each source |
-| quote | the exact sentence or table row it came from |
-| status | `draft` → `single_source` → `peer_reviewed` → `expert_verified`; or `conflict` |
-| history | who extracted it, who verified it, when |
+Research is kept as files in `research/`, so every change can be reviewed. Supabase holds the published copy that the site reads. Anyone can read published rows. Nobody can write from the site.
 
-### Content lives in files
+## Pilot
 
-Curated content is plain files in `content/`, one per species, reviewed through pull requests. The pull request is the verification record. The site reads these files at build time, and a database comes only if the files stop scaling.
-
-### The curation pipeline
-
-Each stage runs by hand first, and becomes a skill or automation once it is understood.
-
-1. **Source.** Search OpenAlex, Crossref, PubMed, MycoBank, Index Fungorum and GBIF for a species or topic, and rank the results by how far they can be trusted.
-2. **Extract.** Copy single claims, each with quote, locator, units and basis.
-3. **Cite.** Resolve DOIs, check for retractions, normalise authors, remove duplicates.
-4. **Verify.** A second reader who has not seen the extractor's notes finds the same claim in the source. Agreement across sources raises the status; disagreement becomes `conflict`.
-5. **Review.** A mycologist signs off before `expert_verified`.
-
-A small hand-checked set of claims (an answer key) measures each stage before it is automated.
-
-### Product surface
-
-- **Species pages** with a story-led opening and the claim-level evidence beside it.
-- **Compare** any field across species. Each value shows its basis and status, and a missing value stays visibly empty.
-- **Learn**: explainers (hyphae, life cycles, spore prints, fermentation) built only from verified claims.
-- **Explore**: browse by taxonomy, by spore-print colour, by use.
-- **Contribute**: experts send sources, not opinions. Nothing is published until it has been checked.
-
-## Design
-
-"Field journal": see `design-system/` (tokens, components, kit page) and the Claude Design project "Fungal DB — Field journal".
-
-- Paper, ink and one moss accent. A species page's colour field is its real spore print.
-- Apercu, one family. Five sizes.
-- A fixed column line at 42%. Headings and text start on it, and the margin to its left holds the sources.
-- Verification is a dot whose fill shows the evidence.
-- Public-domain natural-history plates (Sowerby, Bulliard, Gramberg) as the image language.
-
-## Licences
-
-Code under MIT. Curated content under CC BY 4.0, credited to Amrutha Girivasan.
-
-## Open questions
-
-- Scope: all fungi, or edible and industrial fungi with a teaching layer?
-- Apercu's licence covers Sapiex; confirm it covers this public project before launch.
-- Where do expert reviewers come from, and how is their sign-off recorded?
+*Fusarium venenatum*, *Agaricus bisporus*, *Pleurotus ostreatus*. The list grows once a design is chosen.

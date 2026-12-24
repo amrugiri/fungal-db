@@ -1,0 +1,866 @@
+{
+ "ariens-2026/biomass-child#diaas": {
+  "item": "b9599fa1759e5ac3",
+  "reading": "b93d03c29e65df71"
+ },
+ "ariens-2026/biomass-child#digestibility": {
+  "item": "782ab01ae237b071",
+  "reading": "6828b4f93bfcb9e4"
+ },
+ "ariens-2026/biomass-adult#diaas": {
+  "item": "1ae1681c25fa222e",
+  "reading": "acdc4e2b17c5455b"
+ },
+ "ariens-2026/chicken-hot-child#diaas": {
+  "item": "8f723ad41a9af45d",
+  "reading": "38eb7f639adccd8f"
+ },
+ "ariens-2026/chicken-hot-child#digestibility": {
+  "item": "8f9ea82d698bad0d",
+  "reading": "108b8fd668be3e09"
+ },
+ "ariens-2026/chicken-hot-adult#diaas": {
+  "item": "20aaa6573776ecae",
+  "reading": "6ddcd496322217b7"
+ },
+ "ariens-2026/chicken-cold-child#diaas": {
+  "item": "eede15b633d70aca",
+  "reading": "ebd25a96a7a5eb96"
+ },
+ "ariens-2026/chicken-cold-child#digestibility": {
+  "item": "cd6482562ed2a681",
+  "reading": "9dad2030a681db4d"
+ },
+ "ariens-2026/chicken-cold-adult#diaas": {
+  "item": "8d6cd37ab9b0f843",
+  "reading": "793897eeb73b00c5"
+ },
+ "ariens-2026/fish-flakes-child#diaas": {
+  "item": "04a8722b22abca9b",
+  "reading": "ad99c3738167e352"
+ },
+ "ariens-2026/fish-flakes-child#digestibility": {
+  "item": "f17e0d1a480c8cd5",
+  "reading": "385d2f619c6ce4ff"
+ },
+ "ariens-2026/fish-flakes-adult#diaas": {
+  "item": "dda67f4d5320b0de",
+  "reading": "9c8890df83a4b533"
+ },
+ "ariens-2026/burger-child#diaas": {
+  "item": "2afcd9f2ece4d255",
+  "reading": "f897a0875db139a4"
+ },
+ "ariens-2026/burger-child#digestibility": {
+  "item": "44a4eaa2dd40562a",
+  "reading": "75bba47601d436cf"
+ },
+ "ariens-2026/burger-adult#diaas": {
+  "item": "016c36ba7f2f3d8e",
+  "reading": "1db29b593576e44c"
+ },
+ "ariens-2026/limiting-biomass": {
+  "item": "fbdfd3eb059bb2d1",
+  "reading": "bb2eedc3eb7c26a2"
+ },
+ "ariens-2026/limiting-products": {
+  "item": "9ac766e110f956c3",
+  "reading": "95a864e4ec1d3627"
+ },
+ "ariens-2026/study": {
+  "item": "00e82b5515131c72",
+  "reading": "9e8344a2a2440f7d"
+ },
+ "atcc-20334/strain": {
+  "item": "cd5ac1ec13dd18a6",
+  "reading": "a090ed9778f739c1"
+ },
+ "connell-2025/strain": {
+  "item": "1690d3acc79dd551",
+  "reading": "97d6c24f45cf0528"
+ },
+ "connell-2025/branching": {
+  "item": "1ce43c31f2f00aa7",
+  "reading": "d5da89ee1be0c6fe"
+ },
+ "connell-2025/c-variants": {
+  "item": "e02637058b9ff374",
+  "reading": "f126493adef8835d"
+ },
+ "davoudi-2025/amino#glutamic_acid": {
+  "item": "1feef15b74320833",
+  "reading": "9e42aef320793b32"
+ },
+ "davoudi-2025/amino#aspartic_acid": {
+  "item": "8939d4209ec16159",
+  "reading": "ab1d3eff4d02f75f"
+ },
+ "davoudi-2025/amino#serine": {
+  "item": "d842a730d0a8bf06",
+  "reading": "46acc14c0246f6d6"
+ },
+ "davoudi-2025/amino#glycine": {
+  "item": "41a7fa04037708bd",
+  "reading": "7b34edab28a84cd4"
+ },
+ "davoudi-2025/amino#histidine": {
+  "item": "4bed7f3191ef103f",
+  "reading": "71186e1312b7c3d6"
+ },
+ "davoudi-2025/amino#arginine": {
+  "item": "3ee9277456d343e7",
+  "reading": "b0f97e568bdcb660"
+ },
+ "davoudi-2025/amino#threonine": {
+  "item": "c4d0d3affe542898",
+  "reading": "1a9534ec41dd8e0a"
+ },
+ "davoudi-2025/amino#tyrosine": {
+  "item": "24db9e41659f9dbe",
+  "reading": "5193111da6c56c98"
+ },
+ "davoudi-2025/amino#lysine": {
+  "item": "35328ad8b6df9b2b",
+  "reading": "919cb98f93b190f0"
+ },
+ "davoudi-2025/amino#alanine": {
+  "item": "de3ec6249c3acba1",
+  "reading": "b30e457e26b8d78b"
+ },
+ "davoudi-2025/amino#leucine": {
+  "item": "4069443d5851ddc5",
+  "reading": "bdbd6a5577a62e66"
+ },
+ "davoudi-2025/amino#valine": {
+  "item": "f58fabcfdd7f2982",
+  "reading": "506899871d8e93f5"
+ },
+ "davoudi-2025/amino#isoleucine": {
+  "item": "f02b73d626adce86",
+  "reading": "c8caaaaf3b40d9f1"
+ },
+ "davoudi-2025/amino#phenylalanine": {
+  "item": "edd32677a13c880e",
+  "reading": "a9ed1aabb9dd4c09"
+ },
+ "davoudi-2025/amino#methionine": {
+  "item": "e73dcdd7205c9698",
+  "reading": "2b93ea598c156316"
+ },
+ "davoudi-2025/amino#tryptophan": {
+  "item": "ae05f05fc3619e84",
+  "reading": "8c3c0116df1eead2"
+ },
+ "dsmz-23361/strain": {
+  "item": "9b569ea1dab45a15",
+  "reading": "b7e69371f1b1643b"
+ },
+ "eu-novel-food-2024/approval": {
+  "item": "8832d92441d85ca5",
+  "reading": "aea68063478940f3"
+ },
+ "fda-grn-91/approval": {
+  "item": "dff17b0879f3c43b",
+  "reading": "7b578843ba308876"
+ },
+ "fda-grn-945/approval": {
+  "item": "a4af1578a8aa810b",
+  "reading": "3300c6beb551f35a"
+ },
+ "fda-grn-945/production": {
+  "item": "b7741bd4f41ffa41",
+  "reading": "361305d61a7545ec"
+ },
+ "fda-grn-945/allergy": {
+  "item": "2f7df86bbd71e37f",
+  "reading": "180ba77760a60a88"
+ },
+ "grn-91-notice/pdcaas#pdcaas": {
+  "item": "2a416a6b06c8e62e",
+  "reading": "53154777fbbc18e1"
+ },
+ "grn-91-notice/composition#protein": {
+  "item": "1e16cf2a7005ad2b",
+  "reading": "b215e9b1a72e3bc3"
+ },
+ "grn-91-notice/composition#rna": {
+  "item": "398e2e0805f00d0a",
+  "reading": "c3bd4256a608ed8d"
+ },
+ "grn-91-notice/composition#fat": {
+  "item": "9a2aa98f7f3fa385",
+  "reading": "f1c751b45f346dba"
+ },
+ "grn-91-notice/composition#fibre": {
+  "item": "5162181d42f68d5a",
+  "reading": "011c0b8cba85b209"
+ },
+ "grn-91-notice/composition#ash": {
+  "item": "65461feb463f4a64",
+  "reading": "1a64c01d756b8701"
+ },
+ "grn-91-notice/cell-wall#chitin": {
+  "item": "ab2a2a24cb363f58",
+  "reading": "f093c4575340112d"
+ },
+ "grn-91-notice/cell-wall#beta_glucan": {
+  "item": "2652a43539b074f7",
+  "reading": "53674e494085902b"
+ },
+ "grn-91-notice/amino#lysine": {
+  "item": "4ea1369848a6907d",
+  "reading": "f5b3147291e113a7"
+ },
+ "grn-91-notice/amino#methionine": {
+  "item": "abbb06750a8b0078",
+  "reading": "4afedcdfb2a63810"
+ },
+ "grn-91-notice/amino#cysteine": {
+  "item": "87007f2f85f29f76",
+  "reading": "4694cfdd2ea13dfe"
+ },
+ "grn-91-notice/amino#threonine": {
+  "item": "78c6cc7240217bbe",
+  "reading": "93a2bc4b997211d5"
+ },
+ "grn-91-notice/amino#tryptophan": {
+  "item": "12fc896ba8209cd8",
+  "reading": "24ef843a9823b027"
+ },
+ "grn-91-notice/amino#valine": {
+  "item": "271feb2224acc1ea",
+  "reading": "d2e93f3c1d19d2f7"
+ },
+ "grn-91-notice/amino#leucine": {
+  "item": "e1c94965469ff23d",
+  "reading": "4cde57a96bc57fe8"
+ },
+ "grn-91-notice/amino#isoleucine": {
+  "item": "baeb455d3bb200a5",
+  "reading": "bf354b612c004ba1"
+ },
+ "grn-91-notice/amino#phenylalanine": {
+  "item": "3d0da164380c7246",
+  "reading": "ed9eb02575b33468"
+ },
+ "grn-91-notice/amino#histidine": {
+  "item": "edc6b251c00564ba",
+  "reading": "37042ea72905cdfd"
+ },
+ "grn-91-notice/amino#arginine": {
+  "item": "cc81547bbc8b3218",
+  "reading": "48597c98583c8f4a"
+ },
+ "grn-91-notice/amino#tyrosine": {
+  "item": "a09eff276bcd92d2",
+  "reading": "97112e38b4cc95ec"
+ },
+ "grn-91-notice/amino#aspartic_acid": {
+  "item": "758ce8195157f836",
+  "reading": "c8e6b5855491cd4e"
+ },
+ "grn-91-notice/amino#serine": {
+  "item": "d57d752c53228872",
+  "reading": "eb57ebc60eb41382"
+ },
+ "grn-91-notice/amino#glutamic_acid": {
+  "item": "ef5ee7d45ab9d0e5",
+  "reading": "18cdcdf6270857fb"
+ },
+ "grn-91-notice/amino#proline": {
+  "item": "5438150eaeae0c80",
+  "reading": "c84370f69e45afe9"
+ },
+ "grn-91-notice/amino#glycine": {
+  "item": "b48e364669721761",
+  "reading": "c6360e5a1539d6d6"
+ },
+ "grn-91-notice/amino#alanine": {
+  "item": "783de4be01dfbdfc",
+  "reading": "9970a533e18d5a52"
+ },
+ "grn-91-notice/hyphae#hyphal_length": {
+  "item": "5059ade66a8b26a0",
+  "reading": "0fa3f6d49a55cdc8"
+ },
+ "grn-91-notice/hyphae#hypha_diameter": {
+  "item": "ae7f8e7c9dd048fa",
+  "reading": "5df792b697433eba"
+ },
+ "grn-945-notice/abunda-dry#protein": {
+  "item": "b597dac39cd16f08",
+  "reading": "4ba83b4841b9215c"
+ },
+ "grn-945-notice/abunda-dry#ash": {
+  "item": "a4c4297b5006ab25",
+  "reading": "a782674c0cb44960"
+ },
+ "grn-945-notice/abunda-dry#fat": {
+  "item": "85f6746edf17c2bc",
+  "reading": "3c0733725954717f"
+ },
+ "grn-945-notice/abunda-dry#fibre": {
+  "item": "5252f11e3908a8ec",
+  "reading": "dff41f1d41061a66"
+ },
+ "grn-945-notice/abunda-dry#energy": {
+  "item": "5b62e7ed89c40c6a",
+  "reading": "d5c445506a84dab8"
+ },
+ "grn-945-notice/abunda-amino#alanine": {
+  "item": "c524294ad52ce8cb",
+  "reading": "8abde2fff1bfc962"
+ },
+ "grn-945-notice/abunda-amino#arginine": {
+  "item": "cb8f2365eb318f34",
+  "reading": "4d3b27f4e5f5319c"
+ },
+ "grn-945-notice/abunda-amino#aspartic_acid": {
+  "item": "a325444a23d8b41e",
+  "reading": "aafbea364034672c"
+ },
+ "grn-945-notice/abunda-amino#glutamic_acid": {
+  "item": "8ffdfabd30121dc2",
+  "reading": "b4c1e7c624431367"
+ },
+ "grn-945-notice/abunda-amino#glycine": {
+  "item": "1102e9e9db9ca506",
+  "reading": "bf4c66632753e72a"
+ },
+ "grn-945-notice/abunda-amino#histidine": {
+  "item": "c9f5d2115fe9682c",
+  "reading": "2edd423e3ceb6cdc"
+ },
+ "grn-945-notice/abunda-amino#isoleucine": {
+  "item": "990feb640a7bbd05",
+  "reading": "920fc2f36ac88caa"
+ },
+ "grn-945-notice/abunda-amino#leucine": {
+  "item": "5f4c04b33b6add77",
+  "reading": "8ab4d21a104014bf"
+ },
+ "grn-945-notice/abunda-amino#lysine": {
+  "item": "01a0a859393fe195",
+  "reading": "7e067f5587d1bc52"
+ },
+ "grn-945-notice/abunda-amino#phenylalanine": {
+  "item": "6cf1d2377cfa8883",
+  "reading": "6abcf51960a43b42"
+ },
+ "grn-945-notice/abunda-amino#proline": {
+  "item": "e0d51a3ab58a5aa1",
+  "reading": "ee812a534b527948"
+ },
+ "grn-945-notice/abunda-amino#serine": {
+  "item": "a1ab820b651d59b8",
+  "reading": "56cab84e403eb2c6"
+ },
+ "grn-945-notice/abunda-amino#threonine": {
+  "item": "5396fc8f0a8e52af",
+  "reading": "7e9a65b6737a280d"
+ },
+ "grn-945-notice/abunda-amino#tyrosine": {
+  "item": "b25e9fe16ca2b91b",
+  "reading": "1d8a35baeda837bd"
+ },
+ "grn-945-notice/abunda-amino#valine": {
+  "item": "0b6cf595409e145d",
+  "reading": "332343e2796fe6fb"
+ },
+ "grn-945-notice/abunda-amino#cysteine": {
+  "item": "a42c10cb7078d72b",
+  "reading": "ece0a634e8789434"
+ },
+ "grn-945-notice/abunda-amino#methionine": {
+  "item": "a702ee9b4a4101fe",
+  "reading": "542a95f344f998ec"
+ },
+ "grn-945-notice/abunda-amino#tryptophan": {
+  "item": "415ac2bcf8b12a1c",
+  "reading": "b1e9f8b91b5fadb6"
+ },
+ "grn-945-notice/abunda-minerals#iron": {
+  "item": "95912d97cc6fe3c2",
+  "reading": "54a7b74b72ca690f"
+ },
+ "grn-945-notice/abunda-minerals#phosphorus": {
+  "item": "384fa40ba7fc3179",
+  "reading": "43307ba526069770"
+ },
+ "grn-945-notice/abunda-minerals#potassium": {
+  "item": "584aa38c20d7ddb3",
+  "reading": "0e6c944333951996"
+ },
+ "grn-945-notice/abunda-minerals#sodium": {
+  "item": "1c1a0e77ba62902d",
+  "reading": "b3a07f1cc65d2dca"
+ },
+ "grn-945-notice/abunda-minerals#zinc": {
+  "item": "d9b73f70c9df5e13",
+  "reading": "0748cab5450ebdab"
+ },
+ "grn-945-notice/production": {
+  "item": "02dbf57573a97b76",
+  "reading": "7be3d9a382574496"
+ },
+ "hashempour-baltork-2023/texture-plain#hardness": {
+  "item": "01814b418955cf5b",
+  "reading": "6ded459d5c13ade5"
+ },
+ "hashempour-baltork-2023/texture-plain#springiness": {
+  "item": "9f510a7ed445d322",
+  "reading": "f35a19bf3958971c"
+ },
+ "hashempour-baltork-2023/texture-plain#cohesiveness": {
+  "item": "381070b5ac465992",
+  "reading": "3bb22c1e271eb3bd"
+ },
+ "hashempour-baltork-2023/texture-plain#chewiness": {
+  "item": "13b17857a4d2e973",
+  "reading": "9a491e8d28bbd330"
+ },
+ "hashempour-baltork-2023/texture-carrageenan#hardness": {
+  "item": "999570835dd0492a",
+  "reading": "f7172b0ef1a15fb5"
+ },
+ "hashempour-baltork-2023/texture-carrageenan#springiness": {
+  "item": "81369f5be609cf4a",
+  "reading": "2d5160a0f2c6dfe6"
+ },
+ "hashempour-baltork-2023/texture-carrageenan#cohesiveness": {
+  "item": "9b0438eab030376e",
+  "reading": "92e6f53d38171d07"
+ },
+ "hashempour-baltork-2023/texture-carrageenan#chewiness": {
+  "item": "c1302eb5b617b0b3",
+  "reading": "72a9fa909aa5c79f"
+ },
+ "hashempour-baltork-2023/panel-optimum#overall_acceptability": {
+  "item": "1e72dfc4df9211a0",
+  "reading": "edd8ebc13307a2dc"
+ },
+ "hashempour-baltork-2023/study": {
+  "item": "db4b4e6e01372b80",
+  "reading": "20d00a4eb39b8e4e"
+ },
+ "jeon-2025/conidia": {
+  "item": "a7761ce9111d2e76",
+  "reading": "822aa3887b51a5ed"
+ },
+ "jeon-2025/strain": {
+  "item": "8f55ac9b5a3136fa",
+  "reading": "9cc0f1f9281aa223"
+ },
+ "li-2025-sausage/study": {
+  "item": "7ae05a654473ed80",
+  "reading": "41a65e426fe1f5db"
+ },
+ "lim-2026/protein#protein": {
+  "item": "dee7d9e1d052fe9a",
+  "reading": "4f768186520f00bf"
+ },
+ "ncbi-taxonomy-56646/kingdom": {
+  "item": "a7a0b8fa66174d74",
+  "reading": "834aaeef6da97d32"
+ },
+ "ncbi-taxonomy-56646/phylum": {
+  "item": "fb3e993d97c30e71",
+  "reading": "9af489f4756c7569"
+ },
+ "ncbi-taxonomy-56646/class": {
+  "item": "4957d07b40a0a05e",
+  "reading": "570e56b36eb95595"
+ },
+ "ncbi-taxonomy-56646/order": {
+  "item": "5f97893bc45434c4",
+  "reading": "072ac4e3decc1ca1"
+ },
+ "ncbi-taxonomy-56646/family": {
+  "item": "cbdd77712c9f9dda",
+  "reading": "472e5c485c16f68c"
+ },
+ "ncbi-taxonomy-56646/genus": {
+  "item": "948c817112be8284",
+  "reading": "de83f09ffe1d2c5a"
+ },
+ "quorn-mince-2026/product": {
+  "item": "0b965dc9c49368cf",
+  "reading": "f793c7f197f71e0d"
+ },
+ "quorn-vegan-pieces-2026/product": {
+  "item": "6bfd284424a83d71",
+  "reading": "c8b63741af55583f"
+ },
+ "sandoval-denis-2025/macroconidia#macroconidium_length": {
+  "item": "aceb790550a3802b",
+  "reading": "d19cf2bd6547c91b"
+ },
+ "sandoval-denis-2025/name": {
+  "item": "a3d082eb722e2c82",
+  "reading": "faad074f44db4fb3"
+ },
+ "sandoval-denis-2025/clade": {
+  "item": "58152d350a1bde9a",
+  "reading": "63fcf9900d16a796"
+ },
+ "sandoval-denis-2025/type-strain": {
+  "item": "7d23de773dbda85d",
+  "reading": "30c6bf7f5331a954"
+ },
+ "sandoval-denis-2025/dsm-strain": {
+  "item": "562820b5506d8874",
+  "reading": "d7c6e1d4a7bfaba0"
+ },
+ "sandoval-denis-2025/spores": {
+  "item": "9beb46d9680e1b33",
+  "reading": "c83a137c0231f593"
+ },
+ "wang-2026-sensory/texture-raw#hardness": {
+  "item": "1aa13ebb62d7139a",
+  "reading": "105279001181c237"
+ },
+ "wang-2026-sensory/texture-raw#springiness": {
+  "item": "7dd8ed84b9681c50",
+  "reading": "3b73857e649218ff"
+ },
+ "wang-2026-sensory/texture-raw#gumminess": {
+  "item": "94f2b80ca0c54f09",
+  "reading": "bd2201053ad4b4b2"
+ },
+ "wang-2026-sensory/texture-raw#chewiness": {
+  "item": "a7e62277ecdea0bf",
+  "reading": "1f732730734401f4"
+ },
+ "wang-2026-sensory/texture-cooked#hardness": {
+  "item": "deeda40611a66455",
+  "reading": "d7f99e5436e2f72e"
+ },
+ "wang-2026-sensory/texture-cooked#springiness": {
+  "item": "37260827bc136c86",
+  "reading": "68ad7a8fd48b1e3e"
+ },
+ "wang-2026-sensory/texture-cooked#gumminess": {
+  "item": "6e93225ea4d8700b",
+  "reading": "72abd0e9d846dd60"
+ },
+ "wang-2026-sensory/texture-cooked#chewiness": {
+  "item": "1d2f0b8f4d0b018b",
+  "reading": "b55b26462c12fd7e"
+ },
+ "wang-2026-sensory/moisture-raw#moisture": {
+  "item": "232e83e2670cc70b",
+  "reading": "91740448479da874"
+ },
+ "wang-2026-sensory/moisture-cooked#moisture": {
+  "item": "edf85d4c469526dc",
+  "reading": "f01709181cc1cf3b"
+ },
+ "wang-2026-sensory/free-amino-raw#glycine": {
+  "item": "f4ffa81b9a393ef8",
+  "reading": "6bf6fb7492b19572"
+ },
+ "wang-2026-sensory/free-amino-raw#alanine": {
+  "item": "476d0a95f7eff255",
+  "reading": "5158ffe5019e16f6"
+ },
+ "wang-2026-sensory/free-amino-raw#ornithine": {
+  "item": "0612beab2c8b38b3",
+  "reading": "e99adceb6d925096"
+ },
+ "wang-2026-sensory/free-amino-raw#valine": {
+  "item": "a7d372c2a6fe4f79",
+  "reading": "26dae7fbd8c79080"
+ },
+ "wang-2026-sensory/free-amino-raw#cysteine": {
+  "item": "7e04dea9938f4b0d",
+  "reading": "260223f245fb86c3"
+ },
+ "wang-2026-sensory/free-amino-raw#isoleucine": {
+  "item": "7036eb68143a500d",
+  "reading": "6d1c371af6dfcef9"
+ },
+ "wang-2026-sensory/free-amino-raw#leucine": {
+  "item": "deb6e0d04c8987ea",
+  "reading": "e3900d226cbe3ca9"
+ },
+ "wang-2026-sensory/free-amino-raw#lysine": {
+  "item": "79c90234de9a6c36",
+  "reading": "89ccf05dc2cee8ad"
+ },
+ "wang-2026-sensory/free-amino-raw#arginine": {
+  "item": "8d3bc0321dbbe200",
+  "reading": "6d9c6a2c7342c07a"
+ },
+ "wang-2026-sensory/free-amino-raw#tryptophan": {
+  "item": "3f092d76a1ee0ae4",
+  "reading": "50f56cea8d7e9cf0"
+ },
+ "wang-2026-sensory/free-amino-raw#methionine": {
+  "item": "6f7b7bf1b8e924a8",
+  "reading": "ebd7a8f3ccf932c8"
+ },
+ "wang-2026-sensory/free-amino-raw#tyrosine": {
+  "item": "cf23b32ff64c9568",
+  "reading": "f7f3269fa4a8b418"
+ },
+ "wang-2026-sensory/free-amino-raw#phenylalanine": {
+  "item": "dc5391d02eebe1e9",
+  "reading": "b89e19252429d5bd"
+ },
+ "wang-2026-sensory/free-amino-cooked#glycine": {
+  "item": "dce84276a88cb5bc",
+  "reading": "31bdf97daff65024"
+ },
+ "wang-2026-sensory/free-amino-cooked#alanine": {
+  "item": "f2c342265fadd036",
+  "reading": "0d1137dee2789d3c"
+ },
+ "wang-2026-sensory/free-amino-cooked#ornithine": {
+  "item": "a405da51b035c289",
+  "reading": "53468d27c531191f"
+ },
+ "wang-2026-sensory/free-amino-cooked#valine": {
+  "item": "1aa585c162f429e2",
+  "reading": "5a2e217d2d2336a7"
+ },
+ "wang-2026-sensory/free-amino-cooked#cysteine": {
+  "item": "e0e0bef8d13a4a41",
+  "reading": "737804cb1d2b5524"
+ },
+ "wang-2026-sensory/free-amino-cooked#isoleucine": {
+  "item": "a21c0c238faed908",
+  "reading": "328413433f6c2dae"
+ },
+ "wang-2026-sensory/free-amino-cooked#leucine": {
+  "item": "b05df64ded176fda",
+  "reading": "983030f0d2abdc06"
+ },
+ "wang-2026-sensory/free-amino-cooked#lysine": {
+  "item": "3f7d2c86da4e54b5",
+  "reading": "bcf36510ecd6aa0e"
+ },
+ "wang-2026-sensory/free-amino-cooked#arginine": {
+  "item": "9d71ce1cdb5a8c5b",
+  "reading": "1818f712822e59c7"
+ },
+ "wang-2026-sensory/free-amino-cooked#tryptophan": {
+  "item": "af20e628d5d3552a",
+  "reading": "50f56cea8d7e9cf0"
+ },
+ "wang-2026-sensory/free-amino-cooked#methionine": {
+  "item": "7c96d7cb6ce2a9a8",
+  "reading": "ebd7a8f3ccf932c8"
+ },
+ "wang-2026-sensory/free-amino-cooked#tyrosine": {
+  "item": "dca07a1474da4672",
+  "reading": "f7f3269fa4a8b418"
+ },
+ "wang-2026-sensory/free-amino-cooked#phenylalanine": {
+  "item": "e3fbaab627b7e73d",
+  "reading": "b89e19252429d5bd"
+ },
+ "wang-2026-sensory/octenol": {
+  "item": "ae57e4cb1ee0b0fa",
+  "reading": "bff663695227fdfe"
+ },
+ "wang-2026-sensory/methylheptanol": {
+  "item": "6fb474e4de930ae2",
+  "reading": "565c0a6afba8761d"
+ },
+ "wang-2026-sensory/benzaldehyde": {
+  "item": "fb07daf0564ab4fa",
+  "reading": "b61d908e545c1ef5"
+ },
+ "wang-2026-sensory/nonanal": {
+  "item": "10bdac0f3b8f19a9",
+  "reading": "69e101c9d5d0ff43"
+ },
+ "wang-2026-sensory/hexanal": {
+  "item": "58a49ef08894f656",
+  "reading": "efdf2b9e4cb0c7f7"
+ },
+ "wang-2026-sensory/octanal": {
+  "item": "2ffecb64e717015a",
+  "reading": "c14571b939dcddc6"
+ },
+ "wang-2026-sensory/smell": {
+  "item": "3f8708cb00c0e23e",
+  "reading": "2bd5a5ff5ae29478"
+ },
+ "wang-2026-sensory/chew": {
+  "item": "3dfb4b3d90f60bb9",
+  "reading": "7f4050888f537f9e"
+ },
+ "wang-2026-sensory/strain": {
+  "item": "be3c5e108e15b972",
+  "reading": "1904b3d544760b2c"
+ },
+ "wang-2026-sensory/production": {
+  "item": "d8f1ca6195ca1f55",
+  "reading": "3a84d270e091cb9a"
+ },
+ "west-2023/production": {
+  "item": "4bab7452aafaa4e4",
+  "reading": "a4eb3e9762e0e575"
+ },
+ "wiebe-1989/liquid#hyphal_growth_unit": {
+  "item": "8f0d80819830667e",
+  "reading": "5de3c7b86e2c6a21"
+ },
+ "wiebe-1989/liquid#hypha_diameter": {
+  "item": "42abf2eceedc0aa5",
+  "reading": "be1c24133e883db1"
+ },
+ "wiebe-1989/agar#hyphal_growth_unit": {
+  "item": "1577adfda1fe0e25",
+  "reading": "a853377a039ddc3b"
+ },
+ "wiebe-1989/agar#hypha_diameter": {
+  "item": "aac53504b8ad6412",
+  "reading": "535023a767d0aee9"
+ },
+ "wiebe-1989/branching": {
+  "item": "ac4b7b0fe55beb30",
+  "reading": "d094bb883bc6129b"
+ },
+ "wiebe-2002/pieces#energy": {
+  "item": "55b81a6237c30952",
+  "reading": "40a9c997567de9e8"
+ },
+ "wiebe-2002/pieces#fat": {
+  "item": "bc5e8b62e7550bb8",
+  "reading": "6d31f0b50b5f8b1e"
+ },
+ "wiebe-2002/pieces#saturated_fat": {
+  "item": "ba4e9ad3d9ed1bcd",
+  "reading": "8164a63326d4bd47"
+ },
+ "wiebe-2002/pieces#carbohydrate": {
+  "item": "c27925b8cd3c9d55",
+  "reading": "002da2c976b0a0f2"
+ },
+ "wiebe-2002/pieces#sugars": {
+  "item": "972b110fd0c0f147",
+  "reading": "d90482992279d79f"
+ },
+ "wiebe-2002/pieces#fibre": {
+  "item": "8c2387cd04b98ac3",
+  "reading": "af106c216c7c2d96"
+ },
+ "wiebe-2002/pieces#protein": {
+  "item": "baa277f51002ba68",
+  "reading": "20360b809f9fbfb3"
+ },
+ "wiebe-2002/pieces#sodium": {
+  "item": "e1bd211850653f72",
+  "reading": "b1ba812a6ee6c214"
+ },
+ "wiebe-2002/pieces#iron": {
+  "item": "7a096a436c575fe2",
+  "reading": "2ac01110d0c90a5a"
+ },
+ "wiebe-2002/strain": {
+  "item": "ae3bdd326eecb24a",
+  "reading": "b9f0bc4f49590fce"
+ },
+ "wiebe-2002/uk-approval": {
+  "item": "3c2dc0d2f742fda1",
+  "reading": "3c9fc8b101e1c19c"
+ },
+ "you-2024/panel-pb10#appearance": {
+  "item": "d147575544cd5a69",
+  "reading": "8d82206decb64630"
+ },
+ "you-2024/panel-pb10#color": {
+  "item": "05b360e5ef695255",
+  "reading": "bc71a2e4dfb8df41"
+ },
+ "you-2024/panel-pb10#odor": {
+  "item": "959e1200282a639d",
+  "reading": "82b95eb0bc7a409c"
+ },
+ "you-2024/panel-pb10#taste": {
+  "item": "119a647b66244246",
+  "reading": "259b8bcabbbf293b"
+ },
+ "you-2024/panel-pb10#aftertaste": {
+  "item": "2d48b7bf3417eec9",
+  "reading": "da034a4cedab047b"
+ },
+ "you-2024/panel-pb10#texture": {
+  "item": "b49ad566f3861679",
+  "reading": "0b7efce7ef12642d"
+ },
+ "you-2024/panel-pb10#overall_acceptability": {
+  "item": "6c6707d400e08acd",
+  "reading": "ae24ee30490d6b53"
+ },
+ "you-2024/panel-pb20#appearance": {
+  "item": "cd7a37c801ef3809",
+  "reading": "d557be3a7f85c764"
+ },
+ "you-2024/panel-pb20#color": {
+  "item": "ca6b3ad813ff012e",
+  "reading": "511960c06bb5f81b"
+ },
+ "you-2024/panel-pb20#odor": {
+  "item": "dcb3a6c500262a79",
+  "reading": "416de654bb1ecf8c"
+ },
+ "you-2024/panel-pb20#taste": {
+  "item": "a650b762f1729b67",
+  "reading": "f45660401370a429"
+ },
+ "you-2024/panel-pb20#aftertaste": {
+  "item": "bc2c4d7d036b1273",
+  "reading": "f507e1bc5972243d"
+ },
+ "you-2024/panel-pb20#texture": {
+  "item": "d674eff67ccc8016",
+  "reading": "48a1756d7e92e52f"
+ },
+ "you-2024/panel-pb20#overall_acceptability": {
+  "item": "9893df3436bde842",
+  "reading": "88b395938a407cfe"
+ },
+ "you-2024/panel-pb30#appearance": {
+  "item": "6ecc9cbb2db7ca4c",
+  "reading": "581b86092b21e824"
+ },
+ "you-2024/panel-pb30#color": {
+  "item": "0718a74dbbb6c90e",
+  "reading": "8484fcac4e116540"
+ },
+ "you-2024/panel-pb30#odor": {
+  "item": "22470b3895aa46a1",
+  "reading": "4cf1afe874137eb3"
+ },
+ "you-2024/panel-pb30#taste": {
+  "item": "ac1f5df1c32c2a8a",
+  "reading": "96d22a31b1188e52"
+ },
+ "you-2024/panel-pb30#aftertaste": {
+  "item": "13f3d3bc3d903d0f",
+  "reading": "4cfcaf5c0cdb4807"
+ },
+ "you-2024/panel-pb30#texture": {
+  "item": "6e8b2f23e16b87e9",
+  "reading": "c80d66a3e1c56ab2"
+ },
+ "you-2024/panel-pb30#overall_acceptability": {
+  "item": "f1a37bcec5cda949",
+  "reading": "cf2097f8b662aeee"
+ },
+ "you-2024/study": {
+  "item": "05c6b521b9a287b0",
+  "reading": "55e899e99b8129f4"
+ },
+ "you-2024/flavour": {
+  "item": "e468d1bf3080fee5",
+  "reading": "1daa548812e76246"
+ },
+ "you-2024/texture": {
+  "item": "5b1d7e4c333b75ce",
+  "reading": "e227219317fa01d3"
+ }
+}

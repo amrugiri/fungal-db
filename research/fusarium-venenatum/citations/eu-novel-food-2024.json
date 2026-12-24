@@ -1,0 +1,18 @@
+{
+  "id": "eu-novel-food-2024",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2026-12-23",
+  "findings": [
+    "Opened the PDF (HTTP 200, one page; no 429 from food.ec.europa.eu). Header reads \"Ref. Ares(2024)5681799 - 06/08/2024\", matching the Ref. and year in the record; the file creation date is 2024-08-06.",
+    "Body: \"ARTICLE 4 REQUEST Regulation (EU) 2015/2283\", Recipient Member State Belgium, Federal Public Service of Health, Food safety and Environment; food \"Mycoprotein derived from the microorganism Fusarium venenatum A 3/5 (IMI 145425, NRRL 26139)\"; status \"not novel\".",
+    "The record title is a composed form (\"...Mycoprotein derived from Fusarium venenatum A 3/5\"); the page wording is \"derived from the microorganism Fusarium venenatum A 3/5 (IMI 145425, NRRL 26139)\". Same document.",
+    "The page gives NRRL 26139; the ATCC page for the same A 3/5 gives NRRL 25417. Differences between sources, reported only."
+  ]
+}

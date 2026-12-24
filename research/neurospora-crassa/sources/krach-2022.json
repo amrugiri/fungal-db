@@ -1,0 +1,39 @@
+{
+ "source": {
+  "id": "krach-2022",
+  "kind": "journal",
+  "authors": "Krach EK, Skaro M, Wu Y, Arnold J",
+  "year": 2022,
+  "title": "Characterizing the gene–environment interaction underlying natural morphological variation in Neurospora crassa conidiophores using high-throughput phenomics and transcriptomics",
+  "venue": "G3 Genes|Genomes|Genetics",
+  "doi": "10.1093/g3journal/jkac050",
+  "url": "https://doi.org/10.1093/g3journal/jkac050",
+  "access": "full_text",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8982394/",
+  "funding": "US National Science Foundation; US Department of Energy; Achievement Rewards for College Scientists Foundation"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "krach-2022/conidiophore",
+   "field": "morphology",
+   "value": "A conidiophore starts as an aerial hypha growing upright; it then buds with minor and major constrictions to form spores that break off as mature conidia",
+   "record": {
+    "structure": "conidiophores"
+   },
+   "quote": "Briefly, the conidiation process begins with perpendicular growth of an aerial hypha. The filament undergoes minor and major constriction budding to generate spores that will eventually break off as mature conidia",
+   "locator": "Introduction, first paragraph"
+  },
+  {
+   "id": "krach-2022/conidial-chains",
+   "field": "morphology",
+   "value": "In wild strains from Louisiana, conidiophores of the Wild-Type form carried linear chains of conidia; two other forms wrapped around hyphae or made tight clusters",
+   "record": {
+    "structure": "conidiophores"
+   },
+   "quote": "WT conidiophores formed linear chains of conidia, Wrap conidiophores wrapped around and/or stuck to hyphal filaments, and Bulky conidiophores formed tight clusters",
+   "locator": "Introduction, second paragraph"
+  }
+ ],
+ "rejected": []
+}

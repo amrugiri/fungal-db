@@ -1,0 +1,101 @@
+{
+ "source": {
+  "id": "yu-2026",
+  "kind": "journal",
+  "authors": "Bin Yu, Jiling Song, Jiandong Lai, Shuting Xu, Weidong Yuan, Qing Chen",
+  "year": 2026,
+  "title": "Effects of Dynamic Light Regimes on Yield and Quality Properties of Pleurotus pulmonarius Cultivar ‘Jinxiu’",
+  "venue": "Journal of Fungi 12(6): 426",
+  "doi": "10.3390/jof12060426",
+  "url": "https://doi.org/10.3390/jof12060426",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13301140/fullTextXML",
+  "access": "full_text",
+  "funding": "Zhejiang Provincial Department of Agriculture and Rural Affairs, Edible Fungi Industry Technology Project; one author is the legal representative of the mushroom company Hangzhou Guanxin Agricultural Science and Technology"
+ },
+ "sets": [
+  {
+   "id": "yu-2026/cap-texture",
+   "kind": "texture",
+   "material": "cap",
+   "basis": "not_applicable",
+   "locator": "Discussion, paragraph on the TOPSIS evaluation, treatment W8Bc",
+   "record": {
+    "preparation": "cap of cultivar 'Jinxiu', a major cultivar in Zhejiang, China; how it was prepared for the test is not stated; grown under 8 h white light, then blue light until harvest (W8Bc)",
+    "instrument": "Texture analyser FTC tms-plus",
+    "test_settings": "not stated; the paper points to earlier literature",
+    "comparison_samples": "eight other light treatments, shown only in Figure 5"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 8.55,
+     "unit": "N",
+     "quote": "W8Bc’s overall advantage derives from superior values for yield (331.07 g·bag−1), cap chewiness (21.65 N·mm), cap hardness (8.55 N), protein content (338.99 g·kg−1), and free amino acids (3110.44 μg·g−1)."
+    },
+    {
+     "key": "chewiness",
+     "value": 21.65,
+     "unit": "N·mm",
+     "quote": "W8Bc’s overall advantage derives from superior values for yield (331.07 g·bag−1), cap chewiness (21.65 N·mm), cap hardness (8.55 N), protein content (338.99 g·kg−1), and free amino acids (3110.44 μg·g−1)."
+    }
+   ]
+  },
+  {
+   "id": "yu-2026/harvest-size",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Section 2, Materials and Methods, sentence on when fruiting bodies are ready for harvest",
+   "record": {
+    "strain_or_product": "cultivar 'Jinxiu', a major cultivar in Zhejiang, China",
+    "conditions": "factory-grown in bags, at harvest",
+    "method": "the paper's harvest criterion, not a measurement"
+   },
+   "rows": [
+    {
+     "key": "cap_diameter",
+     "min": 3,
+     "max": 5,
+     "unit": "cm",
+     "quote": "Fruiting bodies are ready for harvest when mature, characterized by a deep-gray cap (3–5 cm in diameter) and a pure-white stem (3–6 cm long, 1–2 cm in diameter)."
+    },
+    {
+     "key": "stem_length",
+     "min": 3,
+     "max": 6,
+     "unit": "cm",
+     "quote": "Fruiting bodies are ready for harvest when mature, characterized by a deep-gray cap (3–5 cm in diameter) and a pure-white stem (3–6 cm long, 1–2 cm in diameter)."
+    },
+    {
+     "key": "stem_diameter",
+     "min": 1,
+     "max": 2,
+     "unit": "cm",
+     "quote": "Fruiting bodies are ready for harvest when mature, characterized by a deep-gray cap (3–5 cm in diameter) and a pure-white stem (3–6 cm long, 1–2 cm in diameter)."
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "yu-2026/colour",
+   "field": "morphology",
+   "value": "At harvest this cultivar has a deep grey cap and a pure white stem",
+   "record": {
+    "structure": "cap and stem"
+   },
+   "quote": "Fruiting bodies are ready for harvest when mature, characterized by a deep-gray cap (3–5 cm in diameter) and a pure-white stem (3–6 cm long, 1–2 cm in diameter).",
+   "locator": "Section 2, Materials and Methods"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Protein 338.99 g/kg",
+   "why": "The paper does not say whether fresh or dry, nor the nitrogen factor"
+  },
+  {
+   "what": "Texture of the control",
+   "why": "Only shown in Figure 5"
+  }
+ ]
+}

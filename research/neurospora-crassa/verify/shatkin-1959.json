@@ -1,0 +1,46 @@
+{
+  "reader": "verifier, final reading",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC2224685/fullTextXML",
+  "sets": {
+    "shatkin-1959/wild-type-shaken": {
+      "material": "mycelium",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "wild type N. crassa; strain number not stated",
+        "conditions": "liquid minimal medium plus 1 per cent sucrose, 15 to 20 hours with slow shaking at 25°C",
+        "method": "electron microscopy study; how the diameter was measured is not stated. The scanned text drops the unit sign after \"3 to 4\"; the micron sign is inferred and the page image could not be opened"
+      },
+      "rows": {
+        "hypha_diameter": {
+          "min": 3,
+          "max": 4,
+          "unit": "µ",
+          "quote": "Wild type hyphal cells average 3 to 4 µ in diameter"
+        }
+      },
+      "read_on": "2026-12-23-final"
+    }
+  },
+  "facts": {
+    "shatkin-1959/pore-size": {
+      "found": true,
+      "value": "The septal pore narrows to about 0.2 µ in diameter as the septum forms, still letting cytoplasm and nuclei stream between cells",
+      "quote": "Cell wall material is laid down at the internal perimeter of the newly formed pore, the diameter of which decreases to ~0.2 µ, thus still permitting intercellular streaming of both cytoplasm and nuclei.",
+      "record": {
+        "structure": "septal pore"
+      },
+      "read_on": "2026-12-23-final",
+      "agrees": true
+    },
+    "shatkin-1959/wall": {
+      "found": true,
+      "value": "The outer surface of the cell wall is a dense meshwork of fibres; chitin is a significant constituent, and the wall tests strongly positive for polysaccharides",
+      "quote": "Electron images showed that the outer surface of the cell wall consists of a fibriform meshwork of great density (Figs. 1, 11).",
+      "record": {
+        "structure": "cell wall"
+      },
+      "read_on": "2026-12-23-final",
+      "agrees": true
+    }
+  }
+}

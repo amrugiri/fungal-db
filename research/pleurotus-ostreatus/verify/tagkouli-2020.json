@@ -1,0 +1,253 @@
+{
+  "reader": "claude-opus-5-6, blind second reader",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7504736/fullTextXML",
+  "sets": {
+    "tagkouli-2020/free-aa-lgam14": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "method": "Extraction with 0.01 M HCl, EZ:faast derivatization, GC-MS"
+      },
+      "rows": {
+        "alanine": {
+          "value": 7.22,
+          "unit": "mg/g",
+          "quote": "Alanine[r3] | WS | 7.22 ± 1.10 a | 9.77 ± 2.29 a | 4.74 ± 0.32 a | 7.27 ± 1.08 a | 2.82 ± 0.19 a | 7.20 ± 1.47"
+        },
+        "glycine": {
+          "value": 1.03,
+          "unit": "mg/g",
+          "quote": "Glycine[r3] | WS | 1.03 ± 0.05 a | 1.94 ± 0.97 a | 1.03 ± 0.10 a | 1.21 ± 0.56 a | 0.29 ± 0.04 a | 1.51 ± 0.17"
+        },
+        "valine": {
+          "value": 4.24,
+          "unit": "mg/g",
+          "quote": "Valine[r3] | WS | 4.24 ± 0.34 a | 6.94 ± 2.08 a | 3.24 ± 0.12 a | 4.81 ± 1.12 a | 1.05 ± 0.14 a | 3.97 ± 0.61"
+        },
+        "leucine": {
+          "value": 8.59,
+          "unit": "mg/g",
+          "quote": "Leucine[r3] | WS | 8.59 ± 1.32 a | 12.24 ± 3.27 a | 5.11 ± 0.50 a | 8.88 ± 1.81 a | 2.24 ± 0.15 a | 8.29 ± 1.89"
+        },
+        "isoleucine": {
+          "value": 2.8,
+          "unit": "mg/g",
+          "quote": "Isoleucine[r3] | WS | 2.80 ± 0.29 a | 4.13 ± 0.96 a | 2.15 ± 0.06 a | 3.15 ± 0.77 a | 0.67 ± 0.03 a | 2.81 ± 0.53"
+        },
+        "threonine": {
+          "value": 2.29,
+          "unit": "mg/g",
+          "quote": "Threonine[r3] | WS | 2.29 ± 0.13 a | 3.96 ± 1.56 a | 1.93 ± 0.06 a | 2.85 ± 0.87 a | 0.61 ± 0.06 a | 2.45 ± 0.31"
+        },
+        "serine": {
+          "value": 3.93,
+          "unit": "mg/g",
+          "quote": "Serine[r3] | WS | 3.93 ± 0.14 a | 6.17 ± 2.57 a | 3.30 ± 0.24 a | 4.81 ± 1.62 a | 0.91 ± 0.21 a | 4.17 ± 0.31"
+        },
+        "proline": {
+          "value": 1.21,
+          "unit": "mg/g",
+          "quote": "Proline[r3] | WS | 1.21 ± 0.06 a | 2.30 ± 1.22 a | 1.04 ± 0.09 a | 1.22 ± 0.57 a | 0.55 ± 0.06 a | 1.37 ± 0.15"
+        },
+        "asparagine": {
+          "value": 1.75,
+          "unit": "mg/g",
+          "quote": "Asparagine[r3] | WS | 1.75 ± 0.10 a | 2.82 ± 1.55 a | 1.18 ± 0.06 a | 1.77 ± 0.65 a | 0.40 ± 0.05 a | 1.63 ± 0.14"
+        },
+        "thioproline": {
+          "value": 2.48,
+          "unit": "mg/g",
+          "quote": "Thioproline[r3] | WS | 2.48 ± 0.24 a | 2.10 ± 0.38 a | 0.82 ± 0.43 a | 0.59 ± 0.44 a | 0.71 ± 0.27 a | 0.75 ± 0.11"
+        },
+        "aspartic_acid": {
+          "value": 2.51,
+          "unit": "mg/g",
+          "quote": "Aspartic acid[r3] | WS | 2.51 ± 0.09 a | 2.20 ± 0.03 a | 0.98 ± 0.26 a | 0.81 ± 0.57 a | 0.76 ± 0.19 a | 0.81 ± 0.10"
+        },
+        "methionine": {
+          "value": 1.14,
+          "unit": "mg/g",
+          "quote": "Methionine[r3] | WS | 1.14 ± 0.12 a | 1.86 ± 0.68 a | 0.66 ± 0.21 a | 1.36 ± 0.31 a | 0.09 ± 0.01 a | 1.31 ± 0.23"
+        },
+        "hydroxyproline": {
+          "value": 0.39,
+          "unit": "mg/g",
+          "quote": "Hydroxyproline[r3] | WS | 0.39 ± 0.04 a | 0.48 ± 0.15 a | 0.22 ± 0.08 a | 0.40 ± 0.09 a | 0.11 ± 0.10 a | 0.34 ± 0.02"
+        },
+        "glutamic_acid": {
+          "value": 4.81,
+          "unit": "mg/g",
+          "quote": "Glutamic acid[r3] | WS | 4.81 ± 0.92 a | 5.68 ± 1.19 a | 3.22 ± 0.48 a | 4.92 ± 0.63 a | 2.07 ± 0.09 a | 4.42 ± 1.21"
+        },
+        "phenylalanine": {
+          "value": 2.95,
+          "unit": "mg/g",
+          "quote": "Phenylalanine[r3] | WS | 2.95 ± 0.24 a | 4.30 ± 1.51 a | 1.71 ± 0.20 a | 2.94 ± 0.71 a | 0.97 ± 0.03 a | 3.05 ± 0.54"
+        },
+        "glutamine": {
+          "value": 7.8,
+          "unit": "mg/g",
+          "quote": "Glutamine[r3] | WS | 7.80 ± 0.69 a | 10.04 ± 6.97 a | 3.35 ± 0.82 a | 7.19 ± 0.87 a | 0.84 ± 0.61 a | 7.02 ± 0.69"
+        },
+        "ornithine": {
+          "value": 0.65,
+          "unit": "mg/g",
+          "quote": "Ornithine[r3] | WS | 0.65 ± 0.08 a | 0.63 ± 0.24 a | 0.65 ± 0.04 b | 0.36 ± 0.08 a | 0.42 ± 0.01 a | 1.51 ± 0.29"
+        },
+        "lysine": {
+          "value": 2.47,
+          "unit": "mg/g",
+          "quote": "Lysine[r3] | WS | 2.47 ± 0.27 a | 3.23 ± 0.83 a | 1.83 ± 0.09 a | 2.77 ± 0.32 a | 0.53 ± 0.03 a | 2.79 ± 0.49"
+        },
+        "histidine": {
+          "value": 0.88,
+          "unit": "mg/g",
+          "quote": "Histidine[r3] | WS | 0.88 ± 0.17 a | 1.67 ± 1.24 a | 0.52 ± 0.07 a | 0.88 ± 0.50 a | 0.10 ± 0.05 a | 0.98 ± 0.21"
+        },
+        "tyrosine": {
+          "value": 2.66,
+          "unit": "mg/g",
+          "quote": "Tyrosine[r3] | WS | 2.66 ± 0.08 a | 4.25 ± 1.73 a | 1.54 ± 0.12 a | 2.59 ± 0.62 a | 0.95 ± 0.13 a | 3.05 ± 0.46"
+        },
+        "tryptophan": {
+          "value": 1.07,
+          "unit": "mg/g",
+          "quote": "Tryptophan[r3] | WS | 1.07 ± 0.12 a | 0.81 ± 0.71 a | 0.59 ± 0.15 a | 1.22 ± 0.68 a | 0.18 ± 0.04 a | 1.16 ± 0.34"
+        },
+        "total_free_amino_acids": {
+          "value": 63.1,
+          "unit": "mg/g",
+          "quote": "Total free amino acids[r3] | WS | 63.10 ± 4.22 a | 87.84 ± 29.53 a | 62.19 ± 13.43 a | 39.91 ± 1.58 a | 17.37 ± 1.48 a | 61.18 ± 9.42"
+        }
+      }
+    },
+    "tagkouli-2020/free-aa-lgam11": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "method": "Extraction with 0.01 M HCl, EZ:faast derivatization, GC-MS"
+      },
+      "rows": {
+        "alanine": {
+          "value": 9.77,
+          "unit": "mg/g",
+          "quote": "Alanine[r3] | WS | 7.22 ± 1.10 a | 9.77 ± 2.29 a | 4.74 ± 0.32 a | 7.27 ± 1.08 a | 2.82 ± 0.19 a | 7.20 ± 1.47"
+        },
+        "glycine": {
+          "value": 1.94,
+          "unit": "mg/g",
+          "quote": "Glycine[r3] | WS | 1.03 ± 0.05 a | 1.94 ± 0.97 a | 1.03 ± 0.10 a | 1.21 ± 0.56 a | 0.29 ± 0.04 a | 1.51 ± 0.17"
+        },
+        "valine": {
+          "value": 6.94,
+          "unit": "mg/g",
+          "quote": "Valine[r3] | WS | 4.24 ± 0.34 a | 6.94 ± 2.08 a | 3.24 ± 0.12 a | 4.81 ± 1.12 a | 1.05 ± 0.14 a | 3.97 ± 0.61"
+        },
+        "leucine": {
+          "value": 12.24,
+          "unit": "mg/g",
+          "quote": "Leucine[r3] | WS | 8.59 ± 1.32 a | 12.24 ± 3.27 a | 5.11 ± 0.50 a | 8.88 ± 1.81 a | 2.24 ± 0.15 a | 8.29 ± 1.89"
+        },
+        "isoleucine": {
+          "value": 4.13,
+          "unit": "mg/g",
+          "quote": "Isoleucine[r3] | WS | 2.80 ± 0.29 a | 4.13 ± 0.96 a | 2.15 ± 0.06 a | 3.15 ± 0.77 a | 0.67 ± 0.03 a | 2.81 ± 0.53"
+        },
+        "threonine": {
+          "value": 3.96,
+          "unit": "mg/g",
+          "quote": "Threonine[r3] | WS | 2.29 ± 0.13 a | 3.96 ± 1.56 a | 1.93 ± 0.06 a | 2.85 ± 0.87 a | 0.61 ± 0.06 a | 2.45 ± 0.31"
+        },
+        "serine": {
+          "value": 6.17,
+          "unit": "mg/g",
+          "quote": "Serine[r3] | WS | 3.93 ± 0.14 a | 6.17 ± 2.57 a | 3.30 ± 0.24 a | 4.81 ± 1.62 a | 0.91 ± 0.21 a | 4.17 ± 0.31"
+        },
+        "proline": {
+          "value": 2.3,
+          "unit": "mg/g",
+          "quote": "Proline[r3] | WS | 1.21 ± 0.06 a | 2.30 ± 1.22 a | 1.04 ± 0.09 a | 1.22 ± 0.57 a | 0.55 ± 0.06 a | 1.37 ± 0.15"
+        },
+        "asparagine": {
+          "value": 2.82,
+          "unit": "mg/g",
+          "quote": "Asparagine[r3] | WS | 1.75 ± 0.10 a | 2.82 ± 1.55 a | 1.18 ± 0.06 a | 1.77 ± 0.65 a | 0.40 ± 0.05 a | 1.63 ± 0.14"
+        },
+        "thioproline": {
+          "value": 2.1,
+          "unit": "mg/g",
+          "quote": "Thioproline[r3] | WS | 2.48 ± 0.24 a | 2.10 ± 0.38 a | 0.82 ± 0.43 a | 0.59 ± 0.44 a | 0.71 ± 0.27 a | 0.75 ± 0.11"
+        },
+        "aspartic_acid": {
+          "value": 2.2,
+          "unit": "mg/g",
+          "quote": "Aspartic acid[r3] | WS | 2.51 ± 0.09 a | 2.20 ± 0.03 a | 0.98 ± 0.26 a | 0.81 ± 0.57 a | 0.76 ± 0.19 a | 0.81 ± 0.10"
+        },
+        "methionine": {
+          "value": 1.86,
+          "unit": "mg/g",
+          "quote": "Methionine[r3] | WS | 1.14 ± 0.12 a | 1.86 ± 0.68 a | 0.66 ± 0.21 a | 1.36 ± 0.31 a | 0.09 ± 0.01 a | 1.31 ± 0.23"
+        },
+        "hydroxyproline": {
+          "value": 0.48,
+          "unit": "mg/g",
+          "quote": "Hydroxyproline[r3] | WS | 0.39 ± 0.04 a | 0.48 ± 0.15 a | 0.22 ± 0.08 a | 0.40 ± 0.09 a | 0.11 ± 0.10 a | 0.34 ± 0.02"
+        },
+        "glutamic_acid": {
+          "value": 5.68,
+          "unit": "mg/g",
+          "quote": "Glutamic acid[r3] | WS | 4.81 ± 0.92 a | 5.68 ± 1.19 a | 3.22 ± 0.48 a | 4.92 ± 0.63 a | 2.07 ± 0.09 a | 4.42 ± 1.21"
+        },
+        "phenylalanine": {
+          "value": 4.3,
+          "unit": "mg/g",
+          "quote": "Phenylalanine[r3] | WS | 2.95 ± 0.24 a | 4.30 ± 1.51 a | 1.71 ± 0.20 a | 2.94 ± 0.71 a | 0.97 ± 0.03 a | 3.05 ± 0.54"
+        },
+        "glutamine": {
+          "value": 10.04,
+          "unit": "mg/g",
+          "quote": "Glutamine[r3] | WS | 7.80 ± 0.69 a | 10.04 ± 6.97 a | 3.35 ± 0.82 a | 7.19 ± 0.87 a | 0.84 ± 0.61 a | 7.02 ± 0.69"
+        },
+        "ornithine": {
+          "value": 0.63,
+          "unit": "mg/g",
+          "quote": "Ornithine[r3] | WS | 0.65 ± 0.08 a | 0.63 ± 0.24 a | 0.65 ± 0.04 b | 0.36 ± 0.08 a | 0.42 ± 0.01 a | 1.51 ± 0.29"
+        },
+        "lysine": {
+          "value": 3.23,
+          "unit": "mg/g",
+          "quote": "Lysine[r3] | WS | 2.47 ± 0.27 a | 3.23 ± 0.83 a | 1.83 ± 0.09 a | 2.77 ± 0.32 a | 0.53 ± 0.03 a | 2.79 ± 0.49"
+        },
+        "histidine": {
+          "value": 1.67,
+          "unit": "mg/g",
+          "quote": "Histidine[r3] | WS | 0.88 ± 0.17 a | 1.67 ± 1.24 a | 0.52 ± 0.07 a | 0.88 ± 0.50 a | 0.10 ± 0.05 a | 0.98 ± 0.21"
+        },
+        "tyrosine": {
+          "value": 4.25,
+          "unit": "mg/g",
+          "quote": "Tyrosine[r3] | WS | 2.66 ± 0.08 a | 4.25 ± 1.73 a | 1.54 ± 0.12 a | 2.59 ± 0.62 a | 0.95 ± 0.13 a | 3.05 ± 0.46"
+        },
+        "tryptophan": {
+          "value": 0.81,
+          "unit": "mg/g",
+          "quote": "Tryptophan[r3] | WS | 1.07 ± 0.12 a | 0.81 ± 0.71 a | 0.59 ± 0.15 a | 1.22 ± 0.68 a | 0.18 ± 0.04 a | 1.16 ± 0.34"
+        },
+        "total_free_amino_acids": {
+          "value": 87.84,
+          "unit": "mg/g",
+          "quote": "Total free amino acids[r3] | WS | 63.10 ± 4.22 a | 87.84 ± 29.53 a | 62.19 ± 13.43 a | 39.91 ± 1.58 a | 17.37 ± 1.48 a | 61.18 ± 9.42"
+        }
+      }
+    }
+  },
+  "facts": {
+    "tagkouli-2020/umami": {
+      "found": true,
+      "value": "Umami from MSG-like free amino acids (aspartic + glutamic acid): the highest concentrations of the three species were in P. ostreatus, above 10 mg/g dw in both strains on GM and OL; classed as middle level",
+      "quote": "In the present study the highest concentrations of MSG-like FAAs were recorded in P. ostreatus and the lowest in P. nebrodensis samples.",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    }
+  }
+}

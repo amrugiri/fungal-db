@@ -1,0 +1,94 @@
+{
+  "source": {
+    "id": "frisvad-2019",
+    "kind": "journal",
+    "authors": "Frisvad JC, Hubka V, Ezekiel CN, Hong SB, Nováková A, Chen AJ, Arzanlou M, Larsen TO, Sklenář F, Mahakarnchanakul W, Samson RA, Houbraken J",
+    "year": 2019,
+    "title": "Taxonomy of Aspergillus section Flavi and their production of aflatoxins, ochratoxins and other mycotoxins",
+    "venue": "Studies in Mycology 93: 1-63",
+    "doi": "10.1016/j.simyco.2018.06.001",
+    "url": "https://doi.org/10.1016/j.simyco.2018.06.001",
+    "access": "full_text",
+    "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6080641/fullTextXML",
+    "funding": "CAMS Innovation Fund for Medical Sciences and other Chinese grants, the Czech BIOCEV project, Novo Nordisk Foundation, Agilent, and others"
+  },
+  "sets": [],
+  "facts": [
+    {
+      "id": "frisvad-2019/name",
+      "field": "accepted_name",
+      "value": "Aspergillus oryzae",
+      "record": {
+        "authority": "(Ahlb.) Cohn, Jahresber. Schles. Ges. Vaterl. Cult. 61: 226. 1884"
+      },
+      "quote": "Aspergillus oryzae (Ahlb.) Cohn, Jahresber. Schles. Ges. Vaterl. Cult. 61: 226. 1884. [MB184394].",
+      "locator": "List of accepted species, entry Aspergillus oryzae"
+    },
+    {
+      "id": "frisvad-2019/synonym",
+      "field": "synonym",
+      "value": "Eurotium oryzae Ahlb.",
+      "record": {},
+      "quote": "Synonyms: Eurotium oryzae Ahlb., Dingler's Polytechn. J.: 330. 1878. [MB225012].",
+      "locator": "List of accepted species, entry Aspergillus oryzae"
+    },
+    {
+      "id": "frisvad-2019/section",
+      "field": "lineage",
+      "value": "Flavi",
+      "record": {
+        "rank": "section"
+      },
+      "quote": "Aspergillus section Flavi is the only section in Aspergillus where domesticated species have been accepted as valid species. A. oryzae is the domesticated form of A. flavus",
+      "locator": "Section on domesticated species"
+    },
+    {
+      "id": "frisvad-2019/type",
+      "field": "strain",
+      "value": "CBS 100925 (also CBS 102.07, NRRL 447 and ATCC 1011), the ex-type strain",
+      "record": {
+        "collection": "CBS (Westerdijk Institute)",
+        "number": "CBS 100925",
+        "used_for": "ex-type strain of the species"
+      },
+      "quote": "Ex-type: CBS 100925 = CBS 102.07 = NRRL 447 = ATCC 1011",
+      "locator": "List of accepted species, entry Aspergillus oryzae"
+    },
+    {
+      "id": "frisvad-2019/domestic",
+      "field": "morphology",
+      "value": "Set apart from wild A. flavus by larger, smoother spores, browner in mass, fluffier colonies, weaker sporulation and no sclerotia",
+      "record": {
+        "structure": "conidia and colony"
+      },
+      "quote": "can be distinguished from the wild type by larger and more smooth conidia having more brown conidium colour en masse, a more floccose colony texture and weaker sporulation, absence of sclerotia",
+      "locator": "Section on domesticated species"
+    },
+    {
+      "id": "frisvad-2019/toxins",
+      "field": "safety_note",
+      "value": "A. oryzae, the domesticated form of A. flavus, does not produce aflatoxins, but some strains produce cyclopiazonic acid",
+      "record": {
+        "material": "cultures of the strains examined"
+      },
+      "quote": "absence of sclerotia, no production of aspergillic acid, and no production of aflatoxins … Species that produce cyclopiazonic acid or tenuazonic acid without producing aflatoxins include A. caelatus, A. tamarii and A. oryzae.",
+      "locator": "Section on domesticated species; Discussion; Table 3"
+    },
+    {
+      "id": "frisvad-2019/cpa-strains",
+      "field": "safety_note",
+      "value": "Cyclopiazonic acid was detected in cultures of CBS 102.07, CBS 570.65, CBS 205.89, IBT 3593, IBT 3629 and NRRL 484",
+      "record": {
+        "material": "laboratory cultures"
+      },
+      "quote": "cyclopiazonic acid (CBS 102.07T = CBS 110.47T, CBS 570.65, CBS 205.89, IBT 3593, IBT 3629, NRRL 484)",
+      "locator": "Table 3, A. oryzae, \"Extrolites detected in this study\""
+    }
+  ],
+  "rejected": [
+    {
+      "what": "Spore head sizes in BMC Microbiology 2026; 26:448, doi 10.1186/s12866-026-05027-2 (vesicles 17.0 to 35.0 µm, conidia 3.0 to 8.0 µm, stalks over 1.0 mm)",
+      "why": "The isolate, from bees, was named from its look and a 385-base DNA fragment that grouped with several species of the section. That is too weak to rule out A. flavus."
+    }
+  ]
+}

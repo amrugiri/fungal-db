@@ -1,0 +1,19 @@
+{
+  "reader": "verifier (final reading of the wording)",
+  "read_at": "https://www.fda.gov/media/135941/download",
+  "sets": {},
+  "facts": {
+    "fda-grn-848/grn-848": {
+      "found": true,
+      "value": "In a letter signed 9 January 2020 FDA had no questions at that time about MycoTechnology's conclusion that pea and rice protein fermented by shiitake mycelia is GRAS under its intended conditions of use, at 1.0% to 40% of the final food in listed foods. The letter is not an affirmation of GRAS status and names only this fermented product.",
+      "quote": "at levels ranging from 1.0% to 40% of the final food … we have no questions at this time regarding MycoTechnology’s conclusion that pea and rice protein fermented by shiitake mycelia is GRAS under its intended conditions of use. This letter is not an affirmation that pea and rice protein fermented by shiitake mycelia is GRAS under 21 CFR 170.35.",
+      "agrees": true
+    },
+    "fda-grn-848/biomass-share": {
+      "found": true,
+      "value": "Built-up shiitake mycelial biomass is combined with pea and rice protein; heat ends the fermentation after 20-40 hours and the protein is concentrated and spray-dried to a tan powder. MycoTechnology states that shiitake mycelia is under 0.1% wt/wt.",
+      "quote": "tan colored powder … 5% solids from the fermentation process (of which <0.1% wt/wt is shiitake mycelia biomass). … is combined with sterile pea and rice protein raw materials under controlled conditions. Fermentation is terminated by heat treatment after 20-40 hours, and the resulting protein is concentrated and spray-dried. … shiitake mycelia, which is present at <0.1 % wt/wt in the final food",
+      "agrees": true
+    }
+  }
+}

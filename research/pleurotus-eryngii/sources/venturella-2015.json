@@ -1,0 +1,119 @@
+{
+ "source": {
+  "id": "venturella-2015",
+  "kind": "journal",
+  "authors": "Venturella G, Gargano ML, Compagno R",
+  "year": 2015,
+  "title": "The genus Pleurotus in Italy",
+  "venue": "Flora Mediterranea 25 (Special Issue), 143-156",
+  "doi": "10.7320/flmedit25si.143",
+  "url": "https://doi.org/10.7320/FlMedit25SI.143",
+  "access": "full_text",
+  "read_at": "https://herbmedit.org/storage/1120/FL25SI_143-156.pdf",
+  "funding": null
+ },
+ "sets": [
+  {
+   "id": "venturella-2015/var-eryngii-size",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Pages 151-152, Pleurotus eryngii var. eryngii",
+   "record": {
+    "strain_or_product": "Pleurotus eryngii var. eryngii, wild, Italy",
+    "conditions": "wild, with Eryngium campestre and E. maritimum",
+    "method": "taxonomic description; number measured not stated"
+   },
+   "rows": [
+    {
+     "key": "cap_diameter",
+     "value": null,
+     "min": 5,
+     "max": 15,
+     "unit": "cm",
+     "quote": "Pileus 5-15 cm, fleshy, convex then depresse"
+    },
+    {
+     "key": "stem_length",
+     "value": null,
+     "min": 2.0,
+     "max": 4.0,
+     "unit": "cm",
+     "quote": "Stipe 2.0-4.0 × 1.0-3.0 cm, central to eccentric"
+    },
+    {
+     "key": "stem_diameter",
+     "value": null,
+     "min": 1.0,
+     "max": 3.0,
+     "unit": "cm",
+     "quote": "Stipe 2.0-4.0 × 1.0-3.0 cm, central to eccentric"
+    },
+    {
+     "key": "spore_length",
+     "value": null,
+     "min": 9.0,
+     "max": 13.5,
+     "unit": "μm",
+     "quote": "Basidiospores 9.0-13.5 × 4.5-6.5 μm, cylindric-elliptic, smooth, hyaline, with drops"
+    },
+    {
+     "key": "spore_width",
+     "value": null,
+     "min": 4.5,
+     "max": 6.5,
+     "unit": "μm",
+     "quote": "Basidiospores 9.0-13.5 × 4.5-6.5 μm, cylindric-elliptic, smooth, hyaline, with drops"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "venturella-2015/gills",
+   "field": "morphology",
+   "value": "Gills run down the stem, are cream to light beige, and join into a network at the stem",
+   "record": {
+    "structure": "gills, wild var. eryngii"
+   },
+   "quote": "Lamellae decurrent, cream to light beige, anastomoses at stipe.",
+   "locator": "Pages 151-152, var. eryngii"
+  },
+  {
+   "id": "venturella-2015/cap",
+   "field": "morphology",
+   "value": "Cap fleshy, domed at first and then sunken, brown to red-brown, warm brown or light beige, with a velvety skin",
+   "record": {
+    "structure": "cap, wild var. eryngii"
+   },
+   "quote": "Pileus 5-15 cm, fleshy, convex then depresse, brown to red-brown, warm brown, light beige to beige-brown. Cuticle velvety, pruinose",
+   "locator": "Page 151, var. eryngii"
+  },
+  {
+   "id": "venturella-2015/stem",
+   "field": "morphology",
+   "value": "Stem attached at the centre of the cap or to one side of it",
+   "record": {
+    "structure": "stem, wild var. eryngii"
+   },
+   "quote": "Stipe 2.0-4.0 × 1.0-3.0 cm, central to eccentric.",
+   "locator": "Page 152, var. eryngii"
+  },
+  {
+   "id": "venturella-2015/spores",
+   "field": "morphology",
+   "value": "Spores cylindrical to elliptic, smooth and colourless, with drops inside",
+   "record": {
+    "structure": "spores, wild var. eryngii"
+   },
+   "quote": "Basidiospores 9.0-13.5 × 4.5-6.5 μm, cylindric-elliptic, smooth, hyaline, with drops.",
+   "locator": "Page 152, var. eryngii"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Varieties elaeoselini, ferulae and thapsiae; P. nebrodensis and P. ferulaginis",
+   "why": "described separately in the paper and kept apart here"
+  }
+ ]
+}

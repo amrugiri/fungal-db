@@ -1,0 +1,307 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12607355/fullTextXML",
+  "sets": {
+    "wang-2025/p25-composition": {
+      "material": "test_product",
+      "basis": "fresh_weight",
+      "record": {
+        "strain_or_product": "Pork patty P25: 25% of the pork lean meat replaced by Agaricus bisporus stalks (stalks 19% of the formulation)",
+        "protein_method": "Kjeldahl (AOAC 928.08)",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": {
+        "fat": {
+          "value": 3.89,
+          "unit": "%",
+          "quote": "Fat (%) | 4.49 ± 0.26 a | 3.89 ± 0.29 b | 2.86 ± 0.13 c | 2.54 ± 0.71 c | 2.17 ± 0.25 d"
+        },
+        "protein": {
+          "value": 21.88,
+          "unit": "%",
+          "quote": "Protein (%) | 23.79 ± 0.30 a | 21.88 ± 0.13 b | 16.81 ± 0.26 c | 11.63 ± 0.13 d | 6.70 ± 0.22 e"
+        },
+        "moisture": {
+          "value": 64.71,
+          "unit": "%",
+          "quote": "Moisture (%) | 62.81 ± 0.64 e | 64.71 ± 0.45 d | 70.55 ± 0.46 c | 74.38 ± 0.30 b | 77.85 ± 0.07 a"
+        },
+        "fibre": {
+          "value": 0.05,
+          "unit": "%",
+          "quote": "TDF (%) | ND | 0.05 ± 0.01 a | 0.08 ± 0.01 b | 1.32 ± 0.04 c | 1.76 ± 0.05 d"
+        },
+        "ash": {
+          "value": 3.33,
+          "unit": "%",
+          "quote": "Ash (%) | 3.27 ± 0.02 d | 3.33 ± 0.03 d | 3.46 ± 0.03 c | 3.52 ± 0.02 b | 3.73 ± 0.03 a"
+        }
+      }
+    },
+    "wang-2025/p25-texture": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Pork patty P25: 25% of the pork lean meat replaced by Agaricus bisporus stalks (stalks 19% of the formulation); cooked in a steam-convection oven for 15 min, then grilled for 2 min; cooled and stored at 4 ± 1 °C",
+        "instrument": "Texture analyzer TMA-Pro (FTC, Sterling, VA, USA)",
+        "test_settings": "Two-bite compression with a cylindrical probe; cylinders 2 cm diameter, 1 cm high; 6 cm/min pre-test, test and post-test speed; 50% strain; 20 s pause",
+        "comparison_samples": "C (all-pork control) and the other replacement levels among P25, P50, P75, P100"
+      },
+      "rows": {
+        "hardness": {
+          "value": 76.8,
+          "unit": "N",
+          "quote": "Hardness (N) | 104.97 ± 2.81 a | 76.80 ± 1.39 b | 53.0 ± 6.68 c | 18.40 ± 0.46 d | 3.30 ± 0.30 e"
+        },
+        "cohesiveness": {
+          "value": 0.47,
+          "unit": "",
+          "quote": "Cohesiveness | 0.50 ± 0.02 a | 0.47 ± 0.01 a | 0.34 ± 0.02 b | 0.32 ± 0.02 b | 0.22 ± 0.02 c"
+        },
+        "gumminess": {
+          "value": 67.33,
+          "unit": "N",
+          "quote": "Gumminess (N) | 78.53 ± 0.70 a | 67.33 ± 0.80 b | 56.43 ± 0.25 c | 52.90 ± 0.20 d | 2.73 ± 0.05 e"
+        },
+        "chewiness": {
+          "value": 100.95,
+          "unit": "mJ",
+          "quote": "Chewiness (mJ) | 201.85 ± 10.94 a | 100.95 ± 0.55 b | 32.43 ± 2.65 c | 11.58 ± 1.34 d | 0.57 ± 0.02 e"
+        },
+        "springiness": {
+          "value": 6.43,
+          "unit": "mm",
+          "quote": "Springiness (mm) | 6.51 ± 0.11 a | 6.43 ± 0.01 a | 5.39 ± 0.22 b | 3.70 ± 0.02 b | 0.22 ± 0.02 c"
+        }
+      }
+    },
+    "wang-2025/p50-composition": {
+      "material": "test_product",
+      "basis": "fresh_weight",
+      "record": {
+        "strain_or_product": "Pork patty P50: 50% of the pork lean meat replaced by Agaricus bisporus stalks (stalks 38% of the formulation)",
+        "protein_method": "Kjeldahl (AOAC 928.08)",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": {
+        "fat": {
+          "value": 2.86,
+          "unit": "%",
+          "quote": "Fat (%) | 4.49 ± 0.26 a | 3.89 ± 0.29 b | 2.86 ± 0.13 c | 2.54 ± 0.71 c | 2.17 ± 0.25 d"
+        },
+        "protein": {
+          "value": 16.81,
+          "unit": "%",
+          "quote": "Protein (%) | 23.79 ± 0.30 a | 21.88 ± 0.13 b | 16.81 ± 0.26 c | 11.63 ± 0.13 d | 6.70 ± 0.22 e"
+        },
+        "moisture": {
+          "value": 70.55,
+          "unit": "%",
+          "quote": "Moisture (%) | 62.81 ± 0.64 e | 64.71 ± 0.45 d | 70.55 ± 0.46 c | 74.38 ± 0.30 b | 77.85 ± 0.07 a"
+        },
+        "fibre": {
+          "value": 0.08,
+          "unit": "%",
+          "quote": "TDF (%) | ND | 0.05 ± 0.01 a | 0.08 ± 0.01 b | 1.32 ± 0.04 c | 1.76 ± 0.05 d"
+        },
+        "ash": {
+          "value": 3.46,
+          "unit": "%",
+          "quote": "Ash (%) | 3.27 ± 0.02 d | 3.33 ± 0.03 d | 3.46 ± 0.03 c | 3.52 ± 0.02 b | 3.73 ± 0.03 a"
+        }
+      }
+    },
+    "wang-2025/p50-texture": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Pork patty P50: 50% of the pork lean meat replaced by Agaricus bisporus stalks (stalks 38% of the formulation); cooked in a steam-convection oven for 15 min, then grilled for 2 min; cooled and stored at 4 ± 1 °C",
+        "instrument": "Texture analyzer TMA-Pro (FTC, Sterling, VA, USA)",
+        "test_settings": "Two-bite compression with a cylindrical probe; cylinders 2 cm diameter, 1 cm high; 6 cm/min pre-test, test and post-test speed; 50% strain; 20 s pause",
+        "comparison_samples": "C (all-pork control) and the other replacement levels among P25, P50, P75, P100"
+      },
+      "rows": {
+        "hardness": {
+          "value": 53.0,
+          "unit": "N",
+          "quote": "Hardness (N) | 104.97 ± 2.81 a | 76.80 ± 1.39 b | 53.0 ± 6.68 c | 18.40 ± 0.46 d | 3.30 ± 0.30 e"
+        },
+        "cohesiveness": {
+          "value": 0.34,
+          "unit": "",
+          "quote": "Cohesiveness | 0.50 ± 0.02 a | 0.47 ± 0.01 a | 0.34 ± 0.02 b | 0.32 ± 0.02 b | 0.22 ± 0.02 c"
+        },
+        "gumminess": {
+          "value": 56.43,
+          "unit": "N",
+          "quote": "Gumminess (N) | 78.53 ± 0.70 a | 67.33 ± 0.80 b | 56.43 ± 0.25 c | 52.90 ± 0.20 d | 2.73 ± 0.05 e"
+        },
+        "chewiness": {
+          "value": 32.43,
+          "unit": "mJ",
+          "quote": "Chewiness (mJ) | 201.85 ± 10.94 a | 100.95 ± 0.55 b | 32.43 ± 2.65 c | 11.58 ± 1.34 d | 0.57 ± 0.02 e"
+        },
+        "springiness": {
+          "value": 5.39,
+          "unit": "mm",
+          "quote": "Springiness (mm) | 6.51 ± 0.11 a | 6.43 ± 0.01 a | 5.39 ± 0.22 b | 3.70 ± 0.02 b | 0.22 ± 0.02 c"
+        }
+      }
+    },
+    "wang-2025/p75-composition": {
+      "material": "test_product",
+      "basis": "fresh_weight",
+      "record": {
+        "strain_or_product": "Pork patty P75: 75% of the pork lean meat replaced by Agaricus bisporus stalks (stalks 57% of the formulation)",
+        "protein_method": "Kjeldahl (AOAC 928.08)",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": {
+        "fat": {
+          "value": 2.54,
+          "unit": "%",
+          "quote": "Fat (%) | 4.49 ± 0.26 a | 3.89 ± 0.29 b | 2.86 ± 0.13 c | 2.54 ± 0.71 c | 2.17 ± 0.25 d"
+        },
+        "protein": {
+          "value": 11.63,
+          "unit": "%",
+          "quote": "Protein (%) | 23.79 ± 0.30 a | 21.88 ± 0.13 b | 16.81 ± 0.26 c | 11.63 ± 0.13 d | 6.70 ± 0.22 e"
+        },
+        "moisture": {
+          "value": 74.38,
+          "unit": "%",
+          "quote": "Moisture (%) | 62.81 ± 0.64 e | 64.71 ± 0.45 d | 70.55 ± 0.46 c | 74.38 ± 0.30 b | 77.85 ± 0.07 a"
+        },
+        "fibre": {
+          "value": 1.32,
+          "unit": "%",
+          "quote": "TDF (%) | ND | 0.05 ± 0.01 a | 0.08 ± 0.01 b | 1.32 ± 0.04 c | 1.76 ± 0.05 d"
+        },
+        "ash": {
+          "value": 3.52,
+          "unit": "%",
+          "quote": "Ash (%) | 3.27 ± 0.02 d | 3.33 ± 0.03 d | 3.46 ± 0.03 c | 3.52 ± 0.02 b | 3.73 ± 0.03 a"
+        }
+      }
+    },
+    "wang-2025/p75-texture": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Pork patty P75: 75% of the pork lean meat replaced by Agaricus bisporus stalks (stalks 57% of the formulation); cooked in a steam-convection oven for 15 min, then grilled for 2 min; cooled and stored at 4 ± 1 °C",
+        "instrument": "Texture analyzer TMA-Pro (FTC, Sterling, VA, USA)",
+        "test_settings": "Two-bite compression with a cylindrical probe; cylinders 2 cm diameter, 1 cm high; 6 cm/min pre-test, test and post-test speed; 50% strain; 20 s pause",
+        "comparison_samples": "C (all-pork control) and the other replacement levels among P25, P50, P75, P100"
+      },
+      "rows": {
+        "hardness": {
+          "value": 18.4,
+          "unit": "N",
+          "quote": "Hardness (N) | 104.97 ± 2.81 a | 76.80 ± 1.39 b | 53.0 ± 6.68 c | 18.40 ± 0.46 d | 3.30 ± 0.30 e"
+        },
+        "cohesiveness": {
+          "value": 0.32,
+          "unit": "",
+          "quote": "Cohesiveness | 0.50 ± 0.02 a | 0.47 ± 0.01 a | 0.34 ± 0.02 b | 0.32 ± 0.02 b | 0.22 ± 0.02 c"
+        },
+        "gumminess": {
+          "value": 52.9,
+          "unit": "N",
+          "quote": "Gumminess (N) | 78.53 ± 0.70 a | 67.33 ± 0.80 b | 56.43 ± 0.25 c | 52.90 ± 0.20 d | 2.73 ± 0.05 e"
+        },
+        "chewiness": {
+          "value": 11.58,
+          "unit": "mJ",
+          "quote": "Chewiness (mJ) | 201.85 ± 10.94 a | 100.95 ± 0.55 b | 32.43 ± 2.65 c | 11.58 ± 1.34 d | 0.57 ± 0.02 e"
+        },
+        "springiness": {
+          "value": 3.7,
+          "unit": "mm",
+          "quote": "Springiness (mm) | 6.51 ± 0.11 a | 6.43 ± 0.01 a | 5.39 ± 0.22 b | 3.70 ± 0.02 b | 0.22 ± 0.02 c"
+        }
+      }
+    },
+    "wang-2025/p100-composition": {
+      "material": "test_product",
+      "basis": "fresh_weight",
+      "record": {
+        "strain_or_product": "Pork patty P100: 100% of the pork lean meat replaced by Agaricus bisporus stalks (stalks 76% of the formulation)",
+        "protein_method": "Kjeldahl (AOAC 928.08)",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": {
+        "fat": {
+          "value": 2.17,
+          "unit": "%",
+          "quote": "Fat (%) | 4.49 ± 0.26 a | 3.89 ± 0.29 b | 2.86 ± 0.13 c | 2.54 ± 0.71 c | 2.17 ± 0.25 d"
+        },
+        "protein": {
+          "value": 6.7,
+          "unit": "%",
+          "quote": "Protein (%) | 23.79 ± 0.30 a | 21.88 ± 0.13 b | 16.81 ± 0.26 c | 11.63 ± 0.13 d | 6.70 ± 0.22 e"
+        },
+        "moisture": {
+          "value": 77.85,
+          "unit": "%",
+          "quote": "Moisture (%) | 62.81 ± 0.64 e | 64.71 ± 0.45 d | 70.55 ± 0.46 c | 74.38 ± 0.30 b | 77.85 ± 0.07 a"
+        },
+        "fibre": {
+          "value": 1.76,
+          "unit": "%",
+          "quote": "TDF (%) | ND | 0.05 ± 0.01 a | 0.08 ± 0.01 b | 1.32 ± 0.04 c | 1.76 ± 0.05 d"
+        },
+        "ash": {
+          "value": 3.73,
+          "unit": "%",
+          "quote": "Ash (%) | 3.27 ± 0.02 d | 3.33 ± 0.03 d | 3.46 ± 0.03 c | 3.52 ± 0.02 b | 3.73 ± 0.03 a"
+        }
+      }
+    },
+    "wang-2025/p100-texture": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Pork patty P100: 100% of the pork lean meat replaced by Agaricus bisporus stalks (stalks 76% of the formulation); cooked in a steam-convection oven for 15 min, then grilled for 2 min; cooled and stored at 4 ± 1 °C",
+        "instrument": "Texture analyzer TMA-Pro (FTC, Sterling, VA, USA)",
+        "test_settings": "Two-bite compression with a cylindrical probe; cylinders 2 cm diameter, 1 cm high; 6 cm/min pre-test, test and post-test speed; 50% strain; 20 s pause",
+        "comparison_samples": "C (all-pork control) and the other replacement levels among P25, P50, P75, P100"
+      },
+      "rows": {
+        "hardness": {
+          "value": 3.3,
+          "unit": "N",
+          "quote": "Hardness (N) | 104.97 ± 2.81 a | 76.80 ± 1.39 b | 53.0 ± 6.68 c | 18.40 ± 0.46 d | 3.30 ± 0.30 e"
+        },
+        "cohesiveness": {
+          "value": 0.22,
+          "unit": "",
+          "quote": "Cohesiveness | 0.50 ± 0.02 a | 0.47 ± 0.01 a | 0.34 ± 0.02 b | 0.32 ± 0.02 b | 0.22 ± 0.02 c"
+        },
+        "gumminess": {
+          "value": 2.73,
+          "unit": "N",
+          "quote": "Gumminess (N) | 78.53 ± 0.70 a | 67.33 ± 0.80 b | 56.43 ± 0.25 c | 52.90 ± 0.20 d | 2.73 ± 0.05 e"
+        },
+        "chewiness": {
+          "value": 0.57,
+          "unit": "mJ",
+          "quote": "Chewiness (mJ) | 201.85 ± 10.94 a | 100.95 ± 0.55 b | 32.43 ± 2.65 c | 11.58 ± 1.34 d | 0.57 ± 0.02 e"
+        },
+        "springiness": {
+          "value": 0.22,
+          "unit": "mm",
+          "quote": "Springiness (mm) | 6.51 ± 0.11 a | 6.43 ± 0.01 a | 5.39 ± 0.22 b | 3.70 ± 0.02 b | 0.22 ± 0.02 c"
+        }
+      }
+    }
+  },
+  "facts": {
+    "wang-2025/patty": {
+      "found": true,
+      "value": "Pork patties with 25, 50, 75 or 100% of the lean pork replaced by A. bisporus stalks; overall acceptability at 25% (8.10) and 50% (7.65) did not differ significantly from the control (8.25); moisture, fibre and ash rose, fat, protein and energy fell, and texture softened",
+      "quote": "Sensory evaluation revealed that patties with 25% and 50% replacement proportion of AB received overall acceptability scores of 8.10 and 7.65, respectively, which were not significantly different (p > 0.05) from the control (8.25).",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    }
+  }
+}

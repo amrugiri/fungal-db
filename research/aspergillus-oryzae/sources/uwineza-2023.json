@@ -1,0 +1,64 @@
+{
+  "source": {
+    "id": "uwineza-2023",
+    "kind": "journal",
+    "authors": "Uwineza C, Bouzarjomehr M, Parchami M, Sar T, Taherzadeh MJ, Mahboubi A",
+    "year": 2023,
+    "title": "Evaluation of in vitro digestibility of Aspergillus oryzae fungal biomass grown on organic residue derived-VFAs as a promising ruminant feed supplement",
+    "venue": "Journal of Animal Science and Biotechnology 14: 120",
+    "doi": "10.1186/s40104-023-00922-4",
+    "url": "https://doi.org/10.1186/s40104-023-00922-4",
+    "access": "full_text",
+    "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10543868/fullTextXML",
+    "funding": "Swedish Innovation Agency VINNOVA, Swedish Research Council FORMAS, University of Borås"
+  },
+  "sets": [
+    {
+      "id": "uwineza-2023/glucose",
+      "kind": "composition",
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "locator": "Table 2, column \"AO_Glu.\"",
+      "record": {
+        "strain_or_product": "A. oryzae var. oryzae CBS 819.72, grown submerged on glucose and yeast extract",
+        "protein_method": "Kjeldahl (AOAC 954.01)",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": [
+        {
+          "key": "protein",
+          "value": 41.73,
+          "unit": "% DM",
+          "quote": "CP, % DM | 49.65a | 41.05b | 41.73c | 39.08d | 18.03e"
+        },
+        {
+          "key": "fat",
+          "value": 2.35,
+          "unit": "% DM",
+          "quote": "Fat, % DM | 1.56e | 1.65d | 2.35c | 4.20a | 3.50b"
+        },
+        {
+          "key": "ash",
+          "value": 6.19,
+          "unit": "% DM",
+          "quote": "Ash, % DM | 15.79a | 10.89b | 6.19 cd | 6.91c | 5.32d"
+        }
+      ]
+    }
+  ],
+  "facts": [],
+  "rejected": [
+    {
+      "what": "Crude fibre, ADF and NDF (Table 2)",
+      "why": "Feed measures, not dietary fibre. With them the glucose column adds up to more than 100%."
+    },
+    {
+      "what": "Biomass grown on digested food waste, chicken manure and potato liquor",
+      "why": "Waste-fed biomass meant for cattle feed, not food."
+    },
+    {
+      "what": "In vitro dry matter digestibility (Table 3)",
+      "why": "Measured with rumen fluid from cattle, so it says nothing about people."
+    }
+  ]
+}

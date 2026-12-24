@@ -1,0 +1,25 @@
+{
+  "reader": "citation verifier, second reader (blind)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6803874/fullTextXML",
+  "sets": {},
+  "facts": {
+    "corana-2019/wild-size": {
+      "found": true,
+      "value": "Wild sporophore collected on a living holm oak (Quercus ilex) near Siena, Italy, in 2018: about 20 cm in diameter, 620 g fresh, 153 g dried",
+      "quote": "fresh weight (g) | 620 … diameter (cm) | about 20",
+      "agrees": true
+    },
+    "corana-2019/cultivated-size": {
+      "found": true,
+      "value": "Cultivation in Pavia, Italy, gave 44 sporophores, 1344.2 g in total, 6–15 cm in diameter",
+      "quote": "led to the collection of 44 sporophores, total weight 1344.2 g. The diameter of the collected samples was 6–15 cm.",
+      "agrees": true
+    },
+    "corana-2019/he2": {
+      "found": true,
+      "value": "H.e.2, isolated from the wild sporophore found near Siena and kept in the MicUNIPV collection; its mycelium, primordium and cultivated sporophores were analysed chemically",
+      "quote": "The strain obtained from the WT was confirmed to belong to H. erinaceus [28] and is maintained in the Fungal Research Culture Collection of Pavia University (MicUNIPV) as H.e.2.",
+      "agrees": true
+    }
+  }
+}

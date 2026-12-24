@@ -1,0 +1,79 @@
+{
+ "reader": "verifier (blind second reader)",
+ "read_at": "https://herbmedit.org/storage/1120/FL25SI_143-156.pdf",
+ "sets": {
+  "venturella-2015/var-eryngii-size": {
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "record": {
+    "strain_or_product": "Pleurotus eryngii var. eryngii, Italy",
+    "conditions": "wild; pastures and sandy shores, on limestone soils, 0 to 1500 m, associated with Eryngium campestre and E. maritimum",
+    "method": "not stated"
+   },
+   "rows": {
+    "cap_diameter": {
+     "value": null,
+     "min": 5,
+     "max": 15,
+     "unit": "cm",
+     "quote": "Pileus 5-15 cm, fleshy, convex then depresse"
+    },
+    "stem_length": {
+     "value": null,
+     "min": 2,
+     "max": 4,
+     "unit": "cm",
+     "quote": "Stipe 2.0-4.0 × 1.0-3.0 cm, central to eccentric."
+    },
+    "stem_diameter": {
+     "value": null,
+     "min": 1,
+     "max": 3,
+     "unit": "cm",
+     "quote": "Stipe 2.0-4.0 × 1.0-3.0 cm, central to eccentric."
+    },
+    "spore_length": {
+     "value": null,
+     "min": 9,
+     "max": 13.5,
+     "unit": "μm",
+     "quote": "Basidiospores 9.0-13.5 × 4.5-6.5 μm, cylindric-elliptic, smooth, hyaline, with drops."
+    },
+    "spore_width": {
+     "value": null,
+     "min": 4.5,
+     "max": 6.5,
+     "unit": "μm",
+     "quote": "Basidiospores 9.0-13.5 × 4.5-6.5 μm, cylindric-elliptic, smooth, hyaline, with drops."
+    }
+   },
+   "record_agrees": true
+  }
+ },
+ "facts": {
+  "venturella-2015/gills": {
+   "found": true,
+   "value": "Var. eryngii: gills decurrent, cream to light beige, with anastomoses at the stem",
+   "quote": "Lamellae decurrent, cream to light beige, anastomoses at stipe.",
+   "agrees": true
+  },
+  "venturella-2015/cap": {
+   "found": true,
+   "value": "Var. eryngii: cap fleshy, convex then depressed, brown to red-brown, warm brown, light beige to beige-brown; cuticle velvety and pruinose",
+   "quote": "Pileus 5-15 cm, fleshy, convex then depresse, brown to red-brown, warm brown, light beige to beige-brown. Cuticle velvety, pruinose",
+   "agrees": true
+  },
+  "venturella-2015/stem": {
+   "found": true,
+   "value": "Var. eryngii: stem central to eccentric",
+   "quote": "Stipe 2.0-4.0 × 1.0-3.0 cm, central to eccentric.",
+   "agrees": true
+  },
+  "venturella-2015/spores": {
+   "found": true,
+   "value": "Var. eryngii: spores cylindric-elliptic, smooth, hyaline, with drops",
+   "quote": "Basidiospores 9.0-13.5 × 4.5-6.5 μm, cylindric-elliptic, smooth, hyaline, with drops.",
+   "agrees": true
+  }
+ }
+}

@@ -1,0 +1,35 @@
+{
+  "reader": "verifier, final reading",
+  "read_at": "https://www.fda.gov/media/186901/download",
+  "sets": {},
+  "facts": {
+    "fda-grn-1117/approval": {
+      "found": true,
+      "value": "FDA had no questions about The Better Meat Co.'s conclusion that mycelial biomass from Neurospora crassa Bstr 26 is GRAS for its intended uses: maximum use levels of 50% in ground, minced or chopped meat, poultry and seafood, 90% in plant-based meat alternatives and 50% in dairy analogs. Not for infant formula. The letter is not an affirmation of GRAS status",
+      "quote": "Based on the information that BMC provided, as well as other information available to FDA, we have no questions at this time regarding BMC’s conclusion that fungal protein is GRAS under its intended conditions of use.",
+      "record": {
+        "jurisdiction": "United States",
+        "identifier": "GRN 001117",
+        "date": "2024-07-09",
+        "outcome_words": "we have no questions at this time",
+        "strain_or_product": "mycelial biomass from Neurospora crassa Bstr 26 (fungal protein), The Better Meat Co."
+      },
+      "read_on": "2026-12-23-final",
+      "agrees": true
+    },
+    "fda-grn-1117/fsis": {
+      "found": true,
+      "value": "The Food Safety and Inspection Service (USDA) had no objection to N. crassa fungal protein as a binder in FSIS-regulated meat and poultry products at up to 50% of the total product formulation",
+      "quote": "FSIS completed its review and has no objection to the use of N. crassa fungal protein as a binder in FSIS-regulated meat and poultry products at levels up to 50% of the total product formulation.",
+      "record": {
+        "jurisdiction": "United States",
+        "identifier": "GRN 001117",
+        "date": "2024-07-09 (date of the FDA letter; no separate FSIS date stated)",
+        "outcome_words": "has no objection",
+        "strain_or_product": "N. crassa fungal protein (N. crassa Bstr 26), The Better Meat Co."
+      },
+      "read_on": "2026-12-23-final",
+      "agrees": true
+    }
+  }
+}

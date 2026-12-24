@@ -1,0 +1,82 @@
+{
+  "source": {
+    "id": "wiebe-1989",
+    "kind": "journal",
+    "authors": "Wiebe MG, Robson GD, Trinci APJ",
+    "year": 1989,
+    "title": "Effect of Choline on the Morphology, Growth and Phospholipid Composition of Fusarium graminearum",
+    "venue": "Journal of General Microbiology 135, 2155-2162",
+    "doi": "10.1099/00221287-135-8-2155",
+    "url": "https://doi.org/10.1099/00221287-135-8-2155",
+    "access": "full_text",
+    "read_at": "https://www.microbiologyresearch.org/deliver/fulltext/micro/135/8/mic-135-8-2155.pdf",
+    "funding": "not stated"
+  },
+  "sets": [
+    {
+      "id": "wiebe-1989/liquid",
+      "kind": "dimensions",
+      "material": "mycelium",
+      "basis": "not_applicable",
+      "locator": "p. 2158, Table 2, strain A3/5, choline 0 (scanned page: look at the page image)",
+      "record": {
+        "strain_or_product": "A3/5 (named Fusarium graminearum in the paper)",
+        "conditions": "Vogel's liquid medium without choline, shake flask, 25 °C",
+        "method": "photographed and measured at x10; diameters at x1000 with a micrometer eyepiece; means with standard error (±11 and ±0.1), not standard deviation"
+      },
+      "rows": [
+        {
+          "key": "hyphal_growth_unit",
+          "value": 276,
+          "unit": "µm",
+          "quote": "A3/5 | 0 | 276 ± 11 | 4.2 ± 0.1 | 3.77"
+        },
+        {
+          "key": "hypha_diameter",
+          "value": 4.2,
+          "unit": "µm",
+          "quote": "A3/5 | 0 | 276 ± 11 | 4.2 ± 0.1 | 3.77"
+        }
+      ]
+    },
+    {
+      "id": "wiebe-1989/agar",
+      "kind": "dimensions",
+      "material": "mycelium",
+      "basis": "not_applicable",
+      "locator": "p. 2157, Table 1, strain A3/5, choline 0, and the paragraph below it (scanned page: look at the page image)",
+      "record": {
+        "strain_or_product": "A3/5 (named Fusarium graminearum in the paper)",
+        "conditions": "Vogel's agar medium without choline, 25 °C",
+        "method": "photographed and measured at x10; diameters at x1000 with a micrometer eyepiece; means with standard error (±10 and ±0.1), not standard deviation"
+      },
+      "rows": [
+        {
+          "key": "hyphal_growth_unit",
+          "value": 323,
+          "unit": "µm",
+          "quote": "A3/5 | 0 | 0.28 ± 0.01 | 89 ± 4 | 323 ± 10"
+        },
+        {
+          "key": "hypha_diameter",
+          "value": 4.7,
+          "unit": "µm",
+          "quote": "hyphae had diameters of 4.7 ± 0.1 µm and 4.8 ± 0.1 µm in the absence and presence of 5 µM-choline, respectively"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "wiebe-1989/branching",
+      "field": "morphology",
+      "value": "The spontaneous variant C106 branches far more than A3/5 but its hyphae are no thicker",
+      "record": {
+        "structure": "hyphae and branches"
+      },
+      "quote": "Table 2 shows that mycelia of A3/5 and C106 differed in hyphal growth unit length and hyphal growth unit volume, but not in hyphal diameter.",
+      "locator": "p. 2158, text under Table 2"
+    }
+  ],
+  "rejected": []
+}

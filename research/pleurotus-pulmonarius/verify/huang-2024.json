@@ -1,0 +1,235 @@
+{
+  "reader": "verifier (second reader, blind)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11431118/fullTextXML",
+  "sets": {
+    "huang-2024/a1-control": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "dry_weight",
+        "strain_or_product": "Pleurotus pulmonarius strain Hangxiu 1 (Hangzhou Academy of Agricultural Sciences), first flush, grown on substrate A1 control: 0% camellia shell, 39% cottonseed shell, 39% sawdust, 20% bran, 1% sucrose, 1% gypsum",
+        "hydrolysis_method": "national standard GB 5009.124; 6 mol/L hydrochloric acid, 22 h at 110 °C; automatic amino acid analyzer (L-8900, Hitachi)"
+      },
+      "rows": {
+        "aspartic_acid": {
+          "value": 2.02,
+          "unit": "g/100 g",
+          "quote": "Asp | 2.02 ± 0.09 ab | 1.75 ± 0.05 a | 2.09 ± 0.18 b | 2.22 ± 0.05 bc | 2.23 ± 0.22 bc | 2.43 ± 0.10 c",
+          "sd": 0.09
+        },
+        "threonine": {
+          "value": 1.04,
+          "unit": "g/100 g",
+          "quote": "Thr | 1.04 ± 0.02 ab | 0.94 ± 0.02 a | 1.10 ± 0.07 bc | 1.20 ± 0.01 cd | 1.22 ± 0.11 cd | 1.31 ± 0.03 d",
+          "sd": 0.02
+        },
+        "serine": {
+          "value": 1.05,
+          "unit": "g/100 g",
+          "quote": "Ser | 1.05 ± 0.03 ab | 0.92 ± 0.03 a | 1.09 ± 0.06 b | 1.17 ± 0.04 bc | 1.17 ± 0.11 bc | 1.27 ± 0.07 c",
+          "sd": 0.03
+        },
+        "glutamic_acid": {
+          "value": 4.77,
+          "unit": "g/100 g",
+          "quote": "Glu | 4.77 ± 0.45 a | 4.75 ± 0.13 a | 5.65 ± 0.32 ab | 5.96 ± 0.39 b | 6.41 ± 0.85 b | 6.04 ± 0.59 b",
+          "sd": 0.45
+        },
+        "glycine": {
+          "value": 0.97,
+          "unit": "g/100 g",
+          "quote": "Gly | 0.97 ± 0.02 a | 0.99 ± 0.02 ab | 1.11 ± 0.06 bc | 1.22 ± 0.03 cd | 1.25 ± 0.12 d | 1.31 ± 0.01 d",
+          "sd": 0.02
+        },
+        "alanine": {
+          "value": 1.14,
+          "unit": "g/100 g",
+          "quote": "Ala | 1.14 ± 0.04 a | 1.13 ± 0.03 a | 1.25 ± 0.05 b | 1.36 ± 0.01 c | 1.40 ± 0.08 c | 1.51 ± 0.05 d",
+          "sd": 0.04
+        },
+        "valine": {
+          "value": 1.08,
+          "unit": "g/100 g",
+          "quote": "Val | 1.08 ± 0.00 ab | 1.03 ± 0.02 a | 1.18 ± 0.05 b | 1.32 ± 0.00 c | 1.34 ± 0.11 cd | 1.43 ± 0.03 d",
+          "sd": 0
+        },
+        "methionine": {
+          "value": 0.21,
+          "unit": "g/100 g",
+          "quote": "Met | 0.21 ± 0.02 a | 0.20 ± 0.00 a | 0.24 ± 0.03 ab | 0.25 ± 0.02 ab | 0.26 ± 0.06 ab | 0.29 ± 0.03 b",
+          "sd": 0.02
+        },
+        "isoleucine": {
+          "value": 0.83,
+          "unit": "g/100 g",
+          "quote": "Ile | 0.83 ± 0.01 ab | 0.81 ± 0.02 a | 0.92 ± 0.04 b | 1.04 ± 0.01 c | 1.06 ± 0.09 c | 1.15 ± 0.02 d",
+          "sd": 0.01
+        },
+        "leucine": {
+          "value": 1.32,
+          "unit": "g/100 g",
+          "quote": "Leu | 1.32 ± 0.04 a | 1.34 ± 0.04 a | 1.45 ± 0.07 a | 1.67 ± 0.06 b | 1.68 ± 0.11 bc | 1.82 ± 0.02 c",
+          "sd": 0.04
+        },
+        "tyrosine": {
+          "value": 0.47,
+          "unit": "g/100 g",
+          "quote": "Tyr | 0.47 ± 0.01 a | 0.51 ± 0.02 ab | 0.55 ± 0.04 ab | 0.60 ± 0.05 bc | 0.68 ± 0.08 c | 0.70 ± 0.06 c",
+          "sd": 0.01
+        },
+        "phenylalanine": {
+          "value": 0.87,
+          "unit": "g/100 g",
+          "quote": "Phe | 0.87 ± 0.03 a | 0.85 ± 0.02 a | 0.94 ± 0.05 a | 1.07 ± 0.05 b | 1.11 ± 0.10 b | 1.17 ± 0.06 b",
+          "sd": 0.03
+        },
+        "lysine": {
+          "value": 1.07,
+          "unit": "g/100 g",
+          "quote": "Lys | 1.07 ± 0.06 a | 1.00 ± 0.05 a | 1.13 ± 0.07 a | 1.36 ± 0.07 b | 1.40 ± 0.15 b | 1.52 ± 0.12 b",
+          "sd": 0.06
+        },
+        "histidine": {
+          "value": 0.68,
+          "unit": "g/100 g",
+          "quote": "His | 0.68 ± 0.09 ab | 0.53 ± 0.08 a | 0.58 ± 0.05 ab | 0.70 ± 0.08 ab | 0.64 ± 0.07 ab | 0.74 ± 0.09 b",
+          "sd": 0.09
+        },
+        "arginine": {
+          "value": 0.86,
+          "unit": "g/100 g",
+          "quote": "Arg | 0.86 ± 0.06 a | 0.68 ± 0.03 ab | 0.90 ± 0.12 bc | 0.95 ± 0.04 bc | 0.93 ± 0.15 bc | 1.11 ± 0.07 c",
+          "sd": 0.06
+        },
+        "proline": {
+          "value": 0.74,
+          "unit": "g/100 g",
+          "quote": "Pro | 0.74 ± 0.05 a | 0.68 ± 0.02 a | 0.79 ± 0.06 ab | 0.91 ± 0.04 c | 0.90 ± 0.07 bc | 1.00 ± 0.05 c",
+          "sd": 0.05
+        },
+        "total": {
+          "value": 19.13,
+          "unit": "g/100 g",
+          "quote": "Total | 19.13 ± 0.34 ab | 18.10 ± 0.36 a | 20.97 ± 1.22 bc | 23.00 ± 0.16 cd | 23.60 ± 2.26 d | 24.83 ± 0.33 d",
+          "sd": 0.34
+        }
+      }
+    },
+    "huang-2024/a6-camellia": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "dry_weight",
+        "strain_or_product": "Pleurotus pulmonarius strain Hangxiu 1 (Hangzhou Academy of Agricultural Sciences), first flush, grown on substrate A6: 39% camellia shell, 0% cottonseed shell, 39% sawdust, 20% bran, 1% sucrose, 1% gypsum",
+        "hydrolysis_method": "national standard GB 5009.124; 6 mol/L hydrochloric acid, 22 h at 110 °C; automatic amino acid analyzer (L-8900, Hitachi)"
+      },
+      "rows": {
+        "aspartic_acid": {
+          "value": 2.43,
+          "unit": "g/100 g",
+          "quote": "Asp | 2.02 ± 0.09 ab | 1.75 ± 0.05 a | 2.09 ± 0.18 b | 2.22 ± 0.05 bc | 2.23 ± 0.22 bc | 2.43 ± 0.10 c",
+          "sd": 0.1
+        },
+        "threonine": {
+          "value": 1.31,
+          "unit": "g/100 g",
+          "quote": "Thr | 1.04 ± 0.02 ab | 0.94 ± 0.02 a | 1.10 ± 0.07 bc | 1.20 ± 0.01 cd | 1.22 ± 0.11 cd | 1.31 ± 0.03 d",
+          "sd": 0.03
+        },
+        "serine": {
+          "value": 1.27,
+          "unit": "g/100 g",
+          "quote": "Ser | 1.05 ± 0.03 ab | 0.92 ± 0.03 a | 1.09 ± 0.06 b | 1.17 ± 0.04 bc | 1.17 ± 0.11 bc | 1.27 ± 0.07 c",
+          "sd": 0.07
+        },
+        "glutamic_acid": {
+          "value": 6.04,
+          "unit": "g/100 g",
+          "quote": "Glu | 4.77 ± 0.45 a | 4.75 ± 0.13 a | 5.65 ± 0.32 ab | 5.96 ± 0.39 b | 6.41 ± 0.85 b | 6.04 ± 0.59 b",
+          "sd": 0.59
+        },
+        "glycine": {
+          "value": 1.31,
+          "unit": "g/100 g",
+          "quote": "Gly | 0.97 ± 0.02 a | 0.99 ± 0.02 ab | 1.11 ± 0.06 bc | 1.22 ± 0.03 cd | 1.25 ± 0.12 d | 1.31 ± 0.01 d",
+          "sd": 0.01
+        },
+        "alanine": {
+          "value": 1.51,
+          "unit": "g/100 g",
+          "quote": "Ala | 1.14 ± 0.04 a | 1.13 ± 0.03 a | 1.25 ± 0.05 b | 1.36 ± 0.01 c | 1.40 ± 0.08 c | 1.51 ± 0.05 d",
+          "sd": 0.05
+        },
+        "valine": {
+          "value": 1.43,
+          "unit": "g/100 g",
+          "quote": "Val | 1.08 ± 0.00 ab | 1.03 ± 0.02 a | 1.18 ± 0.05 b | 1.32 ± 0.00 c | 1.34 ± 0.11 cd | 1.43 ± 0.03 d",
+          "sd": 0.03
+        },
+        "methionine": {
+          "value": 0.29,
+          "unit": "g/100 g",
+          "quote": "Met | 0.21 ± 0.02 a | 0.20 ± 0.00 a | 0.24 ± 0.03 ab | 0.25 ± 0.02 ab | 0.26 ± 0.06 ab | 0.29 ± 0.03 b",
+          "sd": 0.03
+        },
+        "isoleucine": {
+          "value": 1.15,
+          "unit": "g/100 g",
+          "quote": "Ile | 0.83 ± 0.01 ab | 0.81 ± 0.02 a | 0.92 ± 0.04 b | 1.04 ± 0.01 c | 1.06 ± 0.09 c | 1.15 ± 0.02 d",
+          "sd": 0.02
+        },
+        "leucine": {
+          "value": 1.82,
+          "unit": "g/100 g",
+          "quote": "Leu | 1.32 ± 0.04 a | 1.34 ± 0.04 a | 1.45 ± 0.07 a | 1.67 ± 0.06 b | 1.68 ± 0.11 bc | 1.82 ± 0.02 c",
+          "sd": 0.02
+        },
+        "tyrosine": {
+          "value": 0.7,
+          "unit": "g/100 g",
+          "quote": "Tyr | 0.47 ± 0.01 a | 0.51 ± 0.02 ab | 0.55 ± 0.04 ab | 0.60 ± 0.05 bc | 0.68 ± 0.08 c | 0.70 ± 0.06 c",
+          "sd": 0.06
+        },
+        "phenylalanine": {
+          "value": 1.17,
+          "unit": "g/100 g",
+          "quote": "Phe | 0.87 ± 0.03 a | 0.85 ± 0.02 a | 0.94 ± 0.05 a | 1.07 ± 0.05 b | 1.11 ± 0.10 b | 1.17 ± 0.06 b",
+          "sd": 0.06
+        },
+        "lysine": {
+          "value": 1.52,
+          "unit": "g/100 g",
+          "quote": "Lys | 1.07 ± 0.06 a | 1.00 ± 0.05 a | 1.13 ± 0.07 a | 1.36 ± 0.07 b | 1.40 ± 0.15 b | 1.52 ± 0.12 b",
+          "sd": 0.12
+        },
+        "histidine": {
+          "value": 0.74,
+          "unit": "g/100 g",
+          "quote": "His | 0.68 ± 0.09 ab | 0.53 ± 0.08 a | 0.58 ± 0.05 ab | 0.70 ± 0.08 ab | 0.64 ± 0.07 ab | 0.74 ± 0.09 b",
+          "sd": 0.09
+        },
+        "arginine": {
+          "value": 1.11,
+          "unit": "g/100 g",
+          "quote": "Arg | 0.86 ± 0.06 a | 0.68 ± 0.03 ab | 0.90 ± 0.12 bc | 0.95 ± 0.04 bc | 0.93 ± 0.15 bc | 1.11 ± 0.07 c",
+          "sd": 0.07
+        },
+        "proline": {
+          "value": 1,
+          "unit": "g/100 g",
+          "quote": "Pro | 0.74 ± 0.05 a | 0.68 ± 0.02 a | 0.79 ± 0.06 ab | 0.91 ± 0.04 c | 0.90 ± 0.07 bc | 1.00 ± 0.05 c",
+          "sd": 0.05
+        },
+        "total": {
+          "value": 24.83,
+          "unit": "g/100 g",
+          "quote": "Total | 19.13 ± 0.34 ab | 18.10 ± 0.36 a | 20.97 ± 1.22 bc | 23.00 ± 0.16 cd | 23.60 ± 2.26 d | 24.83 ± 0.33 d",
+          "sd": 0.33
+        }
+      }
+    }
+  },
+  "facts": {}
+}

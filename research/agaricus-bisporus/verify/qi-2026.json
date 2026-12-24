@@ -1,0 +1,159 @@
+{
+  "reader": "third-reader (independent blind reading)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13412518/fullTextXML",
+  "sets": {
+    "qi-2026/fruiting-body": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "Wild collections from Xinjiang, China (FJAU specimens)",
+        "conditions": "wild; humus-rich soil in grasslands, woodland margins, plantations and disturbed habitats, also sandy soil",
+        "method": "macromorphological description of fresh basidiomata"
+      },
+      "rows": {
+        "cap_diameter": {
+          "min": 37,
+          "max": 107,
+          "unit": "mm",
+          "quote": "Pileus 37–107 mm diam."
+        },
+        "stem_length": {
+          "min": 35,
+          "max": 87,
+          "unit": "mm",
+          "quote": "Stipe 35–87 × 6–19 mm, subcylindrical, solid"
+        },
+        "stem_diameter": {
+          "min": 6,
+          "max": 19,
+          "unit": "mm",
+          "quote": "Stipe 35–87 × 6–19 mm, subcylindrical, solid"
+        },
+        "gill_depth": {
+          "min": 4,
+          "max": 5,
+          "unit": "mm",
+          "quote": "Lamellae free, moderately crowded, unequal, with 2–4 series of lamellulae, 4–5 mm wide"
+        }
+      }
+    },
+    "qi-2026/microscopy": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "Wild collections from Xinjiang, China (FJAU specimens)",
+        "conditions": "wild; humus-rich soil in grasslands, woodland margins, plantations and disturbed habitats, also sandy soil",
+        "method": "light microscope; tissues from dried specimens rehydrated in distilled water, mounted in 5% KOH, stained with 1% Congo Red when necessary; main range includes at least 90% of the measured spores"
+      },
+      "rows": {
+        "spore_length": {
+          "min": 6.2,
+          "max": 7,
+          "unit": "μm",
+          "quote": "Basidiospores [300/16/10] (6–)6.2–7(–7.5) × 5–5.8(–6) μm"
+        },
+        "spore_width": {
+          "min": 5,
+          "max": 5.8,
+          "unit": "μm",
+          "quote": "Basidiospores [300/16/10] (6–)6.2–7(–7.5) × 5–5.8(–6) μm"
+        },
+        "hypha_diameter": {
+          "min": 4,
+          "max": 15,
+          "unit": "μm",
+          "quote": "Pileipellis a cutis composed of cylindrical, hyaline, frequently branched hyphae 4–15 μm wide"
+        }
+      }
+    }
+  },
+  "facts": {
+    "qi-2026/accepted-name": {
+      "found": true,
+      "value": "Agaricus bisporus (J.E. Lange) Imbach",
+      "record": {
+        "authority": "(J.E. Lange) Imbach"
+      },
+      "quote": "Agaricus bisporus (J.E. Lange) Imbach, Mitt. naturf. Ges. Luzern 15: 15 (1946).",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    },
+    "qi-2026/section": {
+      "found": true,
+      "value": "subgen. Pseudochitonia sect. Bivelares",
+      "record": {
+        "rank": "section (within subgenus Pseudochitonia)"
+      },
+      "quote": "subgen. Pseudochitonia sect. Bivelares.",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    },
+    "qi-2026/cap": {
+      "found": true,
+      "value": "Hemispherical to convex at first, white to dirty white, smooth or with inconspicuous brown scales; plano-convex at maturity, dirty white with brown angular tile-like scales, denser at center; surface unchanged when bruised",
+      "record": {
+        "structure": "pileus (cap)"
+      },
+      "quote": "initially hemispherical to convex, white to dirty white (1A1), smooth or with inconspicuous brown scales; margin incurved with remnants of universal veil; at maturity, plano-convex, dirty white, with brown (6E7), angular, tile-like scales, denser at center and sparser toward margin, without veil remnants.",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    },
+    "qi-2026/gills": {
+      "found": true,
+      "value": "Free, moderately crowded, unequal, 2-4 series of lamellulae, edge smooth; white to pale pink, becoming pale brown to dark brown",
+      "record": {
+        "structure": "lamellae (gills)"
+      },
+      "quote": "Lamellae free, moderately crowded, unequal, with 2–4 series of lamellulae, 4–5 mm wide; edge smooth; initially white to pale pink, becoming pale brown to dark brown.",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    },
+    "qi-2026/stem": {
+      "found": true,
+      "value": "Subcylindrical, solid, base subglobose; white above the annulus, sometimes with pale reddish-brown snakeskin-like striations; white to dirty white fibrillose scales below",
+      "record": {
+        "structure": "stipe (stem)"
+      },
+      "quote": "Stipe 35–87 × 6–19 mm, subcylindrical, solid; base subglobose to 22 mm wide; surface above annulus white, sometimes with pale reddish-brown snakeskin-like striations; below annulus with white to dirty white fibrillose scales.",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    },
+    "qi-2026/ring": {
+      "found": true,
+      "value": "Median, single- to pseudo-double-layered, membranous, persistent, descending, broadly attached to stipe; smooth to slightly striate above, silky scales below; white",
+      "record": {
+        "structure": "annulus (ring)"
+      },
+      "quote": "Annulus median, single- to pseudo-double-layered, membranous, persistent, 5–8 mm wide, 2–3 mm thick, descending, broadly attached to stipe",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    },
+    "qi-2026/flesh": {
+      "found": true,
+      "value": "White, 7-10 mm thick, fleshy; lamellar context turns pale red when cut, pileus and stipe context otherwise unchanged",
+      "record": {
+        "structure": "context (flesh)"
+      },
+      "quote": "Context white, 7–10 mm thick, fleshy, lamellar context turning pale red when cut, pileus and stipe context otherwise unchanged.",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    },
+    "qi-2026/basidia": {
+      "found": true,
+      "value": "Basidia (18–)20–26(–27) × (5.5–)6–7.5(–8) μm, clavate, with 2 sterigmata 2–4 μm long, hyaline or with pale brown pigment; predominantly two-spored",
+      "quote": "Basidia (18–)20–26(–27) × (5.5–)6–7.5(–8) μm, clavate, with 2-sterigmata, 2–4 μm long, hyaline or with pale brown pigment.",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    },
+    "qi-2026/spores": {
+      "found": true,
+      "value": "Mostly subglobose to broadly ellipsoid, rarely ellipsoid, dark brown, thick-walled, apiculus small, smooth under SEM; spore print brown",
+      "record": {
+        "structure": "basidiospores"
+      },
+      "quote": "mostly subglobose to broadly ellipsoid, rarely ellipsoid, dark brown, wall thick, apiculus small.",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    }
+  }
+}

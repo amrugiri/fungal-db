@@ -1,0 +1,19 @@
+{
+  "reader": "verifier (final reading of the wording); numbers read blind by an earlier verifier",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12984211/fullTextXML",
+  "sets": {},
+  "facts": {
+    "nette-2026/dermatitis": {
+      "found": true,
+      "value": "A patient developed an itchy, whiplash-shaped rash two days after eating undercooked shiitake, diagnosed as flagellate (shiitake) dermatitis; symptoms arise within 24–72 h after exposure to lentinan, which is speculated to cause it",
+      "quote": "Further targeted history revealed the ingestion of undercooked shiitake mushrooms by the patient two days before the onset of symptoms, confirming the diagnosis. … The symptoms arise within 24–72 h after exposure to lentinan and are usually limited to the skin",
+      "agrees": true
+    },
+    "nette-2026/heat": {
+      "found": true,
+      "value": "The authors call for education on avoiding shiitake or treating it at high temperature, because lentinan is heat-labile and deactivated above 145 °C",
+      "quote": "education regarding the avoidance or high-temperature treatment of shiitake mushrooms is important, due to lentinan being a heat-labile compound deactivated above 145 °C",
+      "agrees": true
+    }
+  }
+}

@@ -1,0 +1,386 @@
+{
+ "source": {
+  "id": "hollweg-2024",
+  "kind": "journal",
+  "authors": "Hollweg G, Trindade PCO, dos Santos BA, Padilha M, Fracari PR, Rosa SC, Cichoski AJ, Campagnol PCB",
+  "year": 2024,
+  "title": "Development of Plant-Based Burgers with Partial Replacement of Texturized Soy Protein by Agaricus bisporus: Effects on Physicochemical and Sensory Properties",
+  "venue": "Foods",
+  "doi": "10.3390/foods13223583",
+  "url": "https://doi.org/10.3390/foods13223583",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11593058/fullTextXML",
+  "funding": "Partial funding from CAPES (Brazil), Finance Code 001"
+ },
+ "sets": [
+  {
+   "id": "hollweg-2024/m5-composition",
+   "kind": "composition",
+   "material": "test_product",
+   "basis": "fresh_weight",
+   "locator": "Table 1, column M5%",
+   "record": {
+    "strain_or_product": "Plant-based burger; 5% of the hydrated soy protein (65.3% of the control recipe) replaced by steamed A. bisporus caps (M5%)",
+    "protein_method": "AOAC 992.15",
+    "nitrogen_factor": "not stated"
+   },
+   "rows": [
+    {
+     "key": "moisture",
+     "value": 53.3,
+     "unit": "%",
+     "quote": "Moisture | 53.4 c | 53.3 c | 56.0 b | 57.3 a | 57.6 a | 0.4 | ***"
+    },
+    {
+     "key": "fat",
+     "value": 16.3,
+     "unit": "%",
+     "quote": "Fat | 16.1 a | 16.3 a | 16.4 a | 14.9 a | 15.2 a | 0.3 | n.s."
+    },
+    {
+     "key": "protein",
+     "value": 11.3,
+     "unit": "%",
+     "quote": "Protein | 12.1 a | 11.3 ab | 11.0 ab | 11.3 ab | 9.5 b | 0.2 | *"
+    },
+    {
+     "key": "ash",
+     "value": 2.5,
+     "unit": "%",
+     "quote": "Ash | 2.6 a | 2.5 b | 2.5 b | 2.5 b | 2.4 c | 0.01 | ***"
+    }
+   ]
+  },
+  {
+   "id": "hollweg-2024/m5-liking",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 2, column M5%",
+   "record": {
+    "preparation": "Plant-based burger; 5% of the hydrated soy protein (65.3% of the control recipe) replaced by steamed A. bisporus caps (M5%); grilled at 180 °C",
+    "panel_size": "100",
+    "panel_type": "consumers",
+    "scale_min": 1,
+    "scale_max": 9,
+    "scale_words": "1 = dislike extremely, 9 = like extremely; unstructured scale",
+    "comparison_samples": "control burger with no mushroom; 5, 10, 15 and 20% replacement"
+   },
+   "rows": [
+    {
+     "key": "color",
+     "value": 7.3,
+     "unit": "score",
+     "quote": "Color | 7.2 a | 7.3 a | 7.1 ab | 7.0 ab | 6.5 b | 0.2 | n.s."
+    },
+    {
+     "key": "aroma",
+     "value": 6.9,
+     "unit": "score",
+     "quote": "Aroma | 6.9 a | 6.9 a | 6.9 a | 6.6 a | 6.6 a | 0.3 | *"
+    },
+    {
+     "key": "flavor",
+     "value": 6.7,
+     "unit": "score",
+     "quote": "Flavor | 6.7 a | 6.7 a | 6.8 a | 6.8 a | 6.5 a | 0.3 | *"
+    },
+    {
+     "key": "texture",
+     "value": 6.7,
+     "unit": "score",
+     "quote": "Texture | 6.6 a | 6.7 a | 6.9 a | 6.7 a | 6.7 a | 0.1 | *"
+    },
+    {
+     "key": "overall_acceptance",
+     "value": 6.9,
+     "unit": "score",
+     "quote": "Overall acceptance | 6.9 a | 6.9 a | 7.0 a | 7.0 a | 6.6 a | 0.2 | *"
+    }
+   ]
+  },
+  {
+   "id": "hollweg-2024/m10-composition",
+   "kind": "composition",
+   "material": "test_product",
+   "basis": "fresh_weight",
+   "locator": "Table 1, column M10%",
+   "record": {
+    "strain_or_product": "Plant-based burger; 10% of the hydrated soy protein (65.3% of the control recipe) replaced by steamed A. bisporus caps (M10%)",
+    "protein_method": "AOAC 992.15",
+    "nitrogen_factor": "not stated"
+   },
+   "rows": [
+    {
+     "key": "moisture",
+     "value": 56,
+     "unit": "%",
+     "quote": "Moisture | 53.4 c | 53.3 c | 56.0 b | 57.3 a | 57.6 a | 0.4 | ***"
+    },
+    {
+     "key": "fat",
+     "value": 16.4,
+     "unit": "%",
+     "quote": "Fat | 16.1 a | 16.3 a | 16.4 a | 14.9 a | 15.2 a | 0.3 | n.s."
+    },
+    {
+     "key": "protein",
+     "value": 11,
+     "unit": "%",
+     "quote": "Protein | 12.1 a | 11.3 ab | 11.0 ab | 11.3 ab | 9.5 b | 0.2 | *"
+    },
+    {
+     "key": "ash",
+     "value": 2.5,
+     "unit": "%",
+     "quote": "Ash | 2.6 a | 2.5 b | 2.5 b | 2.5 b | 2.4 c | 0.01 | ***"
+    }
+   ]
+  },
+  {
+   "id": "hollweg-2024/m10-liking",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 2, column M10%",
+   "record": {
+    "preparation": "Plant-based burger; 10% of the hydrated soy protein (65.3% of the control recipe) replaced by steamed A. bisporus caps (M10%); grilled at 180 °C",
+    "panel_size": "100",
+    "panel_type": "consumers",
+    "scale_min": 1,
+    "scale_max": 9,
+    "scale_words": "1 = dislike extremely, 9 = like extremely; unstructured scale",
+    "comparison_samples": "control burger with no mushroom; 5, 10, 15 and 20% replacement"
+   },
+   "rows": [
+    {
+     "key": "color",
+     "value": 7.1,
+     "unit": "score",
+     "quote": "Color | 7.2 a | 7.3 a | 7.1 ab | 7.0 ab | 6.5 b | 0.2 | n.s."
+    },
+    {
+     "key": "aroma",
+     "value": 6.9,
+     "unit": "score",
+     "quote": "Aroma | 6.9 a | 6.9 a | 6.9 a | 6.6 a | 6.6 a | 0.3 | *"
+    },
+    {
+     "key": "flavor",
+     "value": 6.8,
+     "unit": "score",
+     "quote": "Flavor | 6.7 a | 6.7 a | 6.8 a | 6.8 a | 6.5 a | 0.3 | *"
+    },
+    {
+     "key": "texture",
+     "value": 6.9,
+     "unit": "score",
+     "quote": "Texture | 6.6 a | 6.7 a | 6.9 a | 6.7 a | 6.7 a | 0.1 | *"
+    },
+    {
+     "key": "overall_acceptance",
+     "value": 7,
+     "unit": "score",
+     "quote": "Overall acceptance | 6.9 a | 6.9 a | 7.0 a | 7.0 a | 6.6 a | 0.2 | *"
+    }
+   ]
+  },
+  {
+   "id": "hollweg-2024/m15-composition",
+   "kind": "composition",
+   "material": "test_product",
+   "basis": "fresh_weight",
+   "locator": "Table 1, column M15%",
+   "record": {
+    "strain_or_product": "Plant-based burger; 15% of the hydrated soy protein (65.3% of the control recipe) replaced by steamed A. bisporus caps (M15%)",
+    "protein_method": "AOAC 992.15",
+    "nitrogen_factor": "not stated"
+   },
+   "rows": [
+    {
+     "key": "moisture",
+     "value": 57.3,
+     "unit": "%",
+     "quote": "Moisture | 53.4 c | 53.3 c | 56.0 b | 57.3 a | 57.6 a | 0.4 | ***"
+    },
+    {
+     "key": "fat",
+     "value": 14.9,
+     "unit": "%",
+     "quote": "Fat | 16.1 a | 16.3 a | 16.4 a | 14.9 a | 15.2 a | 0.3 | n.s."
+    },
+    {
+     "key": "protein",
+     "value": 11.3,
+     "unit": "%",
+     "quote": "Protein | 12.1 a | 11.3 ab | 11.0 ab | 11.3 ab | 9.5 b | 0.2 | *"
+    },
+    {
+     "key": "ash",
+     "value": 2.5,
+     "unit": "%",
+     "quote": "Ash | 2.6 a | 2.5 b | 2.5 b | 2.5 b | 2.4 c | 0.01 | ***"
+    }
+   ]
+  },
+  {
+   "id": "hollweg-2024/m15-liking",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 2, column M15%",
+   "record": {
+    "preparation": "Plant-based burger; 15% of the hydrated soy protein (65.3% of the control recipe) replaced by steamed A. bisporus caps (M15%); grilled at 180 °C",
+    "panel_size": "100",
+    "panel_type": "consumers",
+    "scale_min": 1,
+    "scale_max": 9,
+    "scale_words": "1 = dislike extremely, 9 = like extremely; unstructured scale",
+    "comparison_samples": "control burger with no mushroom; 5, 10, 15 and 20% replacement"
+   },
+   "rows": [
+    {
+     "key": "color",
+     "value": 7,
+     "unit": "score",
+     "quote": "Color | 7.2 a | 7.3 a | 7.1 ab | 7.0 ab | 6.5 b | 0.2 | n.s."
+    },
+    {
+     "key": "aroma",
+     "value": 6.6,
+     "unit": "score",
+     "quote": "Aroma | 6.9 a | 6.9 a | 6.9 a | 6.6 a | 6.6 a | 0.3 | *"
+    },
+    {
+     "key": "flavor",
+     "value": 6.8,
+     "unit": "score",
+     "quote": "Flavor | 6.7 a | 6.7 a | 6.8 a | 6.8 a | 6.5 a | 0.3 | *"
+    },
+    {
+     "key": "texture",
+     "value": 6.7,
+     "unit": "score",
+     "quote": "Texture | 6.6 a | 6.7 a | 6.9 a | 6.7 a | 6.7 a | 0.1 | *"
+    },
+    {
+     "key": "overall_acceptance",
+     "value": 7,
+     "unit": "score",
+     "quote": "Overall acceptance | 6.9 a | 6.9 a | 7.0 a | 7.0 a | 6.6 a | 0.2 | *"
+    }
+   ]
+  },
+  {
+   "id": "hollweg-2024/m20-composition",
+   "kind": "composition",
+   "material": "test_product",
+   "basis": "fresh_weight",
+   "locator": "Table 1, column M20%",
+   "record": {
+    "strain_or_product": "Plant-based burger; 20% of the hydrated soy protein (65.3% of the control recipe) replaced by steamed A. bisporus caps (M20%)",
+    "protein_method": "AOAC 992.15",
+    "nitrogen_factor": "not stated"
+   },
+   "rows": [
+    {
+     "key": "moisture",
+     "value": 57.6,
+     "unit": "%",
+     "quote": "Moisture | 53.4 c | 53.3 c | 56.0 b | 57.3 a | 57.6 a | 0.4 | ***"
+    },
+    {
+     "key": "fat",
+     "value": 15.2,
+     "unit": "%",
+     "quote": "Fat | 16.1 a | 16.3 a | 16.4 a | 14.9 a | 15.2 a | 0.3 | n.s."
+    },
+    {
+     "key": "protein",
+     "value": 9.5,
+     "unit": "%",
+     "quote": "Protein | 12.1 a | 11.3 ab | 11.0 ab | 11.3 ab | 9.5 b | 0.2 | *"
+    },
+    {
+     "key": "ash",
+     "value": 2.4,
+     "unit": "%",
+     "quote": "Ash | 2.6 a | 2.5 b | 2.5 b | 2.5 b | 2.4 c | 0.01 | ***"
+    }
+   ]
+  },
+  {
+   "id": "hollweg-2024/m20-liking",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 2, column M20%",
+   "record": {
+    "preparation": "Plant-based burger; 20% of the hydrated soy protein (65.3% of the control recipe) replaced by steamed A. bisporus caps (M20%); grilled at 180 °C",
+    "panel_size": "100",
+    "panel_type": "consumers",
+    "scale_min": 1,
+    "scale_max": 9,
+    "scale_words": "1 = dislike extremely, 9 = like extremely; unstructured scale",
+    "comparison_samples": "control burger with no mushroom; 5, 10, 15 and 20% replacement"
+   },
+   "rows": [
+    {
+     "key": "color",
+     "value": 6.5,
+     "unit": "score",
+     "quote": "Color | 7.2 a | 7.3 a | 7.1 ab | 7.0 ab | 6.5 b | 0.2 | n.s."
+    },
+    {
+     "key": "aroma",
+     "value": 6.6,
+     "unit": "score",
+     "quote": "Aroma | 6.9 a | 6.9 a | 6.9 a | 6.6 a | 6.6 a | 0.3 | *"
+    },
+    {
+     "key": "flavor",
+     "value": 6.5,
+     "unit": "score",
+     "quote": "Flavor | 6.7 a | 6.7 a | 6.8 a | 6.8 a | 6.5 a | 0.3 | *"
+    },
+    {
+     "key": "texture",
+     "value": 6.7,
+     "unit": "score",
+     "quote": "Texture | 6.6 a | 6.7 a | 6.9 a | 6.7 a | 6.7 a | 0.1 | *"
+    },
+    {
+     "key": "overall_acceptance",
+     "value": 6.6,
+     "unit": "score",
+     "quote": "Overall acceptance | 6.9 a | 6.9 a | 7.0 a | 7.0 a | 6.6 a | 0.2 | *"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "hollweg-2024/burger",
+   "field": "analogue_study",
+   "value": "Plant-based burger with 5 to 20% of the hydrated texturized soy protein replaced by A. bisporus",
+   "record": {
+    "product_type": "plant-based burger",
+    "form_used": "steamed and chopped caps",
+    "inclusion_level": "5, 10, 15 and 20% of the hydrated texturized soy protein",
+    "main_result": "Softer than the control; up to 15% replacement was liked as well as the control"
+   },
+   "quote": "Sensory analysis showed that burgers with up to a 15% substitution level maintained consumer acceptance comparable to the control",
+   "locator": "Abstract"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Texture profile analysis",
+   "why": "results are only in a graph (Figure 4)"
+  },
+  {
+   "what": "Mushroom protein of 1.72%",
+   "why": "quoted from another source"
+  }
+ ]
+}

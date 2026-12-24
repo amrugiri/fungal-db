@@ -1,0 +1,208 @@
+{
+  "source": {
+    "id": "wang-2023",
+    "kind": "journal",
+    "authors": "Wang R, Sar T, Mahboubi A, Fristedt R, Taherzadeh MJ, Undeland I",
+    "year": 2023,
+    "title": "In vitro protein digestibility of edible filamentous fungi compared to common food protein sources",
+    "venue": "Food Bioscience 54: 102862",
+    "doi": "10.1016/j.fbio.2023.102862",
+    "url": "https://doi.org/10.1016/j.fbio.2023.102862",
+    "access": "full_text",
+    "read_at": "https://hb.diva-portal.org/smash/get/diva2:1787635/FULLTEXT01",
+    "funding": "FORMAS Swedish Research Council (2021-02458)"
+  },
+  "sets": [
+    {
+      "id": "wang-2023/protein",
+      "kind": "composition",
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "locator": "Table 1, row \"Total amino acid (g/100 g dry mass)\", column Aspergillus oryzae",
+      "record": {
+        "strain_or_product": "A. oryzae var. oryzae CBS 819.72, grown on glucose and yeast extract in a bubble column bioreactor for 24 h, freeze-dried",
+        "protein_method": "sum of amino acids after acid hydrolysis (tryptophan not measured)",
+        "nitrogen_factor": "none: protein is the sum of amino acids"
+      },
+      "rows": [
+        {
+          "key": "protein",
+          "value": 37.9,
+          "unit": "g/100 g dry mass",
+          "sd": 0.48,
+          "quote": "Total amino acid (g/100 g dry mass) | Aspergillus oryzae 37.90 ± 0.48"
+        }
+      ]
+    },
+    {
+      "id": "wang-2023/amino",
+      "kind": "amino_acids",
+      "material": "mycelium",
+      "basis": "per_100g_protein",
+      "locator": "Table 1, column Aspergillus oryzae, essential and non-essential amino acids (% of total AA)",
+      "record": {
+        "strain_or_product": "A. oryzae var. oryzae CBS 819.72, grown on glucose and yeast extract in a bubble column bioreactor for 24 h, freeze-dried",
+        "hydrolysis_method": "4 ml of 12 M HCl plus 4 ml of water, 110 °C, 24 h; tryptophan not measured; asparagine and glutamine counted with aspartic and glutamic acid"
+      },
+      "rows": [
+        {
+          "key": "histidine",
+          "value": 2.84,
+          "unit": "% of total AA",
+          "sd": 0.35,
+          "quote": "Histidine | Aspergillus oryzae 2.84 ± 0.35"
+        },
+        {
+          "key": "leucine",
+          "value": 7.54,
+          "unit": "% of total AA",
+          "sd": 0.18,
+          "quote": "Leucine | Aspergillus oryzae 7.54 ± 0.18"
+        },
+        {
+          "key": "isoleucine",
+          "value": 4.92,
+          "unit": "% of total AA",
+          "sd": 0.15,
+          "quote": "Isoleucine | Aspergillus oryzae 4.92 ± 0.15"
+        },
+        {
+          "key": "lysine",
+          "value": 9.82,
+          "unit": "% of total AA",
+          "sd": 0.09,
+          "quote": "Lysine | Aspergillus oryzae 9.82 ± 0.09"
+        },
+        {
+          "key": "methionine",
+          "value": 1.06,
+          "unit": "% of total AA",
+          "sd": 0.26,
+          "quote": "Methionine | Aspergillus oryzae 1.06 ± 0.26"
+        },
+        {
+          "key": "phenylalanine",
+          "value": 4.08,
+          "unit": "% of total AA",
+          "sd": 0.11,
+          "quote": "Phenylalanine | Aspergillus oryzae 4.08 ± 0.11"
+        },
+        {
+          "key": "threonine",
+          "value": 5.53,
+          "unit": "% of total AA",
+          "sd": 0.15,
+          "quote": "Threonine | Aspergillus oryzae 5.53 ± 0.15"
+        },
+        {
+          "key": "valine",
+          "value": 5.29,
+          "unit": "% of total AA",
+          "sd": 0.12,
+          "quote": "Valine | Aspergillus oryzae 5.29 ± 0.12"
+        },
+        {
+          "key": "total_essential",
+          "value": 41.07,
+          "unit": "% of total AA",
+          "sd": 1.43,
+          "quote": "%EAA | Aspergillus oryzae 41.07 ± 1.43"
+        },
+        {
+          "key": "glycine",
+          "value": 5.43,
+          "unit": "% of total AA",
+          "sd": 0.28,
+          "quote": "Glycine | Aspergillus oryzae 5.43 ± 0.28"
+        },
+        {
+          "key": "alanine",
+          "value": 7.92,
+          "unit": "% of total AA",
+          "sd": 0.36,
+          "quote": "Alanine | Aspergillus oryzae 7.92 ± 0.36"
+        },
+        {
+          "key": "arginine",
+          "value": 5.98,
+          "unit": "% of total AA",
+          "sd": 0.22,
+          "quote": "Arginine | Aspergillus oryzae 5.98 ± 0.22"
+        },
+        {
+          "key": "cysteine",
+          "value": 0.44,
+          "unit": "% of total AA",
+          "sd": 0.35,
+          "quote": "Cysteine | Aspergillus oryzae 0.44 ± 0.35"
+        },
+        {
+          "key": "glutamic_acid",
+          "value": 14.3,
+          "unit": "% of total AA",
+          "sd": 0.45,
+          "quote": "Glutamic acid | Aspergillus oryzae 14.3 ± 0.45"
+        },
+        {
+          "key": "aspartic_acid",
+          "value": 9.75,
+          "unit": "% of total AA",
+          "sd": 0.29,
+          "quote": "Aspartic acid | Aspergillus oryzae 9.75 ± 0.29"
+        },
+        {
+          "key": "proline",
+          "value": 4.51,
+          "unit": "% of total AA",
+          "sd": 0.18,
+          "quote": "Proline | Aspergillus oryzae 4.51 ± 0.18"
+        },
+        {
+          "key": "serine",
+          "value": 5.27,
+          "unit": "% of total AA",
+          "sd": 0.09,
+          "quote": "Serine | Aspergillus oryzae 5.27 ± 0.09"
+        },
+        {
+          "key": "tyrosine",
+          "value": 5.33,
+          "unit": "% of total AA",
+          "sd": 0.29,
+          "quote": "Tyrosine | Aspergillus oryzae 5.33 ± 0.29"
+        }
+      ]
+    },
+    {
+      "id": "wang-2023/accessibility",
+      "kind": "protein_quality",
+      "material": "mycelium",
+      "basis": "not_applicable",
+      "locator": "Table 2, row Aspergillus oryzae, column \"Accessible total amino acid (%)\"",
+      "record": {
+        "strain_or_product": "A. oryzae var. oryzae CBS 819.72, grown on glucose and yeast extract in a bubble column bioreactor for 24 h, freeze-dried",
+        "reference_pattern": "none: this is digestibility, not a score",
+        "age_group": "not stated",
+        "digestibility_method": "in vitro amino acid accessibility: INFOGEST static digestion with ten times less salivary and pancreatic enzyme, then the share of total amino acids passing a 0.22 µm filter",
+        "subjects": "none (in vitro, n = 3)",
+        "funding": "FORMAS Swedish Research Council"
+      },
+      "rows": [
+        {
+          "key": "digestibility",
+          "value": 92.82,
+          "unit": "%",
+          "sd": 0.46,
+          "quote": "Aspergillus oryzae | 39.80 ± 0.141 | 16.35 ± 0.05 | 42.1 ± 0.444 | 19.62 ± 0.303 | 92.82 ± 0.46ab | 96.28 ± 1.54efg"
+        }
+      ]
+    }
+  ],
+  "facts": [],
+  "rejected": [
+    {
+      "what": "Degree of hydrolysis (85% in total) for A. oryzae",
+      "why": "Printed for the total only, and the authors say the high starting value may come from amines that are not protein. Accessibility is the clearer measure."
+    }
+  ]
+}

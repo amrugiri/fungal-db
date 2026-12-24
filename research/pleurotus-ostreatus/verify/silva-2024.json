@@ -1,0 +1,425 @@
+{
+  "reader": "second reader (blind verifier agent, claude-opus-5-6)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11311425/fullTextXML",
+  "sets": {
+    "silva-2024/shimeji-fresh": {
+      "material": "fruiting_body",
+      "basis": "fresh_weight",
+      "record": {
+        "strain_or_product": "P. ostreatus, Shimeji, Integer; Cogumelos do Japinha, Bom Sucesso, Brazil; strain not stated",
+        "protein_method": "Kjeldahl (AOAC 920.87, 2005)",
+        "nitrogen_factor": "4.38"
+      },
+      "rows": {
+        "moisture": {
+          "value": 92.64,
+          "unit": "g/100 g",
+          "quote": "Table 2, Shimeji, Integer: Moisture (%) * | 92.64 ± 0.11 a; * Values in g·100 g−1"
+        },
+        "fat": {
+          "value": 0.11,
+          "unit": "g/100 g",
+          "quote": "Table 2, Shimeji, Integer: Ethereal extract (%) * | 0.11 ± 0.02 b; * Values in g·100 g−1"
+        },
+        "protein": {
+          "value": 2.07,
+          "unit": "g/100 g",
+          "quote": "Table 2, Shimeji, Integer: Crude protein (%) * | 2.07 ± 0.29 a; * Values in g·100 g−1"
+        },
+        "fibre": {
+          "value": 0.25,
+          "unit": "g/100 g",
+          "quote": "Table 2, Shimeji, Integer: Gross fiber (%) * | 0.25 ± 0.16 c; * Values in g·100 g−1"
+        },
+        "ash": {
+          "value": 0.67,
+          "unit": "g/100 g",
+          "quote": "Table 2, Shimeji, Integer: Ash (%) * | 0.67 ± 0.02 c; * Values in g·100 g−1"
+        },
+        "carbohydrate": {
+          "value": 4.26,
+          "unit": "g/100 g",
+          "quote": "Table 2, Shimeji, Integer: Carbohydrates (%) * | 4.26 ± 0.22 a; * Values in g·100 g−1"
+        }
+      }
+    },
+    "silva-2024/hiratake-fresh": {
+      "material": "fruiting_body",
+      "basis": "fresh_weight",
+      "record": {
+        "strain_or_product": "P. ostreatus, Hiratake, Integer; Cogumelos do Japinha, Bom Sucesso, Brazil; strain not stated",
+        "protein_method": "Kjeldahl (AOAC 920.87, 2005)",
+        "nitrogen_factor": "4.38"
+      },
+      "rows": {
+        "moisture": {
+          "value": 92.66,
+          "unit": "g/100 g",
+          "quote": "Table 2, Hiratake, Integer: Moisture (%) * | 92.66 ± 0.13 a; * Values in g·100 g−1"
+        },
+        "fat": {
+          "value": 0.05,
+          "unit": "g/100 g",
+          "quote": "Table 2, Hiratake, Integer: Ethereal extract (%) * | 0.05 ± 0.01 ab; * Values in g·100 g−1"
+        },
+        "protein": {
+          "value": 1.54,
+          "unit": "g/100 g",
+          "quote": "Table 2, Hiratake, Integer: Crude protein (%) * | 1.54 ± 0.07 ab; * Values in g·100 g−1"
+        },
+        "fibre": {
+          "value": 1.69,
+          "unit": "g/100 g",
+          "quote": "Table 2, Hiratake, Integer: Gross fiber (%) * | 1.69 ± 0.22 ab; * Values in g·100 g−1"
+        },
+        "ash": {
+          "value": 0.46,
+          "unit": "g/100 g",
+          "quote": "Table 2, Hiratake, Integer: Ash (%) * | 0.46 ± 0.01 a; * Values in g·100 g−1"
+        },
+        "carbohydrate": {
+          "value": 3.83,
+          "unit": "g/100 g",
+          "quote": "Table 2, Hiratake, Integer: Carbohydrates (%) * | 3.83 ± 0.51 a; * Values in g·100 g−1"
+        }
+      }
+    },
+    "silva-2024/cap-fresh": {
+      "material": "cap",
+      "basis": "fresh_weight",
+      "record": {
+        "strain_or_product": "P. ostreatus, Hiratake, Pileus; Cogumelos do Japinha, Bom Sucesso, Brazil; strain not stated",
+        "protein_method": "Kjeldahl (AOAC 920.87, 2005)",
+        "nitrogen_factor": "4.38"
+      },
+      "rows": {
+        "moisture": {
+          "value": 93.01,
+          "unit": "g/100 g",
+          "quote": "Table 2, Hiratake, Pileus: Moisture (%) * | 93.01 ± 0.91 a; * Values in g·100 g−1"
+        },
+        "fat": {
+          "value": 0.03,
+          "unit": "g/100 g",
+          "quote": "Table 2, Hiratake, Pileus: Ethereal extract (%) * | 0.03 ± 0.01 a; * Values in g·100 g−1"
+        },
+        "protein": {
+          "value": 1.78,
+          "unit": "g/100 g",
+          "quote": "Table 2, Hiratake, Pileus: Crude protein (%) * | 1.78 ± 0.29 a; * Values in g·100 g−1"
+        },
+        "fibre": {
+          "value": 1.09,
+          "unit": "g/100 g",
+          "quote": "Table 2, Hiratake, Pileus: Gross fiber (%) * | 1.09 ± 0.41 a; * Values in g·100 g−1"
+        },
+        "ash": {
+          "value": 0.57,
+          "unit": "g/100 g",
+          "quote": "Table 2, Hiratake, Pileus: Ash (%) * | 0.57 ± 0.04 b; * Values in g·100 g−1"
+        },
+        "carbohydrate": {
+          "value": 3.52,
+          "unit": "g/100 g",
+          "quote": "Table 2, Hiratake, Pileus: Carbohydrates (%) * | 3.52 ± 0.82 a; * Values in g·100 g−1"
+        }
+      }
+    },
+    "silva-2024/stem-fresh": {
+      "material": "stem",
+      "basis": "fresh_weight",
+      "record": {
+        "strain_or_product": "P. ostreatus, Hiratake, Stipe; Cogumelos do Japinha, Bom Sucesso, Brazil; strain not stated",
+        "protein_method": "Kjeldahl (AOAC 920.87, 2005)",
+        "nitrogen_factor": "4.38"
+      },
+      "rows": {
+        "moisture": {
+          "value": 92.17,
+          "unit": "g/100 g",
+          "quote": "Table 2, Hiratake, Stipe: Moisture (%) * | 92.17 ± 0.39 a; * Values in g·100 g−1"
+        },
+        "fat": {
+          "value": 0.08,
+          "unit": "g/100 g",
+          "quote": "Table 2, Hiratake, Stipe: Ethereal extract (%) * | 0.08 ± 0.04 ab; * Values in g·100 g−1"
+        },
+        "protein": {
+          "value": 1.18,
+          "unit": "g/100 g",
+          "quote": "Table 2, Hiratake, Stipe: Crude protein (%) * | 1.18 ± 0.13 b; * Values in g·100 g−1"
+        },
+        "fibre": {
+          "value": 1.76,
+          "unit": "g/100 g",
+          "quote": "Table 2, Hiratake, Stipe: Gross fiber (%) * | 1.76 ± 0.14 b; * Values in g·100 g−1"
+        },
+        "ash": {
+          "value": 0.43,
+          "unit": "g/100 g",
+          "quote": "Table 2, Hiratake, Stipe: Ash (%) * | 0.43 ± 0.02 a; * Values in g·100 g−1"
+        },
+        "carbohydrate": {
+          "value": 4.37,
+          "unit": "g/100 g",
+          "quote": "Table 2, Hiratake, Stipe: Carbohydrates (%) * | 4.37 ± 0.67 a; * Values in g·100 g−1"
+        }
+      }
+    },
+    "silva-2024/texture-6": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Ground, blanched and pressed P. ostreatus stems, treatment 6: β-glucanase 0.6%, 30 min, inactivated 10 min; TG 0.1% at 5 °C/240 min; SPI 10%; oat flour 5%; MSG 2%; acacia gum 10%; fried in soybean oil at 180 °C, 1.5 min per side",
+        "instrument": "TA.XT plus Texture Analyzer (Stable Micro Systems), 5 kg load cell",
+        "test_settings": "P/75 mm cylindrical probe; 2.0 cm cubes; two compressions to 50% of original thickness; pre-test 1 mm/s; test and post-test 2 mm/s",
+        "comparison_samples": "fried tilapia fillet"
+      },
+      "rows": {
+        "hardness": {
+          "value": 629,
+          "unit": "N",
+          "quote": "Table 3, Treat. 6: Hard 629 | Elas 0.35 | Coe 0.26 | Gum 164 | Che 58 | Res 0.1"
+        },
+        "springiness": {
+          "value": 0.35,
+          "unit": "mm",
+          "quote": "Table 3, Treat. 6: Hard 629 | Elas 0.35 | Coe 0.26 | Gum 164 | Che 58 | Res 0.1"
+        },
+        "cohesiveness": {
+          "value": 0.26,
+          "unit": "none",
+          "quote": "Table 3, Treat. 6: Hard 629 | Elas 0.35 | Coe 0.26 | Gum 164 | Che 58 | Res 0.1"
+        },
+        "gumminess": {
+          "value": 164,
+          "unit": "N",
+          "quote": "Table 3, Treat. 6: Hard 629 | Elas 0.35 | Coe 0.26 | Gum 164 | Che 58 | Res 0.1"
+        },
+        "chewiness": {
+          "value": 58,
+          "unit": "N/mm",
+          "quote": "Table 3, Treat. 6: Hard 629 | Elas 0.35 | Coe 0.26 | Gum 164 | Che 58 | Res 0.1"
+        },
+        "resilience": {
+          "value": 0.1,
+          "unit": "none",
+          "quote": "Table 3, Treat. 6: Hard 629 | Elas 0.35 | Coe 0.26 | Gum 164 | Che 58 | Res 0.1"
+        }
+      }
+    },
+    "silva-2024/sensory-6": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Ground, blanched and pressed P. ostreatus stems, treatment 6: β-glucanase 0.6%, 30 min, inactivated 10 min; TG 0.1% at 5 °C/240 min; SPI 10%; oat flour 5%; MSG 2%; acacia gum 10%; fried in soybean oil at 180 °C, 1.5 min per side; served as 2 cm cubes at 40–45 °C",
+        "panel_size": "108",
+        "panel_type": "untrained volunteer tasters, consumers of fish, over 18 years old",
+        "scale_min": "not stated",
+        "scale_max": "9 (9 cm unstructured hedonic scale)",
+        "scale_words": "not stated",
+        "comparison_samples": "the other two treatments (6, 17, 21); no fish sample was served"
+      },
+      "rows": {
+        "appearance": {
+          "value": 3.1,
+          "unit": "score",
+          "quote": "Table 5, Treatment 6: Appearance 3.1 ± 2.3 a | Texture 3.4 ± 2.3 a | Aroma 3.1 ± 2.4 a | Flavor 2.0 ± 2.0 a | Global Impression 2.9 ± 2.2 a"
+        },
+        "texture": {
+          "value": 3.4,
+          "unit": "score",
+          "quote": "Table 5, Treatment 6: Appearance 3.1 ± 2.3 a | Texture 3.4 ± 2.3 a | Aroma 3.1 ± 2.4 a | Flavor 2.0 ± 2.0 a | Global Impression 2.9 ± 2.2 a"
+        },
+        "aroma": {
+          "value": 3.1,
+          "unit": "score",
+          "quote": "Table 5, Treatment 6: Appearance 3.1 ± 2.3 a | Texture 3.4 ± 2.3 a | Aroma 3.1 ± 2.4 a | Flavor 2.0 ± 2.0 a | Global Impression 2.9 ± 2.2 a"
+        },
+        "flavor": {
+          "value": 2.0,
+          "unit": "score",
+          "quote": "Table 5, Treatment 6: Appearance 3.1 ± 2.3 a | Texture 3.4 ± 2.3 a | Aroma 3.1 ± 2.4 a | Flavor 2.0 ± 2.0 a | Global Impression 2.9 ± 2.2 a"
+        },
+        "global_impression": {
+          "value": 2.9,
+          "unit": "score",
+          "quote": "Table 5, Treatment 6: Appearance 3.1 ± 2.3 a | Texture 3.4 ± 2.3 a | Aroma 3.1 ± 2.4 a | Flavor 2.0 ± 2.0 a | Global Impression 2.9 ± 2.2 a"
+        }
+      }
+    },
+    "silva-2024/texture-17": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Ground, blanched and pressed P. ostreatus stems, treatment 17: β-glucanase 0.6%, 10 min, not inactivated; TG 0.1% at 5 °C/240 min; SPI 5%; oat flour 5%; MSG 2%; cassava starch 1%; coconut oil 1%; soybean oil 1%; tripolyphosphate 0.2%; fried in soybean oil at 180 °C, 1.5 min per side",
+        "instrument": "TA.XT plus Texture Analyzer (Stable Micro Systems), 5 kg load cell",
+        "test_settings": "P/75 mm cylindrical probe; 2.0 cm cubes; two compressions to 50% of original thickness; pre-test 1 mm/s; test and post-test 2 mm/s",
+        "comparison_samples": "fried tilapia fillet"
+      },
+      "rows": {
+        "hardness": {
+          "value": 725,
+          "unit": "N",
+          "quote": "Table 3, Treat. 17: Hard 725 | Elas 0.31 | Coe 0.25 | Gum 181 | Che 58 | Res 0.1"
+        },
+        "springiness": {
+          "value": 0.31,
+          "unit": "mm",
+          "quote": "Table 3, Treat. 17: Hard 725 | Elas 0.31 | Coe 0.25 | Gum 181 | Che 58 | Res 0.1"
+        },
+        "cohesiveness": {
+          "value": 0.25,
+          "unit": "none",
+          "quote": "Table 3, Treat. 17: Hard 725 | Elas 0.31 | Coe 0.25 | Gum 181 | Che 58 | Res 0.1"
+        },
+        "gumminess": {
+          "value": 181,
+          "unit": "N",
+          "quote": "Table 3, Treat. 17: Hard 725 | Elas 0.31 | Coe 0.25 | Gum 181 | Che 58 | Res 0.1"
+        },
+        "chewiness": {
+          "value": 58,
+          "unit": "N/mm",
+          "quote": "Table 3, Treat. 17: Hard 725 | Elas 0.31 | Coe 0.25 | Gum 181 | Che 58 | Res 0.1"
+        },
+        "resilience": {
+          "value": 0.1,
+          "unit": "none",
+          "quote": "Table 3, Treat. 17: Hard 725 | Elas 0.31 | Coe 0.25 | Gum 181 | Che 58 | Res 0.1"
+        }
+      }
+    },
+    "silva-2024/sensory-17": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Ground, blanched and pressed P. ostreatus stems, treatment 17: β-glucanase 0.6%, 10 min, not inactivated; TG 0.1% at 5 °C/240 min; SPI 5%; oat flour 5%; MSG 2%; cassava starch 1%; coconut oil 1%; soybean oil 1%; tripolyphosphate 0.2%; fried in soybean oil at 180 °C, 1.5 min per side; served as 2 cm cubes at 40–45 °C",
+        "panel_size": "108",
+        "panel_type": "untrained volunteer tasters, consumers of fish, over 18 years old",
+        "scale_min": "not stated",
+        "scale_max": "9 (9 cm unstructured hedonic scale)",
+        "scale_words": "not stated",
+        "comparison_samples": "the other two treatments (6, 17, 21); no fish sample was served"
+      },
+      "rows": {
+        "appearance": {
+          "value": 5.5,
+          "unit": "score",
+          "quote": "Table 5, Treatment 17: Appearance 5.5 ± 2.3 c | Texture 4.5 ± 2.6 b | Aroma 3.5 ± 2.3 a | Flavor 3.0 ± 2.4 b | Global Impression 4.0 ± 2.6 b"
+        },
+        "texture": {
+          "value": 4.5,
+          "unit": "score",
+          "quote": "Table 5, Treatment 17: Appearance 5.5 ± 2.3 c | Texture 4.5 ± 2.6 b | Aroma 3.5 ± 2.3 a | Flavor 3.0 ± 2.4 b | Global Impression 4.0 ± 2.6 b"
+        },
+        "aroma": {
+          "value": 3.5,
+          "unit": "score",
+          "quote": "Table 5, Treatment 17: Appearance 5.5 ± 2.3 c | Texture 4.5 ± 2.6 b | Aroma 3.5 ± 2.3 a | Flavor 3.0 ± 2.4 b | Global Impression 4.0 ± 2.6 b"
+        },
+        "flavor": {
+          "value": 3.0,
+          "unit": "score",
+          "quote": "Table 5, Treatment 17: Appearance 5.5 ± 2.3 c | Texture 4.5 ± 2.6 b | Aroma 3.5 ± 2.3 a | Flavor 3.0 ± 2.4 b | Global Impression 4.0 ± 2.6 b"
+        },
+        "global_impression": {
+          "value": 4.0,
+          "unit": "score",
+          "quote": "Table 5, Treatment 17: Appearance 5.5 ± 2.3 c | Texture 4.5 ± 2.6 b | Aroma 3.5 ± 2.3 a | Flavor 3.0 ± 2.4 b | Global Impression 4.0 ± 2.6 b"
+        }
+      }
+    },
+    "silva-2024/texture-21": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Ground, blanched and pressed P. ostreatus stems, treatment 21: central point: β-glucanase 0.3%, 20 min, inactivated 5 min; TG 0.55% at 27.5 °C/55 min; SPI 7.5%; oat flour 2.5%; glutamine 1%; MSG 1%; acacia gum 5%; cassava starch 0.5%; coconut oil 0.5%; soybean oil 0.5%; tripolyphosphate 0.1%; fried in soybean oil at 180 °C, 1.5 min per side",
+        "instrument": "TA.XT plus Texture Analyzer (Stable Micro Systems), 5 kg load cell",
+        "test_settings": "P/75 mm cylindrical probe; 2.0 cm cubes; two compressions to 50% of original thickness; pre-test 1 mm/s; test and post-test 2 mm/s",
+        "comparison_samples": "fried tilapia fillet"
+      },
+      "rows": {
+        "hardness": {
+          "value": 482,
+          "unit": "N",
+          "quote": "Table 3, Treat. 21: Hard 482 | Elas 0.33 | Coe 0.27 | Gum 99 | Che 41 | Res 0.1"
+        },
+        "springiness": {
+          "value": 0.33,
+          "unit": "mm",
+          "quote": "Table 3, Treat. 21: Hard 482 | Elas 0.33 | Coe 0.27 | Gum 99 | Che 41 | Res 0.1"
+        },
+        "cohesiveness": {
+          "value": 0.27,
+          "unit": "none",
+          "quote": "Table 3, Treat. 21: Hard 482 | Elas 0.33 | Coe 0.27 | Gum 99 | Che 41 | Res 0.1"
+        },
+        "gumminess": {
+          "value": 99,
+          "unit": "N",
+          "quote": "Table 3, Treat. 21: Hard 482 | Elas 0.33 | Coe 0.27 | Gum 99 | Che 41 | Res 0.1"
+        },
+        "chewiness": {
+          "value": 41,
+          "unit": "N/mm",
+          "quote": "Table 3, Treat. 21: Hard 482 | Elas 0.33 | Coe 0.27 | Gum 99 | Che 41 | Res 0.1"
+        },
+        "resilience": {
+          "value": 0.1,
+          "unit": "none",
+          "quote": "Table 3, Treat. 21: Hard 482 | Elas 0.33 | Coe 0.27 | Gum 99 | Che 41 | Res 0.1"
+        }
+      }
+    },
+    "silva-2024/sensory-21": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Ground, blanched and pressed P. ostreatus stems, treatment 21: central point: β-glucanase 0.3%, 20 min, inactivated 5 min; TG 0.55% at 27.5 °C/55 min; SPI 7.5%; oat flour 2.5%; glutamine 1%; MSG 1%; acacia gum 5%; cassava starch 0.5%; coconut oil 0.5%; soybean oil 0.5%; tripolyphosphate 0.1%; fried in soybean oil at 180 °C, 1.5 min per side; served as 2 cm cubes at 40–45 °C",
+        "panel_size": "108",
+        "panel_type": "untrained volunteer tasters, consumers of fish, over 18 years old",
+        "scale_min": "not stated",
+        "scale_max": "9 (9 cm unstructured hedonic scale)",
+        "scale_words": "not stated",
+        "comparison_samples": "the other two treatments (6, 17, 21); no fish sample was served"
+      },
+      "rows": {
+        "appearance": {
+          "value": 4.3,
+          "unit": "score",
+          "quote": "Table 5, Treatment 21: Appearance 4.3 ± 2.7 b | Texture 3.3 ± 2.4 a | Aroma 3.3 ± 2.3 a | Flavor 2.0 ± 1.9 a | Global Impression 3.0 ± 2.4 a"
+        },
+        "texture": {
+          "value": 3.3,
+          "unit": "score",
+          "quote": "Table 5, Treatment 21: Appearance 4.3 ± 2.7 b | Texture 3.3 ± 2.4 a | Aroma 3.3 ± 2.3 a | Flavor 2.0 ± 1.9 a | Global Impression 3.0 ± 2.4 a"
+        },
+        "aroma": {
+          "value": 3.3,
+          "unit": "score",
+          "quote": "Table 5, Treatment 21: Appearance 4.3 ± 2.7 b | Texture 3.3 ± 2.4 a | Aroma 3.3 ± 2.3 a | Flavor 2.0 ± 1.9 a | Global Impression 3.0 ± 2.4 a"
+        },
+        "flavor": {
+          "value": 2.0,
+          "unit": "score",
+          "quote": "Table 5, Treatment 21: Appearance 4.3 ± 2.7 b | Texture 3.3 ± 2.4 a | Aroma 3.3 ± 2.3 a | Flavor 2.0 ± 1.9 a | Global Impression 3.0 ± 2.4 a"
+        },
+        "global_impression": {
+          "value": 3.0,
+          "unit": "score",
+          "quote": "Table 5, Treatment 21: Appearance 4.3 ± 2.7 b | Texture 3.3 ± 2.4 a | Aroma 3.3 ± 2.3 a | Flavor 2.0 ± 1.9 a | Global Impression 3.0 ± 2.4 a"
+        }
+      }
+    }
+  },
+  "facts": {
+    "silva-2024/fish-fillet-analogue": {
+      "found": true,
+      "value": "Three fried fish fillet analogues from mushroom stems rated by 108 untrained tasters; treatment 17 best (overall 4.0 on 9 cm scale) but the score still low, tasters neither liked nor disliked it; no fish sample in the sensory test",
+      "quote": "However, the average score is still low, indicating that the tasters neither liked nor disliked the sample.",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    }
+  }
+}

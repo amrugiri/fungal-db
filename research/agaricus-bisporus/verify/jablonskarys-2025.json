@@ -1,0 +1,369 @@
+{
+  "reader": "third-reader (independent blind reading)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12385202/fullTextXML",
+  "sets": {
+    "jablonskarys-2025/fresh-composition": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "White variety of Agaricus bisporus, fresh fruiting bodies purchased from a local market (AbF); strain not stated",
+        "protein_method": "Not named in the paper; methods as described by Grdeń and Sołowiej [21], raw protein estimated with factor 4.38",
+        "nitrogen_factor": "4.38"
+      },
+      "rows": {
+        "protein": {
+          "value": 35.8,
+          "unit": "%",
+          "sd": 0.8,
+          "quote": "Protein | 35.8 c ± 0.8 | 35.1 c ± 0.2 | 29.5 b ± 0.5 | 25.5 a ± 0.5 | 37.5 d ± 0.5 | 26.0 a ± 0.5"
+        },
+        "fat": {
+          "value": 3.4,
+          "unit": "%",
+          "sd": 0.1,
+          "quote": "Fat | 3.4 c ± 0.1 | 4.2 d ± 0.1 | 3.0 b ± 0.0 | 2.4 a ± 0.0 | 2.3 a ± 0.0 | 3.1 b ± 0.0"
+        },
+        "carbohydrate": {
+          "value": 17.2,
+          "unit": "%",
+          "sd": 1.2,
+          "quote": "Digestible carbohydrates | 17.2 c ± 1.2 | 2.3 a ± 1.1 | 8.5 b ± 1.5 | 1.9 a ± 0.6 | 10.6 b ± 2.7 | 1.2 a ± 0.4"
+        },
+        "fibre": {
+          "value": 33.3,
+          "unit": "%",
+          "sd": 0.3,
+          "quote": "Total fiber | 33.3 a ± 0.3 | 35.8 a ± 1.3 | 49.9 c ± 2.1 | 47.9 c ± 1.0 | 42.2 b ± 2.1 | 46.3 c ± 0.2"
+        },
+        "ash": {
+          "value": 10.4,
+          "unit": "%",
+          "sd": 0.1,
+          "quote": "Ash | 10.4 c ± 0.1 | 22.7 e ± 0.0 | 9.1 b ± 0.1 | 22.3 d ± 0.1 | 7.4 a ± 0.0 | 23.5 f ± 0.1"
+        },
+        "energy": {
+          "value": 309.0,
+          "unit": "kcal/100 g",
+          "sd": 0.3,
+          "quote": "Energy value | 309.0 e ± 0.3 | 258.5 b ± 2.8 | 278.8 c ± 3.7 | 227.2 a ± 2.6 | 297.8 d ± 4.2 | 229.1 a ± 0.4"
+        }
+      }
+    },
+    "jablonskarys-2025/fresh-riboflavin": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "White variety of Agaricus bisporus, fresh fruiting bodies purchased from a local market (AbF); strain not stated",
+        "protein_method": "not applicable",
+        "nitrogen_factor": "not applicable"
+      },
+      "rows": {
+        "riboflavin": {
+          "value": 4.52,
+          "unit": "mg/100 g",
+          "sd": 0.02,
+          "quote": "Riboflavin | 4.52 f ± 0.02 | 2.11 e ± 0.02 | 1.39 c ± 0.04 | 0.28 a ± 0.01 | 1.90 d ± 0.02 | 0.52 b ± 0.01"
+        }
+      }
+    },
+    "jablonskarys-2025/fresh-amino-acids": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "White variety of Agaricus bisporus, fresh fruiting bodies purchased from a local market (AbF); strain not stated",
+        "hydrolysis_method": "not stated (sample preparation by reference to Grdeń and Sołowiej [21])"
+      },
+      "rows": {
+        "aspartic_acid": {
+          "value": 37.57,
+          "unit": "mg/g",
+          "sd": 0.59,
+          "quote": "Aspartic acid | 37.57 e ± 0.59 | 25.57 c ± 0.22 | 15.52 a ± 0.10 | 17.41 b ± 0.20 | 27.00 d ± 0.32 | 16.36 a ± 0.16"
+        },
+        "threonine": {
+          "value": 13.32,
+          "unit": "mg/g",
+          "sd": 0.38,
+          "quote": "Threonine * | 13.32 e ± 0.38 | 10.91 c ± 0.10 | 5.98 a ± 0.03 | 7.29 b ± 0.02 | 12.15 d ± 0.05 | 7.61 bb ± 0.13"
+        },
+        "serine": {
+          "value": 12.72,
+          "unit": "mg/g",
+          "sd": 0.22,
+          "quote": "Serine | 12.72 e ± 0.22 | 9.17 c ± 0.11 | 5.65 a ± 0.05 | 6.95 b ± 0.04 | 11.18 d ± 0.16 | 7.20 b ± 0.08"
+        },
+        "glutamic_acid": {
+          "value": 47.78,
+          "unit": "mg/g",
+          "sd": 0.81,
+          "quote": "Glutamic acid | 47.78 d ± 0.81 | 32.73 c ± 0.22 | 18.52 a ± 0.06 | 18.96 a ± 0.06 | 56.28 e ± 0.43 | 29.91 b ± 0.39"
+        },
+        "proline": {
+          "value": 14.01,
+          "unit": "mg/g",
+          "sd": 0.54,
+          "quote": "Proline | 14.01 e ± 0.54 | 10.53 d ± 0.16 | 5.16 a ± 0.03 | 6.39 b ± 0.05 | 8.74 c ± 0.05 | 6.41 b ± 0.18"
+        },
+        "glycine": {
+          "value": 10.82,
+          "unit": "mg/g",
+          "sd": 0.19,
+          "quote": "Glycine | 10.82 f ± 0.19 | 9.21 d ± 0.09 | 5.41 a ± 0.01 | 6.38 b ± 0.02 | 9.51 e ± 0.09 | 6.65 c ± 0.05"
+        },
+        "alanine": {
+          "value": 19.0,
+          "unit": "mg/g",
+          "sd": 0.27,
+          "quote": "Alanine | 19.00 e ± 0.27 | 13.86 d ± 0.16 | 7.19 a ± 0.02 | 8.48 b ± 0.08 | 12.27 c ± 0.16 | 8.15 b ± 0.11"
+        },
+        "valine": {
+          "value": 12.51,
+          "unit": "mg/g",
+          "sd": 0.32,
+          "quote": "Valine * | 12.51 e ± 0.32 | 10.44 c ± 0.11 | 5.62 a ± 0.13 | 7.07 b ± 0.03 | 10.89 d ± 0.13 | 7.35 b ± 0.11"
+        },
+        "isoleucine": {
+          "value": 16.79,
+          "unit": "mg/g",
+          "sd": 0.32,
+          "quote": "Isoleucine * | 16.79 e ± 0.32 | 13.80 d ± 0.22 | 6.04 a ± 0.03 | 8.74 b ± 0.24 | 13.67 d ± 0.06 | 10.74 c ± 0.41"
+        },
+        "leucine": {
+          "value": 18.37,
+          "unit": "mg/g",
+          "sd": 0.38,
+          "quote": "Leucine * | 18.37 e ± 0.38 | 16.91 d ± 0.10 | 8.39 a ± 0.44 | 11.05 b ± 0.06 | 14.64 c ± 0.17 | 11.61 b ± 0.16"
+        },
+        "tyrosine": {
+          "value": 9.24,
+          "unit": "mg/g",
+          "sd": 0.13,
+          "quote": "Tyrosine | 9.24 e ± 0.13 | 6.81 d ± 0.07 | 3.57 a ± 0.06 | 4.25 b ± 0.05 | 5.38 c ± 0.13 | 4.01 b ± 0.05"
+        },
+        "phenylalanine": {
+          "value": 14.01,
+          "unit": "mg/g",
+          "sd": 0.32,
+          "quote": "Phenylalanine * | 14.01 d ± 0.32 | 11.95 c ± 0.17 | 9.10 b ± 0.06 | 7.84 a ± 0.01 | 11.99 c ± 0.22 | 8.23 a ± 0.09"
+        },
+        "histidine": {
+          "value": 7.25,
+          "unit": "mg/g",
+          "sd": 0.14,
+          "quote": "Histidine * | 7.25 d ± 0.14 | 6.10 c ± 0.11 | 3.31 a ± 0.02 | 3.87 b ± 0.03 | 5.96 c ± 0.04 | 4.05 b ± 0.05"
+        },
+        "lysine": {
+          "value": 15.46,
+          "unit": "mg/g",
+          "sd": 0.27,
+          "quote": "Lysine * | 15.46 e ± 0.27 | 13.26 d ± 0.11 | 6.79 a ± 0.01 | 8.72 b ± 0.07 | 13.50 d ± 0.22 | 9.28 c ± 0.15"
+        },
+        "arginine": {
+          "value": 11.12,
+          "unit": "mg/g",
+          "sd": 0.22,
+          "quote": "Arginine | 11.12 d ± 0.22 | 10.81 d ± 0.11 | 6.41 a ± 0.05 | 8.40 c ± 0.06 | 12.52 e ± 0.11 | 7.73 b ± 0.04"
+        },
+        "tryptophan": {
+          "value": 6.13,
+          "unit": "mg/g",
+          "sd": 0.04,
+          "quote": "Tryptophan * | 6.13 f ± 0.04 | 2.57 d ± 0.08 | 1.44 a ± 0.03 | 1.61 b ± 0.10 | 4.05 e ± 0.06 | 1.86 c ± 0.02"
+        }
+      }
+    },
+    "jablonskarys-2025/fermented-composition": {
+      "material": "test_product",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "White variety of Agaricus bisporus, blanched and lacto-fermented with L. plantarum EK11, 2% NaCl, 1% sucrose (AbLF); strain not stated",
+        "protein_method": "Not named in the paper; methods as described by Grdeń and Sołowiej [21], raw protein estimated with factor 4.38",
+        "nitrogen_factor": "4.38"
+      },
+      "rows": {
+        "protein": {
+          "value": 35.1,
+          "unit": "%",
+          "sd": 0.2,
+          "quote": "Protein | 35.8 c ± 0.8 | 35.1 c ± 0.2 | 29.5 b ± 0.5 | 25.5 a ± 0.5 | 37.5 d ± 0.5 | 26.0 a ± 0.5"
+        },
+        "fat": {
+          "value": 4.2,
+          "unit": "%",
+          "sd": 0.1,
+          "quote": "Fat | 3.4 c ± 0.1 | 4.2 d ± 0.1 | 3.0 b ± 0.0 | 2.4 a ± 0.0 | 2.3 a ± 0.0 | 3.1 b ± 0.0"
+        },
+        "carbohydrate": {
+          "value": 2.3,
+          "unit": "%",
+          "sd": 1.1,
+          "quote": "Digestible carbohydrates | 17.2 c ± 1.2 | 2.3 a ± 1.1 | 8.5 b ± 1.5 | 1.9 a ± 0.6 | 10.6 b ± 2.7 | 1.2 a ± 0.4"
+        },
+        "fibre": {
+          "value": 35.8,
+          "unit": "%",
+          "sd": 1.3,
+          "quote": "Total fiber | 33.3 a ± 0.3 | 35.8 a ± 1.3 | 49.9 c ± 2.1 | 47.9 c ± 1.0 | 42.2 b ± 2.1 | 46.3 c ± 0.2"
+        },
+        "ash": {
+          "value": 22.7,
+          "unit": "%",
+          "sd": 0.0,
+          "quote": "Ash | 10.4 c ± 0.1 | 22.7 e ± 0.0 | 9.1 b ± 0.1 | 22.3 d ± 0.1 | 7.4 a ± 0.0 | 23.5 f ± 0.1"
+        },
+        "energy": {
+          "value": 258.5,
+          "unit": "kcal/100 g",
+          "sd": 2.8,
+          "quote": "Energy value | 309.0 e ± 0.3 | 258.5 b ± 2.8 | 278.8 c ± 3.7 | 227.2 a ± 2.6 | 297.8 d ± 4.2 | 229.1 a ± 0.4"
+        }
+      }
+    },
+    "jablonskarys-2025/fermented-amino-acids": {
+      "material": "test_product",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "White variety of Agaricus bisporus, blanched and lacto-fermented with L. plantarum EK11, 2% NaCl, 1% sucrose (AbLF); strain not stated",
+        "hydrolysis_method": "not stated (sample preparation by reference to Grdeń and Sołowiej [21])"
+      },
+      "rows": {
+        "aspartic_acid": {
+          "value": 25.57,
+          "unit": "mg/g",
+          "sd": 0.22,
+          "quote": "Aspartic acid | 37.57 e ± 0.59 | 25.57 c ± 0.22 | 15.52 a ± 0.10 | 17.41 b ± 0.20 | 27.00 d ± 0.32 | 16.36 a ± 0.16"
+        },
+        "threonine": {
+          "value": 10.91,
+          "unit": "mg/g",
+          "sd": 0.1,
+          "quote": "Threonine * | 13.32 e ± 0.38 | 10.91 c ± 0.10 | 5.98 a ± 0.03 | 7.29 b ± 0.02 | 12.15 d ± 0.05 | 7.61 bb ± 0.13"
+        },
+        "serine": {
+          "value": 9.17,
+          "unit": "mg/g",
+          "sd": 0.11,
+          "quote": "Serine | 12.72 e ± 0.22 | 9.17 c ± 0.11 | 5.65 a ± 0.05 | 6.95 b ± 0.04 | 11.18 d ± 0.16 | 7.20 b ± 0.08"
+        },
+        "glutamic_acid": {
+          "value": 32.73,
+          "unit": "mg/g",
+          "sd": 0.22,
+          "quote": "Glutamic acid | 47.78 d ± 0.81 | 32.73 c ± 0.22 | 18.52 a ± 0.06 | 18.96 a ± 0.06 | 56.28 e ± 0.43 | 29.91 b ± 0.39"
+        },
+        "proline": {
+          "value": 10.53,
+          "unit": "mg/g",
+          "sd": 0.16,
+          "quote": "Proline | 14.01 e ± 0.54 | 10.53 d ± 0.16 | 5.16 a ± 0.03 | 6.39 b ± 0.05 | 8.74 c ± 0.05 | 6.41 b ± 0.18"
+        },
+        "glycine": {
+          "value": 9.21,
+          "unit": "mg/g",
+          "sd": 0.09,
+          "quote": "Glycine | 10.82 f ± 0.19 | 9.21 d ± 0.09 | 5.41 a ± 0.01 | 6.38 b ± 0.02 | 9.51 e ± 0.09 | 6.65 c ± 0.05"
+        },
+        "alanine": {
+          "value": 13.86,
+          "unit": "mg/g",
+          "sd": 0.16,
+          "quote": "Alanine | 19.00 e ± 0.27 | 13.86 d ± 0.16 | 7.19 a ± 0.02 | 8.48 b ± 0.08 | 12.27 c ± 0.16 | 8.15 b ± 0.11"
+        },
+        "valine": {
+          "value": 10.44,
+          "unit": "mg/g",
+          "sd": 0.11,
+          "quote": "Valine * | 12.51 e ± 0.32 | 10.44 c ± 0.11 | 5.62 a ± 0.13 | 7.07 b ± 0.03 | 10.89 d ± 0.13 | 7.35 b ± 0.11"
+        },
+        "isoleucine": {
+          "value": 13.8,
+          "unit": "mg/g",
+          "sd": 0.22,
+          "quote": "Isoleucine * | 16.79 e ± 0.32 | 13.80 d ± 0.22 | 6.04 a ± 0.03 | 8.74 b ± 0.24 | 13.67 d ± 0.06 | 10.74 c ± 0.41"
+        },
+        "leucine": {
+          "value": 16.91,
+          "unit": "mg/g",
+          "sd": 0.1,
+          "quote": "Leucine * | 18.37 e ± 0.38 | 16.91 d ± 0.10 | 8.39 a ± 0.44 | 11.05 b ± 0.06 | 14.64 c ± 0.17 | 11.61 b ± 0.16"
+        },
+        "tyrosine": {
+          "value": 6.81,
+          "unit": "mg/g",
+          "sd": 0.07,
+          "quote": "Tyrosine | 9.24 e ± 0.13 | 6.81 d ± 0.07 | 3.57 a ± 0.06 | 4.25 b ± 0.05 | 5.38 c ± 0.13 | 4.01 b ± 0.05"
+        },
+        "phenylalanine": {
+          "value": 11.95,
+          "unit": "mg/g",
+          "sd": 0.17,
+          "quote": "Phenylalanine * | 14.01 d ± 0.32 | 11.95 c ± 0.17 | 9.10 b ± 0.06 | 7.84 a ± 0.01 | 11.99 c ± 0.22 | 8.23 a ± 0.09"
+        },
+        "histidine": {
+          "value": 6.1,
+          "unit": "mg/g",
+          "sd": 0.11,
+          "quote": "Histidine * | 7.25 d ± 0.14 | 6.10 c ± 0.11 | 3.31 a ± 0.02 | 3.87 b ± 0.03 | 5.96 c ± 0.04 | 4.05 b ± 0.05"
+        },
+        "lysine": {
+          "value": 13.26,
+          "unit": "mg/g",
+          "sd": 0.11,
+          "quote": "Lysine * | 15.46 e ± 0.27 | 13.26 d ± 0.11 | 6.79 a ± 0.01 | 8.72 b ± 0.07 | 13.50 d ± 0.22 | 9.28 c ± 0.15"
+        },
+        "arginine": {
+          "value": 10.81,
+          "unit": "mg/g",
+          "sd": 0.11,
+          "quote": "Arginine | 11.12 d ± 0.22 | 10.81 d ± 0.11 | 6.41 a ± 0.05 | 8.40 c ± 0.06 | 12.52 e ± 0.11 | 7.73 b ± 0.04"
+        },
+        "tryptophan": {
+          "value": 2.57,
+          "unit": "mg/g",
+          "sd": 0.08,
+          "quote": "Tryptophan * | 6.13 f ± 0.04 | 2.57 d ± 0.08 | 1.44 a ± 0.03 | 1.61 b ± 0.10 | 4.05 e ± 0.06 | 1.86 c ± 0.02"
+        }
+      }
+    },
+    "jablonskarys-2025/fermented-liking": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Whole fruiting bodies (3.5–4.5 cm diameter, short-trimmed stipes) blanched in boiling water for 3 min, 2% NaCl and 1% sucrose, inoculated with L. plantarum EK11, fermented 7 days at 21–22 °C, then stored at 5 °C for 5 weeks; no spices",
+        "panel_size": "23",
+        "panel_type": "untrained consumers aged 20 to 54 (13 females and 10 males)",
+        "scale_min": "1",
+        "scale_max": "9",
+        "scale_words": "1 = extremely dislike, 5 = neither like nor dislike, 9 = extremely like",
+        "comparison_samples": "PoLF (lacto-fermented Pleurotus ostreatus), LeLF (lacto-fermented Lentinula edodes)"
+      },
+      "rows": {
+        "color": {
+          "value": 7.57,
+          "unit": "score",
+          "sd": 1.04,
+          "quote": "AbLF | 7.57 a ± 1.04 | 7.17 ab ± 1.07 | 7.91 a ± 0.9 | 8.04 b ± 0.77"
+        },
+        "aroma": {
+          "value": 7.17,
+          "unit": "score",
+          "sd": 1.07,
+          "quote": "AbLF | 7.57 a ± 1.04 | 7.17 ab ± 1.07 | 7.91 a ± 0.9 | 8.04 b ± 0.77"
+        },
+        "taste": {
+          "value": 7.91,
+          "unit": "score",
+          "sd": 0.9,
+          "quote": "AbLF | 7.57 a ± 1.04 | 7.17 ab ± 1.07 | 7.91 a ± 0.9 | 8.04 b ± 0.77"
+        },
+        "texture": {
+          "value": 8.04,
+          "unit": "score",
+          "sd": 0.77,
+          "quote": "AbLF | 7.57 a ± 1.04 | 7.17 ab ± 1.07 | 7.91 a ± 0.9 | 8.04 b ± 0.77"
+        }
+      }
+    }
+  },
+  "facts": {}
+}

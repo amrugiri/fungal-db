@@ -1,0 +1,49 @@
+{
+  "reader": "citation verifier, second reader (blind)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12798842/fullTextXML",
+  "sets": {},
+  "facts": {
+    "koga-2025/species-limits": {
+      "found": true,
+      "value": "H. erinaceus appears restricted to Western Europe; the relatives in eastern North America (H. carolinense), western North America (H. oregonense) and Asia (H. asiaticum) are recognised as distinct species, though morphologically indistinguishable and mating compatible",
+      "quote": "We recognize vicariants in eastern North America (H. carolinense), western North America (H. oregonense) and Asia (H. asiaticum) as distinct species, albeit morphologically indistinguishable and mating compatible",
+      "agrees": true
+    },
+    "koga-2025/shape": {
+      "found": true,
+      "value": "H. asiaticum: basidiomata ovate to globose, 5–10 cm broad, white at first, yellowing with age, brown when dried, upper surface roughened-hispid; no character is known that separates it from H. erinaceus",
+      "quote": "Basidiomata ovate to globose, 5–10 cm broad, white at first, yellowing with age and becoming brown when dried, the upper surface roughened-hispid, the lower surface composed of spines 1–5 cm long, 1–2 mm thick at their base and tapering to needle tips, with solid, spongy white flesh.",
+      "agrees": true
+    },
+    "koga-2025/spines": {
+      "found": true,
+      "value": "H. asiaticum: lower surface of spines 1–5 cm long, 1–2 mm thick at their base, tapering to needle tips",
+      "quote": "Basidiomata ovate to globose, 5–10 cm broad, white at first, yellowing with age and becoming brown when dried, the upper surface roughened-hispid, the lower surface composed of spines 1–5 cm long, 1–2 mm thick at their base and tapering to needle tips, with solid, spongy white flesh.",
+      "agrees": true
+    },
+    "koga-2025/flesh": {
+      "found": true,
+      "value": "H. asiaticum: flesh solid, spongy, white",
+      "quote": "Basidiomata ovate to globose, 5–10 cm broad, white at first, yellowing with age and becoming brown when dried, the upper surface roughened-hispid, the lower surface composed of spines 1–5 cm long, 1–2 mm thick at their base and tapering to needle tips, with solid, spongy white flesh.",
+      "agrees": true
+    },
+    "koga-2025/spores": {
+      "found": true,
+      "value": "H. asiaticum: basidiospores subglobose, smooth, amyloid, 6.5–7.5 × 5.0–5.5 µm",
+      "quote": "Basidiospores subglobose, smooth, amyloid, 6.5–7.5 × 5.0–5.5 µm.",
+      "agrees": true
+    },
+    "koga-2025/cbs-202-31": {
+      "found": true,
+      "value": "CBS 202.31, Netherlands, identified in this study as H. erinaceus (HE7); sequences for the ITS, LSU, RPB2 and TEF-1α phylogeny",
+      "quote": "Hericium erinaceus (HE7) | Netherlands | CBS 202.31 | OR793948 | OR793948 | OR829847 | OR829887",
+      "agrees": true
+    },
+    "koga-2025/basionym": {
+      "found": true,
+      "value": "Hydnum erinaceus Bull., 1780",
+      "quote": "Basionym: Hydnum erinaceus Bull., Herb. Fr. (Paris) 1: pl. 34. 1780",
+      "agrees": true
+    }
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "reader": "verifier (second reader, blind; Claude agent)",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13239160/",
+  "sets": {
+    "nunes-2026/composition": {
+      "material": "biomass_ingredient",
+      "basis": "as_sold",
+      "record": {
+        "strain_or_product": "P. variotii biomass from corn ethanol thin stillage, produced by FS—Fueling Sustainability (Lucas do Rio Verde, Brazil) under a license from Enifer Oy; strain not stated",
+        "protein_method": "Kjeldahl (AOAC 984.13)",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "protein": {
+          "value": 51.72,
+          "unit": "%",
+          "quote": "Table 1, P. variotii (%, as-is): Crude protein 51.72"
+        },
+        "fat": {
+          "value": 2.54,
+          "unit": "%",
+          "quote": "Table 1, P. variotii (%, as-is): Ether extract 2.54"
+        },
+        "ash": {
+          "value": 11.66,
+          "unit": "%",
+          "quote": "Table 1, P. variotii (%, as-is): Ash 11.66"
+        },
+        "calcium": {
+          "value": 0.0041,
+          "unit": "%",
+          "quote": "Table 1, P. variotii (%, as-is): Calcium 0.0041"
+        },
+        "phosphorus": {
+          "value": 1.8,
+          "unit": "%",
+          "quote": "Table 1, P. variotii (%, as-is): Phosphorous 1.80"
+        },
+        "energy": {
+          "value": 14.89,
+          "unit": "MJ/kg",
+          "quote": "Table 1, P. variotii (%, as-is): Gross energy (MJ/kg) 14.89"
+        }
+      }
+    },
+    "nunes-2026/amino-acids": {
+      "material": "biomass_ingredient",
+      "basis": "as_sold",
+      "record": {
+        "strain_or_product": "P. variotii biomass from corn ethanol thin stillage, produced by FS—Fueling Sustainability (Lucas do Rio Verde, Brazil) under a license from Enifer Oy; strain not stated",
+        "hydrolysis_method": "not stated (wet chemistry, ion-exchange chromatography)"
+      },
+      "rows": {
+        "arginine": {
+          "value": 3.32,
+          "unit": "%",
+          "quote": "Table 1, P. variotii (%, as-is): Arginine 3.32"
+        },
+        "histidine": {
+          "value": 0.93,
+          "unit": "%",
+          "quote": "Table 1, P. variotii (%, as-is): Histidine 0.93"
+        },
+        "isoleucine": {
+          "value": 1.74,
+          "unit": "%",
+          "quote": "Table 1, P. variotii (%, as-is): Isoleucine 1.74"
+        },
+        "leucine": {
+          "value": 3.01,
+          "unit": "%",
+          "quote": "Table 1, P. variotii (%, as-is): Leucine 3.01"
+        },
+        "lysine": {
+          "value": 2.76,
+          "unit": "%",
+          "quote": "Table 1, P. variotii (%, as-is): Lysine 2.76"
+        },
+        "methionine": {
+          "value": 0.68,
+          "unit": "%",
+          "quote": "Table 1, P. variotii (%, as-is): Methionine (Met) 0.68"
+        },
+        "methionine_cysteine": {
+          "value": 1.06,
+          "unit": "%",
+          "quote": "Table 1, P. variotii (%, as-is): Met + cysteine 1.06"
+        },
+        "phenylalanine": {
+          "value": 1.62,
+          "unit": "%",
+          "quote": "Table 1, P. variotii (%, as-is): Phenylalanine 1.62"
+        },
+        "threonine": {
+          "value": 2.0,
+          "unit": "%",
+          "quote": "Table 1, P. variotii (%, as-is): Threonine 2.00"
+        },
+        "valine": {
+          "value": 2.07,
+          "unit": "%",
+          "quote": "Table 1, P. variotii (%, as-is): Valine 2.07"
+        },
+        "alanine": {
+          "value": 2.75,
+          "unit": "%",
+          "quote": "Table 1, P. variotii (%, as-is): Alanine 2.75"
+        },
+        "aspartic_acid": {
+          "value": 3.57,
+          "unit": "%",
+          "quote": "Table 1, P. variotii (%, as-is): Aspartic acid 3.57"
+        },
+        "cysteine": {
+          "value": 0.38,
+          "unit": "%",
+          "quote": "Table 1, P. variotii (%, as-is): Cysteine 0.38"
+        },
+        "glycine": {
+          "value": 2.23,
+          "unit": "%",
+          "quote": "Table 1, P. variotii (%, as-is): Glycine 2.23"
+        },
+        "glutamic_acid": {
+          "value": 4.88,
+          "unit": "%",
+          "quote": "Table 1, P. variotii (%, as-is): Glutamic acid 4.88"
+        },
+        "proline": {
+          "value": 1.72,
+          "unit": "%",
+          "quote": "Table 1, P. variotii (%, as-is): Proline 1.72"
+        },
+        "serine": {
+          "value": 1.96,
+          "unit": "%",
+          "quote": "Table 1, P. variotii (%, as-is): Serine 1.96"
+        },
+        "tyrosine": {
+          "value": 1.36,
+          "unit": "%",
+          "quote": "Table 1, P. variotii (%, as-is): Tyrosine 1.36"
+        },
+        "total_essential": {
+          "value": 18.13,
+          "unit": "%",
+          "quote": "Table 1, P. variotii (%, as-is): ∑EAA (except tryptophan) 18.13"
+        },
+        "total": {
+          "value": 37.0,
+          "unit": "%",
+          "quote": "Table 1, P. variotii (%, as-is): ∑EAA + NEAA 37.00"
+        }
+      }
+    },
+    "nunes-2026/digestibility-shrimp": {
+      "material": "biomass_ingredient",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "P. variotii biomass from corn ethanol thin stillage, produced by FS—Fueling Sustainability (Lucas do Rio Verde, Brazil) under a license from Enifer Oy; strain not stated",
+        "reference_pattern": "not applicable",
+        "age_group": "juvenile",
+        "digestibility_method": "Apparent digestibility coefficient of the ingredient: substitution method, 70% reference diet and 30% ingredient, chromic oxide marker, faeces siphoned",
+        "subjects": "juvenile whiteleg shrimp (Penaeus vannamei), 12 per tank; three fecal samples from each diet, each from four to five tanks",
+        "funding": "FS Indústria de Biocombustíveis Ltda., Brazil, which produces the fungal protein; one author is its employee"
+      },
+      "rows": {
+        "digestibility": {
+          "value": 62.28,
+          "unit": "%",
+          "sd": 0.48,
+          "quote": "Table 4, Ingredient, P. variotii: Crude protein 62.28 ± 0.48"
+        }
+      }
+    }
+  },
+  "facts": {}
+}

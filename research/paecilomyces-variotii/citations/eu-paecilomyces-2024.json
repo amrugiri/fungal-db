@@ -1,0 +1,17 @@
+{
+  "id": "eu-paecilomyces-2024",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": false
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2026-12-23",
+  "findings": [
+    "Original PDF read with pymupdf (1 page). Printed: 'Summary of the application: Dry biomass of Paecilomyces variotii KCL-24' and 'Applicant: EniferBio Oy. Peuraniitty 5, 02750 Espoo, Finland'. Title and applicant match. The two quoted sentences (application concerns authorisation of a dry biomass of P. variotii KCL-24; strain identified from whole genome sequencing) are printed.",
+    "Not printed in the document: the number 2024/30790 and any date. The number appears only in the download file name, as the source record says ('in the file name', date 'not stated'). PDF metadata creation date is 2025-01-27, so the year 2024 rests on the file name alone; year match set false for that reason, not because of a contradiction.",
+    "The text is the applicant's own summary, not an approval and not peer reviewed."
+  ]
+}

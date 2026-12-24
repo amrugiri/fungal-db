@@ -1,0 +1,77 @@
+{
+  "reader": "verifier-a (Claude), blind second reading",
+  "read_at": "https://www.biotech-asia.org/vol21no3/nutrient-analysis-of-selected-wild-edible-mushrooms-collected-from-aizawl-mizoram-india/",
+  "sets": {
+    "renthlei-2024/dry": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "wild Schizophyllum commune basidiomata, Mizoram University campus, Aizawl; Specimen Voucher No – TPZ/18/023",
+        "protein_method": "AOAC standard methods; protein method not named",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "moisture": {
+          "value": 12.98,
+          "unit": "%",
+          "sd": 0.29,
+          "quote": "Schizophyllum commune | 71.58±0.77 | 12.98±0.29 | 6.05±0.35 | 2.16±0.28 | 6.18±0.24 | 19.26±0.61 | 53.37"
+        },
+        "ash": {
+          "value": 6.05,
+          "unit": "%",
+          "sd": 0.35,
+          "quote": "Schizophyllum commune | 71.58±0.77 | 12.98±0.29 | 6.05±0.35 | 2.16±0.28 | 6.18±0.24 | 19.26±0.61 | 53.37"
+        },
+        "fat": {
+          "value": 2.16,
+          "unit": "%",
+          "sd": 0.28,
+          "quote": "Schizophyllum commune | 71.58±0.77 | 12.98±0.29 | 6.05±0.35 | 2.16±0.28 | 6.18±0.24 | 19.26±0.61 | 53.37"
+        },
+        "fibre": {
+          "value": 6.18,
+          "unit": "%",
+          "sd": 0.24,
+          "quote": "Schizophyllum commune | 71.58±0.77 | 12.98±0.29 | 6.05±0.35 | 2.16±0.28 | 6.18±0.24 | 19.26±0.61 | 53.37"
+        },
+        "protein": {
+          "value": 19.26,
+          "unit": "%",
+          "sd": 0.61,
+          "quote": "Schizophyllum commune | 71.58±0.77 | 12.98±0.29 | 6.05±0.35 | 2.16±0.28 | 6.18±0.24 | 19.26±0.61 | 53.37"
+        },
+        "carbohydrate": {
+          "value": 53.37,
+          "unit": "%",
+          "quote": "Schizophyllum commune | 71.58±0.77 | 12.98±0.29 | 6.05±0.35 | 2.16±0.28 | 6.18±0.24 | 19.26±0.61 | 53.37"
+        }
+      }
+    },
+    "renthlei-2024/fresh": {
+      "material": "fruiting_body",
+      "basis": "fresh_weight",
+      "record": {
+        "strain_or_product": "wild Schizophyllum commune basidiomata, Mizoram University campus, Aizawl; Specimen Voucher No – TPZ/18/023",
+        "protein_method": "AOAC standard methods; protein method not named",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "moisture": {
+          "value": 71.58,
+          "unit": "%",
+          "sd": 0.77,
+          "quote": "Schizophyllum commune | 71.58±0.77 | 12.98±0.29 | 6.05±0.35 | 2.16±0.28 | 6.18±0.24 | 19.26±0.61 | 53.37"
+        }
+      }
+    }
+  },
+  "facts": {
+    "renthlei-2024/name": {
+      "found": true,
+      "value": "Pasi, the local name among the Mizo people of Mizoram, India",
+      "quote": "Schizophyllum commune (Local name: Pasi, Specimen Voucher No – TPZ/18/023)",
+      "agrees": true
+    }
+  }
+}

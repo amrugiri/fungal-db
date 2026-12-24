@@ -1,0 +1,37 @@
+{
+ "source": {
+  "id": "hisham-2025",
+  "kind": "journal",
+  "authors": "Hisham NAN, Yusoff A, Seow EK, Murray BS, Alvarez PAS",
+  "year": 2025,
+  "title": "Development of texturized legume protein from peas (Pisum sativum L.) and shiitake mushroom (Lentinus edodes P.): optimization and characterization approach",
+  "venue": "European Food Research and Technology 251(8): 2269-2290",
+  "doi": "10.1007/s00217-025-04762-6",
+  "url": "https://doi.org/10.1007/s00217-025-04762-6",
+  "access": "full_text",
+  "read_at": "https://eprints.whiterose.ac.uk/id/eprint/227114/3/v4_Manuscript%20file_Development%20of%20Texturized%20Legume",
+  "funding": "Ministry of Higher Education (Malaysia), Fundamental Research Grant Scheme, FRGS/1/2021/WAB04/UITM/02/1"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "hisham-2025/texturised-pea",
+   "field": "analogue_study",
+   "value": "Texturised pea protein extruded with 19.09% shiitake, meant as a meat extender",
+   "record": {
+    "product_type": "extruded texturised pea protein",
+    "form_used": "fresh shiitake, washed, dried for an hour back to about 90% moisture, and chopped",
+    "inclusion_level": "19.09% shiitake (mushroom at about 90% moisture) with 80.91% pea protein isolate at the best setting; the base mix also held 2% wheat flour",
+    "main_result": "73.49% protein, against 78.44% for the texturised pea protein made without shiitake (it also held 2% wheat flour); it took longer to rehydrate; no tasting was done"
+   },
+   "quote": "The optimal extrusion parameters were determined as follows: feed mixture ratio of 80.91% PPI and 19.09% SM, screw speed of 151.41 rpm, and barrel temperature at 150°C. … However, TPSM displayed a lower rehydration capacity, requiring a longer time to achieve the desired softness. Although TPSM contained less protein than TPP, it maintained a well-balanced amino acid profile",
+   "locator": "Conclusion; protein values in Section 3.4.1 (accepted manuscript)"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Amino acids of the extrudate",
+   "why": "Almost all of the protein is pea"
+  }
+ ]
+}

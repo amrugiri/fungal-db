@@ -1,0 +1,149 @@
+{
+  "source": {
+    "id": "west-2023",
+    "kind": "journal",
+    "authors": "West S, Monteyne AJ, Whelehan G, Abdelrahman DR, Murton AJ, Finnigan TJA, Blackwell JR, Stephens FB, Wall BT",
+    "year": 2023,
+    "title": "Mycoprotein ingestion within or without its wholefood matrix results in equivalent stimulation of myofibrillar protein synthesis rates in resting and exercised muscle of young men",
+    "venue": "British Journal of Nutrition 130, 20-32",
+    "doi": "10.1017/S0007114522003087",
+    "url": "https://doi.org/10.1017/S0007114522003087",
+    "access": "full_text",
+    "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10050220/fullTextXML",
+    "funding": "Marlow Foods Ltd (maker of Quorn); two authors on Marlow studentships"
+  },
+  "sets": [
+    {
+      "id": "west-2023/amino-serving",
+      "kind": "amino_acids",
+      "material": "biomass_ingredient",
+      "basis": "not_applicable",
+      "locator": "Table 2, column MYC (70 g of freeze-dried mycoprotein powder)",
+      "record": {
+        "strain_or_product": "F. venenatum mycoprotein from Marlow Foods, freeze-dried; amounts are for one 70 g serving of powder, not per 100 g",
+        "hydrolysis_method": "complete hydrolysis; details not stated"
+      },
+      "rows": [
+        {
+          "key": "alanine",
+          "value": 2.0,
+          "unit": "g",
+          "quote": "Alanine | 2.0 | 1.8"
+        },
+        {
+          "key": "arginine",
+          "value": 2.2,
+          "unit": "g",
+          "quote": "Arginine | 2.2 | 2.0"
+        },
+        {
+          "key": "cysteine",
+          "value": 0.2,
+          "unit": "g",
+          "quote": "Cysteine | 0.2 | 0.2"
+        },
+        {
+          "key": "glycine",
+          "value": 1.5,
+          "unit": "g",
+          "quote": "Glycine | 1.5 | 1.4"
+        },
+        {
+          "key": "histidine",
+          "value": 0.8,
+          "unit": "g",
+          "quote": "Histidine | 0.8 | 0.7"
+        },
+        {
+          "key": "isoleucine",
+          "value": 1.5,
+          "unit": "g",
+          "quote": "Isoleucine | 1.5 | 1.6"
+        },
+        {
+          "key": "leucine",
+          "value": 2.5,
+          "unit": "g",
+          "quote": "Leucine | 2.5 | 2.5"
+        },
+        {
+          "key": "lysine",
+          "value": 2.6,
+          "unit": "g",
+          "quote": "Lysine | 2.6 | 2.4"
+        },
+        {
+          "key": "methionine",
+          "value": 0.4,
+          "unit": "g",
+          "quote": "Methionine | 0.4 | 0.5"
+        },
+        {
+          "key": "phenylalanine",
+          "value": 1.5,
+          "unit": "g",
+          "quote": "Phenylalanine | 1.5 | 1.4"
+        },
+        {
+          "key": "proline",
+          "value": 1.6,
+          "unit": "g",
+          "quote": "Proline | 1.6 | 1.3"
+        },
+        {
+          "key": "serine",
+          "value": 1.6,
+          "unit": "g",
+          "quote": "Serine | 1.6 | 1.4"
+        },
+        {
+          "key": "threonine",
+          "value": 1.7,
+          "unit": "g",
+          "quote": "Threonine | 1.7 | 1.6"
+        },
+        {
+          "key": "tryptophan",
+          "value": 0.4,
+          "unit": "g",
+          "quote": "Tryptophan | 0.4 | 0.4"
+        },
+        {
+          "key": "tyrosine",
+          "value": 1.2,
+          "unit": "g",
+          "quote": "Tyrosine | 1.2 | 1.2"
+        },
+        {
+          "key": "valine",
+          "value": 1.9,
+          "unit": "g",
+          "quote": "Valine | 1.9 | 1.9"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "west-2023/production",
+      "field": "production",
+      "value": "Continuous aerobic fermentation at 28 to 30 °C and pH 6.0; heated at 72 to 74 °C for 30 to 45 minutes to lower RNA, then at 90 °C, centrifuged and vacuum chilled",
+      "record": {
+        "form": "mycelium, concentrated by vacuum chilling, then milled and freeze-dried to a powder",
+        "process": "continuous aerobic flow fermentation, heat step for RNA, centrifugation, vacuum chilling"
+      },
+      "quote": "The mycelium of the fungus is heat-treated (72–74°C for 30–45 min) to reduce RNA concentrations, then further heat-treated at 90°C. The suspended hyphae are then centrifuged with the resultant solid mass further concentrated by vacuum chilling.",
+      "locator": "\"Protein beverage preparation\""
+    }
+  ],
+  "rejected": [
+    {
+      "what": "Rows printed as Asparagine 3.3 and Glutamine 3.9",
+      "why": "The dictionary has aspartic and glutamic acid; the table names the amides, so filing them there would be an interpretation."
+    },
+    {
+      "what": "Macronutrients per 70 g serving",
+      "why": "Serving amounts in a trial drink; the protein figure is a sum of amino acids, not nitrogen times a factor."
+    }
+  ]
+}

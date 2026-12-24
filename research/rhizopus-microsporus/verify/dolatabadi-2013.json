@@ -1,0 +1,105 @@
+{
+  "reader": "blind second reader (Claude)",
+  "read_at": "https://pure.uva.nl/ws/files/2339980/154992_Dolatabadi_thesis_with_cover.pdf",
+  "sets": {
+    "dolatabadi-2013/hyphae": {
+      "material": "mycelium",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "R. microsporus CBS 699.68 (ex-neotype strain), from soil, Ukraine",
+        "conditions": "5 % malt extract agar (MEA, Oxoid), 30 °C",
+        "method": "species description; microscope slides mounted in water; the instrument used to measure hyphae is not stated"
+      },
+      "rows": {
+        "hypha_diameter": {
+          "min": 5,
+          "max": 15,
+          "unit": "µm",
+          "quote": "Hyphae hyaline, broad (5–15 µm), ribbon-like, irregularly branched and aseptate to sparsely septate."
+        }
+      }
+    }
+  },
+  "facts": {
+    "dolatabadi-2013/accepted-name": {
+      "found": true,
+      "value": "Rhizopus microsporus Tiegh., a single biological species; its varieties are reduced to synonyms",
+      "record": {
+        "authority": "Tiegh."
+      },
+      "quote": "Based on these results the varieties of Rhizopus microsporus are reduced to synonyms.",
+      "agrees": true
+    },
+    "dolatabadi-2013/synonym-oligosporus": {
+      "found": true,
+      "value": "Rhizopus oligosporus Saito 1905",
+      "record": {},
+      "quote": "= Rhizopus oligosporus Saito, Zentbl. Bakt. ParasitKde, Abt. 2, 14: 626. 1905; emend. Hesseltine, Mycologia 57: 157. 1965",
+      "agrees": true
+    },
+    "dolatabadi-2013/synonym-variety": {
+      "found": true,
+      "value": "Rhizopus microsporus Tiegh. var. oligosporus (Saito) Schipper & Stalpers 1984",
+      "record": {},
+      "quote": "≡ Rhizopus microsporus Tiegh. var. oligosporus (Saito) Schipper & Stalpers, Stud. Mycol. 25: 31. 1984.",
+      "agrees": true
+    },
+    "dolatabadi-2013/synonym-rhizopodiformis": {
+      "found": true,
+      "value": "Rhizopus rhizopodiformis (Cohn) Zopf 1890, listed under Mucor rhizopodiformis Cohn 1884",
+      "record": {},
+      "quote": "≡ Rhizopus rhizopodiformis (Cohn) Zopf, in Schenk, Handb. Bot. 4: 587. 1890",
+      "agrees": true
+    },
+    "dolatabadi-2013/synonym-chinensis": {
+      "found": true,
+      "value": "Rhizopus chinensis Saito 1904",
+      "record": {},
+      "quote": "= Rhizopus chinensis Saito, Zentbl. Bakt. ParasitKde, Abt. 2, 13: 156. 1904",
+      "agrees": true
+    },
+    "dolatabadi-2013/synonym-azygosporus": {
+      "found": true,
+      "value": "Rhizopus azygosporus G.F. Yuan & S.C. Jong 1984",
+      "record": {},
+      "quote": "≡ Rhizopus azygosporus G.F. Yuan & S.C. Jong, Mycotaxon 20: 398. 1984.",
+      "agrees": true
+    },
+    "dolatabadi-2013/hyphae-shape": {
+      "found": true,
+      "value": "Hyphae hyaline (colourless), broad, ribbon-like, irregularly branched, aseptate to sparsely septate (CBS 699.68)",
+      "record": {
+        "structure": "hyphae"
+      },
+      "quote": "Hyphae hyaline, broad (5–15 µm), ribbon-like, irregularly branched and aseptate to sparsely septate.",
+      "agrees": true
+    },
+    "dolatabadi-2013/rhizoids": {
+      "found": true,
+      "value": "Rhizoids simple, hyaline to pale brown, at the junctions of stolons and sporangiophores (CBS 699.68)",
+      "record": {
+        "structure": "rhizoids"
+      },
+      "quote": "Rhizoids simple, hyaline to pale brown, occurring at the junctions of the stolons and sporangiophores (nodal).",
+      "agrees": true
+    },
+    "dolatabadi-2013/sporangiophores": {
+      "found": true,
+      "value": "In the description based on CBS 699.68, sporangiophores are borne on stolons opposite rhizoids, up to 400 µm long, 10 µm wide, mostly unbranched, often in pairs",
+      "record": {
+        "structure": "sporangiophores"
+      },
+      "quote": "Sporangiophores borne on stolons opposite rhizoids. Sporangiophores up to 400 µm in length, 10 µm wide, mostly unbranched, brown to dark brown, often in pairs",
+      "agrees": true
+    },
+    "dolatabadi-2013/colony": {
+      "found": true,
+      "value": "Colonies woolly and at first white, quickly becoming pale (brownish) grey, on MEA at 30 °C (CBS 699.68)",
+      "record": {
+        "structure": "colony"
+      },
+      "quote": "Colonies woolly and initially white on MEA at 30 °C, quickly becoming pale (brownish) grey",
+      "agrees": true
+    }
+  }
+}

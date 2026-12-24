@@ -1,0 +1,89 @@
+{
+ "source": {
+  "id": "gbif-subrufescens-2026",
+  "kind": "taxonomy_db",
+  "authors": "GBIF Secretariat",
+  "year": 2026,
+  "title": "Agaricus subrufescens Peck, taxon 5243460",
+  "venue": "GBIF Backbone Taxonomy, read 2026-12-23",
+  "doi": null,
+  "url": "https://www.gbif.org/species/5243460",
+  "access": "full_text",
+  "read_at": "https://api.gbif.org/v1/species/5243460",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "gbif-subrufescens-2026/accepted-name",
+   "field": "accepted_name",
+   "value": "Agaricus subrufescens Peck",
+   "record": {
+    "authority": "Peck"
+   },
+   "quote": "\"scientificName\":\"Agaricus subrufescens Peck\" … \"taxonomicStatus\":\"ACCEPTED\"",
+   "locator": "fields scientificName and taxonomicStatus"
+  },
+  {
+   "id": "gbif-subrufescens-2026/kingdom",
+   "field": "lineage",
+   "value": "Fungi",
+   "record": {
+    "rank": "kingdom"
+   },
+   "quote": "\"kingdom\":\"Fungi\"",
+   "locator": "field kingdom"
+  },
+  {
+   "id": "gbif-subrufescens-2026/phylum",
+   "field": "lineage",
+   "value": "Basidiomycota",
+   "record": {
+    "rank": "phylum"
+   },
+   "quote": "\"phylum\":\"Basidiomycota\"",
+   "locator": "field phylum"
+  },
+  {
+   "id": "gbif-subrufescens-2026/class",
+   "field": "lineage",
+   "value": "Agaricomycetes",
+   "record": {
+    "rank": "class"
+   },
+   "quote": "\"class\":\"Agaricomycetes\"",
+   "locator": "field class"
+  },
+  {
+   "id": "gbif-subrufescens-2026/order",
+   "field": "lineage",
+   "value": "Agaricales",
+   "record": {
+    "rank": "order"
+   },
+   "quote": "\"order\":\"Agaricales\"",
+   "locator": "field order"
+  },
+  {
+   "id": "gbif-subrufescens-2026/family",
+   "field": "lineage",
+   "value": "Agaricaceae",
+   "record": {
+    "rank": "family"
+   },
+   "quote": "\"family\":\"Agaricaceae\"",
+   "locator": "field family"
+  },
+  {
+   "id": "gbif-subrufescens-2026/genus",
+   "field": "lineage",
+   "value": "Agaricus",
+   "record": {
+    "rank": "genus"
+   },
+   "quote": "\"genus\":\"Agaricus\"",
+   "locator": "field genus"
+  }
+ ],
+ "rejected": []
+}

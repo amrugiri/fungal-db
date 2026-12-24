@@ -1,0 +1,128 @@
+{
+ "source": {
+  "id": "hartanti-2015",
+  "kind": "journal",
+  "authors": "Hartanti AT, Rahayu G, Hidayat I",
+  "year": 2015,
+  "title": "Rhizopus Species from Fresh Tempeh Collected from Several Regions in Indonesia",
+  "venue": "HAYATI Journal of Biosciences 22, 136-142",
+  "doi": "10.1016/j.hjb.2015.10.004",
+  "url": "https://doi.org/10.1016/j.hjb.2015.10.004",
+  "access": "full_text",
+  "read_at": "https://web.archive.org/web/2022id_/https://journal.ipb.ac.id/index.php/hayati/article/download/10775/8321",
+  "funding": "IPB BOPTN fund, no. 160/IT3.41.2/SPK/BOP/2013"
+ },
+ "sets": [
+  {
+   "id": "hartanti-2015/sizes",
+   "kind": "dimensions",
+   "material": "mycelium",
+   "basis": "not_applicable",
+   "locator": "Section 3.2.2, Rhizopus microsporus-complex (not R. delemar, section 3.2.1), pp. 138-139; all as ranges in µm (the text layer of the PDF may show mm)",
+   "record": {
+    "strain_or_product": "35 strains of the R. microsporus complex isolated from fresh tempeh, Indonesia (IPBCC collection)",
+    "conditions": "potato dextrose agar, room temperature",
+    "method": "light microscopy"
+   },
+   "rows": [
+    {
+     "key": "sporangiophore_length",
+     "min": 38.8,
+     "max": 267.0,
+     "unit": "µm",
+     "quote": "rarely forked at the apical part (38.8-267.0 µm long, 3.9-17.0 µm wide)"
+    },
+    {
+     "key": "sporangium_diameter",
+     "min": 24,
+     "max": 110,
+     "unit": "µm",
+     "quote": "Sporangia globose to depressed globose (24-110 µm diam.)"
+    },
+    {
+     "key": "spore_length",
+     "min": 2.7,
+     "max": 6.4,
+     "unit": "µm",
+     "quote": "ovoid to subglobose (2.7-6.4 µm long x 3.3-4.6 µm wide)"
+    },
+    {
+     "key": "spore_width",
+     "min": 3.3,
+     "max": 4.6,
+     "unit": "µm",
+     "quote": "ovoid to subglobose (2.7-6.4 µm long x 3.3-4.6 µm wide)"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "hartanti-2015/sporangiophores",
+   "field": "morphology",
+   "value": "In tempeh strains sporangiophores rise from stolons opposite the rhizoids or straight from aerial hyphae, alone or in groups of 2 to 3, straight to slightly curved, 3.9-17.0 µm wide, light brown and paler at the tip",
+   "record": {
+    "structure": "sporangiophores"
+   },
+   "quote": "Sporangiophores arising from stolon and opposite rhizoids, or directly from aerial hyphae and not opposite rhizoids, solitary or 2-3 in groups, simple, straight to slightly curved, rarely forked at the apical part (38.8-267.0 µm long, 3.9-17.0 µm wide), light brown, paler at the apex, usually aseptate, and smooth.",
+   "locator": "Section 3.2.2"
+  },
+  {
+   "id": "hartanti-2015/rhizoids",
+   "field": "morphology",
+   "value": "In tempeh strains rhizoids are mostly simple, sometimes branched, uneven in length, greyish brown and paler at the tip",
+   "record": {
+    "structure": "rhizoids"
+   },
+   "quote": "Rhizoids mostly simple or sometimes branches, unequal in length or variable in length (very short to comparatively long), grayish brown, paler at the tip.",
+   "locator": "Section 3.2.2"
+  },
+  {
+   "id": "hartanti-2015/stolons",
+   "field": "morphology",
+   "value": "Stolons are well developed, almost colourless to greyish brown, with or without cross-walls, and sometimes swollen where rhizoids form",
+   "record": {
+    "structure": "stolons"
+   },
+   "quote": "Stolons well-developed, subhyaline to light brown or grayish brown, septate or not septate, sometimes swollen at the point where rhizoids are formed.",
+   "locator": "Section 3.2.2"
+  },
+  {
+   "id": "hartanti-2015/sporangia",
+   "field": "morphology",
+   "value": "Sporangia are round to flattened, yellowish, then dark brown when mature, and break down quickly",
+   "record": {
+    "structure": "sporangia"
+   },
+   "quote": "Sporangia globose to depressed globose (24-110 µm diam.), yellowish, dark brown when mature, with a small conspicuous collar or without collar. Sporangia rapidly deliquescent.",
+   "locator": "Section 3.2.2"
+  },
+  {
+   "id": "hartanti-2015/columellae",
+   "field": "morphology",
+   "value": "Columellae vary, mostly round to flattened and sometimes pear-shaped to oblong; sizes given are 23.8-64.1 µm by 17.6-43.8 µm",
+   "record": {
+    "structure": "columellae"
+   },
+   "quote": "Columellae variable in shape, mostly roundish to depressed globose, occasionally pyriform to oblong-ovoid (23.8-64.1 µm long x 17.6-43.8 µm wide), smooth, subhyaline to light brown.",
+   "locator": "Section 3.2.2"
+  },
+  {
+   "id": "hartanti-2015/tempeh-species",
+   "field": "production",
+   "value": "Of 36 Rhizopus strains isolated from fresh tempeh in Indonesia, 35 were R. microsporus and one was R. delemar",
+   "record": {
+    "form": "fresh tempeh",
+    "process": "not stated"
+   },
+   "quote": "Rhizopus spp. from Indonesian tempeh were placed into R. delemar-clade (one strain) and R. microsporus-clade (35 strains)",
+   "locator": "Abstract, section 2.1 and section 3.1"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Rhizopus delemar sizes (sporangiophores 403.2-812.0 µm)",
+   "why": "Another species in the same paper."
+  }
+ ]
+}

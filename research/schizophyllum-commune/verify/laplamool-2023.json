@@ -1,0 +1,339 @@
+{
+  "reader": "verifier-a (Claude), blind second reading",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10606386/fullTextXML",
+  "sets": {
+    "laplamool-2023/extract-panel": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Split gill mushroom extract: dried mushroom washed, steamed (90–100 °C) for 5 min, sprayed with water and squeezed in a manual fruit press juicer",
+        "panel_size": "9",
+        "panel_type": "highly trained descriptive panelists",
+        "scale_min": "0",
+        "scale_max": "15",
+        "scale_words": "0 meaning none, and a score of 15 meaning extremely high",
+        "comparison_samples": "none; reference samples used to anchor the scale"
+      },
+      "rows": {
+        "mushroom_identity": {
+          "value": 7.48,
+          "unit": "",
+          "sd": 0.8,
+          "quote": "Mushroom identity | 7.48 ± 0.80"
+        },
+        "meaty": {
+          "value": 6.65,
+          "unit": "",
+          "sd": 0.72,
+          "quote": "Meaty | 6.65 ± 0.72"
+        },
+        "briny": {
+          "value": 4.85,
+          "unit": "",
+          "sd": 0.83,
+          "quote": "Briny | 4.85 ± 0.83"
+        },
+        "earthy": {
+          "value": 2.97,
+          "unit": "",
+          "sd": 0.75,
+          "quote": "Earthy | 2.97 ± 0.75"
+        },
+        "bitter_aromatic": {
+          "value": 5.85,
+          "unit": "",
+          "sd": 0.73,
+          "quote": "Bitter aromatic | 5.85 ± 0.73"
+        },
+        "musty": {
+          "value": 5.69,
+          "unit": "",
+          "sd": 0.72,
+          "quote": "Musty | 5.69 ± 0.72"
+        },
+        "sour_aromatic": {
+          "value": 1.91,
+          "unit": "",
+          "sd": 0.64,
+          "quote": "Sour aromatic | 1.91 ± 0.64"
+        },
+        "woody": {
+          "value": 2.67,
+          "unit": "",
+          "sd": 0.73,
+          "quote": "Woody | 2.67 ± 0.73"
+        },
+        "sweet_aromatic": {
+          "value": 1.38,
+          "unit": "",
+          "sd": 0.48,
+          "quote": "Sweet aromatic | 1.38 ± 0.48"
+        },
+        "dry": {
+          "value": 2.72,
+          "unit": "",
+          "sd": 0.68,
+          "quote": "Dry | 2.72 ± 0.68"
+        },
+        "dark_brown": {
+          "value": 7.3,
+          "unit": "",
+          "sd": 0.49,
+          "quote": "Dark brown | 7.30 ± 0.49"
+        },
+        "sweet": {
+          "value": 1.62,
+          "unit": "",
+          "sd": 0.59,
+          "quote": "Sweet | 1.62 ± 0.59"
+        },
+        "astringent": {
+          "value": 1.54,
+          "unit": "",
+          "sd": 0.34,
+          "quote": "Astringent | 1.54 ± 0.34"
+        },
+        "sour": {
+          "value": 1.18,
+          "unit": "",
+          "sd": 0.35,
+          "quote": "Sour | 1.18 ± 0.35"
+        },
+        "salty": {
+          "value": 7.26,
+          "unit": "",
+          "sd": 0.82,
+          "quote": "Salty | 7.26 ± 0.82"
+        },
+        "bitter": {
+          "value": 2.83,
+          "unit": "",
+          "sd": 0.78,
+          "quote": "Bitter | 2.83 ± 0.78"
+        },
+        "umami": {
+          "value": 4.14,
+          "unit": "",
+          "sd": 0.49,
+          "quote": "Umami | 4.14 ± 0.49"
+        }
+      }
+    },
+    "laplamool-2023/extract-taste-compounds": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "method": "free amino acids by amino acid analyzer (in-house methods TE-CH-372 and TE-CH-373); 5′-nucleotides by HPLC with UV detection at 254 nm; equivalent umami concentration calculated by equation"
+      },
+      "rows": {
+        "glutamic_acid": {
+          "value": 426.47,
+          "unit": "mg/100 g extract",
+          "sd": 8.3,
+          "quote": "Glutamic acid | 426.47 ± 8.30"
+        },
+        "valine": {
+          "value": 129.88,
+          "unit": "mg/100 g extract",
+          "sd": 2.03,
+          "quote": "Valine | 129.88 ± 2.03"
+        },
+        "aspartic_acid": {
+          "value": 198.56,
+          "unit": "mg/100 g extract",
+          "sd": 1.41,
+          "quote": "Aspartic acid | 198.56 ± 1.41"
+        },
+        "glycine": {
+          "value": 123.2,
+          "unit": "mg/100 g extract",
+          "sd": 1.62,
+          "quote": "Glycine | 123.20 ± 1.62"
+        },
+        "arginine": {
+          "value": 182.16,
+          "unit": "mg/100 g extract",
+          "sd": 0.66,
+          "quote": "Arginine | 182.16 ± 0.66"
+        },
+        "threonine": {
+          "value": 107.86,
+          "unit": "mg/100 g extract",
+          "sd": 1.69,
+          "quote": "Threonine | 107.86 ± 1.69"
+        },
+        "alanine": {
+          "value": 167.99,
+          "unit": "mg/100 g extract",
+          "sd": 3.52,
+          "quote": "Alanine | 167.99 ± 3.52"
+        },
+        "serine": {
+          "value": 106.26,
+          "unit": "mg/100 g extract",
+          "sd": 1.46,
+          "quote": "Serine | 106.26 ± 1.46"
+        },
+        "lysine": {
+          "value": 133.1,
+          "unit": "mg/100 g extract",
+          "sd": 0.11,
+          "quote": "Lysine | 133.10 ± 0.11"
+        },
+        "isoleucine": {
+          "value": 80.28,
+          "unit": "mg/100 g extract",
+          "sd": 1.04,
+          "quote": "Isoleucine | 80.28 ± 1.04"
+        },
+        "leucine": {
+          "value": 129.99,
+          "unit": "mg/100 g extract",
+          "sd": 2.26,
+          "quote": "Leucine | 129.99 ± 2.26"
+        },
+        "histidine": {
+          "value": 60.17,
+          "unit": "mg/100 g extract",
+          "sd": 0.25,
+          "quote": "Histidine | 60.17 ± 0.25"
+        },
+        "5_cmp": {
+          "value": 121.3,
+          "unit": "mg/100 g extract",
+          "sd": 0.65,
+          "quote": "5′-CMP | 121.30 ± 0.65"
+        },
+        "5_amp": {
+          "value": 29.78,
+          "unit": "mg/100 g extract",
+          "sd": 1.51,
+          "quote": "5′-AMP | 29.78 ± 1.51"
+        },
+        "5_gmp": {
+          "value": 8.39,
+          "unit": "mg/100 g extract",
+          "sd": 1.34,
+          "quote": "5′-GMP | 8.39 ± 1.34"
+        },
+        "5_ump": {
+          "value": 4.32,
+          "unit": "mg/100 g extract",
+          "sd": 1.83,
+          "quote": "5′-UMP | 4.32 ± 1.83"
+        },
+        "equivalent_umami_concentration": {
+          "value": 14.8,
+          "unit": "g MSG/100 g extract",
+          "sd": 2.83,
+          "quote": "Equivalent umami concentration | 14.80 ± 2.83"
+        }
+      }
+    },
+    "laplamool-2023/soup-control": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Seasoned clear chicken soup, 0.32% added salt, no extract (control)",
+        "panel_size": "9",
+        "panel_type": "highly trained descriptive panelists",
+        "scale_min": "0",
+        "scale_max": "15",
+        "scale_words": "0 = none and 15 = extremely high",
+        "comparison_samples": "16 clear chicken soups: control and 18.75, 25 and 31.25% salt reduction with 0, 5, 7.5, 10 and 12.5% extract"
+      },
+      "rows": {
+        "salty": {
+          "value": 5.0,
+          "unit": "",
+          "sd": 0.57,
+          "quote": "Salty | 0 | 5.00 ± 0.57 ab"
+        },
+        "umami": {
+          "value": 1.51,
+          "unit": "",
+          "sd": 0.43,
+          "quote": "Umami | 0 | 1.51 ± 0.43 h"
+        }
+      }
+    },
+    "laplamool-2023/soup-less-salt": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Seasoned clear chicken soup, 0.22% added salt (31.25% salt reduction), 0% extract",
+        "panel_size": "9",
+        "panel_type": "highly trained descriptive panelists",
+        "scale_min": "0",
+        "scale_max": "15",
+        "scale_words": "0 = none and 15 = extremely high",
+        "comparison_samples": "16 clear chicken soups: control and 18.75, 25 and 31.25% salt reduction with 0, 5, 7.5, 10 and 12.5% extract"
+      },
+      "rows": {
+        "salty": {
+          "value": 3.65,
+          "unit": "",
+          "sd": 0.64,
+          "quote": "Salty | 31.25 | 3.65 ± 0.64 h"
+        },
+        "umami": {
+          "value": 1.31,
+          "unit": "",
+          "sd": 0.4,
+          "quote": "Umami | 31.25 | 1.31 ± 0.40 h"
+        }
+      }
+    },
+    "laplamool-2023/soup-less-salt-extract": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Seasoned clear chicken soup, 0.22% added salt (31.25% salt reduction), 12.5% (w/w) split gill mushroom extract",
+        "panel_size": "9",
+        "panel_type": "highly trained descriptive panelists",
+        "scale_min": "0",
+        "scale_max": "15",
+        "scale_words": "0 = none and 15 = extremely high",
+        "comparison_samples": "16 clear chicken soups: control and 18.75, 25 and 31.25% salt reduction with 0, 5, 7.5, 10 and 12.5% extract"
+      },
+      "rows": {
+        "salty": {
+          "value": 5.0,
+          "unit": "",
+          "sd": 0.77,
+          "quote": "Salty | 31.25 | ... | 5.00 ± 0.77 ab"
+        },
+        "umami": {
+          "value": 2.87,
+          "unit": "",
+          "sd": 0.6,
+          "quote": "Umami | 31.25 | ... | 2.87 ± 0.60 a"
+        }
+      }
+    }
+  },
+  "facts": {
+    "laplamool-2023/salt-soup": {
+      "found": true,
+      "value": "Clear chicken soups with 18.75–31.25% less added salt and 12.5% split gill mushroom extract were rated as salty as the control soup",
+      "quote": "It should also be noted that all reduced-salt soups (18.75–31.25% salt reduction) with 12.5% of SGME were rated as salty as (p > 0.05) the control soup with regular salt content.",
+      "record": {
+        "product_type": "reduced-salt seasoned clear chicken soup",
+        "form_used": "pressed liquid extract of steamed dried split gill mushroom",
+        "inclusion_level": "0, 5, 7.5, 10 and 12.5% (w/w)",
+        "main_result": "with 12.5% extract, soups with 18.75–31.25% less salt were as salty as the control"
+      },
+      "agrees": true
+    },
+    "laplamool-2023/flavour": {
+      "found": true,
+      "value": "The extract was salty and umami, with mushroom identity, bitter aromatic, dark brown, meaty and musty notes at moderate intensity",
+      "quote": "Mushroom identity, bitter aromatic, dark brown, meaty, and musty aromatic notes were perceived at moderate intensity levels (score 5.0–10.0 on a 15-point scale), while briny, sour aromatic, sweet aromatic, earthy, woody, and dry aromatic notes were detected at lower intensity levels (score < 5 on a 15-point scale). For taste, SGME was described as salty and umami.",
+      "record": {
+        "material": "test_product (pressed liquid extract)",
+        "how_judged": "nine highly trained descriptive panelists, 15 cm line scale"
+      },
+      "agrees": true
+    }
+  }
+}

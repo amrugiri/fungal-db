@@ -1,0 +1,45 @@
+{
+ "source": {
+  "id": "ali-2022-tahini",
+  "kind": "journal",
+  "authors": "Ali HS, Badr AN, Alsulami T, Shehata MG, Youssef MM",
+  "year": 2022,
+  "title": "Quality Attributes of Sesame Butter (Tahini) Fortified with Lyophilized Powder of Edible Mushroom (Agaricus blazei)",
+  "venue": "Foods 11(22):3691",
+  "doi": "10.3390/foods11223691",
+  "url": "https://doi.org/10.3390/foods11223691",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9689749/fullTextXML",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "ali-2022-tahini/tahini",
+   "field": "analogue_study",
+   "value": "Sesame tahini with 0.5 or 1% freeze-dried Agaricus blazei powder",
+   "record": {
+    "product_type": "sesame paste (tahini)",
+    "form_used": "freeze-dried mushroom powder",
+    "inclusion_level": "0.5 and 1.0%",
+    "main_result": "40 tasters liked the taste and colour of the 1% tahini less than the plain one, but its texture, consistency and overall acceptability more"
+   },
+   "quote": "the tahini sample of 1.0% fortification was less acceptable for taste and color than the control. At the same time, it was better for the texture, consistency, and overall acceptability.",
+   "locator": "Section 3.9"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Table 3, composition",
+   "why": "Adding 1% powder cannot raise protein from 22.91 to 29.34%"
+  },
+  {
+   "what": "Sensory scores",
+   "why": "Shown only as a graph"
+  },
+  {
+   "what": "β-glucan 58.1 g/kg of powder",
+   "why": "Herbal market sample; no basis printed"
+  }
+ ]
+}

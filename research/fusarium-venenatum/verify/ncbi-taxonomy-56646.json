@@ -1,0 +1,67 @@
+{
+  "reader": "verifier (blind second reader)",
+  "read_at": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=taxonomy&id=56646",
+  "sets": {},
+  "facts": {
+    "ncbi-taxonomy-56646/kingdom": {
+      "found": true,
+      "value": "Fungi",
+      "record": {
+        "rank": "kingdom"
+      },
+      "quote": "<ScientificName>Fungi</ScientificName> <Rank>kingdom</Rank>",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    },
+    "ncbi-taxonomy-56646/phylum": {
+      "found": true,
+      "value": "Ascomycota",
+      "record": {
+        "rank": "phylum"
+      },
+      "quote": "<ScientificName>Ascomycota</ScientificName> <Rank>phylum</Rank>",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    },
+    "ncbi-taxonomy-56646/class": {
+      "found": true,
+      "value": "Sordariomycetes",
+      "record": {
+        "rank": "class"
+      },
+      "quote": "<ScientificName>Sordariomycetes</ScientificName> <Rank>class</Rank>",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    },
+    "ncbi-taxonomy-56646/order": {
+      "found": true,
+      "value": "Hypocreales",
+      "record": {
+        "rank": "order"
+      },
+      "quote": "<ScientificName>Hypocreales</ScientificName> <Rank>order</Rank>",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    },
+    "ncbi-taxonomy-56646/family": {
+      "found": true,
+      "value": "Nectriaceae",
+      "record": {
+        "rank": "family"
+      },
+      "quote": "<ScientificName>Nectriaceae</ScientificName> <Rank>family</Rank>",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    },
+    "ncbi-taxonomy-56646/genus": {
+      "found": true,
+      "value": "Fusarium",
+      "record": {
+        "rank": "genus"
+      },
+      "quote": "<ScientificName>Fusarium</ScientificName> <Rank>genus</Rank>",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    }
+  }
+}

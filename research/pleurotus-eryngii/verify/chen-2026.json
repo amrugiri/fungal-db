@@ -1,0 +1,19 @@
+{
+ "reader": "verifier (blind second reader)",
+ "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13739813/fullTextXML",
+ "sets": {},
+ "facts": {
+  "chen-2026/fibre-direction": {
+   "found": true,
+   "value": "Wet tensile strength of treated lengthwise-cut stem membranes: about 1.48 MPa parallel to the main hyphal direction, about 0.19 MPa perpendicular to it; 0.3 mm thick, 1 mm/min, after chemical-enzymatic treatment, for guided bone regeneration",
+   "quote": "the tensile strength of Tr-L (II) was approximately 1.48 MPa, markedly higher than those of Tr-L(T) (∼0.19 MPa) and Tr-C (∼0.15 MPa) (Figure 2C)",
+   "agrees": true
+  },
+  "chen-2026/stem-structure": {
+   "found": true,
+   "value": "The stem tissue is made of interconnected tubular hyphal units, with hyphae preferentially organised along the long axis",
+   "quote": "its fruiting-body stipe exhibits a pronounced longitudinal organization … Its tissue is composed of interconnected tubular hyphal units … micron-scale hyphae are preferentially organized along the longitudinal axis",
+   "agrees": true
+  }
+ }
+}

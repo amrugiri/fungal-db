@@ -1,0 +1,52 @@
+{
+ "source": {
+  "id": "sfa-novel-foods-2026",
+  "kind": "regulatory",
+  "authors": "Singapore Food Agency",
+  "year": 2026,
+  "title": "SFA list of approved novel foods (as at 14 Aug 2026)",
+  "venue": "Singapore Food Agency",
+  "doi": null,
+  "url": "https://www.sfa.gov.sg/docs/default-source/regulatory-standards-frameworks-and-guidelines/2026-08-14-sfa-list-of-approved-novel-foods.pdf",
+  "access": "full_text",
+  "read_at": "https://www.sfa.gov.sg/docs/default-source/regulatory-standards-frameworks-and-guidelines/2026-08-14-sfa-list-of-approved-novel-foods.pdf",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "sfa-novel-foods-2026/rhiza",
+   "field": "approval",
+   "value": "Singapore allowed mycoprotein from N. crassa Bstr 26 (“Rhiza”) to be used as food",
+   "record": {
+    "jurisdiction": "Singapore",
+    "identifier": "SFA list of approved novel foods, entry 8",
+    "date": "2024-10-15",
+    "outcome_words": "Date that SFA allowed the GM food / novel food to be used as food",
+    "strain_or_product": "N. crassa Bstr 26 (“Rhiza”), The Better Meat Co."
+   },
+   "quote": "Mycoprotein from Neurospora crassa Bstr 26 (“Rhiza”) … Name of applicant The Better Meat Co. … Date that SFA allowed the GM food / novel food to be used as food 15 Oct 2024",
+   "locator": "p. 13, entry 8"
+  },
+  {
+   "id": "sfa-novel-foods-2026/noushroom",
+   "field": "approval",
+   "value": "Singapore allowed mycoprotein from N. crassa OR-1 (“Noushroom”) to be used as food",
+   "record": {
+    "jurisdiction": "Singapore",
+    "identifier": "SFA list of approved novel foods, entry 17",
+    "date": "2026-04-27",
+    "outcome_words": "Date that SFA allowed the GM food / novel food to be used as food",
+    "strain_or_product": "N. crassa OR-1 (“Noushroom”), Ultimeat International Pte Ltd"
+   },
+   "quote": "Mycoprotein from Neurospora crassa OR-1 (“Noushroom”) … Name of applicant Ultimeat International Pte Ltd … Date that SFA allowed the GM food / novel food to be used as food 27 April 2026",
+   "locator": "p. 26, entry 17"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Protein >40% (entry 8) and ≥45% (entry 17)",
+   "why": "Specification limits, not measurements."
+  }
+ ]
+}

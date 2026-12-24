@@ -1,0 +1,240 @@
+{
+  "structures": [
+    {
+      "name": "whole mushroom",
+      "description": "Draw one small fresh shiitake. All four main proportions come from mau-2021: averages of 326 mushrooms from one farm lot in Nantou, Taiwan, sold as small, good grade. Cap 38.37 mm wide and 12.08 mm thick, stem 11.27 mm wide and 21.19 mm long. Name this lot beside the model, because it does not stand for every shiitake. elsebaaly-2024 is a check only and is not blended in: its mushrooms (strain 3782 on oak sawdust) had wider caps, 5.3 cm, on longer and thinner stems, 3.2 by 0.9 cm.",
+      "from": [
+        "mau-2021/fresh-size#cap_diameter",
+        "mau-2021/fresh-size#cap_thickness",
+        "mau-2021/fresh-size#stem_diameter",
+        "mau-2021/fresh-size#stem_length",
+        "elsebaaly-2024/oak-size#cap_diameter",
+        "elsebaaly-2024/oak-size#cap_thickness",
+        "elsebaaly-2024/oak-size#stem_diameter",
+        "elsebaaly-2024/oak-size#stem_length"
+      ],
+      "illustrative": [
+        {
+          "what": "Total height, with the stem placed directly under the cap",
+          "why": "No source measures it. mau-2021 cut caps from stems with scissors and measured each part, so the model stacks the two. How much stem stayed inside the cap is not stated."
+        },
+        {
+          "what": "Growth stage: cap open enough to show the gills, edge still rolled under",
+          "why": "mau-2021 does not give a stage. Follow the middle mushroom in hero-on-block.jpg."
+        }
+      ]
+    },
+    {
+      "name": "cap",
+      "description": "A low, broad dome, 38.37 mm wide and 12.08 mm thick (mau-2021). Brown; looney-2021, citing Pegler 1983, describes the species as dark wine-brown and more than 5 cm wide, so the measured lot is smaller than that description.",
+      "from": [
+        "mau-2021/fresh-size#cap_diameter",
+        "mau-2021/fresh-size#cap_thickness",
+        "elsebaaly-2024/oak-size#cap_diameter",
+        "elsebaaly-2024/oak-size#cap_thickness",
+        "looney-2021/wild-cap"
+      ],
+      "illustrative": [
+        {
+          "what": "Curve of the dome and how far the edge rolls under",
+          "why": "Only width and thickness are measured. Follow hero-on-block.jpg and growing-on-log.jpg, which show a low dome with a rolled edge. Do not trace section-half.jpg for this: that cap is closed and much thicker for its width than the measured lot."
+        },
+        {
+          "what": "Shade of brown",
+          "why": "The fact gives a colour name, not a measurement. hero-on-block.jpg and growing-on-log.jpg show warm to reddish brown."
+        },
+        {
+          "what": "A round, even outline",
+          "why": "A simplification. gills-from-below.jpg shows a slightly uneven rim, and no source measures roundness."
+        }
+      ]
+    },
+    {
+      "name": "cap skin and scales",
+      "description": "A thin brown outer layer carrying pale, ragged scales, thickest towards the edge. No verified fact describes the scales, so this whole part follows photographs.",
+      "from": [
+        "looney-2021/wild-cap"
+      ],
+      "illustrative": [
+        {
+          "what": "Pale scales: their shape, number and position",
+          "why": "hero-on-block.jpg shows shaggy tufts over the cap, and growing-on-log.jpg shows flatter pale patches, densest near the rim. No count or size is published in our sources."
+        },
+        {
+          "what": "Skin drawn as a thin brown line in the cut view",
+          "why": "section-half.jpg and slices-fresh.jpg show a thin brown edge around white flesh. Its thickness is not measured, so print none."
+        },
+        {
+          "what": "Pale cracks, if a cracked cap is shown",
+          "why": "The front half in section-half.jpg has them. The caps in hero-on-block.jpg do not, so leave them off the main model."
+        }
+      ]
+    },
+    {
+      "name": "flesh",
+      "description": "Solid white tissue between the skin and the gills. No verified fact describes it or gives its thickness, so it follows photographs.",
+      "from": [
+        "mau-2021/fresh-size#cap_thickness"
+      ],
+      "illustrative": [
+        {
+          "what": "White, solid flesh without holes",
+          "why": "section-half.jpg and slices-fresh.jpg show it."
+        },
+        {
+          "what": "Share of the cap's thickness taken by flesh and by gills",
+          "why": "The 12.08 mm covers the whole cap, and no source splits it. Judge the split by eye from the cut edges in slices-fresh.jpg and print no number. section-half.jpg cannot be used for it, because its gills are barely developed."
+        }
+      ]
+    },
+    {
+      "name": "gills",
+      "description": "Thin, pale, crowded plates under the cap, running out from the stem like spokes to the rolled edge. No verified fact describes them, so they follow photographs.",
+      "from": [
+        "mau-2021/fresh-size#cap_diameter",
+        "mau-2021/fresh-size#stem_diameter"
+      ],
+      "illustrative": [
+        {
+          "what": "Number of gills",
+          "why": "No verified count. Match the crowding in gills-from-below.jpg and never print the number used."
+        },
+        {
+          "what": "Gill depth, thickness and spacing",
+          "why": "Not measured in our sources. slices-fresh.jpg shows gills hanging from the flesh at cut edges, and gills-from-below.jpg shows thin, close plates. Neither has a scale."
+        },
+        {
+          "what": "Shorter gills between the full-length ones",
+          "why": "gills-from-below.jpg shows more gill edges near the rim than at the stem. Their number and lengths are not known."
+        },
+        {
+          "what": "Inner ends of the gills beside the stem",
+          "why": "gills-from-below.jpg shows them ending in a ring close around the stem top. No source says whether they are attached, so make no claim about it."
+        },
+        {
+          "what": "White to cream colour",
+          "why": "Seen in hero-on-block.jpg and gills-from-below.jpg. Golden to orange-brown, as in dried-whole.jpg, belongs only to a dried mushroom."
+        }
+      ]
+    },
+    {
+      "name": "stem",
+      "description": "A solid, fibrous column under the cap, 11.27 mm wide and 21.19 mm long (mau-2021).",
+      "from": [
+        "mau-2021/fresh-size#stem_diameter",
+        "mau-2021/fresh-size#stem_length",
+        "elsebaaly-2024/oak-size#stem_diameter",
+        "elsebaaly-2024/oak-size#stem_length"
+      ],
+      "illustrative": [
+        {
+          "what": "A curve near the base",
+          "why": "stem-on-block.jpg and growing-on-log.jpg show stems that bend as they leave the block or log. No source measures the bend, so keep it gentle."
+        },
+        {
+          "what": "Position under the centre of the cap",
+          "why": "growing-on-log.jpg and gills-from-below.jpg show the stem near the centre. It is not measured."
+        },
+        {
+          "what": "Fuzzy, fibrous surface, white to pale brown",
+          "why": "Seen in stem-on-block.jpg, hero-on-block.jpg and gills-from-below.jpg."
+        },
+        {
+          "what": "Even width from top to base",
+          "why": "mau-2021 gives one average diameter and does not say where it was taken. Real stems vary, as stem-on-block.jpg shows."
+        },
+        {
+          "what": "Solid inside, with no hollow",
+          "why": "section-half.jpg shows a filled stem."
+        },
+        {
+          "what": "Cut base",
+          "why": "The measured stems came from a farm lot, and the source does not describe their base. dried-whole.jpg shows trimmed stems."
+        }
+      ]
+    },
+    {
+      "name": "cut half",
+      "description": "The view when the model is cut lengthwise: thin brown skin outside, white flesh, gills below the flesh on each side, and the solid stem in the middle. The outline keeps the mau-2021 proportions.",
+      "from": [
+        "mau-2021/fresh-size#cap_diameter",
+        "mau-2021/fresh-size#cap_thickness",
+        "mau-2021/fresh-size#stem_diameter",
+        "mau-2021/fresh-size#stem_length"
+      ],
+      "illustrative": [
+        {
+          "what": "Arrangement of the layers",
+          "why": "slices-fresh.jpg shows skin, flesh and hanging gills in opened caps. section-half.jpg shows the flesh meeting the stem. No open image shows all of them in one clean half of an opened cap, so the model combines the two and must say so."
+        },
+        {
+          "what": "A faint curved line where cap flesh meets stem flesh",
+          "why": "section-half.jpg shows it in one mushroom. Keep it faint, or leave it out."
+        },
+        {
+          "what": "Gill space on each side of the stem",
+          "why": "In section-half.jpg the cap is closed and only a tiny gap is visible. The larger space in the model follows the open cap in hero-on-block.jpg."
+        }
+      ]
+    },
+    {
+      "name": "spores",
+      "description": "Smooth, oval spores, 5 to 6.5 μm long and 3 to 3.7 μm wide, rarely up to 7 μm long. looney-2021 quotes these from Pegler's 1983 monograph and calls them slightly more ovoid than those of Lentinula madagasikarensis. Show them only at microscope zoom.",
+      "from": [
+        "looney-2021/spores#spore_length",
+        "looney-2021/spores#spore_width",
+        "looney-2021/spore-shape"
+      ],
+      "illustrative": [
+        {
+          "what": "Smooth surface, pale colour and a small point at one end",
+          "why": "Seen in spores.jpg. No verified fact states them."
+        },
+        {
+          "what": "Slight bean shape in side view",
+          "why": "Some spores in spores.jpg have one flatter side. The verified fact says only ovoid, so an even oval is also acceptable."
+        },
+        {
+          "what": "How many spores are drawn and where they lie",
+          "why": "No count is used. spores.jpg shows them loose and scattered."
+        }
+      ]
+    },
+    {
+      "name": "gill edge cells (cheilocystidia)",
+      "description": "Club-shaped cells along the free edge of each gill, without a tip appendage (looney-2021, citing Pegler 1983). Show them only at microscope zoom.",
+      "from": [
+        "looney-2021/gill-edge-cells"
+      ],
+      "illustrative": [
+        {
+          "what": "Size of the cells",
+          "why": "No verified measurement. Do not scale them from club-shaped-cells.jpg, which has no scale bar. Print no size and mark the drawing as not to scale."
+        },
+        {
+          "what": "Outline of each cell",
+          "why": "The fact says club-shaped. club-shaped-cells.jpg shows cells of that shape in this species, but its page does not name them, so it guides the look and does not prove these are gill edge cells."
+        },
+        {
+          "what": "Number and spacing",
+          "why": "Not measured. Draw a short row and give no count."
+        }
+      ]
+    },
+    {
+      "name": "hyphae",
+      "description": "The threads the fungus is built from, divided by cross-walls with small bumps called clamp connections. No verified fact describes them, so this part follows one micrograph. Show it only at microscope zoom, separate from the mushroom.",
+      "from": [],
+      "illustrative": [
+        {
+          "what": "Threads, cross-walls and clamp connections",
+          "why": "hyphae-clamp-connections.jpg shows them in this species. Its page does not say which part they come from, so do not place them in the cap, stem or gills."
+        },
+        {
+          "what": "Width of the threads",
+          "why": "No verified measurement and no scale bar. Print no width and mark the drawing as not to scale."
+        }
+      ]
+    }
+  ]
+}

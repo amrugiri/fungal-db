@@ -1,0 +1,16 @@
+{
+  "id": "eu-2017",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2026-12-23",
+  "findings": [
+    "Read the Official Journal text via publications.europa.eu (EUR-Lex returned an empty page to scripts): \"COMMISSION IMPLEMENTING REGULATION (EU) 2017/2470 of 20 December 2017 establishing the Union list of novel foods in accordance with Regulation (EU) 2015/2283 ...\", OJ L 351/72, published 30.12.2017, \"Done at Brussels, 20 December 2017\". The source record title stops before \"in accordance with Regulation (EU) 2015/2283 ...\"; that is a truncation, not a mismatch. Number and date match.",
+    "The text read is the original 2017 act, not a consolidated version; the Union list has been amended many times since, and this agent did not look for later amendments or corrigenda (EUR-Lex pages were unavailable). The text names \"Chitosan extract from Agaricus bisporus\". Regulatory record, not peer-reviewed."
+  ]
+}

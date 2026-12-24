@@ -1,0 +1,41 @@
+{
+  "source": {
+    "id": "li-2025-sausage",
+    "kind": "journal",
+    "authors": "Li XL, Qi XN, Deng JC, Jiang P, Wang SY, Xue XL, Wang QH, Ren X",
+    "year": 2025,
+    "title": "Characterization of Fusarium venenatum Mycoprotein-Based Harbin Red Sausages",
+    "venue": "Foods 14(4), 556",
+    "doi": "10.3390/foods14040556",
+    "url": "https://doi.org/10.3390/foods14040556",
+    "access": "full_text",
+    "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11854285/fullTextXML",
+    "funding": "Tianjin Synthetic Biotechnology Innovation Capability Enhancement Action (TSBICIP-IJCP-002-01)"
+  },
+  "sets": [],
+  "facts": [
+    {
+      "id": "li-2025-sausage/study",
+      "field": "analogue_study",
+      "value": "Mycoprotein replaced 25, 50, 75 or 100% of the lean pork in a smoked red sausage, ranked by 10 tasters.",
+      "record": {
+        "product_type": "smoked red sausage",
+        "form_used": "mycoprotein powder mixed 3 parts to 7 parts water",
+        "inclusion_level": "25, 50, 75 and 100% of the lean pork",
+        "main_result": "The 25% sausage was liked most and did not differ from all-pork; the 100% sausage was liked least."
+      },
+      "quote": "there was a significant difference in taster preference for the five samples, with Mp2 being the most popular, followed by Mp1 and then Mp4, Mp3, and Mp5; when comparing and grouping the samples, it was found that there was no significant difference in the preference of tasters for either Mp2 or Mp1 (level of significance of 0.01)",
+      "locator": "Sections 2.2, 2.6 and 3.4; Table 4"
+    }
+  ],
+  "rejected": [
+    {
+      "what": "Rank sums (Table 4)",
+      "why": "Forced ranking, not a score on a scale, so it does not fit sensory_panel; Table 3 and Table 4 also disagree for some judges."
+    },
+    {
+      "what": "Volatile compounds (Table 5) and composition",
+      "why": "Volatiles are from smoked, spiced sausage, not the fungus; composition is only in a graph or supplement."
+    }
+  ]
+}

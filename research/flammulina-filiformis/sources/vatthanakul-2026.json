@@ -1,0 +1,261 @@
+{
+ "source": {
+  "id": "vatthanakul-2026",
+  "kind": "journal",
+  "authors": "Vatthanakul S, Theprugsa P, Sathong-on R, Yoochim S, Potisomporn Y, Sajjabut S, Prinyawiwatkul W",
+  "year": 2026,
+  "title": "Effects of enoki mushroom powder as a salt substitute in reduced-sodium pork and chicken frankfurter",
+  "venue": "Foods 15(23), 4217",
+  "doi": "10.3390/foods15234217",
+  "url": "https://doi.org/10.3390/foods15234217",
+  "access": "full_text",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13858602/",
+  "funding": "Thailand Institute of Nuclear Technology (5412/1553); Thammasat University Center of Excellence in Food Science and Innovation"
+ },
+ "sets": [
+  {
+   "id": "vatthanakul-2026/control-texture",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 1, row 0:100 (Control)",
+   "record": {
+    "preparation": "cooked pork and chicken frankfurter, full salt, no enoki powder",
+    "instrument": "TA.XT Plus, Stable Micro Systems",
+    "test_settings": "cylinder 1.5 cm high, 2.0 cm across; P/50 probe; two compressions of 5 mm at 1.5 mm/s; the table does not say what its ± means",
+    "comparison_samples": "frankfurters with 25 to 100% of the salt replaced by enoki powder"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 6691.3,
+     "unit": "g",
+     "quote": "0:100 (Control) | 6.42 b ± 0.06 | 0.05 e ± 0.14 | 6691.30 a ± 418.55 | 0.93 ab ± 0.06 | 4782.87 ab ± 613.33 | 4487.34 ab ± 825.65"
+    },
+    {
+     "key": "springiness",
+     "value": 0.93,
+     "unit": "",
+     "quote": "0:100 (Control) | 6.42 b ± 0.06 | 0.05 e ± 0.14 | 6691.30 a ± 418.55 | 0.93 ab ± 0.06 | 4782.87 ab ± 613.33 | 4487.34 ab ± 825.65"
+    },
+    {
+     "key": "chewiness",
+     "value": 4487.34,
+     "unit": "g",
+     "quote": "0:100 (Control) | 6.42 b ± 0.06 | 0.05 e ± 0.14 | 6691.30 a ± 418.55 | 0.93 ab ± 0.06 | 4782.87 ab ± 613.33 | 4487.34 ab ± 825.65"
+    }
+   ]
+  },
+  {
+   "id": "vatthanakul-2026/half-salt-texture",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 1, row 50:50",
+   "record": {
+    "preparation": "cooked pork and chicken frankfurter, half of the 2% salt replaced by enoki powder",
+    "instrument": "TA.XT Plus, Stable Micro Systems",
+    "test_settings": "cylinder 1.5 cm high, 2.0 cm across; P/50 probe; two compressions of 5 mm at 1.5 mm/s; the table does not say what its ± means",
+    "comparison_samples": "control with full salt: 6691.30 g"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 5338.54,
+     "unit": "g",
+     "quote": "50:50 | 6.52 ab ± 0.17 | 2.80 a ± 0.21 | 5338.54 b ± 372.04 | 0.95 a ± 0.03 | 3843.26 bc ± 652.77 | 3665.23 bc ± 712.24"
+    },
+    {
+     "key": "springiness",
+     "value": 0.95,
+     "unit": "",
+     "quote": "50:50 | 6.52 ab ± 0.17 | 2.80 a ± 0.21 | 5338.54 b ± 372.04 | 0.95 a ± 0.03 | 3843.26 bc ± 652.77 | 3665.23 bc ± 712.24"
+    },
+    {
+     "key": "chewiness",
+     "value": 3665.23,
+     "unit": "g",
+     "quote": "50:50 | 6.52 ab ± 0.17 | 2.80 a ± 0.21 | 5338.54 b ± 372.04 | 0.95 a ± 0.03 | 3843.26 bc ± 652.77 | 3665.23 bc ± 712.24"
+    }
+   ]
+  },
+  {
+   "id": "vatthanakul-2026/no-salt-texture",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 1, row 100:0",
+   "record": {
+    "preparation": "cooked pork and chicken frankfurter, all of the 2% salt replaced by enoki powder",
+    "instrument": "TA.XT Plus, Stable Micro Systems",
+    "test_settings": "cylinder 1.5 cm high, 2.0 cm across; P/50 probe; two compressions of 5 mm at 1.5 mm/s; the table does not say what its ± means",
+    "comparison_samples": "control with full salt: 6691.30 g"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 4054.52,
+     "unit": "g",
+     "quote": "100:0 | 6.60 a ± 0.12 | 2.57 b ± 0.35 | 4054.52 c ± 57.74 | 0.88 b ± 0.03 | 2626.40 d ± 562.13 | 2299.73 d ± 459.30"
+    },
+    {
+     "key": "springiness",
+     "value": 0.88,
+     "unit": "",
+     "quote": "100:0 | 6.60 a ± 0.12 | 2.57 b ± 0.35 | 4054.52 c ± 57.74 | 0.88 b ± 0.03 | 2626.40 d ± 562.13 | 2299.73 d ± 459.30"
+    },
+    {
+     "key": "chewiness",
+     "value": 2299.73,
+     "unit": "g",
+     "quote": "100:0 | 6.60 a ± 0.12 | 2.57 b ± 0.35 | 4054.52 c ± 57.74 | 0.88 b ± 0.03 | 2626.40 d ± 562.13 | 2299.73 d ± 459.30"
+    }
+   ]
+  },
+  {
+   "id": "vatthanakul-2026/control-panel",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 5, row 0:100, no enoki powder",
+   "record": {
+    "preparation": "cooked pork and chicken frankfurter, full salt, no enoki powder",
+    "panel_size": "55",
+    "panel_type": "consumers who regularly eat pork and chicken frankfurters; 10 had taken part in choosing the formula",
+    "scale_min": "1",
+    "scale_max": "9",
+    "scale_words": "1 extremely dislike, 9 extremely like",
+    "comparison_samples": "seven formulas: full salt, and 25 or 50% of salt replaced by enoki powder irradiated at 0, 1 or 3 kGy"
+   },
+   "rows": [
+    {
+     "key": "appearance",
+     "value": 7.02,
+     "unit": "",
+     "sd": 1.19,
+     "quote": "0:100, no enoki powder * | 7.02 ± 1.19 | 7.00 ab ± 1.29 | 6.13 ± 1.56 | 5.69 c ± 1.88 | 6.80 a ± 1.46 | 6.15 b ± 1.63"
+    },
+    {
+     "key": "colour",
+     "value": 7.0,
+     "unit": "",
+     "sd": 1.29,
+     "quote": "0:100, no enoki powder * | 7.02 ± 1.19 | 7.00 ab ± 1.29 | 6.13 ± 1.56 | 5.69 c ± 1.88 | 6.80 a ± 1.46 | 6.15 b ± 1.63"
+    },
+    {
+     "key": "aroma",
+     "value": 6.13,
+     "unit": "",
+     "sd": 1.56,
+     "quote": "0:100, no enoki powder * | 7.02 ± 1.19 | 7.00 ab ± 1.29 | 6.13 ± 1.56 | 5.69 c ± 1.88 | 6.80 a ± 1.46 | 6.15 b ± 1.63"
+    },
+    {
+     "key": "taste",
+     "value": 5.69,
+     "unit": "",
+     "sd": 1.88,
+     "quote": "0:100, no enoki powder * | 7.02 ± 1.19 | 7.00 ab ± 1.29 | 6.13 ± 1.56 | 5.69 c ± 1.88 | 6.80 a ± 1.46 | 6.15 b ± 1.63"
+    },
+    {
+     "key": "texture",
+     "value": 6.8,
+     "unit": "",
+     "sd": 1.46,
+     "quote": "0:100, no enoki powder * | 7.02 ± 1.19 | 7.00 ab ± 1.29 | 6.13 ± 1.56 | 5.69 c ± 1.88 | 6.80 a ± 1.46 | 6.15 b ± 1.63"
+    },
+    {
+     "key": "overall_liking",
+     "value": 6.15,
+     "unit": "",
+     "sd": 1.63,
+     "quote": "0:100, no enoki powder * | 7.02 ± 1.19 | 7.00 ab ± 1.29 | 6.13 ± 1.56 | 5.69 c ± 1.88 | 6.80 a ± 1.46 | 6.15 b ± 1.63"
+    }
+   ]
+  },
+  {
+   "id": "vatthanakul-2026/half-salt-panel",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 5, row 50:50, 0 kGy",
+   "record": {
+    "preparation": "cooked pork and chicken frankfurter, half of the 2% salt replaced by enoki powder, not irradiated",
+    "panel_size": "55",
+    "panel_type": "consumers who regularly eat pork and chicken frankfurters; 10 had taken part in choosing the formula",
+    "scale_min": "1",
+    "scale_max": "9",
+    "scale_words": "1 extremely dislike, 9 extremely like",
+    "comparison_samples": "seven formulas: full salt, and 25 or 50% of salt replaced by enoki powder irradiated at 0, 1 or 3 kGy"
+   },
+   "rows": [
+    {
+     "key": "appearance",
+     "value": 7.0,
+     "unit": "",
+     "sd": 1.04,
+     "quote": "50:50, 0 kGy | 7.00 ± 1.04 | 7.15 a ± 1.22 | 6.45 ± 1.66 | 6.33 b ± 1.83 | 6.27 a ± 1.72 | 6.25 ab ± 1.59"
+    },
+    {
+     "key": "colour",
+     "value": 7.15,
+     "unit": "",
+     "sd": 1.22,
+     "quote": "50:50, 0 kGy | 7.00 ± 1.04 | 7.15 a ± 1.22 | 6.45 ± 1.66 | 6.33 b ± 1.83 | 6.27 a ± 1.72 | 6.25 ab ± 1.59"
+    },
+    {
+     "key": "aroma",
+     "value": 6.45,
+     "unit": "",
+     "sd": 1.66,
+     "quote": "50:50, 0 kGy | 7.00 ± 1.04 | 7.15 a ± 1.22 | 6.45 ± 1.66 | 6.33 b ± 1.83 | 6.27 a ± 1.72 | 6.25 ab ± 1.59"
+    },
+    {
+     "key": "taste",
+     "value": 6.33,
+     "unit": "",
+     "sd": 1.83,
+     "quote": "50:50, 0 kGy | 7.00 ± 1.04 | 7.15 a ± 1.22 | 6.45 ± 1.66 | 6.33 b ± 1.83 | 6.27 a ± 1.72 | 6.25 ab ± 1.59"
+    },
+    {
+     "key": "texture",
+     "value": 6.27,
+     "unit": "",
+     "sd": 1.72,
+     "quote": "50:50, 0 kGy | 7.00 ± 1.04 | 7.15 a ± 1.22 | 6.45 ± 1.66 | 6.33 b ± 1.83 | 6.27 a ± 1.72 | 6.25 ab ± 1.59"
+    },
+    {
+     "key": "overall_liking",
+     "value": 6.25,
+     "unit": "",
+     "sd": 1.59,
+     "quote": "50:50, 0 kGy | 7.00 ± 1.04 | 7.15 a ± 1.22 | 6.45 ± 1.66 | 6.33 b ± 1.83 | 6.27 a ± 1.72 | 6.25 ab ± 1.59"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "vatthanakul-2026/study",
+   "field": "analogue_study",
+   "value": "Pork and chicken frankfurters in which enoki powder replaced 25 to 100% of the salt: at half, the sausage was softer and overall liking did not differ from full salt",
+   "record": {
+    "product_type": "meat frankfurter with less salt",
+    "form_used": "oven-dried, ground fruiting body",
+    "inclusion_level": "25, 50, 75 or 100% of the 2% added salt",
+    "main_result": "Hardness 6691.30 g with full salt and 5338.54 g at half; overall liking 6.15 and 6.25 out of 9"
+   },
+   "quote": "0:100 (Control) | 6.42 b ± 0.06 | 0.05 e ± 0.14 | 6691.30 a ± 418.55 | 0.93 ab ± 0.06 | 4782.87 ab ± 613.33 | 4487.34 ab ± 825.65 … 50:50 | 6.52 ab ± 0.17 | 2.80 a ± 0.21 | 5338.54 b ± 372.04 | 0.95 a ± 0.03 | 3843.26 bc ± 652.77 | 3665.23 bc ± 712.24 … [Table 5] 0:100, no enoki powder * | 7.02 ± 1.19 | 7.00 ab ± 1.29 | 6.13 ± 1.56 | 5.69 c ± 1.88 | 6.80 a ± 1.46 | 6.15 b ± 1.63 … 50:50, 0 kGy | 7.00 ± 1.04 | 7.15 a ± 1.22 | 6.45 ± 1.66 | 6.33 b ± 1.83 | 6.27 a ± 1.72 | 6.25 ab ± 1.59",
+   "locator": "Tables 1 and 5; section 2.2"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Tables 2 and 3, composition and amino acids of the powder",
+   "why": "the paper does not print whether g/100 g is of dry weight or of the powder as it is"
+  },
+  {
+   "what": "Cohesiveness, Tables 1 and 4",
+   "why": "printed as 4782.87, but cohesiveness is a ratio; it looks like gumminess under the wrong heading"
+  }
+ ]
+}

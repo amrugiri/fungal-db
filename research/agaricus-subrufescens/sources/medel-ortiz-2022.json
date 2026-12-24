@@ -1,0 +1,238 @@
+{
+ "source": {
+  "id": "medel-ortiz-2022",
+  "kind": "journal",
+  "authors": "Medel-Ortiz R, Garibay-Orijel R, Argüelles-Moyao A, Mata G, Kerrigan RW, Bessette AE, Geml J, Angelini C, Parra LA, Chen J",
+  "year": 2022,
+  "title": "Agaricus macrochlamys, a New Species from the (Sub)tropical Cloud Forests of North America and the Caribbean, and Agaricus fiardii, a New Synonym of Agaricus subrufescens",
+  "venue": "Journal of Fungi 8(7):664",
+  "doi": "10.3390/jof8070664",
+  "url": "https://doi.org/10.3390/jof8070664",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9319268/fullTextXML",
+  "funding": "CONACYT 115790 (Mexico); ANR-09-BLAN-0391-01 (France); PAPIME PE213419; Hungarian Academy of Sciences and NKFIH"
+ },
+ "sets": [
+  {
+   "id": "medel-ortiz-2022/size",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Macroscopic description (Figure 7)",
+   "record": {
+    "strain_or_product": "Wild collections from Mexico and the Dominican Republic",
+    "conditions": "Wild, tropical and subtropical forest",
+    "method": "Described from the collections"
+   },
+   "rows": [
+    {
+     "key": "cap_diameter",
+     "min": 5.3,
+     "max": 11,
+     "unit": "cm",
+     "quote": "Pileus 5.3–11 cm diam."
+    },
+    {
+     "key": "gill_depth",
+     "min": 0.6,
+     "max": 0.8,
+     "unit": "cm",
+     "quote": "Lamellae free, crowded, straight, 0.6–0.8 cm broad"
+    },
+    {
+     "key": "stem_length",
+     "min": 9,
+     "max": 16,
+     "unit": "cm",
+     "quote": "Stipe 9–16 × 0.7–1.4 cm"
+    },
+    {
+     "key": "stem_diameter",
+     "min": 0.7,
+     "max": 1.4,
+     "unit": "cm",
+     "quote": "Stipe 9–16 × 0.7–1.4 cm"
+    }
+   ]
+  },
+  {
+   "id": "medel-ortiz-2022/microscopy",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Microscopic description (Figure 8)",
+   "record": {
+    "strain_or_product": "Wild collections from Mexico and the Dominican Republic",
+    "conditions": "Wild, tropical and subtropical forest",
+    "method": "Microscope; the extremes printed in brackets are left out"
+   },
+   "rows": [
+    {
+     "key": "spore_length",
+     "min": 4.6,
+     "max": 6.2,
+     "unit": "μm",
+     "quote": "Spores (4.3–)4.6–5.3–6.2 (–6.9) × 3–3.8–4.5(–4.9) μm"
+    },
+    {
+     "key": "spore_width",
+     "min": 3,
+     "max": 4.5,
+     "unit": "μm",
+     "quote": "Spores (4.3–)4.6–5.3–6.2 (–6.9) × 3–3.8–4.5(–4.9) μm"
+    },
+    {
+     "key": "basidium_length",
+     "min": 13,
+     "max": 18,
+     "unit": "μm",
+     "quote": "Basidia tetrasporic, clavate to broadly clavate, hyaline, thin-walled, 13–18 × 5.5–8 μm"
+    },
+    {
+     "key": "basidium_width",
+     "min": 5.5,
+     "max": 8,
+     "unit": "μm",
+     "quote": "Basidia tetrasporic, clavate to broadly clavate, hyaline, thin-walled, 13–18 × 5.5–8 μm"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "medel-ortiz-2022/accepted-name",
+   "field": "accepted_name",
+   "value": "Agaricus subrufescens Peck",
+   "record": {
+    "authority": "Peck"
+   },
+   "quote": "are all synonyms of A. subrufescens, the current correct name … Agaricus subrufescens Peck, Ann. Rep. New York State Mus. 46: 105. 1893.",
+   "locator": "Introduction; Section 3.3"
+  },
+  {
+   "id": "medel-ortiz-2022/syn-blazei",
+   "field": "synonym",
+   "value": "Agaricus blazei Murrill sensu Heinemann (and of most authors)",
+   "record": {},
+   "quote": "− Agaricus blazei Murrill sensu Heinem. (and auct. plur.), Bull. Jard. Bot. Belg. 62: 365. 1993.",
+   "locator": "Section 3.3, taxonomy, synonym list"
+  },
+  {
+   "id": "medel-ortiz-2022/syn-brasiliensis",
+   "field": "synonym",
+   "value": "Agaricus brasiliensis Wasser, Didukh, Amazonas & Stamets (an illegitimate name)",
+   "record": {},
+   "quote": "= Agaricus brasiliensis Wasser, Didukh, Amazonas and Stamets, Int. J. Med. Mush. 4: 274: 2002. (nom. illeg. non Agaricus brasiliensis Fr., Linnaea 5: 509. 1830).",
+   "locator": "Section 3.3, taxonomy, synonym list"
+  },
+  {
+   "id": "medel-ortiz-2022/syn-rufotegulis",
+   "field": "synonym",
+   "value": "Agaricus rufotegulis Nauta",
+   "record": {},
+   "quote": "= Agaricus rufotegulis Nauta, Persoonia 17(2): 231. 1999.",
+   "locator": "Section 3.3, taxonomy, synonym list"
+  },
+  {
+   "id": "medel-ortiz-2022/syn-bambusae",
+   "field": "synonym",
+   "value": "Agaricus bambusae Beeli",
+   "record": {},
+   "quote": "= Agaricus bambusae Beeli, Bull. Soc. Roy. Bot. Belg. 61(1): 93. 1928.",
+   "locator": "Section 3.3, taxonomy, synonym list"
+  },
+  {
+   "id": "medel-ortiz-2022/syn-fiardii",
+   "field": "synonym",
+   "value": "Agaricus fiardii Pegler",
+   "record": {},
+   "quote": "= Agaricus fiardii Pegler, Kew. Bull. Add. Ser. 9: 447. 1983.",
+   "locator": "Section 3.3, taxonomy, synonym list"
+  },
+  {
+   "id": "medel-ortiz-2022/syn-albopersistens",
+   "field": "synonym",
+   "value": "Agaricus albopersistens Zuccher.",
+   "record": {},
+   "quote": "= Agaricus albopersistens Zuccher., I Funghi delle Pinete delle Zone Mediterranee: 365. 2006.",
+   "locator": "Section 3.3, taxonomy, synonym list"
+  },
+  {
+   "id": "medel-ortiz-2022/cap",
+   "field": "morphology",
+   "value": "Cap conical, then rounded or trapezoid, finally nearly flat; whitish under fine reddish-brown fibres that form scales toward a dense brown centre; the edge extends past the gills",
+   "record": {
+    "structure": "cap"
+   },
+   "quote": "Pileus 5.3–11 cm diam., conical, then hemispherical or trapezoid, finally plano-convex, sometimes depressed at the disc, background whitish covered by fine hazelnut-brown, reddish-brown, brown-violet fibrils becoming squamules toward the disk, forming an entire densely reddish-brown center. Surface dull and dry, slightly yellowing on handling. Margin exceeding the lamellae, even in mature basidiomata.",
+   "locator": "Macroscopic description"
+  },
+  {
+   "id": "medel-ortiz-2022/gills",
+   "field": "morphology",
+   "value": "Gills free of the stem, crowded, with many short gills between; white, then pale pink, finally dark brown",
+   "record": {
+    "structure": "gills"
+   },
+   "quote": "Lamellae free, crowded, straight, 0.6–0.8 cm broad, intercalated with numerous lamellulae, at first white (pinkish on handling, resembling a Leucoagaricus sp.), then pale pink for a long time, finally dark brown in mature basidiomata",
+   "locator": "Macroscopic description"
+  },
+  {
+   "id": "medel-ortiz-2022/stem",
+   "field": "morphology",
+   "value": "Stem cylindrical, sometimes curved, swollen or bulbous at the base (1.6–2.6 cm), with a narrow hollow inside; white, smooth above the ring",
+   "record": {
+    "structure": "stem"
+   },
+   "quote": "Stipe 9–16 × 0.7–1.4 cm, cylindrical, sometimes curved at the base, enlarged, bulbous or abruptly marginate bulbous at the base (1.6–2.6 cm), fistulose, with an annulus in its upper third; above annulus white and smooth",
+   "locator": "Macroscopic description"
+  },
+  {
+   "id": "medel-ortiz-2022/ring",
+   "field": "morphology",
+   "value": "Ring in the upper third of the stem: hanging, double, white and fragile, smooth to cobwebby above, with radially arranged woolly patches below",
+   "record": {
+    "structure": "ring"
+   },
+   "quote": "with an annulus in its upper third … Annulus superous, double, white, fragile and fine, upper surface smooth to fibrillose-cobweb, lower surface covered by white or ochre floccose to wooly-floccose radially arranged square patches.",
+   "locator": "Macroscopic description"
+  },
+  {
+   "id": "medel-ortiz-2022/flesh",
+   "field": "morphology",
+   "value": "Flesh of cap and stem firm and white when cut, sometimes slightly yellowing",
+   "record": {
+    "structure": "flesh, cut half"
+   },
+   "quote": "Context in pileus and stipe firm, when cut white, sometimes slightly yellowing",
+   "locator": "Macroscopic description"
+  },
+  {
+   "id": "medel-ortiz-2022/spores",
+   "field": "morphology",
+   "value": "Spores ellipsoid, brown and thick-walled, borne four to a basidium",
+   "record": {
+    "structure": "spores and basidia"
+   },
+   "quote": "Spores (4.3–)4.6–5.3–6.2 (–6.9) × 3–3.8–4.5(–4.9) μm, Q = 1.21–1.40–1.67, ellipsoid, brown, thick-walled … Basidia tetrasporic, clavate to broadly clavate, hyaline",
+   "locator": "Microscopic description"
+  },
+  {
+   "id": "medel-ortiz-2022/odour",
+   "field": "flavour",
+   "value": "Strong smell of anise when cut (wild mushrooms)",
+   "record": {
+    "material": "fruiting_body",
+    "how_judged": "Described by the authors, no panel"
+   },
+   "quote": "Context in pileus and stipe firm, when cut white, sometimes slightly yellowing, with strong odor of anise.",
+   "locator": "Macroscopic description"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Measurements of the type of A. fiardii",
+   "why": "One old dried specimen; the wider set of collections is used"
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+  "reader": "verifier, final reading",
+  "read_at": "https://api.gbif.org/v1/species/5253986",
+  "sets": {},
+  "facts": {
+    "gbif-5253986/accepted-name": {
+      "found": true,
+      "value": "Neurospora crassa Shear & B.O.Dodge, accepted",
+      "quote": "\"scientificName\":\"Neurospora crassa Shear & B.O.Dodge\" / \"taxonomicStatus\":\"ACCEPTED\"",
+      "record": {
+        "authority": "Shear & B.O.Dodge"
+      },
+      "read_on": "2026-12-23-final",
+      "agrees": true
+    },
+    "gbif-5253986/kingdom": {
+      "found": true,
+      "value": "Fungi",
+      "quote": "\"kingdom\":\"Fungi\"",
+      "record": {
+        "rank": "kingdom"
+      },
+      "read_on": "2026-12-23-final",
+      "agrees": true
+    },
+    "gbif-5253986/phylum": {
+      "found": true,
+      "value": "Ascomycota",
+      "quote": "\"phylum\":\"Ascomycota\"",
+      "record": {
+        "rank": "phylum"
+      },
+      "read_on": "2026-12-23-final",
+      "agrees": true
+    },
+    "gbif-5253986/class": {
+      "found": true,
+      "value": "Sordariomycetes",
+      "quote": "\"class\":\"Sordariomycetes\"",
+      "record": {
+        "rank": "class"
+      },
+      "read_on": "2026-12-23-final",
+      "agrees": true
+    },
+    "gbif-5253986/order": {
+      "found": true,
+      "value": "Sordariales",
+      "quote": "\"order\":\"Sordariales\"",
+      "record": {
+        "rank": "order"
+      },
+      "read_on": "2026-12-23-final",
+      "agrees": true
+    },
+    "gbif-5253986/family": {
+      "found": true,
+      "value": "Sordariaceae",
+      "quote": "\"family\":\"Sordariaceae\"",
+      "record": {
+        "rank": "family"
+      },
+      "read_on": "2026-12-23-final",
+      "agrees": true
+    },
+    "gbif-5253986/genus": {
+      "found": true,
+      "value": "Neurospora",
+      "quote": "\"genus\":\"Neurospora\"",
+      "record": {
+        "rank": "genus"
+      },
+      "read_on": "2026-12-23-final",
+      "agrees": true
+    }
+  }
+}

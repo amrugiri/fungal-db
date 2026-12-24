@@ -1,0 +1,49 @@
+{
+  "reader": "verifier (second reader, blind); facts re-read against the source, with the draft open, in a final wording read (Claude agent)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6080641/fullTextXML",
+  "sets": {},
+  "facts": {
+    "frisvad-2019/name": {
+      "found": true,
+      "value": "Aspergillus oryzae (Ahlb.) Cohn, 1884, listed as an accepted species",
+      "quote": "Aspergillus oryzae (Ahlb.) Cohn, Jahresber. Schles. Ges. Vaterl. Cult. 61: 226. 1884. [MB184394].",
+      "agrees": true
+    },
+    "frisvad-2019/synonym": {
+      "found": true,
+      "value": "Eurotium oryzae Ahlb., 1878",
+      "quote": "Synonyms: Eurotium oryzae Ahlb., Dingler's Polytechn. J.: 330. 1878. [MB225012].",
+      "agrees": true
+    },
+    "frisvad-2019/section": {
+      "found": true,
+      "value": "Aspergillus section Flavi",
+      "quote": "Aspergillus section Flavi is the only section in Aspergillus where domesticated species have been accepted as valid species. A. oryzae is the domesticated form of A. flavus",
+      "agrees": true
+    },
+    "frisvad-2019/type": {
+      "found": true,
+      "value": "Ex-type CBS 100925 = CBS 102.07 = NRRL 447 = ATCC 1011, among other numbers",
+      "quote": "Ex-type: CBS 100925 = CBS 102.07 = NRRL 447 = ATCC 1011",
+      "agrees": true
+    },
+    "frisvad-2019/domestic": {
+      "found": true,
+      "value": "Distinguished from wild-type A. flavus by larger and smoother conidia, browner en masse, a more floccose colony, weaker sporulation and no sclerotia",
+      "quote": "can be distinguished from the wild type by larger and more smooth conidia having more brown conidium colour en masse, a more floccose colony texture and weaker sporulation, absence of sclerotia",
+      "agrees": true
+    },
+    "frisvad-2019/toxins": {
+      "found": true,
+      "value": "Domesticated form of A. flavus, with no production of aflatoxins; listed among species that produce cyclopiazonic acid or tenuazonic acid without aflatoxins. Table 3 reports cyclopiazonic acid in some of the strains examined, not all",
+      "quote": "absence of sclerotia, no production of aspergillic acid, and no production of aflatoxins … Species that produce cyclopiazonic acid or tenuazonic acid without producing aflatoxins include A. caelatus, A. tamarii and A. oryzae.",
+      "agrees": true
+    },
+    "frisvad-2019/cpa-strains": {
+      "found": true,
+      "value": "Table 3, detected in this study: cyclopiazonic acid in CBS 102.07 (= CBS 110.47), CBS 570.65, CBS 205.89, IBT 3593, IBT 3629 and NRRL 484",
+      "quote": "cyclopiazonic acid (CBS 102.07T = CBS 110.47T, CBS 570.65, CBS 205.89, IBT 3593, IBT 3629, NRRL 484)",
+      "agrees": true
+    }
+  }
+}

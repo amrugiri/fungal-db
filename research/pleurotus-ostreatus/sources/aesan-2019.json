@@ -1,0 +1,44 @@
+{
+ "source": {
+  "id": "aesan-2019",
+  "kind": "regulatory",
+  "authors": "Spanish Agency for Food Safety and Nutrition (AESAN)",
+  "year": 2019,
+  "title": "Pleorotus ostreatus dehydrated mycelium powder: consultation to determine the status of a novel food, Article 4(2) of Regulation (EU) 2015/2283",
+  "venue": "European Commission, Ref. Ares(2019)6700914, 29/10/2019",
+  "doi": null,
+  "url": "https://food.ec.europa.eu/system/files/2019-10/novel-food_consult-status_pleorotus-ostreatus_aesan.pdf",
+  "access": "full_text",
+  "read_at": "https://food.ec.europa.eu/system/files/2019-10/novel-food_consult-status_pleorotus-ostreatus_aesan.pdf",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "aesan-2019/fruiting-body-status",
+   "field": "approval",
+   "value": "The fruiting body has a history of safe and significant consumption in the EU before 15 May 1997",
+   "record": {
+    "jurisdiction": "European Union",
+    "identifier": "Ref. Ares(2019)6700914",
+    "date": "2019-10-29",
+    "outcome_words": "has a history of safe and significant consumption in the European Union before May 15, 1997",
+    "strain_or_product": "carpophore (fruiting body) of P. ostreatus",
+    "note": "A regulator's statement about history of use, not an authorisation"
+   },
+   "quote": "Although the carpophore (reproductive part) has a history of safe and significant consumption in the European Union before May 15, 1997, this consumption history is not valid for the mycelium (vegetative part)",
+   "locator": "Reasons Statement"
+  },
+  {
+   "id": "aesan-2019/mycelium-status",
+   "field": "safety_note",
+   "value": "Dehydrated mycelium powder is a novel food in the EU: no history of safe and significant consumption before 15 May 1997 was shown",
+   "record": {
+    "material": "mycelium"
+   },
+   "quote": "Pleorotus ostreatus dehydrated mycelium powder is considered as novel food since it does not present history of safe and significant consumption in the European Union before May 15, 1997",
+   "locator": "Conclusion"
+  }
+ ],
+ "rejected": []
+}

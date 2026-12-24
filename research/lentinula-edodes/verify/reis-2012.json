@@ -1,0 +1,61 @@
+{
+  "reader": "verifier (final reading of the wording); earlier reading of the numbers: verifier (second reader, blind)",
+  "read_at": "https://bibliotecadigital.unipb.pt/server/api/core/bitstreams/eed8043e-3340-410a-9ac0-064bf557885e/content",
+  "sets": {
+    "reis-2012/shiitake-fresh": {
+      "material": "fruiting_body",
+      "basis": "fresh_weight",
+      "record": {
+        "strain_or_product": "Lentinula edodes (Berk.) Pegler, Shiitake, obtained in local supermarkets (Bragança, Northeast Portugal), packing date 06-04-2011",
+        "protein_method": "macro-Kjeldahl method (AOAC, 1995)",
+        "nitrogen_factor": "4.38"
+      },
+      "rows": {
+        "moisture": {
+          "value": 79.78,
+          "unit": "g/100 g",
+          "sd": 1.31,
+          "quote": "Moisture (g/100 g fw) Shiitake 79.78 ± 1.31"
+        },
+        "ash": {
+          "value": 1.36,
+          "unit": "g/100 g",
+          "sd": 0.05,
+          "quote": "Ash (g/100 g fw) Shiitake 1.36 ± 0.05"
+        },
+        "protein": {
+          "value": 0.89,
+          "unit": "g/100 g",
+          "sd": 0.09,
+          "quote": "Proteins (g/100 g fw) Shiitake 0.89 ± 0.09"
+        },
+        "fat": {
+          "value": 0.35,
+          "unit": "g/100 g",
+          "sd": 0.02,
+          "quote": "Fat (g/100 g fw) Shiitake 0.35 ± 0.02"
+        },
+        "carbohydrate": {
+          "value": 17.62,
+          "unit": "g/100 g",
+          "sd": 1.29,
+          "quote": "Carbohydrates (g/100 g fw) Shiitake 17.62 ± 1.29"
+        },
+        "energy": {
+          "value": 72.79,
+          "unit": "kcal/100 g",
+          "sd": 4.98,
+          "quote": "Energy(kcal/100 g fw) Shiitake 72.79 ± 4.98"
+        },
+        "sugars": {
+          "value": 14.08,
+          "unit": "g/100 g",
+          "sd": 1.76,
+          "quote": "Total Sugars (g/100 g fw) Shiitake 14.08 ± 1.76"
+        }
+      },
+      "record_agrees": true
+    }
+  },
+  "facts": {}
+}

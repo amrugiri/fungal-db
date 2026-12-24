@@ -1,0 +1,308 @@
+{
+ "source": {
+  "id": "nordlund-2024",
+  "kind": "journal",
+  "authors": "Nordlund E, Silventoinen-Veijalainen P, Hyytiäinen-Pabst T, Nyyssölä A, Valtonen A, Ritala A, Lienemann M, Rosa-Sibakov N",
+  "year": 2024,
+  "title": "In vitro protein digestion and carbohydrate colon fermentation of microbial biomass samples from bacterial, filamentous fungus and yeast sources",
+  "venue": "Food Research International",
+  "doi": "10.1016/j.foodres.2024.114146",
+  "url": "https://doi.org/10.1016/j.foodres.2024.114146",
+  "access": "full_text",
+  "read_at": "https://cris.vtt.fi/ws/portalfiles/portal/106668591/j.foodres.2024.114146.pdf",
+  "funding": "Ministry of Agriculture and Forestry of Finland (MMM Food without Fields, VN/28558/2020); Academy of Finland; Jane and Aatos Erkko Foundation. eniferBio provided the sample."
+ },
+ "sets": [
+  {
+   "id": "nordlund-2024/composition",
+   "kind": "composition",
+   "material": "biomass_ingredient",
+   "basis": "dry_weight",
+   "locator": "Section 3.1 (protein) and Table 2, Myco-Pekilo column (total DF; lipids by fatty acid sum)",
+   "record": {
+    "strain_or_product": "Myco-Pekilo: P. variotii biomass provided by eniferBio, grown on sugar beet vinasse in a 300 L continuous fermenter and dried; strain number not stated",
+    "protein_method": "sum of the determined amino acids",
+    "nitrogen_factor": "not applicable (sum of amino acids, no nitrogen factor)"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 46.1,
+     "unit": "%",
+     "quote": "Protein content of the microbial biomass samples varied from 20.2 % in Myco-Rhizopus (inactivated) to 46.1 % in Myco-Pekilo sample"
+    },
+    {
+     "key": "fibre",
+     "value": 31.1,
+     "unit": "%",
+     "quote": "Total DF (% DW) 31.1"
+    },
+    {
+     "key": "fat",
+     "value": 3.6,
+     "unit": "%",
+     "sd": 0.0,
+     "quote": "Lipids by fatty acid sum (% DW) 3.6 ± 0.0"
+    }
+   ]
+  },
+  {
+   "id": "nordlund-2024/amino-acids",
+   "kind": "amino_acids",
+   "material": "biomass_ingredient",
+   "basis": "dry_weight",
+   "locator": "Table 1, Myco-Pekilo, AA column",
+   "record": {
+    "strain_or_product": "Myco-Pekilo: P. variotii biomass provided by eniferBio, grown on sugar beet vinasse in a 300 L continuous fermenter and dried; strain number not stated",
+    "hydrolysis_method": "acid hydrolysis at 110 °C for 20 h; cysteine and methionine after oxidation; tryptophan by alkaline hydrolysis (LiOH, 110 °C, 16 h); UPLC"
+   },
+   "rows": [
+    {
+     "key": "histidine",
+     "value": 1.4,
+     "unit": "%",
+     "sd": 0.2,
+     "quote": "His 1.4 ± 0.2"
+    },
+    {
+     "key": "threonine",
+     "value": 2.4,
+     "unit": "%",
+     "sd": 0.4,
+     "quote": "Thr 2.4 ± 0.4"
+    },
+    {
+     "key": "cysteine",
+     "value": 0.5,
+     "unit": "%",
+     "sd": 0.1,
+     "quote": "Cys* 0.5 ± 0.1"
+    },
+    {
+     "key": "lysine",
+     "value": 3.7,
+     "unit": "%",
+     "sd": 0.5,
+     "quote": "Lys 3.7 ± 0.5"
+    },
+    {
+     "key": "tyrosine",
+     "value": 1.6,
+     "unit": "%",
+     "sd": 0.0,
+     "quote": "Tyr** 1.6 ± 0.0"
+    },
+    {
+     "key": "valine",
+     "value": 2.7,
+     "unit": "%",
+     "sd": 0.4,
+     "quote": "Val 2.7 ± 0.4"
+    },
+    {
+     "key": "isoleucine",
+     "value": 2.3,
+     "unit": "%",
+     "sd": 0.3,
+     "quote": "Ile 2.3 ± 0.3"
+    },
+    {
+     "key": "leucine",
+     "value": 3.8,
+     "unit": "%",
+     "sd": 0.6,
+     "quote": "Leu 3.8 ± 0.6"
+    },
+    {
+     "key": "tryptophan",
+     "value": 0.6,
+     "unit": "%",
+     "sd": 0.0,
+     "quote": "Trp 0.6 ± 0.0"
+    },
+    {
+     "key": "serine",
+     "value": 2.6,
+     "unit": "%",
+     "sd": 0.3,
+     "quote": "Ser 2.6 ± 0.3"
+    },
+    {
+     "key": "arginine",
+     "value": 3.5,
+     "unit": "%",
+     "sd": 0.7,
+     "quote": "Arg 3.5 ± 0.7"
+    },
+    {
+     "key": "glycine",
+     "value": 2.1,
+     "unit": "%",
+     "sd": 0.3,
+     "quote": "Gly 2.1 ± 0.3"
+    },
+    {
+     "key": "aspartic_acid",
+     "value": 4.6,
+     "unit": "%",
+     "sd": 0.7,
+     "quote": "Asp 4.6 ± 0.7"
+    },
+    {
+     "key": "glutamic_acid",
+     "value": 5.8,
+     "unit": "%",
+     "sd": 0.8,
+     "quote": "Glu 5.8 ± 0.8"
+    },
+    {
+     "key": "alanine",
+     "value": 2.8,
+     "unit": "%",
+     "sd": 0.4,
+     "quote": "Ala 2.8 ± 0.4"
+    },
+    {
+     "key": "proline",
+     "value": 2.2,
+     "unit": "%",
+     "sd": 0.3,
+     "quote": "Pro 2.2 ± 0.3"
+    },
+    {
+     "key": "methionine",
+     "value": 1.1,
+     "unit": "%",
+     "sd": 0.1,
+     "quote": "Met* 1.1 ± 0.1"
+    },
+    {
+     "key": "phenylalanine",
+     "value": 2.5,
+     "unit": "%",
+     "sd": 0.7,
+     "quote": "Phe** 2.5 ± 0.7"
+    },
+    {
+     "key": "total",
+     "value": 46.1,
+     "unit": "%",
+     "quote": "SUM 46.1"
+    }
+   ]
+  },
+  {
+   "id": "nordlund-2024/digestibility",
+   "kind": "protein_quality",
+   "material": "biomass_ingredient",
+   "basis": "not_applicable",
+   "locator": "Section 3.3, Fig. 2B text, untreated Myco-Pekilo",
+   "record": {
+    "strain_or_product": "Myco-Pekilo grown on sugar beet vinasse, untreated",
+    "reference_pattern": "not applicable",
+    "age_group": "not applicable",
+    "digestibility_method": "INFOGEST 2.0 static model; degree of protein hydrolysis after the intestinal phase, by free amino groups (OPA)",
+    "subjects": "in vitro, three replicates",
+    "funding": "Ministry of Agriculture and Forestry of Finland; Academy of Finland; Jane and Aatos Erkko Foundation"
+   },
+   "rows": [
+    {
+     "key": "digestibility",
+     "value": 77,
+     "unit": "%",
+     "quote": "The decrease in protein digestibility of Myco-Pekilo by heat treatment and autoclaving was also observed (from 77 % down to 56 % and 33 %, respectively)"
+    }
+   ]
+  },
+  {
+   "id": "nordlund-2024/digestibility-heated",
+   "kind": "protein_quality",
+   "material": "biomass_ingredient",
+   "basis": "not_applicable",
+   "locator": "Section 3.3, Fig. 2B text, mild heat treatment",
+   "record": {
+    "strain_or_product": "Myco-Pekilo grown on sugar beet vinasse, heated in water for 10 min at 90 °C",
+    "reference_pattern": "not applicable",
+    "age_group": "not applicable",
+    "digestibility_method": "INFOGEST 2.0 static model; degree of protein hydrolysis after the intestinal phase, by free amino groups (OPA)",
+    "subjects": "in vitro, three replicates",
+    "funding": "Ministry of Agriculture and Forestry of Finland; Academy of Finland; Jane and Aatos Erkko Foundation"
+   },
+   "rows": [
+    {
+     "key": "digestibility",
+     "value": 56,
+     "unit": "%",
+     "quote": "The decrease in protein digestibility of Myco-Pekilo by heat treatment and autoclaving was also observed (from 77 % down to 56 % and 33 %, respectively)"
+    }
+   ]
+  },
+  {
+   "id": "nordlund-2024/digestibility-autoclaved",
+   "kind": "protein_quality",
+   "material": "biomass_ingredient",
+   "basis": "not_applicable",
+   "locator": "Section 3.3, Fig. 2B text, autoclaved",
+   "record": {
+    "strain_or_product": "Myco-Pekilo grown on sugar beet vinasse, autoclaved",
+    "reference_pattern": "not applicable",
+    "age_group": "not applicable",
+    "digestibility_method": "INFOGEST 2.0 static model; degree of protein hydrolysis after the intestinal phase, by free amino groups (OPA)",
+    "subjects": "in vitro, three replicates",
+    "funding": "Ministry of Agriculture and Forestry of Finland; Academy of Finland; Jane and Aatos Erkko Foundation"
+   },
+   "rows": [
+    {
+     "key": "digestibility",
+     "value": 33,
+     "unit": "%",
+     "quote": "The decrease in protein digestibility of Myco-Pekilo by heat treatment and autoclaving was also observed (from 77 % down to 56 % and 33 %, respectively)"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "nordlund-2024/limiting",
+   "field": "limiting_amino_acid",
+   "value": "None: every essential amino acid score of the Pekilo sample was above 1 against the FAO 2011 pattern",
+   "record": {
+    "reference_pattern": "FAO 2011 requirement pattern; age group not stated",
+    "material": "biomass_ingredient"
+   },
+   "quote": "Considering that these samples had good AA scores (>1, except for Trp in Myco-Rhizopus)",
+   "locator": "Section 3.3; scores in Table 1"
+  },
+  {
+   "id": "nordlund-2024/structure",
+   "field": "morphology",
+   "value": "Grown in a stirred fermenter, the filaments look rather short and relatively branched, in a mycelium denser and more compact than that of the Rhizopus sample",
+   "record": {
+    "structure": "mycelium and hyphae"
+   },
+   "quote": "the mycelium of Myco-Pekilo and Myco-Quorn was denser and more compact than that of Myco-Rhizopus. The filaments appeared rather short, suggesting that the continuous mixing during cultivation has been breaking the hyphae. The filaments were relatively branched as well.",
+   "locator": "Section 3.2, Fig. 1D"
+  },
+  {
+   "id": "nordlund-2024/production",
+   "field": "production",
+   "value": "Grown on sugar beet vinasse in a continuous 300 L stirred tank, filtered, dried to about 94 % dry matter and milled",
+   "record": {
+    "form": "dried, milled mycelium",
+    "process": "continuous fermentation in a stirred tank"
+   },
+   "quote": "The continuous fermentation was carried out in a New Brunswick stirred tank fermenter at 300 L working volume and a dilution rate of approximately 0.3 h−1.",
+   "locator": "Section 2.1"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Protein hydrolysis 60–75 % for the fungal samples (abstract)",
+   "why": "The abstract covers two fungi and does not give the Pekilo value; the text gives 77 %."
+  },
+  {
+   "what": "Digestibility bars in Fig. 2A",
+   "why": "Would have to be read off a graph."
+  }
+ ]
+}

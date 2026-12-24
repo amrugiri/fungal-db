@@ -1,0 +1,215 @@
+{
+  "reader": "verifier (blind second reading)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6131377/fullTextXML",
+  "sets": {
+    "jo-2018-enoki/control-texture": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Low-salt chicken breast sausage without sodium pyrophosphate or winter mushroom powder; canned and heated for 1 h in a water bath at 85°C",
+        "instrument": "Texture Analyzer (Model A-XT2, Stable Micro Systems Ltd., UK), compression probe (70 mm diameter)",
+        "test_settings": "Samples 2×2×1.5 cm, two cycles of 70% compression at a test speed of 2 mm/s",
+        "comparison_samples": "PC (3 g/kg sodium pyrophosphate), WMP 0, WMP 0.5 (5 g/kg) and WMP 1.0 (10 g/kg winter mushroom powder)"
+      },
+      "rows": {
+        "hardness": {
+          "value": 75.98,
+          "unit": "N",
+          "quote": "WMP 0 75.98a 0.74a 0.30a 22.38a 16.64a"
+        },
+        "springiness": {
+          "value": 0.74,
+          "unit": "",
+          "quote": "WMP 0 75.98a 0.74a 0.30a 22.38a 16.64a"
+        },
+        "cohesiveness": {
+          "value": 0.3,
+          "unit": "",
+          "quote": "WMP 0 75.98a 0.74a 0.30a 22.38a 16.64a"
+        }
+      }
+    },
+    "jo-2018-enoki/control-panel": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Low-salt chicken breast sausage without sodium pyrophosphate or winter mushroom powder; heated at 85°C for 1 h, stored 3 days at 4°C, reheated at 180°C for 3 min in an electric steam oven",
+        "panel_size": 20,
+        "panel_type": "not stated",
+        "scale_min": 1,
+        "scale_max": 9,
+        "scale_words": "9-point hedonic scale (1=strongly dislike, 9=strongly like)",
+        "comparison_samples": "PC (3 g/kg sodium pyrophosphate), WMP 0, WMP 0.5 (5 g/kg) and WMP 1.0 (10 g/kg winter mushroom powder)"
+      },
+      "rows": {
+        "colour": {
+          "value": 5.26,
+          "unit": "",
+          "quote": "WMP 0 5.26 6.00 6.04 6.00 5.96"
+        },
+        "flavour": {
+          "value": 6,
+          "unit": "",
+          "quote": "WMP 0 5.26 6.00 6.04 6.00 5.96"
+        },
+        "taste": {
+          "value": 6.04,
+          "unit": "",
+          "quote": "WMP 0 5.26 6.00 6.04 6.00 5.96"
+        },
+        "texture": {
+          "value": 6,
+          "unit": "",
+          "quote": "WMP 0 5.26 6.00 6.04 6.00 5.96"
+        },
+        "overall_acceptability": {
+          "value": 5.96,
+          "unit": "",
+          "quote": "WMP 0 5.26 6.00 6.04 6.00 5.96"
+        }
+      }
+    },
+    "jo-2018-enoki/phosphate-texture": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Low-salt chicken breast sausage with 3 g/kg sodium pyrophosphate, no winter mushroom powder; canned and heated for 1 h in a water bath at 85°C",
+        "instrument": "Texture Analyzer (Model A-XT2, Stable Micro Systems Ltd., UK), compression probe (70 mm diameter)",
+        "test_settings": "Samples 2×2×1.5 cm, two cycles of 70% compression at a test speed of 2 mm/s",
+        "comparison_samples": "PC (3 g/kg sodium pyrophosphate), WMP 0, WMP 0.5 (5 g/kg) and WMP 1.0 (10 g/kg winter mushroom powder)"
+      },
+      "rows": {
+        "hardness": {
+          "value": 73.93,
+          "unit": "N",
+          "quote": "PC 73.93ab 0.68b 0.26b 19.38b 13.23b"
+        },
+        "springiness": {
+          "value": 0.68,
+          "unit": "",
+          "quote": "PC 73.93ab 0.68b 0.26b 19.38b 13.23b"
+        },
+        "cohesiveness": {
+          "value": 0.26,
+          "unit": "",
+          "quote": "PC 73.93ab 0.68b 0.26b 19.38b 13.23b"
+        }
+      }
+    },
+    "jo-2018-enoki/phosphate-panel": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Low-salt chicken breast sausage with 3 g/kg sodium pyrophosphate, no winter mushroom powder; heated at 85°C for 1 h, stored 3 days at 4°C, reheated at 180°C for 3 min in an electric steam oven",
+        "panel_size": 20,
+        "panel_type": "not stated",
+        "scale_min": 1,
+        "scale_max": 9,
+        "scale_words": "9-point hedonic scale (1=strongly dislike, 9=strongly like)",
+        "comparison_samples": "PC (3 g/kg sodium pyrophosphate), WMP 0, WMP 0.5 (5 g/kg) and WMP 1.0 (10 g/kg winter mushroom powder)"
+      },
+      "rows": {
+        "colour": {
+          "value": 5.3,
+          "unit": "",
+          "quote": "PC 5.30 6.56 6.48 6.11 6.44"
+        },
+        "flavour": {
+          "value": 6.56,
+          "unit": "",
+          "quote": "PC 5.30 6.56 6.48 6.11 6.44"
+        },
+        "taste": {
+          "value": 6.48,
+          "unit": "",
+          "quote": "PC 5.30 6.56 6.48 6.11 6.44"
+        },
+        "texture": {
+          "value": 6.11,
+          "unit": "",
+          "quote": "PC 5.30 6.56 6.48 6.11 6.44"
+        },
+        "overall_acceptability": {
+          "value": 6.44,
+          "unit": "",
+          "quote": "PC 5.30 6.56 6.48 6.11 6.44"
+        }
+      }
+    },
+    "jo-2018-enoki/enoki-1pct-texture": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Low-salt chicken breast sausage with 10 g/kg winter mushroom (Flammulina velutipes) powder; canned and heated for 1 h in a water bath at 85°C",
+        "instrument": "Texture Analyzer (Model A-XT2, Stable Micro Systems Ltd., UK), compression probe (70 mm diameter)",
+        "test_settings": "Samples 2×2×1.5 cm, two cycles of 70% compression at a test speed of 2 mm/s",
+        "comparison_samples": "PC (3 g/kg sodium pyrophosphate), WMP 0, WMP 0.5 (5 g/kg) and WMP 1.0 (10 g/kg winter mushroom powder)"
+      },
+      "rows": {
+        "hardness": {
+          "value": 68.48,
+          "unit": "N",
+          "quote": "WMP 1.0 68.48b 0.67b 0.28ab 19.34b 13.04b"
+        },
+        "springiness": {
+          "value": 0.67,
+          "unit": "",
+          "quote": "WMP 1.0 68.48b 0.67b 0.28ab 19.34b 13.04b"
+        },
+        "cohesiveness": {
+          "value": 0.28,
+          "unit": "",
+          "quote": "WMP 1.0 68.48b 0.67b 0.28ab 19.34b 13.04b"
+        }
+      }
+    },
+    "jo-2018-enoki/enoki-1pct-panel": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Low-salt chicken breast sausage with 10 g/kg winter mushroom (Flammulina velutipes) powder; heated at 85°C for 1 h, stored 3 days at 4°C, reheated at 180°C for 3 min in an electric steam oven",
+        "panel_size": 20,
+        "panel_type": "not stated",
+        "scale_min": 1,
+        "scale_max": 9,
+        "scale_words": "9-point hedonic scale (1=strongly dislike, 9=strongly like)",
+        "comparison_samples": "PC (3 g/kg sodium pyrophosphate), WMP 0, WMP 0.5 (5 g/kg) and WMP 1.0 (10 g/kg winter mushroom powder)"
+      },
+      "rows": {
+        "colour": {
+          "value": 5.22,
+          "unit": "",
+          "quote": "WMP 1.0 5.22 5.48 5.41 6.15 5.59"
+        },
+        "flavour": {
+          "value": 5.48,
+          "unit": "",
+          "quote": "WMP 1.0 5.22 5.48 5.41 6.15 5.59"
+        },
+        "taste": {
+          "value": 5.41,
+          "unit": "",
+          "quote": "WMP 1.0 5.22 5.48 5.41 6.15 5.59"
+        },
+        "texture": {
+          "value": 6.15,
+          "unit": "",
+          "quote": "WMP 1.0 5.22 5.48 5.41 6.15 5.59"
+        },
+        "overall_acceptability": {
+          "value": 5.59,
+          "unit": "",
+          "quote": "WMP 1.0 5.22 5.48 5.41 6.15 5.59"
+        }
+      }
+    }
+  },
+  "facts": {
+    "jo-2018-enoki/study": {
+      "found": true,
+      "value": "Low-salt chicken sausages with 0.5 or 1.0% lyophilized, pulverized winter mushroom powder: hardness 75.98 N without pyrophosphate or powder and 68.48 N with 1.0% powder, significantly different.",
+      "quote": "WMP 0 | 75.98a | 0.74a | 0.30a | 22.38a | 16.64a … WMP 1.0 | 68.48b | 0.67b | 0.28ab | 19.34b | 13.04b … Hardness, springiness, and chewiness significantly decreased with the increasing amount of WMP added (p<0.05).",
+      "agrees": true
+    }
+  }
+}

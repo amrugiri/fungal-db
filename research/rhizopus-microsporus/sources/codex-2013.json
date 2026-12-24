@@ -1,0 +1,38 @@
+{
+ "source": {
+  "id": "codex-2013",
+  "kind": "regulatory",
+  "authors": "Codex Alimentarius Commission",
+  "year": 2013,
+  "title": "Regional Standard for Tempe, CODEX STAN 313R-2013",
+  "venue": "Codex Alimentarius, adopted 2013, amended 2015",
+  "doi": null,
+  "url": "https://www.fao.org/input/download/standards/13304/CXS_313Re_2015.pdf",
+  "access": "full_text",
+  "read_at": "https://www.fao.org/input/download/standards/13304/CXS_313Re_2015.pdf",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "codex-2013/tempe-standard",
+   "field": "regulatory_note",
+   "value": "The Codex regional standard names R. oligosporus as one of the moulds for making tempe from soybeans",
+   "record": {
+    "jurisdiction": "Codex Alimentarius (regional standard)",
+    "identifier": "CODEX STAN 313R-2013",
+    "date": "2013, amended 2015",
+    "outcome_words": "Product covered by this standard shall consist of the following ingredients",
+    "strain_or_product": "tempe from dehulled boiled soybeans; no strain named"
+   },
+   "quote": "Mould of Rhizopus spp. (R.oligosporus, R.oryzae and/or R.stolonifer) mix with cooked rice powder, rice bran powder and/or wheat bran powder as an inocula.",
+   "locator": "Section 3.1 (b)"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Protein 15 % minimum, lipid 7 % minimum, moisture 65 % maximum",
+   "why": "Limits for soybean tempe, not measurements of the fungus."
+  }
+ ]
+}

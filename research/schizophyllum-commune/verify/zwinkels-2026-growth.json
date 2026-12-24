@@ -1,0 +1,29 @@
+{
+  "reader": "verifier-a (Claude), blind second reading",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12810349/fullTextXML",
+  "sets": {},
+  "facts": {
+    "zwinkels-2026-growth/rice": {
+      "found": true,
+      "value": "Brown rice fermented for 8 days with S. commune mycelium; slightly less dense mycelium cover; ergosterol-based fungal biomass 0.5 g/100 g DW, the lowest on brown rice",
+      "quote": "S. rugosoannulata and P. pulmonarius on BSG, and S. commune on brown rice produced a slightly less dense distribution of mycelium on the product",
+      "record": {
+        "product_type": "solid-state fermented brown rice (tempeh-like)",
+        "form_used": "living mycelium, added as a mycelium suspension",
+        "inclusion_level": "5 mL of mycelium suspension (0.1 g dry mycelium) per 100 g substrate",
+        "main_result": "slightly less dense mycelial cover; softer texture than with R. microsporus; sweet, fruity, musty aroma; erg-FB 0.5 g/100 g DW"
+      },
+      "agrees": true
+    },
+    "zwinkels-2026-growth/liquid": {
+      "found": true,
+      "value": "Highest dry matter loss of the species tested in malt extract broth, 68.4 %",
+      "quote": "Highest loss in dry matter was observed in S. commune, with 68.4 %.",
+      "record": {
+        "form": "mycelium",
+        "process": "liquid culture in shaking flasks with malt extract broth"
+      },
+      "agrees": true
+    }
+  }
+}

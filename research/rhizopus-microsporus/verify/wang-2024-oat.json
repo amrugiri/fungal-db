@@ -1,0 +1,236 @@
+{
+  "reader": "blind second reader (Claude)",
+  "read_at": "https://hb.diva-portal.org/smash/get/diva2:1900857/FULLTEXT01",
+  "sets": {
+    "wang-2024-oat/glucose-total-amino-acids": {
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "R. microsporus var. oligosporus CBS 112586, 26-l bubble column bioreactor, defined glucose media (GluRO)",
+        "hydrolysis_method": "6 M HCl, 110 °C for 24 h; LC/MS. Tryptophan, methionine and cysteine not quantified; asparagine and glutamine co-determined with aspartic and glutamic acid"
+      },
+      "rows": {
+        "total": {
+          "value": 39.07,
+          "unit": "% dw",
+          "sd": 1.12,
+          "quote": "Total amino acid (% dw) 11.9 ± 0.62c 21.8 ± 1.32b 39.07 ± 1.12a"
+        }
+      }
+    },
+    "wang-2024-oat/glucose-amino-acid-profile": {
+      "material": "mycelium",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "R. microsporus var. oligosporus CBS 112586, 26-l bubble column bioreactor, defined glucose media (GluRO)",
+        "hydrolysis_method": "6 M HCl, 110 °C for 24 h; LC/MS. Tryptophan, methionine and cysteine not quantified; asparagine and glutamine co-determined with aspartic and glutamic acid"
+      },
+      "rows": {
+        "total_essential": {
+          "value": 43.45,
+          "unit": "% of total amino acids",
+          "sd": 0.53,
+          "quote": "Essential amino acids (% total AA) 38.83 ± 0.29c 46.5 ± 0.32a 43.45 ± 0.53b"
+        },
+        "lysine": {
+          "value": 8.4,
+          "unit": "% of total amino acids",
+          "sd": 0.33,
+          "quote": "Lysine (% total AA) 4.5 ± 0.06b 8.34 ± 0.23a 8.4 ± 0.33a"
+        },
+        "leucine": {
+          "value": 9.09,
+          "unit": "% of total amino acids",
+          "sd": 0.1,
+          "quote": "Leucine (% total AA) 8.77 ± 0.16b 9.28 ± 0.1a 9.09 ± 0.1a"
+        },
+        "isoleucine": {
+          "value": 6.83,
+          "unit": "% of total amino acids",
+          "sd": 0.13,
+          "quote": "Isoleucine (% total AA) 5.42 ± 0.05b 6.92 ± 0.05a 6.83 ± 0.13a"
+        },
+        "phenylalanine": {
+          "value": 4.33,
+          "unit": "% of total amino acids",
+          "sd": 0.14,
+          "quote": "Phenylalanine (% total AA) 5.4 ± 0.18a 4.92 ± 0.09b 4.33 ± 0.14c"
+        },
+        "valine": {
+          "value": 7.89,
+          "unit": "% of total amino acids",
+          "sd": 0.17,
+          "quote": "Valine (% total AA) 6.71 ± 0.22b 7.67 ± 0.25a 7.89 ± 0.17a"
+        },
+        "histidine": {
+          "value": 1.57,
+          "unit": "% of total amino acids",
+          "sd": 0.37,
+          "quote": "Histidine (% total AA) 2.1 ± 0a 2.09 ± 0.17a 1.57 ± 0.37a"
+        },
+        "threonine": {
+          "value": 5.36,
+          "unit": "% of total amino acids",
+          "sd": 0.21,
+          "quote": "Threonine(% total AA) 4.33 ± 0.05c 5.76 ± 0.15a 5.36 ± 0.21b"
+        }
+      }
+    },
+    "wang-2024-oat/glucose-minerals": {
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "R. microsporus var. oligosporus CBS 112586, 26-l bubble column bioreactor, defined glucose media (GluRO)",
+        "protein_method": "not applicable, minerals only",
+        "nitrogen_factor": "not applicable"
+      },
+      "rows": {
+        "calcium": {
+          "value": 612.5,
+          "unit": "mg/100 g dw",
+          "sd": 10.2,
+          "quote": "Mineral content (mg/100 g dw) Ca 52.3 ± 2.58c 369.9 ± 9.67b 612.5 ± 10.2a"
+        },
+        "magnesium": {
+          "value": 228.2,
+          "unit": "mg/100 g dw",
+          "sd": 19.2,
+          "quote": "Mg 114.5 ± 4.38c 179.2 ± 4.55b 228.2 ± 19.2a"
+        },
+        "iron": {
+          "value": 2.95,
+          "unit": "mg/100 g dw",
+          "sd": 0.74,
+          "quote": "Fe 4.47 ± 0.51b 9.58 ± 0.27a 2.95 ± 0.74c"
+        },
+        "zinc": {
+          "value": 19.76,
+          "unit": "mg/100 g dw",
+          "sd": 3.42,
+          "quote": "Zn 3.86 ± 0.7b 16.11 ± 0.43a 19.76 ± 3.42a"
+        }
+      }
+    },
+    "wang-2024-oat/oat-total-amino-acids": {
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "R. microsporus var. oligosporus CBS 112586, 26-l bubble column bioreactor, 30 g/l oat flour and water (OatRO); the authors name retained oat flour particles as a possible explanation for the lower amino acids",
+        "hydrolysis_method": "6 M HCl, 110 °C for 24 h; LC/MS. Tryptophan, methionine and cysteine not quantified; asparagine and glutamine co-determined with aspartic and glutamic acid"
+      },
+      "rows": {
+        "total": {
+          "value": 21.8,
+          "unit": "% dw",
+          "sd": 1.32,
+          "quote": "Total amino acid (% dw) 11.9 ± 0.62c 21.8 ± 1.32b 39.07 ± 1.12a"
+        }
+      }
+    },
+    "wang-2024-oat/oat-amino-acid-profile": {
+      "material": "mycelium",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "R. microsporus var. oligosporus CBS 112586, 26-l bubble column bioreactor, 30 g/l oat flour and water (OatRO); the authors name retained oat flour particles as a possible explanation for the lower amino acids",
+        "hydrolysis_method": "6 M HCl, 110 °C for 24 h; LC/MS. Tryptophan, methionine and cysteine not quantified; asparagine and glutamine co-determined with aspartic and glutamic acid"
+      },
+      "rows": {
+        "total_essential": {
+          "value": 46.5,
+          "unit": "% of total amino acids",
+          "sd": 0.32,
+          "quote": "Essential amino acids (% total AA) 38.83 ± 0.29c 46.5 ± 0.32a 43.45 ± 0.53b"
+        },
+        "lysine": {
+          "value": 8.34,
+          "unit": "% of total amino acids",
+          "sd": 0.23,
+          "quote": "Lysine (% total AA) 4.5 ± 0.06b 8.34 ± 0.23a 8.4 ± 0.33a"
+        },
+        "leucine": {
+          "value": 9.28,
+          "unit": "% of total amino acids",
+          "sd": 0.1,
+          "quote": "Leucine (% total AA) 8.77 ± 0.16b 9.28 ± 0.1a 9.09 ± 0.1a"
+        },
+        "isoleucine": {
+          "value": 6.92,
+          "unit": "% of total amino acids",
+          "sd": 0.05,
+          "quote": "Isoleucine (% total AA) 5.42 ± 0.05b 6.92 ± 0.05a 6.83 ± 0.13a"
+        },
+        "phenylalanine": {
+          "value": 4.92,
+          "unit": "% of total amino acids",
+          "sd": 0.09,
+          "quote": "Phenylalanine (% total AA) 5.4 ± 0.18a 4.92 ± 0.09b 4.33 ± 0.14c"
+        },
+        "valine": {
+          "value": 7.67,
+          "unit": "% of total amino acids",
+          "sd": 0.25,
+          "quote": "Valine (% total AA) 6.71 ± 0.22b 7.67 ± 0.25a 7.89 ± 0.17a"
+        },
+        "histidine": {
+          "value": 2.09,
+          "unit": "% of total amino acids",
+          "sd": 0.17,
+          "quote": "Histidine (% total AA) 2.1 ± 0a 2.09 ± 0.17a 1.57 ± 0.37a"
+        },
+        "threonine": {
+          "value": 5.76,
+          "unit": "% of total amino acids",
+          "sd": 0.15,
+          "quote": "Threonine(% total AA) 4.33 ± 0.05c 5.76 ± 0.15a 5.36 ± 0.21b"
+        }
+      }
+    },
+    "wang-2024-oat/oat-minerals": {
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "R. microsporus var. oligosporus CBS 112586, 26-l bubble column bioreactor, 30 g/l oat flour and water (OatRO); the authors name retained oat flour particles as a possible explanation for the lower amino acids",
+        "protein_method": "not applicable, minerals only",
+        "nitrogen_factor": "not applicable"
+      },
+      "rows": {
+        "calcium": {
+          "value": 369.9,
+          "unit": "mg/100 g dw",
+          "sd": 9.67,
+          "quote": "Mineral content (mg/100 g dw) Ca 52.3 ± 2.58c 369.9 ± 9.67b 612.5 ± 10.2a"
+        },
+        "magnesium": {
+          "value": 179.2,
+          "unit": "mg/100 g dw",
+          "sd": 4.55,
+          "quote": "Mg 114.5 ± 4.38c 179.2 ± 4.55b 228.2 ± 19.2a"
+        },
+        "iron": {
+          "value": 9.58,
+          "unit": "mg/100 g dw",
+          "sd": 0.27,
+          "quote": "Fe 4.47 ± 0.51b 9.58 ± 0.27a 2.95 ± 0.74c"
+        },
+        "zinc": {
+          "value": 16.11,
+          "unit": "mg/100 g dw",
+          "sd": 0.43,
+          "quote": "Zn 3.86 ± 0.7b 16.11 ± 0.43a 19.76 ± 3.42a"
+        }
+      }
+    }
+  },
+  "facts": {
+    "wang-2024-oat/medium": {
+      "found": true,
+      "value": "Total amino acids were 39 % of dry weight on glucose media (39.07 in Table 1) and about 21.8 % on a medium of only oat flour and water",
+      "quote": "when oat flour was utilized as the fermentation substrate (OatRO), the total amino acid content of the fungi was significantly reduced from 39 % to about 21.8 %.",
+      "record": {
+        "form": "fungal biomass (mycelium), sieved, washed and pressed",
+        "process": "submerged cultivation, 26-l bubble column bioreactor, 35 °C, 1 vvm aeration, 24 h"
+      },
+      "agrees": true
+    }
+  }
+}

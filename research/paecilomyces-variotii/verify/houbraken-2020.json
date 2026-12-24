@@ -1,0 +1,34 @@
+{
+  "reader": "verifier (second reader, blind)",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7426331/ (publisher XML copy)",
+  "sets": {},
+  "facts": {
+    "houbraken-2020/family": {
+      "found": true,
+      "value": "Thermoascaceae, which includes two genera, Paecilomyces and Thermoascus",
+      "record": {
+        "rank": "family"
+      },
+      "quote": "the Thermoascaceae two (Paecilomyces, Thermoascus)",
+      "agrees": true
+    },
+    "houbraken-2020/priority": {
+      "found": true,
+      "value": "Paecilomyces has priority over Byssochlamys under single-name nomenclature; P. variotii is the type species of the genus",
+      "record": {
+        "authority": "Houbraken et al. 2020, citing Rossman et al. 2016"
+      },
+      "quote": "The type species of this genus, Paecilomyces variotii, and its thermophilic relatives belong in the Eurotiales (Luangsa-Ard et al. 2004). … With the introduction of a single name nomenclature system, Paecilomyces got priority over Byssochlamys (Rossman et al. 2016).",
+      "agrees": true
+    },
+    "houbraken-2020/phialides": {
+      "found": true,
+      "value": "Genus description: irregularly branched conidiophores with phialides that have an inflated base and narrow abruptly to a thin neck; olive-brown conidia in chains",
+      "record": {
+        "structure": "conidiophores, phialides, conidia (genus level)"
+      },
+      "quote": "Paecilomyces is nowadays characterised by producing irregularly branched conidiophores bearing phialides with an inflated base and abruptly narrowing to a thin neck and producing olive-brown conidia in chains.",
+      "agrees": true
+    }
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "reader": "second reader (blind verifier agent, claude-opus-5-6)",
+  "read_at": "https://www.food.actapol.net/pub/4_3_2010.pdf",
+  "sets": {
+    "bernas-2010/composition": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "P. ostreatus, premium quality, from a specialist farm; frozen after soaking and blanching, stored 8 months; strain not stated",
+        "protein_method": "total nitrogen by AOAC [1995] × 4.38",
+        "nitrogen_factor": "4.38"
+      },
+      "rows": {
+        "protein": {
+          "value": 15.6,
+          "unit": "g/100 g",
+          "quote": "Using a conversion coefficient of 4.38, raw protein was calculated as 15.6 g/100 g dry matter in P. ostreatus"
+        },
+        "fat": {
+          "value": 4.34,
+          "unit": "g/100 g",
+          "quote": "Table 1, g/100 g dry matter: Crude fat | P. ostreatus | 4.34 ±0.08"
+        },
+        "carbohydrate": {
+          "value": 76.97,
+          "unit": "g/100 g",
+          "quote": "Table 1, g/100 g dry matter: Total carbohydrates | P. ostreatus | 76.97 ±0.62"
+        },
+        "ash": {
+          "value": 4.09,
+          "unit": "g/100 g",
+          "quote": "Table 1, g/100 g dry matter: Ash | P. ostreatus | 4.09 ±0.22"
+        }
+      }
+    },
+    "bernas-2010/aa-protein": {
+      "material": "fruiting_body",
+      "basis": "per_100g_protein",
+      "record": {
+        "strain_or_product": "P. ostreatus, premium quality, from a specialist farm; frozen after soaking and blanching, stored 8 months; strain not stated",
+        "hydrolysis_method": "6M HCl containing 0.5% phenol, 110°C, 24 h, under argon; sulphur amino acids after performic acid oxidation"
+      },
+      "rows": {
+        "alanine": {
+          "value": 6.35,
+          "unit": "g/100 g protein",
+          "quote": "Table 2: Alanine | P. ostreatus | 116.7 ±4.9 mg/100 g fresh matter | 6.35 ±0.06 g/100 g protein"
+        },
+        "arginine": {
+          "value": 8.08,
+          "unit": "g/100 g protein",
+          "quote": "Table 2: Arginine | P. ostreatus | 132.0 ±4.6 mg/100 g fresh matter | 8.08 ±0.33 g/100 g protein"
+        },
+        "glycine": {
+          "value": 4.51,
+          "unit": "g/100 g protein",
+          "quote": "Table 2: Glycine | P. ostreatus | 87.0 ±3.7 mg/100 g fresh matter | 4.51 ±0.04 g/100 g protein"
+        },
+        "proline": {
+          "value": 4.55,
+          "unit": "g/100 g protein",
+          "quote": "Table 2: Proline | P. ostreatus | 79.2 ±8.7 mg/100 g fresh matter | 4.55 ±0.40 g/100 g protein"
+        },
+        "serine": {
+          "value": 5.22,
+          "unit": "g/100 g protein",
+          "quote": "Table 2: Serine | P. ostreatus | 92.3 ±2.3 mg/100 g fresh matter | 5.22 ±0.05 g/100 g protein"
+        },
+        "cysteine": {
+          "value": 1.41,
+          "unit": "g/16 g protein",
+          "quote": "Table 3: Cysteine | P. ostreatus | 24.3 ±1.1 mg/100 g fresh matter | 1.41 ±0.02 g/16 g protein"
+        },
+        "histidine": {
+          "value": 2.9,
+          "unit": "g/16 g protein",
+          "quote": "Table 3: Histidine | P. ostreatus | 44.7 ±2.5 mg/100 g fresh matter | 2.90 ±0.20 g/16 g protein"
+        },
+        "isoleucine": {
+          "value": 4.49,
+          "unit": "g/16 g protein",
+          "quote": "Table 3: Isoleucine | P. ostreatus | 85.1 ±2.9 mg/100 g fresh matter | 4.49 ±0.05 g/16 g protein"
+        },
+        "leucine": {
+          "value": 8.49,
+          "unit": "g/16 g protein",
+          "quote": "Table 3: Leucine | P. ostreatus | 144.2 ±1.2 mg/100 g fresh matter | 8.49 ±0.08 g/16 g protein"
+        },
+        "lysine": {
+          "value": 6.77,
+          "unit": "g/16 g protein",
+          "quote": "Table 3: Lysine | P. ostreatus | 113.2 ±3.4 mg/100 g fresh matter | 6.77 ±0.24 g/16 g protein"
+        },
+        "methionine": {
+          "value": 2.42,
+          "unit": "g/16 g protein",
+          "quote": "Table 3: Methionine | P. ostreatus | 40.4 ±2.4 mg/100 g fresh matter | 2.42 ±0.03 g/16 g protein"
+        },
+        "phenylalanine": {
+          "value": 5.09,
+          "unit": "g/16 g protein",
+          "quote": "Table 3: Phenylalanine | P. ostreatus | 83.8 ±1.4 mg/100 g fresh matter | 5.09 ±0.10 g/16 g protein"
+        },
+        "threonine": {
+          "value": 5.3,
+          "unit": "g/16 g protein",
+          "quote": "Table 3: Threonine | P. ostreatus | 91.5 ±1.3 mg/100 g fresh matter | 5.30 ±0.13 g/16 g protein"
+        },
+        "tyrosine": {
+          "value": 4.13,
+          "unit": "g/16 g protein",
+          "quote": "Table 3: Tyrosine | P. ostreatus | 67.3 ±2.7 mg/100 g fresh matter | 4.13 ±0.04 g/16 g protein"
+        },
+        "valine": {
+          "value": 5.96,
+          "unit": "g/16 g protein",
+          "quote": "Table 3: Valine | P. ostreatus | 103.3 ±1.8 mg/100 g fresh matter | 5.96 ±0.06 g/16 g protein"
+        }
+      }
+    },
+    "bernas-2010/aa-fresh": {
+      "material": "fruiting_body",
+      "basis": "fresh_weight",
+      "record": {
+        "strain_or_product": "P. ostreatus, premium quality, from a specialist farm; frozen after soaking and blanching, stored 8 months; strain not stated",
+        "hydrolysis_method": "6M HCl containing 0.5% phenol, 110°C, 24 h, under argon; sulphur amino acids after performic acid oxidation"
+      },
+      "rows": {
+        "alanine": {
+          "value": 116.7,
+          "unit": "mg/100 g",
+          "quote": "Table 2: Alanine | P. ostreatus | 116.7 ±4.9 mg/100 g fresh matter | 6.35 ±0.06 g/100 g protein"
+        },
+        "arginine": {
+          "value": 132.0,
+          "unit": "mg/100 g",
+          "quote": "Table 2: Arginine | P. ostreatus | 132.0 ±4.6 mg/100 g fresh matter | 8.08 ±0.33 g/100 g protein"
+        },
+        "glycine": {
+          "value": 87.0,
+          "unit": "mg/100 g",
+          "quote": "Table 2: Glycine | P. ostreatus | 87.0 ±3.7 mg/100 g fresh matter | 4.51 ±0.04 g/100 g protein"
+        },
+        "proline": {
+          "value": 79.2,
+          "unit": "mg/100 g",
+          "quote": "Table 2: Proline | P. ostreatus | 79.2 ±8.7 mg/100 g fresh matter | 4.55 ±0.40 g/100 g protein"
+        },
+        "serine": {
+          "value": 92.3,
+          "unit": "mg/100 g",
+          "quote": "Table 2: Serine | P. ostreatus | 92.3 ±2.3 mg/100 g fresh matter | 5.22 ±0.05 g/100 g protein"
+        },
+        "cysteine": {
+          "value": 24.3,
+          "unit": "mg/100 g",
+          "quote": "Table 3: Cysteine | P. ostreatus | 24.3 ±1.1 mg/100 g fresh matter | 1.41 ±0.02 g/16 g protein"
+        },
+        "histidine": {
+          "value": 44.7,
+          "unit": "mg/100 g",
+          "quote": "Table 3: Histidine | P. ostreatus | 44.7 ±2.5 mg/100 g fresh matter | 2.90 ±0.20 g/16 g protein"
+        },
+        "isoleucine": {
+          "value": 85.1,
+          "unit": "mg/100 g",
+          "quote": "Table 3: Isoleucine | P. ostreatus | 85.1 ±2.9 mg/100 g fresh matter | 4.49 ±0.05 g/16 g protein"
+        },
+        "leucine": {
+          "value": 144.2,
+          "unit": "mg/100 g",
+          "quote": "Table 3: Leucine | P. ostreatus | 144.2 ±1.2 mg/100 g fresh matter | 8.49 ±0.08 g/16 g protein"
+        },
+        "lysine": {
+          "value": 113.2,
+          "unit": "mg/100 g",
+          "quote": "Table 3: Lysine | P. ostreatus | 113.2 ±3.4 mg/100 g fresh matter | 6.77 ±0.24 g/16 g protein"
+        },
+        "methionine": {
+          "value": 40.4,
+          "unit": "mg/100 g",
+          "quote": "Table 3: Methionine | P. ostreatus | 40.4 ±2.4 mg/100 g fresh matter | 2.42 ±0.03 g/16 g protein"
+        },
+        "phenylalanine": {
+          "value": 83.8,
+          "unit": "mg/100 g",
+          "quote": "Table 3: Phenylalanine | P. ostreatus | 83.8 ±1.4 mg/100 g fresh matter | 5.09 ±0.10 g/16 g protein"
+        },
+        "threonine": {
+          "value": 91.5,
+          "unit": "mg/100 g",
+          "quote": "Table 3: Threonine | P. ostreatus | 91.5 ±1.3 mg/100 g fresh matter | 5.30 ±0.13 g/16 g protein"
+        },
+        "tyrosine": {
+          "value": 67.3,
+          "unit": "mg/100 g",
+          "quote": "Table 3: Tyrosine | P. ostreatus | 67.3 ±2.7 mg/100 g fresh matter | 4.13 ±0.04 g/16 g protein"
+        },
+        "valine": {
+          "value": 103.3,
+          "unit": "mg/100 g",
+          "quote": "Table 3: Valine | P. ostreatus | 103.3 ±1.8 mg/100 g fresh matter | 5.96 ±0.06 g/16 g protein"
+        }
+      }
+    }
+  },
+  "facts": {
+    "bernas-2010/limiting": {
+      "found": true,
+      "value": "No limiting amino acids found",
+      "quote": "no limiting amino acids were found in either species",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    }
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "reader": "verifier (third independent reader)",
+  "read_at": "https://li01.tci-thaijo.org/index.php/anres/article/download/244974/167466",
+  "sets": {
+    "cuptapun-2010/nangrom-composition": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Nang Rom mushroom (Pleurotus sajorcaju), purchased from the Saphan Mai market in Bangkok; cleaned, washed, boiled for 10 min, dried in an oven at 60°C for 6 hr and ground",
+        "protein_method": "standard methods of AOAC (2000)",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "moisture": {
+          "value": 7.57,
+          "unit": "%",
+          "quote": "Table 1 Chemical composition (%) of mushrooms and casein: Nang Rom mushroom | Moisture 7.57 | Protein 21.22 | Fat 0.25 | Fiber 16.68 | Ash 3.09 | Carbohydrate 51.19"
+        },
+        "protein": {
+          "value": 21.22,
+          "unit": "%",
+          "quote": "Table 1 Chemical composition (%) of mushrooms and casein: Nang Rom mushroom | Moisture 7.57 | Protein 21.22 | Fat 0.25 | Fiber 16.68 | Ash 3.09 | Carbohydrate 51.19"
+        },
+        "fat": {
+          "value": 0.25,
+          "unit": "%",
+          "quote": "Table 1 Chemical composition (%) of mushrooms and casein: Nang Rom mushroom | Moisture 7.57 | Protein 21.22 | Fat 0.25 | Fiber 16.68 | Ash 3.09 | Carbohydrate 51.19"
+        },
+        "fibre": {
+          "value": 16.68,
+          "unit": "%",
+          "quote": "Table 1 Chemical composition (%) of mushrooms and casein: Nang Rom mushroom | Moisture 7.57 | Protein 21.22 | Fat 0.25 | Fiber 16.68 | Ash 3.09 | Carbohydrate 51.19"
+        },
+        "ash": {
+          "value": 3.09,
+          "unit": "%",
+          "quote": "Table 1 Chemical composition (%) of mushrooms and casein: Nang Rom mushroom | Moisture 7.57 | Protein 21.22 | Fat 0.25 | Fiber 16.68 | Ash 3.09 | Carbohydrate 51.19"
+        },
+        "carbohydrate": {
+          "value": 51.19,
+          "unit": "%",
+          "quote": "Table 1 Chemical composition (%) of mushrooms and casein: Nang Rom mushroom | Moisture 7.57 | Protein 21.22 | Fat 0.25 | Fiber 16.68 | Ash 3.09 | Carbohydrate 51.19"
+        }
+      }
+    },
+    "cuptapun-2010/nangrom-amino-acids": {
+      "material": "fruiting_body",
+      "basis": "per_g_protein",
+      "record": {
+        "strain_or_product": "Nang Rom mushroom (Pleurotus sajorcaju), purchased from the Saphan Mai market in Bangkok; cleaned, washed, boiled for 10 min, dried in an oven at 60°C for 6 hr and ground",
+        "hydrolysis_method": "hydrolysis not stated; high-performance liquid chromatography (HPLC), and the method described by Petritis et al. (2002)"
+      },
+      "rows": {
+        "isoleucine": {
+          "value": 38,
+          "unit": "mg/gm of protein",
+          "quote": "Table 2, Amino acid mg/gm of protein, Nang Rom mushroom: Isoleucine 38"
+        },
+        "leucine": {
+          "value": 57,
+          "unit": "mg/gm of protein",
+          "quote": "Table 2, Amino acid mg/gm of protein, Nang Rom mushroom: Leucine 57"
+        },
+        "lysine": {
+          "value": 40,
+          "unit": "mg/gm of protein",
+          "quote": "Table 2, Amino acid mg/gm of protein, Nang Rom mushroom: Lysine 40"
+        },
+        "methionine_cysteine": {
+          "value": 55,
+          "unit": "mg/gm of protein",
+          "quote": "Table 2, Amino acid mg/gm of protein, Nang Rom mushroom: Methionine+Cystine 55"
+        },
+        "phenylalanine_tyrosine": {
+          "value": 58,
+          "unit": "mg/gm of protein",
+          "quote": "Table 2, Amino acid mg/gm of protein, Nang Rom mushroom: Phenylalanine+Tyrosine 58"
+        },
+        "threonine": {
+          "value": 49,
+          "unit": "mg/gm of protein",
+          "quote": "Table 2, Amino acid mg/gm of protein, Nang Rom mushroom: Threonine 49"
+        },
+        "tryptophan": {
+          "value": 7,
+          "unit": "mg/gm of protein",
+          "quote": "Table 2, Amino acid mg/gm of protein, Nang Rom mushroom: Tryptophan 7 *(70)"
+        },
+        "valine": {
+          "value": 53,
+          "unit": "mg/gm of protein",
+          "quote": "Table 2, Amino acid mg/gm of protein, Nang Rom mushroom: Valine 53"
+        }
+      }
+    },
+    "cuptapun-2010/nangrom-pdcaas": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "Nang Rom mushroom (Pleurotus sajorcaju), purchased from the Saphan Mai market in Bangkok; cleaned, washed, boiled for 10 min, dried in an oven at 60°C for 6 hr and ground",
+        "reference_pattern": "Methods: FAO/WHO/UNU (1985) pattern for 2 - 5 year old child; the scores in Table 5 are calculated on the FAO/WHO 1972 standard printed in Table 2 (tryptophan 10 mg/g)",
+        "age_group": "2 - 5 year old child (Methods)",
+        "digestibility_method": "in vitro protein digestibility (IVPD), pH drop with a multienzyme mixture, modified from Hsu et al. (1977) and Satterlee et al. (1979)",
+        "subjects": "none (in vitro)",
+        "funding": "Kasetsart University Research and Development Institute (KURDI)"
+      },
+      "rows": {
+        "pdcaas": {
+          "value": 0.45,
+          "unit": "none",
+          "quote": "Table 7: Nang Rom mushroom | In-vitro digestibility (%) 63.61 ± 2.48b | Lowest uncorrected amino acid score 0.70 | PDCAAS 0.45b"
+        },
+        "amino_acid_score": {
+          "value": 0.7,
+          "unit": "none",
+          "quote": "Table 7: Nang Rom mushroom | In-vitro digestibility (%) 63.61 ± 2.48b | Lowest uncorrected amino acid score 0.70 | PDCAAS 0.45b"
+        },
+        "digestibility": {
+          "value": 63.61,
+          "unit": "%",
+          "sd": 2.48,
+          "quote": "Table 7: Nang Rom mushroom | In-vitro digestibility (%) 63.61 ± 2.48b | Lowest uncorrected amino acid score 0.70 | PDCAAS 0.45b"
+        }
+      }
+    },
+    "cuptapun-2010/nangrom-rat-assay": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "Nang Rom mushroom (Pleurotus sajorcaju), purchased from the Saphan Mai market in Bangkok; cleaned, washed, boiled for 10 min, dried in an oven at 60°C for 6 hr and ground",
+        "reference_pattern": "casein was the reference protein",
+        "age_group": "three-week-old weanling rats",
+        "digestibility_method": "true digestibility (TD) = (absorbed nitrogen/intake nitrogen) 100, nitrogen balance in rats, AOAC (2000)",
+        "subjects": "male Sprague-Dawley rats, eight per group, 28-day feeding period",
+        "funding": "Kasetsart University Research and Development Institute (KURDI)"
+      },
+      "rows": {
+        "protein_efficiency_ratio": {
+          "value": 1.13,
+          "unit": "none",
+          "sd": 0.5,
+          "quote": "Table 4: Nang Rom mushroom | C-PER 1.13 ± 0.50b | NPU 31.26 ± 3.49b | BV 71.94 ± 2.76b | TD 43.38 ± 3.47b (C-PER, corrected to 2.50 for casein)"
+        },
+        "net_protein_utilisation": {
+          "value": 31.26,
+          "unit": "%",
+          "sd": 3.49,
+          "quote": "Table 4: Nang Rom mushroom | C-PER 1.13 ± 0.50b | NPU 31.26 ± 3.49b | BV 71.94 ± 2.76b | TD 43.38 ± 3.47b"
+        },
+        "biological_value": {
+          "value": 71.94,
+          "unit": "%",
+          "sd": 2.76,
+          "quote": "Table 4: Nang Rom mushroom | C-PER 1.13 ± 0.50b | NPU 31.26 ± 3.49b | BV 71.94 ± 2.76b | TD 43.38 ± 3.47b"
+        },
+        "digestibility": {
+          "value": 43.38,
+          "unit": "%",
+          "sd": 3.47,
+          "quote": "Table 4: Nang Rom mushroom | C-PER 1.13 ± 0.50b | NPU 31.26 ± 3.49b | BV 71.94 ± 2.76b | TD 43.38 ± 3.47b"
+        }
+      }
+    }
+  },
+  "facts": {
+    "cuptapun-2010/nangrom-limiting": {
+      "found": true,
+      "value": "Tryptophan was the limiting amino acid (in all the mushroom samples, Nang Rom included): 7 mg/g of protein, chemical score 70, against the FAO/WHO 1972 value of 10. Uncorrected amino acid score 0.70, the lowest in the column. Material: whole mushroom bought at market, boiled 10 min, oven dried and ground.",
+      "quote": "The amino acid results showed that the protein contained nutritionally useful quantities of most of the essential amino acids, while tryptophan was the limiting amino acid in all the samples.",
+      "agrees": true
+    }
+  }
+}

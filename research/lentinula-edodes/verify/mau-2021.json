@@ -1,0 +1,744 @@
+{
+  "reader": "verifier (final reading of the wording); earlier reading of the numbers: verifier (second reader, blind)",
+  "read_at": "https://cjfs.agriculturejournals.cz/pdfs/cjf/2021/06/02.pdf",
+  "sets": {
+    "mau-2021/fresh-cap-composition": {
+      "material": "cap",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "small size of fresh good grade shiitake, purchased from a mushroom farm in Nantou, Taiwan; fresh caps (FC)",
+        "protein_method": "AACC International (2000) Approved Method 46-11.02",
+        "nitrogen_factor": "4.38"
+      },
+      "rows": {
+        "protein": {
+          "value": 18.5,
+          "unit": "%",
+          "sd": 0.2,
+          "quote": "Table 1, cap content, fresh: Protein 18.5 ± 0.2"
+        },
+        "fat": {
+          "value": 3.0,
+          "unit": "%",
+          "sd": 0.2,
+          "quote": "Table 1, cap content, fresh: Fat 3.0 ± 0.2"
+        },
+        "ash": {
+          "value": 6.2,
+          "unit": "%",
+          "sd": 0.2,
+          "quote": "Table 1, cap content, fresh: Ash 6.2 ± 0.2"
+        },
+        "carbohydrate": {
+          "value": 72.3,
+          "unit": "%",
+          "sd": 0.3,
+          "quote": "Table 1, cap content, fresh: Carbohydrate 72.3 ± 0.3"
+        }
+      },
+      "record_agrees": true
+    },
+    "mau-2021/fresh-cap-nucleotides": {
+      "material": "cap",
+      "basis": "dry_weight",
+      "record": {
+        "method": "5'-nucleotides following Tsai et al. (2007); EUC calculated with the addition equation of Yamaguchi et al. (1971); lyophilised powder"
+      },
+      "rows": {
+        "amp": {
+          "value": 1.93,
+          "unit": "mg/g",
+          "sd": 0.13,
+          "quote": "Table 5, cap content, fresh: 5'-AMP 1.93 ± 0.13"
+        },
+        "cmp": {
+          "value": 1.78,
+          "unit": "mg/g",
+          "sd": 0.03,
+          "quote": "Table 5, cap content, fresh: 5'-CMP 1.78 ± 0.03"
+        },
+        "gmp": {
+          "value": 1.76,
+          "unit": "mg/g",
+          "sd": 0.24,
+          "quote": "Table 5, cap content, fresh: 5'-GMP 1.76 ± 0.24"
+        },
+        "imp": {
+          "value": 0.53,
+          "unit": "mg/g",
+          "sd": 0.05,
+          "quote": "Table 5, cap content, fresh: 5'-IMP 0.53 ± 0.05"
+        },
+        "ump": {
+          "value": 1.56,
+          "unit": "mg/g",
+          "sd": 0.08,
+          "quote": "Table 5, cap content, fresh: 5'-UMP 1.56 ± 0.08"
+        },
+        "xmp": {
+          "value": 0.6,
+          "unit": "mg/g",
+          "sd": 0.01,
+          "quote": "Table 5, cap content, fresh: 5'-XMP 0.60 ± 0.01"
+        },
+        "equivalent_umami_concentration": {
+          "value": 315.0,
+          "unit": "g MSG/100 g",
+          "sd": 36.0,
+          "quote": "Table 5, cap content, fresh: EUC (g MSG 100 g–1 sample) 315 ± 36"
+        }
+      },
+      "record_agrees": true
+    },
+    "mau-2021/fresh-cap-minerals": {
+      "material": "cap",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "small size of fresh good grade shiitake, purchased from a mushroom farm in Nantou, Taiwan; fresh caps (FC)",
+        "protein_method": "AACC International (2000) Approved Method 46-11.02",
+        "nitrogen_factor": "4.38"
+      },
+      "rows": {
+        "calcium": {
+          "value": 141.0,
+          "unit": "mg/kg",
+          "sd": 5.0,
+          "quote": "Table 2, cap content, fresh: Ca 141.0 ± 5"
+        },
+        "magnesium": {
+          "value": 918.0,
+          "unit": "mg/kg",
+          "sd": 5.0,
+          "quote": "Table 2, cap content, fresh: Mg 918.0 ± 5"
+        },
+        "potassium": {
+          "value": 15325.0,
+          "unit": "mg/kg",
+          "sd": 123.0,
+          "quote": "Table 2, cap content, fresh: K 15325.0 ± 123"
+        },
+        "sodium": {
+          "value": 89.0,
+          "unit": "mg/kg",
+          "sd": 4.4,
+          "quote": "Table 2, cap content, fresh: Na 89.0 ± 4.4"
+        },
+        "iron": {
+          "value": 7.87,
+          "unit": "mg/kg",
+          "sd": 0.19,
+          "quote": "Table 2, cap content, fresh: Fe 7.87 ± 0.19"
+        },
+        "zinc": {
+          "value": 66.7,
+          "unit": "mg/kg",
+          "sd": 3.2,
+          "quote": "Table 2, cap content, fresh: Zn 66.70 ± 3.2"
+        }
+      },
+      "record_agrees": true
+    },
+    "mau-2021/fresh-cap-free-amino-acids": {
+      "material": "cap",
+      "basis": "dry_weight",
+      "record": {
+        "method": "free amino acids, following the methods used in Hou et al. (2018); lyophilised powder"
+      },
+      "rows": {
+        "histidine": {
+          "value": 0.61,
+          "unit": "mg/g",
+          "sd": 0.06,
+          "quote": "Table 4, cap content, fresh: Histidine 0.61 ± 0.06"
+        },
+        "isoleucine": {
+          "value": 0.44,
+          "unit": "mg/g",
+          "sd": 0.03,
+          "quote": "Table 4, cap content, fresh: Isoleucine 0.44 ± 0.03"
+        },
+        "leucine": {
+          "value": 0.64,
+          "unit": "mg/g",
+          "sd": 0.01,
+          "quote": "Table 4, cap content, fresh: Leucine 0.64 ± 0.01"
+        },
+        "lysine": {
+          "value": 1.77,
+          "unit": "mg/g",
+          "sd": 0.16,
+          "quote": "Table 4, cap content, fresh: Lysine 1.77 ± 0.16"
+        },
+        "methionine": {
+          "value": 5.14,
+          "unit": "mg/g",
+          "sd": 0.09,
+          "quote": "Table 4, cap content, fresh: Methionine 5.14 ± 0.09"
+        },
+        "phenylalanine": {
+          "value": 0.49,
+          "unit": "mg/g",
+          "sd": 0.05,
+          "quote": "Table 4, cap content, fresh: Phenylalanine 0.49 ± 0.05"
+        },
+        "threonine": {
+          "value": 2.47,
+          "unit": "mg/g",
+          "sd": 0.08,
+          "quote": "Table 4, cap content, fresh: Threonine 2.47 ± 0.08"
+        },
+        "tryptophan": {
+          "value": 0.27,
+          "unit": "mg/g",
+          "sd": 0.03,
+          "quote": "Table 4, cap content, fresh: Tryptophan 0.27 ± 0.03"
+        },
+        "valine": {
+          "value": 2.06,
+          "unit": "mg/g",
+          "sd": 0.04,
+          "quote": "Table 4, cap content, fresh: Valine 2.06 ± 0.04"
+        },
+        "alanine": {
+          "value": 3.55,
+          "unit": "mg/g",
+          "sd": 0.15,
+          "quote": "Table 4, cap content, fresh: Alanine 3.55 ± 0.15"
+        },
+        "arginine": {
+          "value": 4.09,
+          "unit": "mg/g",
+          "sd": 0.11,
+          "quote": "Table 4, cap content, fresh: Arginine 4.09 ± 0.11"
+        },
+        "asparagine": {
+          "value": 1.4,
+          "unit": "mg/g",
+          "sd": 0.06,
+          "quote": "Table 4, cap content, fresh: Asparagine 1.40 ± 0.06"
+        },
+        "aspartic_acid": {
+          "value": 0.66,
+          "unit": "mg/g",
+          "sd": 0.01,
+          "quote": "Table 4, cap content, fresh: Aspartic acid 0.66 ± 0.01"
+        },
+        "cystine": {
+          "value": null,
+          "text": "not detected",
+          "unit": "mg/g",
+          "quote": "Table 4, cap content, fresh: Cystine nd"
+        },
+        "glutamic_acid": {
+          "value": 4.83,
+          "unit": "mg/g",
+          "sd": 0.08,
+          "quote": "Table 4, cap content, fresh: Glutamic acid 4.83 ± 0.08"
+        },
+        "glutamine": {
+          "value": 5.3,
+          "unit": "mg/g",
+          "sd": 0.13,
+          "quote": "Table 4, cap content, fresh: Glutamine 5.30 ± 0.13"
+        },
+        "glycine": {
+          "value": 1.33,
+          "unit": "mg/g",
+          "sd": 0.02,
+          "quote": "Table 4, cap content, fresh: Glycine 1.33 ± 0.02"
+        },
+        "proline": {
+          "value": 0.58,
+          "unit": "mg/g",
+          "sd": 0.01,
+          "quote": "Table 4, cap content, fresh: Proline 0.58 ± 0.01"
+        },
+        "serine": {
+          "value": 1.46,
+          "unit": "mg/g",
+          "sd": 0.04,
+          "quote": "Table 4, cap content, fresh: Serine 1.46 ± 0.04"
+        },
+        "tyrosine": {
+          "value": 0.8,
+          "unit": "mg/g",
+          "sd": 0.07,
+          "quote": "Table 4, cap content, fresh: Tyrosine 0.80 ± 0.07"
+        }
+      },
+      "record_agrees": true
+    },
+    "mau-2021/blanched-cap-composition": {
+      "material": "cap",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "small size of fresh good grade shiitake, purchased from a mushroom farm in Nantou, Taiwan; caps blanched 5 min in boiling water (98 ± 2 °C), 1:5 (BC)",
+        "protein_method": "AACC International (2000) Approved Method 46-11.02",
+        "nitrogen_factor": "4.38"
+      },
+      "rows": {
+        "protein": {
+          "value": 16.3,
+          "unit": "%",
+          "sd": 0.9,
+          "quote": "Table 1, cap content, blanched: Protein 16.3 ± 0.9"
+        },
+        "fat": {
+          "value": 2.6,
+          "unit": "%",
+          "quote": "Table 1, cap content, blanched: Fat 2.6 ± <0.1"
+        },
+        "ash": {
+          "value": 3.7,
+          "unit": "%",
+          "sd": 0.2,
+          "quote": "Table 1, cap content, blanched: Ash 3.7 ± 0.2"
+        },
+        "carbohydrate": {
+          "value": 77.4,
+          "unit": "%",
+          "sd": 0.7,
+          "quote": "Table 1, cap content, blanched: Carbohydrate 77.4 ± 0.7"
+        }
+      },
+      "record_agrees": true
+    },
+    "mau-2021/blanched-cap-nucleotides": {
+      "material": "cap",
+      "basis": "dry_weight",
+      "record": {
+        "method": "5'-nucleotides following Tsai et al. (2007); EUC calculated with the addition equation of Yamaguchi et al. (1971); lyophilised powder"
+      },
+      "rows": {
+        "amp": {
+          "value": 0.58,
+          "unit": "mg/g",
+          "sd": 0.01,
+          "quote": "Table 5, cap content, blanched: 5'-AMP 0.58 ± 0.01"
+        },
+        "cmp": {
+          "value": 1.21,
+          "unit": "mg/g",
+          "sd": 0.01,
+          "quote": "Table 5, cap content, blanched: 5'-CMP 1.21 ± 0.01"
+        },
+        "gmp": {
+          "value": 0.13,
+          "unit": "mg/g",
+          "sd": 0.01,
+          "quote": "Table 5, cap content, blanched: 5'-GMP 0.13 ± 0.01"
+        },
+        "imp": {
+          "value": 0.44,
+          "unit": "mg/g",
+          "sd": 0.01,
+          "quote": "Table 5, cap content, blanched: 5'-IMP 0.44 ± 0.01"
+        },
+        "ump": {
+          "value": 0.28,
+          "unit": "mg/g",
+          "sd": 0.02,
+          "quote": "Table 5, cap content, blanched: 5'-UMP 0.28 ± 0.02"
+        },
+        "xmp": {
+          "value": 0.23,
+          "unit": "mg/g",
+          "sd": 0.01,
+          "quote": "Table 5, cap content, blanched: 5'-XMP 0.23 ± 0.01"
+        },
+        "equivalent_umami_concentration": {
+          "value": 30.4,
+          "unit": "g MSG/100 g",
+          "sd": 0.7,
+          "quote": "Table 5, cap content, blanched: EUC (g MSG 100 g–1 sample) 30.4 ± 0.7"
+        }
+      },
+      "record_agrees": true
+    },
+    "mau-2021/fresh-stem-composition": {
+      "material": "stem",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "small size of fresh good grade shiitake, purchased from a mushroom farm in Nantou, Taiwan; fresh stipes (FS)",
+        "protein_method": "AACC International (2000) Approved Method 46-11.02",
+        "nitrogen_factor": "4.38"
+      },
+      "rows": {
+        "protein": {
+          "value": 15.5,
+          "unit": "%",
+          "sd": 0.4,
+          "quote": "Table 1, stipe content, fresh: Protein 15.5 ± 0.4"
+        },
+        "fat": {
+          "value": 2.6,
+          "unit": "%",
+          "sd": 0.1,
+          "quote": "Table 1, stipe content, fresh: Fat 2.6 ± 0.1"
+        },
+        "ash": {
+          "value": 4.3,
+          "unit": "%",
+          "sd": 0.1,
+          "quote": "Table 1, stipe content, fresh: Ash 4.3 ± 0.1"
+        },
+        "carbohydrate": {
+          "value": 77.6,
+          "unit": "%",
+          "sd": 0.5,
+          "quote": "Table 1, stipe content, fresh: Carbohydrate 77.6 ± 0.5"
+        }
+      },
+      "record_agrees": true
+    },
+    "mau-2021/fresh-stem-nucleotides": {
+      "material": "stem",
+      "basis": "dry_weight",
+      "record": {
+        "method": "5'-nucleotides following Tsai et al. (2007); EUC calculated with the addition equation of Yamaguchi et al. (1971); lyophilised powder"
+      },
+      "rows": {
+        "amp": {
+          "value": 1.36,
+          "unit": "mg/g",
+          "sd": 0.14,
+          "quote": "Table 5, stipe content, fresh: 5'-AMP 1.36 ± 0.14"
+        },
+        "cmp": {
+          "value": 1.18,
+          "unit": "mg/g",
+          "sd": 0.04,
+          "quote": "Table 5, stipe content, fresh: 5'-CMP 1.18 ± 0.04"
+        },
+        "gmp": {
+          "value": 1.14,
+          "unit": "mg/g",
+          "sd": 0.15,
+          "quote": "Table 5, stipe content, fresh: 5'-GMP 1.14 ± 0.15"
+        },
+        "imp": {
+          "value": 0.31,
+          "unit": "mg/g",
+          "sd": 0.01,
+          "quote": "Table 5, stipe content, fresh: 5'-IMP 0.31 ± 0.01"
+        },
+        "ump": {
+          "value": 0.73,
+          "unit": "mg/g",
+          "sd": 0.19,
+          "quote": "Table 5, stipe content, fresh: 5'-UMP 0.73 ± 0.19"
+        },
+        "xmp": {
+          "value": 0.42,
+          "unit": "mg/g",
+          "sd": 0.02,
+          "quote": "Table 5, stipe content, fresh: 5'-XMP 0.42 ± 0.02"
+        },
+        "equivalent_umami_concentration": {
+          "value": 106.0,
+          "unit": "g MSG/100 g",
+          "sd": 6.0,
+          "quote": "Table 5, stipe content, fresh: EUC (g MSG 100 g–1 sample) 106 ± 6"
+        }
+      },
+      "record_agrees": true
+    },
+    "mau-2021/fresh-stem-minerals": {
+      "material": "stem",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "small size of fresh good grade shiitake, purchased from a mushroom farm in Nantou, Taiwan; fresh stipes (FS)",
+        "protein_method": "AACC International (2000) Approved Method 46-11.02",
+        "nitrogen_factor": "4.38"
+      },
+      "rows": {
+        "calcium": {
+          "value": 158.0,
+          "unit": "mg/kg",
+          "sd": 6.0,
+          "quote": "Table 2, stipe content, fresh: Ca 158.0 ± 6"
+        },
+        "magnesium": {
+          "value": 788.0,
+          "unit": "mg/kg",
+          "sd": 31.0,
+          "quote": "Table 2, stipe content, fresh: Mg 788.0 ± 31"
+        },
+        "potassium": {
+          "value": 12177.0,
+          "unit": "mg/kg",
+          "sd": 456.0,
+          "quote": "Table 2, stipe content, fresh: K 12177.0 ± 456"
+        },
+        "sodium": {
+          "value": 49.8,
+          "unit": "mg/kg",
+          "sd": 2.5,
+          "quote": "Table 2, stipe content, fresh: Na 49.8 ± 2.5"
+        },
+        "iron": {
+          "value": 7.77,
+          "unit": "mg/kg",
+          "sd": 0.37,
+          "quote": "Table 2, stipe content, fresh: Fe 7.77 ± 0.37"
+        },
+        "zinc": {
+          "value": 56.0,
+          "unit": "mg/kg",
+          "sd": 2.3,
+          "quote": "Table 2, stipe content, fresh: Zn 56.00 ± 2.3"
+        }
+      },
+      "record_agrees": true
+    },
+    "mau-2021/fresh-stem-free-amino-acids": {
+      "material": "stem",
+      "basis": "dry_weight",
+      "record": {
+        "method": "free amino acids, following the methods used in Hou et al. (2018); lyophilised powder"
+      },
+      "rows": {
+        "histidine": {
+          "value": 0.45,
+          "unit": "mg/g",
+          "sd": 0.02,
+          "quote": "Table 4, stipe content, fresh: Histidine 0.45 ± 0.02"
+        },
+        "isoleucine": {
+          "value": 1.0,
+          "unit": "mg/g",
+          "sd": 0.03,
+          "quote": "Table 4, stipe content, fresh: Isoleucine 1.00 ± 0.03"
+        },
+        "leucine": {
+          "value": 1.54,
+          "unit": "mg/g",
+          "sd": 0.07,
+          "quote": "Table 4, stipe content, fresh: Leucine 1.54 ± 0.07"
+        },
+        "lysine": {
+          "value": 1.68,
+          "unit": "mg/g",
+          "sd": 0.01,
+          "quote": "Table 4, stipe content, fresh: Lysine 1.68 ± 0.01"
+        },
+        "methionine": {
+          "value": null,
+          "text": "not detected",
+          "unit": "mg/g",
+          "quote": "Table 4, stipe content, fresh: Methionine nd"
+        },
+        "phenylalanine": {
+          "value": 0.83,
+          "unit": "mg/g",
+          "sd": 0.03,
+          "quote": "Table 4, stipe content, fresh: Phenylalanine 0.83 ± 0.03"
+        },
+        "threonine": {
+          "value": 2.21,
+          "unit": "mg/g",
+          "sd": 0.22,
+          "quote": "Table 4, stipe content, fresh: Threonine 2.21 ± 0.22"
+        },
+        "tryptophan": {
+          "value": 3.48,
+          "unit": "mg/g",
+          "sd": 0.27,
+          "quote": "Table 4, stipe content, fresh: Tryptophan 3.48 ± 0.27"
+        },
+        "valine": {
+          "value": 2.04,
+          "unit": "mg/g",
+          "sd": 0.07,
+          "quote": "Table 4, stipe content, fresh: Valine 2.04 ± 0.07"
+        },
+        "alanine": {
+          "value": 3.65,
+          "unit": "mg/g",
+          "sd": 0.08,
+          "quote": "Table 4, stipe content, fresh: Alanine 3.65 ± 0.08"
+        },
+        "arginine": {
+          "value": 3.09,
+          "unit": "mg/g",
+          "sd": 0.2,
+          "quote": "Table 4, stipe content, fresh: Arginine 3.09 ± 0.20"
+        },
+        "asparagine": {
+          "value": 1.15,
+          "unit": "mg/g",
+          "sd": 0.05,
+          "quote": "Table 4, stipe content, fresh: Asparagine 1.15 ± 0.05"
+        },
+        "aspartic_acid": {
+          "value": 0.42,
+          "unit": "mg/g",
+          "sd": 0.03,
+          "quote": "Table 4, stipe content, fresh: Aspartic acid 0.42 ± 0.03"
+        },
+        "cystine": {
+          "value": null,
+          "text": "not detected",
+          "unit": "mg/g",
+          "quote": "Table 4, stipe content, fresh: Cystine nd"
+        },
+        "glutamic_acid": {
+          "value": 2.5,
+          "unit": "mg/g",
+          "sd": 0.09,
+          "quote": "Table 4, stipe content, fresh: Glutamic acid 2.50 ± 0.09"
+        },
+        "glutamine": {
+          "value": 8.69,
+          "unit": "mg/g",
+          "sd": 0.14,
+          "quote": "Table 4, stipe content, fresh: Glutamine 8.69 ± 0.14"
+        },
+        "glycine": {
+          "value": 1.7,
+          "unit": "mg/g",
+          "sd": 0.01,
+          "quote": "Table 4, stipe content, fresh: Glycine 1.70 ± 0.01"
+        },
+        "proline": {
+          "value": 0.42,
+          "unit": "mg/g",
+          "sd": 0.01,
+          "quote": "Table 4, stipe content, fresh: Proline 0.42 ± 0.01"
+        },
+        "serine": {
+          "value": 1.42,
+          "unit": "mg/g",
+          "sd": 0.12,
+          "quote": "Table 4, stipe content, fresh: Serine 1.42 ± 0.12"
+        },
+        "tyrosine": {
+          "value": null,
+          "text": "not detected",
+          "unit": "mg/g",
+          "quote": "Table 4, stipe content, fresh: Tyrosine nd"
+        }
+      },
+      "record_agrees": true
+    },
+    "mau-2021/blanched-stem-composition": {
+      "material": "stem",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "small size of fresh good grade shiitake, purchased from a mushroom farm in Nantou, Taiwan; stipes blanched 5 min in boiling water (98 ± 2 °C), 1:5 (BS)",
+        "protein_method": "AACC International (2000) Approved Method 46-11.02",
+        "nitrogen_factor": "4.38"
+      },
+      "rows": {
+        "protein": {
+          "value": 14.6,
+          "unit": "%",
+          "quote": "Table 1, stipe content, blanched: Protein 14.6 ± <0.1"
+        },
+        "fat": {
+          "value": 2.1,
+          "unit": "%",
+          "sd": 0.1,
+          "quote": "Table 1, stipe content, blanched: Fat 2.1 ± 0.1"
+        },
+        "ash": {
+          "value": 3.4,
+          "unit": "%",
+          "sd": 0.2,
+          "quote": "Table 1, stipe content, blanched: Ash 3.4 ± 0.2"
+        },
+        "carbohydrate": {
+          "value": 79.9,
+          "unit": "%",
+          "sd": 0.1,
+          "quote": "Table 1, stipe content, blanched: Carbohydrate 79.9 ± 0.1"
+        }
+      },
+      "record_agrees": true
+    },
+    "mau-2021/blanched-stem-nucleotides": {
+      "material": "stem",
+      "basis": "dry_weight",
+      "record": {
+        "method": "5'-nucleotides following Tsai et al. (2007); EUC calculated with the addition equation of Yamaguchi et al. (1971); lyophilised powder"
+      },
+      "rows": {
+        "amp": {
+          "value": 0.8,
+          "unit": "mg/g",
+          "sd": 0.05,
+          "quote": "Table 5, stipe content, blanched: 5'-AMP 0.80 ± 0.05"
+        },
+        "cmp": {
+          "value": 0.62,
+          "unit": "mg/g",
+          "sd": 0.06,
+          "quote": "Table 5, stipe content, blanched: 5'-CMP 0.62 ± 0.06"
+        },
+        "gmp": {
+          "value": 0.76,
+          "unit": "mg/g",
+          "sd": 0.09,
+          "quote": "Table 5, stipe content, blanched: 5'-GMP 0.76 ± 0.09"
+        },
+        "imp": {
+          "value": 0.18,
+          "unit": "mg/g",
+          "quote": "Table 5, stipe content, blanched: 5'-IMP 0.18 ± <0.01"
+        },
+        "ump": {
+          "value": 0.68,
+          "unit": "mg/g",
+          "sd": 0.01,
+          "quote": "Table 5, stipe content, blanched: 5'-UMP 0.68 ± 0.01"
+        },
+        "xmp": {
+          "value": 0.16,
+          "unit": "mg/g",
+          "sd": 0.03,
+          "quote": "Table 5, stipe content, blanched: 5'-XMP 0.16 ± 0.03"
+        },
+        "equivalent_umami_concentration": {
+          "value": 56.3,
+          "unit": "g MSG/100 g",
+          "sd": 4.2,
+          "quote": "Table 5, stipe content, blanched: EUC (g MSG 100 g–1 sample) 56.3 ± 4.2"
+        }
+      },
+      "record_agrees": true
+    },
+    "mau-2021/fresh-size": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "small size of fresh good grade shiitake, purchased from a mushroom farm in Nantou, Taiwan",
+        "conditions": "fresh, caps and stipes separated with scissors; n = 326",
+        "method": "calliper (500-196-20; Mitutoyo, Kanagawa, Japan)"
+      },
+      "rows": {
+        "cap_diameter": {
+          "value": 38.37,
+          "unit": "mm",
+          "quote": "The 96.62% of the FC (average 38.37 mm) falls within 30–50 mm diameter criteria (Figure 1). The thickness of FC (average 12.08 mm) accounts for 92.03% in the range of 8–16 mm."
+        },
+        "cap_thickness": {
+          "value": 12.08,
+          "unit": "mm",
+          "quote": "The 96.62% of the FC (average 38.37 mm) falls within 30–50 mm diameter criteria (Figure 1). The thickness of FC (average 12.08 mm) accounts for 92.03% in the range of 8–16 mm."
+        },
+        "stem_diameter": {
+          "value": 11.27,
+          "unit": "mm",
+          "quote": "The average diameter, length and weight of the FS are 11.27 mm, 21.19 mm, and 1.64 g, respectively (Figure 2)."
+        },
+        "stem_length": {
+          "value": 21.19,
+          "unit": "mm",
+          "quote": "The average diameter, length and weight of the FS are 11.27 mm, 21.19 mm, and 1.64 g, respectively (Figure 2)."
+        }
+      },
+      "record_agrees": true
+    }
+  },
+  "facts": {}
+}

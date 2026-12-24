@@ -1,0 +1,159 @@
+{
+ "source": {
+  "id": "lv-2024-soup",
+  "kind": "journal",
+  "authors": "Lv Y, Bai X, Zhao H, Xu Y, Li J, Li X",
+  "year": 2024,
+  "title": "Flavor characteristics of large yellow croaker soup served with different dried edible fungi",
+  "venue": "Food Chemistry: X 21:101059",
+  "doi": "10.1016/j.fochx.2023.101059",
+  "url": "https://doi.org/10.1016/j.fochx.2023.101059",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10825316/fullTextXML",
+  "funding": "Liaoning Province Education Department (LJKZZ20220119); Institute of Ocean Research, Bohai University (BDHYYJY2023006)"
+ },
+ "sets": [
+  {
+   "id": "lv-2024-soup/soup-with-mushroom",
+   "kind": "taste_compounds",
+   "material": "test_product",
+   "basis": "fresh_weight",
+   "locator": "Table 1, column ABFS",
+   "record": {
+    "method": "Nucleotides by HPLC, free amino acids by amino acid analyser; umami concentration calculated from them, not tasted",
+    "preparation": "Large yellow croaker, water and 0.3% salt boiled for 1 h with Agaricus blazei at 4% of the fish weight"
+   },
+   "rows": [
+    {
+     "key": "gmp",
+     "value": 2.27,
+     "unit": "mg/100 g",
+     "sd": 0.01,
+     "quote": "GMP | 2.88 ± 0.07c | 2.79 ± 0.02c | 2.84 ± 0.04c | 2.27 ± 0.01d | 3.18 ± 0.09a | 3.08 ± 0.03b"
+    },
+    {
+     "key": "imp",
+     "value": 6.72,
+     "unit": "mg/100 g",
+     "sd": 0.0,
+     "quote": "IMP | 4.81 ± 0.01d | 5.18 ± 0.01c | 6.43 ± 0.02bc | 6.72 ± 0.00b | 7.60 ± 0.01a | 6.26 ± 0.00bc"
+    },
+    {
+     "key": "amp",
+     "value": 1.33,
+     "unit": "mg/100 g",
+     "sd": 0.0,
+     "quote": "AMP | 1.16 ± 0.05e | 1.35 ± 0.01bc | 1.38 ± 0.00b | 1.33 ± 0.00c | 1.46 ± 0.06a | 1.25 ± 0.06d"
+    },
+    {
+     "key": "aspartic_acid",
+     "value": 5.68,
+     "unit": "mg/100 g",
+     "sd": 0.4,
+     "quote": "Asp | 2.44 ± 0.12c | 3.92 ± 0.33b | 3.92 ± 0.27b | 5.68 ± 0.40ab | 5.92 ± 0.62a | 2.64 ± 0.22c"
+    },
+    {
+     "key": "glutamic_acid",
+     "value": 39.48,
+     "unit": "mg/100 g",
+     "sd": 1.36,
+     "quote": "Glu | 19.24 ± 1.28d | 30.44 ± 1.14c | 37.08 ± 1.07b | 39.48 ± 1.36b | 44.00 ± 1.47a | 22.52 ± 1.20d"
+    },
+    {
+     "key": "equivalent_umami_concentration",
+     "value": 0.63,
+     "unit": "g MSG/100 g",
+     "sd": 0.04,
+     "quote": "EUC(g MSG/100 g) | 0.30 ± 0.02d | 0.50 ± 0.09bc | 0.64 ± 0.02b | 0.63 ± 0.04b | 0.87 ± 0.00a | 0.40 ± 0.01c"
+    }
+   ]
+  },
+  {
+   "id": "lv-2024-soup/plain-soup",
+   "kind": "taste_compounds",
+   "material": "test_product",
+   "basis": "fresh_weight",
+   "locator": "Table 1, column BFS",
+   "record": {
+    "method": "Nucleotides by HPLC, free amino acids by amino acid analyser; umami concentration calculated from them, not tasted",
+    "preparation": "Large yellow croaker, water and 0.3% salt boiled for 1 h, no mushroom (control)"
+   },
+   "rows": [
+    {
+     "key": "gmp",
+     "value": 2.88,
+     "unit": "mg/100 g",
+     "sd": 0.07,
+     "quote": "GMP | 2.88 ± 0.07c | 2.79 ± 0.02c | 2.84 ± 0.04c | 2.27 ± 0.01d | 3.18 ± 0.09a | 3.08 ± 0.03b"
+    },
+    {
+     "key": "imp",
+     "value": 4.81,
+     "unit": "mg/100 g",
+     "sd": 0.01,
+     "quote": "IMP | 4.81 ± 0.01d | 5.18 ± 0.01c | 6.43 ± 0.02bc | 6.72 ± 0.00b | 7.60 ± 0.01a | 6.26 ± 0.00bc"
+    },
+    {
+     "key": "amp",
+     "value": 1.16,
+     "unit": "mg/100 g",
+     "sd": 0.05,
+     "quote": "AMP | 1.16 ± 0.05e | 1.35 ± 0.01bc | 1.38 ± 0.00b | 1.33 ± 0.00c | 1.46 ± 0.06a | 1.25 ± 0.06d"
+    },
+    {
+     "key": "aspartic_acid",
+     "value": 2.44,
+     "unit": "mg/100 g",
+     "sd": 0.12,
+     "quote": "Asp | 2.44 ± 0.12c | 3.92 ± 0.33b | 3.92 ± 0.27b | 5.68 ± 0.40ab | 5.92 ± 0.62a | 2.64 ± 0.22c"
+    },
+    {
+     "key": "glutamic_acid",
+     "value": 19.24,
+     "unit": "mg/100 g",
+     "sd": 1.28,
+     "quote": "Glu | 19.24 ± 1.28d | 30.44 ± 1.14c | 37.08 ± 1.07b | 39.48 ± 1.36b | 44.00 ± 1.47a | 22.52 ± 1.20d"
+    },
+    {
+     "key": "equivalent_umami_concentration",
+     "value": 0.3,
+     "unit": "g MSG/100 g",
+     "sd": 0.02,
+     "quote": "EUC(g MSG/100 g) | 0.30 ± 0.02d | 0.50 ± 0.09bc | 0.64 ± 0.02b | 0.63 ± 0.04b | 0.87 ± 0.00a | 0.40 ± 0.01c"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "lv-2024-soup/soup",
+   "field": "analogue_study",
+   "value": "Fish soup cooked with Agaricus blazei",
+   "record": {
+    "product_type": "fish soup",
+    "form_used": "dried mushroom, soaked for 10 min",
+    "inclusion_level": "4% of the weight of fish",
+    "main_result": "20 trained tasters rated it the least satisfactory of six soups, above all for umami and smell"
+   },
+   "quote": "while that of ABFS showed that it was the least satisfactory of all samples, particularly in terms of “umami” and “smell”.",
+   "locator": "Section on sensory evaluation, results"
+  },
+  {
+   "id": "lv-2024-soup/benzaldehyde",
+   "field": "aroma_compound",
+   "value": "Benzaldehyde (bitter almond): fish soup made with Agaricus blazei had far more than soups made with other mushrooms",
+   "record": {
+    "material": "test_product",
+    "method": "GC-IMS"
+   },
+   "quote": "On the other hand, large amounts of furfural, benzaldehyde, heptanal and nonanal were found in the case of ABFS, with the levels largely exceeding those present in other edible fungi fish soups. Benzaldehyde, with its bitter almond flavor, is a characteristic flavor compound of Agaricus blazei (Stijve, Amazonas, & Giller, 2002)",
+   "locator": "Results, aldehydes"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Sensory scores",
+   "why": "Shown only as a graph"
+  }
+ ]
+}

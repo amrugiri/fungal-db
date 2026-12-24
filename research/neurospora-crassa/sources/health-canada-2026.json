@@ -1,0 +1,60 @@
+{
+ "source": {
+  "id": "health-canada-2026",
+  "kind": "regulatory",
+  "authors": "Health Canada",
+  "year": 2026,
+  "title": "Novel food information: Rhiza mycoprotein – A non-viable dehydrated mycelium biomass of Neurospora crassa strain BSTR26",
+  "venue": "Health Canada, novel foods, page dated 2026-09-14",
+  "doi": null,
+  "url": "https://www.canada.ca/en/health-canada/services/food-nutrition/genetically-modified-foods-other-novel-foods/approved-products/rhiza-mycoprotein/document.html",
+  "access": "full_text",
+  "read_at": "https://www.canada.ca/en/health-canada/services/food-nutrition/genetically-modified-foods-other-novel-foods/approved-products/rhiza-mycoprotein/document.html",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "health-canada-2026/approval",
+   "field": "approval",
+   "value": "Health Canada has no objection to the food use of Rhiza Mycoprotein",
+   "record": {
+    "jurisdiction": "Canada",
+    "identifier": "not stated",
+    "date": "not stated; the page is dated 2026-09-14",
+    "outcome_words": "it has no objection to the food use of Rhiza Mycoprotein",
+    "strain_or_product": "Rhiza Mycoprotein, N. crassa strain BSTR26, The Better Meat Co."
+   },
+   "quote": "Health Canada has notified The Better Meat Co. that it has no objection to the food use of Rhiza Mycoprotein.",
+   "locator": "Background"
+  },
+  {
+   "id": "health-canada-2026/novel",
+   "field": "regulatory_note",
+   "value": "Health Canada treated Rhiza Mycoprotein as a novel food, because it has no history of safe use as a food",
+   "record": {
+    "jurisdiction": "Canada",
+    "identifier": "Food and Drug Regulations, Division 28 of Part B",
+    "date": "not stated; the page is dated 2026-09-14",
+    "outcome_words": "considered a novel food",
+    "strain_or_product": "Rhiza Mycoprotein, N. crassa strain BSTR26"
+   },
+   "quote": "Rhiza Mycoprotein is considered a novel food under the following part of the definition of novel foods: \"a) a substance, including a microorganism, that does not have a history of safe use as a food\".",
+   "locator": "Introduction"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "PDCAAS of 89",
+   "why": "Calculated by the company; the page names no reference pattern or method. The laboratory reports in GRN 1117 are recorded instead."
+  },
+  {
+   "what": "45% protein, 38% carbohydrate, 30% fibre, 7% moisture, 3.6% fat, 7% ash",
+   "why": "Rounded averages of the same three batches as GRN 1117. The page says \"on a dry basis\" yet counts 7% moisture."
+  },
+  {
+   "what": "First identified in 1843 as Monilia sitophila",
+   "why": "That name belongs to N. sitophila; the history is told loosely."
+  }
+ ]
+}

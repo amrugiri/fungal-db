@@ -1,0 +1,19 @@
+{
+  "id": "myforest-eu-2024",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2026-12-23",
+  "findings": [
+    "PDF opens at the record URL (HTTP 200). Text read by decoding the PDF's embedded fonts, not a viewer; the readable header gives: Product: Mycelium from oyster mushroom; Applicant: MyForest Foods Co.; EFSA-ID-2022-001240; Date submission: April 2024; 'Public summary of mycelium from oyster mushroom'. The summary states the mycelium 'is produced via solid-state fermentation of Pleurotus ostreatus'.",
+    "Record title adds ', novel food application EFSA-ID-2022-001240' to the document heading; the number is printed in the document, so title is marked true.",
+    "Year 2024 matches the submission date. PDF metadata: created 2024-04-04, modified 2024-10-28.",
+    "The URL file name says '2023-15001' while the document number is EFSA-ID-2022-001240. The record uses the number printed in the document.",
+    "Not peer reviewed: applicant's public summary on a regulator's site."
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "reader": "blind second reader",
+  "read_at": "https://api.gbif.org/v1/species/5243460",
+  "sets": {},
+  "facts": {
+    "gbif-subrufescens-2026/accepted-name": {
+      "found": true,
+      "value": "Agaricus subrufescens Peck, ACCEPTED; authorship Peck",
+      "quote": "\"scientificName\":\"Agaricus subrufescens Peck\"",
+      "agrees": true
+    },
+    "gbif-subrufescens-2026/kingdom": {
+      "found": true,
+      "value": "Fungi",
+      "quote": "\"kingdom\":\"Fungi\"",
+      "agrees": true
+    },
+    "gbif-subrufescens-2026/phylum": {
+      "found": true,
+      "value": "Basidiomycota",
+      "quote": "\"phylum\":\"Basidiomycota\"",
+      "agrees": true
+    },
+    "gbif-subrufescens-2026/class": {
+      "found": true,
+      "value": "Agaricomycetes",
+      "quote": "\"class\":\"Agaricomycetes\"",
+      "agrees": true
+    },
+    "gbif-subrufescens-2026/order": {
+      "found": true,
+      "value": "Agaricales",
+      "quote": "\"order\":\"Agaricales\"",
+      "agrees": true
+    },
+    "gbif-subrufescens-2026/family": {
+      "found": true,
+      "value": "Agaricaceae",
+      "quote": "\"family\":\"Agaricaceae\"",
+      "agrees": true
+    },
+    "gbif-subrufescens-2026/genus": {
+      "found": true,
+      "value": "Agaricus",
+      "quote": "\"genus\":\"Agaricus\"",
+      "agrees": true
+    }
+  }
+}

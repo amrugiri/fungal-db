@@ -1,0 +1,142 @@
+{
+  "reader": "verifier (second reader, blind; Claude agent)",
+  "read_at": "https://journal.fi/afs/article/download/72105/33901",
+  "sets": {
+    "nasi-1982/composition": {
+      "material": "biomass_ingredient",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Pekilo protein; species and strain not stated in this paper",
+        "protein_method": "crude protein, 'official procedures'; method not named",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "protein": {
+          "value": 49.5,
+          "unit": "%",
+          "quote": "Table 2, Percentage of dry matter, Pekilo: Crude protein 49.5"
+        },
+        "fat": {
+          "value": 4.1,
+          "unit": "%",
+          "quote": "Table 2, Percentage of dry matter, Pekilo: Ether extract 1.2; Ether extract, HCl 4.1"
+        },
+        "ash": {
+          "value": 6.2,
+          "unit": "%",
+          "quote": "Table 2, Percentage of dry matter, Pekilo: Ash 6.2"
+        }
+      }
+    },
+    "nasi-1982/amino-acids": {
+      "material": "biomass_ingredient",
+      "basis": "per_100g_protein",
+      "record": {
+        "strain_or_product": "Pekilo protein; species and strain not stated in this paper",
+        "hydrolysis_method": "not stated (gas chromatograph, method of Näsi and Huida 1982)"
+      },
+      "rows": {
+        "alanine": {
+          "value": 5.6,
+          "unit": "g/16 g N",
+          "quote": "Table 2, Amino acids g/16 g N, Pekilo: Alanine 5.6"
+        },
+        "arginine": {
+          "value": 4.6,
+          "unit": "g/16 g N",
+          "quote": "Table 2, Amino acids g/16 g N, Pekilo: Arginine 4.6"
+        },
+        "aspartic_acid": {
+          "value": 7.1,
+          "unit": "g/16 g N",
+          "quote": "Table 2, Amino acids g/16 g N, Pekilo: Aspartic acid 7.1"
+        },
+        "glutamic_acid": {
+          "value": 11.5,
+          "unit": "g/16 g N",
+          "quote": "Table 2, Amino acids g/16 g N, Pekilo: Glutamic acid 11.5"
+        },
+        "glycine": {
+          "value": 4.2,
+          "unit": "g/16 g N",
+          "quote": "Table 2, Amino acids g/16 g N, Pekilo: Glycine 4.2"
+        },
+        "histidine": {
+          "value": 1.2,
+          "unit": "g/16 g N",
+          "quote": "Table 2, Amino acids g/16 g N, Pekilo: Histidine 1.2"
+        },
+        "isoleucine": {
+          "value": 3.5,
+          "unit": "g/16 g N",
+          "quote": "Table 2, Amino acids g/16 g N, Pekilo: Isoleucine 3.5"
+        },
+        "leucine": {
+          "value": 6.1,
+          "unit": "g/16 g N",
+          "quote": "Table 2, Amino acids g/16 g N, Pekilo: Leucine 6.1"
+        },
+        "lysine": {
+          "value": 5.5,
+          "unit": "g/16 g N",
+          "quote": "Table 2, Amino acids g/16 g N, Pekilo: Lysine 5.5"
+        },
+        "methionine": {
+          "value": 0.5,
+          "unit": "g/16 g N",
+          "quote": "Table 2, Amino acids g/16 g N, Pekilo: Methionine 0.5"
+        },
+        "phenylalanine": {
+          "value": 3.3,
+          "unit": "g/16 g N",
+          "quote": "Table 2, Amino acids g/16 g N, Pekilo: Phenylalanine 3.3"
+        },
+        "proline": {
+          "value": 3.5,
+          "unit": "g/16 g N",
+          "quote": "Table 2, Amino acids g/16 g N, Pekilo: Proline 3.5"
+        },
+        "serine": {
+          "value": 3.7,
+          "unit": "g/16 g N",
+          "quote": "Table 2, Amino acids g/16 g N, Pekilo: Serine 3.7"
+        },
+        "threonine": {
+          "value": 3.7,
+          "unit": "g/16 g N",
+          "quote": "Table 2, Amino acids g/16 g N, Pekilo: Threonine 3.7"
+        },
+        "tyrosine": {
+          "value": 2.7,
+          "unit": "g/16 g N",
+          "quote": "Table 2, Amino acids g/16 g N, Pekilo: Tyrosine 2.7"
+        },
+        "valine": {
+          "value": 4.3,
+          "unit": "g/16 g N",
+          "quote": "Table 2, Amino acids g/16 g N, Pekilo: Valine 4.3"
+        }
+      }
+    },
+    "nasi-1982/digestibility-pigs": {
+      "material": "biomass_ingredient",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "Pekilo protein; species and strain not stated in this paper",
+        "reference_pattern": "not applicable",
+        "age_group": "growing pigs, 37 to 65 kg",
+        "digestibility_method": "Digestibility of the supplement calculated with regression equations from two levels of supplementation in a barley-based diet; total collection, 6-day collection period",
+        "subjects": "six male castrated Landrace pigs",
+        "funding": "Berner Oy (financial support)"
+      },
+      "rows": {
+        "digestibility": {
+          "value": 74.8,
+          "unit": "%",
+          "quote": "The corresponding digestibilities for Pekilo were: crude protein 74.8 %, ether extract 28.5 % and NFE 79.4 %."
+        }
+      }
+    }
+  },
+  "facts": {}
+}

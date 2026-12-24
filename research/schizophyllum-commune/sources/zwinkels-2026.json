@@ -1,0 +1,349 @@
+{
+ "source": {
+  "id": "zwinkels-2026",
+  "kind": "journal",
+  "authors": "Zwinkels J, van de Koolwijk P, van der Wielen N, van Mastrigt O, Smid EJ",
+  "year": 2026,
+  "title": "Mycelium of mushroom-producing fungi as high-quality protein source",
+  "venue": "Future Foods 13, 100965",
+  "doi": "10.1016/j.fufo.2026.100965",
+  "url": "https://doi.org/10.1016/j.fufo.2026.100965",
+  "access": "full_text",
+  "read_at": "https://edepot.wur.nl/711510",
+  "funding": "Good Food Institute, Alternative protein research grant 22-FM-NL-FCA-1-310"
+ },
+ "sets": [
+  {
+   "id": "zwinkels-2026/protein",
+   "kind": "composition",
+   "material": "mycelium",
+   "basis": "dry_weight",
+   "locator": "Fig. 3, p. 6 (number printed on the S. commune bar) and Discussion, p. 8; factor in section 2.4.2",
+   "record": {
+    "strain_or_product": "S. commune CBS 462.62, shake-flask liquid culture in malt extract broth, freeze-dried",
+    "protein_method": "Dumas combustion (AOAC 2006)",
+    "nitrogen_factor": "4.4"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 33.2,
+     "unit": "g/100 g DW",
+     "quote": "the two species of Basidiomycota ranking highest in mycelial protein content, namely S. commune (33.2 g/100 g DW) and S. rugosoannulata (35.0 g/100 g DW) were similar to R. microsporus mycelium (Fig. 3)"
+    }
+   ]
+  },
+  {
+   "id": "zwinkels-2026/amino-acids-dry",
+   "kind": "amino_acids",
+   "material": "mycelium",
+   "basis": "dry_weight",
+   "locator": "supplementary file https://ars.els-cdn.com/content/image/1-s2.0-S2666833526000675-mmc1.docx, Supplementary table 2, column S. commune (Myc, mean and sd), mg/g DW; total_essential is the row IAA",
+   "record": {
+    "strain_or_product": "S. commune CBS 462.62, shake-flask liquid culture in malt extract broth, freeze-dried",
+    "hydrolysis_method": "ISO 13903 and ISO 13904: phenylalanine and tyrosine by acid hydrolysis; tryptophan by alkaline hydrolysis; all other amino acids by oxidation before hydrolysis"
+   },
+   "rows": [
+    {
+     "key": "alanine",
+     "value": 25.18,
+     "unit": "mg/g DW",
+     "sd": 0.43,
+     "quote": "Alanine: S. commune Myc mean 25,18 sd 0,43"
+    },
+    {
+     "key": "arginine",
+     "value": 25.55,
+     "unit": "mg/g DW",
+     "sd": 1.25,
+     "quote": "Arginine: S. commune Myc mean 25,55 sd 1,25"
+    },
+    {
+     "key": "aspartic_acid",
+     "value": 32.2,
+     "unit": "mg/g DW",
+     "sd": 0.62,
+     "quote": "Aspartic acid: S. commune Myc mean 32,2 sd 0,62"
+    },
+    {
+     "key": "cysteine",
+     "value": 4.02,
+     "unit": "mg/g DW",
+     "sd": 0.09,
+     "quote": "Cysteine: S. commune Myc mean 4,02 sd 0,09"
+    },
+    {
+     "key": "glutamic_acid",
+     "value": 44.47,
+     "unit": "mg/g DW",
+     "sd": 0.15,
+     "quote": "Glutamic acid: S. commune Myc mean 44,47 sd 0,15"
+    },
+    {
+     "key": "glycine",
+     "value": 19.06,
+     "unit": "mg/g DW",
+     "sd": 1.38,
+     "quote": "Glycine: S. commune Myc mean 19,06 sd 1,38"
+    },
+    {
+     "key": "histidine",
+     "value": 10.82,
+     "unit": "mg/g DW",
+     "sd": 0.97,
+     "quote": "Histidine: S. commune Myc mean 10,82 sd 0,97"
+    },
+    {
+     "key": "isoleucine",
+     "value": 16.13,
+     "unit": "mg/g DW",
+     "sd": 0.47,
+     "quote": "Isoleucine: S. commune Myc mean 16,13 sd 0,47"
+    },
+    {
+     "key": "leucine",
+     "value": 26.59,
+     "unit": "mg/g DW",
+     "sd": 0.63,
+     "quote": "Leucine: S. commune Myc mean 26,59 sd 0,63"
+    },
+    {
+     "key": "lysine",
+     "value": 41.36,
+     "unit": "mg/g DW",
+     "sd": 0.56,
+     "quote": "Lysine: S. commune Myc mean 41,36 sd 0,56"
+    },
+    {
+     "key": "methionine",
+     "value": 6.23,
+     "unit": "mg/g DW",
+     "sd": 0.22,
+     "quote": "Methionine: S. commune Myc mean 6,23 sd 0,22"
+    },
+    {
+     "key": "phenylalanine",
+     "value": 13.3,
+     "unit": "mg/g DW",
+     "sd": 2.02,
+     "quote": "Phenylalanine: S. commune Myc mean 13,3 sd 2,02"
+    },
+    {
+     "key": "proline",
+     "value": 16.84,
+     "unit": "mg/g DW",
+     "sd": 1.09,
+     "quote": "Proline: S. commune Myc mean 16,84 sd 1,09"
+    },
+    {
+     "key": "serine",
+     "value": 16.85,
+     "unit": "mg/g DW",
+     "sd": 0.13,
+     "quote": "Serine: S. commune Myc mean 16,85 sd 0,13"
+    },
+    {
+     "key": "threonine",
+     "value": 16.41,
+     "unit": "mg/g DW",
+     "sd": 0.45,
+     "quote": "Threonine: S. commune Myc mean 16,41 sd 0,45"
+    },
+    {
+     "key": "tryptophan",
+     "value": 3.04,
+     "unit": "mg/g DW",
+     "sd": 0.07,
+     "quote": "Tryptophan: S. commune Myc mean 3,04 sd 0,07"
+    },
+    {
+     "key": "tyrosine",
+     "value": 6.85,
+     "unit": "mg/g DW",
+     "sd": 1.75,
+     "quote": "Tyrosine: S. commune Myc mean 6,85 sd 1,75"
+    },
+    {
+     "key": "valine",
+     "value": 20.22,
+     "unit": "mg/g DW",
+     "sd": 0.36,
+     "quote": "Valine: S. commune Myc mean 20,22 sd 0,36"
+    },
+    {
+     "key": "total_essential",
+     "value": 154.1,
+     "unit": "mg/g DW",
+     "sd": 5.02,
+     "quote": "IAA: S. commune Myc mean 154,1 sd 5,02"
+    }
+   ]
+  },
+  {
+   "id": "zwinkels-2026/amino-acids-protein",
+   "kind": "amino_acids",
+   "material": "mycelium",
+   "basis": "per_g_protein",
+   "locator": "supplementary file https://ars.els-cdn.com/content/image/1-s2.0-S2666833526000675-mmc1.docx, Supplementary table 3, row S. commune Mycelium, mg/g crude protein; phenylalanine_tyrosine is the column Aromatic amino acids, methionine_cysteine is Sulphur amino acids",
+   "record": {
+    "strain_or_product": "S. commune CBS 462.62, shake-flask liquid culture in malt extract broth, freeze-dried",
+    "hydrolysis_method": "ISO 13903 and ISO 13904: phenylalanine and tyrosine by acid hydrolysis; tryptophan by alkaline hydrolysis; all other amino acids by oxidation before hydrolysis"
+   },
+   "rows": [
+    {
+     "key": "phenylalanine_tyrosine",
+     "value": 60.7,
+     "unit": "mg/g crude protein",
+     "sd": 10.8,
+     "quote": "Aromatic amino acids: S. commune Mycelium mean 60,7 sd 10,8"
+    },
+    {
+     "key": "histidine",
+     "value": 32.6,
+     "unit": "mg/g crude protein",
+     "sd": 2.4,
+     "quote": "Histidine: S. commune Mycelium mean 32,6 sd 2,4"
+    },
+    {
+     "key": "isoleucine",
+     "value": 48.6,
+     "unit": "mg/g crude protein",
+     "sd": 1.1,
+     "quote": "Isoleucine: S. commune Mycelium mean 48,6 sd 1,1"
+    },
+    {
+     "key": "leucine",
+     "value": 80.2,
+     "unit": "mg/g crude protein",
+     "sd": 1.3,
+     "quote": "Leucine: S. commune Mycelium mean 80,2 sd 1,3"
+    },
+    {
+     "key": "lysine",
+     "value": 124.7,
+     "unit": "mg/g crude protein",
+     "sd": 1.2,
+     "quote": "Lysine: S. commune Mycelium mean 124,7 sd 1,2"
+    },
+    {
+     "key": "methionine_cysteine",
+     "value": 30.9,
+     "unit": "mg/g crude protein",
+     "sd": 0.6,
+     "quote": "Sulphur amino acids: S. commune Mycelium mean 30,9 sd 0,6"
+    },
+    {
+     "key": "threonine",
+     "value": 49.5,
+     "unit": "mg/g crude protein",
+     "sd": 0.8,
+     "quote": "Threonine: S. commune Mycelium mean 49,5 sd 0,8"
+    },
+    {
+     "key": "tryptophan",
+     "value": 9.2,
+     "unit": "mg/g crude protein",
+     "sd": 0.1,
+     "quote": "Tryptophan: S. commune Mycelium mean 9,2 sd 0,1"
+    },
+    {
+     "key": "valine",
+     "value": 61.0,
+     "unit": "mg/g crude protein",
+     "sd": 1.0,
+     "quote": "Valine: S. commune Mycelium mean 61,0 sd 1,0"
+    }
+   ]
+  },
+  {
+   "id": "zwinkels-2026/pdcaas",
+   "kind": "protein_quality",
+   "material": "mycelium",
+   "basis": "not_applicable",
+   "locator": "Fig. 4, p. 6 (number printed on the S. commune bar); method in sections 2.4.3 and 2.4.5. Read the picture of the page: the number is not in the text layer",
+   "record": {
+    "strain_or_product": "S. commune CBS 462.62, shake-flask liquid culture in malt extract broth, freeze-dried",
+    "reference_pattern": "FAO 2013, pre-school child (0.5-3 y)",
+    "age_group": "child, 0.5-3 years",
+    "digestibility_method": "in vitro, Megazyme K-PDCAAS kit (pepsin, then trypsin and chymotrypsin); not truncated at 1.0",
+    "subjects": "none (in vitro, biological triplicates)",
+    "funding": "Good Food Institute"
+   },
+   "rows": [
+    {
+     "key": "pdcaas",
+     "value": 1.07,
+     "unit": "",
+     "quote": "Fig. 4. Protein digestibility corrected amino acid score (PDCAAS) of mycelium and fruiting body of basidiomycetes and Rhizopus; bar S. commune, Mycelium: 1.07"
+    }
+   ]
+  },
+  {
+   "id": "zwinkels-2026/digestibility",
+   "kind": "protein_quality",
+   "material": "mycelium",
+   "basis": "not_applicable",
+   "locator": "supplementary file https://ars.els-cdn.com/content/image/1-s2.0-S2666833526000675-mmc1.docx, Supplementary fig. 5 (word/media/image6.png in the file), number printed on the S. commune bar; method in section 2.4.3 of the paper",
+   "record": {
+    "strain_or_product": "S. commune CBS 462.62, shake-flask liquid culture in malt extract broth, freeze-dried",
+    "reference_pattern": "none: this is digestibility, not a score",
+    "age_group": "not stated",
+    "digestibility_method": "in vitro, Megazyme K-PDCAAS kit (pepsin, then trypsin and chymotrypsin)",
+    "subjects": "none (in vitro, biological triplicates)",
+    "funding": "Good Food Institute"
+   },
+   "rows": [
+    {
+     "key": "digestibility",
+     "value": 98.9,
+     "unit": "%",
+     "quote": "Supplementary fig. 5, In vitro protein digestibility (%); bar S. commune, Myc: 98.9"
+    }
+   ]
+  },
+  {
+   "id": "zwinkels-2026/umami",
+   "kind": "taste_compounds",
+   "material": "mycelium",
+   "basis": "dry_weight",
+   "locator": "Fig. 1, p. 4 (S. commune Myc is the highest bar) with the text of section 3.1.1, which prints the top of the range. Key equivalent_umami_concentration",
+   "record": {
+    "method": "calculated from umami free amino acids and 5'-nucleotides by the equation of Yamaguchi et al. (1971); UPLC"
+   },
+   "rows": [
+    {
+     "key": "equivalent_umami_concentration",
+     "value": 301.0,
+     "unit": "g MSG-eq/100 g DW",
+     "quote": "The EUC in basidiomycetous mycelia varied greatly between species, ranging from 11.9-301.0 g MSG-eq/100 g DW"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "zwinkels-2026/limiting",
+   "field": "limiting_amino_acid",
+   "value": "No limiting amino acid for a child aged 0.5 to 3 years; tryptophan gave the lowest score.",
+   "record": {
+    "reference_pattern": "FAO 2013, pre-school child (0.5-3 y)",
+    "material": "mycelium"
+   },
+   "quote": "Six basidiomycetous mycelia contained complete amino acid profiles, except V. volvacea and S. rugosoannulata mycelia, which were deficient in SAA and tryptophan, respectively.",
+   "locator": "Discussion, p. 8; lowest amino acid from the colour of the S. commune bar in Fig. 4, p. 6"
+  },
+  {
+   "id": "zwinkels-2026/strain",
+   "field": "strain",
+   "value": "CBS 462.62",
+   "record": {
+    "collection": "Westerdijk Fungal Biodiversity Institute (CBS)",
+    "number": "CBS 462.62",
+    "used_for": "mycelium protein quality and umami measurements in this paper"
+   },
+   "quote": "Schizophyllum commune CBS 462.62 (Splitt gill fungus)",
+   "locator": "section 2.1, p. 2"
+  }
+ ],
+ "rejected": []
+}

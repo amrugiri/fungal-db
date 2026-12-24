@@ -1,0 +1,17 @@
+{
+  "reader": "verifier, final reading",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9773060/",
+  "sets": {},
+  "facts": {
+    "lozy-2022/noael": {
+      "found": true,
+      "value": "In a 90-day oral toxicity study in Sprague–Dawley rats, the no-observed-adverse-effect level of dried N. crassa biomass was 5,000 mg/kg/day, the highest dose tested (doses 0, 1,000, 2,500 and 5,000 mg/kg body weight/day)",
+      "quote": "Under the conditions of the study, and based on the toxicological endpoints evaluated, the no-observed-adverse-effect level (NOAEL) for the test article when administered orally over 96/97 days (males/females) was determined to be 5,000 mg/kg/day for both male and female Sprague–Dawley rats.",
+      "record": {
+        "material": "dried fungal biomass of N. crassa (wild-type strain), a white/tan powder, 100% N. crassa, supplied by Emergy Inc."
+      },
+      "read_on": "2026-12-23-final",
+      "agrees": true
+    }
+  }
+}

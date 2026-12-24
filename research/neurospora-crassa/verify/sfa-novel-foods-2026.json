@@ -1,0 +1,35 @@
+{
+  "reader": "verifier, final reading",
+  "read_at": "https://www.sfa.gov.sg/docs/default-source/regulatory-standards-frameworks-and-guidelines/2026-08-14-sfa-list-of-approved-novel-foods.pdf",
+  "sets": {},
+  "facts": {
+    "sfa-novel-foods-2026/rhiza": {
+      "found": true,
+      "value": "Mycoprotein from Neurospora crassa Bstr 26 (“Rhiza”), The Better Meat Co., allowed as food from 15 Oct 2024",
+      "quote": "Mycoprotein from Neurospora crassa Bstr 26 (“Rhiza”) / The Better Meat Co. / Date that SFA allowed the GM food / novel food to be used as food / 15 Oct 2024",
+      "record": {
+        "jurisdiction": "Singapore",
+        "identifier": "SFA list of approved novel foods (as at 14 Aug 2026), entry 8",
+        "date": "2024-10-15",
+        "outcome_words": "allowed ... to be used as food",
+        "strain_or_product": "Neurospora crassa Bstr 26 (“Rhiza”), The Better Meat Co."
+      },
+      "read_on": "2026-12-23-final",
+      "agrees": true
+    },
+    "sfa-novel-foods-2026/noushroom": {
+      "found": true,
+      "value": "Mycoprotein from Neurospora crassa OR-1 (“Noushroom”), Ultimeat International Pte Ltd, allowed as food from 27 April 2026",
+      "quote": "Mycoprotein from Neurospora crassa OR-1 (“Noushroom”) / Ultimeat International Pte Ltd / Date that SFA allowed the GM food / novel food to be used as food / 27 April 2026",
+      "record": {
+        "jurisdiction": "Singapore",
+        "identifier": "SFA list of approved novel foods (as at 14 Aug 2026), entry 17",
+        "date": "2026-04-27",
+        "outcome_words": "allowed ... to be used as food",
+        "strain_or_product": "Neurospora crassa OR-1 (“Noushroom”), Ultimeat International Pte Ltd"
+      },
+      "read_on": "2026-12-23-final",
+      "agrees": true
+    }
+  }
+}

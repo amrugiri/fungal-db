@@ -1,0 +1,85 @@
+{
+ "source": {
+  "id": "delgado-alvarez-2014",
+  "kind": "journal",
+  "authors": "Delgado-Álvarez DL, Bartnicki-García S, Seiler S, Mouriño-Pérez RR",
+  "year": 2014,
+  "title": "Septum Development in Neurospora crassa: The Septal Actomyosin Tangle",
+  "venue": "PLoS ONE",
+  "doi": "10.1371/journal.pone.0096744",
+  "url": "https://doi.org/10.1371/journal.pone.0096744",
+  "access": "full_text",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4011870/",
+  "funding": "Consejo Nacional de Ciencia y Tecnología (Mexico) and Deutsche Forschungsgemeinschaft"
+ },
+ "sets": [
+  {
+   "id": "delgado-alvarez-2014/septum-spacing",
+   "kind": "dimensions",
+   "material": "mycelium",
+   "basis": "not_applicable",
+   "locator": "Results, \"Septa are Formed at Regular Intervals\", first sentence: distance between septa along the hyphal tube",
+   "record": {
+    "strain_or_product": "N. crassa tagged with Lifeact-GFP",
+    "conditions": "Vogel's minimal medium; strains were maintained on it with 2% sucrose and 1% agar",
+    "method": "live confocal microscopy; mean of 36, printed with its standard error"
+   },
+   "rows": [
+    {
+     "key": "compartment_length",
+     "value": 93,
+     "unit": "µm",
+     "quote": "Septum formation occurred at more or less regular intervals (93±2 µm, n = 36) (mean ± standard error) along the hyphal tube"
+    }
+   ]
+  },
+  {
+   "id": "delgado-alvarez-2014/tip-compartment",
+   "kind": "dimensions",
+   "material": "mycelium",
+   "basis": "not_applicable",
+   "locator": "Same paragraph, second sentence: length of the apical compartment when a new septum starts",
+   "record": {
+    "strain_or_product": "tip compartment of N. crassa tagged with Lifeact-GFP",
+    "conditions": "Vogel's minimal medium; strains were maintained on it with 2% sucrose and 1% agar",
+    "method": "live confocal microscopy; length of the tip compartment when a new septum starts, mean of 10"
+   },
+   "rows": [
+    {
+     "key": "compartment_length",
+     "value": 250,
+     "unit": "µm",
+     "quote": "When the apical compartment (the segment between the tip and the nearest septum) reached a critical length (250±5 µm; n = 10) a new septum started to develop."
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "delgado-alvarez-2014/septal-pore",
+   "field": "morphology",
+   "value": "Hyphae are divided by cross walls that keep a central pore, through which cytoplasm and organelles, nuclei included, flow",
+   "record": {
+    "structure": "septa"
+   },
+   "quote": "These cells are compartmentalized by cross walls that retain a central pore through which cytoplasm and organelles including nuclei flow freely.",
+   "locator": "Introduction, first paragraph"
+  },
+  {
+   "id": "delgado-alvarez-2014/new-septum",
+   "field": "morphology",
+   "value": "A new septum forms about 165 µm behind the tip of a leading hypha, in N. crassa tagged with Lifeact-GFP",
+   "record": {
+    "structure": "septa"
+   },
+   "quote": "The distance from the apex to the new septation site was 165±3 µm (n = 50)",
+   "locator": "Results, first section"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "±2, ±5 and ±3 beside the lengths",
+   "why": "Standard errors, not standard deviations, so they are not recorded as sd."
+  }
+ ]
+}

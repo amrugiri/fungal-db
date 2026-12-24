@@ -1,0 +1,55 @@
+{
+  "reader": "verifier (blind second reading)",
+  "read_at": "https://api.gbif.org/v1/species/10418172",
+  "sets": {},
+  "facts": {
+    "gbif-10418172/name": {
+      "found": true,
+      "value": "Flammulina filiformis (Z.W.Ge, X.B.Liu & Zhu L.Yang) P.M.Wang, Y.C.Dai, E.Horak & Zhu L.Yang; taxonomicStatus ACCEPTED; published 2018",
+      "quote": "\"scientificName\":\"Flammulina filiformis (Z.W.Ge, X.B.Liu & Zhu L.Yang) P.M.Wang, Y.C.Dai, E.Horak & Zhu L.Yang\" … \"taxonomicStatus\":\"ACCEPTED\" … \"publishedIn\":\"(2018). In Wang, Liu, Dai, Horak, Steffen & Yang, Mycol. Progr. 17(9): 1021.\"",
+      "agrees": true
+    },
+    "gbif-10418172/basionym": {
+      "found": true,
+      "value": "Flammulina velutipes var. filiformis Z.W.Ge, X.B.Liu & Zhu L.Yang",
+      "quote": "\"basionym\":\"Flammulina velutipes var. filiformis Z.W.Ge, X.B.Liu & Zhu L.Yang\"",
+      "agrees": true
+    },
+    "gbif-10418172/kingdom": {
+      "found": true,
+      "value": "Fungi",
+      "quote": "\"kingdom\":\"Fungi\"",
+      "agrees": true
+    },
+    "gbif-10418172/phylum": {
+      "found": true,
+      "value": "Basidiomycota",
+      "quote": "\"phylum\":\"Basidiomycota\"",
+      "agrees": true
+    },
+    "gbif-10418172/class": {
+      "found": true,
+      "value": "Agaricomycetes",
+      "quote": "\"class\":\"Agaricomycetes\"",
+      "agrees": true
+    },
+    "gbif-10418172/order": {
+      "found": true,
+      "value": "Agaricales",
+      "quote": "\"order\":\"Agaricales\"",
+      "agrees": true
+    },
+    "gbif-10418172/family": {
+      "found": true,
+      "value": "Physalacriaceae",
+      "quote": "\"family\":\"Physalacriaceae\"",
+      "agrees": true
+    },
+    "gbif-10418172/genus": {
+      "found": true,
+      "value": "Flammulina",
+      "quote": "\"genus\":\"Flammulina\"",
+      "agrees": true
+    }
+  }
+}

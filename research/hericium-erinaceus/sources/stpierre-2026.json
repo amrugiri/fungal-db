@@ -1,0 +1,451 @@
+{
+ "source": {
+  "id": "stpierre-2026",
+  "kind": "journal",
+  "authors": "St. Pierre SR, Boyle L, Vervenne T, Darwin EC, Goodson MA, Palomares M, Zhang N, Kuhl E",
+  "year": 2026,
+  "title": "Mechanical, rheological, and sensory characterization of lion’s mane mushroom steak",
+  "venue": "Current Research in Food Science",
+  "doi": "10.1016/j.crfs.2026.101403",
+  "url": "https://doi.org/10.1016/j.crfs.2026.101403",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13092705/fullTextXML",
+  "funding": "NSF; Stanford University fellowships and seed grants, including the Plant-Based Diet Initiative; Research Foundation Flanders; Food System Innovations; ERC Advanced Grant 101141626"
+ },
+ "sets": [
+  {
+   "id": "stpierre-2026/label",
+   "kind": "composition",
+   "material": "commercial_product",
+   "basis": "as_sold",
+   "locator": "Methods, first paragraph (nutrition label of the product)",
+   "record": {
+    "strain_or_product": "OMNI Lion's Mane Mushroom Steak; water, lion's mane mushroom, onion, garlic, psyllium seed husk, sunflower oil, salt, yeast extract, black pepper, beet powder",
+    "protein_method": "nutrition label, method not stated",
+    "nitrogen_factor": "not stated"
+   },
+   "rows": [
+    {
+     "key": "fat",
+     "value": 1,
+     "unit": "g/100 g",
+     "quote": "From the nutrition label, one serving of half the package weighs 100 g and contains 1 g or 1% of the daily value for total fat, 18 g or 7% of daily total carbohydrates, with 15 g or 54% of daily dietary fiber, 1 g of protein, and 270 mg or 12% of daily sodium."
+    },
+    {
+     "key": "carbohydrate",
+     "value": 18,
+     "unit": "g/100 g",
+     "quote": "From the nutrition label, one serving of half the package weighs 100 g and contains 1 g or 1% of the daily value for total fat, 18 g or 7% of daily total carbohydrates, with 15 g or 54% of daily dietary fiber, 1 g of protein, and 270 mg or 12% of daily sodium."
+    },
+    {
+     "key": "fibre",
+     "value": 15,
+     "unit": "g/100 g",
+     "quote": "From the nutrition label, one serving of half the package weighs 100 g and contains 1 g or 1% of the daily value for total fat, 18 g or 7% of daily total carbohydrates, with 15 g or 54% of daily dietary fiber, 1 g of protein, and 270 mg or 12% of daily sodium."
+    },
+    {
+     "key": "protein",
+     "value": 1,
+     "unit": "g/100 g",
+     "quote": "From the nutrition label, one serving of half the package weighs 100 g and contains 1 g or 1% of the daily value for total fat, 18 g or 7% of daily total carbohydrates, with 15 g or 54% of daily dietary fiber, 1 g of protein, and 270 mg or 12% of daily sodium."
+    },
+    {
+     "key": "sodium",
+     "value": 270,
+     "unit": "mg/100 g",
+     "quote": "From the nutrition label, one serving of half the package weighs 100 g and contains 1 g or 1% of the daily value for total fat, 18 g or 7% of daily total carbohydrates, with 15 g or 54% of daily dietary fiber, 1 g of protein, and 270 mg or 12% of daily sodium."
+    }
+   ]
+  },
+  {
+   "id": "stpierre-2026/tpa-in-plane",
+   "kind": "texture",
+   "material": "commercial_product",
+   "basis": "not_applicable",
+   "locator": "Table 1 (published as an image, https://cdn.ncbi.nlm.nih.gov/pmc/blobs/0281/13092705/b1686b1758f5/fx1001.jpg), row 'texture profile analysis', in-plane column",
+   "record": {
+    "preparation": "OMNI Lion's Mane Mushroom Steak, cylinders 8 mm wide and 10 mm high, cut parallel to the fibres; cooking before the test not stated",
+    "instrument": "HR20 discovery hybrid rheometer (TA Instruments), 8 mm plate",
+    "test_settings": "double compression to 50% at 25%/s; springiness is a ratio of times; n = 10 in each direction",
+    "comparison_samples": "turkey sausage, Spam turkey, wieners, Tofurky, plant sausage, plant hot dog, two tofus; their values come from the group's earlier studies"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 1.8,
+     "unit": "N",
+     "sd": 0.83,
+     "quote": "hardness 1.8±0.83 N"
+    },
+    {
+     "key": "cohesiveness",
+     "value": 0.75,
+     "unit": "none",
+     "sd": 0.11,
+     "quote": "cohesiveness 0.75±0.11"
+    },
+    {
+     "key": "springiness",
+     "value": 0.74,
+     "unit": "none",
+     "sd": 0.08,
+     "quote": "springiness 0.74±0.08"
+    },
+    {
+     "key": "resilience",
+     "value": 0.45,
+     "unit": "none",
+     "sd": 0.05,
+     "quote": "resilience 0.45±0.05"
+    },
+    {
+     "key": "chewiness",
+     "value": 0.99,
+     "unit": "N",
+     "sd": 0.48,
+     "quote": "chewiness 0.99±0.48 N"
+    }
+   ]
+  },
+  {
+   "id": "stpierre-2026/stiffness-in-plane",
+   "kind": "texture",
+   "material": "commercial_product",
+   "basis": "not_applicable",
+   "locator": "Mechanical analysis section (Results), mean stiffness Emean, in-plane direction",
+   "record": {
+    "preparation": "OMNI Lion's Mane Mushroom Steak, cut parallel to the fibres; cooking before the test not stated",
+    "instrument": "HR20 discovery hybrid rheometer and Instron 5848",
+    "test_settings": "mean of the stiffness in slow tension (10%), compression (20%) and shear (10%)",
+    "comparison_samples": "turkey sausage, Spam turkey, wieners, Tofurky, plant sausage, plant hot dog, two tofus; their values come from the group's earlier studies"
+   },
+   "rows": [
+    {
+     "key": "youngs_modulus",
+     "value": 33.2,
+     "unit": "kPa",
+     "quote": "in the in-plane direction, Eten = 48.9 ± 35.3 kPa, Ecom = 21.5 ± 7.3 kPa, Eshr = 29.2 ± 15.1 kPa, and Emean = 33.2 kPa not significantly different than in the cross-plane direction, Eten = 36.8 ± 21.1 kPa, Ecom = 24.4 ± 13.7 kPa, Eshr = 43.2 ± 15.5 kPa, and Emean = 34.8 kPa"
+    }
+   ]
+  },
+  {
+   "id": "stpierre-2026/panel-in-plane",
+   "kind": "sensory_panel",
+   "material": "commercial_product",
+   "basis": "not_applicable",
+   "locator": "Table 1 (published as an image, https://cdn.ncbi.nlm.nih.gov/pmc/blobs/0281/13092705/b1686b1758f5/fx1001.jpg), row 'sensory survey', in-plane column",
+   "record": {
+    "preparation": "OMNI Lion's Mane Mushroom Steak, pan-fried in a little oil as the maker directs, bite-sized, eaten with the fibres parallel to the first bite",
+    "panel_size": 21,
+    "panel_type": "recruited participants, Food Texture Survey; training not stated; samples neither randomised nor blinded",
+    "scale_min": 1,
+    "scale_max": 5,
+    "scale_words": "1 strongly disagree to 5 strongly agree, “this food is …”",
+    "comparison_samples": "turkey sausage, Spam turkey, wieners, Tofurky, plant sausage, plant hot dog, two tofus; their values come from the group's earlier studies"
+   },
+   "rows": [
+    {
+     "key": "soft",
+     "value": 3.5,
+     "unit": "score",
+     "sd": 0.9,
+     "quote": "soft 3.5±0.9"
+    },
+    {
+     "key": "hard",
+     "value": 2.2,
+     "unit": "score",
+     "sd": 1.0,
+     "quote": "hard 2.2±1.0"
+    },
+    {
+     "key": "brittle",
+     "value": 2.0,
+     "unit": "score",
+     "sd": 1.0,
+     "quote": "brittle 2.0±1.0"
+    },
+    {
+     "key": "chewy",
+     "value": 4.0,
+     "unit": "score",
+     "sd": 1.0,
+     "quote": "chewy 4.0±1.0"
+    },
+    {
+     "key": "gummy",
+     "value": 3.8,
+     "unit": "score",
+     "sd": 1.0,
+     "quote": "gummy 3.8±1.0"
+    },
+    {
+     "key": "viscous",
+     "value": 2.9,
+     "unit": "score",
+     "sd": 1.3,
+     "quote": "viscous 2.9±1.3"
+    },
+    {
+     "key": "springy",
+     "value": 3.3,
+     "unit": "score",
+     "sd": 1.3,
+     "quote": "springy 3.3±1.3"
+    },
+    {
+     "key": "sticky",
+     "value": 1.9,
+     "unit": "score",
+     "sd": 1.2,
+     "quote": "sticky 1.9±1.2"
+    },
+    {
+     "key": "fibrous",
+     "value": 4.4,
+     "unit": "score",
+     "sd": 0.8,
+     "quote": "fibrous 4.4±0.8"
+    },
+    {
+     "key": "fatty",
+     "value": 3.4,
+     "unit": "score",
+     "sd": 1.1,
+     "quote": "fatty 3.4±1.1"
+    },
+    {
+     "key": "moist",
+     "value": 4.0,
+     "unit": "score",
+     "sd": 0.8,
+     "quote": "moist 4.0±0.8"
+    },
+    {
+     "key": "meaty",
+     "value": 4.1,
+     "unit": "score",
+     "sd": 1.1,
+     "quote": "meaty 4.1±1.1"
+    }
+   ]
+  },
+  {
+   "id": "stpierre-2026/tpa-cross-plane",
+   "kind": "texture",
+   "material": "commercial_product",
+   "basis": "not_applicable",
+   "locator": "Table 1 (published as an image, https://cdn.ncbi.nlm.nih.gov/pmc/blobs/0281/13092705/b1686b1758f5/fx1001.jpg), row 'texture profile analysis', cross-plane column",
+   "record": {
+    "preparation": "OMNI Lion's Mane Mushroom Steak, cylinders 8 mm wide and 10 mm high, cut across the fibres; cooking before the test not stated",
+    "instrument": "HR20 discovery hybrid rheometer (TA Instruments), 8 mm plate",
+    "test_settings": "double compression to 50% at 25%/s; springiness is a ratio of times; n = 10 in each direction",
+    "comparison_samples": "turkey sausage, Spam turkey, wieners, Tofurky, plant sausage, plant hot dog, two tofus; their values come from the group's earlier studies"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 1.33,
+     "unit": "N",
+     "sd": 0.59,
+     "quote": "hardness 1.33±0.59 N"
+    },
+    {
+     "key": "cohesiveness",
+     "value": 0.84,
+     "unit": "none",
+     "sd": 0.06,
+     "quote": "cohesiveness 0.84±0.06"
+    },
+    {
+     "key": "springiness",
+     "value": 0.77,
+     "unit": "none",
+     "sd": 0.11,
+     "quote": "springiness 0.77±0.11"
+    },
+    {
+     "key": "resilience",
+     "value": 0.53,
+     "unit": "none",
+     "sd": 0.09,
+     "quote": "resilience 0.53±0.09"
+    },
+    {
+     "key": "chewiness",
+     "value": 0.84,
+     "unit": "N",
+     "sd": 0.35,
+     "quote": "chewiness 0.84±0.35 N"
+    }
+   ]
+  },
+  {
+   "id": "stpierre-2026/stiffness-cross-plane",
+   "kind": "texture",
+   "material": "commercial_product",
+   "basis": "not_applicable",
+   "locator": "Mechanical analysis section (Results), mean stiffness Emean, cross-plane direction",
+   "record": {
+    "preparation": "OMNI Lion's Mane Mushroom Steak, cut across the fibres; cooking before the test not stated",
+    "instrument": "HR20 discovery hybrid rheometer and Instron 5848",
+    "test_settings": "mean of the stiffness in slow tension (10%), compression (20%) and shear (10%)",
+    "comparison_samples": "turkey sausage, Spam turkey, wieners, Tofurky, plant sausage, plant hot dog, two tofus; their values come from the group's earlier studies"
+   },
+   "rows": [
+    {
+     "key": "youngs_modulus",
+     "value": 34.8,
+     "unit": "kPa",
+     "quote": "in the in-plane direction, Eten = 48.9 ± 35.3 kPa, Ecom = 21.5 ± 7.3 kPa, Eshr = 29.2 ± 15.1 kPa, and Emean = 33.2 kPa not significantly different than in the cross-plane direction, Eten = 36.8 ± 21.1 kPa, Ecom = 24.4 ± 13.7 kPa, Eshr = 43.2 ± 15.5 kPa, and Emean = 34.8 kPa"
+    }
+   ]
+  },
+  {
+   "id": "stpierre-2026/panel-cross-plane",
+   "kind": "sensory_panel",
+   "material": "commercial_product",
+   "basis": "not_applicable",
+   "locator": "Table 1 (published as an image, https://cdn.ncbi.nlm.nih.gov/pmc/blobs/0281/13092705/b1686b1758f5/fx1001.jpg), row 'sensory survey', cross-plane column",
+   "record": {
+    "preparation": "OMNI Lion's Mane Mushroom Steak, pan-fried in a little oil as the maker directs, bite-sized, eaten with the fibres across the first bite",
+    "panel_size": 21,
+    "panel_type": "recruited participants, Food Texture Survey; training not stated; samples neither randomised nor blinded",
+    "scale_min": 1,
+    "scale_max": 5,
+    "scale_words": "1 strongly disagree to 5 strongly agree, “this food is …”",
+    "comparison_samples": "turkey sausage, Spam turkey, wieners, Tofurky, plant sausage, plant hot dog, two tofus; their values come from the group's earlier studies"
+   },
+   "rows": [
+    {
+     "key": "soft",
+     "value": 3.6,
+     "unit": "score",
+     "sd": 1.2,
+     "quote": "soft 3.6±1.2"
+    },
+    {
+     "key": "hard",
+     "value": 2.4,
+     "unit": "score",
+     "sd": 1.3,
+     "quote": "hard 2.4±1.3"
+    },
+    {
+     "key": "brittle",
+     "value": 1.6,
+     "unit": "score",
+     "sd": 0.8,
+     "quote": "brittle 1.6±0.8"
+    },
+    {
+     "key": "chewy",
+     "value": 4.6,
+     "unit": "score",
+     "sd": 0.5,
+     "quote": "chewy 4.6±0.5"
+    },
+    {
+     "key": "gummy",
+     "value": 3.7,
+     "unit": "score",
+     "sd": 1.1,
+     "quote": "gummy 3.7±1.1"
+    },
+    {
+     "key": "viscous",
+     "value": 3.0,
+     "unit": "score",
+     "sd": 1.3,
+     "quote": "viscous 3.0±1.3"
+    },
+    {
+     "key": "springy",
+     "value": 4.2,
+     "unit": "score",
+     "sd": 0.9,
+     "quote": "springy 4.2±0.9"
+    },
+    {
+     "key": "sticky",
+     "value": 2.3,
+     "unit": "score",
+     "sd": 1.2,
+     "quote": "sticky 2.3±1.2"
+    },
+    {
+     "key": "fibrous",
+     "value": 4.2,
+     "unit": "score",
+     "sd": 0.9,
+     "quote": "fibrous 4.2±0.9"
+    },
+    {
+     "key": "fatty",
+     "value": 3.7,
+     "unit": "score",
+     "sd": 1.1,
+     "quote": "fatty 3.7±1.1"
+    },
+    {
+     "key": "moist",
+     "value": 4.1,
+     "unit": "score",
+     "sd": 1.0,
+     "quote": "moist 4.1±1.0"
+    },
+    {
+     "key": "meaty",
+     "value": 3.9,
+     "unit": "score",
+     "sd": 0.9,
+     "quote": "meaty 3.9±0.9"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "stpierre-2026/omni-steak",
+   "field": "product",
+   "value": "Lion's Mane Mushroom Steak, with lion's mane as the second ingredient after water",
+   "record": {
+    "company": "OMNI, New York",
+    "product_type": "whole-cut style mushroom steak",
+    "date_read": "2026-12-23, read in the paper; the maker's own page was not read"
+   },
+   "quote": "In this study we test the fungi-based steak Lion’s Mane Mushroom Steak (OMNI, New York, NY) … The product contains, in descending order by weight, water, lion’s mane mushroom, onion, garlic, psyllium seed husk, sunflower oil, salt, yeast extract, black pepper and beet powder.",
+   "locator": "Methods, first paragraph"
+  },
+  {
+   "id": "stpierre-2026/steak-study",
+   "field": "analogue_study",
+   "value": "A lion's mane mushroom steak on the market, tested by instrument and by 21 people",
+   "record": {
+    "product_type": "mushroom steak",
+    "form_used": "fruiting body",
+    "inclusion_level": "second ingredient by weight; percentage not stated",
+    "main_result": "Participants scored it higher than eight animal- and plant-based meats for fatty, fibrous and moist"
+   },
+   "quote": "In a complementary sensory survey, n = 21 participants ranked lion’s mane steak as more fatty, fibrous, moist, and meaty than eight animal- and plant-based comparison meats.",
+   "locator": "Abstract"
+  },
+  {
+   "id": "stpierre-2026/isotropic",
+   "field": "texture_note",
+   "value": "The steak looks fibrous but its stiffness was not significantly different along and across the fibres",
+   "record": {
+    "material": "commercial_product",
+    "how_judged": "tension, compression and shear tests in two directions"
+   },
+   "quote": "Although fibrous, lion’s mane steak exhibits largely isotropic mechanical behavior.",
+   "locator": "Highlights"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Texture-profile stiffness (71.45 and 52.68 kPa) and rheology",
+   "why": "the stiffness key is used for the mean of the slow tests; storage and loss moduli are not among the recorded fields"
+  }
+ ]
+}

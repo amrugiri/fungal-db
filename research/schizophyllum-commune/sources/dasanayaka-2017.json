@@ -1,0 +1,50 @@
+{
+ "source": {
+  "id": "dasanayaka-2017",
+  "kind": "journal",
+  "authors": "Dasanayaka PN, Wijeyaratne SC",
+  "year": 2017,
+  "title": "Cultivation of Schizophyllum commune mushroom on different wood substrates",
+  "venue": "Journal of Tropical Forestry and Environment 7(1), 65-73",
+  "doi": "10.31357/jtfe.v7i1.3023",
+  "url": "https://doi.org/10.31357/jtfe.v7i1.3023",
+  "access": "full_text",
+  "read_at": "http://journals.sjp.ac.lk/index.php/JTFE/article/download/3023/2101",
+  "funding": null
+ },
+ "sets": [
+  {
+   "id": "dasanayaka-2017/composition",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Results, p. 70 (last sentence before Figure 5); method on p. 67",
+   "record": {
+    "strain_or_product": "mushroom studied in Sri Lanka in a trial on sawdust; the paper does not say which mushrooms were analysed",
+    "protein_method": "micro-Kjeldahl",
+    "nitrogen_factor": "6.25"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 23.35,
+     "unit": "%",
+     "quote": "The composition of the mushroom on a dry weight basis was; 71.4% moisture, 23.35% crude protein and 6% ash."
+    },
+    {
+     "key": "ash",
+     "value": 6,
+     "unit": "%",
+     "quote": "The composition of the mushroom on a dry weight basis was; 71.4% moisture, 23.35% crude protein and 6% ash."
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "rejected": [
+  {
+   "what": "71.4% moisture",
+   "why": "Printed as 'on a dry weight basis', which cannot be right for a water content; it reads like the fresh mushroom."
+  }
+ ]
+}

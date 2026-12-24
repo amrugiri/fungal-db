@@ -1,0 +1,68 @@
+{
+ "reader": "second reader (blind verification)",
+ "read_at": "https://bibliotecadigital.unipb.pt/server/api/core/bitstreams/eed8043e-3340-410a-9ac0-064bf557885e/content",
+ "sets": {
+  "reis-2012/king-oyster-fresh": {
+   "material": "fruiting_body",
+   "basis": "fresh_weight",
+   "record": {
+    "strain_or_product": "Pleurotus eryngii (DC.) Quél., king oyster mushroom/Eryngii, from local supermarkets (Bragança, Northeast Portugal), packing date 06-04-2011",
+    "protein_method": "macro-Kjeldahl, crude protein (N × 4.38)",
+    "nitrogen_factor": "4.38"
+   },
+   "rows": {
+    "moisture": {
+     "value": 89,
+     "unit": "g/100 g",
+     "sd": 1.39,
+     "quote": "Moisture (g/100 g fw) ... 89.00 ± 1.39 ba"
+    },
+    "ash": {
+     "value": 0.68,
+     "unit": "g/100 g",
+     "sd": 0.06,
+     "quote": "Ash (g/100 g fw) ... 0.68 ± 0.06 dc"
+    },
+    "protein": {
+     "value": 1.21,
+     "unit": "g/100 g",
+     "sd": 0.02,
+     "quote": "Proteins (g/100 g fw) ... 1.21 ± 0.02 a"
+    },
+    "fat": {
+     "value": 0.16,
+     "unit": "g/100 g",
+     "sd": 0.03,
+     "quote": "Fat (g/100 g fw) ... 0.16 ± 0.03 dcb"
+    },
+    "carbohydrate": {
+     "value": 8.95,
+     "unit": "g/100 g",
+     "sd": 1.04,
+     "quote": "Carbohydrates (g/100 g fw) ... 8.95 ± 1.04 cb"
+    },
+    "energy": {
+     "value": 39.84,
+     "unit": "kcal/100 g",
+     "sd": 3.74,
+     "quote": "Energy(kcal/100 g fw) ... 39.84 ± 3.74 cb"
+    },
+    "sugars": {
+     "value": 8.67,
+     "unit": "g/100 g",
+     "sd": 0.19,
+     "quote": "Total Sugars (g/100 g fw) ... 8.67 ± 0.19 b"
+    }
+   },
+   "record_agrees": true
+  }
+ },
+ "facts": {
+  "reis-2012/common-name": {
+   "found": true,
+   "value": "King oyster mushroom (English name); Eryngii (local name, Portugal)",
+   "quote": "Pleurotus eryngii (DC.) Quél. ... King oyster mushroom/Eryngii",
+   "agrees": true
+  }
+ }
+}

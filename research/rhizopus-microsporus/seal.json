@@ -1,0 +1,658 @@
+{
+ "atcc-22959/strain": {
+  "item": "42bf8b6c5d1fcb07",
+  "reading": "8bffae41a9696bf4"
+ },
+ "atcc-46348/strain": {
+  "item": "9e1762a0566e87a3",
+  "reading": "ed3a06b8256b459c"
+ },
+ "atcc-60826/strain": {
+  "item": "73d2a68875910f0c",
+  "reading": "5dc0c315d315d77e"
+ },
+ "christy-2026/medium-x-minerals#zinc": {
+  "item": "fd3e1091c473a1f0",
+  "reading": "5d8af84620b6e333"
+ },
+ "christy-2026/medium-x-minerals#iron": {
+  "item": "877a4a158ed8f6de",
+  "reading": "3eab3c11c8aedb6e"
+ },
+ "christy-2026/medium-x-minerals#phosphorus": {
+  "item": "0b195ab1c717a0c1",
+  "reading": "e26c2deca81e05d9"
+ },
+ "christy-2026/medium-x-minerals#calcium": {
+  "item": "194211d10a9e1621",
+  "reading": "a8d4f8c733f40b57"
+ },
+ "christy-2026/minerals": {
+  "item": "ef33106eb98f67a3",
+  "reading": "983162be215551da"
+ },
+ "codex-2013/tempe-standard": {
+  "item": "0e6d17e11b388cf7",
+  "reading": "c3e03bc7bb6ee9a5"
+ },
+ "dolatabadi-2013/hyphae#hypha_diameter": {
+  "item": "e61b230464ec6dfb",
+  "reading": "5cefeeadcc2c00a3"
+ },
+ "dolatabadi-2013/accepted-name": {
+  "item": "09253cbc517f1c5a",
+  "reading": "88c35db1ac03b529"
+ },
+ "dolatabadi-2013/synonym-oligosporus": {
+  "item": "051e985facb3d5ae",
+  "reading": "1fba2f756a522919"
+ },
+ "dolatabadi-2013/synonym-variety": {
+  "item": "c7d8074f24ccd372",
+  "reading": "e0d995f912895764"
+ },
+ "dolatabadi-2013/synonym-rhizopodiformis": {
+  "item": "73f850da97211aaf",
+  "reading": "3949cfb76f1cf52f"
+ },
+ "dolatabadi-2013/synonym-chinensis": {
+  "item": "3309691a4f9499e9",
+  "reading": "26570849fe75acf2"
+ },
+ "dolatabadi-2013/synonym-azygosporus": {
+  "item": "abfe549da17d2701",
+  "reading": "13a53a7fc71fee99"
+ },
+ "dolatabadi-2013/hyphae-shape": {
+  "item": "ef3f443b91a93069",
+  "reading": "2cb51689f9b62248"
+ },
+ "dolatabadi-2013/rhizoids": {
+  "item": "2fe7df445c1792ef",
+  "reading": "6f5caa2d731fdf47"
+ },
+ "dolatabadi-2013/sporangiophores": {
+  "item": "5e2dde3e2d3f5de8",
+  "reading": "68a755d8a60dd514"
+ },
+ "dolatabadi-2013/colony": {
+  "item": "5c4dfb7656b16c1b",
+  "reading": "47057e437d4f00c8"
+ },
+ "dsm-1964/strain": {
+  "item": "cfb39bf3294d6c59",
+  "reading": "ded15ad8ada37d9d"
+ },
+ "eu-fi-2022/not-novel": {
+  "item": "ab88d82a83b830b1",
+  "reading": "68e9a09220a6332e"
+ },
+ "eu-fi-2022/toxins": {
+  "item": "ae1466e7acabd01d",
+  "reading": "02fefbb95d7883af"
+ },
+ "eu-fi-2022/fibre": {
+  "item": "d422c77d39363c8d",
+  "reading": "d0cdc22946550d86"
+ },
+ "eu-se-2022/not-novel": {
+  "item": "2ac7186b10009485",
+  "reading": "454cd3668072d29e"
+ },
+ "fernandez-2025/faba-cooked-texture#hardness": {
+  "item": "91d76d4ad67257b2",
+  "reading": "427d2c17958a0424"
+ },
+ "fernandez-2025/faba-cooked-texture#cohesiveness": {
+  "item": "29b7d913afcc3c3f",
+  "reading": "a6bd01531144a50f"
+ },
+ "fernandez-2025/faba-cooked-texture#springiness": {
+  "item": "c13a5146a7b6258c",
+  "reading": "91a58c8c2345a5c8"
+ },
+ "fernandez-2025/faba-cooked-texture#chewiness": {
+  "item": "6fae8447fd0d60fa",
+  "reading": "fff343d34cf03a78"
+ },
+ "fernandez-2025/faba-oat-liking#overall_liking": {
+  "item": "08ad815bbb2bd65a",
+  "reading": "27786ae867b9f79a"
+ },
+ "fernandez-2025/faba-taste": {
+  "item": "8903e92b7f1d8966",
+  "reading": "8c9a80b5ebd448e0"
+ },
+ "gbif-rhizopus-2026/accepted-name": {
+  "item": "8bad8e382b8bea4e",
+  "reading": "64eaf10b6a2912d7"
+ },
+ "gbif-rhizopus-2026/synonym-oligosporus": {
+  "item": "18cd70ec6ec74ed5",
+  "reading": "5d33e55fd153af55"
+ },
+ "gbif-rhizopus-2026/synonym-variety": {
+  "item": "0dad487feec03f77",
+  "reading": "3b47298a8f192587"
+ },
+ "gbif-rhizopus-2026/kingdom": {
+  "item": "030b7d0078b4c365",
+  "reading": "5bf921ce0f99b022"
+ },
+ "gbif-rhizopus-2026/phylum": {
+  "item": "2c10789d0c22140f",
+  "reading": "a6cee6e885894fdc"
+ },
+ "gbif-rhizopus-2026/class": {
+  "item": "0a0f31f3500be6f5",
+  "reading": "8ebe8754d8f58fe5"
+ },
+ "gbif-rhizopus-2026/order": {
+  "item": "ad62598d20f3bee9",
+  "reading": "10e77309833ab038"
+ },
+ "gbif-rhizopus-2026/family": {
+  "item": "3de879ae4ea1be2a",
+  "reading": "40617a8ead938262"
+ },
+ "gbif-rhizopus-2026/genus": {
+  "item": "41aee6df2ae5a98b",
+  "reading": "4a72f352a7954fdb"
+ },
+ "hartanti-2015/sizes#sporangiophore_length": {
+  "item": "df6cc3ebe7587cc5",
+  "reading": "7c9452ddc10923ee"
+ },
+ "hartanti-2015/sizes#sporangium_diameter": {
+  "item": "d03aeeb471a770d4",
+  "reading": "1fbe0a7a0c5d6cf9"
+ },
+ "hartanti-2015/sizes#spore_length": {
+  "item": "90a3df6a8cd15c55",
+  "reading": "2096542e2f50ed8b"
+ },
+ "hartanti-2015/sizes#spore_width": {
+  "item": "37a855f86051f881",
+  "reading": "9763265a28339c1d"
+ },
+ "hartanti-2015/sporangiophores": {
+  "item": "791a9ad748fde217",
+  "reading": "28cd8d929a2aa559"
+ },
+ "hartanti-2015/rhizoids": {
+  "item": "9324a17486271f13",
+  "reading": "4c707d9097d201a7"
+ },
+ "hartanti-2015/stolons": {
+  "item": "b551ba053274d103",
+  "reading": "eb6103dbfe5e2639"
+ },
+ "hartanti-2015/sporangia": {
+  "item": "85d948c4c64407b6",
+  "reading": "66c4da5e01722430"
+ },
+ "hartanti-2015/columellae": {
+  "item": "37517661abce8374",
+  "reading": "8cc523388c41b600"
+ },
+ "hartanti-2015/tempeh-species": {
+  "item": "0ef2e7137e48a17b",
+  "reading": "316f3e7a22d7a04c"
+ },
+ "jennessen-2005/toxins-microsporus": {
+  "item": "abec26e08413ec61",
+  "reading": "13afdab8820d67c1"
+ },
+ "jennessen-2005/toxins-oligosporus": {
+  "item": "5fa5b7503a0b1e7d",
+  "reading": "941d206babbc24af"
+ },
+ "jennessen-2005/tempeh-time": {
+  "item": "33864bf09a0f0a21",
+  "reading": "8f0dbe0bdeab4ebb"
+ },
+ "jennessen-2005/infection-oligosporus": {
+  "item": "dfd32011d682084e",
+  "reading": "94127264a4c24141"
+ },
+ "jennessen-2008/spores-337-62#spore_width": {
+  "item": "d18d73aa3f54cdb3",
+  "reading": "966fc64f2d9fdc85"
+ },
+ "jennessen-2008/spores-337-62#spore_length": {
+  "item": "9caf31d18199b070",
+  "reading": "cb9124c6058d3c7a"
+ },
+ "jennessen-2008/spores-338-62#spore_width": {
+  "item": "05c0bd02c0797ff7",
+  "reading": "2075a491d9cdcacb"
+ },
+ "jennessen-2008/spores-338-62#spore_length": {
+  "item": "8e6ae212c5cad7ce",
+  "reading": "53b7abd923e960f3"
+ },
+ "jennessen-2008/spores-112586#spore_width": {
+  "item": "4e0aa969fe90af17",
+  "reading": "1c5bd55330776a35"
+ },
+ "jennessen-2008/spores-112586#spore_length": {
+  "item": "e3a3efc839898e3b",
+  "reading": "9d85777619b37114"
+ },
+ "jennessen-2008/irregular-spores": {
+  "item": "d7c4309f38358095",
+  "reading": "37189428129fb82d"
+ },
+ "jennessen-2008/spore-surface": {
+  "item": "a3957439985d2ed4",
+  "reading": "a64783db1852fced"
+ },
+ "jennessen-2008/sporangia": {
+  "item": "ae8e06a4eefa823c",
+  "reading": "046cc802a1d3fc80"
+ },
+ "jennessen-2008/common-name": {
+  "item": "e1235454e9db22e5",
+  "reading": "c5b255ef5deaefdb"
+ },
+ "jennessen-2008/strain-112586": {
+  "item": "a0d33cd167a04783",
+  "reading": "0b5d500ed9d1e872"
+ },
+ "lackner-2011/starter": {
+  "item": "229c28466ff2ccba",
+  "reading": "b3f1e25cd5f4cc90"
+ },
+ "lackner-2011/bacteria": {
+  "item": "cb550907e501372a",
+  "reading": "559a2a6ce7b1718e"
+ },
+ "mohammadi-2026/dry#fat": {
+  "item": "7591efa9d0db6d91",
+  "reading": "8469b61a9635ebe4"
+ },
+ "mohammadi-2026/dry#protein": {
+  "item": "e0e916bbc63de289",
+  "reading": "80fcce4459a214e8"
+ },
+ "nisrina-2026/nugget-digestibility#digestibility": {
+  "item": "cbc35d5697721cd8",
+  "reading": "9744e8a2997aca13"
+ },
+ "nisrina-2026/nugget-springiness#springiness": {
+  "item": "f329bcf25684eebf",
+  "reading": "dbffe786b7f2503a"
+ },
+ "nisrina-2026/nugget-study": {
+  "item": "1f0c00b0386ee7c5",
+  "reading": "71d4710fc467c658"
+ },
+ "nisrina-2026/nugget-liking": {
+  "item": "001366f76e9515b6",
+  "reading": "ec16b1df5d307e37"
+ },
+ "tempehplant-2026/product": {
+  "item": "e8de977792c2c25f",
+  "reading": "d2884d1949dafca4"
+ },
+ "tofurky-2023/product": {
+  "item": "11d796bb579cfbc7",
+  "reading": "4aaf7cc53366baaf"
+ },
+ "walther-2019/infection": {
+  "item": "f7e9ae02c81b462e",
+  "reading": "02673fb28a923b84"
+ },
+ "walther-2019/strain-types": {
+  "item": "3ac544c703aa2183",
+  "reading": "4a81bb0f15ff1dae"
+ },
+ "wang-2023-digestibility/total-amino-acids#total": {
+  "item": "02a1cd2d0e86b9c7",
+  "reading": "dc14e0a32601e8cd"
+ },
+ "wang-2023-digestibility/amino-acid-profile#histidine": {
+  "item": "fdefde87a7f23fc3",
+  "reading": "3823c24387407d4a"
+ },
+ "wang-2023-digestibility/amino-acid-profile#leucine": {
+  "item": "e56e4f06158d8c78",
+  "reading": "b8d995f287b125bd"
+ },
+ "wang-2023-digestibility/amino-acid-profile#isoleucine": {
+  "item": "d6933bb075fbc6fa",
+  "reading": "0477ebac1766f0e0"
+ },
+ "wang-2023-digestibility/amino-acid-profile#lysine": {
+  "item": "51bc6e0c4455ba4f",
+  "reading": "a5e886a42ea01d0e"
+ },
+ "wang-2023-digestibility/amino-acid-profile#methionine": {
+  "item": "17447913200c49ff",
+  "reading": "c2802cee3bfbf637"
+ },
+ "wang-2023-digestibility/amino-acid-profile#phenylalanine": {
+  "item": "0a8fb0c5a52b93be",
+  "reading": "684e6178d5a66730"
+ },
+ "wang-2023-digestibility/amino-acid-profile#threonine": {
+  "item": "5b7bfd27cfd0c008",
+  "reading": "a484142388612ae0"
+ },
+ "wang-2023-digestibility/amino-acid-profile#valine": {
+  "item": "6e8d2fdbc282b73b",
+  "reading": "6a59a12faf99480d"
+ },
+ "wang-2023-digestibility/amino-acid-profile#total_essential": {
+  "item": "68e085caa8e9ad07",
+  "reading": "fd933160de98f837"
+ },
+ "wang-2023-digestibility/amino-acid-profile#glycine": {
+  "item": "fad43a5627c1f522",
+  "reading": "c3d8edd799c79d09"
+ },
+ "wang-2023-digestibility/amino-acid-profile#alanine": {
+  "item": "e9d35e339b290265",
+  "reading": "a78e6de542a16032"
+ },
+ "wang-2023-digestibility/amino-acid-profile#arginine": {
+  "item": "c07e90ae4038dd55",
+  "reading": "963abdcbbeefc46d"
+ },
+ "wang-2023-digestibility/amino-acid-profile#cysteine": {
+  "item": "3b6887b79bc4aa61",
+  "reading": "c5fdaac87fb30ecf"
+ },
+ "wang-2023-digestibility/amino-acid-profile#glutamic_acid": {
+  "item": "55beb33ded2e33da",
+  "reading": "1e7feb0f095d004c"
+ },
+ "wang-2023-digestibility/amino-acid-profile#aspartic_acid": {
+  "item": "aadfd8f7874c11f1",
+  "reading": "8cb695a2d8bad385"
+ },
+ "wang-2023-digestibility/amino-acid-profile#proline": {
+  "item": "a0daf5bf7c367df2",
+  "reading": "421412e9e60fee6a"
+ },
+ "wang-2023-digestibility/amino-acid-profile#serine": {
+  "item": "197f3b1cb361428e",
+  "reading": "0de166148fdc5ec7"
+ },
+ "wang-2023-digestibility/amino-acid-profile#tyrosine": {
+  "item": "0cc8394e6af99c14",
+  "reading": "78aaf8fb77504241"
+ },
+ "wang-2024-oat/glucose-total-amino-acids#total": {
+  "item": "fca775b290f1a9e8",
+  "reading": "307446a4c7c1a45c"
+ },
+ "wang-2024-oat/glucose-amino-acid-profile#total_essential": {
+  "item": "32bbffbffe810a1f",
+  "reading": "1b57a7f1f6e9a948"
+ },
+ "wang-2024-oat/glucose-amino-acid-profile#lysine": {
+  "item": "9135c0f2423cea3f",
+  "reading": "a7df5045e01ce2d1"
+ },
+ "wang-2024-oat/glucose-amino-acid-profile#leucine": {
+  "item": "8330838da66714b3",
+  "reading": "c9ac690f4f297e86"
+ },
+ "wang-2024-oat/glucose-amino-acid-profile#isoleucine": {
+  "item": "4a4e7c5c03824d34",
+  "reading": "ccafc8f68f76dda2"
+ },
+ "wang-2024-oat/glucose-amino-acid-profile#phenylalanine": {
+  "item": "fdca144b766276db",
+  "reading": "8f0dea019e574e91"
+ },
+ "wang-2024-oat/glucose-amino-acid-profile#valine": {
+  "item": "76afad2c6cf2961f",
+  "reading": "2813338da0e8dcc6"
+ },
+ "wang-2024-oat/glucose-amino-acid-profile#histidine": {
+  "item": "a703f712a978da57",
+  "reading": "b0b5b79f3f3e650c"
+ },
+ "wang-2024-oat/glucose-amino-acid-profile#threonine": {
+  "item": "6415dc9ea475fe51",
+  "reading": "7036f73dbf5580af"
+ },
+ "wang-2024-oat/glucose-minerals#calcium": {
+  "item": "59600331c8b6421d",
+  "reading": "51075d7c1d70bcd2"
+ },
+ "wang-2024-oat/glucose-minerals#magnesium": {
+  "item": "26c17b3c781c7679",
+  "reading": "069874a79e5d1bf3"
+ },
+ "wang-2024-oat/glucose-minerals#iron": {
+  "item": "776d7414e5f6cafb",
+  "reading": "e908629dd9800161"
+ },
+ "wang-2024-oat/glucose-minerals#zinc": {
+  "item": "b4d2ec52cd0001a4",
+  "reading": "d53d94e37adcf2dc"
+ },
+ "wang-2024-oat/oat-total-amino-acids#total": {
+  "item": "cf5c1a2901c981b3",
+  "reading": "1643b47d844fe099"
+ },
+ "wang-2024-oat/oat-amino-acid-profile#total_essential": {
+  "item": "b859a7877684a259",
+  "reading": "6e8b197395d1ec82"
+ },
+ "wang-2024-oat/oat-amino-acid-profile#lysine": {
+  "item": "d7cf2a9b9e8c986a",
+  "reading": "c74334c52f2e9780"
+ },
+ "wang-2024-oat/oat-amino-acid-profile#leucine": {
+  "item": "5e2ab8d3eaf7112d",
+  "reading": "5803985106f77b3b"
+ },
+ "wang-2024-oat/oat-amino-acid-profile#isoleucine": {
+  "item": "be470ac71dfe6cb4",
+  "reading": "093a61d047646d8c"
+ },
+ "wang-2024-oat/oat-amino-acid-profile#phenylalanine": {
+  "item": "f4fce8f77582bb16",
+  "reading": "96896d623f3452a4"
+ },
+ "wang-2024-oat/oat-amino-acid-profile#valine": {
+  "item": "b02c77ec43a87fbf",
+  "reading": "cc47055ff1480a71"
+ },
+ "wang-2024-oat/oat-amino-acid-profile#histidine": {
+  "item": "7c2f9e80fe6646bf",
+  "reading": "528dad7f6755b002"
+ },
+ "wang-2024-oat/oat-amino-acid-profile#threonine": {
+  "item": "9960c15ca795b3bb",
+  "reading": "41f8d6bb5cbe9034"
+ },
+ "wang-2024-oat/oat-minerals#calcium": {
+  "item": "5ea2906f356954df",
+  "reading": "919caec7f17b7828"
+ },
+ "wang-2024-oat/oat-minerals#magnesium": {
+  "item": "f1dc3e2ed9051748",
+  "reading": "46ff3c87456abf83"
+ },
+ "wang-2024-oat/oat-minerals#iron": {
+  "item": "82ae37aef17a26c1",
+  "reading": "ebf1eabd6a480add"
+ },
+ "wang-2024-oat/oat-minerals#zinc": {
+  "item": "7dee81820d5ea764",
+  "reading": "87ef0bf0d7bd5a2f"
+ },
+ "wang-2024-oat/medium": {
+  "item": "97145fadd48925ad",
+  "reading": "45897a9cba5fbd70"
+ },
+ "wikandari-2023/dry#fat": {
+  "item": "0036cc3d0f36d899",
+  "reading": "513dbfe4047a82e2"
+ },
+ "wikandari-2023/dry#fibre": {
+  "item": "04a81d1a2308705a",
+  "reading": "f3d94fa92dfd1398"
+ },
+ "wikandari-2023/digestibility#digestibility": {
+  "item": "7021f675a611f547",
+  "reading": "2577ee81f64e21db"
+ },
+ "wimbasara-2025/burger-study": {
+  "item": "15eb286f9101d13d",
+  "reading": "b9e687e033b88d61"
+ },
+ "wimbasara-2025/burger-texture": {
+  "item": "6d8d6a43ba6ffc4d",
+  "reading": "fabcddce6d99494d"
+ },
+ "wimbasara-2025/burger-softness": {
+  "item": "6749d99a9d689db5",
+  "reading": "3c130337b138f9e3"
+ },
+ "wimbasara-2025/scale": {
+  "item": "7b7cf8190b5afaed",
+  "reading": "e7e745a23cd9cd64"
+ },
+ "zwinkels-2026/protein#protein": {
+  "item": "0606d0a2a351b78e",
+  "reading": "55aaaa05c4c86ef6"
+ },
+ "zwinkels-2026/amino-acids-dry#alanine": {
+  "item": "49702ef43e0ac8eb",
+  "reading": "15d7a50c282b5b23"
+ },
+ "zwinkels-2026/amino-acids-dry#arginine": {
+  "item": "621251045652c010",
+  "reading": "04ae9b9ffe8af523"
+ },
+ "zwinkels-2026/amino-acids-dry#aspartic_acid": {
+  "item": "c75594d4506b59fd",
+  "reading": "7110055a986fdb7f"
+ },
+ "zwinkels-2026/amino-acids-dry#cysteine": {
+  "item": "44109c1848ff02f9",
+  "reading": "f430fe2c5d6f8a24"
+ },
+ "zwinkels-2026/amino-acids-dry#glutamic_acid": {
+  "item": "7528b37558622c59",
+  "reading": "85fbf69c9658ee90"
+ },
+ "zwinkels-2026/amino-acids-dry#glycine": {
+  "item": "5d5384e83a36cbc4",
+  "reading": "965d735ea43af226"
+ },
+ "zwinkels-2026/amino-acids-dry#histidine": {
+  "item": "6f3c1946f6a19f1d",
+  "reading": "fe48d122e72e344d"
+ },
+ "zwinkels-2026/amino-acids-dry#isoleucine": {
+  "item": "77b07ee31700e282",
+  "reading": "a60c5a4dcfad065e"
+ },
+ "zwinkels-2026/amino-acids-dry#leucine": {
+  "item": "ea4c61e28917e7f3",
+  "reading": "fa3e383354453a2b"
+ },
+ "zwinkels-2026/amino-acids-dry#lysine": {
+  "item": "d1a507eab6c1e4b9",
+  "reading": "a1830972e3226e35"
+ },
+ "zwinkels-2026/amino-acids-dry#methionine": {
+  "item": "46d5384687faf2a0",
+  "reading": "1709a4cf9499b721"
+ },
+ "zwinkels-2026/amino-acids-dry#phenylalanine": {
+  "item": "8e8581760a9986f0",
+  "reading": "905aad9072c71603"
+ },
+ "zwinkels-2026/amino-acids-dry#proline": {
+  "item": "095b1a5bb7eb679a",
+  "reading": "0db14d6891aab75c"
+ },
+ "zwinkels-2026/amino-acids-dry#serine": {
+  "item": "bab07aca4751de71",
+  "reading": "0bbcc429c0c5b1bb"
+ },
+ "zwinkels-2026/amino-acids-dry#threonine": {
+  "item": "5d652871411381d5",
+  "reading": "dd693850340c0fc2"
+ },
+ "zwinkels-2026/amino-acids-dry#tryptophan": {
+  "item": "1f9ba319903fd247",
+  "reading": "645927072054cd23"
+ },
+ "zwinkels-2026/amino-acids-dry#tyrosine": {
+  "item": "01ec6fedc96b787b",
+  "reading": "2bc46a0e8be8907e"
+ },
+ "zwinkels-2026/amino-acids-dry#valine": {
+  "item": "aaa0f05ec51af54f",
+  "reading": "778863df8ce2e0ec"
+ },
+ "zwinkels-2026/amino-acids-dry#total_essential": {
+  "item": "72e5efcd73fc3cb7",
+  "reading": "513183177c87e29d"
+ },
+ "zwinkels-2026/amino-acids-per-g-protein#phenylalanine_tyrosine": {
+  "item": "a46e4d43c5bc272d",
+  "reading": "c0eefed63bf67787"
+ },
+ "zwinkels-2026/amino-acids-per-g-protein#histidine": {
+  "item": "ebf9da3cbde2d79a",
+  "reading": "a9f761f17af28a0e"
+ },
+ "zwinkels-2026/amino-acids-per-g-protein#isoleucine": {
+  "item": "753eaa49aa905fba",
+  "reading": "c5a7b60e183d6484"
+ },
+ "zwinkels-2026/amino-acids-per-g-protein#leucine": {
+  "item": "be337fdf88942eda",
+  "reading": "62d38171ad9a71de"
+ },
+ "zwinkels-2026/amino-acids-per-g-protein#lysine": {
+  "item": "45a49fe21e9ae9bd",
+  "reading": "0737f5b28223d119"
+ },
+ "zwinkels-2026/amino-acids-per-g-protein#methionine_cysteine": {
+  "item": "704df161d9affd46",
+  "reading": "0a59b59f175c7026"
+ },
+ "zwinkels-2026/amino-acids-per-g-protein#threonine": {
+  "item": "fa3f6df8a7090d2d",
+  "reading": "76075865670f6ae3"
+ },
+ "zwinkels-2026/amino-acids-per-g-protein#tryptophan": {
+  "item": "2ee1b045e673b7bb",
+  "reading": "fd21a03a4a0a101e"
+ },
+ "zwinkels-2026/amino-acids-per-g-protein#valine": {
+  "item": "a9fb306e1eb6ed84",
+  "reading": "9f5c09bcef16535d"
+ },
+ "zwinkels-2026/protein-quality#pdcaas": {
+  "item": "1d0de93590ceadb3",
+  "reading": "1a91a546c863bacc"
+ },
+ "zwinkels-2026/protein-quality#digestibility": {
+  "item": "7ce1054657be4d33",
+  "reading": "d437e47e72dfb2ce"
+ },
+ "zwinkels-2026/umami#equivalent_umami_concentration": {
+  "item": "606e416119b70789",
+  "reading": "eb8d979e8fe1d03c"
+ },
+ "zwinkels-2026/limiting": {
+  "item": "8fd980ed02c366a6",
+  "reading": "6c82fdde3c16d05a"
+ },
+ "zwinkels-2026/aroma": {
+  "item": "16ff03a9974c7ac1",
+  "reading": "db5f60dbd2dc7ae1"
+ }
+}

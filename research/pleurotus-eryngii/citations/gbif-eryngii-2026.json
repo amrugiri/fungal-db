@@ -1,0 +1,16 @@
+{
+  "id": "gbif-eryngii-2026",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2026-12-23",
+  "findings": [
+    "API record https://api.gbif.org/v1/species/9075265 read 2026-12-23: scientificName 'Pleurotus eryngii (DC.) Quél.', key 9075265, taxonomicStatus ACCEPTED, rank SPECIES, authorship '(DC.) Quél.'. Matches. Basionym listed separately as Agaricus eryngii DC. (basionymKey 5240412).",
+    "Year 2026 is the read date. Lineage facts (kingdom to genus) were not re-checked here."
+  ]
+}

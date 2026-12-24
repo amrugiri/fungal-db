@@ -1,0 +1,123 @@
+{
+  "reader": "verifier (second reader, blind)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10252922/fullTextXML",
+  "sets": {
+    "sridonpai-2023/raw": {
+      "material": "fruiting_body",
+      "basis": "fresh_weight",
+      "record": {
+        "strain_or_product": "enokitake mushroom (Flammulina velutipes), cultivated, bought at three wholesale markets in Thailand; raw",
+        "protein_method": "not applicable (no protein value)",
+        "nitrogen_factor": "not applicable (no protein value)"
+      },
+      "rows": {
+        "moisture": {
+          "value": 90.44,
+          "sd": 0.81,
+          "unit": "g/100 g",
+          "quote": "Table 4, Enokitake mushroom, Raw: Moisture (g/100 g) 90.44 ± 0.81"
+        },
+        "ergosterol": {
+          "value": 9943,
+          "sd": 2159,
+          "unit": "μg/100 g",
+          "quote": "Table 5, Enokitake mushroom, Raw: Ergosterol (μg/100 g EP) 9943 ± 2159"
+        },
+        "vitamin_d2": {
+          "value": 0.06,
+          "sd": 0.01,
+          "unit": "μg/100 g",
+          "quote": "Table 5, Enokitake mushroom, Raw: Vitamin D2 (μg/100 g EP) 0.06 ± 0.01"
+        }
+      }
+    },
+    "sridonpai-2023/boiled": {
+      "material": "fruiting_body",
+      "basis": "fresh_weight",
+      "record": {
+        "strain_or_product": "enokitake mushroom (Flammulina velutipes), cultivated, bought at three wholesale markets in Thailand; boiled, nothing added",
+        "protein_method": "not applicable (no protein value)",
+        "nitrogen_factor": "not applicable (no protein value)"
+      },
+      "rows": {
+        "moisture": {
+          "value": 90.58,
+          "sd": 0.77,
+          "unit": "g/100 g",
+          "quote": "Table 4, Enokitake mushroom, Boiled: Moisture (g/100 g) 90.58 ± 0.77"
+        },
+        "ergosterol": {
+          "value": 11037,
+          "sd": 4317,
+          "unit": "μg/100 g",
+          "quote": "Table 5, Enokitake mushroom, Boiled: Ergosterol (μg/100 g EP) 11,037 ± 4317"
+        },
+        "vitamin_d2": {
+          "value": 0.06,
+          "sd": 0.01,
+          "unit": "μg/100 g",
+          "quote": "Table 5, Enokitake mushroom, Boiled: Vitamin D2 (μg/100 g EP) 0.06 ± 0.01"
+        }
+      }
+    },
+    "sridonpai-2023/stir-fried": {
+      "material": "fruiting_body",
+      "basis": "fresh_weight",
+      "record": {
+        "strain_or_product": "enokitake mushroom (Flammulina velutipes), cultivated, bought at three wholesale markets in Thailand; stir-fried, nothing added",
+        "protein_method": "not applicable (no protein value)",
+        "nitrogen_factor": "not applicable (no protein value)"
+      },
+      "rows": {
+        "moisture": {
+          "value": 83.68,
+          "sd": 0.58,
+          "unit": "g/100 g",
+          "quote": "Table 4, Enokitake mushroom, Stir-fried: Moisture (g/100 g) 83.68 ± 0.58"
+        },
+        "ergosterol": {
+          "value": 13140,
+          "sd": 1923,
+          "unit": "μg/100 g",
+          "quote": "Table 5, Enokitake mushroom, Stir-fried: Ergosterol (μg/100 g EP) 13,140 ± 1923"
+        },
+        "vitamin_d2": {
+          "value": 0.07,
+          "sd": 0.01,
+          "unit": "μg/100 g",
+          "quote": "Table 5, Enokitake mushroom, Stir-fried: Vitamin D2 (μg/100 g EP) 0.07 ± 0.01"
+        }
+      }
+    },
+    "sridonpai-2023/grilled": {
+      "material": "fruiting_body",
+      "basis": "fresh_weight",
+      "record": {
+        "strain_or_product": "enokitake mushroom (Flammulina velutipes), cultivated, bought at three wholesale markets in Thailand; grilled, nothing added",
+        "protein_method": "not applicable (no protein value)",
+        "nitrogen_factor": "not applicable (no protein value)"
+      },
+      "rows": {
+        "moisture": {
+          "value": 87.9,
+          "sd": 1.73,
+          "unit": "g/100 g",
+          "quote": "Table 4, Enokitake mushroom, Grilled: Moisture (g/100 g) 87.90 ± 1.73"
+        },
+        "ergosterol": {
+          "value": 13687,
+          "sd": 3209,
+          "unit": "μg/100 g",
+          "quote": "Table 5, Enokitake mushroom, Grilled: Ergosterol (μg/100 g EP) 13,687 ± 3209"
+        },
+        "vitamin_d2": {
+          "value": 0.06,
+          "sd": 0.01,
+          "unit": "μg/100 g",
+          "quote": "Table 5, Enokitake mushroom, Grilled: Vitamin D2 (μg/100 g EP) 0.06 ± 0.01"
+        }
+      }
+    }
+  },
+  "facts": {}
+}

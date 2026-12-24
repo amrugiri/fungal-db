@@ -1,0 +1,104 @@
+{
+  "reader": "second reader (blind verification)",
+  "read_at": "https://www.scielo.br/j/rn/a/s4n7dW5xfLRfCnNCXZRKJ8v/?format=pdf&lang=pt",
+  "sets": {
+    "henriques-2008/protein-quality": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "Agaricus brasiliensis, dehydrated ground fruiting body, samples given by Grupo Agaricus Pilar (GAPI); strain not stated",
+        "reference_pattern": "Padrão FAO/WHO (year not stated)",
+        "age_group": "not stated",
+        "digestibility_method": "true digestibility (digestibilidade verdadeira) in rats; faecal nitrogen corrected with the very low protein group",
+        "subjects": "24 weaned male Wistar rats (21 days old), 3 groups of 8; 28 days",
+        "funding": "Fundação Araucária (financial support); Embrapa Florestas (technical and scientific support)"
+      },
+      "rows": {
+        "pdcaas": {
+          "value": 0.36,
+          "unit": "",
+          "quote": "PDCAAS Agaricus brasiliensis: 0,36 ou 36,0%"
+        },
+        "digestibility": {
+          "value": 70.2,
+          "unit": "%",
+          "quote": "Dieta cogumelo (COG) 0,084 0,126b 0,92 0,08b 3,00 0,59b 70,2%b"
+        },
+        "amino_acid_score": {
+          "value": 0.51,
+          "unit": "",
+          "quote": "Lisina 29,68 58 0,51* 0,36"
+        },
+        "protein_efficiency_ratio": {
+          "value": 0.92,
+          "unit": "",
+          "sd": 0.08,
+          "quote": "Dieta cogumelo (COG) 0,084 0,126b 0,92 0,08b 3,00 0,59b 70,2%b"
+        }
+      }
+    },
+    "henriques-2008/amino-acids": {
+      "material": "fruiting_body",
+      "basis": "per_g_protein",
+      "record": {
+        "strain_or_product": "Agaricus brasiliensis fruiting body, samples given by Grupo Agaricus Pilar (GAPI); strain not stated",
+        "hydrolysis_method": "extraction of the fruiting body with 80% ethanol under reflux, then hydrolysis with double-distilled 6N HCl; PITC pre-column derivatisation, C18 Pico-Tag column, 254 nm"
+      },
+      "rows": {
+        "phenylalanine_tyrosine": {
+          "value": 46.55,
+          "unit": "mg/g proteína",
+          "quote": "Fenilalanina + tirosina 46,55 63 0,74* 0,52"
+        },
+        "histidine": {
+          "value": 21.8,
+          "unit": "mg/g proteína",
+          "quote": "Histidina 21,80 19 1,15* 0,81"
+        },
+        "isoleucine": {
+          "value": 20.48,
+          "unit": "mg/g proteína",
+          "quote": "Isoleucina 20,48 28 0,73* 0,51"
+        },
+        "leucine": {
+          "value": 36.87,
+          "unit": "mg/g proteína",
+          "quote": "Leucina 36,87 66 0,56* 0,39"
+        },
+        "lysine": {
+          "value": 29.68,
+          "unit": "mg/g proteína",
+          "quote": "Lisina 29,68 58 0,51* 0,36"
+        },
+        "methionine_cysteine": {
+          "value": 19.86,
+          "unit": "mg/g proteína",
+          "quote": "Metionina + cistina 19,86 25 0,79* 0,55"
+        },
+        "threonine": {
+          "value": 29.76,
+          "unit": "mg/g proteína",
+          "quote": "Treonina 29,76 34 0,88* 0,62"
+        },
+        "tryptophan": {
+          "value": 11.16,
+          "unit": "mg/g proteína",
+          "quote": "Triptofano 11,16 11 1,01* 0,71"
+        },
+        "valine": {
+          "value": 27.45,
+          "unit": "mg/g proteína",
+          "quote": "Valina 27,45 35 0,78* 0,55"
+        }
+      }
+    }
+  },
+  "facts": {
+    "henriques-2008/limiting": {
+      "found": true,
+      "value": "Lysine first limiting, leucine second, against the FAO/WHO pattern (58 and 66 mg/g protein in Table 5), scores a little above 50%; dried ground fruiting body",
+      "quote": "Notadamente a limitação da proteína do cogumelo é significativa em se tratando dos aminoácidos essenciais lisina (1º limitante) e leucina (2º limitante) atingindo escores pouco superiores a 50%, quando comparados ao padrão FAO/WHO.",
+      "agrees": true
+    }
+  }
+}

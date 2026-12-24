@@ -1,0 +1,240 @@
+{
+  "structures": [
+    {
+      "name": "whole mushroom",
+      "description": "Draw a cultivated mushroom at market size. Cap width, cap height and stem width all follow eren-2022, so the main proportions come from one set of mushrooms. ding-2026 is a check, not a second source to blend in: its cap thickness (24.2 mm) is an average of 500 cultivated mushrooms, but its 30 to 60 mm cap width is a general statement with no method given. qi-2026 measured wild mushrooms: it supplies only what no cultivated source gives, and each such part must be labelled as wild.",
+      "from": [
+        "eren-2022/control-size#cap_diameter",
+        "eren-2022/control-size#cap_thickness",
+        "eren-2022/control-size#stem_diameter",
+        "ding-2026/mature-cap#cap_diameter",
+        "ding-2026/mature-cap#cap_thickness"
+      ],
+      "illustrative": [
+        {
+          "what": "Wild gill depth and cell sizes placed inside a cultivated mushroom",
+          "why": "No verified cultivated measurement exists for them. The cultivated cap width (48.6 mm) lies inside the wild range (37 to 107 mm), so the sizes overlap, but no source shows that the wild values hold for cultivated mushrooms."
+        },
+        {
+          "what": "Growth stage: cap open enough to show the gills, ring free of the cap edge",
+          "why": "eren-2022 says only \"market size\". The stage follows the cut half in section-cultivated.jpg, where the gill pockets are already open."
+        }
+      ]
+    },
+    {
+      "name": "cap",
+      "description": "A dome on top of the stem with an inrolled edge. It is 48.6 mm wide and 23.53 mm high without the stem (eren-2022). White, or brown with fine scales in brown strains.",
+      "from": [
+        "eren-2022/control-size#cap_diameter",
+        "eren-2022/control-size#cap_thickness",
+        "ding-2026/mature-cap#cap_diameter",
+        "ding-2026/mature-cap#cap_thickness",
+        "qi-2026/cap"
+      ],
+      "illustrative": [
+        {
+          "what": "The exact curve of the dome and how far the edge rolls in",
+          "why": "Only width and height are measured. Trace the cut half in section-cultivated.jpg. The qi-2026/cap fact supports a half-sphere to slightly domed cap with an inrolled edge, in wild mushrooms."
+        },
+        {
+          "what": "Cap colour and surface",
+          "why": "Follow closed-white-buttons.jpg for white, or hero-mature-brown.jpg and section-cultivated.jpg for brown. No colour measurement is used."
+        },
+        {
+          "what": "A perfectly round cap",
+          "why": "A simplification. The photographs show caps that are slightly uneven, and no source measures roundness."
+        }
+      ]
+    },
+    {
+      "name": "cap skin",
+      "description": "A thin outer layer of the cap made of threads (hyphae) 4 to 15 μm wide, measured in wild mushrooms. Show it only at microscope zoom.",
+      "from": [
+        "qi-2026/microscopy#hypha_diameter"
+      ],
+      "illustrative": [
+        {
+          "what": "Threads lying flat along the surface, and branching",
+          "why": "The quote behind the measurement calls the layer \"a cutis composed of cylindrical, hyaline, frequently branched hyphae\". A cutis is a skin of threads lying flat. Figure 8G of qi-2026 (https://doi.org/10.3390/jof12070512) draws them."
+        },
+        {
+          "what": "Thickness of the skin layer",
+          "why": "Nothing supports a thickness in our sources. Draw it as a surface, or leave the layer out of the cut view."
+        }
+      ]
+    },
+    {
+      "name": "flesh",
+      "description": "Solid white tissue filling the cap between the skin and the gills, and running into the stem without a break. In wild mushrooms it is 7 to 10 mm thick.",
+      "from": [
+        "qi-2026/flesh"
+      ],
+      "illustrative": [
+        {
+          "what": "Flesh thickness in the cultivated model",
+          "why": "No verified cultivated value. Do not apply the wild 7 to 10 mm to a cultivated cap: trace the flesh in section-cultivated.jpg and label it as traced from a photograph."
+        },
+        {
+          "what": "No visible line between cap flesh and stem flesh",
+          "why": "Both section-cultivated.jpg and section-wild.jpg show continuous white tissue."
+        },
+        {
+          "what": "Threads or cells inside the flesh",
+          "why": "Nothing in our sources or images supports them. Leave them out: show plain white flesh."
+        }
+      ]
+    },
+    {
+      "name": "gills",
+      "description": "Thin plates hanging from the underside of the cap, running outwards like spokes. They do not touch the stem. They are fairly crowded, with 2 to 4 series of shorter gills between the full-length ones, and 4 to 5 mm deep in wild mushrooms. They turn from white or pale pink to dark brown with age.",
+      "from": [
+        "qi-2026/fruiting-body#gill_depth",
+        "qi-2026/gills"
+      ],
+      "illustrative": [
+        {
+          "what": "Number of gills",
+          "why": "No verified count. Choose a number that looks as crowded as gills-portobello.jpg and gills-cut-slice.jpg, and never print it as a fact."
+        },
+        {
+          "what": "Thickness of a gill and the space between gills",
+          "why": "Not in our verified sources. gills-cut-slice.jpg supports thin, closely packed plates, but it has no scale."
+        },
+        {
+          "what": "Lengths and order of the shorter gills",
+          "why": "qi-2026/gills gives 2 to 4 series but no lengths. section-wild.jpg shows shorter gills starting at the cap edge and stopping before the stem."
+        },
+        {
+          "what": "Gill outline and the gap beside the stem",
+          "why": "The fact says the gills are free but gives no gap width. Trace section-wild.jpg, where the gap shows clearly."
+        },
+        {
+          "what": "Gill colour in the model",
+          "why": "Pale pinkish brown follows section-cultivated.jpg, which matches the chosen stage. Dark brown follows gills-portobello.jpg and suits only an older, open mushroom."
+        }
+      ]
+    },
+    {
+      "name": "stem",
+      "description": "A solid, nearly cylindrical column under the centre of the cap, 18.68 mm across at its widest in cultivated mushrooms (eren-2022). Wild stems are 6 to 19 mm wide and 35 to 87 mm long, with a rounded base.",
+      "from": [
+        "eren-2022/control-size#stem_diameter",
+        "qi-2026/fruiting-body#stem_diameter",
+        "qi-2026/fruiting-body#stem_length",
+        "qi-2026/stem"
+      ],
+      "illustrative": [
+        {
+          "what": "Stem length in the cultivated model",
+          "why": "No verified cultivated value. Trace the trimmed stem in section-cultivated.jpg and print no length for it. The wild range of 35 to 87 mm may be shown only as a wild measurement."
+        },
+        {
+          "what": "Flat, cut base",
+          "why": "Shop mushrooms are trimmed, as section-cultivated.jpg and closed-white-buttons.jpg show. The rounded base in qi-2026/stem belongs to an untrimmed wild mushroom."
+        },
+        {
+          "what": "No hollow in the centre",
+          "why": "qi-2026/stem says solid, and section-cultivated.jpg shows a filled stem. The channels in section-wild.jpg look like damage and should not be modelled."
+        }
+      ]
+    },
+    {
+      "name": "ring",
+      "description": "One skirt of thin tissue around the middle of the stem, hanging down. It is what remains of the veil that covers the gills of a young mushroom.",
+      "from": [
+        "qi-2026/ring"
+      ],
+      "illustrative": [
+        {
+          "what": "Ring size",
+          "why": "The quote behind the fact prints \"5–8 mm wide, 2–3 mm thick\" for wild mushrooms, but these numbers are not a checked measurement row. Until they are, follow the look of hero-mature-brown.jpg and print no size."
+        },
+        {
+          "what": "Height of the ring on a trimmed stem",
+          "why": "\"Median\" describes a whole wild stem. On a trimmed stem, place it just below the gills as in hero-mature-brown.jpg and gills-portobello.jpg."
+        },
+        {
+          "what": "Ragged edge",
+          "why": "Seen in hero-mature-brown.jpg, gills-portobello.jpg and section-wild.jpg."
+        },
+        {
+          "what": "The ring as the remains of the veil",
+          "why": "veil-covering-gills.jpg shows the veil joining cap edge and stem as it starts to tear, and hero-mature-brown.jpg shows the ring left on the stem. No verified fact states it."
+        }
+      ]
+    },
+    {
+      "name": "hymenium",
+      "description": "The spore-bearing layer that covers the gill faces: upright cells packed side by side. Show it only at microscope zoom.",
+      "from": [
+        "qi-2026/basidia"
+      ],
+      "illustrative": [
+        {
+          "what": "Upright cells packed in one continuous layer",
+          "why": "sem-gill-surface-broken-edge.jpg shows the layer from the side and sem-basidia-and-spores.jpg from above."
+        },
+        {
+          "what": "The layer on both faces of every gill",
+          "why": "General knowledge of gilled mushrooms. No verified fact or kept image shows both faces of one gill, so label it as general, or show one face only."
+        },
+        {
+          "what": "Thickness of the layer and number of cells",
+          "why": "Not in our verified sources. Do not take them from the micrographs, and print no number."
+        },
+        {
+          "what": "Tissue inside the gill, beneath the layer",
+          "why": "No open image of this species was found that shows it clearly. The 1887 drawing filed on Commons as this species is labelled Agaricus campester on its original plate. Leave the inner tissue out."
+        },
+        {
+          "what": "Wide sterile cells on the gill edge (cheilocystidia)",
+          "why": "Described and drawn (Figure 8E) in qi-2026 (https://doi.org/10.3390/jof12070512), but not yet a verified fact here. Leave them out until it is."
+        }
+      ]
+    },
+    {
+      "name": "basidia",
+      "description": "Club-shaped cells in the hymenium, mostly carrying two spores on two small horns.",
+      "from": [
+        "qi-2026/basidia"
+      ],
+      "illustrative": [
+        {
+          "what": "Size of a basidium",
+          "why": "The quote behind the fact prints \"(18–)20–26(–27) × (5.5–)6–7.5(–8) μm\" for wild mushrooms, but these numbers are not a checked measurement row. They can guide the drawing beside the spores; print them only once checked."
+        },
+        {
+          "what": "Shape and position of the two horns",
+          "why": "Follow sem-basidia-and-spores.jpg, which shows two horns spreading from the top of the cell. Figure 8F of qi-2026 (https://doi.org/10.3390/jof12070512) draws the club shape from the side."
+        },
+        {
+          "what": "Mature and empty basidia side by side",
+          "why": "sem-basidia-and-spores.jpg shows cells with young spores next to cells with bare horns. The proportion of each is not measured."
+        }
+      ]
+    },
+    {
+      "name": "spores",
+      "description": "Smooth, dark brown, nearly round to broadly oval, thick-walled, 6.2 to 7 μm long and 5 to 5.8 μm wide in wild mushrooms.",
+      "from": [
+        "qi-2026/microscopy#spore_length",
+        "qi-2026/microscopy#spore_width",
+        "qi-2026/spores"
+      ],
+      "illustrative": [
+        {
+          "what": "Small peg at one end",
+          "why": "The quote behind qi-2026/spores says \"apiculus small\", and sem-spores.jpg shows it. Its size is not given."
+        },
+        {
+          "what": "Wall thickness",
+          "why": "The source says \"wall thick\" and gives no number. Show a plain outline and print no thickness."
+        },
+        {
+          "what": "How many spores are drawn and where loose ones lie",
+          "why": "No count is used. sem-basidia-and-spores.jpg shows loose spores scattered on the surface."
+        }
+      ]
+    }
+  ]
+}

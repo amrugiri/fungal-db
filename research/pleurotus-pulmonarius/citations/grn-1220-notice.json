@@ -1,0 +1,18 @@
+{
+  "id": "grn-1220-notice",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2026-12-23",
+  "findings": [
+    "Could not open the notice itself: downloads.regulations.gov returns HTTP 403 to this environment. Existence checked indirectly. The regulations.gov API lists document FDA-2025-N-1927-0063, title 'GRAS Notice (GRN) 1220', type Notice, posted 2025-09-05, and the FDA GRAS inventory page for GRN 1220 links this exact attachment_1.pdf as 'GRN 1220 (in PDF)' (inventory title 'Mycelial biomass from Pleurotus pulmonarius'). Title match is therefore from those listings, not from the document's title page.",
+    "Authors and year not seen on the document. FDA's letter confirms the notifier is Mushlabs GmbH, represented by Laura Plunkett of BioPolicy Solutions LLC, and that the notice was received 12 Sep 2024, which fits the record's 2024. Marked true on that basis; the verifier should confirm from the file.",
+    "Record's funding note says 'who withdrew it'. FDA's wording is that, at the notifier's request, FDA ceased to evaluate the notice (closed 15 Aug 2025). That is a request to stop evaluation, not a stated withdrawal.",
+    "Regulatory submission written by the maker: peer_reviewed false."
+  ]
+}

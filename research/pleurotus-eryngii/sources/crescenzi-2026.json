@@ -1,0 +1,173 @@
+{
+ "source": {
+  "id": "crescenzi-2026",
+  "kind": "journal",
+  "authors": "Crescenzi A, Vona D, Latronico T, Fanigliulo A, Ragni R, Liuzzi GM, Rossano R",
+  "year": 2026,
+  "title": "Comparative Profiling of Bioactive Metabolites and Enzymatic Activities in Extracts from Stem-Base Waste and Fruiting Bodies of Pleurotus eryngii",
+  "venue": "Molecules 31(22), 4125",
+  "doi": "10.3390/molecules31224125",
+  "url": "https://doi.org/10.3390/molecules31224125",
+  "access": "full_text",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13806296/",
+  "funding": "This research received no external funding"
+ },
+ "sets": [
+  {
+   "id": "crescenzi-2026/commercial-portion",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "fresh_weight",
+   "locator": "Table 1, row CP-Pe",
+   "record": {
+    "strain_or_product": "Strain Bio 175/Pe, isolated in Basilicata, Italy; commercial portion, cap and stem after trimming",
+    "protein_method": "macro-Kjeldahl; carbohydrate by difference",
+    "nitrogen_factor": "4.38"
+   },
+   "rows": [
+    {
+     "key": "moisture",
+     "value": 89.14,
+     "unit": "g/100 g",
+     "sd": 0.68,
+     "quote": "CP-Pe | 89.14 ± 0.68 | 2.66 ± 0.13 * | 0.67 ± 0.02 * | 0.71 ± 0.03 | 6.82 ± 0.33 * | 43.95 ± 2.17 *"
+    },
+    {
+     "key": "protein",
+     "value": 2.66,
+     "unit": "g/100 g",
+     "sd": 0.13,
+     "quote": "CP-Pe | 89.14 ± 0.68 | 2.66 ± 0.13 * | 0.67 ± 0.02 * | 0.71 ± 0.03 | 6.82 ± 0.33 * | 43.95 ± 2.17 *"
+    },
+    {
+     "key": "fat",
+     "value": 0.67,
+     "unit": "g/100 g",
+     "sd": 0.02,
+     "quote": "CP-Pe | 89.14 ± 0.68 | 2.66 ± 0.13 * | 0.67 ± 0.02 * | 0.71 ± 0.03 | 6.82 ± 0.33 * | 43.95 ± 2.17 *"
+    },
+    {
+     "key": "ash",
+     "value": 0.71,
+     "unit": "g/100 g",
+     "sd": 0.03,
+     "quote": "CP-Pe | 89.14 ± 0.68 | 2.66 ± 0.13 * | 0.67 ± 0.02 * | 0.71 ± 0.03 | 6.82 ± 0.33 * | 43.95 ± 2.17 *"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 6.82,
+     "unit": "g/100 g",
+     "sd": 0.33,
+     "quote": "CP-Pe | 89.14 ± 0.68 | 2.66 ± 0.13 * | 0.67 ± 0.02 * | 0.71 ± 0.03 | 6.82 ± 0.33 * | 43.95 ± 2.17 *"
+    },
+    {
+     "key": "energy",
+     "value": 43.95,
+     "unit": "kcal/100 g",
+     "sd": 2.17,
+     "quote": "CP-Pe | 89.14 ± 0.68 | 2.66 ± 0.13 * | 0.67 ± 0.02 * | 0.71 ± 0.03 | 6.82 ± 0.33 * | 43.95 ± 2.17 *"
+    }
+   ]
+  },
+  {
+   "id": "crescenzi-2026/stem-base",
+   "kind": "composition",
+   "material": "stem",
+   "basis": "fresh_weight",
+   "locator": "Table 1, row SB-Pe",
+   "record": {
+    "strain_or_product": "Strain Bio 175/Pe, isolated in Basilicata, Italy; stem base, trimmed off before sale",
+    "protein_method": "macro-Kjeldahl; carbohydrate by difference",
+    "nitrogen_factor": "4.38"
+   },
+   "rows": [
+    {
+     "key": "moisture",
+     "value": 87.58,
+     "unit": "g/100 g",
+     "sd": 0.95,
+     "quote": "SB-Pe | 87.58 ± 0.95 | 2.21 ± 0.08 | 0.41 ± 0.01 | 0.75 ± 0.04 | 8.91 ± 0.41 | 48.17 ± 2.42"
+    },
+    {
+     "key": "protein",
+     "value": 2.21,
+     "unit": "g/100 g",
+     "sd": 0.08,
+     "quote": "SB-Pe | 87.58 ± 0.95 | 2.21 ± 0.08 | 0.41 ± 0.01 | 0.75 ± 0.04 | 8.91 ± 0.41 | 48.17 ± 2.42"
+    },
+    {
+     "key": "fat",
+     "value": 0.41,
+     "unit": "g/100 g",
+     "sd": 0.01,
+     "quote": "SB-Pe | 87.58 ± 0.95 | 2.21 ± 0.08 | 0.41 ± 0.01 | 0.75 ± 0.04 | 8.91 ± 0.41 | 48.17 ± 2.42"
+    },
+    {
+     "key": "ash",
+     "value": 0.75,
+     "unit": "g/100 g",
+     "sd": 0.04,
+     "quote": "SB-Pe | 87.58 ± 0.95 | 2.21 ± 0.08 | 0.41 ± 0.01 | 0.75 ± 0.04 | 8.91 ± 0.41 | 48.17 ± 2.42"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 8.91,
+     "unit": "g/100 g",
+     "sd": 0.41,
+     "quote": "SB-Pe | 87.58 ± 0.95 | 2.21 ± 0.08 | 0.41 ± 0.01 | 0.75 ± 0.04 | 8.91 ± 0.41 | 48.17 ± 2.42"
+    },
+    {
+     "key": "energy",
+     "value": 48.17,
+     "unit": "kcal/100 g",
+     "sd": 2.42,
+     "quote": "SB-Pe | 87.58 ± 0.95 | 2.21 ± 0.08 | 0.41 ± 0.01 | 0.75 ± 0.04 | 8.91 ± 0.41 | 48.17 ± 2.42"
+    }
+   ]
+  },
+  {
+   "id": "crescenzi-2026/commercial-portion-glucan",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 2, row CP-Pe",
+   "record": {
+    "strain_or_product": "Strain Bio 175/Pe; commercial portion, cap and stem after trimming",
+    "protein_method": "not applicable; Megazyme K-YBGL for glucans",
+    "nitrogen_factor": "not applicable"
+   },
+   "rows": [
+    {
+     "key": "beta_glucan",
+     "value": 32.07,
+     "unit": "g/100 g",
+     "sd": 0.73,
+     "quote": "CP-Pe | 35.21 ± 0.67 (100%) * | 3.14 ± 0.11 (8.92) * | 32.07 ± 0.73 (91.08%) *"
+    }
+   ]
+  },
+  {
+   "id": "crescenzi-2026/stem-base-glucan",
+   "kind": "composition",
+   "material": "stem",
+   "basis": "dry_weight",
+   "locator": "Table 2, row SB-Pe",
+   "record": {
+    "strain_or_product": "Strain Bio 175/Pe; stem base, trimmed off before sale",
+    "protein_method": "not applicable; Megazyme K-YBGL for glucans",
+    "nitrogen_factor": "not applicable"
+   },
+   "rows": [
+    {
+     "key": "beta_glucan",
+     "value": 39.69,
+     "unit": "g/100 g",
+     "sd": 0.88,
+     "quote": "SB-Pe | 43.92 ± 1.13 (100%) | 4.23 ± 0.15 (9.63%) | 39.69 ± 0.88 (90.37%)"
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "rejected": []
+}

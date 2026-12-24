@@ -1,0 +1,16 @@
+{
+  "reader": "verifier (second reader, blind)",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7314584/ (publisher XML copy)",
+  "sets": {},
+  "facts": {
+    "lazarus-2020/septa": {
+      "found": true,
+      "value": "In thrombus tissue from one patient the hyphae were septate, appeared nonmelanized, branched at both acute and right angles and had numerous dilations",
+      "record": {
+        "structure": "septate hyphae"
+      },
+      "quote": "the fungal elements were septate and appeared nonmelanized when stained with hematoxylin and eosin. Both acute- and right-angle branching were present, with neither predominating, and numerous dilations (varicosities) of the hyphae were visible.",
+      "agrees": true
+    }
+  }
+}

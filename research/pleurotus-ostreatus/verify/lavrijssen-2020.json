@@ -1,0 +1,35 @@
+{
+  "reader": "claude-opus-5-6, blind second reader",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7641404/fullTextXML",
+  "sets": {},
+  "facts": {
+    "lavrijssen-2020/spore-tetrad": {
+      "found": true,
+      "value": "Four spores (a tetrad) sit on top of a basidium in the gill tissue",
+      "quote": "The arrow indicates a tetrad; four spores on top of a basidium.",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    },
+    "lavrijssen-2020/spore-allergy": {
+      "found": true,
+      "value": "Repeated exposure to high numbers of mushroom spores causes extrinsic allergic alveolitis (inflammation of the alveoli from inhaling spores); P. ostreatus is especially known for heavy sporulation",
+      "quote": "Repeated exposure to high spore numbers causes extrinsic allergic alveolitis, an inflammation of the alveoli in the lung provoked by inhalation of spores [1].",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    },
+    "lavrijssen-2020/sporeless-strain": {
+      "found": true,
+      "value": "ATCC58937 (F42 x 11), a non-sporulating dikaryotic mutant",
+      "quote": "a non-sporulating dikaryotic mutant ATCC58937 (F42 x 11; [10])",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    },
+    "lavrijssen-2020/common-name": {
+      "found": true,
+      "value": "Oyster mushroom",
+      "quote": "Pleurotus ostreatus (Oyster mushroom), one of the most widely cultivated edible mushrooms [4]",
+      "agrees": true,
+      "read_on": "2026-12-23b"
+    }
+  }
+}

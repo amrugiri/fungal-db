@@ -1,0 +1,17 @@
+{
+  "id": "quorn-vegan-pieces-2026",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2026-12-23",
+  "findings": [
+    "Fresh check replacing the earlier file. Opened https://www.quorn.co.uk/products/quorn-vegan-chicken-pieces, HTTP 200, no redirect; the canonical link is the same URL, so the earlier redirect problem is gone. The page <title> is \"Vegan Chicken-Style Pieces | Meat-Free Quorn Products\"; the record title \"Vegan Chicken-Style Pieces\" is its first part. The on-page heading (h1) is \"Quorn Vegan Chicken Pieces\", and the cooking section says \"Quorn Vegan Pieces (280g)\"; the record follows the page title.",
+    "The ingredient line \"Mycoprotein (89%), Potato Protein, Pea Protein, Firming Agents: Calcium Chloride, Calcium Acetate; Natural Flavouring, Wheat Gluten, Pea Fibre, Stabilisers: Carrageenan, Sodium Alginate\" and the Typical Values per 100g (Energy 395kJ 94kcal, Fat 1.4g of which saturates 0.5g, Carbohydrate 2.1g of which sugars 0.1g, Fibre 6.9g, Protein 15g, Salt 0.4g) are on the page as the fact quotes them. The fact value names the product \"Quorn Vegan Chicken-Style Pieces\", a blend of the page title and heading, not an exact page string.",
+    "Product page of the maker, undated; year 2026 is the read date, and the first author is the company named in the record. Company product page, not peer reviewed. No retraction or correction applies to a web page."
+  ]
+}

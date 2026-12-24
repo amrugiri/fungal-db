@@ -1,0 +1,16 @@
+{
+  "id": "gbif-schizophyllum-2026",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": false
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2026-12-23",
+  "findings": [
+    "Taxonomy database record, not peer reviewed. API record 5241128 is 'Schizophyllum commune Fr.', rank species, status ACCEPTED, in the dataset titled 'GBIF Backbone Taxonomy'; lineage, vernacular name and the synonym 'Schizophyllum alneum (L.) J.Schröt.' in the source file are all in the live record or its /synonyms endpoint.",
+    "Year: the record's own dates are lastCrawled and lastInterpreted 2023-08-22; 2026 in the file is the year it was read. Not a mismatch of fact. No DOI; nothing to check for retraction."
+  ]
+}

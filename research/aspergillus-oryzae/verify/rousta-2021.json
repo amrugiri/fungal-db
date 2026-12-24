@@ -1,0 +1,50 @@
+{
+  "reader": "second reader, blind (Claude agent); facts re-read against the source, with the draft open, in a final wording read (Claude agent)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8623592/fullTextXML",
+  "sets": {
+    "rousta-2021/protein": {
+      "material": "test_product",
+      "basis": "dry_weight",
+      "record": {
+        "material": "test_product",
+        "basis": "dry_weight",
+        "strain_or_product": "A. oryzae var. oryzae CBS 819.72; unwashed fungal biomass from 48 h submerged cultivation on oat flour (30 g/L) in a 1200 L airlift bioreactor",
+        "protein_method": "Kjeldahl, crude protein",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": {
+        "protein": {
+          "value": 37,
+          "unit": "%",
+          "quote": "During 48 h of cultivation, the nutritional value in terms of protein content increased from 11% in the oat flour to 37% in the unwashed fungal biomass (on a dry weight basis)."
+        }
+      }
+    }
+  },
+  "facts": {
+    "rousta-2021/study": {
+      "found": true,
+      "value": "A vegan patty (starches and binder) and a vegetarian patty (egg whites) were made from pressed, frozen, thawed and rinsed A. oryzae biomass, 1 kg for each, and tasted by 15 untrained participants beside Beyond and Quorn patties, with every sample identified to them. Liked or extremely liked the taste: vegan 2, vegetarian 6, Beyond 11, Quorn 11.",
+      "quote": "1—Like extremely | 0 | 2 | 5 | 4 … 2—Like | 2 | 4 | 6 | 7",
+      "agrees": true
+    },
+    "rousta-2021/flavour": {
+      "found": true,
+      "value": "Participants remarked that the vegan patty, which was seasoned with salt, spices and herbs, tasted slightly salty, bitter and sour.",
+      "quote": "Participants remarked that the vegan fungi burger tasted slightly salty, bitter and sour.",
+      "agrees": true
+    },
+    "rousta-2021/texture": {
+      "found": true,
+      "value": "Some participants said the texture of the vegan patty was okay; others said it was too soft and smooth and wanted juiciness and a harder texture.",
+      "quote": "others stated that the texture was too soft and smooth, and that they desired juiciness and a harder texture",
+      "agrees": true
+    },
+    "rousta-2021/production": {
+      "found": true,
+      "value": "CBS 819.72 grown in a 1200 L airlift bioreactor on 30 g/L oat flour with 1.5 L cooking oil and 100 mL antifoam added, 35 °C, 0.45 vvm, no pH adjustment, harvested after 48 h, then sieved and pressed",
+      "quote": "Prior to inoculation, 1.5 L of cooking oil and 100 mL of antifoam were added to the bioreactor. The aeration rate was 0.45 vvm and cultivation was performed at 35 °C without a pH adjustment. … The biomass was harvested after 48 h of cultivation",
+      "agrees": true
+    }
+  }
+}

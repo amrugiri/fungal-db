@@ -1,0 +1,27 @@
+{
+  "reader": "verifier, final reading",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8982394/fullTextXML",
+  "sets": {},
+  "facts": {
+    "krach-2022/conidiophore": {
+      "found": true,
+      "value": "Conidiophores generate the conidia. An aerial hypha grows perpendicular, then minor and major constriction budding generates spores that eventually break off as mature conidia",
+      "quote": "Briefly, the conidiation process begins with perpendicular growth of an aerial hypha. The filament undergoes minor and major constriction budding to generate spores that will eventually break off as mature conidia (Springer and Yanofsky 1989).",
+      "record": {
+        "structure": "conidiophore"
+      },
+      "read_on": "2026-12-23-final",
+      "agrees": true
+    },
+    "krach-2022/conidial-chains": {
+      "found": true,
+      "value": "In wild isolates from Louisiana, conidiophores had three phenotypes: Wild-Type formed linear chains of conidia, Wrap wrapped around and/or stuck to hyphal filaments, and Bulky formed tight clusters",
+      "quote": "This work identified 3 novel and distinct phenotypes, named Wild-Type (WT), Wrap, and Bulky, where WT conidiophores formed linear chains of conidia, Wrap conidiophores wrapped around and/or stuck to hyphal filaments, and Bulky conidiophores formed tight clusters (Krach et al. 2020).",
+      "record": {
+        "structure": "conidiophore, chains of conidia"
+      },
+      "read_on": "2026-12-23-final",
+      "agrees": true
+    }
+  }
+}

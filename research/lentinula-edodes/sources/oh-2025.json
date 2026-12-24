@@ -1,0 +1,372 @@
+{
+ "source": {
+  "id": "oh-2025",
+  "kind": "journal",
+  "authors": "Oh YN, Kim HY",
+  "year": 2025,
+  "title": "Characterization of Plant-Based Sausage Quality Using Shiitake Mushroom Mycelia and Soybean and Wheat Proteins",
+  "venue": "Food Science of Animal Resources",
+  "doi": "10.5851/kosfa.2025.e37",
+  "url": "https://doi.org/10.5851/kosfa.2025.e37",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12965268/fullTextXML",
+  "funding": "Ministry of Agriculture, Food and Rural Affairs, Korea (RS-2024-00403612)"
+ },
+ "sets": [
+  {
+   "id": "oh-2025/mycelium-90-texture",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 4, column C (–)",
+   "record": {
+    "preparation": "Sausage: 90% wet L. edodes mycelium, 10% corn starch, 1.5% salt; 1 cm high slices",
+    "instrument": "TA 1 texture analyser (Lloyd), 20 mm cylinder probe",
+    "test_settings": "head speed 2.0 mm/s, distance 8.0 mm, trigger 5 g, maximum load 2 kg",
+    "comparison_samples": "Same sausage with 0 to 90% mycelium and 0 to 50% soy protein isolate"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 1.07,
+     "unit": "kgf",
+     "quote": "Hardness (kgf) | 1.07±0.07e | 1.68±0.24d | 2.33±0.16c | 2.35±0.31c | 3.10±0.36b | 3.21±0.10b | 3.50±0.11a",
+     "sd": 0.07
+    },
+    {
+     "key": "springiness",
+     "value": 0.35,
+     "unit": "%",
+     "quote": "Springiness (%) | 0.35±0.09ns | 0.33±0.05ns | 0.31±0.02ns | 0.32±0.07ns | 0.31±0.06ns | 0.34±0.04ns | 0.35±0.05ns",
+     "sd": 0.09
+    },
+    {
+     "key": "gumminess",
+     "value": 0.19,
+     "unit": "kgf",
+     "quote": "Gumminess (kgf) | 0.19±0.16b | 0.38±0.25b | 0.47±0.28b | 0.73±0.33b | 1.32±0.44a | 1.35±0.38a | 1.52±0.88a",
+     "sd": 0.16
+    },
+    {
+     "key": "chewiness",
+     "value": 0.08,
+     "unit": "kgf",
+     "quote": "Chewiness (kgf) | 0.08±0.08c | 0.13±0.10c | 0.14±0.09c | 0.25±0.14bc | 0.42±0.23ab | 0.46±0.18ab | 0.57±0.36a",
+     "sd": 0.08
+    },
+    {
+     "key": "cohesiveness",
+     "value": 0.18,
+     "unit": "%",
+     "quote": "Cohesiveness (%) | 0.18±0.16b | 0.25±0.17ab | 0.20±0.12ab | 0.33±0.18ab | 0.43±0.15a | 0.42±0.13ab | 0.44±0.26a",
+     "sd": 0.16
+    }
+   ]
+  },
+  {
+   "id": "oh-2025/mycelium-90-sensory",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 5, column C (–)",
+   "record": {
+    "preparation": "Sausage: 90% wet L. edodes mycelium, 10% corn starch, 1.5% salt",
+    "panel_size": "15",
+    "panel_type": "panelists familiarised with the samples and criteria before the test",
+    "scale_min": "1",
+    "scale_max": "10",
+    "scale_words": "appearance, flavour, off-flavour: 10 = positive, 1 = negative; texture: 10 = firm, 1 = soft; juiciness: 10 = much juicy, 1 = less juicy",
+    "comparison_samples": "Same sausage with 0 to 90% mycelium and 0 to 50% soy protein isolate"
+   },
+   "rows": [
+    {
+     "key": "appearance",
+     "value": 7.63,
+     "unit": "score",
+     "quote": "Appearance | 7.63±0.94c | 7.96±0.75bc | 8.23±0.42ab | 8.55±0.54ab | 8.71±0.68a | 8.48±0.76ab | 8.44±0.86ab",
+     "sd": 0.94
+    },
+    {
+     "key": "flavor",
+     "value": 7.3,
+     "unit": "score",
+     "quote": "Flavor | 7.30±0.84c | 7.53±0.50bc | 7.99±0.49ab | 7.99±0.71ab | 8.38±0.84a | 8.20±0.96a | 8.30±0.93a",
+     "sd": 0.84
+    },
+    {
+     "key": "off_flavor",
+     "value": 7.38,
+     "unit": "score",
+     "quote": "Off-flavor | 7.38±0.80d | 7.69±0.61cd | 8.13±0.69bc | 8.20±0.72bc | 8.44±0.77ab | 8.60±0.87ab | 8.81±0.85a",
+     "sd": 0.8
+    },
+    {
+     "key": "texture",
+     "value": 7.13,
+     "unit": "score",
+     "quote": "Texture | 7.13±0.29d | 7.81±0.49c | 8.20±0.81bc | 8.60±0.66ab | 8.79±0.77a | 8.82±0.85a | 8.96±0.91a",
+     "sd": 0.29
+    },
+    {
+     "key": "juiciness",
+     "value": 9.02,
+     "unit": "score",
+     "quote": "Juiciness | 9.02±0.77a | 8.41±0.66b | 8.11±0.43bc | 7.65±0.43cd | 7.24±0.39d | 7.07±0.53d | 7.08±0.54d",
+     "sd": 0.77
+    },
+    {
+     "key": "overall_acceptability",
+     "value": 7.33,
+     "unit": "score",
+     "quote": "Overall acceptability | 7.33±0.52b | 7.89±0.59a | 8.23±0.56a | 8.07±0.74a | 8.33±0.69a | 8.31±0.65a | 8.39±0.76a",
+     "sd": 0.52
+    }
+   ]
+  },
+  {
+   "id": "oh-2025/mycelium-50-texture",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 4, column MM5",
+   "record": {
+    "preparation": "Sausage: 50% wet L. edodes mycelium, 40% wheat gluten, 10% corn starch, 1.5% salt; 1 cm high slices",
+    "instrument": "TA 1 texture analyser (Lloyd), 20 mm cylinder probe",
+    "test_settings": "head speed 2.0 mm/s, distance 8.0 mm, trigger 5 g, maximum load 2 kg",
+    "comparison_samples": "Same sausage with 0 to 90% mycelium and 0 to 50% soy protein isolate"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 1.68,
+     "unit": "kgf",
+     "quote": "Hardness (kgf) | 1.07±0.07e | 1.68±0.24d | 2.33±0.16c | 2.35±0.31c | 3.10±0.36b | 3.21±0.10b | 3.50±0.11a",
+     "sd": 0.24
+    },
+    {
+     "key": "springiness",
+     "value": 0.33,
+     "unit": "%",
+     "quote": "Springiness (%) | 0.35±0.09ns | 0.33±0.05ns | 0.31±0.02ns | 0.32±0.07ns | 0.31±0.06ns | 0.34±0.04ns | 0.35±0.05ns",
+     "sd": 0.05
+    },
+    {
+     "key": "gumminess",
+     "value": 0.38,
+     "unit": "kgf",
+     "quote": "Gumminess (kgf) | 0.19±0.16b | 0.38±0.25b | 0.47±0.28b | 0.73±0.33b | 1.32±0.44a | 1.35±0.38a | 1.52±0.88a",
+     "sd": 0.25
+    },
+    {
+     "key": "chewiness",
+     "value": 0.13,
+     "unit": "kgf",
+     "quote": "Chewiness (kgf) | 0.08±0.08c | 0.13±0.10c | 0.14±0.09c | 0.25±0.14bc | 0.42±0.23ab | 0.46±0.18ab | 0.57±0.36a",
+     "sd": 0.1
+    },
+    {
+     "key": "cohesiveness",
+     "value": 0.25,
+     "unit": "%",
+     "quote": "Cohesiveness (%) | 0.18±0.16b | 0.25±0.17ab | 0.20±0.12ab | 0.33±0.18ab | 0.43±0.15a | 0.42±0.13ab | 0.44±0.26a",
+     "sd": 0.17
+    }
+   ]
+  },
+  {
+   "id": "oh-2025/mycelium-50-sensory",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 5, column MM5",
+   "record": {
+    "preparation": "Sausage: 50% wet L. edodes mycelium, 40% wheat gluten, 10% corn starch, 1.5% salt",
+    "panel_size": "15",
+    "panel_type": "panelists familiarised with the samples and criteria before the test",
+    "scale_min": "1",
+    "scale_max": "10",
+    "scale_words": "appearance, flavour, off-flavour: 10 = positive, 1 = negative; texture: 10 = firm, 1 = soft; juiciness: 10 = much juicy, 1 = less juicy",
+    "comparison_samples": "Same sausage with 0 to 90% mycelium and 0 to 50% soy protein isolate"
+   },
+   "rows": [
+    {
+     "key": "appearance",
+     "value": 7.96,
+     "unit": "score",
+     "quote": "Appearance | 7.63±0.94c | 7.96±0.75bc | 8.23±0.42ab | 8.55±0.54ab | 8.71±0.68a | 8.48±0.76ab | 8.44±0.86ab",
+     "sd": 0.75
+    },
+    {
+     "key": "flavor",
+     "value": 7.53,
+     "unit": "score",
+     "quote": "Flavor | 7.30±0.84c | 7.53±0.50bc | 7.99±0.49ab | 7.99±0.71ab | 8.38±0.84a | 8.20±0.96a | 8.30±0.93a",
+     "sd": 0.5
+    },
+    {
+     "key": "off_flavor",
+     "value": 7.69,
+     "unit": "score",
+     "quote": "Off-flavor | 7.38±0.80d | 7.69±0.61cd | 8.13±0.69bc | 8.20±0.72bc | 8.44±0.77ab | 8.60±0.87ab | 8.81±0.85a",
+     "sd": 0.61
+    },
+    {
+     "key": "texture",
+     "value": 7.81,
+     "unit": "score",
+     "quote": "Texture | 7.13±0.29d | 7.81±0.49c | 8.20±0.81bc | 8.60±0.66ab | 8.79±0.77a | 8.82±0.85a | 8.96±0.91a",
+     "sd": 0.49
+    },
+    {
+     "key": "juiciness",
+     "value": 8.41,
+     "unit": "score",
+     "quote": "Juiciness | 9.02±0.77a | 8.41±0.66b | 8.11±0.43bc | 7.65±0.43cd | 7.24±0.39d | 7.07±0.53d | 7.08±0.54d",
+     "sd": 0.66
+    },
+    {
+     "key": "overall_acceptability",
+     "value": 7.89,
+     "unit": "score",
+     "quote": "Overall acceptability | 7.33±0.52b | 7.89±0.59a | 8.23±0.56a | 8.07±0.74a | 8.33±0.69a | 8.31±0.65a | 8.39±0.76a",
+     "sd": 0.59
+    }
+   ]
+  },
+  {
+   "id": "oh-2025/mycelium-20-texture",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 4, column MM2",
+   "record": {
+    "preparation": "Sausage: 20% wet L. edodes mycelium, 30% soy protein isolate, 40% wheat gluten, 10% corn starch, 1.5% salt; 1 cm high slices",
+    "instrument": "TA 1 texture analyser (Lloyd), 20 mm cylinder probe",
+    "test_settings": "head speed 2.0 mm/s, distance 8.0 mm, trigger 5 g, maximum load 2 kg",
+    "comparison_samples": "Same sausage with 0 to 90% mycelium and 0 to 50% soy protein isolate"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 3.1,
+     "unit": "kgf",
+     "quote": "Hardness (kgf) | 1.07±0.07e | 1.68±0.24d | 2.33±0.16c | 2.35±0.31c | 3.10±0.36b | 3.21±0.10b | 3.50±0.11a",
+     "sd": 0.36
+    },
+    {
+     "key": "springiness",
+     "value": 0.31,
+     "unit": "%",
+     "quote": "Springiness (%) | 0.35±0.09ns | 0.33±0.05ns | 0.31±0.02ns | 0.32±0.07ns | 0.31±0.06ns | 0.34±0.04ns | 0.35±0.05ns",
+     "sd": 0.06
+    },
+    {
+     "key": "gumminess",
+     "value": 1.32,
+     "unit": "kgf",
+     "quote": "Gumminess (kgf) | 0.19±0.16b | 0.38±0.25b | 0.47±0.28b | 0.73±0.33b | 1.32±0.44a | 1.35±0.38a | 1.52±0.88a",
+     "sd": 0.44
+    },
+    {
+     "key": "chewiness",
+     "value": 0.42,
+     "unit": "kgf",
+     "quote": "Chewiness (kgf) | 0.08±0.08c | 0.13±0.10c | 0.14±0.09c | 0.25±0.14bc | 0.42±0.23ab | 0.46±0.18ab | 0.57±0.36a",
+     "sd": 0.23
+    },
+    {
+     "key": "cohesiveness",
+     "value": 0.43,
+     "unit": "%",
+     "quote": "Cohesiveness (%) | 0.18±0.16b | 0.25±0.17ab | 0.20±0.12ab | 0.33±0.18ab | 0.43±0.15a | 0.42±0.13ab | 0.44±0.26a",
+     "sd": 0.15
+    }
+   ]
+  },
+  {
+   "id": "oh-2025/mycelium-20-sensory",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 5, column MM2",
+   "record": {
+    "preparation": "Sausage: 20% wet L. edodes mycelium, 30% soy protein isolate, 40% wheat gluten, 10% corn starch, 1.5% salt",
+    "panel_size": "15",
+    "panel_type": "panelists familiarised with the samples and criteria before the test",
+    "scale_min": "1",
+    "scale_max": "10",
+    "scale_words": "appearance, flavour, off-flavour: 10 = positive, 1 = negative; texture: 10 = firm, 1 = soft; juiciness: 10 = much juicy, 1 = less juicy",
+    "comparison_samples": "Same sausage with 0 to 90% mycelium and 0 to 50% soy protein isolate"
+   },
+   "rows": [
+    {
+     "key": "appearance",
+     "value": 8.71,
+     "unit": "score",
+     "quote": "Appearance | 7.63±0.94c | 7.96±0.75bc | 8.23±0.42ab | 8.55±0.54ab | 8.71±0.68a | 8.48±0.76ab | 8.44±0.86ab",
+     "sd": 0.68
+    },
+    {
+     "key": "flavor",
+     "value": 8.38,
+     "unit": "score",
+     "quote": "Flavor | 7.30±0.84c | 7.53±0.50bc | 7.99±0.49ab | 7.99±0.71ab | 8.38±0.84a | 8.20±0.96a | 8.30±0.93a",
+     "sd": 0.84
+    },
+    {
+     "key": "off_flavor",
+     "value": 8.44,
+     "unit": "score",
+     "quote": "Off-flavor | 7.38±0.80d | 7.69±0.61cd | 8.13±0.69bc | 8.20±0.72bc | 8.44±0.77ab | 8.60±0.87ab | 8.81±0.85a",
+     "sd": 0.77
+    },
+    {
+     "key": "texture",
+     "value": 8.79,
+     "unit": "score",
+     "quote": "Texture | 7.13±0.29d | 7.81±0.49c | 8.20±0.81bc | 8.60±0.66ab | 8.79±0.77a | 8.82±0.85a | 8.96±0.91a",
+     "sd": 0.77
+    },
+    {
+     "key": "juiciness",
+     "value": 7.24,
+     "unit": "score",
+     "quote": "Juiciness | 9.02±0.77a | 8.41±0.66b | 8.11±0.43bc | 7.65±0.43cd | 7.24±0.39d | 7.07±0.53d | 7.08±0.54d",
+     "sd": 0.39
+    },
+    {
+     "key": "overall_acceptability",
+     "value": 8.33,
+     "unit": "score",
+     "quote": "Overall acceptability | 7.33±0.52b | 7.89±0.59a | 8.23±0.56a | 8.07±0.74a | 8.33±0.69a | 8.31±0.65a | 8.39±0.76a",
+     "sd": 0.69
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "oh-2025/sausage",
+   "field": "analogue_study",
+   "value": "Meat-free sausages made with 10 to 90% shiitake mycelium, most of them with wheat gluten and soy protein",
+   "record": {
+    "product_type": "meat-free sausage",
+    "form_used": "wet mycelium from liquid culture, washed and vacuum filtered",
+    "inclusion_level": "10, 20, 30, 40, 50 and 90%, weighed wet",
+    "main_result": "More mycelium gave a softer sausage; the authors chose 20% mycelium with 30% soy protein isolate and 40% wheat gluten"
+   },
+   "quote": "The results of this study demonstrate that the optimal ratio for mycelium-based sausages, capable of improving flavor and texture by addressing the excessive off-flavors and the limitations of plant-based meat products [such as the chewy texture, as well as the tenderness and juiciness issues observed in C (–)], can be achieved through the combination of L. edodes mycelium, ISP, and WG. The excellent cooking yield and water holding capacity of MM2 (L. edodes mycelium 20%, ISP 30%, WG 40%) can contribute to enhanced economic viability",
+   "locator": "Conclusion; formulas in Table 1; hardness in Table 4"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Composition, Table 2",
+   "why": "No basis is printed, and the numbers cannot be right: a sausage with 40% wheat gluten (MM5) is given 2.95% protein, barely more than the one with none"
+  },
+  {
+   "what": "Electronic nose and tongue",
+   "why": "Sensor readings, not taste"
+  }
+ ]
+}

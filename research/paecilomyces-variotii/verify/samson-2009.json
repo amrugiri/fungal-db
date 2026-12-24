@@ -1,0 +1,64 @@
+{
+  "reader": "verifier (second reader, blind)",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2789542/ (publisher XML copy)",
+  "sets": {
+    "samson-2009/conidia": {
+      "material": "mycelium",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "Byssochlamys spectabilis (anamorph Paecilomyces variotii), isolates of the study",
+        "conditions": "Micromorphology of the asexual state on MEA, hay agar and YES agars; incubated at 25, 30 and 37 °C",
+        "method": "micromorphological examination; instrument not stated"
+      },
+      "rows": {
+        "spore_length": {
+          "min": 3.3,
+          "max": 6.1,
+          "unit": "μm",
+          "quote": "B. spectabilis | 3.3–6.1 × 1.5–4.4 | Predominantly ellipsoidal and ellipsoidal with truncate ends"
+        },
+        "spore_width": {
+          "min": 1.5,
+          "max": 4.4,
+          "unit": "μm",
+          "quote": "B. spectabilis | 3.3–6.1 × 1.5–4.4 | Predominantly ellipsoidal and ellipsoidal with truncate ends"
+        }
+      }
+    }
+  },
+  "facts": {
+    "samson-2009/synonym": {
+      "found": true,
+      "value": "Byssochlamys spectabilis, the teleomorph name, has Paecilomyces variotii Bainier as its anamorph",
+      "quote": "Byssochlamys spectabilis (Udagawa & Shoji Suzuki) Houbraken & Samson … Anamorph. Paecilomyces variotii Bainier",
+      "agrees": true
+    },
+    "samson-2009/viriditoxin": {
+      "found": true,
+      "value": "All investigated isolates produced viriditoxin; whether it is produced in foodstuffs is unknown",
+      "record": {
+        "material": "B. spectabilis isolates cultured on agar media, 2 wk at 30 °C"
+      },
+      "quote": "The extrolite viriditoxin was produced by all investigated isolates. Whether this extrolite is also produced in foodstuffs is unknown.",
+      "agrees": true
+    },
+    "samson-2009/conidiophores": {
+      "found": true,
+      "value": "Conidiophores irregularly branched; conidia truncate, often pale yellow brown. The sentence attaches \"ellipsoidal and/or cylindrical\" to the conidiophores, evidently meaning the conidia; Table 3 gives conidia as predominantly ellipsoidal and ellipsoidal with truncate ends",
+      "record": {
+        "structure": "conidiophores and conidia"
+      },
+      "quote": "The conidiophores are irregularly branched and ellipsoidal and/or cylindrical; truncate conidia are formed, which are often pale yellow brown.",
+      "agrees": true
+    },
+    "samson-2009/hyphae": {
+      "found": true,
+      "value": "Broad, thick-walled hyphae are often present in fresh isolates",
+      "record": {
+        "structure": "hyphae"
+      },
+      "quote": "Often broad, thick-walled hyphae are present in fresh isolates.",
+      "agrees": true
+    }
+  }
+}

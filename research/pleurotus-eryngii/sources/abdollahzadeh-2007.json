@@ -1,0 +1,109 @@
+{
+ "source": {
+  "id": "abdollahzadeh-2007",
+  "kind": "journal",
+  "authors": "Abdollahzadeh J, Asef MR, Mirmahmoodi T",
+  "year": 2007,
+  "title": "The Pleurotus eryngii species-complex in Kurdistan Region of Iran",
+  "venue": "Pakistan Journal of Biological Sciences 10(17), 3006-3009",
+  "doi": "10.3923/pjbs.2007.3006.3009",
+  "url": "https://doi.org/10.3923/pjbs.2007.3006.3009",
+  "access": "full_text",
+  "read_at": "https://scialert.net/fulltext/?doi=pjbs.2007.3006.3009",
+  "funding": null
+ },
+ "sets": [
+  {
+   "id": "abdollahzadeh-2007/wild-iran-size",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Results, Macroscopic features and Microscopic features",
+   "record": {
+    "strain_or_product": "Wild P. eryngii species-complex, Kurdistan, Iran; variety not named by the authors",
+    "conditions": "wild, with Prangos, Pimpinella and Ferula",
+    "method": "light microscope for basidia; ranges over 14 wild populations"
+   },
+   "rows": [
+    {
+     "key": "cap_diameter",
+     "value": null,
+     "min": 3,
+     "max": 12,
+     "unit": "cm",
+     "quote": "Pileus 3-12 cm, convex then flat, finally centrally depressed"
+    },
+    {
+     "key": "stem_length",
+     "value": null,
+     "min": 4,
+     "max": 7,
+     "unit": "cm",
+     "quote": "Stipe 4-7χ1-2.5 cm, sturdy, filled and firm"
+    },
+    {
+     "key": "stem_diameter",
+     "value": null,
+     "min": 1,
+     "max": 2.5,
+     "unit": "cm",
+     "quote": "Stipe 4-7χ1-2.5 cm, sturdy, filled and firm"
+    },
+    {
+     "key": "basidium_width",
+     "value": null,
+     "min": 6,
+     "max": 12,
+     "unit": "μm",
+     "quote": "Basidia club-shaped, 4-strigmata, 6-12χ25-50 μm."
+    },
+    {
+     "key": "basidium_length",
+     "value": null,
+     "min": 25,
+     "max": 50,
+     "unit": "μm",
+     "quote": "Basidia club-shaped, 4-strigmata, 6-12χ25-50 μm."
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "abdollahzadeh-2007/gills",
+   "field": "morphology",
+   "value": "Gills thick, white, curved, mixed with shorter gills, and running far down the stem; no length is given",
+   "record": {
+    "structure": "gills, wild, Iran"
+   },
+   "quote": "Lamellae thick, white, arcuate, mixed by lamellulae, deeply decurrent.",
+   "locator": "Results, Macroscopic features"
+  },
+  {
+   "id": "abdollahzadeh-2007/stem",
+   "field": "morphology",
+   "value": "Stem solid and firm, an uneven cylinder that narrows at the base",
+   "record": {
+    "structure": "stem, wild, Iran"
+   },
+   "quote": "Stipe 4-7χ1-2.5 cm, sturdy, filled and firm, irregularly cylindrical, attenuate at the base",
+   "locator": "Results, Macroscopic features"
+  },
+  {
+   "id": "abdollahzadeh-2007/basidia",
+   "field": "morphology",
+   "value": "Spore-bearing cells (basidia) are club-shaped with four points",
+   "record": {
+    "structure": "basidia, wild, Iran"
+   },
+   "quote": "Basidia club-shaped, 4-strigmata, 6-12χ25-50 μm.",
+   "locator": "Results, Microscopic features"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Table 2, spore sizes by host plant",
+   "why": "the table is an image on the page and was not copied"
+  }
+ ]
+}
