@@ -20,14 +20,14 @@ export function Evidence({ children }: { children: React.ReactNode }) {
   return (
     <EvCtx.Provider value={open}>
       {children}
-      <dialog ref={box} className="ev" aria-label="Where this comes from" onKeyDown={(k) => { if (k.key === "Escape") close(); }}>
+      <dialog ref={box} className="ev" aria-label="Source" onKeyDown={(k) => { if (k.key === "Escape") close(); }}>
         {e && src ? (
           <div key={e.from + e.what} className="ev-in">
             <div className="flex items-start justify-between gap-4"><p className="font-medium">{e.what}</p><button type="button" className="hit -my-2 -mr-1" onClick={close} autoFocus>Close</button></div>
             <blockquote className="border-l-2 border-[var(--acc)] pl-3 text-[0.95em] leading-6">{e.quote}</blockquote>
             <p className="leading-5"><a className="lk" href={link(src)} target="_blank" rel="noreferrer">{cite(src)}</a>. {src.title}.{src.venue ? ` ${src.venue}.` : ""} {e.locator ? <span className="mut">{e.locator}.</span> : null}</p>
             {e.record && Object.keys(e.record).length ? <dl className="grid grid-cols-[auto_1fr] gap-x-3 gap-y-1 text-[0.86em] leading-5">{e.basis ? <><dt className="mut">Basis</dt><dd>{e.basis}</dd></> : null}{Object.entries(e.record).filter(([k]) => !/^scale_m/.test(k)).map(([k, v]) => <div key={k} className="contents"><dt className="mut">{label(k)}</dt><dd>{String(v)}</dd></div>)}</dl> : null}
-            <p className="mut text-[0.86em]">{["journal", "review"].includes(src.kind) ? "Peer-reviewed." : src.kind === "regulatory" ? "Regulator’s own document." : src.kind === "catalogue" ? "Culture collection’s own page." : src.kind === "product_page" ? "Maker’s own page, not peer-reviewed." : "Taxonomic database."} Read twice, independently.{src.funding && src.funding !== "not stated" && !e.record?.funding ? ` Funding: ${src.funding}` : ""}</p>
+            <p className="mut text-[0.86em]">{["journal", "review"].includes(src.kind) ? "Peer-reviewed." : src.kind === "regulatory" ? "Regulatory document, not peer-reviewed." : src.kind === "catalogue" ? "Culture collection record." : src.kind === "product_page" ? "Product page, not peer-reviewed." : "Taxonomic database."} Read twice, independently.{src.funding && src.funding !== "not stated" && !e.record?.funding ? ` Funding: ${src.funding}` : ""}</p>
           </div>
         ) : null}
       </dialog>
@@ -117,7 +117,7 @@ export function Pack({ s, x }: { s: Species; x: MSet }) {
 
 /* ---------- The 3D view: a real scan where one exists, our model for the inside ---------- */
 const Live = dynamic(() => import("./Live"), { ssr: false }); // three.js and the models arrive only when a 3D view is wanted
-export const LABEL = { scan: "Scan of a real specimen", model: "Illustration" };
+export const LABEL = { scan: "3D scan", model: "Illustration" };
 /* A still of the same specimen, framed exactly as the 3D view opens, holds its place until that view is ready.
    On the home page (`bare`) the 3D starts when someone reaches for the specimen, and one runs at a time. */
 export function Model({ s, className = "", view, bare = false, pinned = true, on = true }: { s: Species; className?: string; view?: ViewName; bare?: boolean; pinned?: boolean; on?: boolean }) {
@@ -149,7 +149,7 @@ export function ModelNote({ s }: { s: Species }) {
   const all = MODEL_BASIS[s.slug]; if (!all) return null;
   const drawn = all.filter((x) => x.source === "illustrative"), from = all.filter((x) => x.source !== "illustrative");
   const Item = ({ x }: { x: ShapeReference }) => <li><b className="font-medium">{x.parameter}.</b> {x.value}. {x.source !== "illustrative" ? x.url ? <a className="lk" href={x.url} target="_blank" rel="noreferrer">{x.source}</a> : x.source : x.url ? <a className="lk" href={x.url} target="_blank" rel="noreferrer">Reference used</a> : null}{x.reason ? <span className="mut block">{x.reason}</span> : null}</li>;
-  return <details className="text-sm"><summary className="hit cursor-pointer mut">{s.scans?.length ? "What the illustration is based on" : "The 3D model is an illustration. What it is based on"}</summary>
+  return <details className="text-sm"><summary className="hit cursor-pointer mut">What this illustration is based on</summary>
     <div className="flex max-w-prose flex-col gap-4 pb-3 leading-5">
       <div><p className="mut pb-1">From published sources</p><ul className="flex flex-col gap-2">{from.map((x) => <Item key={x.parameter} x={x} />)}</ul></div>
       {drawn.length ? <div><p className="mut pb-1">Drawn without a measurement</p><ul className="flex flex-col gap-2">{drawn.map((x) => <Item key={x.parameter} x={x} />)}</ul></div> : null}

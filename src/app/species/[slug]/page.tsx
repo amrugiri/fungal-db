@@ -9,6 +9,6 @@ export const generateStaticParams = async () => (await allSpecies()).map((s) => 
 export async function generateMetadata({ params }: P): Promise<Metadata> {
   const s = await oneSpecies((await params).slug); if (!s) return {};
   const img = s.images.find((i) => i.role === "hero");
-  return { title: s.name, description: `Protein, amino acids, taste, texture and strains of ${s.name}, each traced to its source.`, openGraph: img ? { images: [img.file] } : undefined };
+  return { title: s.name, description: `Published protein, amino acid, sensory, texture and strain data for ${s.name}.`, openGraph: img ? { images: [img.file] } : undefined };
 }
 export default async function Page({ params }: P) { const s = await oneSpecies((await params).slug); if (!s) notFound(); return <><SpeciesPage s={s} /><Footer /></>; }

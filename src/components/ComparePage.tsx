@@ -20,7 +20,7 @@ export function ComparePage({ ss }: { ss: Species[] }) {
     <Band {...B} t="Amino acids" note="Each chart keeps its own study’s unit. Check the unit before comparing bars." f={(s) => <Amino s={s} />} />
     <Band {...B} t="Taste" note="Each panel used its own food and scale. Compare shapes within a species, not scores between them." f={(s) => <Taste s={s} as="radar" />} />
     <Band {...B} t="Texture" f={(s) => <Texture s={s} />} />
-    <Band {...B} t="Can it be a product?" f={(s) => <Steps s={s} className="flex flex-col gap-6" />} />
-    <Band {...B} t="Where to get it" f={(s) => <Strains s={s} />} />
+    <Band {...B} t="Food use and approvals" f={(s) => <Steps s={s} className="flex flex-col gap-6" />} />
+    <Band {...B} t="Strains" f={(s) => <Strains s={s} />} />
   </div></div>;
 }

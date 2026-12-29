@@ -13,7 +13,7 @@ export const source = (s: Species, id: string) => s.sources.find((x) => x.id ===
 /* Some papers print PDCAAS out of 100 and most out of 1. Say which, so 36 never sits beside 0.76 as if it were larger. */
 export const unitOf = (r: Row) => (/^(none|not stated|n\/a|-|score|ratio)?$/i.test(r.unit) ? (["pdcaas", "diaas"].includes(r.key) && (r.value ?? 0) > 2 ? "of 100" : "") : r.unit);
 /* How a protein-quality score was reached. A lab digestion is not a feeding trial, so it is never left unsaid. */
-export const how = (x: MSet) => { const m = String(x.record.digestibility_method ?? ""); return /in vitro/i.test(m) ? "in vitro, not a feeding trial" : !m || /^not stated/i.test(m) ? "digestibility method not stated" : /not stated/i.test(m) ? "how digestibility was measured is not stated" : /\brats?\b/i.test(m) ? "measured in rats" : /human|ileostom|volunteer/i.test(m) ? "measured in people" : ""; };
+export const how = (x: MSet) => { const m = String(x.record.digestibility_method ?? ""); return /in vitro/i.test(m) ? "in vitro, not a feeding trial" : !m || /not stated/i.test(m) ? "digestibility method not stated" : /\brats?\b/i.test(m) ? "measured in rats" : /human|ileostom|volunteer/i.test(m) ? "measured in people" : ""; };
 /* Regulator filings are allowed, but they are not peer review, so the page says which numbers rest on one. */
 export const peer = (s: Species, id: string) => ["journal", "review"].includes(source(s, id).kind);
 export const caveat = (s: Species, x: MSet) => (peer(s, x.source) ? "" : source(s, x.source).funding && /maker|applicant|submitted by/i.test(source(s, x.source).funding!) ? "the maker’s own figure from a regulator filing, not peer-reviewed" : "from a regulator document, not peer-reviewed");

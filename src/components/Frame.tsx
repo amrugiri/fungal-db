@@ -4,7 +4,7 @@ import { Mark } from "./Mark";
 export const Header = ({ over = false }: { over?: boolean }) => (
   <header className={`${over ? "absolute inset-x-0 top-0 z-10" : ""} flex min-h-16 items-center justify-between gap-4 px-5 md:px-8`}>
     <Link href="/" className="hit gap-2.5 text-xl font-semibold tracking-[-0.02em]"><Mark className="size-7" />Mycoprot</Link>
-    <nav aria-label="Main" className="flex gap-5 md:gap-7"><Link className="hit nav" href="/#species">Species</Link><Link className="hit nav hidden sm:inline-flex" href="/#checked">How it’s checked</Link></nav>
+    <nav aria-label="Main" className="flex gap-5 md:gap-7"><Link className="hit nav" href="/#species">Species</Link><Link className="hit nav hidden sm:inline-flex" href="/#methods">Methods</Link></nav>
   </header>
 );
 export const Footer = () => (
