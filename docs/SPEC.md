@@ -32,7 +32,7 @@ Two or three species can be selected and compared side by side.
    2. Tested: a paper made and measured a food product with it.
    3. Approved: a regulator has cleared it for food.
    4. On sale: a product can be bought.
-   Each step shows its source. Steps can be skipped; the page shows which ones have proof. A step proved only by something that is not a protein food, such as a vitamin powder or an extract, is shown as half met, with the reason.
+   Each step shows its source. Steps can be skipped; the page shows which ones have proof. A step proved only by something that is not a protein food, such as a vitamin powder or an extract, is described in words as limited, with the reason.
 8. **3D models are illustrations.** Their proportions come from published dimensions where they exist. Every model says it is an illustration, lists the measurements behind it, and gives a reason for each part no source measures. A part with no support is left out. If a tool generates a surface from a photograph, the page names the photograph and says which sides the tool invented. Generated images never stand in for a photograph.
 9. **Images are licensed.** CC0, CC BY, CC BY-SA or public domain, with creator, licence and source page.
 10. **Only verified values are public.** Drafts never reach the site.

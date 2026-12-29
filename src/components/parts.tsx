@@ -9,6 +9,8 @@ import { hasModel, MODEL_BASIS, STILLS, type ShapeReference } from "@/specimen/b
 import type { ViewName } from "@/specimen/useSpecimen";
 
 /* ---------- Evidence: every value opens the sentence it was copied from ---------- */
+/* What stands behind a source, said only where it changes how far to trust it. */
+const KIND: Record<string, string> = { journal: "Peer-reviewed.", review: "Peer-reviewed.", regulatory: "Regulatory document, not peer-reviewed.", catalogue: "Culture collection record.", product_page: "Product page, not peer-reviewed." };
 type Ev = { s: Species; quote: string; locator?: string; from: string; what: string; record?: Record<string, string | number>; basis?: string };
 const EvCtx = createContext<(e: Ev) => void>(() => {});
 export function Evidence({ children }: { children: React.ReactNode }) {
@@ -27,7 +29,7 @@ export function Evidence({ children }: { children: React.ReactNode }) {
             <blockquote className="border-l-2 border-[var(--acc)] pl-3 text-[0.95em] leading-6">{e.quote}</blockquote>
             <p className="leading-5"><a className="lk" href={link(src)} target="_blank" rel="noreferrer">{cite(src)}</a>. {src.title}.{src.venue ? ` ${src.venue}.` : ""} {e.locator ? <span className="mut">{e.locator}.</span> : null}</p>
             {e.record && Object.keys(e.record).length ? <dl className="grid grid-cols-[auto_1fr] gap-x-3 gap-y-1 text-[0.86em] leading-5">{e.basis ? <><dt className="mut">Basis</dt><dd>{e.basis}</dd></> : null}{Object.entries(e.record).filter(([k]) => !/^scale_m/.test(k)).map(([k, v]) => <div key={k} className="contents"><dt className="mut">{label(k)}</dt><dd>{String(v)}</dd></div>)}</dl> : null}
-            <p className="mut text-[0.86em]">{["journal", "review"].includes(src.kind) ? "Peer-reviewed." : src.kind === "regulatory" ? "Regulatory document, not peer-reviewed." : src.kind === "catalogue" ? "Culture collection record." : src.kind === "product_page" ? "Product page, not peer-reviewed." : "Taxonomic database."} Read twice, independently.{src.funding && src.funding !== "not stated" && !e.record?.funding ? ` Funding: ${src.funding}` : ""}</p>
+            {KIND[src.kind] || src.funding ? <p className="mut text-[0.86em]">{[KIND[src.kind], src.funding && src.funding !== "not stated" && !e.record?.funding ? `Funding: ${src.funding}` : ""].filter(Boolean).join(" ")}</p> : null}
           </div>
         ) : null}
       </dialog>
@@ -81,19 +83,21 @@ export function Axes({ s, st, sets }: { s: Species; st: Study; sets: MSet[] }) {
 }
 
 export function Radar({ s, st, sets, size = 340 }: { s: Species; st: Study; sets: MSet[]; size?: number }) {
-  const ev = useEvidence(), n = st.keys.length, R = 100;
+  const ev = useEvidence(), n = st.keys.length, R = 100, [at, setAt] = useState<number | null>(null);
   const pt = (i: number, v: number): [number, number] => { const a = -Math.PI / 2 + (i / n) * 2 * Math.PI, r = ((v - st.min) / (st.max - st.min)) * R; return [+(Math.cos(a) * r).toFixed(2), +(Math.sin(a) * r).toFixed(2)]; }; // rounded, so server and browser draw the same digits
   const ring = (v: number) => st.keys.map((_, i) => pt(i, v).map((q) => q.toFixed(2)).join()).join(" ");
   const ticks = Array.from({ length: 4 }, (_, i) => st.min + ((i + 1) * (st.max - st.min)) / 4);
-  return (
-    <svg viewBox="-190 -132 380 264" style={{ maxWidth: size * 1.35 }} className="w-full" role="group" aria-label={`Panel scores from ${st.min} to ${st.max}`}>
+  const wedge = (i: number) => { const e = (j: number) => { const a = -Math.PI / 2 + (j / n) * 2 * Math.PI; return `${(Math.cos(a) * 128).toFixed(2)} ${(Math.sin(a) * 128).toFixed(2)}`; }; return `M0 0L${e(i - 0.5)}A128 128 0 0 1 ${e(i + 0.5)}Z`; };
+  return (<div>
+    <svg viewBox="-190 -132 380 264" style={{ maxWidth: size * 1.35 }} className="wheel w-full" role="group" onPointerLeave={() => setAt(null)} aria-label={`Panel scores from ${st.min} to ${st.max}`}>
       {ticks.map((t) => <polygon key={t} points={ring(t)} fill="none" stroke="var(--line)" />)}
-      {st.keys.map((k, i) => { const [x, y] = pt(i, st.max), [lx, ly] = [+(x * 1.13).toFixed(2), +(y * 1.15).toFixed(2)]; return <g key={k}><line x2={x} y2={y} stroke="var(--line)" /><text x={lx} y={ly + 4} fontSize="11.5" fill="var(--fg)" textAnchor={Math.abs(lx) < 12 ? "middle" : lx > 0 ? "start" : "end"}>{label(k).split(" ").map((w, q) => <tspan key={q} x={lx} dy={q ? 12 : 0}>{w}</tspan>)}</text></g>; })}
+      {st.keys.map((k, i) => { const [x, y] = pt(i, st.max), [lx, ly] = [+(x * 1.13).toFixed(2), +(y * 1.15).toFixed(2)]; return <g key={k} className="axis" data-on="" data-at={at === i ? "" : undefined} onPointerEnter={() => setAt(i)} onClick={() => setAt(i)}><path d={wedge(i)} fill="transparent" /><line x2={x} y2={y} stroke={at === i ? "var(--fg)" : "var(--line)"} /><text x={lx} y={ly + 4} fontSize="11.5" textAnchor={Math.abs(lx) < 12 ? "middle" : lx > 0 ? "start" : "end"}>{label(k).split(" ").map((w, q) => <tspan key={q} x={lx} dy={q ? 12 : 0}>{w}</tspan>)}</text></g>; })}
       {ticks.filter((_, i) => i % 2).map((t) => <text key={t} x="4" y={pt(0, t)[1] + 11} fontSize="9.5" fill="var(--mut)">{t}</text>)}
       {sets.map((x, i) => { const p = st.keys.map((k, j) => { const r = x.rows.find((q) => q.key === k); return r?.value != null ? { r, at: pt(j, r.value) } : null; }), full = p.every(Boolean);
         return <g key={x.id} className="radar-s">{full ? <polygon points={p.map((q) => q!.at.join()).join(" ")} fill={C(i)} fillOpacity=".09" stroke={C(i)} strokeWidth="2" strokeLinejoin="round" /> : null}
-          {p.map((q, j) => q ? <g key={j} transform={`translate(${q.at.join()}) scale(.72)`} fill={C(i)} stroke="var(--bg)" strokeWidth="2" className="cursor-pointer" role="button" tabIndex={0} aria-label={`${label(st.keys[j]!)}, ${seriesName(x, sets)}: ${q.r.value}. Show source`} onClick={() => ev.row(s, x, q.r)} onKeyDown={(e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); ev.row(s, x, q.r); } }}><circle r="17" fill="transparent" stroke="none" />{SHAPES[i % 4]}<title>{`${label(st.keys[j]!)}, ${seriesName(x, sets)}: ${q.r.value}`}</title></g> : null)}</g>; })}
+          {p.map((q, j) => q ? <g key={j} transform={`translate(${q.at.join()}) scale(.72)`} fill={C(i)} stroke="var(--bg)" strokeWidth="2" className="cursor-pointer" onPointerEnter={() => setAt(j)} onFocus={() => setAt(j)} role="button" tabIndex={0} aria-label={`${label(st.keys[j]!)}, ${seriesName(x, sets)}: ${q.r.value}. Show source`} onClick={() => ev.row(s, x, q.r)} onKeyDown={(e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); ev.row(s, x, q.r); } }}><circle r="17" fill="transparent" stroke="none" />{SHAPES[i % 4]}<title>{`${label(st.keys[j]!)}, ${seriesName(x, sets)}: ${q.r.value}`}</title></g> : null)}</g>; })}
     </svg>
+    <p className="min-h-[3.5rem] text-sm leading-5" aria-live="polite">{at === null ? <span className="mut">Point at an axis to read its scores, from {st.min} to {st.max}.</span> : <><b className="font-medium">{label(st.keys[at]!)}</b> {sets.map((x, i) => { const q = x.rows.find((y) => y.key === st.keys[at]); return q?.value != null ? <span key={x.id} className="mr-3 inline-flex items-center gap-1.5"><Glyph i={i} />{q.value}</span> : null; })}</>}</p></div>
   );
 }
 
@@ -149,8 +153,8 @@ export function ModelNote({ s }: { s: Species }) {
   const all = MODEL_BASIS[s.slug]; if (!all) return null;
   const drawn = all.filter((x) => x.source === "illustrative"), from = all.filter((x) => x.source !== "illustrative");
   const Item = ({ x }: { x: ShapeReference }) => <li><b className="font-medium">{x.parameter}.</b> {x.value}. {x.source !== "illustrative" ? x.url ? <a className="lk" href={x.url} target="_blank" rel="noreferrer">{x.source}</a> : x.source : x.url ? <a className="lk" href={x.url} target="_blank" rel="noreferrer">Reference used</a> : null}{x.reason ? <span className="mut block">{x.reason}</span> : null}</li>;
-  return <details className="text-sm"><summary className="hit cursor-pointer mut">What this illustration is based on</summary>
-    <div className="flex max-w-prose flex-col gap-4 pb-3 leading-5">
+  return <details className="basis"><summary><h3>What the {s.scans?.length ? "illustration" : "model"} is based on</h3><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="m4 10 4-4 4 4" /></svg></summary>
+    <div className="basis-in">
       <div><p className="mut pb-1">From published sources</p><ul className="flex flex-col gap-2">{from.map((x) => <Item key={x.parameter} x={x} />)}</ul></div>
       {drawn.length ? <div><p className="mut pb-1">Drawn without a measurement</p><ul className="flex flex-col gap-2">{drawn.map((x) => <Item key={x.parameter} x={x} />)}</ul></div> : null}
     </div></details>;

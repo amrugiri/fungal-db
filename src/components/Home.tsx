@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { type Card, furthest, NEEDS } from "@/data/home";
 import { best, common, hero, proteinName } from "@/data/select";
-import { Dots, Name } from "./blocks";
+import { Name } from "./blocks";
 import { Model, None, Num } from "./parts";
 import { Pick } from "./Picks";
 
@@ -41,7 +41,7 @@ export function Find({ all }: { all: Card[] }) {
       {list.length ? <ul className="mt-4 border-t border-[var(--line)]">{list.map((s) => { const p = best.protein(s), i = hero(s); return (
         <li key={s.slug} className="find"><Link href={`/species/${s.slug}`} className="find-n">{i ? <Image src={i.file} alt="" width={i.width} height={i.height} sizes="112px" className="h-20 w-28 shrink-0 rounded-md object-cover" /> : null}<span className="min-w-0"><span className="block text-2xl font-semibold tracking-[-0.02em]"><Name s={s} /></span><span className="mut">{common(s) ?? (s.kind === "microscopic" ? "Microscopic fungus" : "Mushroom")}</span></span></Link>
           <div><p className="mut text-sm">{proteinName(p)}</p>{p ? <Num s={s} x={p.set} r={p.row} className="text-xl" /> : <None>None verified</None>}</div>
-          <div className="flex flex-col gap-1.5 text-sm"><Dots s={s} /><span className="mut">{furthest(s)}</span></div><Pick s={s} /></li>); })}</ul>
+          <div><p className="mut text-sm">Food use</p><p>{furthest(s)}</p></div><Pick s={s} /></li>); })}</ul>
         : <p className="mt-6 text-lg">No species matches all selected filters. <button type="button" className="lk hit" onClick={() => setOn([])}>Clear filters</button></p>}
     </section>
   );

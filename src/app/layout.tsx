@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Hanken_Grotesk } from "next/font/google";
 import { Evidence } from "@/components/parts";
 import { Picks } from "@/components/Picks";
+import { ToTop } from "@/components/ToTop";
 import "./globals.css";
 
 const hanken = Hanken_Grotesk({ subsets: ["latin", "latin-ext"], style: ["normal", "italic"], variable: "--font-hanken" });
@@ -12,7 +13,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" className={hanken.variable}><body>
       <a href="#main" className="skip">Skip to content</a>
-      <Picks><Evidence>{children}</Evidence></Picks>
+      <Picks><Evidence>{children}</Evidence></Picks><ToTop />
     </body></html>
   );
 }
