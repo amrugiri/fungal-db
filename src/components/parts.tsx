@@ -1,11 +1,12 @@
 "use client";
 // Evidence, charts and the 3D viewer. Colours come from the CSS variables in app/globals.css.
-import { createContext, useContext, useEffect, useId, useRef, useState } from "react";
+import dynamic from "next/dynamic";
+import Image from "next/image";
+import { createContext, useCallback, useContext, useEffect, useId, useRef, useState } from "react";
 import type { Fact, MSet, Row, Scan, Species } from "@/data/types";
 import { BASIS, caveat, cite, ESSENTIAL, label, link, MATERIAL, type Profile, sample, show, source, type Study, unitOf } from "@/data/select";
-import { hasModel, MODEL_BASIS, type ShapeReference } from "@/specimen/models";
-import { useScan, type ScanView } from "@/specimen/useScan";
-import { useSpecimen, type ViewName } from "@/specimen/useSpecimen";
+import { hasModel, MODEL_BASIS, STILLS, type ShapeReference } from "@/specimen/basis";
+import type { ViewName } from "@/specimen/useSpecimen";
 
 /* ---------- Evidence: every value opens the sentence it was copied from ---------- */
 type Ev = { s: Species; quote: string; locator?: string; from: string; what: string; record?: Record<string, string | number>; basis?: string };
@@ -115,49 +116,34 @@ export function Pack({ s, x }: { s: Species; x: MSet }) {
 }
 
 /* ---------- The 3D view: a real scan where one exists, our model for the inside ---------- */
-type MP = { s: Species; className?: string; view?: ViewName; bare?: boolean; pinned?: boolean };
-type Kind = { kind: "scan" | "model"; setKind: (k: "scan" | "model") => void };
-export function Model(p: MP) {
-  const scan = p.s.scans?.[0], [kind, setKind] = useState<"scan" | "model">(scan ? "scan" : "model"), [go, setGo] = useState<ViewName>(p.view ?? "side");
-  const want = p.view; useEffect(() => { if (!want) return; setGo(want); setKind(scan && want !== "inside" ? "scan" : "model"); }, [want, scan]);
+const Live = dynamic(() => import("./Live"), { ssr: false }); // three.js and the models arrive only when a 3D view is wanted
+export const LABEL = { scan: "Scan of a real specimen", model: "Illustration" };
+/* A still of the same specimen, framed exactly as the 3D view opens, holds its place until that view is ready.
+   On the home page (`bare`) the 3D starts when someone reaches for the specimen, and one runs at a time. */
+export function Model({ s, className = "", view, bare = false, pinned = true, on = true }: { s: Species; className?: string; view?: ViewName; bare?: boolean; pinned?: boolean; on?: boolean }) {
+  const scan = s.scans?.[0], own = scan ? "scan" : "model", [kind, setKind] = useState<"scan" | "model">(own), [go, setGo] = useState<ViewName>(view ?? "side");
+  const box = useRef<HTMLDivElement>(null), byKey = useRef(false), [live, setLive] = useState(false), [ready, setReady] = useState(false), [failed, setFailed] = useState(false);
   // A surface scan has no inside, so asking for it hands over to the illustration, and the label changes with it.
-  return kind === "scan" && scan ? <ScanBox {...p} scan={scan} kind={kind} setKind={setKind} view={go} inside={() => { setGo("inside"); setKind("model"); }} seen={setGo} /> : <SolidBox {...p} kind={kind} setKind={setKind} view={go} seen={setGo} />;
-}
-const LABEL = { scan: "Scan of a real specimen", model: "Illustration" };
-const Tag = ({ s, kind, setKind, bare }: Kind & { s: Species; bare?: boolean }) => <div className="model-t">{s.scans?.length && !bare ? <div role="group" aria-label="What is shown" className="seg">{(["scan", "model"] as const).map((k) => <button key={k} type="button" aria-pressed={kind === k} onClick={() => setKind(k)}>{LABEL[k]}</button>)}</div> : <span className="tag">{LABEL[kind]}</span>}</div>;
-const keys = (turn: (a: number, b: number) => void, zoom: (k: number) => void) => (e: React.KeyboardEvent) => { const k = { ArrowLeft: [-0.3, 0], ArrowRight: [0.3, 0], ArrowUp: [0, 0.2], ArrowDown: [0, -0.2] }[e.key]; if (k) { e.preventDefault(); e.stopPropagation(); turn(k[0]!, k[1]!); } if (e.key === "+" || e.key === "=") zoom(0.8); if (e.key === "-") zoom(1.25); };
-const Zoom = ({ zoom }: { zoom: (k: number) => void }) => <div className="seg"><button type="button" aria-label="Zoom out" onClick={() => zoom(1.25)}>−</button><button type="button" aria-label="Zoom in" onClick={() => zoom(0.8)}>+</button></div>;
-const names = (s: Species): [ViewName, string][] => [["side", s.kind === "microscopic" ? "Whole" : "Side"], ["top", "Top"], ["under", "Underneath"], ["inside", "Inside"]];
-
-function ScanBox({ s, className = "", view = "side", bare, scan, kind, setKind, inside, seen }: MP & Kind & { scan: Scan; inside: () => void; seen: (v: ViewName) => void }) {
-  const from = useRef<ScanView>(view === "inside" ? "side" : view), m = useScan(scan.file, scan.up, from.current), { show } = m;
-  useEffect(() => { if (view !== "inside") show(view); }, [view, show]);
-  if (m.state === "failed") return <SolidBox s={s} className={className} view={view} bare={bare} kind="model" setKind={setKind} seen={seen} />;
-  return <div className={`model ${className}`}>
-    <canvas ref={m.canvas} tabIndex={0} onKeyDown={keys(m.turn, m.zoom)} role="application" aria-label={`3D scan of a real ${s.name}, by ${scan.creator}. Drag or use the arrow keys to turn it, plus and minus to zoom.`} className="absolute inset-0 size-full cursor-grab touch-none active:cursor-grabbing" />
-    {m.state === "loading" ? <p className="mut absolute inset-0 grid place-items-center text-sm" role="status">Loading the scan…</p> : null}
-    <Tag s={s} kind={kind} setKind={setKind} bare={bare} />
-    <p className="model-by"><a className="lk" href={scan.source_page} target="_blank" rel="noreferrer">{scan.title}</a> by {scan.creator}, <a className="lk" href={scan.licence_url} target="_blank" rel="noreferrer">{scan.licence}</a></p>
-    {bare ? null : <div className="model-c"><div role="group" aria-label="View" className="seg">{names(s).map(([v, n]) => <button key={v} type="button" aria-pressed={m.view === v} onClick={() => { if (v === "inside") inside(); else { show(v); seen(v); } }}>{n}</button>)}</div><div className="model-x"><Zoom zoom={m.zoom} /></div></div>}
+  useEffect(() => { if (!view) return; setGo(view); setKind(scan && view !== "inside" ? "scan" : "model"); }, [view, scan]);
+  useEffect(() => {
+    if (bare || !box.current) return;
+    const io = new IntersectionObserver(([x]) => { if (x!.isIntersecting) { setLive(true); io.disconnect(); } }, { rootMargin: "75% 0px" }); io.observe(box.current); return () => io.disconnect();
+  }, [bare]);
+  useEffect(() => { if (on) return; const t = setTimeout(() => { setLive(false); setReady(false); }, 200); return () => clearTimeout(t); }, [on]);
+  const done = useCallback(() => setReady(true), []), broke = useCallback(() => { if (kind === "scan" && hasModel(s.slug)) setKind("model"); else setFailed(true); }, [kind, s.slug]);
+  if (!scan && !hasModel(s.slug) || (failed && !bare)) return <Still s={s} className={className} />;
+  const start = bare ? () => setLive(true) : undefined;
+  return <div ref={box} className={`model ${className}`} data-bare={bare ? "" : undefined} onPointerEnter={start} onPointerDown={start}>
+    {kind === own ? <Poster s={s} hidden={ready} /> : null}
+    {bare && !ready ? <button type="button" className="absolute inset-0 size-full cursor-grab" aria-label={`Turn the 3D ${kind === "scan" ? "scan" : "model"} of ${s.name}`} onFocus={(e) => { byKey.current = e.currentTarget.matches(":focus-visible"); setLive(true); }} /> : null}
+    {live && !failed ? <Live key={kind} s={s} kind={kind} view={go} bare={bare} pinned={pinned} focus={byKey} onReady={done} onFail={broke} onView={setGo} onInside={() => { setGo("inside"); setKind("model"); }} /> : null}
+    <div className="model-t">{scan && !bare ? <div role="group" aria-label="What is shown" className="seg">{(["scan", "model"] as const).map((k) => <button key={k} type="button" aria-pressed={kind === k} onClick={() => setKind(k)}>{LABEL[k]}</button>)}</div> : <span className="tag">{LABEL[kind]}</span>}</div>
+    {scan && kind === "scan" ? <p className="model-by"><a className="lk" href={scan.source_page} target="_blank" rel="noreferrer">{scan.title}</a> by {scan.creator}, <a className="lk" href={scan.licence_url} target="_blank" rel="noreferrer">{scan.licence}</a></p> : null}
   </div>;
 }
+const Poster = ({ s, hidden }: { s: Species; hidden: boolean }) => { const x = STILLS[s.slug]; return x ? <div className="poster" data-off={hidden ? "" : undefined}><img src={`/models/${s.slug}-s.webp`} srcSet={`/models/${s.slug}-s.webp ${x[1]}w, /models/${s.slug}.webp ${x[0]}w`} sizes="(min-width: 1024px) 50vw, 60vw" width={x[0]} height={1300} alt="" decoding="async" style={{ "--fit": x[2] } as React.CSSProperties} /></div> : null; };
 /* Until a species has a model, its best real picture stands in. */
-function Still({ s, className = "" }: { s: Species; className?: string }) { const i = s.images.find((x) => x.role === "cross_section") ?? s.images[0]; return <div className={`model ${className}`}>{i ? <><img src={i.file} alt={i.what} className="absolute inset-0 size-full object-contain" /><p className="model-by !bottom-3"><a className="lk" href={i.source_page} target="_blank" rel="noreferrer">{i.creator}</a>, <a className="lk" href={i.licence_url} target="_blank" rel="noreferrer">{i.licence}</a></p></> : null}</div>; }
-function SolidBox(p: MP & Kind & { seen: (v: ViewName) => void }) { return hasModel(p.s.slug) ? <Solid {...p} /> : <Still s={p.s} className={p.className} />; }
-function Solid({ s, className = "", view: want = "side", bare = false, pinned = true, kind, setKind, seen }: MP & Kind & { seen: (v: ViewName) => void }) {
-  const m = useSpecimen(s.slug), id = useId(), first = useRef(true);
-  const { show: go } = m; useEffect(() => { if (first.current) { first.current = false; if (want === "side") return; } go(want); }, [want, go]);
-  if (m.failed) return <Still s={s} className={className} />;
-  return (
-    <div className={`model ${className}`}>
-      <canvas ref={m.canvas} tabIndex={0} onKeyDown={keys(m.turn, m.zoom)} role="application" aria-label={`Illustrated 3D model of ${s.name}. Drag or use the arrow keys to turn it, plus and minus to zoom.`} className="absolute inset-0 size-full cursor-grab touch-none active:cursor-grabbing" />
-      {pinned ? m.pins.map((p) => <span key={p.id} aria-hidden="true" className="pin" data-on={p.shown ? "" : undefined} data-left={p.x > (m.canvas.current?.clientWidth ?? 9999) - 100 ? "" : undefined} style={{ transform: `translate(${p.x}px, ${p.y}px)` }}><i /><b>{p.name}</b></span>) : null}
-      <Tag s={s} kind={kind} setKind={setKind} bare={bare} />
-      {bare ? null : <div className="model-c"><div role="group" aria-label="View" className="seg">{names(s).map(([v, n]) => <button key={v} type="button" aria-pressed={m.view === v} onClick={() => { m.show(v); seen(v); }}>{n}</button>)}</div>
-        <div className="model-x"><label htmlFor={id} className="text-sm">Cut</label><input id={id} type="range" min="0" max="1" step="0.01" value={m.cut} onChange={(e) => m.setCut(Number(e.target.value))} className="w-28 accent-[var(--acc)]" /><Zoom zoom={m.zoom} /></div></div>}
-    </div>
-  );
-}
+function Still({ s, className = "" }: { s: Species; className?: string }) { const i = s.images.find((x) => x.role === "cross_section") ?? s.images[0]; return <div className={`model ${className}`}>{i ? <><Image src={i.file} alt={i.what} fill sizes="(min-width: 1024px) 50vw, 100vw" className="object-contain" /><p className="model-by !bottom-3"><a className="lk" href={i.source_page} target="_blank" rel="noreferrer">{i.creator}</a>, <a className="lk" href={i.licence_url} target="_blank" rel="noreferrer">{i.licence}</a></p></> : null}</div>; }
 /* What the model was drawn from: each measured size with its study, then what was drawn without one. */
 export function ModelNote({ s }: { s: Species }) {
   const all = MODEL_BASIS[s.slug]; if (!all) return null;
@@ -169,4 +155,4 @@ export function ModelNote({ s }: { s: Species }) {
       {drawn.length ? <div><p className="mut pb-1">Drawn without a measurement</p><ul className="flex flex-col gap-2">{drawn.map((x) => <Item key={x.parameter} x={x} />)}</ul></div> : null}
     </div></details>;
 }
-export const Photo = ({ i, className = "", credit = true, eager = false }: { i: Species["images"][number]; className?: string; credit?: boolean; eager?: boolean }) => <figure className={className}><img src={i.file} alt={i.what} width={i.width} height={i.height} loading={eager ? "eager" : "lazy"} className="size-full object-cover" />{credit ? <figcaption className="cap">{i.what} <a className="lk" href={i.source_page} target="_blank" rel="noreferrer">{i.creator}, {i.licence}</a></figcaption> : null}</figure>;
+export const Photo = ({ i, className = "", credit = true, eager = false, sizes = "(min-width: 40rem) 25rem, 78vw" }: { i: Species["images"][number]; className?: string; credit?: boolean; eager?: boolean; sizes?: string }) => <figure className={className}><Image src={i.file} alt={i.what} width={i.width} height={i.height} sizes={sizes} preload={eager} fetchPriority={eager ? "high" : undefined} className="size-full object-cover" />{credit ? <figcaption className="cap">{i.what} <a className="lk" href={i.source_page} target="_blank" rel="noreferrer">{i.creator}, {i.licence}</a></figcaption> : null}</figure>;

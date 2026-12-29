@@ -50,10 +50,13 @@ button { cursor: pointer; }
 .model { container-type: inline-size; position: relative; overflow: hidden; background: var(--stage); } .model-c { position: absolute; inset: auto 12px 12px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; }
 .seg { display: inline-flex; border-radius: 8px; background: var(--bg); box-shadow: 0 0 0 1px var(--line); } .seg button { min-height: 40px; min-width: 40px; padding: 0 12px; border-radius: 8px; font-size: 14px; } .seg button[aria-pressed="true"] { background: var(--fg); color: var(--bg); }
 .pin { position: absolute; left: 0; top: 0; pointer-events: none; opacity: 0; transition: opacity 180ms ease-out; } .pin[data-on] { opacity: 1; } .pin i { position: absolute; width: 7px; height: 7px; margin: -3.5px; border-radius: 50%; background: var(--fg); box-shadow: 0 0 0 2px var(--stage); } .pin b { position: absolute; left: 12px; top: -11px; padding: 1px 6px; border-radius: 4px; background: var(--bg); font-size: 13px; font-weight: 500; line-height: 20px; white-space: nowrap; }
+/* The still is sized like the 3D camera frames it: by height, until the frame gets narrower than the specimen. */
+.poster { position: absolute; inset: 0; container-type: size; pointer-events: none; transition: opacity 200ms ease-out; } .poster[data-off] { opacity: 0; } .poster img { position: absolute; left: 50%; top: 50%; width: auto; max-width: none; height: min(100cqh, 100cqw / var(--fit)); translate: -50% -50%; }
+.model:not([data-bare]) .poster { bottom: 64px; } @media (min-width: 1024px) { .stage-m .model .poster { bottom: 128px; } }
 /* Stage */
 .stage-s { min-height: 92svh; padding-block: 14svh; } .stage-c { background: #141714; border-radius: 14px; overflow: hidden; } .stage-c .model { background: transparent; } .stage-ph { flex: none; width: min(78vw, 25rem); scroll-snap-align: start; } .stage-ph img { aspect-ratio: 4/3; }
 @media (hover: hover) and (pointer: fine) { .num:hover, .fact:hover, .lk:hover { text-decoration-style: solid; text-decoration-color: currentColor; } .bar:hover { background: color-mix(in srgb, var(--fg) 6%, transparent); } }
-@media (prefers-reduced-motion: reduce) { .tray, .tray[data-on], .ev, .pin, .go { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .tray, .tray[data-on], .ev, .pin, .go, .poster { transition: none; } }
 @media (min-width: 1024px) { .stage-m .model-c { bottom: 76px; padding-inline: 20px; } }
 main .grid > * { min-width: 0; } .sel { width: 100%; }
 .stage-ph img { height: auto; }

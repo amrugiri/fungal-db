@@ -1,5 +1,6 @@
 "use client";
 // Blocks of species content, used by the species page and Compare.
+import Image from "next/image";
 import { useState } from "react";
 import type { MSet, Species } from "@/data/types";
 import { BASIS, caveat, cite, facts, hits, how, label, labels, LADDER, link, MATERIAL, profiles, proof, protein, quality, sample, sets, show, source, spread, studies, type Hit } from "@/data/select";
@@ -9,9 +10,6 @@ import { address, bibtex, reference } from "@/data/cite";
 import { csv } from "@/data/csv";
 
 export const Name = ({ s }: { s: Species }) => <i>{s.name}</i>;
-// Some papers list names by country. Prefer the English one, and drop the country.
-export const common = (s: Species) => { const n = facts(s, "common_name")[0]?.value.split(/[,;]/).map((x) => x.trim()) ?? [], x = n.find((y) => /\((USA|UK|US|English)\)/.test(y)) ?? n[0]; return x ? x.replace(/\s*\([^)]*\)$/, "").replace(/^./, (c) => c.toUpperCase()) : null; };
-export const hero = (s: Species) => s.images.find((i) => i.role === "hero") ?? s.images[0];
 const where = (s: Species, h: Hit) => `${sample(h.set)} (${cite(source(s, h.set.source))})`;
 const factor = (h: Hit) => { const f = h.set.record.nitrogen_factor; return /^\d/.test(String(f)) ? `nitrogen × ${String(f).split(/[;,(]/)[0]!.trim()}` : "factor not stated"; };
 
@@ -87,14 +85,12 @@ export function Credits({ s }: { s: Species }) {
     <div><button type="button" className="hit lk" onClick={get}>{done ? "Saved" : "Download all as BibTeX"}</button></div>
     {KINDS.map(([t, k]) => { const x = s.sources.filter((q) => k.includes(q.kind)).sort((a, b) => a.authors.localeCompare(b.authors)); return x.length ? <section key={t}><h3 className="mb-3 text-base font-semibold">{t}</h3><ol className="grid gap-x-10 gap-y-3 md:grid-cols-2">{x.map((q) => <li key={q.id} className="break-words pl-5 -indent-5">{reference(q)} {address(q) ? <a className="lk" href={address(q)} target="_blank" rel="noreferrer">{q.doi ? `doi:${q.doi}` : new URL(address(q)).hostname.replace(/^www\./, "")}</a> : null}</li>)}</ol></section> : null; })}
     {scans.length ? <section><h3 className="mb-3 text-base font-semibold">3D scan</h3><ul className="flex max-w-prose flex-col gap-4">{scans.map((x) => <li key={x.file}><p>“<a className="lk" href={x.source_page} target="_blank" rel="noreferrer">{x.title}</a>” by <a className="lk" href={x.creator_url} target="_blank" rel="noreferrer">{x.creator}</a>, {x.site}, {x.published}. Licensed under <a className="lk" href={x.licence_url} target="_blank" rel="noreferrer">{x.licence}</a>.</p><p className="mut">{x.method}. Named by its maker as: {x.taxon_as_named}. {x.taxon_basis ? `${x.taxon_basis}. ` : ""}Our changes: {x.changes.replace(/^./, (c) => c.toLowerCase())}</p></li>)}</ul></section> : null}
-    {s.images.length ? <section><h3 className="mb-1 text-base font-semibold">Pictures</h3><p className="mut mb-4">Resized for the web. Any crop is noted with the picture.</p><ul className="grid gap-x-10 gap-y-4 md:grid-cols-2">{s.images.map((i) => <li key={i.file} className="grid grid-cols-[4.5rem_1fr] gap-3"><img src={i.file} alt="" loading="lazy" className="h-14 w-full rounded-sm object-cover" /><div className="min-w-0"><p className="line-clamp-2">{i.what}</p><p className="mut break-words">{i.creator}. <a className="lk" href={i.licence_url} target="_blank" rel="noreferrer">{i.licence}</a>. <a className="lk" href={i.source_page} target="_blank" rel="noreferrer">Original</a></p></div></li>)}</ul></section> : null}
+    {s.images.length ? <section><h3 className="mb-1 text-base font-semibold">Pictures</h3><p className="mut mb-4">Resized for the web. Any crop is noted with the picture.</p><ul className="grid gap-x-10 gap-y-4 md:grid-cols-2">{s.images.map((i) => <li key={i.file} className="grid grid-cols-[4.5rem_1fr] gap-3"><Image src={i.file} alt="" width={i.width} height={i.height} sizes="72px" className="h-14 w-full rounded-sm object-cover" /><div className="min-w-0"><p className="line-clamp-2">{i.what}</p><p className="mut break-words">{i.creator}. <a className="lk" href={i.licence_url} target="_blank" rel="noreferrer">{i.licence}</a>. <a className="lk" href={i.source_page} target="_blank" rel="noreferrer">Original</a></p></div></li>)}</ul></section> : null}
     <section><h3 className="mb-3 text-base font-semibold">Illustrated 3D model</h3><p className="max-w-prose">Made in code for Mycoprot. The photographs and papers its shape follows are listed under the model.</p></section>
   </div>;
 }
 
 /* What Compare lines up. A difference in basis or factor is said out loud instead of being smoothed over. */
 export const mixed = (ss: Species[]) => { const f = ss.map((s) => protein(s)[0]).filter(Boolean).map((h) => `${h!.set.basis} ${h!.set.record.nitrogen_factor}`); return new Set(f).size > 1; };
-export const best = { protein: (s: Species) => protein(s)[0], pdcaas: (s: Species) => quality(s, "pdcaas")[0], diaas: (s: Species) => quality(s, "diaas")[0] };
 const rivals = (s: Species, h: Hit) => (h.row.key === "protein" ? protein(s) : quality(s, h.row.key));
-export const proteinName = (h?: Hit) => `Protein, ${h && h.set.basis !== "dry_weight" ? BASIS[h.set.basis] : "dry weight"}`;
 export const Cell = ({ s, h, big }: { s: Species; h?: Hit; big?: string }) => h ? <div><Num s={s} x={h.set} r={h.row} className={big} /><p className="mut line-clamp-5 text-sm leading-5" title={sample(h.set)}>{sample(h.set)}{h.row.key === "protein" ? `; ${h.set.basis === "dry_weight" ? "" : `${BASIS[h.set.basis]}, not dry weight; `}${factor(h)}` : `${h.set.record.age_group ? `; ${String(h.set.record.age_group).split(/[;(]/)[0]!.trim()}` : ""}${how(h.set) ? `; ${how(h.set)}` : ""}`}{spread(h, rivals(s, h)) ? `; ${spread(h, rivals(s, h))}` : ""}{caveat(s, h.set) ? `; ${caveat(s, h.set)}` : ""}</p></div> : <None />;

@@ -70,3 +70,10 @@ export function profiles(s: Species): Profile[] {
 
 export const LADDER = [["composition", "Composition known", "Its nutrition has been measured and published."], ["tested", "Made into food", "A paper made and measured a food product with it."], ["approved", "Cleared by a regulator", "A regulator has cleared a food use of it."], ["on_sale", "On sale", "A product containing it can be bought."]] as const;
 export const proof = (s: Species, step: string): Fact[] => (step === "tested" ? facts(s, "analogue_study") : step === "approved" ? facts(s, "approval") : step === "on_sale" ? facts(s, "product") : []);
+
+// Some papers list names by country. Prefer the English one, and drop the country.
+export const common = (s: Species) => { const n = facts(s, "common_name")[0]?.value.split(/[,;]/).map((x) => x.trim()) ?? [], x = n.find((y) => /\((USA|UK|US|English)\)/.test(y)) ?? n[0]; return x ? x.replace(/\s*\([^)]*\)$/, "").replace(/^./, (c) => c.toUpperCase()) : null; };
+export const hero = (s: Species) => s.images.find((i) => i.role === "hero") ?? s.images[0];
+/* The one value a species leads with for each headline measure. */
+export const best = { protein: (s: Species) => protein(s)[0], pdcaas: (s: Species) => quality(s, "pdcaas")[0], diaas: (s: Species) => quality(s, "diaas")[0] };
+export const proteinName = (h?: Hit) => `Protein, ${h && h.set.basis !== "dry_weight" ? BASIS[h.set.basis] : "dry weight"}`;

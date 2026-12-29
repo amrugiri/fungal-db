@@ -1,8 +1,8 @@
 "use client";
 import Link from "next/link";
-import { BASIS } from "@/data/select";
+import { BASIS, best } from "@/data/select";
 import type { Species } from "@/data/types";
-import { Amino, best, Cell, Limiting, mixed, Name, Steps, Strains, Taste, Texture } from "./blocks";
+import { Amino, Cell, Limiting, mixed, Name, Steps, Strains, Taste, Texture } from "./blocks";
 import { Model } from "./parts";
 
 const Band = ({ ss, grid, t, note, f }: { ss: Species[]; grid: React.CSSProperties; t: string; note?: string; f: (s: Species) => React.ReactNode }) => (

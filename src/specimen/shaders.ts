@@ -6,6 +6,9 @@ const HEAD = /* glsl */ `
 precision highp float;
 uniform vec2 uRes; uniform vec3 uEye; uniform mat4 uInv; uniform vec3 uCutN; uniform float uCut; uniform bool uMoving;
 float specular=.017;
+// Always 0, but the compiler can't know that, so it keeps loops as loops. Unrolled, they repeat the
+// whole shape many times over and the graphics driver needs seconds to prepare it on a first visit.
+#define ZERO (uRes.x<0.?1:0)
 out vec4 frag;
 float plane(vec3 p);
 float hash(vec3 p){ p=fract(p*.3183099+.1); p*=17.; return fract(p.x*p.y*p.z*(p.x+p.y+p.z)); }
@@ -22,14 +25,15 @@ float seg(vec3 p,vec3 a,vec3 b,float r){ vec3 q=p-a,d=b-a; return length(q-d*cla
 const TAIL = /* glsl */ `
 float plane(vec3 p){ return dot(p,uCutN)-uCut; }
 float scene(vec3 p){ return max(map(p),plane(p)); }
+// Loops, not four calls: see ZERO.
 vec3 grad(vec3 p,float e){
-  vec2 k=vec2(1,-1);
-  return normalize(k.xyy*map(p+k.xyy*e)+k.yyx*map(p+k.yyx*e)
-                  +k.yxy*map(p+k.yxy*e)+k.xxx*map(p+k.xxx*e));
+  vec2 k=vec2(1,-1); vec3 n=vec3(0);
+  for(int i=ZERO;i<4;i++){ vec3 d=i==0?k.xyy:i==1?k.yyx:i==2?k.yxy:k.xxx; n+=d*map(p+d*e); }
+  return normalize(n);
 }
 float shade(vec3 p,vec3 l){
   float s=1.,t=.009;
-  for(int i=0;i<15;i++){
+  for(int i=ZERO;i<15;i++){
     float d=scene(p+l*t);
     s=min(s,3.4*d/t);
     t+=clamp(d,.012,.14);
@@ -38,8 +42,9 @@ float shade(vec3 p,vec3 l){
   return smoothstep(0.,1.,s);
 }
 float occl(vec3 p,vec3 n){
-  float a=.024-scene(p+n*.024), b=.092-scene(p+n*.092);
-  return clamp(1.-13.*a-4.7*b,.23,1.);
+  float dark=0.;
+  for(int i=ZERO;i<2;i++){ float r=i==0?.024:.092; dark+=(i==0?13.:4.7)*(r-scene(p+n*r)); }
+  return clamp(1.-dark,.23,1.);
 }
 void main(){
 #if defined(HERICIUM) || defined(SPLIT_GILL)
@@ -1033,7 +1038,7 @@ float radiate(vec3 p,out int tissue){
   // row, the nearest meridian gives the chain, then h gives the spore.
   float base=floor(acos(clamp(q.y/r,-1.,1.))/.194);
   float turn=atan(q.z,q.x)/6.2831853;
-  for(int k=0;k<2;k++){
+  for(int k=ZERO;k<2;k++){
     float row=base+float(k);
     if(row>12.) break;
     float theta=row*.194, count=max(1.,floor(30.*sin(theta)+.5));
@@ -1075,7 +1080,7 @@ vec3 kojiCut(vec3 p,float depth,bool wall,float grain){
   if(wall) return vec3(.28,.415,.424);
   if(p.y<-.31){
     if(septum(p)) return vec3(.37,.47,.46);
-    for(int i=0;i<NN;i++){
+    for(int i=ZERO;i<NN;i++){
       if(length(p-uNuclei[i].xyz)<uNuclei[i].w) return vec3(.64,.37,.48)*grain;
     }
   }
@@ -1135,7 +1140,7 @@ float clinging(vec3 p,out float seed){
   seed=0.;
   if(d>.012) return d;
   d=1.;
-  for(int i=0;i<LOOSE;i++){
+  for(int i=ZERO;i<LOOSE;i++){
     vec4 s=uLoose[i];
     vec3 q=p-s.xyz;
     if(dot(q,q)>(d+uSizes.z)*(d+uSizes.z)) continue;
@@ -1245,7 +1250,7 @@ const PAECILOMYCES_HEAD = /* glsl */ `
 uniform vec4 uPhialide[NF], uDirection[NF], uConidium[NF];
 vec2 whorls(vec3 p){
   vec2 d=vec2(1.);
-  for(int i=0;i<NF;i++){
+  for(int i=ZERO;i<NF;i++){
     vec3 q=p-uPhialide[i].xyz, axis=uDirection[i].xyz;
     float along=dot(q,axis), neck=uPhialide[i].w;
     vec4 size=uConidium[i];
@@ -1300,7 +1305,7 @@ uniform vec4 uMorph;
 uniform vec4 uFirst[NC], uAxis[NC];
 float spores(vec3 p){
   float d=1e3;
-  for(int i=0;i<NC;i++){
+  for(int i=ZERO;i<NC;i++){
     vec3 q=p-uFirst[i].xyz, axis=uAxis[i].xyz;
     float r=uFirst[i].w, pitch=2.08*r;
     float along=clamp(dot(q,axis)/pitch,0.,uAxis[i].w-1.);
@@ -1325,7 +1330,7 @@ float map(vec3 p){
     return min(d,p.y+.418);
   }
 #endif
-  for(int g=0;g<NG;g++){
+  for(int g=ZERO;g<NG;g++){
 #if NG > 1
     vec3 box=max(uLo[g].xyz-p,p-uHi[g].xyz);
     float lower=max(box.x,max(box.y,box.z));
@@ -1336,7 +1341,7 @@ float map(vec3 p){
       continue;
     }
 #endif
-    for(int j=0;j<GROUP_SIZE;j++){
+    for(int j=ZERO;j<GROUP_SIZE;j++){
       int i=g*GROUP_SIZE+j;
       if(i>=NS) break;
       vec4 ta=uTangent[i];
@@ -1377,7 +1382,7 @@ float map(vec3 p){
 }
 #if NP > 0
 bool septum(vec3 p){
-  for(int i=0;i<NP;i++){
+  for(int i=ZERO;i<NP;i++){
     vec3 q=p-uP[i].xyz;
     float h=dot(q,uQ[i].xyz), r=length(q-h*uQ[i].xyz);
     if(abs(h)<uMorph.z && r<uP[i].w && r>=uQ[i].w) return true;
@@ -1415,7 +1420,7 @@ vec3 glass(vec3 p,vec3 n,vec3 rd,vec3 L,float facing){
   float density=0.;
   vec3 scatter=vec3(0.);
 #if NP > 0
-  for(int i=0;i<NP;i++){
+  for(int i=ZERO;i<NP;i++){
     vec3 q=uP[i].xyz-p, axis=uQ[i].xyz;
     // Closest point on the ray to a finite septal disk, including edge-on.
     float c=dot(axis,ray), h=dot(q,axis), t=dot(q,ray);

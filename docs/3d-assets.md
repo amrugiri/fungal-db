@@ -124,3 +124,9 @@ These come from comparing `src/specimen/shaders.ts` with the photographs. None h
 ## Other sources
 
 [TripoSplat weights](https://huggingface.co/VAST-AI/TripoSplat) · [FLiTo licence](https://github.com/apple-aiml-research/ml-flito/blob/main/LICENSE_MODEL) · [Hunyuan3D 2.1 licence](https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1/blob/main/LICENSE) · [CT licence record](https://api.datacite.org/dois/10.18738/T8/ZJFSII) · [UTCT rates](https://www.hou.usra.edu/meetings/lpsc2024/pdf/1199.pdf) · [UChicago rates](https://luolab.uchicago.edu/paleoct) · [Tripo and Meshy terms guide](https://oryn.dev/blog/meshy-vs-tripo) · [KIRI review](https://metacreations.com/3d/kiri-engine-review/) · [RealityScan pricing](https://www.aeolists.com/blog/realityscan-alternatives/)
+
+## Stills
+
+`public/models/<slug>.webp` (1,300 px high) and `<slug>-s.webp` (700 px high) hold each specimen's place until its 3D view is ready. They are the only thing the home page shows until someone reaches for a specimen. They are pictures of our own 3D view from the side, on a clear background, so **retake them whenever a model or scan changes**, and update the sizes in `STILLS` in `src/specimen/basis.ts`.
+
+To retake one: size the window so the canvas has the third number in `STILLS` as its width divided by its height, wait until the picture is sharp, and save the canvas (create it with `preserveDrawingBuffer: true`). *Neurospora crassa* runs past the edges at that shape, so its still is taken wider, at 1.6.
