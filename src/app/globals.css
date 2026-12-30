@@ -68,6 +68,7 @@ main .grid > * { min-width: 0; } .sel { width: 100%; }
 .hero-shade { background: linear-gradient(to top, rgb(12 14 12 / 0.94), rgb(12 14 12 / 0.55) 34%, rgb(12 14 12 / 0.18) 62%, rgb(12 14 12 / 0.55)); }
 .tray .go { display: inline-flex; align-items: center; } .tray .go[aria-disabled] { background: transparent; color: inherit; font-weight: 400; }
 /* A picture too small to fill the window is shown at its own size beside the name, never stretched */
+.hero-fill img { object-position: 50% 12%; } /* caps sit high in the frame, and the title covers the foot of it */
 .hero-own { position: absolute; inset: 4.5rem 0 11rem; display: grid; place-items: center; padding-inline: 20px; } .hero-own img { width: auto; height: auto; max-width: min(100%, var(--w)); max-height: min(100%, var(--h)); border-radius: 8px; }
 @media (min-width: 1024px) { .hero-own { inset: 5.5rem 32px 2.5rem 48%; padding: 0; place-items: center; } }
 /* Home */

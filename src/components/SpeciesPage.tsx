@@ -18,7 +18,7 @@ const Sec = ({ v, t, children }: { v: ViewName; t: string; children: React.React
 const H3 = ({ children }: { children: React.ReactNode }) => <h3 className="mb-2 font-medium">{children}</h3>;
 const H2 = ({ children }: { children: React.ReactNode }) => <h2 className="mb-5 text-2xl font-semibold tracking-[-0.02em]">{children}</h2>;
 
-const FILLS = 2400; // narrowest picture, in pixels, that still looks sharp across a whole window
+const FILLS = 2000; // narrowest original, in pixels, that still looks sharp across a whole window
 export function SpeciesPage({ s, kin }: { s: Species; kin: Kin[] }) {
   const [view, setView] = useState<ViewName>("side"), col = useRef<HTMLDivElement>(null), h = hero(s), rest = s.images.filter((i) => i !== h), small = !!h && h.width < FILLS;
   useEffect(() => {
@@ -29,7 +29,7 @@ export function SpeciesPage({ s, kin }: { s: Species; kin: Kin[] }) {
     <Header over />
     <main id="main">
       <div className="relative h-[86svh] min-h-[34rem] overflow-hidden">
-        {h ? !small ? <><Photo i={h} credit={false} eager sizes="100vw" className="absolute inset-0" /><div className="hero-shade absolute inset-0" /></> : <div className="hero-own" style={{ "--w": `${Math.round(h.width / 1.5)}px`, "--h": `${Math.round(h.height / 1.5)}px` } as React.CSSProperties}><Image src={h.file} alt={h.what} width={h.width} height={h.height} sizes="(min-width: 1024px) 50vw, 100vw" preload fetchPriority="high" /></div> : null}
+        {h ? !small ? <><Photo i={h} credit={false} eager sizes="100vw" className="hero-fill absolute inset-0" /><div className="hero-shade absolute inset-0" /></> : <div className="hero-own" style={{ "--w": `${Math.round(h.width / 1.5)}px`, "--h": `${Math.round(h.height / 1.5)}px` } as React.CSSProperties}><Image src={h.file} alt={h.what} width={h.width} height={h.height} sizes="(min-width: 1024px) 50vw, 100vw" preload fetchPriority="high" /></div> : null}
         <div className={`absolute inset-x-0 bottom-0 flex flex-col gap-4 p-5 md:p-8 ${small ? "lg:w-[46%]" : ""}`}>
           <h1 className={`${small ? "text-[clamp(2.75rem,6vw,6rem)]" : "text-[clamp(2.75rem,8.4vw,7.5rem)]"} font-semibold leading-[0.92] tracking-[-0.045em]`}><Name s={s} /></h1>
           <div className="flex flex-wrap items-center justify-between gap-4"><p className="text-xl">{common(s) ?? (s.kind === "microscopic" ? "Microscopic fungus" : "Mushroom")}</p><Pick s={s} /></div>
