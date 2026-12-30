@@ -48,7 +48,7 @@ export function flavour(s: Species) {
 /* ---------- Taxonomy ---------- */
 export const RANKS = ["kingdom", "phylum", "class", "order", "family", "genus"] as const;
 export type Rank = (typeof RANKS)[number];
-export type Kin = { slug: string; name: string; common: string | null; line: Partial<Record<Rank, string>> };
+export type Kin = { photo?: { file: string; width: number; pic?: { w: number[] } }; slug: string; name: string; common: string | null; line: Partial<Record<Rank, string>> };
 /* Some sources give one rank per fact, others the whole line in one. */
 export function lineage(s: Species): Partial<Record<Rank, { name: string; fact: Fact }>> {
   const out: Partial<Record<Rank, { name: string; fact: Fact }>> = {};

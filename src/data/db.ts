@@ -3,6 +3,7 @@ import "server-only";
 import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { cache } from "react";
+import pictures from "./pictures.json";
 import type { Fact, Img, MSet, Row, Scan, Source, Species } from "./types";
 
 type DbSet = Omit<MSet, "rows"> & { measurements: (Row & { position: number })[] };
@@ -25,11 +26,12 @@ export const allSpecies = cache(async (): Promise<Species[]> => {
     if (process.env.NODE_ENV === "production" && process.env.ALLOW_LOCAL_DATA !== "1") throw new Error("Supabase holds no species. Run: npm run bundle && npm run load");
     return JSON.parse(await readFile(path.join(process.cwd(), "data/published.json"), "utf8")) as Species[];
   }
-  return rows.map(({ measurement_sets, facts, ...s }) => {
+  const pics = pictures as Record<string, Img["pic"]>;
+  return rows.map(({ measurement_sets, facts, images, ...s }) => {
     const id = (x: string) => x.slice(s.slug.length + 1); // ids are stored as "<slug>:<id>"
     const sets = measurement_sets.map(({ measurements, ...x }) => ({ ...x, id: id(x.id), rows: measurements.sort((a, b) => a.position - b.position) })), own = facts.map((f) => ({ ...f, id: id(f.id) }));
     const used = new Set([...sets, ...own].map((x) => x.source));
-    return { ...s, sets, facts: own, sources: sources.filter((q) => used.has(q.id)) };
+    return { ...s, images: images.map((i) => ({ ...i, pic: pics[i.file] })), sets, facts: own, sources: sources.filter((q) => used.has(q.id)) };
   });
 });
 export const oneSpecies = async (slug: string) => (await allSpecies()).find((s) => s.slug === slug) ?? null;

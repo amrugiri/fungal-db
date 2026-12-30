@@ -1,11 +1,11 @@
 "use client";
 // Blocks of species content, used by the species page and Compare.
-import Image from "next/image";
 import { useState } from "react";
 import type { MSet, Species } from "@/data/types";
 import { BASIS, caveat, cite, facts, hits, how, label, labels, LADDER, link, MATERIAL, profiles, proof, protein, quality, sample, sets, show, source, spread, studies, type Hit } from "@/data/select";
 import { Axes, Bars, Choose, FactLine, four, From, Legend, None, Num, Pack, Radar, seriesName } from "./parts";
 import type { Study } from "@/data/select";
+import { Pic } from "./Pic";
 import { address, bibtex, reference } from "@/data/cite";
 import { limits } from "@/data/notes";
 import { csv } from "@/data/csv";
@@ -93,7 +93,7 @@ export function Credits({ s }: { s: Species }) {
     <div><button type="button" className="hit lk" onClick={get}>{done ? "Saved" : "Download BibTeX"}</button></div>
     {KINDS.map(([t, k]) => { const x = s.sources.filter((q) => k.includes(q.kind)).sort((a, b) => a.authors.localeCompare(b.authors)); return x.length ? <section key={t}><h3 className="mb-3 text-base font-semibold">{t}</h3><ol className="grid gap-x-10 gap-y-3 md:grid-cols-2">{x.map((q) => <li key={q.id} className="break-words pl-5 -indent-5">{reference(q)} {address(q) ? <a className="lk" href={address(q)} target="_blank" rel="noreferrer">{q.doi ? `doi:${q.doi}` : new URL(address(q)).hostname.replace(/^www\./, "")}</a> : null}</li>)}</ol></section> : null; })}
     {scans.length ? <section><h3 className="mb-3 text-base font-semibold">3D scan</h3><ul className="flex max-w-prose flex-col gap-4">{scans.map((x) => <li key={x.file}><p>“<a className="lk" href={x.source_page} target="_blank" rel="noreferrer">{x.title}</a>” by <a className="lk" href={x.creator_url} target="_blank" rel="noreferrer">{x.creator}</a>, {x.site}, {x.published}. Licensed under <a className="lk" href={x.licence_url} target="_blank" rel="noreferrer">{x.licence}</a>.</p><p className="mut">{x.method}. Named by its maker as: {x.taxon_as_named}. {x.taxon_basis ? `${x.taxon_basis}. ` : ""}Our changes: {x.changes.replace(/^./, (c) => c.toLowerCase())}</p></li>)}</ul></section> : null}
-    {s.images.length ? <section><h3 className="mb-1 text-base font-semibold">Images</h3><p className="mut mb-4">Resized for the web. Any crop is noted with the image.</p><ul className="grid gap-x-10 gap-y-4 md:grid-cols-2">{s.images.map((i) => <li key={i.file} className="grid grid-cols-[4.5rem_1fr] gap-3"><Image src={i.file} alt="" width={i.width} height={i.height} sizes="72px" className="h-14 w-full rounded-sm object-cover" /><div className="min-w-0"><p className="line-clamp-2">{i.what}</p><p className="mut break-words">{i.creator}. <a className="lk" href={i.licence_url} target="_blank" rel="noreferrer">{i.licence}</a>. <a className="lk" href={i.source_page} target="_blank" rel="noreferrer">Original</a></p></div></li>)}</ul></section> : null}
+    {s.images.length ? <section><h3 className="mb-1 text-base font-semibold">Images</h3><p className="mut mb-4">Resized for the web. Any crop is noted with the image.</p><ul className="grid gap-x-10 gap-y-4 md:grid-cols-2">{s.images.map((i) => <li key={i.file} className="grid grid-cols-[4.5rem_1fr] gap-3"><Pic i={i} alt="" sizes="72px" className="h-14 w-full rounded-sm object-cover" /><div className="min-w-0"><p className="line-clamp-2">{i.what}</p><p className="mut break-words">{i.creator}. <a className="lk" href={i.licence_url} target="_blank" rel="noreferrer">{i.licence}</a>. <a className="lk" href={i.source_page} target="_blank" rel="noreferrer">Original</a></p></div></li>)}</ul></section> : null}
     <section><h3 className="mb-3 text-base font-semibold">Illustrated 3D model</h3><p className="max-w-prose">Made in code for Mycoprot. The photographs and papers its shape follows are listed under the model.</p></section>
   </div>;
 }

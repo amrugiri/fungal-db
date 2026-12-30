@@ -1,12 +1,12 @@
 "use client";
 // Evidence, charts and the 3D viewer. Colours come from the CSS variables in app/globals.css.
 import dynamic from "next/dynamic";
-import Image from "next/image";
 import { createContext, useCallback, useContext, useEffect, useId, useRef, useState } from "react";
 import type { Fact, MSet, Row, Scan, Species } from "@/data/types";
 import { BASIS, caveat, cite, ESSENTIAL, label, link, MATERIAL, type Profile, sample, show, source, type Study, unitOf } from "@/data/select";
 import { hasModel, MODEL_BASIS, STILLS, type ShapeReference } from "@/specimen/basis";
 import type { ViewName } from "@/specimen/useSpecimen";
+import { Pic } from "./Pic";
 
 /* ---------- Evidence: every value opens the sentence it was copied from ---------- */
 /* What stands behind a source, said only where it changes how far to trust it. */
@@ -131,7 +131,10 @@ export function Model({ s, className = "", view, bare = false, pinned = true, on
   useEffect(() => { if (!view) return; setGo(view); setKind(scan && view !== "inside" ? "scan" : "model"); }, [view, scan]);
   useEffect(() => {
     if (bare || !box.current) return;
-    const io = new IntersectionObserver(([x]) => { if (x!.isIntersecting) { setLive(true); io.disconnect(); } }, { rootMargin: "75% 0px" }); io.observe(box.current); return () => io.disconnect();
+    // The header photo goes first. The 3D starts once the page has settled, or at the first scroll, with its still in place meanwhile.
+    let wait = 0; const go = () => { clearTimeout(wait); removeEventListener("scroll", go); setLive(true); };
+    const io = new IntersectionObserver(([x]) => { if (!x!.isIntersecting) return; io.disconnect(); if (scrollY > 0) go(); else { wait = window.setTimeout(go, 1000); addEventListener("scroll", go, { passive: true, once: true }); } }, { rootMargin: "75% 0px" });
+    io.observe(box.current); return () => { io.disconnect(); clearTimeout(wait); removeEventListener("scroll", go); };
   }, [bare]);
   useEffect(() => { if (on) return; const t = setTimeout(() => { setLive(false); setReady(false); }, 200); return () => clearTimeout(t); }, [on]);
   const done = useCallback(() => setReady(true), []), broke = useCallback(() => { if (kind === "scan" && hasModel(s.slug)) setKind("model"); else setFailed(true); }, [kind, s.slug]);
@@ -147,7 +150,7 @@ export function Model({ s, className = "", view, bare = false, pinned = true, on
 }
 const Poster = ({ s, hidden }: { s: Species; hidden: boolean }) => { const x = STILLS[s.slug]; return x ? <div className="poster" data-off={hidden ? "" : undefined}><img src={`/models/${s.slug}-s.webp`} srcSet={`/models/${s.slug}-s.webp ${x[1]}w, /models/${s.slug}.webp ${x[0]}w`} sizes="(min-width: 1024px) 50vw, 60vw" width={x[0]} height={1300} alt="" decoding="async" style={{ "--fit": x[2] } as React.CSSProperties} /></div> : null; };
 /* Until a species has a model, its best real picture stands in. */
-function Still({ s, className = "" }: { s: Species; className?: string }) { const i = s.images.find((x) => x.role === "cross_section") ?? s.images[0]; return <div className={`model ${className}`}>{i ? <><Image src={i.file} alt={i.what} fill sizes="(min-width: 1024px) 50vw, 100vw" className="object-contain" /><p className="model-by !bottom-3"><a className="lk" href={i.source_page} target="_blank" rel="noreferrer">{i.creator}</a>, <a className="lk" href={i.licence_url} target="_blank" rel="noreferrer">{i.licence}</a></p></> : null}</div>; }
+function Still({ s, className = "" }: { s: Species; className?: string }) { const i = s.images.find((x) => x.role === "cross_section") ?? s.images[0]; return <div className={`model ${className}`}>{i ? <><Pic i={i} sizes="(min-width: 1024px) 50vw, 100vw" className="absolute inset-0 size-full object-contain" /><p className="model-by !bottom-3"><a className="lk" href={i.source_page} target="_blank" rel="noreferrer">{i.creator}</a>, <a className="lk" href={i.licence_url} target="_blank" rel="noreferrer">{i.licence}</a></p></> : null}</div>; }
 /* What the model was drawn from: each measured size with its study, then what was drawn without one. */
 export function ModelNote({ s }: { s: Species }) {
   const all = MODEL_BASIS[s.slug]; if (!all) return null;
@@ -159,4 +162,4 @@ export function ModelNote({ s }: { s: Species }) {
       {drawn.length ? <div><p className="mut pb-1">Drawn without a measurement</p><ul className="flex flex-col gap-2">{drawn.map((x) => <Item key={x.parameter} x={x} />)}</ul></div> : null}
     </div></details>;
 }
-export const Photo = ({ i, className = "", credit = true, eager = false, sizes = "(min-width: 40rem) 25rem, 78vw" }: { i: Species["images"][number]; className?: string; credit?: boolean; eager?: boolean; sizes?: string }) => <figure className={className}><Image src={i.file} alt={i.what} width={i.width} height={i.height} sizes={sizes} preload={eager} fetchPriority={eager ? "high" : undefined} className="size-full object-cover" />{credit ? <figcaption className="cap">{i.what} <a className="lk" href={i.source_page} target="_blank" rel="noreferrer">{i.creator}, {i.licence}</a></figcaption> : null}</figure>;
+export const Photo = ({ i, className = "", credit = true, eager = false, sizes = "(min-width: 40rem) 25rem, 78vw" }: { i: Species["images"][number]; className?: string; credit?: boolean; eager?: boolean; sizes?: string }) => <figure className={className}><Pic i={i} sizes={sizes} eager={eager} className="size-full object-cover" />{credit ? <figcaption className="cap">{i.what} <a className="lk" href={i.source_page} target="_blank" rel="noreferrer">{i.creator}, {i.licence}</a></figcaption> : null}</figure>;
