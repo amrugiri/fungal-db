@@ -171,7 +171,12 @@
         "material": "SCP: P. variotii KCL-24, Pekilo mycoprotein, Enifer"
       },
       "quote": "Mycotoxin (mcg/kg, dry matter)1 | Total aflatoxins (B1 + B2 + G1 + G2) | <2.00 (LQ2) | Fumonisins (B1 + B2) | 520.00 | Deoxynivalenol | 150.00 | Ochratoxin | 2.01 | Trichothecenes (T-2) | <25.00 (LQ2) | Zearalenone | <20.00 (LQ2) … Manufacturer’s data (Enifer, Espoo, Finland).",
-      "agrees": true
+      "agrees": true,
+      "reworded": {
+        "wording": "Maker's data, per kg of dry matter: fumonisins (B1 + B2) 520 mcg, deoxynivalenol 150 mcg, ochratoxin 2.01 mcg; aflatoxins, T-2 toxin and zearalenone below the limit of quantification",
+        "read_on": "2026-12-31",
+        "checked_against": "source page"
+      }
     }
   }
 }

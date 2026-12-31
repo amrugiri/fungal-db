@@ -1,58 +1,77 @@
 "use client";
-// The specimen stays put and answers what you are reading: it turns, tips over or opens as each
-// section arrives.
-import { useEffect, useRef, useState } from "react";
-import { common, hero, studies } from "@/data/select";
+// One layout for every species: photograph and name, the facts people come for, then the same sections in the same order.
+import { useMemo } from "react";
+import { maker, refs } from "@/data/cite";
+import { cleared, decision, leading, tidy } from "@/data/notes";
+import { BASIS, best, cite, common, facts, hero, how, label, link, MATERIAL, sample, sets, source, spread, studies, type Hit } from "@/data/select";
 import type { Kin } from "@/data/notes";
-import type { Species } from "@/data/types";
-import type { ViewName } from "@/specimen/useSpecimen";
-import { AllData, Amino, Credits, hasNotes, Label, Limiting, MoreQuality, Name, Notes, Protein, Quality, Steps, Strains, Taste, Texture } from "./blocks";
+import type { Fact, MSet, Species } from "@/data/types";
+import { AllData, Amino, Credits, Foods, hasNotes, Label, Limiting, MoreQuality, Name, Notes, Production, Products, ProteinTable, QualityTable, Rulings, Safety, SaveBib, SaveCsv, Strains, Synonyms, Taste, Texture } from "./blocks";
+import { Contents } from "./Contents";
 import { FlavourWheel } from "./Flavour";
 import { Header } from "./Frame";
-import { Model, ModelNote, Photo } from "./parts";
+import { FactLine, Model, ModelNote, Num, Photo, Ref } from "./parts";
 import { FILLS, heroSizes, Pic } from "./Pic";
 import { Pick } from "./Picks";
 import { Taxonomy } from "./Taxonomy";
 
-const Sec = ({ v, t, children }: { v: ViewName; t: string; children: React.ReactNode }) => <section data-view={v} className="stage-s"><h2 className="mb-6 text-3xl font-semibold tracking-[-0.025em]">{t}</h2>{children}</section>;
-const H3 = ({ children }: { children: React.ReactNode }) => <h3 className="mb-2 font-medium">{children}</h3>;
-const H2 = ({ children }: { children: React.ReactNode }) => <h2 className="mb-5 text-2xl font-semibold tracking-[-0.02em]">{children}</h2>;
+const up = (t: string) => t.replace(/^./, (c) => c.toUpperCase());
+/* The sources behind one section, by their number in the page's list. */
+function Sources({ s, of }: { s: Species; of: { source: string }[] }) {
+  const { n } = refs(s), ids = [...new Set(of.map((x) => x.source))].sort((a, b) => n.get(a)! - n.get(b)!); if (!ids.length) return null;
+  const Item = ({ id }: { id: string }) => <li><span>{n.get(id)}</span><a href={link(source(s, id))} target="_blank" rel="noreferrer">{cite(source(s, id))}</a></li>;
+  return <aside className="sec-r" aria-label="Sources for this section"><h3>Sources</h3><ol>{ids.slice(0, 6).map((id) => <Item key={id} id={id} />)}</ol>{ids.length > 6 ? <details><summary>{ids.length - 6} more</summary><ol>{ids.slice(6).map((id) => <Item key={id} id={id} />)}</ol></details> : null}</aside>;
+}
+const Sec = ({ id, t, side, children }: { id: string; t: string; side?: React.ReactNode; children: React.ReactNode }) => <section id={id} className="sec"><div className="sec-h"><h2>{t}</h2></div><div className="sec-b">{children}</div>{side}</section>;
+const Blk = ({ t, children }: { t?: string; children: React.ReactNode }) => <div className="blk">{t ? <h3 className="h3">{t}</h3> : null}{children}</div>;
+
+/* Six answers, each with its source. A gap is shown as a gap. */
+function Glance({ s }: { s: Species }) {
+  const N = ({ t, h, say }: { t: string; h?: Hit; say: (h: Hit) => string }) => <div><dt>{t}</dt><dd>{h ? <><Num s={s} x={h.set} r={h.row} cited className="g-n" /><p>{say(h)}</p></> : <span className="g-0">No data</span>}</dd></div>;
+  const W = ({ t, v, f, note, no = "None found" }: { t: string; v: string | null; f?: Fact; note?: string; no?: string }) => <div><dt>{t}</dt><dd>{v ? <><span className="g-w">{v}{f ? <>{"\u00A0"}<Ref s={s} f={f} /></> : null}</span>{note ? <p>{note}</p> : null}</> : <span className="g-0">{no}</span>}</dd></div>;
+  const say = (k: "pdcaas" | "diaas", all: Hit[]) => (h: Hit) => [MATERIAL[h.set.material], how(h.set), spread(h, all)].filter(Boolean).join(", ").replace(/^./, (c) => c.toUpperCase());
+  const l = leading(s), sold = facts(s, "product")[0], ok = facts(s, "approval"), all = (k: string) => sets(s, "protein_quality").flatMap((set) => set.rows.filter((r) => r.key === k).map((row) => ({ set, row })));
+  return <dl className="glance" aria-label="Key facts">
+    <N t="Protein" h={best.protein(s)} say={(h) => up(`${BASIS[h.set.basis]}, ${MATERIAL[h.set.material]}`)} />
+    <N t="PDCAAS" h={best.pdcaas(s)} say={say("pdcaas", all("pdcaas"))} />
+    <N t="DIAAS" h={best.diaas(s)} say={say("diaas", all("diaas"))} />
+    <W t="Limiting amino acid" no="No data" v={l?.name ?? null} f={l?.fact} note={l ? up(MATERIAL[l.fact.record?.material ?? ""] ?? l.fact.record?.material ?? "") : undefined} />
+    <W t="Cleared as a protein food" v={s.ladder.approved === true ? cleared(s) : s.ladder.approved ? "Other uses only" : null} f={ok[0]} note={s.ladder.approved === true ? decision(ok[0]!) : undefined} />
+    <W t="On sale" v={s.ladder.on_sale === true ? "Yes" : s.ladder.on_sale ? "Not as a protein food" : null} f={sold} note={sold ? tidy(sold.value).split(/[:,.;]/)[0] : undefined} />
+  </dl>;
+}
 
 export function SpeciesPage({ s, kin }: { s: Species; kin: Kin[] }) {
-  const [view, setView] = useState<ViewName>("side"), col = useRef<HTMLDivElement>(null), h = hero(s), rest = s.images.filter((i) => i !== h), small = !!h && h.width < FILLS;
-  useEffect(() => {
-    const io = new IntersectionObserver((es) => { for (const e of es) if (e.isIntersecting) setView((e.target as HTMLElement).dataset.view as ViewName); }, { rootMargin: "-45% 0px -45% 0px" });
-    col.current?.querySelectorAll("[data-view]").forEach((n) => io.observe(n)); return () => io.disconnect();
-  }, []);
+  const h = hero(s), rest = s.images.filter((i) => i !== h), small = !!h && h.width < FILLS, F = (...f: string[]) => f.flatMap((x) => facts(s, x)), S = (...k: string[]): MSet[] => k.flatMap((x) => sets(s, x));
+  const panel = studies(s, "sensory_panel").length > 0, words = hasNotes(s, "flavour") || hasNotes(s, "aroma_compound"), texture = studies(s, "texture").length > 0;
+  const list = useMemo((): [string, string][] => [["model", "3D model"], ["protein", "Protein"], ["nutrition", "Nutrition"], ["taste", "Taste and texture"], ["foods", "Food use"], ["rules", "Regulation"], ["safety", "Safety"], ["strains", "Strains"], ["taxonomy", "Taxonomy"], ...(rest.length ? [["photos", "Photographs"] as [string, string]] : []), ["data", "All data"], ["sources", "Sources"]], [rest.length]);
   return <>
-    <Header over />
-    <main id="main">
-      <div className="relative h-[86svh] min-h-[34rem] overflow-hidden">
-        {h ? !small ? <><Photo i={h} credit={false} eager sizes="100vw" className="hero-fill absolute inset-0" /><div className="hero-shade absolute inset-0" /></> : <div className="hero-own" style={{ "--w": `${Math.round(h.width / 1.5)}px`, "--h": `${Math.round(h.height / 1.5)}px` } as React.CSSProperties}><Pic i={h} sizes={heroSizes(h)} eager /></div> : null}
-        <div className={`absolute inset-x-0 bottom-0 flex flex-col gap-4 p-5 md:p-8 ${small ? "lg:w-[46%]" : ""}`}>
-          <h1 className={`${small ? "text-[clamp(2.75rem,6vw,6rem)]" : "text-[clamp(2.75rem,8.4vw,7.5rem)]"} font-semibold leading-[0.92] tracking-[-0.045em]`}><Name s={s} /></h1>
-          <div className="flex flex-wrap items-center justify-between gap-4"><p className="text-xl">{common(s) ?? (s.kind === "microscopic" ? "Microscopic fungus" : "Mushroom")}</p><Pick s={s} /></div>
-          {h ? <p className="max-w-[90ch] text-xs leading-4 opacity-85">{h.what} <a className="lk" href={h.source_page} target="_blank" rel="noreferrer">{h.creator}</a>, <a className="lk" href={h.licence_url} target="_blank" rel="noreferrer">{h.licence}</a></p> : null}
-        </div>
+    <Header />
+    <main id="main" className="sp" data-slug={s.slug}>
+      <div className="sp-head" data-small={small ? "" : undefined}>
+        {h ? <figure className="sp-photo" style={{ "--w": `${Math.round(h.width / 1.5)}px`, "--h": `${Math.round(h.height / 1.5)}px`, "--ar": h.width / h.height } as React.CSSProperties}><Pic i={h} sizes={small ? heroSizes(h) : "100vw"} eager /><figcaption>Photo: <a href={h.source_page} target="_blank" rel="noreferrer">{maker(h)}</a>, <a href={h.licence_url} target="_blank" rel="noreferrer">{h.licence}</a></figcaption></figure> : null}
+        <div className="sp-title"><p>{common(s) ?? (s.kind === "microscopic" ? "Microscopic fungus" : "Mushroom")}</p><h1><Name s={s} /></h1><Pick s={s} /></div>
       </div>
-      <div className="lg:grid lg:grid-cols-[1.05fr_1fr]">
-        <div className="stage-m z-10 lg:sticky lg:top-0 lg:h-svh"><Model s={s} view={view} className="h-[62svh] lg:h-auto lg:min-h-0 lg:flex-1" /><ModelNote s={s} /></div>
-        <div ref={col} className="px-5 md:px-8 lg:pr-14">
-          <Sec v="side" t="Protein"><div className="grid gap-10 sm:grid-cols-2"><div className="sm:col-span-2"><Protein s={s} big="huge" /></div><div><H3>PDCAAS</H3><Quality s={s} k="pdcaas" big="big" /></div><div><H3>DIAAS</H3><Quality s={s} k="diaas" big="big" /></div>{s.sets.some((x) => x.kind === "protein_quality" && x.rows.some((r) => !["pdcaas", "diaas"].includes(r.key))) ? <div className="sm:col-span-2"><H3>Other quality measures</H3><MoreQuality s={s} /></div> : null}</div></Sec>
-          <Sec v="top" t="Amino acids"><Amino s={s} /><div className="mt-8"><H3>Limiting amino acids</H3><Limiting s={s} /></div></Sec>
-          <Sec v="under" t="Taste and aroma">{studies(s, "sensory_panel").length ? <><H3>Scores from tasting panels</H3><Taste s={s} as="radar" /></> : hasNotes(s, "flavour") || hasNotes(s, "aroma_compound") ? null : <Taste s={s} as="radar" />}{hasNotes(s, "flavour") || hasNotes(s, "aroma_compound") ? <div className={studies(s, "sensory_panel").length ? "mt-10" : ""}>{studies(s, "sensory_panel").length ? <H3>Flavour and aroma notes</H3> : null}<FlavourWheel s={s} /></div> : null}</Sec>
-          <Sec v="side" t="Texture"><Texture s={s} />{hasNotes(s, "texture_note") ? <div className="mt-8"><H3>Texture notes</H3><Notes s={s} field="texture_note" /></div> : null}</Sec>
-          <Sec v="inside" t="Composition"><Label s={s} /></Sec>
-          <Sec v="side" t="Food use"><Steps s={s} only={["tested", "on_sale"]} className="flex flex-col gap-7" /></Sec>
-        </div>
+      <Glance s={s} />
+      <Contents list={list} />
+      <div className="secs">
+        <Sec id="model" t="3D model"><div className="stage"><Model s={s} className="stage-m" /><ModelNote s={s} /></div></Sec>
+        <Sec id="protein" t="Protein" side={<Sources s={s} of={[...S("protein_quality", "amino_acids"), ...S("composition").filter((x) => x.rows.some((r) => r.key === "protein")), ...F("limiting_amino_acid")]} />}>
+          <Blk t="Protein content"><ProteinTable s={s} /></Blk>{best.pdcaas(s) || best.diaas(s) ? <><Blk t="PDCAAS"><QualityTable s={s} k="pdcaas" /></Blk><Blk t="DIAAS"><QualityTable s={s} k="diaas" /></Blk></> : <Blk t="PDCAAS and DIAAS"><p className="none">No peer-reviewed score found.</p></Blk>}
+          <Blk t="Limiting amino acids"><Limiting s={s} /></Blk><Blk t="Amino acids"><Amino s={s} split /></Blk>
+          {s.sets.some((x) => x.kind === "protein_quality" && x.rows.some((r) => !["pdcaas", "diaas"].includes(r.key))) ? <Blk t="Digestibility and other measures"><MoreQuality s={s} /></Blk> : null}</Sec>
+        <Sec id="nutrition" t="Nutrition" side={<Sources s={s} of={S("composition").filter((x) => x.rows.length >= 4)} />}><Blk><Label s={s} /></Blk></Sec>
+        <Sec id="taste" t="Taste and texture" side={<Sources s={s} of={[...S("sensory_panel", "texture"), ...F("flavour", "aroma_compound", "texture_note")]} />}>
+          {panel || !words ? <Blk t="Taste panel scores"><Taste s={s} as="radar" /></Blk> : null}{words ? <Blk t="Flavour and aroma"><FlavourWheel s={s} /></Blk> : null}
+          {texture || !hasNotes(s, "texture_note") ? <Blk t="Texture"><Texture s={s} /></Blk> : null}{hasNotes(s, "texture_note") ? <Blk t={texture ? undefined : "Texture"}><Notes s={s} field="texture_note" name={texture ? "Also reported" : "Finding"} /></Blk> : null}</Sec>
+        <Sec id="foods" t="Food use" side={<Sources s={s} of={F("analogue_study", "product")} />}><Blk t="On sale"><Products s={s} /></Blk><Blk t="Tested in foods"><Foods s={s} /></Blk></Sec>
+        <Sec id="rules" t="Regulation" side={<Sources s={s} of={F("approval", "regulatory_note")} />}><Blk><Rulings s={s} /></Blk></Sec>
+        <Sec id="safety" t="Safety" side={<Sources s={s} of={F("safety_note")} />}><Blk><Safety s={s} /></Blk></Sec>
+        <Sec id="strains" t="Strains and production" side={<Sources s={s} of={F("strain", "production")} />}><Blk t="Strains"><Strains s={s} /></Blk>{hasNotes(s, "production") ? <Blk t="Production"><Production s={s} /></Blk> : null}</Sec>
+        <Sec id="taxonomy" t="Taxonomy" side={<Sources s={s} of={F("lineage", "accepted_name", "synonym", "common_name")} />}><Blk><Taxonomy s={s} kin={kin} /></Blk>{hasNotes(s, "common_name") ? <Blk t="Common names"><ul className="flex flex-col gap-1">{facts(s, "common_name").map((f) => <li key={f.id}><FactLine s={s} f={f} /></li>)}</ul></Blk> : null}{hasNotes(s, "synonym") ? <Blk t="Synonyms"><Synonyms s={s} /></Blk> : null}</Sec>
+        {rest.length ? <Sec id="photos" t="Photographs"><div className="photos">{rest.map((i) => <Photo key={i.file} i={i} />)}</div></Sec> : null}
+        <Sec id="data" t="All data"><Blk><div className="mb-5"><SaveCsv s={s} /></div><AllData s={s} /></Blk></Sec>
+        <Sec id="sources" t="Sources"><Blk><div className="mb-8"><SaveBib s={s} /></div><Credits s={s} /></Blk></Sec>
       </div>
-      <section className="border-t border-[var(--line)] px-5 py-16 md:px-8"><H2>Regulation and safety</H2><div className="grid gap-x-12 gap-y-10 md:grid-cols-2">
-        <div className="flex flex-col gap-8"><Steps s={s} only={["approved"]} />{hasNotes(s, "regulatory_note") ? <div><H3>Other rulings</H3><Notes s={s} field="regulatory_note" /></div> : null}</div>
-        <div><H3>Safety</H3>{hasNotes(s, "safety_note") ? <Notes s={s} field="safety_note" /> : <p className="mut text-sm">We found no published safety finding to report.</p>}</div></div></section>
-      <section className="border-t border-[var(--line)] px-5 py-16 md:px-8"><H2>Taxonomy</H2><Taxonomy s={s} kin={kin} />{hasNotes(s, "synonym") ? <div className="mt-10"><H3>Synonyms</H3><Notes s={s} field="synonym" /></div> : null}</section>
-      <div className="grid gap-12 border-t border-[var(--line)] px-5 py-16 md:grid-cols-2 md:px-8">{hasNotes(s, "production") ? <section><H2>Production</H2><Notes s={s} field="production" /></section> : null}<section><H2>Strains</H2><Strains s={s} /></section></div>
-      {rest.length ? <section aria-label="More photographs" tabIndex={0} className="flex snap-x gap-3 overflow-x-auto px-5 pb-16 md:px-8">{rest.map((i) => <Photo key={i.file} i={i} className="stage-ph" />)}</section> : null}
-      <section className="border-t border-[var(--line)] px-5 py-16 md:px-8"><H2>All data</H2><AllData s={s} /></section>
-      <section className="border-t border-[var(--line)] px-5 pb-20 pt-12 md:px-8"><H2>References and credits</H2><Credits s={s} /></section>
     </main></>;
 }

@@ -4,6 +4,8 @@ import dynamic from "next/dynamic";
 import { createContext, useCallback, useContext, useEffect, useId, useRef, useState } from "react";
 import type { Fact, MSet, Row, Scan, Species } from "@/data/types";
 import { BASIS, caveat, cite, ESSENTIAL, label, link, MATERIAL, type Profile, sample, show, source, type Study, unitOf } from "@/data/select";
+import { maker, refs } from "@/data/cite";
+import { tidy } from "@/data/notes";
 import { hasModel, MODEL_BASIS, STILLS, type ShapeReference } from "@/specimen/basis";
 import type { ViewName } from "@/specimen/useSpecimen";
 import { Pic } from "./Pic";
@@ -38,18 +40,23 @@ export function Evidence({ children }: { children: React.ReactNode }) {
 }
 const setEv = (s: Species, x: MSet, r: Row): Ev => ({ s, quote: r.quote, locator: x.locator, from: x.source, what: `${label(r.key)}: ${show(r)} ${unitOf(r)}`.trim(), record: x.record, basis: [MATERIAL[x.material], BASIS[x.basis]].filter(Boolean).join(", ") });
 export function useEvidence() { const open = useContext(EvCtx); return { row: (s: Species, x: MSet, r: Row) => open(setEv(s, x, r)), fact: (s: Species, f: Fact) => open({ s, quote: f.quote, locator: f.locator, from: f.source, what: f.value, record: f.record }) }; }
-export function Num({ s, x, r, unit = true, className = "" }: { s: Species; x: MSet; r: Row; unit?: boolean; className?: string }) {
-  const ev = useEvidence();
-  return <button type="button" className={`num ${className}`} onClick={() => ev.row(s, x, r)} aria-label={`${label(r.key)} ${show(r)} ${r.unit}. Show source`}>{show(r)}{unit && unitOf(r) ? <span className="unit"> {unitOf(r)}</span> : null}</button>;
+/* The number of a source in the page's own list. Compare shows several lists at once, so there it says "source" instead. */
+export const Numbered = createContext(true);
+export function Num({ s, x, r, unit = true, cited = false, className = "" }: { s: Species; x: MSet; r: Row; unit?: boolean; cited?: boolean; className?: string }) {
+  const ev = useEvidence(), on = useContext(Numbered);
+  return <button type="button" className={`num ${className}`} onClick={() => ev.row(s, x, r)} aria-label={`${label(r.key)} ${show(r)} ${unitOf(r)}. Show source`}><span className="num-v">{show(r)}</span>{unit && unitOf(r) ? <span className="unit"> {unitOf(r)}</span> : null}{cited && on ? <span className="ref"> [{refs(s).n.get(x.source)}]</span> : null}</button>;
 }
-export function FactLine({ s, f, children }: { s: Species; f: Fact; children?: React.ReactNode }) { const ev = useEvidence(); return <button type="button" className="fact" onClick={() => ev.fact(s, f)}>{children ?? f.value}</button>; }
-export const None = ({ children = "No verified value" }: { children?: React.ReactNode }) => <span className="none">{children}</span>;
+const Mark = ({ s, id, on }: { s: Species; id: string; on: () => void }) => { const n = useContext(Numbered), x = source(s, id); return <button type="button" className={n ? "ref" : "ref lk"} title={`${cite(x)}. ${x.title}`} aria-label={`Source ${refs(s).n.get(id)}: ${cite(x)}. Show quote`} onClick={on}>{n ? `[${refs(s).n.get(id)}]` : "source"}</button>; };
+/* Opens the quote behind a fact, or behind a table of measurements. */
+export const Ref = ({ s, f, x }: { s: Species; f?: Fact; x?: MSet }) => { const ev = useEvidence(); return <Mark s={s} id={(f ?? x)!.source} on={() => (f ? ev.fact(s, f) : ev.row(s, x!, x!.rows[0]!))} />; };
+export const FactLine = ({ s, f, children }: { s: Species; f: Fact; children?: React.ReactNode }) => <span>{children ?? tidy(f.value)}{"\u00A0"}<Ref s={s} f={f} /></span>;
+export const None = ({ children = "No data" }: { children?: React.ReactNode }) => <span className="none">{children}</span>;
 export const From = ({ s, id }: { s: Species; id: string }) => { const x = source(s, id); return <a className="lk" href={link(x)} target="_blank" rel="noreferrer">{cite(x)}</a>; };
 
 /* ---------- Choosing between studies: a plain select, because averages would invent a value ---------- */
 export function Choose<T>({ items, value, on, text, name }: { items: T[]; value: number; on: (i: number) => void; text: (t: T) => string; name: string }) {
-  const id = useId(); if (items.length < 2) return items[0] ? <p className="mut text-sm">{text(items[0])}</p> : null;
-  return <div className="flex min-w-0 items-center gap-2 text-sm"><label htmlFor={id} className="mut shrink-0">{name}</label><select id={id} className="sel" value={value} onChange={(e) => on(Number(e.target.value))}>{items.map((t, i) => <option key={i} value={i}>{text(t)}</option>)}</select></div>;
+  const id = useId(); if (items.length < 2) return items[0] ? <p className="pickone"><span>{name}</span>{text(items[0])}</p> : null;
+  return <div className="pickone"><label htmlFor={id}>{name}</label><select id={id} className="sel" value={value} onChange={(e) => on(Number(e.target.value))}>{items.map((t, i) => <option key={i} value={i}>{text(t)}</option>)}</select></div>;
 }
 
 /* ---------- Charts ---------- */
@@ -97,13 +104,13 @@ export function Radar({ s, st, sets, size = 340 }: { s: Species; st: Study; sets
         return <g key={x.id} className="radar-s">{full ? <polygon points={p.map((q) => q!.at.join()).join(" ")} fill={C(i)} fillOpacity=".09" stroke={C(i)} strokeWidth="2" strokeLinejoin="round" /> : null}
           {p.map((q, j) => q ? <g key={j} transform={`translate(${q.at.join()}) scale(.72)`} fill={C(i)} stroke="var(--bg)" strokeWidth="2" className="cursor-pointer" onPointerEnter={() => setAt(j)} onFocus={() => setAt(j)} role="button" tabIndex={0} aria-label={`${label(st.keys[j]!)}, ${seriesName(x, sets)}: ${q.r.value}. Show source`} onClick={() => ev.row(s, x, q.r)} onKeyDown={(e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); ev.row(s, x, q.r); } }}><circle r="17" fill="transparent" stroke="none" />{SHAPES[i % 4]}<title>{`${label(st.keys[j]!)}, ${seriesName(x, sets)}: ${q.r.value}`}</title></g> : null)}</g>; })}
     </svg>
-    <p className="min-h-[3.5rem] text-sm leading-5" aria-live="polite">{at === null ? <span className="mut">Point at an axis to read its scores, from {st.min} to {st.max}.</span> : <><b className="font-medium">{label(st.keys[at]!)}</b> {sets.map((x, i) => { const q = x.rows.find((y) => y.key === st.keys[at]); return q?.value != null ? <span key={x.id} className="mr-3 inline-flex items-center gap-1.5"><Glyph i={i} />{q.value}</span> : null; })}</>}</p></div>
+    <p className="min-h-[3.5rem] text-sm leading-5" aria-live="polite">{at === null ? <span className="mut">Scale {st.min} to {st.max}. Select an axis for its scores.</span> : <><b className="font-medium">{label(st.keys[at]!)}</b> {sets.map((x, i) => { const q = x.rows.find((y) => y.key === st.keys[at]); return q?.value != null ? <span key={x.id} className="mr-3 inline-flex items-center gap-1.5"><Glyph i={i} />{q.value}</span> : null; })}</>}</p></div>
   );
 }
 
 export function Bars({ s, p, only }: { s: Species; p: Profile; only?: "essential" | "other" }) {
-  const ev = useEvidence(), max = Math.max(...p.rows.map((h) => h.row.value!));
-  const rows = p.rows.filter((h) => !only || ESSENTIAL.includes(h.row.key) === (only === "essential")).sort((a, b) => b.row.value! - a.row.value!);
+  const ev = useEvidence(), acids = p.rows.filter((h) => !/^total/.test(h.row.key)), max = Math.max(...acids.map((h) => h.row.value!)); // totals are in All data
+  const rows = acids.filter((h) => !only || ESSENTIAL.includes(h.row.key) === (only === "essential")).sort((a, b) => b.row.value! - a.row.value!);
   return <ul className="flex flex-col">{rows.map(({ set, row }) => (
     <li key={row.key}><button type="button" onClick={() => ev.row(s, set, row)} className="bar" aria-label={`${label(row.key)} ${row.value} ${row.unit}. Show source`}>
       <span className="truncate text-left">{label(row.key)}</span><span className="relative h-2.5"><span className="bar-f" style={{ transform: `scaleX(${row.value! / max})`, background: ESSENTIAL.includes(row.key) ? "var(--c1)" : "var(--track)" }} /></span><span className="min-w-[2.75rem] text-right tabular-nums">{row.value}</span></button></li>
@@ -116,7 +123,7 @@ export function Pack({ s, x }: { s: Species; x: MSet }) {
   const order = [...MAIN.flatMap((k) => [k, ...Object.keys(SUB).filter((q) => SUB[q] === k)])], rows = [...x.rows].sort((a, b) => ((order.indexOf(a.key) + 99) % 99.5) - ((order.indexOf(b.key) + 99) % 99.5));
   const per = /per_/.test(x.basis) ? BASIS[x.basis] : `100 g ${BASIS[x.basis] ?? ""}`, main = rows.filter((r) => order.includes(r.key)).sort((a, b) => order.indexOf(a.key) - order.indexOf(b.key)), rest = rows.filter((r) => !order.includes(r.key));
   const Line = (r: Row) => <div key={r.key} className={`pack-r ${SUB[r.key] ? "pl-4" : ""} ${r.key === "protein" ? "pack-p" : ""}`}><span className={MAIN.includes(r.key) ? "font-bold" : ""}>{label(r.key)}</span><Num s={s} x={x} r={r} /></div>;
-  return <div className="pack"><p className="pack-h">Nutrition</p><p className="pack-b">Per {per}</p><div className="pack-t" />{main.map(Line)}{rest.length ? <><div className="pack-t !h-1" />{rest.map(Line)}</> : null}<p className="pack-n">{sample(x)}. {/^\d/.test(String(x.record.nitrogen_factor)) ? `Protein is nitrogen × ${x.record.nitrogen_factor}.` : "Protein factor not stated."}{caveat(s, x) ? ` This is ${caveat(s, x)}.` : ""}</p></div>;
+  return <div className="pack"><p className="pack-h">Nutrition</p><p className="pack-b">Per {per}</p><div className="pack-t" />{main.map(Line)}{rest.length ? <><div className="pack-t !h-1" />{rest.map(Line)}</> : null}<p className="pack-n">{sample(x)}. {/^\d/.test(String(x.record.nitrogen_factor)) ? `Protein is nitrogen × ${x.record.nitrogen_factor}.` : "Nitrogen factor not stated."}{caveat(s, x) ? ` ${caveat(s, x).replace(/^./, (c) => c.toUpperCase())}.` : ""} <Ref s={s} x={x} /></p></div>;
 }
 
 /* ---------- The 3D view: a real scan where one exists, our model for the inside ---------- */
@@ -151,15 +158,13 @@ export function Model({ s, className = "", view, bare = false, pinned = true, on
 const Poster = ({ s, hidden }: { s: Species; hidden: boolean }) => { const x = STILLS[s.slug]; return x ? <div className="poster" data-off={hidden ? "" : undefined}><img src={`/models/${s.slug}-s.webp`} srcSet={`/models/${s.slug}-s.webp ${x[1]}w, /models/${s.slug}.webp ${x[0]}w`} sizes="(min-width: 1024px) 50vw, 60vw" width={x[0]} height={1300} alt="" decoding="async" style={{ "--fit": x[2] } as React.CSSProperties} /></div> : null; };
 /* Until a species has a model, its best real picture stands in. */
 function Still({ s, className = "" }: { s: Species; className?: string }) { const i = s.images.find((x) => x.role === "cross_section") ?? s.images[0]; return <div className={`model ${className}`}>{i ? <><Pic i={i} sizes="(min-width: 1024px) 50vw, 100vw" className="absolute inset-0 size-full object-contain" /><p className="model-by !bottom-3"><a className="lk" href={i.source_page} target="_blank" rel="noreferrer">{i.creator}</a>, <a className="lk" href={i.licence_url} target="_blank" rel="noreferrer">{i.licence}</a></p></> : null}</div>; }
-/* What the model was drawn from: each measured size with its study, then what was drawn without one. */
+/* What the model was drawn from: each measured size with its study, then what no paper measured. */
 export function ModelNote({ s }: { s: Species }) {
   const all = MODEL_BASIS[s.slug]; if (!all) return null;
   const drawn = all.filter((x) => x.source === "illustrative"), from = all.filter((x) => x.source !== "illustrative");
-  const Item = ({ x }: { x: ShapeReference }) => <li><b className="font-medium">{x.parameter}.</b> {x.value}. {x.source !== "illustrative" ? x.url ? <a className="lk" href={x.url} target="_blank" rel="noreferrer">{x.source}</a> : x.source : x.url ? <a className="lk" href={x.url} target="_blank" rel="noreferrer">Reference used</a> : null}{x.reason ? <span className="mut block">{x.reason}</span> : null}</li>;
-  return <details className="basis"><summary><h3>What the {s.scans?.length ? "illustration" : "model"} is based on</h3><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="m4 10 4-4 4 4" /></svg></summary>
-    <div className="basis-in">
-      <div><p className="mut pb-1">From published sources</p><ul className="flex flex-col gap-2">{from.map((x) => <Item key={x.parameter} x={x} />)}</ul></div>
-      {drawn.length ? <div><p className="mut pb-1">Drawn without a measurement</p><ul className="flex flex-col gap-2">{drawn.map((x) => <Item key={x.parameter} x={x} />)}</ul></div> : null}
-    </div></details>;
+  const Item = ({ x }: { x: ShapeReference }) => <li><span className="basis-k">{x.parameter}</span><span>{x.value}{x.reason ? <span className="mut block text-[0.92em]">{x.reason}</span> : null}{x.url || x.source !== "illustrative" ? <span className="block text-[0.92em]">{x.url ? <a className="lk" href={x.url} target="_blank" rel="noreferrer">{x.source === "illustrative" ? "Reference" : x.source}</a> : x.source}</span> : null}</span></li>;
+  return <div className="basis" tabIndex={0} role="group" aria-label="Model sources"><h3>Model sources</h3>
+    <h4>Measured</h4><ul>{from.map((x) => <Item key={x.parameter} x={x} />)}</ul>
+    {drawn.length ? <><h4>Not measured</h4><ul>{drawn.map((x) => <Item key={x.parameter} x={x} />)}</ul></> : null}</div>;
 }
-export const Photo = ({ i, className = "", credit = true, eager = false, sizes = "(min-width: 40rem) 25rem, 78vw" }: { i: Species["images"][number]; className?: string; credit?: boolean; eager?: boolean; sizes?: string }) => <figure className={className}><Pic i={i} sizes={sizes} eager={eager} className="size-full object-cover" />{credit ? <figcaption className="cap">{i.what} <a className="lk" href={i.source_page} target="_blank" rel="noreferrer">{i.creator}, {i.licence}</a></figcaption> : null}</figure>;
+export const Photo = ({ i, className = "", credit = true, eager = false, sizes = "(min-width: 40rem) 25rem, 78vw" }: { i: Species["images"][number]; className?: string; credit?: boolean; eager?: boolean; sizes?: string }) => <figure className={className}><Pic i={i} sizes={sizes} eager={eager} className="size-full object-cover" />{credit ? <figcaption className="cap"><span title={i.what}>{i.what}</span><a className="lk" href={i.source_page} target="_blank" rel="noreferrer">{maker(i)}, {i.licence}</a></figcaption> : null}</figure>;

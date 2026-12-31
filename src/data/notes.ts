@@ -22,6 +22,9 @@ export function limits(s: Species): Limit[] {
   });
 }
 
+/* The one name a page leads with. "Sulphur-containing amino acids (methionine and cysteine)" is given by its two names. */
+export const leading = (s: Species) => { const all = limits(s), l = all.find((x) => x.ranked.length) ?? all[0]; return l && { fact: l.fact, name: cap((l.ranked[0] ?? l.each[0]?.[0] ?? "None found").replace(/^sul(?:f|ph)ur[- ]containing amino acids \((.+)\)$/i, "$1")) }; };
+
 /* ---------- Flavour axes ---------- */
 /* The same twelve axes for every species, so two wheels can be read side by side. */
 export const AXES = ["Mushroom", "Earthy, musty", "Nut, cereal", "Anise, vanilla, spice", "Sweet", "Fat, butter", "Green, herbal", "Sour, fermented", "Salty", "Bitter", "Umami", "Meat, seafood"] as const;
@@ -60,3 +63,36 @@ export function lineage(s: Species): Partial<Record<Rank, { name: string; fact: 
 }
 /* Finer groups than genus, such as a section or species complex. */
 export const finer = (s: Species) => facts(s, "lineage").filter((f) => !(RANKS as readonly string[]).includes(String(f.record?.rank ?? "").split(",")[0]!.toLowerCase()) && f.value.split(", ").length !== RANKS.length);
+
+/* ---------- Tables ---------- */
+/* The decision in two or three words. Each follows the regulator's own words, kept in the record as outcome_words. */
+const DECISION: Record<string, string> = {
+  "eu-2017/uv-mushrooms": "Authorised", "eu-2017/chitosan": "Authorised", "eu-2021/vitamin-d2-powder": "Authorised", "fda-2022/grn-997": "No questions letter",
+  "aesan-2019-subrufescens/mycelium": "Novel food", "eu-nfc-14703/fruiting-body": "Not novel", "eu-nfc-14703/mycelium": "Novel, not authorised", "fsc-2009-agaricus/kirin": "Not completed",
+  "efsa-qps-2022/not-qps": "Not assessed", "fda-grn-829/approval": "No questions letter", "lehmbeck-2025/enzymes": "GRAS notices", "fda-ia-25-21/detention": "Import alert",
+  "eu-novel-food-2024/approval": "Not novel", "fda-grn-91/approval": "No questions letter", "fda-grn-945/approval": "No questions letter", "wiebe-2002/uk-approval": "Approved",
+  "eu-hericium-2019/mycelium-novel": "Novel food", "eu-hericium-2025/fruiting-body-not-novel": "Not novel", "fda-grn-1124/grn-1124": "Review stopped", "fda-grn-1124/grn-1124-reason": "Review stopped",
+  "eu-2017/mycelial-extract": "Authorised", "eu-2023/fermented-protein": "Authorised", "fda-grn-1125/grn-1125": "No questions letter", "fda-grn-848/grn-848": "No questions letter", "fsanz-2025/processing-aid": "Approved", "fsanz-2025/past-use": "History of use",
+  "fda-grn-1117/approval": "No questions letter", "fda-grn-1117/fsis": "No objection", "health-canada-2026/approval": "No objection", "health-canada-2026/novel": "Novel food", "sfa-novel-foods-2026/rhiza": "Allowed", "sfa-novel-foods-2026/noushroom": "Allowed",
+  "acnfp-2026/pending": "Under review", "acnfp-2026/feedstock": "Under review", "eu-paecilomyces-2022/novel": "Novel food", "eu-paecilomyces-2024/pending": "Under review", "vagsholm-2026/feed-approvals": "Approved as feed", "vagsholm-2026/feed-catalogue": "Listed as feed",
+  "aesan-2019-eryngii/mycelium-novel": "Novel food", "aesan-2019-eryngii/mushroom-history": "History of use", "eu-de-pulmonarius-2025/mycelium-novel": "Novel food", "fda-grn-1220/ceased": "Review stopped",
+  "codex-2013/tempe-standard": "Named in standard", "eu-fi-2022/not-novel": "Not novel", "eu-se-2022/not-novel": "Not novel", "mfds-schizophyllum-2026/dried": "Temporary", "mfds-schizophyllum-2026/liquid": "Temporary",
+};
+export const decision = (f: Fact) => DECISION[f.id] ?? f.record?.outcome_words ?? "";
+export const place = (f: Fact) => String(f.record?.jurisdiction ?? "").replace(/^European Union \((.+)\)$/, "European Union, $1").replace(/ \(regional standard\)$/, "");
+export const years = (f: Fact) => { const d = String(f.record?.date ?? ""); return /^not stated/i.test(d) ? "" : (d.replace(/;.*$/, "").match(/\b(19|20)\d\d\b/g) ?? []).slice(0, 3).join(", "); };
+const SHORT: Record<string, string> = { "United States": "US", "European Union": "EU", "United Kingdom": "UK" };
+/* Where a species is cleared as a protein food. Only called when the check found such a clearance. */
+export const cleared = (s: Species) => [...new Set(facts(s, "approval").map((f) => SHORT[place(f)] ?? place(f)))].join(", ");
+
+/* What each safety finding is about, so findings on one hazard sit together. */
+const TOPIC: [RegExp, string][] = [
+  [/agaritine$/, "Agaritine"], [/^fsc-2009-agaricus\/rat-test$/, "Rat test"], [/^liu-20(08|21|26).*(cadmium|strain-uptake|cap-stem|bioaccessible)/, "Cadmium"],
+  [/^(fda-grn-829|frisvad-2019|lehmbeck-2025|desouza-2026|samson-2009|urquhart-2019|vandam-2024\/mycotoxins)/, "Mould toxins"], [/^(cdc-2023-enoki|fda-ia-25-21)/, "Listeria"], [/^fda-grn-945\/allergy/, "Allergy"], [/^nette-2026/, "Skin rash"],
+  [/^lozy-2022/, "Rat feeding"], [/^acnfp-2026\/hazards/, "Open questions"], [/^(sprute-2021|walther-2019|xue-2025|jennessen-2005\/infection)/, "Infection"], [/^vagsholm-2026\/qps/, "EFSA list"], [/^aesan-2019\/mycelium-status/, "Mycelium"], [/^lavrijssen-2020/, "Spore allergy"], [/^vandam-2024\/peptide/, "Peptide toxins"], [/^(jennessen-2005|lackner-2011|eu-fi-2022)/, "Toxins"],
+];
+export const topic = (f: Fact) => TOPIC.find(([r]) => r.test(f.id))?.[1] ?? "Other";
+/* Sorts rows so that equal labels touch, in the order each label first appears. */
+export const together = <T,>(xs: T[], by: (x: T) => string) => { const seen = [...new Set(xs.map(by))]; return [...xs].sort((a, b) => seen.indexOf(by(a)) - seen.indexOf(by(b))); };
+/* Every fact in full; only a closing full stop on a lone sentence is dropped, so table cells end alike. */
+export const tidy = (t: string) => (/\. /.test(t) ? t : t.replace(/\.$/, "")).replace(/^./, (c) => (/^[a-z][a-z]/.test(t) ? c.toUpperCase() : c));

@@ -11,12 +11,14 @@ const num = (n: number) => String(n);
 export const show = (r: Row) => (r.value != null ? num(r.value) : r.min != null && r.max != null ? `${num(r.min)} to ${num(r.max)}` : (r.text ?? ""));
 export const source = (s: Species, id: string) => s.sources.find((x) => x.id === id)!;
 /* Some papers print PDCAAS out of 100 and most out of 1. Say which, so 36 never sits beside 0.76 as if it were larger. */
-export const unitOf = (r: Row) => (/^(none|not stated|n\/a|-|score|ratio)?$/i.test(r.unit) ? (["pdcaas", "diaas"].includes(r.key) && (r.value ?? 0) > 2 ? "of 100" : "") : r.unit);
+export const unitOf = (r: Row) => (/^(none|not stated|n\/a|-|score|ratio)?$/i.test(r.unit) ? (["pdcaas", "diaas"].includes(r.key) && (r.value ?? 0) > 2 ? "of 100" : "") : plain(r.unit));
+/* One spelling for one unit. The basis is printed beside every value, so "dw", "DM" and "d.m." after the unit go. */
+export const plain = (u: string) => u.replace(/\s+(dry mass|dw sample|dw|DW|DM|dm|d\.m\.)$/, "").replace(/ 100 g(−1|-1)$/, "/100 g").replace(/µ/g, "μ").replace(/proteína/, "protein").replace(/^% (total AA|of total AA)$/, "% of total amino acids");
 /* How a protein-quality score was reached. A lab digestion is not a feeding trial, so it is never left unsaid. */
-export const how = (x: MSet) => { const m = String(x.record.digestibility_method ?? ""); return /in vitro/i.test(m) ? "in vitro, not a feeding trial" : !m || /not stated/i.test(m) ? "digestibility method not stated" : /\brats?\b/i.test(m) ? "measured in rats" : /human|ileostom|volunteer/i.test(m) ? "measured in people" : ""; };
+export const how = (x: MSet) => { const m = String(x.record.digestibility_method ?? ""); return /in vitro/i.test(m) ? "in vitro" : !m || /not stated/i.test(m) ? "method not stated" : /\brats?\b/i.test(m) ? "measured in rats" : /human|ileostom|volunteer/i.test(m) ? "measured in people" : ""; };
 /* Regulator filings are allowed, but they are not peer review, so the page says which numbers rest on one. */
 export const peer = (s: Species, id: string) => ["journal", "review"].includes(source(s, id).kind);
-export const caveat = (s: Species, x: MSet) => (peer(s, x.source) ? "" : source(s, x.source).funding && /maker|applicant|submitted by/i.test(source(s, x.source).funding!) ? "the maker’s own figure from a regulator filing, not peer-reviewed" : "from a regulator document, not peer-reviewed");
+export const caveat = (s: Species, x: MSet) => (peer(s, x.source) ? "" : source(s, x.source).funding && /maker|applicant|submitted by/i.test(source(s, x.source).funding!) ? "maker’s figure, not peer-reviewed" : "regulator document, not peer-reviewed");
 export const cite = (s: Source) => `${(s.authors.split(/[,;]/)[0] ?? s.authors).replace(/\s*et al\.?/, "").trim()}${/[,;]|et al/.test(s.authors) ? " et al." : ""}, ${s.year}`;
 export const link = (s: Source) => (s.doi ? `https://doi.org/${s.doi}` : s.url);
 export const facts = (s: Species, f: string): Fact[] => s.facts.filter((x) => x.field === f);
@@ -42,7 +44,7 @@ export const spread = (h: Hit, all: Hit[]) => {
 const counted = (h: Hit) => !/^not stated/i.test(String(h.set.record.nitrogen_factor ?? "not stated"));
 export const protein = (s: Species) => { const dry = proteinDry(s).sort((a, b) => Number(peer(s, b.set.source)) - Number(peer(s, a.set.source)) || Number(counted(b)) - Number(counted(a))); return dry.length ? dry : hits(s, "composition", "protein", (x) => x.basis === "as_sold" && x.material === "biomass_ingredient"); };
 export const proteinDry = (s: Species) => hits(s, "composition", "protein", (x) => x.basis === "dry_weight" && x.material !== "test_product");
-export const labels = (s: Species) => sets(s, "composition", (x) => x.rows.length >= 4);
+export const labels = (s: Species) => sets(s, "composition", (x) => x.rows.length >= 4).sort((a, b) => Number(!!row(b, "protein")) - Number(!!row(a, "protein"))); // a table without protein never leads
 
 /* One panel or instrument study is one chart: same source, same scale, same attributes. */
 export type Study = { id: string; source: string; keys: string[]; min: number; max: number; sets: MSet[] };
@@ -68,7 +70,7 @@ export function profiles(s: Species): Profile[] {
   return [...by.values()].filter((p) => p.rows.length > 4).sort((a, b) => Number(peer(s, b.set.source)) - Number(peer(s, a.set.source)) || Math.sign(rank(a.set) - rank(b.set)) || b.rows.length - a.rows.length);
 }
 
-export const LADDER = [["composition", "Composition known", "Its nutrition has been measured and published."], ["tested", "Made into food", "A paper made and measured a food product with it."], ["approved", "Cleared by a regulator", "A regulator has cleared a food use of it."], ["on_sale", "On sale", "A product containing it can be bought."]] as const;
+export const LADDER = [["composition", "Composition known", ""], ["tested", "Made into food", ""], ["approved", "Cleared by a regulator", ""], ["on_sale", "On sale", ""]] as const;
 export const proof = (s: Species, step: string): Fact[] => (step === "tested" ? facts(s, "analogue_study") : step === "approved" ? facts(s, "approval") : step === "on_sale" ? facts(s, "product") : []);
 
 // Some papers list names by country. Prefer the English one, and drop the country.

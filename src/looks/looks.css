@@ -1,0 +1,153 @@
+/* Throwaway: four designs over the same page. Everything a design changes is here; globals.css is Night. */
+html[data-look] .tray { bottom: max(68px, calc(env(safe-area-inset-bottom) + 68px)); }
+
+/* 2. Daylight: white page, contents down the side, one column of answers. */
+html[data-look="daylight"] { --bg: #ffffff; --fg: #15181c; --mut: #5a636d; --dim: #a3abb3; --line: #e8ebee; --card: #f3f5f7; --track: #cbd2d8; --acc: #2447d8; --c1: #2447d8; --c2: #d9480f; --c3: #0b8a6c; --c4: #a86a00; --stage: #f3f5f7; --body: var(--font-schibsted), sans-serif; --display: var(--font-schibsted), sans-serif; --d-wt: 700; --d-ls: -0.035em; --r: 16px; color-scheme: light; }
+html[data-look="daylight"] :is(.num, .t, .tb, .bar, .bar span, .ref, .sec-r li, .cites li, .how dt) { font-variant-numeric: normal; }
+html[data-look="daylight"] :is(.ref, .sec-r li > span) { color: var(--acc); }
+html[data-look="daylight"] .toc a[aria-current] { color: var(--acc); border-color: var(--acc); }
+html[data-look="daylight"] .sec-r { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; margin-top: 0; padding-top: 1rem; } html[data-look="daylight"] .sec-r ol { flex-flow: row wrap; gap: 0.25rem 1.25rem; } html[data-look="daylight"] .sec-r li { grid-template-columns: auto 1fr; gap: 0.375rem; } html[data-look="daylight"] .sec-r summary { min-height: 0; } html[data-look="daylight"] .sec-r h3 { margin: 0; }
+html[data-look="daylight"] .sec { grid-template: "h" auto "b" auto "r" auto / minmax(0, 1fr); row-gap: 1.5rem; padding-block: 3.25rem; } html[data-look="daylight"] .sec-h h2 { font-size: 2.25rem; }
+@media (min-width: 64rem) {
+  html[data-look="daylight"] .sp { display: grid; grid-template-columns: 11rem minmax(0, 1fr); column-gap: 3.5rem; max-width: 84rem; margin-inline: auto; padding-inline: 2rem; }
+  html[data-look="daylight"] .sp > :is(.sp-head, .glance) { grid-column: 1 / -1; padding-inline: 0; width: 100%; } html[data-look="daylight"] .sp .sec { padding-inline: 0; }
+  html[data-look="daylight"] .toc { position: sticky; top: 1.5rem; align-self: start; border: 0; margin-top: 3.25rem; } html[data-look="daylight"] .toc ul { flex-direction: column; gap: 0; width: auto; padding: 0; } html[data-look="daylight"] .toc a { min-height: 38px; border: 0; } html[data-look="daylight"] .toc a[aria-current] { font-weight: 600; }
+  html[data-look="daylight"] .sp-head, html[data-look="daylight"] .sp-head[data-small] { grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); align-items: center; gap: 3rem; padding: 0.5rem 0 2.25rem; } html[data-look="daylight"] .sp-head > .sp-title { grid-area: 1 / 1; padding: 0; } html[data-look="daylight"] .sp-title h1 { font-size: clamp(3rem, 5.6vw, 5.25rem); }
+}
+@media (max-width: 63.99rem) { html[data-look="daylight"] .sp-head > .sp-title { grid-area: 2 / 1; padding-block: 2rem 1.25rem; } html[data-look="daylight"] .sp-head > .sp-photo { height: 20rem; min-height: 0; padding-inline: var(--pad); } html[data-look="daylight"] .sp-photo figcaption { bottom: auto; top: calc(100% + 4px); } html[data-look="daylight"] .sp-head[data-small] .sp-title { padding-right: var(--pad); } }
+html[data-look="daylight"] .sp-photo::after { display: none; } html[data-look="daylight"] .sp-photo img { border-radius: var(--r); }
+@media (min-width: 64rem) { html[data-look="daylight"] .sp-head > .sp-photo { grid-area: 1 / 2; height: 24rem; min-height: 0; padding: 0; } html[data-look="daylight"] .sp-photo figcaption { right: 0; bottom: -1.5rem; } html[data-look="daylight"] .sp-head[data-small] .sp-photo { grid-template: 100% / 100%; justify-items: center; background: var(--card); border-radius: var(--r); } html[data-look="daylight"] .sp-head[data-small] img { max-width: min(92%, var(--w)); max-height: min(92%, var(--h)); border-radius: 8px; } }
+
+/* 3. Market: every species has its own colour, and each section is a card on it. */
+html[data-look="market"] { --h: 88; --bg: oklch(0.92 0.075 var(--h)); --fg: #1b1712; --mut: #5f574c; --dim: color-mix(in oklch, var(--fg) 38%, var(--bg)); --line: #e9e4da; --card: #ffffff; --track: #cfc7b8; --acc: oklch(0.52 0.15 var(--h)); --c1: #1b1712; --c2: #d4410b; --c3: #0b7f6b; --c4: #8a5a00; --stage: transparent; --stage-in: oklch(0.96 0.03 var(--h)); --body: var(--font-archivo), sans-serif; --display: var(--font-archivo), sans-serif; --d-wt: 800; --d-ls: -0.02em; --r: 20px; color-scheme: light; }
+html[data-look="market"] :is(h1, h2, .find-t, .open-n) { font-stretch: 75%; } html[data-look="market"] .open-n { font-weight: 800; letter-spacing: -0.015em; }
+html[data-look="market"]:has(main[data-slug="agaricus-bisporus"]) { --h: 48; }
+html[data-look="market"]:has(main[data-slug="agaricus-subrufescens"]) { --h: 72; }
+html[data-look="market"]:has(main[data-slug="aspergillus-oryzae"]) { --h: 118; }
+html[data-look="market"]:has(main[data-slug="flammulina-filiformis"]) { --h: 95; }
+html[data-look="market"]:has(main[data-slug="fusarium-venenatum"]) { --h: 20; }
+html[data-look="market"]:has(main[data-slug="hericium-erinaceus"]) { --h: 215; }
+html[data-look="market"]:has(main[data-slug="lentinula-edodes"]) { --h: 55; }
+html[data-look="market"]:has(main[data-slug="neurospora-crassa"]) { --h: 38; }
+html[data-look="market"]:has(main[data-slug="paecilomyces-variotii"]) { --h: 155; }
+html[data-look="market"]:has(main[data-slug="pleurotus-eryngii"]) { --h: 80; }
+html[data-look="market"]:has(main[data-slug="pleurotus-ostreatus"]) { --h: 275; }
+html[data-look="market"]:has(main[data-slug="pleurotus-pulmonarius"]) { --h: 330; }
+html[data-look="market"]:has(main[data-slug="rhizopus-microsporus"]) { --h: 185; }
+html[data-look="market"]:has(main[data-slug="schizophyllum-commune"]) { --h: 350; }
+html[data-look="market"] :is(.sec, .pack, .ev, .tax-p > div) { --bg: #ffffff; } html[data-look="market"] .pack { background: #fff; }
+html[data-look="market"] .sp-head, html[data-look="market"] .sp-head[data-small] { max-width: 84rem; margin-inline: auto; padding-inline: var(--pad); } html[data-look="market"] .sp-title { padding-inline: 0; } html[data-look="market"] .sp-title h1 { font-size: clamp(3.5rem, 11vw, 10rem); line-height: 0.9; padding-bottom: 0.12em; } html[data-look="market"] .sp-title > p { font-weight: 600; }
+html[data-look="market"] .sp-photo::after { display: none; } html[data-look="market"] .sp-head > .sp-title { grid-area: 1 / 1; padding: 1rem 0 1.25rem; } html[data-look="market"] .sp-head > .sp-photo { grid-area: 2 / 1; height: 24rem; min-height: 0; } html[data-look="market"] .sp-photo img { border-radius: var(--r); object-position: 50% 30%; } html[data-look="market"] .sp-photo figcaption { right: 12px; bottom: 12px; padding: 3px 8px; border-radius: 6px; background: var(--bg); color: var(--fg); }
+html[data-look="market"] .sp-head[data-small] .sp-photo { height: auto; justify-items: start; padding: 0; } html[data-look="market"] .sp-head[data-small] img { max-width: min(100%, var(--w)); max-height: 26rem; } html[data-look="market"] .sp-head[data-small] figcaption { right: auto; left: 12px; }
+html[data-look="market"] .glance { gap: 0.75rem; padding-block: 0.75rem 1.5rem; } html[data-look="market"] .glance > div { border: 0; padding: 1rem 1.125rem 1.125rem; border-radius: 16px; background: #fff; } html[data-look="market"] .g-n { font-size: 2.5rem; font-weight: 800; font-stretch: 75%; letter-spacing: -0.02em; } html[data-look="market"] .g-w { font-weight: 700; }
+html[data-look="market"] .toc { border: 0; } html[data-look="market"] .toc a[aria-current] { font-weight: 700; }
+html[data-look="market"] :is(.secs, main:not(.sp)) { display: flex; flex-direction: column; gap: 0.75rem; max-width: 84rem; margin-inline: auto; padding: 0.75rem var(--pad) 4rem; } html[data-look="market"] main:not(.sp) { max-width: none; padding-inline: 0; } html[data-look="market"] main > .sec { width: calc(100% - 2 * var(--pad)); }
+html[data-look="market"] .sec { width: 100%; border: 0 !important; border-radius: var(--r); background: #fff; padding: 2.25rem var(--pad) 2.5rem; } html[data-look="market"] .sec-h h2 { font-size: 2.75rem; line-height: 0.95; }
+html[data-look="market"] .open-m { background: none; }
+
+/* 4. Gill: a printed field guide. Serif names, a reading column, sources in the margin. */
+html[data-look="gill"] { --bg: #f1e6e6; --fg: #35141c; --mut: #80595f; --dim: #b99aa0; --line: #dfcccd; --card: #f8f1f1; --track: #c7a7ab; --acc: #9c2c4a; --c1: #9c2c4a; --c2: #b8601b; --c3: #2f7a6b; --c4: #6d5aa8; --stage: transparent; --display: var(--font-newsreader), serif; --d-wt: 500; --d-ls: -0.025em; --r: 4px; --wrap: 76rem; color-scheme: light; }
+html[data-look="gill"] :is(.find-t, .open-n) { font-family: var(--display); font-weight: 500; letter-spacing: -0.02em; } html[data-look="gill"] .open-n { font-size: clamp(1.6rem, 2.4vw, 2.5rem); }
+html[data-look="gill"] :is(.g-n, .t-n, .open-v) { font-family: var(--display); font-weight: 500; } html[data-look="gill"] .g-n { font-size: 2.5rem; }
+html[data-look="gill"] .sp-head > .sp-photo { grid-area: 1 / 1; } html[data-look="gill"] .sp-head > .sp-title { grid-area: 2 / 1; text-align: center; padding: 2.25rem var(--pad) 1.75rem; } html[data-look="gill"] .sp-title h1 { font-size: clamp(3rem, 8vw, 7rem); line-height: 1; } html[data-look="gill"] .sp-title > p { font-size: 1.125rem; color: var(--mut); }
+html[data-look="gill"] .sp-photo::after { display: none; } html[data-look="gill"] .sp-photo { height: min(50svh, 30rem); max-width: var(--wrap); width: 100%; margin-inline: auto; padding-inline: var(--pad); } html[data-look="gill"] .sp-photo figcaption { bottom: -1.5rem; right: var(--pad); }
+html[data-look="gill"] .sp-head[data-small] .sp-photo { justify-items: center; padding-block: 0; } html[data-look="gill"] .sp-head[data-small] img { max-width: min(100%, var(--w)); }
+html[data-look="gill"] .toc ul { justify-content: safe center; }
+@media (min-width: 60rem) { html[data-look="gill"] .sec { grid-template: "h r" auto "b r" 1fr / minmax(0, 1fr) 11rem; row-gap: 1.75rem; column-gap: 3.5rem; } html[data-look="gill"] .sec-wide { grid-template: "h" auto "b" auto / minmax(0, 1fr); } html[data-look="gill"] .sec-r { padding-top: 0.5rem; margin-top: 0; } }
+html[data-look="gill"] .sec-h h2 { font-size: 2.5rem; } html[data-look="gill"] .h3 { font-family: var(--display); font-size: 1.375rem; font-weight: 500; }
+
+.proto-picker {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2147483647;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  padding: 4px;
+  border-radius: 999px;
+  background: rgba(10, 10, 10, 0.82);
+  -webkit-backdrop-filter: blur(12px) saturate(1.4);
+  backdrop-filter: blur(12px) saturate(1.4);
+  box-shadow:
+    0 0 0 1px rgba(255, 255, 255, 0.08) inset,
+    0 8px 24px rgba(0, 0, 0, 0.24),
+    0 2px 6px rgba(0, 0, 0, 0.12);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 13px;
+  line-height: 1;
+  -webkit-font-smoothing: antialiased;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.proto-picker-highlight {
+  position: absolute;
+  top: 4px;
+  left: 0;
+  height: 28px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.12);
+  will-change: transform;
+}
+
+/* The slide is enabled only after first paint (data-ready), so load doesn't animate. */
+.proto-picker[data-ready] .proto-picker-highlight {
+  transition:
+    transform 250ms cubic-bezier(0.23, 1, 0.32, 1),
+    width 250ms cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .proto-picker[data-ready] .proto-picker-highlight { transition: none; }
+}
+
+.proto-picker-item {
+  position: relative; /* sits above the highlight */
+  display: flex;
+  align-items: center;
+  height: 28px;
+  padding: 0 12px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.55);
+  font: inherit;
+  cursor: pointer;
+  transition: color 150ms ease-out;
+}
+
+.proto-picker-item:hover {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.proto-picker-item:active {
+  transform: scale(0.97);
+}
+
+.proto-picker-item:focus-visible {
+  outline: 2px solid rgba(255, 255, 255, 0.4);
+  outline-offset: 2px;
+}
+
+.proto-picker-item[data-active] {
+  color: #fff;
+}
+
+.proto-picker-divider {
+  width: 1px;
+  height: 16px;
+  margin: 0 4px;
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.proto-picker-replay {
+  padding: 0 10px;
+  font-size: 14px;
+}
+
+.proto-picker[data-position="top"] {
+  bottom: auto;
+  top: 24px;
+}

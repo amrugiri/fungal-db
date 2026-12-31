@@ -3094,7 +3094,7 @@
    {
     "id": "efsa-2021/agaritine",
     "field": "safety_note",
-    "value": "Contains agaritine, a natural phenylhydrazine derivative that EFSA lists among undesirable substances in mushrooms; high-temperature processing was found to lower it",
+    "value": "Contains agaritine, which EFSA lists among undesirable substances in mushrooms; high-temperature processing lowered it",
     "record": {
      "material": "fruiting_body"
     },
@@ -3137,7 +3137,7 @@
    {
     "id": "eu-2021/vitamin-d2-powder",
     "field": "approval",
-    "value": "UV-treated A. bisporus powder (vitamin D2 mushroom powder) authorised as a novel food in the EU, including in meat analogues; reserved for the applicant until 19 December 2026 unless another applicant qualified",
+    "value": "UV-treated mushroom powder (vitamin D2) authorised as a novel food, including in meat analogues. It was reserved for the applicant until 19 December 2026 unless another applicant qualified",
     "record": {
      "jurisdiction": "European Union",
      "identifier": "Regulation (EU) 2021/2079",
@@ -3153,7 +3153,7 @@
    {
     "id": "fda-2022/grn-997",
     "field": "approval",
-    "value": "Chitosan from white button mushrooms as an antimicrobial in foods: FDA had no questions about the notice",
+    "value": "FDA released a “no questions letter” on the GRAS conclusion for chitosan from white button mushrooms, used as an antimicrobial in foods",
     "record": {
      "jurisdiction": "United States",
      "identifier": "GRN 000997",
@@ -3169,7 +3169,7 @@
    {
     "id": "franklinfarms-2026/portabella-burger",
     "field": "product",
-    "value": "Portabella Veggie Burger, with portabella mushrooms as the fourth ingredient listed. The page does not give a Latin name",
+    "value": "Portabella Veggie Burger. Portabella is the fourth ingredient listed; the page gives no Latin name",
     "record": {
      "company": "Franklin Farms",
      "product_type": "vegan veggie burger with soy protein and portabella mushrooms",
@@ -4716,7 +4716,7 @@
     "record": {
      "method": "Nucleotides by HPLC, free amino acids by amino acid analyser; umami concentration calculated from them, not tasted",
      "preparation": "Large yellow croaker, water and 0.3% salt boiled for 1 h, no mushroom (control)",
-     "caution": "Fish soup with no mushroom. Shown only for comparison."
+     "caution": "Fish soup with no mushroom. For comparison."
     },
     "rows": [
      {
@@ -4964,7 +4964,7 @@
      "strain_or_product": "KA21, printed as A. brasiliensis, grown outdoors in Brazil, dried at 60°C or lower",
      "protein_method": "Japan Food Research Laboratories standard protocols",
      "nitrogen_factor": "not stated",
-     "caution": "The table says dry weight, but the sample still held 7.5% water. The energy figure is far below what the protein, fat and carbohydrate supply, so do not compare it with other papers."
+     "caution": "Listed as dry weight, but the sample still held 7.5% water. The energy figure is far below what the protein, fat and carbohydrate supply, so do not compare it with other papers."
     },
     "rows": [
      {
@@ -5076,7 +5076,7 @@
      "strain_or_product": "KA21, printed as A. brasiliensis, same compost, grown indoors away from sunlight",
      "protein_method": "Japan Food Research Laboratories standard protocols",
      "nitrogen_factor": "not stated",
-     "caution": "The table says dry weight, but the sample still held 5.5% water. The energy figure is far below what the protein, fat and carbohydrate supply, so do not compare it with other papers."
+     "caution": "Listed as dry weight, but the sample still held 5.5% water. The energy figure is far below what the protein, fat and carbohydrate supply, so do not compare it with other papers."
     },
     "rows": [
      {
@@ -5582,7 +5582,7 @@
    {
     "id": "aesan-2019-subrufescens/mycelium",
     "field": "regulatory_note",
-    "value": "Spain ruled the dried mycelium powder a novel food; it accepted that the mushroom itself was eaten in the EU before May 1997",
+    "value": "Spain ruled the dried mycelium powder a novel food. It accepted that the mushroom itself was eaten in the EU before May 1997",
     "record": {
      "jurisdiction": "European Union (Spain)",
      "identifier": "Ares(2019)6700914",
@@ -5634,7 +5634,7 @@
    {
     "id": "buschhaus-2026/mushrooms",
     "field": "product",
-    "value": "Almond mushrooms, fresh whole or dried, offered by a wholesaler; price and availability on request",
+    "value": "Almond mushrooms, fresh whole or dried, from a wholesaler; price on request",
     "record": {
      "company": "Mushroom Wholesale Uwe Buschhaus",
      "product_type": "fresh whole mushrooms; dried mushrooms",
@@ -5692,14 +5692,14 @@
    {
     "id": "fsc-2009-agaricus/kirin",
     "field": "regulatory_note",
-    "value": "Japan could not complete its safety assessment of one product made with this mushroom, for lack of data; it had no confirmation that the product was harmless",
+    "value": "Japan could not complete its safety assessment of one granule product, for lack of data, and had no confirmation that it was harmless",
     "record": {
      "jurisdiction": "Japan",
      "identifier": "kya20060213001",
      "date": "2009-04-30",
      "outcome_words": "食品健康影響評価を行うことは困難であるとの結論に至った (concluded that an assessment was difficult)",
      "strain_or_product": "キリン細胞壁破砕アガリクス顆粒 (Kirin cell-wall-broken agaricus granules)",
-     "caution": "This is about one health-food granule, not the mushroom as a food."
+     "caution": "About one granule product, not the mushroom as a food."
     },
     "quote": "厚生労働省から提出された資料では、データが不足していることから、食品衛生法第7 条第2 項の規定に基づき、本食品を食品として販売することを禁止することについて、食品健康影響評価を行うことは困難であるとの結論に至った。 … 本食品について、人の健康を損なうおそれがない旨の確証は得られていない",
     "locator": "評価結果の要約 (summary of result); 評価結果通知日 (date)",
@@ -5708,10 +5708,10 @@
    {
     "id": "fsc-2009-agaricus/rat-test",
     "field": "safety_note",
-    "value": "Japan’s Food Safety Commission noted that one granule product made from this mushroom promoted tumours in a rat test. It judged that neither the product nor agaritine damages genes in the body to a troubling degree",
+    "value": "One granule product promoted tumours in a rat test. Japan’s Food Safety Commission judged that neither the product nor agaritine damages genes in the body to a troubling degree",
     "record": {
      "material": "commercial_product, Kirin cell-wall-broken agaricus granules",
-     "caution": "This is about one health-food granule, not the mushroom as a food. The commission did not get the extra data it needed to judge the risk."
+     "caution": "About one granule product, not the mushroom as a food. The commission did not get the extra data it needed to judge the risk."
     },
     "quote": "本食品及びアガリチンは生体内において問題となるような遺伝毒性はないと判断したが、ラットを用いた中期多臓器発がん性試験において認められた発がん促進作用について安全性の評価を行うための追加データは得られていない。",
     "locator": "評価結果の要約 (summary of result)",
@@ -5833,7 +5833,7 @@
    {
     "id": "liu-2021-cadmium/strain-uptake",
     "field": "safety_note",
-    "value": "Strains differ in how much cadmium they take up from the growing material: J1 took up more than J77",
+    "value": "Cadmium uptake from the growing material differs by strain: J1 took up more than J77",
     "record": {
      "material": "fruiting_body"
     },
@@ -5858,7 +5858,7 @@
     "value": "Cadmium: 3.84 mg/kg in A. blazei powder, the highest of six mushrooms tested (dry or fresh weight not stated)",
     "record": {
      "material": "fruiting_body",
-     "caution": "The paper does not say whether this is dry or fresh weight. The separate cadmium fractions it measured add up to only about half of this total."
+     "caution": "Dry or fresh weight not stated. The separate cadmium fractions it measured add up to only about half of this total."
     },
     "quote": "Notably, A. blazei exhibited the highest cadmium concentration (3.84 mg/kg), which was significantly greater than that found in M. esculenta (1.31 mg/kg). The cadmium levels in the other four species were all below 1.0 mg/kg.",
     "locator": "Section 3.1",
@@ -5870,7 +5870,7 @@
     "value": "Cadmium gathers in the cap: 7.65 mg/kg against 2.58 mg/kg in the stem (dry or fresh weight not stated)",
     "record": {
      "material": "cap and stem",
-     "caution": "The paper does not say whether this is dry or fresh weight."
+     "caution": "Dry or fresh weight not stated."
     },
     "quote": "the cap (7.65 mg/kg) accumulating nearly three times more cadmium than the stipe (2.58 mg/kg)",
     "locator": "Section 3.4",
@@ -5932,7 +5932,7 @@
     "field": "synonym",
     "value": "Agaricus blazei Murrill sensu Heinemann (and of most authors)",
     "record": {
-     "caution": "The EU catalogue says the true Agaricus blazei Murrill is a different mushroom that is not cultivated, so this name should no longer be used for the almond mushroom."
+     "caution": "The EU catalogue says the true Agaricus blazei Murrill is a different, uncultivated mushroom, and the name should no longer be used for this one."
     },
     "quote": "− Agaricus blazei Murrill sensu Heinem. (and auct. plur.), Bull. Jard. Bot. Belg. 62: 365. 1993.",
     "locator": "Section 3.3, taxonomy, synonym list",
@@ -7988,7 +7988,7 @@
    {
     "id": "cura-ultimine-2026/iron",
     "field": "product",
-    "value": "Ultimine Koji Iron Fe-S: a mineral ingredient made of koji biomass powder with 7-10% iron on a dry basis",
+    "value": "Ultimine Koji Iron Fe-S, koji biomass powder with 7-10% iron on a dry basis",
     "record": {
      "company": "Cura Global Health",
      "product_type": "iron-rich koji biomass powder, sold as an ingredient",
@@ -8016,7 +8016,7 @@
    {
     "id": "efsa-qps-2022/not-qps",
     "field": "regulatory_note",
-    "value": "A. oryzae is not on the EU's list of microbes presumed safe (QPS): EFSA leaves all filamentous fungi out of that assessment",
+    "value": "Not on the EU list of microbes presumed safe (QPS). EFSA leaves all filamentous fungi out of that assessment",
     "record": {
      "jurisdiction": "European Union",
      "identifier": "EFSA Journal 2022;20(1):7045",
@@ -8031,7 +8031,7 @@
    {
     "id": "fda-grn-829/approval",
     "field": "approval",
-    "value": "FDA had no questions about dried, powdered A. oryzae biomass grown with added minerals, used in conventional foods to provide 25% of the Daily Value of each mineral, at up to 250 mg of powder per serving",
+    "value": "FDA released a “no questions letter” on the GRAS conclusion for dried, powdered A. oryzae biomass grown with added minerals, used in conventional foods at up to 250 mg per serving to provide 25% of the Daily Value of each mineral",
     "record": {
      "jurisdiction": "United States",
      "identifier": "GRN 000829",
@@ -9232,7 +9232,7 @@
      "strain_or_product": "mushroom stem waste from the harvesting and processing area of an enoki facility, dried at 50 °C and ground",
      "protein_method": "AOAC methods; details not stated",
      "nitrogen_factor": "not stated",
-     "caution": "The paper calls it F. velutipes. It was sold or grown as enoki, so it is most likely this species, but the paper does not say how the species was checked. This is trimmed stem waste, not the part people eat. The table is headed dry matter but also lists 12.9% moisture, so the values may be for the powder as it was and slightly low."
+     "caution": "Published as F. velutipes. Sold or grown as enoki, so most likely this species; how it was identified is not stated. This is trimmed stem waste, not the part people eat. The table is headed dry matter but also lists 12.9% moisture, so the values may be for the powder as it was and slightly low."
     },
     "rows": [
      {
@@ -9416,7 +9416,7 @@
      "scale_max": "8",
      "scale_words": "1 extremely poor, 8 excellent",
      "comparison_samples": "control and nuggets with 2, 4 and 6% enoki stem powder; ± is the standard error",
-     "caution": "Goat meat is the main ingredient. Enoki stem powder is at most 6%. The scores did not differ significantly between nuggets with and without enoki."
+     "caution": "Goat meat is the main ingredient. Enoki stem powder is at most 6%. Scores did not differ significantly with and without enoki."
     },
     "rows": [
      {
@@ -9466,7 +9466,7 @@
      "scale_max": "8",
      "scale_words": "1 extremely poor, 8 excellent",
      "comparison_samples": "control and nuggets with 2, 4 and 6% enoki stem powder; ± is the standard error",
-     "caution": "Goat meat is the main ingredient. Enoki stem powder is at most 6%. The scores did not differ significantly between nuggets with and without enoki."
+     "caution": "Goat meat is the main ingredient. Enoki stem powder is at most 6%. Scores did not differ significantly with and without enoki."
     },
     "rows": [
      {
@@ -9593,7 +9593,7 @@
      "strain_or_product": "strain obtained from Shandong Youshuo Biotechnology, grown in bottles on a medium with 25.1% soybean straw, C/N 22:1 (HN)",
      "conditions": "bottle cultivation, commercial production model",
      "method": "not stated",
-     "caution": "The paper uses the older name F. velutipes for this cultivated mushroom."
+     "caution": "Published as F. velutipes."
     },
     "rows": [
      {
@@ -9637,7 +9637,7 @@
      "strain_or_product": "strain obtained from Shandong Youshuo Biotechnology, grown in bottles on a medium with 25.1% soybean straw, C/N 27:1 (MN)",
      "conditions": "bottle cultivation, commercial production model",
      "method": "not stated",
-     "caution": "The paper uses the older name F. velutipes for this cultivated mushroom."
+     "caution": "Published as F. velutipes."
     },
     "rows": [
      {
@@ -9681,7 +9681,7 @@
      "strain_or_product": "strain obtained from Shandong Youshuo Biotechnology, grown in bottles on a medium with 25.1% soybean straw, C/N 37:1 (LN)",
      "conditions": "bottle cultivation, commercial production model",
      "method": "not stated",
-     "caution": "The paper uses the older name F. velutipes for this cultivated mushroom."
+     "caution": "Published as F. velutipes."
     },
     "rows": [
      {
@@ -9724,7 +9724,7 @@
     "record": {
      "strain_or_product": "strain obtained from Shandong Youshuo Biotechnology, grown in bottles on a medium with 25.1% soybean straw, C/N 22:1 (HN)",
      "hydrolysis_method": "6 mol/L HCl, 110 °C, 22 h; Hitachi L-8800 analyser",
-     "caution": "The paper uses the older name F. velutipes for this cultivated mushroom. Both printed totals still include a methionine value that we rejected as not believable. Tryptophan and cysteine were not reported."
+     "caution": "Published as F. velutipes. Both printed totals still include a methionine value that we rejected as not believable. Tryptophan and cysteine were not reported."
     },
     "rows": [
      {
@@ -9858,7 +9858,7 @@
     "record": {
      "strain_or_product": "strain obtained from Shandong Youshuo Biotechnology, grown in bottles on a medium with 25.1% soybean straw, C/N 27:1 (MN)",
      "hydrolysis_method": "6 mol/L HCl, 110 °C, 22 h; Hitachi L-8800 analyser",
-     "caution": "The paper uses the older name F. velutipes for this cultivated mushroom. Both printed totals still include a methionine value that we rejected as not believable. Tryptophan and cysteine were not reported."
+     "caution": "Published as F. velutipes. Both printed totals still include a methionine value that we rejected as not believable. Tryptophan and cysteine were not reported."
     },
     "rows": [
      {
@@ -9992,7 +9992,7 @@
     "record": {
      "strain_or_product": "strain obtained from Shandong Youshuo Biotechnology, grown in bottles on a medium with 25.1% soybean straw, C/N 37:1 (LN)",
      "hydrolysis_method": "6 mol/L HCl, 110 °C, 22 h; Hitachi L-8800 analyser",
-     "caution": "The paper uses the older name F. velutipes for this cultivated mushroom. Tryptophan and cysteine were not reported, so the totals leave them out."
+     "caution": "Published as F. velutipes. Tryptophan and cysteine were not reported, so the totals leave them out."
     },
     "rows": [
      {
@@ -10172,7 +10172,7 @@
      "scale_max": "9",
      "scale_words": "1 strongly dislike, 9 strongly like",
      "comparison_samples": "sausages with phosphate, with neither, and with 0.5% or 1% enoki powder",
-     "caution": "The scores did not differ significantly between the chicken sausages with and without enoki, so small gaps mean nothing."
+     "caution": "Scores did not differ significantly with and without enoki."
     },
     "rows": [
      {
@@ -10256,7 +10256,7 @@
      "scale_max": "9",
      "scale_words": "1 strongly dislike, 9 strongly like",
      "comparison_samples": "sausages with phosphate, with neither, and with 0.5% or 1% enoki powder",
-     "caution": "The scores did not differ significantly between the chicken sausages with and without enoki, so small gaps mean nothing."
+     "caution": "Scores did not differ significantly with and without enoki."
     },
     "rows": [
      {
@@ -10303,7 +10303,7 @@
      "instrument": "A-XT2, Stable Micro Systems",
      "test_settings": "2 × 2 × 1.5 cm, 70 mm probe, two cycles of 70% compression at 2 mm/s; one standard error per property, shared by all four sausages: hardness 1.850, springiness 0.011, cohesiveness 0.006",
      "comparison_samples": "sausage without phosphate or enoki: 75.98 N",
-     "caution": "This is a chicken sausage with at most 1% enoki powder."
+     "caution": "A chicken sausage with at most 1% enoki powder."
     },
     "rows": [
      {
@@ -10341,7 +10341,7 @@
      "scale_max": "9",
      "scale_words": "1 strongly dislike, 9 strongly like",
      "comparison_samples": "sausages with phosphate, with neither, and with 0.5% or 1% enoki powder",
-     "caution": "The scores did not differ significantly between the chicken sausages with and without enoki, so small gaps mean nothing."
+     "caution": "Scores did not differ significantly with and without enoki."
     },
     "rows": [
      {
@@ -10387,7 +10387,7 @@
      "strain_or_product": "strain CBMFV-72, a strain used in commercial cultivation studies, Cheongju, Korea",
      "conditions": "grown on sawdust and rice bran at 10,000 ppm CO2",
      "method": "digital calipers, at least 30 fruiting bodies; the paper does not say what its ± means",
-     "caution": "The paper uses the older name F. velutipes for this cultivated mushroom."
+     "caution": "Published as F. velutipes."
     },
     "rows": [
      {
@@ -10409,7 +10409,7 @@
      "strain_or_product": "strain CBMFV-72, a strain used in commercial cultivation studies, Cheongju, Korea",
      "conditions": "grown on sawdust and rice bran at 1000 ppm CO2",
      "method": "digital calipers, at least 30 fruiting bodies; the paper does not say what its ± means",
-     "caution": "The paper uses the older name F. velutipes for this cultivated mushroom."
+     "caution": "Published as F. velutipes."
     },
     "rows": [
      {
@@ -10431,7 +10431,7 @@
      "strain_or_product": "Fresh F. velutipes bought at a supermarket in Taichung, Taiwan, freeze-dried and ground",
      "protein_method": "AOAC 1990; carbohydrate by difference; ± is the standard error, n = 3",
      "nitrogen_factor": "4.38",
-     "caution": "The paper uses the older name F. velutipes for this cultivated mushroom. Carbohydrate is what is left after the other parts are subtracted, so it includes fibre."
+     "caution": "Published as F. velutipes. Carbohydrate is what is left after the other parts are subtracted, so it includes fibre."
     },
     "rows": [
      {
@@ -10470,7 +10470,7 @@
     "record": {
      "strain_or_product": "supermarket enoki, freeze-dried powder",
      "method": "amino acid analysis and nucleotide analysis as in earlier papers by the group; equivalent umami concentration (EUC) calculated with the Yamaguchi 1971 equation; ± is the standard error, n = 3",
-     "caution": "The paper uses the older name F. velutipes for this cultivated mushroom. The printed amino acid total still includes glycine and threonine, whose rows are identical, so one of them is wrong. The umami concentration is calculated from chemistry, not tasted."
+     "caution": "Published as F. velutipes. The printed amino acid total still includes glycine and threonine, whose rows are identical, so one of them is wrong. The umami concentration is calculated from chemistry, not tasted."
     },
     "rows": [
      {
@@ -10610,7 +10610,7 @@
      "scale_max": "9",
      "scale_words": "1 extremely light umami or sweet, 9 extremely strong umami or sweet",
      "comparison_samples": "0.3% MSG set at 5 for umami; 2% sucrose set at 5 for sweet; ± is the standard error",
-     "caution": "The paper uses the older name F. velutipes for this cultivated mushroom. Only seven people tasted it, as a very weak mix of powder in water, not as cooked enoki."
+     "caution": "Published as F. velutipes. Only seven people tasted it, as a very weak mix of powder in water, not as cooked enoki."
     },
     "rows": [
      {
@@ -10638,7 +10638,7 @@
      "strain_or_product": "Golden needle mushroom/Enoki (Flammulina velutipes), retail, Portugal",
      "protein_method": "macro-Kjeldahl; carbohydrate by difference",
      "nitrogen_factor": "4.38",
-     "caution": "The paper calls it F. velutipes. It was sold or grown as enoki, so it is most likely this species, but the paper does not say how the species was checked. Its protein is far lower than in the other papers here, even allowing for the water, and carbohydrate, found by subtraction, would be too high if protein is too low."
+     "caution": "Published as F. velutipes. Sold or grown as enoki, so most likely this species; how it was identified is not stated. Its protein is far lower than in the other papers here, even allowing for the water, and carbohydrate, found by subtraction, would be too high if protein is too low."
     },
     "rows": [
      {
@@ -10703,7 +10703,7 @@
      "strain_or_product": "Enoki (F. velutipes), Pasar brand, Malaysia, bought in Singapore; freeze-dried powder",
      "protein_method": "not applicable: beta-glucan only, Megazyme K-YBGL kit",
      "nitrogen_factor": "not applicable",
-     "caution": "The paper calls it F. velutipes. It was sold or grown as enoki, so it is most likely this species, but the paper does not say how the species was checked."
+     "caution": "Published as F. velutipes. Sold or grown as enoki, so most likely this species; how it was identified is not stated."
     },
     "rows": [
      {
@@ -10757,7 +10757,7 @@
      "instrument": "TA.XT plus, Stable Micro Systems",
      "test_settings": "1.5 × 1.5 × 1 cm, P/75 probe, 50% strain, 1 mm/s, two bites 5 s apart; means of duplicates",
      "comparison_samples": "patty with 10% oil and no mushroom: 85.5 N",
-     "caution": "This is a chicken patty: 80% chicken breast, with enoki powder replacing oil, not meat. Its hardness and chewiness did not differ significantly from the patty with oil."
+     "caution": "A chicken patty: 80% chicken breast, with enoki powder replacing oil, not meat. Its hardness and chewiness did not differ significantly from the patty with oil."
     },
     "rows": [
      {
@@ -10788,7 +10788,7 @@
      "instrument": "TA.XT plus, Stable Micro Systems",
      "test_settings": "1.5 × 1.5 × 1 cm, P/75 probe, 50% strain, 1 mm/s, two bites 5 s apart; means of duplicates",
      "comparison_samples": "patty with 10% oil and no mushroom: 85.5 N",
-     "caution": "This is a chicken patty: 80% chicken breast, with enoki powder replacing oil, not meat. Its hardness and chewiness did not differ significantly from the patty with oil."
+     "caution": "A chicken patty: 80% chicken breast, with enoki powder replacing oil, not meat. Its hardness and chewiness did not differ significantly from the patty with oil."
     },
     "rows": [
      {
@@ -10819,7 +10819,7 @@
      "protein_method": "not applicable: moisture, ergosterol and vitamin D2 only",
      "nitrogen_factor": "not applicable",
      "note": "per 100 g edible portion, wet weight; moisture in g, ergosterol and vitamin D2 in µg",
-     "caution": "The paper calls it F. velutipes. It was sold or grown as enoki, so it is most likely this species, but the paper does not say how the species was checked."
+     "caution": "Published as F. velutipes. Sold or grown as enoki, so most likely this species; how it was identified is not stated."
     },
     "rows": [
      {
@@ -10857,7 +10857,7 @@
      "protein_method": "not applicable: moisture, ergosterol and vitamin D2 only",
      "nitrogen_factor": "not applicable",
      "note": "per 100 g edible portion, wet weight; moisture in g, ergosterol and vitamin D2 in µg",
-     "caution": "The paper calls it F. velutipes. It was sold or grown as enoki, so it is most likely this species, but the paper does not say how the species was checked. Values are per 100 g after cooking, so part of any change comes from water lost or oil added."
+     "caution": "Published as F. velutipes. Sold or grown as enoki, so most likely this species; how it was identified is not stated. Values are per 100 g after cooking, so part of any change comes from water lost or oil added."
     },
     "rows": [
      {
@@ -10895,7 +10895,7 @@
      "protein_method": "not applicable: moisture, ergosterol and vitamin D2 only",
      "nitrogen_factor": "not applicable",
      "note": "per 100 g edible portion, wet weight; moisture in g, ergosterol and vitamin D2 in µg",
-     "caution": "The paper calls it F. velutipes. It was sold or grown as enoki, so it is most likely this species, but the paper does not say how the species was checked. Values are per 100 g after cooking, so part of any change comes from water lost or oil added."
+     "caution": "Published as F. velutipes. Sold or grown as enoki, so most likely this species; how it was identified is not stated. Values are per 100 g after cooking, so part of any change comes from water lost or oil added."
     },
     "rows": [
      {
@@ -10933,7 +10933,7 @@
      "protein_method": "not applicable: moisture, ergosterol and vitamin D2 only",
      "nitrogen_factor": "not applicable",
      "note": "per 100 g edible portion, wet weight; moisture in g, ergosterol and vitamin D2 in µg",
-     "caution": "The paper calls it F. velutipes. It was sold or grown as enoki, so it is most likely this species, but the paper does not say how the species was checked. Values are per 100 g after cooking, so part of any change comes from water lost or oil added."
+     "caution": "Published as F. velutipes. Sold or grown as enoki, so most likely this species; how it was identified is not stated. Values are per 100 g after cooking, so part of any change comes from water lost or oil added."
     },
     "rows": [
      {
@@ -11005,7 +11005,7 @@
      "instrument": "TA.XT Plus, Stable Micro Systems",
      "test_settings": "cylinder 1.5 cm high, 2.0 cm across; P/50 probe; two compressions of 5 mm at 1.5 mm/s; the table does not say what its ± means",
      "comparison_samples": "control with full salt: 6691.30 g",
-     "caution": "This is a pork and chicken sausage with at most 2% enoki powder. Salt went down as enoki went up, so the softer texture cannot be put down to enoki alone."
+     "caution": "A pork and chicken sausage with at most 2% enoki powder. Salt went down as enoki went up, so the softer texture cannot be put down to enoki alone."
     },
     "rows": [
      {
@@ -11040,7 +11040,7 @@
      "instrument": "TA.XT Plus, Stable Micro Systems",
      "test_settings": "cylinder 1.5 cm high, 2.0 cm across; P/50 probe; two compressions of 5 mm at 1.5 mm/s; the table does not say what its ± means",
      "comparison_samples": "control with full salt: 6691.30 g",
-     "caution": "This is a pork and chicken sausage with at most 2% enoki powder. Salt went down as enoki went up, so the softer texture cannot be put down to enoki alone."
+     "caution": "A pork and chicken sausage with at most 2% enoki powder. Salt went down as enoki went up, so the softer texture cannot be put down to enoki alone."
     },
     "rows": [
      {
@@ -11198,7 +11198,7 @@
      "strain_or_product": "Sample A: white factory-grown enoki, fresh, one of six producers in Shandong, Jiangsu, Shanghai and other places, collected at Jiangqiao wholesale market, Shanghai",
      "protein_method": "Kjeldahl, GB 5009.5-2010",
      "nitrogen_factor": "not stated",
-     "caution": "The paper uses the older name F. velutipes for this cultivated mushroom. It does not say which factor turned nitrogen into protein, so do not rank this against values that state one."
+     "caution": "Published as F. velutipes. Nitrogen factor not stated, so not comparable with values that state one."
     },
     "rows": [
      {
@@ -11220,7 +11220,7 @@
      "strain_or_product": "Sample B: white factory-grown enoki, fresh, one of six producers in Shandong, Jiangsu, Shanghai and other places, collected at Jiangqiao wholesale market, Shanghai",
      "protein_method": "Kjeldahl, GB 5009.5-2010",
      "nitrogen_factor": "not stated",
-     "caution": "The paper uses the older name F. velutipes for this cultivated mushroom. It does not say which factor turned nitrogen into protein, so do not rank this against values that state one."
+     "caution": "Published as F. velutipes. Nitrogen factor not stated, so not comparable with values that state one."
     },
     "rows": [
      {
@@ -11242,7 +11242,7 @@
      "strain_or_product": "Sample C: white factory-grown enoki, fresh, one of six producers in Shandong, Jiangsu, Shanghai and other places, collected at Jiangqiao wholesale market, Shanghai",
      "protein_method": "Kjeldahl, GB 5009.5-2010",
      "nitrogen_factor": "not stated",
-     "caution": "The paper uses the older name F. velutipes for this cultivated mushroom. It does not say which factor turned nitrogen into protein, so do not rank this against values that state one."
+     "caution": "Published as F. velutipes. Nitrogen factor not stated, so not comparable with values that state one."
     },
     "rows": [
      {
@@ -11264,7 +11264,7 @@
      "strain_or_product": "Sample D: white factory-grown enoki, fresh, one of six producers in Shandong, Jiangsu, Shanghai and other places, collected at Jiangqiao wholesale market, Shanghai",
      "protein_method": "Kjeldahl, GB 5009.5-2010",
      "nitrogen_factor": "not stated",
-     "caution": "The paper uses the older name F. velutipes for this cultivated mushroom. It does not say which factor turned nitrogen into protein, so do not rank this against values that state one."
+     "caution": "Published as F. velutipes. Nitrogen factor not stated, so not comparable with values that state one."
     },
     "rows": [
      {
@@ -11286,7 +11286,7 @@
      "strain_or_product": "Sample E: white factory-grown enoki, fresh, one of six producers in Shandong, Jiangsu, Shanghai and other places, collected at Jiangqiao wholesale market, Shanghai",
      "protein_method": "Kjeldahl, GB 5009.5-2010",
      "nitrogen_factor": "not stated",
-     "caution": "The paper uses the older name F. velutipes for this cultivated mushroom. It does not say which factor turned nitrogen into protein, so do not rank this against values that state one."
+     "caution": "Published as F. velutipes. Nitrogen factor not stated, so not comparable with values that state one."
     },
     "rows": [
      {
@@ -11308,7 +11308,7 @@
      "strain_or_product": "Sample F: white factory-grown enoki, fresh, one of six producers in Shandong, Jiangsu, Shanghai and other places, collected at Jiangqiao wholesale market, Shanghai",
      "protein_method": "Kjeldahl, GB 5009.5-2010",
      "nitrogen_factor": "not stated",
-     "caution": "The paper uses the older name F. velutipes for this cultivated mushroom. It does not say which factor turned nitrogen into protein, so do not rank this against values that state one."
+     "caution": "Published as F. velutipes. Nitrogen factor not stated, so not comparable with values that state one."
     },
     "rows": [
      {
@@ -11329,7 +11329,7 @@
     "record": {
      "strain_or_product": "Sample A: white factory-grown enoki, fresh, one of six producers in Shandong, Jiangsu, Shanghai and other places, collected at Jiangqiao wholesale market, Shanghai",
      "hydrolysis_method": "6 mol/L HCl for 17 amino acids, 15 g/L lithium hydroxide for tryptophan; amino acid analyser",
-     "caution": "The paper uses the older name F. velutipes for this cultivated mushroom. Both printed totals still include a methionine value that we rejected as not believable."
+     "caution": "Published as F. velutipes. Both printed totals still include a methionine value that we rejected as not believable."
     },
     "rows": [
      {
@@ -11458,7 +11458,7 @@
     "record": {
      "strain_or_product": "Sample B: white factory-grown enoki, fresh, one of six producers in Shandong, Jiangsu, Shanghai and other places, collected at Jiangqiao wholesale market, Shanghai",
      "hydrolysis_method": "6 mol/L HCl for 17 amino acids, 15 g/L lithium hydroxide for tryptophan; amino acid analyser",
-     "caution": "The paper uses the older name F. velutipes for this cultivated mushroom. Both printed totals still include a methionine value that we rejected as not believable."
+     "caution": "Published as F. velutipes. Both printed totals still include a methionine value that we rejected as not believable."
     },
     "rows": [
      {
@@ -11587,7 +11587,7 @@
     "record": {
      "strain_or_product": "Sample C: white factory-grown enoki, fresh, one of six producers in Shandong, Jiangsu, Shanghai and other places, collected at Jiangqiao wholesale market, Shanghai",
      "hydrolysis_method": "6 mol/L HCl for 17 amino acids, 15 g/L lithium hydroxide for tryptophan; amino acid analyser",
-     "caution": "The paper uses the older name F. velutipes for this cultivated mushroom. Both printed totals still include a methionine value that we rejected as not believable."
+     "caution": "Published as F. velutipes. Both printed totals still include a methionine value that we rejected as not believable."
     },
     "rows": [
      {
@@ -11716,7 +11716,7 @@
     "record": {
      "strain_or_product": "Sample D: white factory-grown enoki, fresh, one of six producers in Shandong, Jiangsu, Shanghai and other places, collected at Jiangqiao wholesale market, Shanghai",
      "hydrolysis_method": "6 mol/L HCl for 17 amino acids, 15 g/L lithium hydroxide for tryptophan; amino acid analyser",
-     "caution": "The paper uses the older name F. velutipes for this cultivated mushroom. Both printed totals still include a methionine value that we rejected as not believable."
+     "caution": "Published as F. velutipes. Both printed totals still include a methionine value that we rejected as not believable."
     },
     "rows": [
      {
@@ -11845,7 +11845,7 @@
     "record": {
      "strain_or_product": "Sample E: white factory-grown enoki, fresh, one of six producers in Shandong, Jiangsu, Shanghai and other places, collected at Jiangqiao wholesale market, Shanghai",
      "hydrolysis_method": "6 mol/L HCl for 17 amino acids, 15 g/L lithium hydroxide for tryptophan; amino acid analyser",
-     "caution": "The paper uses the older name F. velutipes for this cultivated mushroom. Both printed totals still include a methionine value that we rejected as not believable."
+     "caution": "Published as F. velutipes. Both printed totals still include a methionine value that we rejected as not believable."
     },
     "rows": [
      {
@@ -11974,7 +11974,7 @@
     "record": {
      "strain_or_product": "Sample F: white factory-grown enoki, fresh, one of six producers in Shandong, Jiangsu, Shanghai and other places, collected at Jiangqiao wholesale market, Shanghai",
      "hydrolysis_method": "6 mol/L HCl for 17 amino acids, 15 g/L lithium hydroxide for tryptophan; amino acid analyser",
-     "caution": "The paper uses the older name F. velutipes for this cultivated mushroom. Both printed totals still include a methionine value that we rejected as not believable."
+     "caution": "Published as F. velutipes. Both printed totals still include a methionine value that we rejected as not believable."
     },
     "rows": [
      {
@@ -12105,7 +12105,7 @@
      "form_used": "dried, ground stem waste from an enoki plant",
      "inclusion_level": "2, 4 and 6%, with goat meat cut from 71% to 69, 67 and 65%",
      "main_result": "Hardness 42.42 N/cm2 without enoki and 34.33 with 6%, not a significant change; chewiness 14.05 and 9.46 N/cm, a significant drop",
-     "caution": "Goat meat is the main ingredient. Enoki stem powder is at most 6%. The panel's scores did not differ significantly. The paper uses the older name F. velutipes."
+     "caution": "Goat meat is the main ingredient. Enoki stem powder is at most 6%. The panel's scores did not differ significantly. Published as F. velutipes."
     },
     "quote": "Although various textural parameters like hardness, springiness, cohesiveness, and gumminess of the nuggets decreased slightly, the reduction was not statistically significant. However, the chewiness of treated nuggets decreased significantly (p < 0.05) with an increased level of mushroom powder addition. … Again, the inclusion of MSW did not negatively affect the color and sensory attributes of treated meat nuggets.",
     "locator": "Section 3.4; Abstract; Tables 1 and 3",
@@ -12136,12 +12136,12 @@
    {
     "id": "detan-2026/fresh",
     "field": "product",
-    "value": "Fresh cultivated enoki, offered year-round in 100, 150 and 200 g packs",
+    "value": "Fresh cultivated enoki, sold year-round in 100, 150 and 200 g packs",
     "record": {
      "company": "Shanghai Detan Mushroom & Truffles",
      "product_type": "fresh mushroom",
      "date_read": "2026-12-23",
-     "caution": "This is the plain fresh mushroom, not a finished protein food. The seller uses the older name F. velutipes."
+     "caution": "The plain fresh mushroom, not a finished protein food. Sold as F. velutipes."
     },
     "quote": "Detan Fresh Enoki Mushroom … Specification：100g/pack, 150g/pack, 200g/pack … Source Cultivated … Latin Name Flammulina Velutipes … Supply Time Year-round",
     "locator": "Top of the page and Product parameter table",
@@ -12345,7 +12345,7 @@
     "value": "About 508 mushrooms grew from one bottle on the highest-yielding of three media (507.67 ± 26.52)",
     "record": {
      "structure": "fruiting bodies per bottle",
-     "caution": "The paper uses the older name F. velutipes for this cultivated mushroom."
+     "caution": "Published as F. velutipes."
     },
     "quote": "[Table 2] HN | 890.00 | 329.63 | 44.75 ± 1.04 a | 317.08 ± 14.98 b | 96.19 ± 4.54 b … MN | 890.00 | 329.63 | 42.26 ± 0.50 b | 356.10 ± 16.18 a | 108.03 ± 4.91 a … LN | 830.00 | 307.41 | 44.73 ± 1.01 a | 315.94 ± 15.26 b | 102.78 ± 4.96 ab … [Table 3] MN | 158.74 ± 5.01 a | 2.89 ± 0.39 a | 11.57 ± 1.70 a | 2.79 ± 0.31 b | 507.67 ± 26.52 a",
     "locator": "Table 2, column Total Yield, all rows; Table 3, row MN, last column",
@@ -12360,7 +12360,7 @@
      "form_used": "freeze-dried, ground fruiting body",
      "inclusion_level": "0.5 and 1%",
      "main_result": "Hardness 75.98 N without phosphate or enoki and 68.48 N with 1% enoki powder",
-     "caution": "This is a chicken sausage with at most 1% enoki powder. The panel's scores did not differ significantly. The paper uses the older name F. velutipes."
+     "caution": "A chicken sausage with at most 1% enoki powder. The panel's scores did not differ significantly. Published as F. velutipes."
     },
     "quote": "Hardness, springiness, and chewiness significantly decreased with the increasing amount of WMP added (p<0.05). … WMP 0 | 75.98a | 0.74a | 0.30a | 22.38a | 16.64a … WMP 1.0 | 68.48b | 0.67b | 0.28ab | 19.34b | 13.04b",
     "locator": "Text on Table 3; Table 3",
@@ -12373,7 +12373,7 @@
     "record": {
      "form": "fruiting body",
      "process": "indoor cultivation on 80% sawdust and 20% rice bran under controlled CO2",
-     "caution": "The paper uses the older name F. velutipes for this cultivated mushroom."
+     "caution": "Published as F. velutipes."
     },
     "quote": "However, the stipe length did not show a statistically significant difference between CO2 treatments. Quantitative measurements confirmed that the mean pileus diameter under elevated CO2 was 4.82 ± 1.11 mm, significantly smaller than the 10.23 ± 2.55 mm observed under low CO2 conditions",
     "locator": "Sections 2.1 (substrate) and 3.1",
@@ -12385,7 +12385,7 @@
     "value": "Long stem with a compact, half-ball cap",
     "record": {
      "structure": "cap and stem",
-     "caution": "The paper uses the older name F. velutipes for this cultivated mushroom."
+     "caution": "Published as F. velutipes."
     },
     "quote": "Flammulina velutipes is a widely cultivated edible mushroom in East Asia, recognized for its nutritional benefits and distinct morphology characterized by a long stipe and a compact, hemispherical pileus.",
     "locator": "Abstract",
@@ -12418,7 +12418,7 @@
     "record": {
      "material": "freeze-dried fruiting body powder in water",
      "how_judged": "seven trained panelists, nine-point intensity scale",
-     "caution": "The paper uses the older name F. velutipes for this cultivated mushroom. Only seven people tasted it, as a very weak mix of powder in water, not as cooked enoki."
+     "caution": "Published as F. velutipes. Only seven people tasted it, as a very weak mix of powder in water, not as cooked enoki."
     },
     "quote": "Sensory results showed that 0.3% WE or 0.3% powder was equivalent to 0.3% MSG in umami intensity but less sweet than 2% sucrose.",
     "locator": "Conclusion; Table 6",
@@ -12432,7 +12432,7 @@
      "collection": "Korean Agricultural Culture Collection (KACC)",
      "number": "KACC 42780",
      "used_for": "genome sequencing",
-     "caution": "The paper and the strain number use the older name F. velutipes for this cultivated mushroom."
+     "caution": "Published and catalogued as F. velutipes."
     },
     "quote": "F. velutipes KACC42780 monokaryotic strain and F. velutipes KACC43778 dikaryotic strain were used for genome sequencing and transcriptome analysis, respectively.",
     "locator": "Materials and Methods, Strains and Culture Conditions",
@@ -12447,7 +12447,7 @@
      "form_used": "freeze-dried, ground fruiting body",
      "inclusion_level": "5 and 10%, replacing half or all of the 10% soybean oil; 80% chicken breast",
      "main_result": "Cooking loss 13.7 ± 4.8% with oil, 5.5 ± 0.9% with 5% enoki and 5.3 ± 1.6% with 10%",
-     "caution": "This is a chicken patty: 80% chicken breast, with enoki powder replacing oil, not meat. Nobody tasted it. The paper uses the older name F. velutipes."
+     "caution": "A chicken patty: 80% chicken breast, with enoki powder replacing oil, not meat. Not tasted. Published as F. velutipes."
     },
     "quote": "Mushroom powder | 0 | 5 | 10 … [Table 5] CTRL_M | 60.7 ± 3.0 | 13.7 ± 4.8 | 54.3 ± 3.5 | 22.5 ± 3.9 … T1_EM | 61.2 ± 0.9 | 5.5 ± 0.9a | 54.3 ± 0.5 | 15.1 ± 1.4b … T2_EM | 62.4 ± 0.3 | 5.3 ± 1.6a | 56.1 ± 2.0 | 1.6 ± 0.3b,c",
     "locator": "Tables 2 and 5",
@@ -12510,7 +12510,7 @@
      "form_used": "oven-dried, ground fruiting body",
      "inclusion_level": "25, 50, 75 or 100% of the 2% added salt",
      "main_result": "Hardness 6691.30 g with full salt and 5338.54 g at half; overall liking 6.15 and 6.25 out of 9",
-     "caution": "This is a pork and chicken sausage with at most 2% enoki powder. Salt went down as enoki went up, so the softer texture cannot be put down to enoki alone."
+     "caution": "A pork and chicken sausage with at most 2% enoki powder. Salt went down as enoki went up, so the softer texture cannot be put down to enoki alone."
     },
     "quote": "0:100 (Control) | 6.42 b ± 0.06 | 0.05 e ± 0.14 | 6691.30 a ± 418.55 | 0.93 ab ± 0.06 | 4782.87 ab ± 613.33 | 4487.34 ab ± 825.65 … 50:50 | 6.52 ab ± 0.17 | 2.80 a ± 0.21 | 5338.54 b ± 372.04 | 0.95 a ± 0.03 | 3843.26 bc ± 652.77 | 3665.23 bc ± 712.24 … [Table 5] 0:100, no enoki powder * | 7.02 ± 1.19 | 7.00 ab ± 1.29 | 6.13 ± 1.56 | 5.69 c ± 1.88 | 6.80 a ± 1.46 | 6.15 b ± 1.63 … 50:50, 0 kGy | 7.00 ± 1.04 | 7.15 a ± 1.22 | 6.45 ± 1.66 | 6.33 b ± 1.83 | 6.27 a ± 1.72 | 6.25 ab ± 1.59",
     "locator": "Tables 1 and 5; section 2.2",
@@ -12525,7 +12525,7 @@
      "form_used": "soluble dietary fibre extracted from enoki, not the mushroom",
      "inclusion_level": "5, 7.5, 10, 12.5 and 15%",
      "main_result": "At 10%, the highest sensory score (92, from twelve trained tasters) and the highest water absorption (148%)",
-     "caution": "These are wheat noodles with a fibre extract, not a protein food. The paper's main text does not say what the highest possible score is. It uses the older name F. velutipes."
+     "caution": "Wheat noodles with a fibre extract, not a protein food. The paper's main text does not say what the highest possible score is. Published as F. velutipes."
     },
     "quote": "Notably, at a 10% Fv-SDF addition, the noodles achieved the highest sensory score (92) and water absorption rate (148%)",
     "locator": "Abstract; section 2.9 for the panel",
@@ -12537,7 +12537,7 @@
     "value": "A computer model of one cluster, based on measured averages, had 1377 mushrooms, each 2.14 mm in diameter, and was 92.45 mm across",
     "record": {
      "structure": "bunch",
-     "caution": "These are the settings of a computer model for a cutting machine, not a count of real bunches. Another paper counted about 508 mushrooms from one bottle."
+     "caution": "The settings of a computer model for a cutting machine, not a count of real bunches. Another paper counted about 508 mushrooms from one bottle."
     },
     "quote": "Based on the measured average golden needle mushroom body diameter and the diameter of individual golden needle mushrooms, this study establishes a two-dimensional planar coordinate model for an entire cluster of golden needle mushrooms … Among them, the diameter of a single golden needle mushroom is 2.14 mm, there are 1377 mushrooms in a cluster, and the diameter of the whole cluster of golden needle mushrooms is 92.45 mm.",
     "locator": "Text before Figure 13",
@@ -15139,7 +15139,7 @@
    {
     "id": "fda-grn-91/approval",
     "field": "approval",
-    "value": "FDA had no questions about the GRAS conclusion for Marlow Foods mycoprotein, provided the named mycotoxins are not detectable",
+    "value": "FDA released a “no questions letter” on the GRAS conclusion for Marlow Foods mycoprotein, provided the named mycotoxins are not detectable",
     "record": {
      "jurisdiction": "United States",
      "identifier": "GRN 000091",
@@ -15154,7 +15154,7 @@
    {
     "id": "fda-grn-945/approval",
     "field": "approval",
-    "value": "FDA had no questions about the GRAS conclusion for fungal protein from F. venenatum",
+    "value": "FDA released a “no questions letter” on the GRAS conclusion for fungal protein from F. venenatum",
     "record": {
      "jurisdiction": "United States",
      "identifier": "GRN 000945",
@@ -15322,7 +15322,7 @@
    {
     "id": "quorn-mince-2026/product",
     "field": "product",
-    "value": "Quorn Vegetarian Mince: 91% mycoprotein. Label per 100 g: 431 kJ / 103 kcal, fat 1.7 g (saturates 0.3 g), carbohydrate 2.6 g (sugars 0.3 g), fibre 6.9 g, protein 16 g, salt 0.11 g.",
+    "value": "Quorn Vegetarian Mince: 91% mycoprotein, 16 g protein per 100 g",
     "record": {
      "company": "Quorn Foods (Marlow Foods Ltd)",
      "product_type": "mince, frozen and chilled; vegetarian (contains egg white)",
@@ -15335,7 +15335,7 @@
    {
     "id": "quorn-vegan-pieces-2026/product",
     "field": "product",
-    "value": "Quorn Vegan Chicken Pieces: 89% mycoprotein. Label per 100 g: 395 kJ / 94 kcal, fat 1.4 g (saturates 0.5 g), carbohydrate 2.1 g (sugars 0.1 g), fibre 6.9 g, protein 15 g, salt 0.4 g.",
+    "value": "Quorn Vegan Chicken Pieces: 89% mycoprotein, 15 g protein per 100 g",
     "record": {
      "company": "Quorn Foods (Marlow Foods Ltd)",
      "product_type": "chicken-style pieces, frozen; vegan",
@@ -18943,7 +18943,7 @@
    {
     "id": "eu-hericium-2025/fruiting-body-not-novel",
     "field": "regulatory_note",
-    "value": "The fruiting body is not a novel food in the EU, because it was eaten there to a significant degree before 15 May 1997",
+    "value": "The mushroom itself is not a novel food in the EU; it was eaten there to a significant degree before 15 May 1997",
     "record": {
      "jurisdiction": "European Union",
      "identifier": "Consultation under Article 4(2), Finland; the document carries no number",
@@ -18958,7 +18958,7 @@
    {
     "id": "fda-grn-1124/grn-1124",
     "field": "regulatory_note",
-    "value": "β-Glucans from H. erinaceus strain BCRC 35669: FDA stopped evaluating the notice at the company's request",
+    "value": "FDA stopped evaluating the notice on β-glucans from strain BCRC 35669 at the company's request",
     "record": {
      "jurisdiction": "United States",
      "identifier": "GRN 001124",
@@ -19002,7 +19002,7 @@
    {
     "id": "gao-2025-extrusion/octenol",
     "field": "aroma_compound",
-    "value": "1-Octen-3-ol, mushroom flavour, made up a larger share of the smell in the extrudate with 20% lion's mane powder than in the one without: relative odour activity value 18.043 against 2.874, where the strongest compound in each sample is set to 100",
+    "value": "1-Octen-3-ol (mushroom): relative odour activity value 18.043 in the extrudate with 20% lion's mane powder and 2.874 without it, where the strongest compound in each sample is 100",
     "record": {
      "material": "test_product",
      "method": "HS-SPME-GC-MS; relative odour activity value"
@@ -19305,7 +19305,7 @@
    {
     "id": "marcello-2024/soaking",
     "field": "flavour",
-    "value": "The mushroom was soaked in warm water to reduce a bitter flavour that the authors put down to its age, about 12–18 months after planting",
+    "value": "Soaked in warm water to reduce a bitter flavour that the authors put down to age, about 12–18 months after planting",
     "record": {
      "material": "fruiting_body",
      "how_judged": "stated by the authors as a preparation step, not tested"
@@ -19388,7 +19388,7 @@
    {
     "id": "sholyavei-2020/vanilla",
     "field": "flavour",
-    "value": "The dry powder of four of the five clumping genotypes, He-101, He-104, He-108 and He-109, smelled of vanilla; the fifth, He-107, smelled of spice and vanilla",
+    "value": "Of the five clumping genotypes, dry powder of He-101, He-104, He-108 and He-109 smelled of vanilla, and He-107 of spice and vanilla",
     "record": {
      "material": "fruiting_body",
      "how_judged": "smelled and compared from memory; the paper does not say by whom"
@@ -19425,7 +19425,7 @@
    {
     "id": "stpierre-2026/omni-steak",
     "field": "product",
-    "value": "Lion's Mane Mushroom Steak, with lion's mane as the second ingredient after water",
+    "value": "Lion's Mane Mushroom Steak. Lion's mane is the second ingredient after water",
     "record": {
      "company": "OMNI, New York",
      "product_type": "whole-cut style mushroom steak",
@@ -21268,7 +21268,7 @@
     "record": {
      "method": "5'-nucleotides by the method of Tsai et al. (2007); equivalent umami concentration calculated with the equation of Yamaguchi et al. (1971), not tasted",
      "sample": "Small fresh good-grade shiitake from a mushroom farm in Nantou, Taiwan; caps, fresh",
-     "caution": "The umami score is worked out from chemistry. Nobody tasted these samples."
+     "caution": "The umami score is worked out from chemistry. Not tasted."
     },
     "rows": [
      {
@@ -21374,7 +21374,7 @@
     "record": {
      "method": "5'-nucleotides by the method of Tsai et al. (2007); equivalent umami concentration calculated with the equation of Yamaguchi et al. (1971), not tasted",
      "sample": "Small fresh good-grade shiitake from a mushroom farm in Nantou, Taiwan; caps, blanched 5 min in boiling water",
-     "caution": "The umami score is worked out from chemistry. Nobody tasted these samples."
+     "caution": "The umami score is worked out from chemistry. Not tasted."
     },
     "rows": [
      {
@@ -21685,7 +21685,7 @@
     "record": {
      "method": "5'-nucleotides by the method of Tsai et al. (2007); equivalent umami concentration calculated with the equation of Yamaguchi et al. (1971), not tasted",
      "sample": "Small fresh good-grade shiitake from a mushroom farm in Nantou, Taiwan; stems (stipes), fresh",
-     "caution": "The umami score is worked out from chemistry. Nobody tasted these samples."
+     "caution": "The umami score is worked out from chemistry. Not tasted."
     },
     "rows": [
      {
@@ -21791,7 +21791,7 @@
     "record": {
      "method": "5'-nucleotides by the method of Tsai et al. (2007); equivalent umami concentration calculated with the equation of Yamaguchi et al. (1971), not tasted",
      "sample": "Small fresh good-grade shiitake from a mushroom farm in Nantou, Taiwan; stems (stipes), blanched 5 min in boiling water",
-     "caution": "The umami score is worked out from chemistry. Nobody tasted these samples."
+     "caution": "The umami score is worked out from chemistry. Not tasted."
     },
     "rows": [
      {
@@ -22352,7 +22352,7 @@
      "strain_or_product": "L. edodes mycelium grown by submerged fermentation, supplied wet by Ohsooup Co., Ltd., Korea",
      "protein_method": "not stated for the mycelium",
      "nitrogen_factor": "not stated",
-     "caution": "Wet mycelium, 81% water. The paper does not say how protein was counted."
+     "caution": "Wet mycelium, 81% water. How protein was counted is not stated."
     },
     "rows": [
      {
@@ -23189,7 +23189,7 @@
    {
     "id": "eu-2017/mycelial-extract",
     "field": "approval",
-    "value": "A water extract of shiitake mycelium, authorised as a novel food in the EU in small amounts; it is 98% water and holds almost no protein",
+    "value": "Water extract of shiitake mycelium (98% water, almost no protein), authorised as a novel food in small amounts",
     "record": {
      "jurisdiction": "European Union",
      "identifier": "Regulation (EU) 2017/2470, Annex, Tables 1 and 2",
@@ -23205,7 +23205,7 @@
    {
     "id": "eu-2023/fermented-protein",
     "field": "approval",
-    "value": "Pea and rice protein fermented by shiitake mycelium, authorised as a novel food in the EU; this is not an approval of shiitake protein",
+    "value": "Pea and rice protein fermented by shiitake mycelium, authorised as a novel food",
     "record": {
      "jurisdiction": "European Union",
      "identifier": "Regulation (EU) 2023/6",
@@ -23221,7 +23221,7 @@
    {
     "id": "fable-faq-2026/stems",
     "field": "product",
-    "value": "Fable range: made from upcycled shiitake stems, which the maker says have a firmer texture than the cap",
+    "value": "Fable range, made from upcycled shiitake stems; the maker says they are firmer than the cap",
     "record": {
      "company": "Fable Food Co",
      "product_type": "mushroom products based on shiitake stems",
@@ -23248,7 +23248,7 @@
    {
     "id": "fda-grn-1125/grn-1125",
     "field": "approval",
-    "value": "FDA had no questions about pea protein fermented by shiitake mycelium, including up to 30% in meat analogues; this does not cover shiitake protein",
+    "value": "FDA released a “no questions letter” on the GRAS conclusion for pea protein fermented by shiitake mycelium, including up to 30% in meat analogues",
     "record": {
      "jurisdiction": "United States",
      "identifier": "GRN 001125",
@@ -23264,7 +23264,7 @@
    {
     "id": "fda-grn-848/grn-848",
     "field": "approval",
-    "value": "FDA had no questions about pea and rice protein fermented by shiitake mycelium; this does not cover shiitake protein",
+    "value": "FDA released a “no questions letter” on the GRAS conclusion for pea and rice protein fermented by shiitake mycelium",
     "record": {
      "jurisdiction": "United States",
      "identifier": "GRN 000848",
@@ -23292,7 +23292,7 @@
    {
     "id": "fsanz-2025/processing-aid",
     "field": "approval",
-    "value": "Shiitake mycelium culture, approved as a processing aid to ferment pea and rice protein, not as a food in its own right",
+    "value": "Shiitake mycelium culture, approved as a processing aid to ferment pea and rice protein",
     "record": {
      "jurisdiction": "Australia and New Zealand",
      "identifier": "Application A1279",
@@ -23308,7 +23308,7 @@
    {
     "id": "fsanz-2025/past-use",
     "field": "regulatory_note",
-    "value": "The regulator says the shiitake fruiting body has a long history of safe use as food",
+    "value": "The shiitake fruiting body has a long history of safe use as food",
     "record": {
      "jurisdiction": "Australia and New Zealand",
      "identifier": "Application A1279",
@@ -23442,7 +23442,7 @@
    {
     "id": "guo-2023/other-sulphur",
     "field": "aroma_compound",
-    "value": "Dimethyl disulfide, dimethyl trisulfide and 1,2,4-trithiolane: besides lenthionine, the sulphur compounds the authors say dominate, in proportions that differ by tissue and strain",
+    "value": "Dimethyl disulfide, dimethyl trisulfide and 1,2,4-trithiolane: the dominant sulphur compounds besides lenthionine; proportions differ by tissue and strain",
     "record": {
      "material": "fruiting_body",
      "method": "SPME and GC-MS on fresh homogenised tissue held at 55 °C for 1 h"
@@ -23512,7 +23512,7 @@
    {
     "id": "nette-2026/heat",
     "field": "safety_note",
-    "value": "The authors advise avoiding shiitake or cooking it at high temperature: they say lentinan is deactivated above 145 °C",
+    "value": "To prevent the rash, the authors advise cooking shiitake at high temperature or avoiding it: they say lentinan is deactivated above 145 °C",
     "record": {
      "material": "fruiting_body",
      "caution": "145 °C is hotter than boiling water, so this does not show that boiled shiitake is safe from the rash."
@@ -25153,7 +25153,7 @@
    {
     "id": "bmc-rhiza-2026/product",
     "field": "product",
-    "value": "Rhiza, a mycelium ingredient sold to food companies, not to shoppers. Rhiza Pro is a powder and Rhiza Tex comes in chunks. The maker names Oshi's plant-based salmon as a product that uses it.",
+    "value": "Rhiza, a mycelium ingredient: Rhiza Pro is a powder, Rhiza Tex comes in chunks. The maker names Oshi's plant-based salmon as a product that uses it",
     "record": {
      "company": "BMC Ingredients (The Better Meat Co.)",
      "product_type": "mycelium ingredient, powder and chunks",
@@ -25237,7 +25237,7 @@
    {
     "id": "fda-grn-1117/approval",
     "field": "approval",
-    "value": "FDA had no questions about the maker's conclusion that fungal protein from N. crassa Bstr 26 is GRAS, at up to 90% in plant-based meat alternatives and up to 50% in ground, minced or chopped meat, poultry and seafood and in dairy analogs",
+    "value": "FDA released a “no questions letter” on the maker's conclusion that fungal protein from N. crassa Bstr 26 is GRAS, at up to 90% in plant-based meat alternatives and up to 50% in ground, minced or chopped meat, poultry and seafood and in dairy analogs",
     "record": {
      "jurisdiction": "United States",
      "identifier": "GRN 001117",
@@ -26239,7 +26239,7 @@
      "strain_or_product": "PEKILO, P. variotii KCL-24, Enifer (pet food trial material; growth medium not stated)",
      "protein_method": "not stated: manufacturer's data (Enifer)",
      "nitrogen_factor": "not stated",
-     "caution": "These are the maker's own figures for pet food trial material, and neither the growth medium nor the way protein was counted is stated."
+     "caution": "Maker's own figures for pet food trial material, and neither the growth medium nor the way protein was counted is stated."
     },
     "rows": [
      {
@@ -26290,7 +26290,7 @@
     "record": {
      "strain_or_product": "PEKILO, P. variotii KCL-24, Enifer (pet food trial material; growth medium not stated)",
      "hydrolysis_method": "not stated: manufacturer's data (Enifer)",
-     "caution": "These are the maker's own figures for pet food trial material, and the growth medium is not stated."
+     "caution": "Maker's own figures for pet food trial material, and the growth medium is not stated."
     },
     "rows": [
      {
@@ -26417,7 +26417,7 @@
      "digestibility_method": "apparent total tract digestibility, total faecal collection, substitution method with 20 % test ingredient",
      "subjects": "adult Beagle dogs, six per diet, a pet food trial",
      "funding": "FS Fueling Sustainability",
-     "caution": "Measured in Beagle dogs given pet food, not in people and not on a human food."
+     "caution": "Measured in Beagle dogs given pet food, not in people or on a human food."
     },
     "rows": [
      {
@@ -26482,7 +26482,7 @@
      "digestibility_method": "apparent digestibility of crude protein, 30 % test ingredient in a reference diet, titanium dioxide marker",
      "subjects": "rainbow trout (Oncorhynchus mykiss), a feed trial",
      "funding": "NORDICFEED (FORMAS, NORDFORSK); Kamprad Family Foundation; ForestFeed (VINNOVA)",
-     "caution": "Measured in rainbow trout given fish feed, not in people and not on a human food."
+     "caution": "Measured in rainbow trout given fish feed, not in people or on a human food."
     },
     "rows": [
      {
@@ -26829,7 +26829,7 @@
      "digestibility_method": "INFOGEST 2.0 static model; degree of protein hydrolysis after the intestinal phase, by free amino groups (OPA)",
      "subjects": "in vitro, three replicates",
      "funding": "Ministry of Agriculture and Forestry of Finland; Academy of Finland; Jane and Aatos Erkko Foundation",
-     "caution": "Protein breakdown in a test tube, not digestion in people; the same paper's abstract gives 60 to 75 % for its fungal samples, and heating lowered this result."
+     "caution": "In vitro, not digestion in people; the same paper's abstract gives 60 to 75 % for its fungal samples, and heating lowered this result."
     },
     "rows": [
      {
@@ -26854,7 +26854,7 @@
      "digestibility_method": "INFOGEST 2.0 static model; degree of protein hydrolysis after the intestinal phase, by free amino groups (OPA)",
      "subjects": "in vitro, three replicates",
      "funding": "Ministry of Agriculture and Forestry of Finland; Academy of Finland; Jane and Aatos Erkko Foundation",
-     "caution": "Protein breakdown in a test tube, not digestion in people; the unheated sample reached 77 % in the same test."
+     "caution": "In vitro, not digestion in people; the unheated sample reached 77 % in the same test."
     },
     "rows": [
      {
@@ -26879,7 +26879,7 @@
      "digestibility_method": "INFOGEST 2.0 static model; degree of protein hydrolysis after the intestinal phase, by free amino groups (OPA)",
      "subjects": "in vitro, three replicates",
      "funding": "Ministry of Agriculture and Forestry of Finland; Academy of Finland; Jane and Aatos Erkko Foundation",
-     "caution": "Protein breakdown in a test tube, not digestion in people; the unheated sample reached 77 % in the same test."
+     "caution": "In vitro, not digestion in people; the unheated sample reached 77 % in the same test."
     },
     "rows": [
      {
@@ -27091,7 +27091,7 @@
      "digestibility_method": "apparent digestibility coefficient of crude protein, 70:30 substitution, chromium marker",
      "subjects": "juvenile whiteleg shrimp (Penaeus vannamei), a feed trial",
      "funding": "FS Indústria de Biocombustíveis Ltda.",
-     "caution": "Measured in whiteleg shrimp given shrimp feed, not in people and not on a human food; the study's funder made the ingredient."
+     "caution": "Measured in whiteleg shrimp given shrimp feed, not in people or on a human food; the study's funder made the ingredient."
     },
     "rows": [
      {
@@ -27138,14 +27138,14 @@
    {
     "id": "acnfp-2026/pending",
     "field": "regulatory_note",
-    "value": "UK novel food application still under review: the committee asked the applicant for more information and gave no approval",
+    "value": "Novel food application under review. The committee asked the applicant for more information and gave no approval",
     "record": {
      "jurisdiction": "United Kingdom",
      "identifier": "RP2305 (ACNFP/178/01)",
      "date": "16 and 17 September 2026",
      "outcome_words": "Action: The Secretariat to seek further information from the applicant and update the draft Committee Advice Document.",
      "strain_or_product": "Dried biomass of Paecilomyces variotii KCL-24",
-     "caution": "This is an application under review, not a food approval."
+     "caution": "An application under review, not a food approval."
     },
     "quote": "An application for dried biomass of Paecilomyces variotii KCL-24, manufactured using a continuous fermentation process and intended for use as an ingredient in a range of foods, was considered by the Committee for the first time.",
     "locator": "Item 5",
@@ -27154,14 +27154,14 @@
    {
     "id": "acnfp-2026/feedstock",
     "field": "regulatory_note",
-    "value": "The UK committee noted that composition differed between products made with different food-grade carbon sources, and asked whether this is one novel food or two",
+    "value": "The committee noted that composition differed between products made with different food-grade carbon sources, and asked whether this is one novel food or two",
     "record": {
      "jurisdiction": "United Kingdom",
      "identifier": "RP2305 (ACNFP/178/01)",
      "date": "16 and 17 September 2026",
      "outcome_words": "requested clarification on the representativeness of the supporting safety dataset",
      "strain_or_product": "Dried biomass of Paecilomyces variotii KCL-24",
-     "caution": "This is a question raised during review, not a food approval; it means that figures from one growth medium may not hold for another."
+     "caution": "A question raised during review, not an approval. Figures from one growth medium may not hold for another."
     },
     "quote": "The Committee noted uncertainty regarding the identity and characterisation of the novel food, given the compositional differences observed between products manufactured using different food-grade carbon sources. Members questioned whether these differences indicate the presence of a single novel food with variable composition, or whether they represent two distinct novel foods",
     "locator": "Item 5",
@@ -27173,7 +27173,7 @@
     "value": "The UK committee asked how reported pathogenicity, allergenicity and mycotoxin production by the organism are monitored and controlled during manufacture",
     "record": {
      "material": "biomass_ingredient, dried biomass of P. variotii KCL-24",
-     "caution": "The committee was asking for information; it did not conclude that the ingredient is harmful or that it is safe."
+     "caution": "A request for information. The committee did not conclude that it is harmful or safe."
     },
     "quote": "Members also discussed the reported pathogenicity, allergenicity and mycotoxin-producing capacity of the production organism and requested further information on the measures in place to monitor and control these hazards during manufacture.",
     "locator": "Item 5",
@@ -27196,10 +27196,10 @@
    {
     "id": "desouza-2026/mycotoxins",
     "field": "safety_note",
-    "value": "The maker's own data for this ingredient list fumonisins (B1 + B2) at 520 mcg/kg, deoxynivalenol at 150 mcg/kg and ochratoxin at 2.01 mcg/kg dry matter; aflatoxins, T-2 toxin and zearalenone were below the limit of quantification",
+    "value": "Maker's data, per kg of dry matter: fumonisins (B1 + B2) 520 mcg, deoxynivalenol 150 mcg, ochratoxin 2.01 mcg; aflatoxins, T-2 toxin and zearalenone below the limit of quantification",
     "record": {
      "material": "biomass_ingredient, PEKILO (Enifer), manufacturer's data",
-     "caution": "These are the maker's own figures, and viriditoxin, the toxin this species is known to make in laboratory cultures, is not on the list."
+     "caution": "Maker's own figures, and viriditoxin, the toxin this species is known to make in laboratory cultures, is not on the list."
     },
     "quote": "Total aflatoxins (B1 + B2 + G1 + G2) <2.00 (LQ2) | Fumonisins (B1 + B2) 520.00 | Deoxynivalenol 150.00 | Ochratoxin 2.01 | Trichothecenes (T-2) <25.00 (LQ2) | Zearalenone <20.00 (LQ2) … 1 Manufacturer’s data (Enifer, Espoo, Finland). 2 LQ, Limit of quantification.",
     "locator": "Table 3, mycotoxin rows and footnote 1",
@@ -27208,12 +27208,12 @@
    {
     "id": "enifer-2026/product",
     "field": "product",
-    "value": "PEKILO, a P. variotii mycoprotein, is available for pet food in Europe; its food use is still going through approvals",
+    "value": "PEKILO, available for pet food in Europe; its food use is still going through approvals",
     "record": {
      "company": "Enifer",
      "product_type": "ingredient for pet food makers",
      "date_read": "2026-12-23",
-     "caution": "This is an ingredient sold to pet food makers, not a food for people."
+     "caution": "An ingredient sold to pet food makers, not a food for people."
     },
     "quote": "PEKILO® is currently available for pet food applications in Europe, where it is listed in the EU feed catalogue. For food applications, PEKILO® is undergoing regulatory approvals.",
     "locator": "In which markets is PEKILO® available?",
@@ -27229,7 +27229,7 @@
      "date": "01/09/2022",
      "outcome_words": "Biomass of Paecilomyces variotii is novel food.",
      "strain_or_product": "Biomass of Paecilomyces variotii",
-     "caution": "Novel food status means the biomass needs authorisation before it can be sold as food in the EU; it is not an approval."
+     "caution": "Needs authorisation before it can be sold as food in the EU."
     },
     "quote": "the biomass of Paecilomyces variotii fungus has not been used for human consumption in the EU before 15 May 1997, but only as feed.",
     "locator": "Reasons statement and conclusion",
@@ -27251,14 +27251,14 @@
    {
     "id": "eu-paecilomyces-2024/pending",
     "field": "regulatory_note",
-    "value": "Application to authorise dry biomass of P. variotii KCL-24 as a novel food, listed by the European Commission as ongoing; not an approval",
+    "value": "Application to authorise dry biomass of P. variotii KCL-24 as a novel food, listed by the European Commission as ongoing",
     "record": {
      "jurisdiction": "European Union",
      "identifier": "2024/30790 (in the file name)",
      "date": "not stated",
      "outcome_words": "The novel food application concerns the authorisation of a dry biomass of Paecilomyces variotii KCL-24.",
      "strain_or_product": "Dry biomass of Paecilomyces variotii KCL-24, EniferBio Oy",
-     "caution": "This is the applicant's own summary of a pending application, not a food approval."
+     "caution": "The applicant's own summary of a pending application, not a food approval."
     },
     "quote": "The novel food application concerns the authorisation of a dry biomass of Paecilomyces variotii KCL-24.",
     "locator": "p. 1",
@@ -27402,7 +27402,7 @@
     "record": {
      "reference_pattern": "FAO 2011 requirement pattern; age group not stated",
      "material": "biomass_ingredient",
-     "caution": "This is not a PDCAAS: it leaves out digestibility, the age group is not stated, and protein was counted as the sum of amino acids, which gives higher scores than protein counted from nitrogen."
+     "caution": "Not a PDCAAS: it leaves out digestibility, the age group is not stated, and protein was counted as the sum of amino acids, which gives higher scores than protein counted from nitrogen."
     },
     "quote": "Considering that these samples had good AA scores (>1, except for Trp in Myco-Rhizopus)",
     "locator": "Section 3.3; scores in Table 1",
@@ -27446,7 +27446,7 @@
     "value": "All investigated isolates made viriditoxin; whether it is also made in food is unknown",
     "record": {
      "material": "mycelium, laboratory cultures of B. spectabilis (P. variotii) isolates",
-     "caution": "Found in laboratory cultures; this study did not test the dried food ingredient, so it does not show whether the ingredient contains the toxin."
+     "caution": "Found in laboratory cultures; the study did not test the dried food ingredient."
     },
     "quote": "The extrolite viriditoxin was produced by all investigated isolates. Whether this extrolite is also produced in foodstuffs is unknown.",
     "locator": "Taxonomy, Byssochlamys spectabilis, notes",
@@ -27477,10 +27477,10 @@
    {
     "id": "sprute-2021/infections",
     "field": "safety_note",
-    "value": "An analysis of registry and published cases found 59 invasive infections; the main background factors included indwelling devices (49.2 %) and blood disease or cancer (32.2 %), and overall mortality was 28.8 %",
+    "value": "59 invasive infections in registry and published cases, with overall mortality of 28.8 %. The main background factors included indwelling devices (49.2 %) and blood disease or cancer (32.2 %)",
     "record": {
      "material": "living fungus in patients, not a food",
-     "caution": "These patients were infected by the living fungus; the study did not look at eating the dried ingredient and says nothing about its safety either way."
+     "caution": "Infections by the living fungus. The study did not look at eating the dried ingredient."
     },
     "quote": "We identified 59 cases with P. variotii infection. Main baseline factors were presence of indwelling devices in 29 cases (49.2%), particularly peritoneal catheters (33.9%) and prosthetic heart valves (10.2%), haematological or oncological diseases in 19 (32.2%), major surgery in 11 (18.6%), and diabetes mellitus in 10 cases (16.9%). … Overall mortality was 28.8% and death was attributed to P. variotii in 10 cases.",
     "locator": "Abstract",
@@ -27492,7 +27492,7 @@
     "value": "Strains CBS 101075 and CBS 144490 make viriditoxin, and deleting the gene vdtA stopped it",
     "record": {
      "material": "mycelium, laboratory cultures of CBS 101075 and CBS 144490",
-     "caution": "Found in laboratory cultures of two research strains; this study did not test the dried food ingredient, so it does not show whether the ingredient contains the toxin."
+     "caution": "Found in laboratory cultures of two research strains; the study did not test the dried food ingredient."
     },
     "quote": "The deletion of vdtA, in both P. variotii strains CBS 101075 and CBS 144490, abolished the production of 1 and related derivatives 2 and 3 in the culture filtrates of the strains",
     "locator": "Results",
@@ -27501,14 +27501,14 @@
    {
     "id": "vagsholm-2026/feed-approvals",
     "field": "regulatory_note",
-    "value": "Approved as an animal feed ingredient in Finland in 1971, Czechoslovakia in 1978 and Sweden in 1981; feed, not food",
+    "value": "Approved as an animal feed ingredient in Finland in 1971, Czechoslovakia in 1978 and Sweden in 1981",
     "record": {
      "jurisdiction": "Finland, Czechoslovakia, Sweden",
      "identifier": "not stated",
      "date": "1971, 1978, 1981",
      "outcome_words": "approved for use as an animal feed ingredient",
      "strain_or_product": "PEKILO",
-     "caution": "These approvals were for animal feed, not food, and are reported here by a later paper, not by the regulators."
+     "caution": "Animal feed only, as reported by a later paper."
     },
     "quote": "PEKILO® was approved for use as an animal feed ingredient by Finland in 1971, Czechoslovakia in 1978 and Sweden in 1981.",
     "locator": "Section 'PEKILO® as example'",
@@ -27517,14 +27517,14 @@
    {
     "id": "vagsholm-2026/feed-catalogue",
     "field": "regulatory_note",
-    "value": "PEKILO has been in the EU catalogue of feed materials since July 2022; this covers animal feed, not food",
+    "value": "PEKILO has been in the EU catalogue of feed materials since July 2022",
     "record": {
      "jurisdiction": "European Union",
      "identifier": "Commission Regulation (EU) 2022/1104",
      "date": "July 2022",
      "outcome_words": "entered the EU feed materials catalogue",
      "strain_or_product": "PEKILO",
-     "caution": "This is a listing for animal feed, not a food approval."
+     "caution": "Animal feed only, not food."
     },
     "quote": "PEKILO® entered the EU feed materials catalogue in July 2022, Commission Regulation (EU) 2022/1104, amending Regulation (EU) No 68/2013",
     "locator": "Section 'PEKILO® as example'",
@@ -27536,7 +27536,7 @@
     "value": "P. variotii is not on EFSA's list of organisms presumed safe, because data on its toxic effects are limited",
     "record": {
      "material": "the species",
-     "caution": "Not being on this list is neither a finding of harm nor a clearance of the dried ingredient."
+     "caution": "Absence from the list is neither a finding of harm nor a clearance."
     },
     "quote": "P. variotii is not listed in EFSA’s Qualified Presumption of Safety (QPS) list (EFSA BIOHAZ Panel, 2024; EFSA BIOHAZ Panel, 2026), due to limited data on toxicological effects.",
     "locator": "Section 'Safety concerns'",
@@ -28272,7 +28272,7 @@
      "strain_or_product": "Wild P. eryngii species-complex, Kurdistan, Iran; variety not named by the authors",
      "conditions": "wild, with Prangos, Pimpinella and Ferula",
      "method": "light microscope for basidia; ranges over 14 wild populations",
-     "caution": "These are wild mushrooms from several host plants with no variety named, so the sizes do not describe the cultivated king oyster."
+     "caution": "Wild mushrooms from several host plants with no variety named, so the sizes do not describe the cultivated king oyster."
     },
     "rows": [
      {
@@ -29053,7 +29053,7 @@
      "instrument": "TA.XT plus texture analyser, Stable Micro Systems",
      "test_settings": "cylinder probe; pre-test 2.0, test 1.0, post-test 2.0 mm/s",
      "comparison_samples": "pork tenderloin and chicken breast cooked the same way (hardness 22,038 and 18,570 g), and mycelium of six other mushrooms",
-     "caution": "This is a pressed, baked block of mycelium, not a mushroom, and the results varied widely (hardness 5,668 ± 3,109 g)."
+     "caution": "A pressed, baked block of mycelium, not a mushroom, and the results varied widely (hardness 5,668 ± 3,109 g)."
     },
     "rows": [
      {
@@ -29086,7 +29086,7 @@
      "digestibility_method": "in vitro, pepsin only, 2 h at 37 °C; protein by ninhydrin",
      "subjects": "none",
      "funding": "Dong-Eui University Grant",
-     "caution": "This is a test-tube result with one enzyme, pepsin, and cannot be used to work out a PDCAAS or DIAAS."
+     "caution": "A test-tube result with one enzyme, pepsin, and cannot be used to work out a PDCAAS or DIAAS."
     },
     "rows": [
      {
@@ -29949,7 +29949,7 @@
    {
     "id": "aesan-2019-eryngii/mushroom-history",
     "field": "regulatory_note",
-    "value": "The same document says the mushroom itself (the fruiting body) was already eaten in the EU, safely and to a significant extent, before May 1997",
+    "value": "The mushroom itself was eaten in the EU, safely and to a significant extent, before May 1997",
     "record": {
      "jurisdiction": "European Union",
      "identifier": "Ref. Ares(2019)6700914",
@@ -30014,12 +30014,12 @@
    {
     "id": "florence-2026/frozen-king-oyster",
     "field": "product",
-    "value": "Frozen Pleurotus eryngii for food makers, whole, sliced or diced, in 5 kg and 10 kg cartons; buyers must ask the seller for prices",
+    "value": "Frozen Pleurotus eryngii for food makers, whole, sliced or diced, in 5 kg and 10 kg cartons; price on request",
     "record": {
      "company": "Florence",
      "product_type": "individually frozen mushroom, sold in bulk as an ingredient",
      "date_read": "2026-12-23",
-     "caution": "This is plain frozen mushroom sold as an ingredient, not a finished protein food such as a meat analogue."
+     "caution": "Plain frozen mushroom sold as an ingredient, not a finished protein food such as a meat analogue."
     },
     "quote": "Premium Frozen Pleurotus Eryngii (King Oyster Mushrooms) for Culinary Versatility … Available in sliced, diced, or whole formats … Choose from 5kg/10kg bulk cartons for large-scale production or retail-ready resealable packs … Contact us for competitive pricing, MOQs, and tailored logistics solutions.",
     "locator": "Product description",
@@ -30105,7 +30105,7 @@
    {
     "id": "janiszewska-2025/cooked-hardness",
     "field": "texture_note",
-    "value": "Hardness fell by about 60% with blanching (80 °C, 30 s), about 50% with steaming (25 min) and nearly 84% with sous-vide (60 °C, 60 min). The text does not name the sample these are compared with",
+    "value": "Hardness fell by about 60% with blanching (80 °C, 30 s), about 50% with steaming (25 min) and nearly 84% with sous-vide (60 °C, 60 min). The comparison sample is not named",
     "record": {
      "material": "fruiting body, 5 mm slices; cap or stem not stated",
      "how_judged": "texture profile analysis, TA.XT2i, 75 mm flat probe, two compressions to 50% of height, 10 slices"
@@ -30117,7 +30117,7 @@
    {
     "id": "janiszewska-2025/cooked-chewiness",
     "field": "texture_note",
-    "value": "Chewiness fell by 44 to 53% with blanching and steaming, and by 72% with sous-vide. The text does not name the sample these are compared with",
+    "value": "Chewiness fell by 44 to 53% with blanching and steaming, and by 72% with sous-vide. The comparison sample is not named",
     "record": {
      "material": "fruiting body, 5 mm slices; cap or stem not stated",
      "how_judged": "texture profile analysis, TA.XT2i, 75 mm flat probe, two compressions to 50% of height, 10 slices"
@@ -34308,7 +34308,7 @@
      "strain_or_product": "Pleurotus sajor-caju, spawn from the All India Coordinated Mushroom Improvement Project, Pune; grown on paddy straw",
      "protein_method": "crude protein, Shashirekha et al. (2002)",
      "nitrogen_factor": "not stated",
-     "caution": "Printed as \"Pleurotus sajor-caju\", a growers' name for this species; the species was not tested. The factor that turns nitrogen into protein is not given, and the carbohydrate includes fibre."
+     "caution": "Mushroom named “Pleurotus sajor-caju” in the paper; species not tested. Nitrogen factor not stated. Carbohydrate includes fibre."
     },
     "rows": [
      {
@@ -34352,7 +34352,7 @@
      "strain_or_product": "Pleurotus sajor-caju, spawn from the All India Coordinated Mushroom Improvement Project, Pune; grown on paddy straw",
      "protein_method": "not applicable, moisture only",
      "nitrogen_factor": "not stated",
-     "caution": "Printed as \"Pleurotus sajor-caju\", a growers' name for this species; the species was not tested."
+     "caution": "Mushroom named “Pleurotus sajor-caju” in the paper; species not tested."
     },
     "rows": [
      {
@@ -34745,7 +34745,7 @@
      "instrument": "TA-XT Plus (Stable Micro Systems)",
      "test_settings": "compression, 36 mm cylindrical probe (P.75), 4 mm; otherwise as the maker's instructions",
      "comparison_samples": "a commercial chicken nugget and four mushroom stem nuggets",
-     "caution": "Also holds chickpea flour and textured vegetable protein. The cm printed for springiness cannot be right, so compare only within this study. Mushroom printed as \"Pleurotus sajor-caju\", a growers' name for this species; the species was not tested."
+     "caution": "Also holds chickpea flour and textured vegetable protein. The cm printed for springiness cannot be right, so compare only within this study. Mushroom named “Pleurotus sajor-caju” in the paper; species not tested."
     },
     "rows": [
      {
@@ -34786,7 +34786,7 @@
      "instrument": "TA-XT Plus (Stable Micro Systems)",
      "test_settings": "compression, 36 mm cylindrical probe (P.75), 4 mm; otherwise as the maker's instructions",
      "comparison_samples": "a commercial chicken nugget and four mushroom stem nuggets",
-     "caution": "Also holds chickpea flour and textured vegetable protein. The cm printed for springiness cannot be right, so compare only within this study. Mushroom printed as \"Pleurotus sajor-caju\", a growers' name for this species; the species was not tested."
+     "caution": "Also holds chickpea flour and textured vegetable protein. The cm printed for springiness cannot be right, so compare only within this study. Mushroom named “Pleurotus sajor-caju” in the paper; species not tested."
     },
     "rows": [
      {
@@ -34827,7 +34827,7 @@
      "instrument": "TA-XT Plus (Stable Micro Systems)",
      "test_settings": "compression, 36 mm cylindrical probe (P.75), 4 mm; otherwise as the maker's instructions",
      "comparison_samples": "a commercial chicken nugget and four mushroom stem nuggets",
-     "caution": "Also holds chickpea flour and textured vegetable protein. The cm printed for springiness cannot be right, so compare only within this study. Mushroom printed as \"Pleurotus sajor-caju\", a growers' name for this species; the species was not tested."
+     "caution": "Also holds chickpea flour and textured vegetable protein. The cm printed for springiness cannot be right, so compare only within this study. Mushroom named “Pleurotus sajor-caju” in the paper; species not tested."
     },
     "rows": [
      {
@@ -34868,7 +34868,7 @@
      "instrument": "TA-XT Plus (Stable Micro Systems)",
      "test_settings": "compression, 36 mm cylindrical probe (P.75), 4 mm; otherwise as the maker's instructions",
      "comparison_samples": "a commercial chicken nugget and four mushroom stem nuggets",
-     "caution": "Also holds chickpea flour and textured vegetable protein. The cm printed for springiness cannot be right, so compare only within this study. Mushroom printed as \"Pleurotus sajor-caju\", a growers' name for this species; the species was not tested."
+     "caution": "Also holds chickpea flour and textured vegetable protein. The cm printed for springiness cannot be right, so compare only within this study. Mushroom named “Pleurotus sajor-caju” in the paper; species not tested."
     },
     "rows": [
      {
@@ -34903,7 +34903,7 @@
      "protein_method": "Kjeldahl, AOAC",
      "nitrogen_factor": "not stated",
      "note": "Dried fruiting bodies; the row \"Moisture (g) (dry)\" shows the powder still held 9.50 g water per 100 g",
-     "caution": "One white strain from Tibet; the dried mushroom still held 9.50% water, and the paper does not give the factor that turns nitrogen into protein."
+     "caution": "One white strain from Tibet; the dried mushroom still held 9.50% water; nitrogen factor not stated."
     },
     "rows": [
      {
@@ -35093,7 +35093,7 @@
      "strain_or_product": "P. pulmonarius from spawn of NasAgro farm, Selangor, Malaysia, grown on rubberwood sawdust (PpS, control)",
      "protein_method": "Kjeldahl (section 2.5)",
      "nitrogen_factor": "not stated",
-     "caution": "The paper does not give the factor that turns nitrogen into protein, so do not rank this against other papers; on coconut waste the same spawn gave 223.30 mg/g."
+     "caution": "Nitrogen factor not stated, so not comparable with other papers; on coconut waste the same spawn gave 223.30 mg/g."
     },
     "rows": [
      {
@@ -35174,7 +35174,7 @@
      "strain_or_product": "P. pulmonarius from spawn of NasAgro farm, Selangor, Malaysia, grown on coconut waste (PpC)",
      "protein_method": "Kjeldahl (section 2.5)",
      "nitrogen_factor": "not stated",
-     "caution": "The paper does not give the factor that turns nitrogen into protein, so do not rank this against other papers; on rubberwood sawdust the same spawn gave 173.77 mg/g."
+     "caution": "Nitrogen factor not stated, so not comparable with other papers; on rubberwood sawdust the same spawn gave 173.77 mg/g."
     },
     "rows": [
      {
@@ -35255,7 +35255,7 @@
      "strain_or_product": "Pleurotus sajor-caju mushrooms bought at a fresh market in Bandu, Chiang Rai, Thailand",
      "protein_method": "Kjeldahl, AOAC 2019",
      "nitrogen_factor": "5.99",
-     "caution": "Bought at a market and printed as \"Pleurotus sajor-caju\", a growers' name for this species; the species was not tested. Protein uses a factor of 5.99, so it reads lower than with 6.25."
+     "caution": "Market sample named “Pleurotus sajor-caju” in the paper; species not tested. Protein uses a factor of 5.99, so it reads lower than with 6.25."
     },
     "rows": [
      {
@@ -35299,7 +35299,7 @@
      "strain_or_product": "Pleurotus sajor-caju mushrooms bought at a fresh market in Bandu, Chiang Rai, Thailand",
      "conditions": "bought at a market; 25 to 30 days old, 28 to 35 g",
      "method": "not stated",
-     "caution": "Bought at a market and printed as \"Pleurotus sajor-caju\", a growers' name for this species; the species was not tested. The paper does not say how many mushrooms were measured."
+     "caution": "Market sample named “Pleurotus sajor-caju” in the paper; species not tested. The paper does not say how many mushrooms were measured."
     },
     "rows": [
      {
@@ -35337,7 +35337,7 @@
      "scale_max": "9",
      "scale_words": "1 = extremely dislike, 9 = extremely like",
      "comparison_samples": "the mushroom mince, a commercial plant-based mince and pork mince, all cooked",
-     "caution": "Also holds soy protein isolate, wheat gluten and chickpea flour. Tasters were told a meat replacement was being developed, and liked pork more overall. Mushroom printed as \"Pleurotus sajor-caju\", a growers' name for this species; the species was not tested."
+     "caution": "Also holds soy protein isolate, wheat gluten and chickpea flour. Tasters were told a meat replacement was being developed, and liked pork more overall. Mushroom named “Pleurotus sajor-caju” in the paper; species not tested."
     },
     "rows": [
      {
@@ -35571,7 +35571,7 @@
      "scale_max": "9",
      "scale_words": "1 = extremely dislike, 9 = extremely like",
      "comparison_samples": "minces with mushroom to chickpea flour of 0:50, 12.5:37.5, 25:25, 37.5:12.5 and 50:0, and pork mince",
-     "caution": "Also holds soy protein isolate, wheat gluten and chickpea flour. Tasters were told a meat replacement was being developed, and gave pork 8.05 overall. Mushroom printed as \"Pleurotus sajor-caju\", a growers' name for this species; the species was not tested."
+     "caution": "Also holds soy protein isolate, wheat gluten and chickpea flour. Tasters were told a meat replacement was being developed, and gave pork 8.05 overall. Mushroom named “Pleurotus sajor-caju” in the paper; species not tested."
     },
     "rows": [
      {
@@ -35619,7 +35619,7 @@
      "scale_max": "9",
      "scale_words": "1 = extremely dislike, 9 = extremely like",
      "comparison_samples": "minces with mushroom to chickpea flour of 0:50, 12.5:37.5, 25:25, 37.5:12.5 and 50:0, and pork mince",
-     "caution": "Half mushroom, with soy protein isolate and wheat gluten. Tasters were told a meat replacement was being developed. Mushroom printed as \"Pleurotus sajor-caju\", a growers' name for this species; the species was not tested."
+     "caution": "Half mushroom, with soy protein isolate and wheat gluten. Tasters were told a meat replacement was being developed. Mushroom named “Pleurotus sajor-caju” in the paper; species not tested."
     },
     "rows": [
      {
@@ -35835,7 +35835,7 @@
      "instrument": "Texture Analyser TA-XT2 (Stable Micro Systems)",
      "test_settings": "compressed to 70% of original height, cylindrical probe of 10 cm diameter, 25 kg load, cross-head speed 20 cm/min",
      "comparison_samples": "chicken patties with 0, 25 and 50 % mushroom",
-     "caution": "A chicken patty with 13.5% mushroom, not a meat-free one; springiness did not differ significantly. Mushroom printed as \"Pleurotus sajor-caju\", a growers' name for this species; the species was not tested."
+     "caution": "A chicken patty with 13.5% mushroom, not a meat-free one; springiness did not differ significantly. Mushroom named “Pleurotus sajor-caju” in the paper; species not tested."
     },
     "rows": [
      {
@@ -35887,7 +35887,7 @@
      "instrument": "Texture Analyser TA-XT2 (Stable Micro Systems)",
      "test_settings": "compressed to 70% of original height, cylindrical probe of 10 cm diameter, 25 kg load, cross-head speed 20 cm/min",
      "comparison_samples": "chicken patties with 0, 25 and 50 % mushroom",
-     "caution": "Equal parts chicken and mushroom, not a meat-free patty; springiness did not differ significantly. Mushroom printed as \"Pleurotus sajor-caju\", a growers' name for this species; the species was not tested."
+     "caution": "Equal parts chicken and mushroom, not a meat-free patty; springiness did not differ significantly. Mushroom named “Pleurotus sajor-caju” in the paper; species not tested."
     },
     "rows": [
      {
@@ -35924,7 +35924,7 @@
      "strain_or_product": "fully-grown oyster mushroom (Pleurotus sajor-caju) supplied by the National Kenaf and Tobacco Board of Malaysia",
      "conditions": "fully grown; selected by size",
      "method": "not stated",
-     "caution": "Fully grown mushrooms picked out by size for a cooking study, so not a typical size; printed as \"Pleurotus sajor-caju\", a growers' name for this species; the species was not tested."
+     "caution": "Fully grown mushrooms picked out by size for a cooking study, so not a typical size; mushroom named “Pleurotus sajor-caju” in the paper; species not tested."
     },
     "rows": [
      {
@@ -35951,7 +35951,7 @@
      "subjects": "fifty male weanling Sprague-Dawley rats in five groups, 28 days",
      "funding": "Universiti Sains Malaysia, Delivering Excellence Apex grant 1002/PPSK/910314",
      "digestibility_note": "Digestibility is the TD column of Table 6",
-     "caution": "Measured in rats on 75% chicken with 25% mushroom, so not the digestibility of the mushroom; all-chicken gave 86.39%. Mushroom bought at a market and printed as \"Pleurotus sajor-caju\", a growers' name for this species; the species was not tested."
+     "caution": "Measured in rats on 75% chicken with 25% mushroom, so not the digestibility of the mushroom; all-chicken gave 86.39%. Market sample named “Pleurotus sajor-caju” in the paper; species not tested."
     },
     "rows": [
      {
@@ -36123,7 +36123,7 @@
      "test_settings": "compression plate P/75, 1.5 cm slices, load cell 30 kg, pre-test and post-test speed 3.00 mm/s, strain 50%, 2 s between compressions",
      "comparison_samples": "sausages with 0, 15, 30, 45 and 60 % mushroom",
      "columns": "Hardness (kg), Springiness (mm), Cohesiveness (ratio), Gumminess (kg/mm2), Chewiness (kg/mm)",
-     "caution": "A chicken sausage with 30% of the meat replaced. The units printed for gumminess and chewiness cannot be right, so compare only within this study. Mushroom printed as \"Pleurotus sajor-caju\", a growers' name for this species; the species was not tested."
+     "caution": "A chicken sausage with 30% of the meat replaced. The units printed for gumminess and chewiness cannot be right, so compare only within this study. Mushroom named “Pleurotus sajor-caju” in the paper; species not tested."
     },
     "rows": [
      {
@@ -36176,7 +36176,7 @@
      "test_settings": "compression plate P/75, 1.5 cm slices, load cell 30 kg, pre-test and post-test speed 3.00 mm/s, strain 50%, 2 s between compressions",
      "comparison_samples": "sausages with 0, 15, 30, 45 and 60 % mushroom",
      "columns": "Hardness (kg), Springiness (mm), Cohesiveness (ratio), Gumminess (kg/mm2), Chewiness (kg/mm)",
-     "caution": "A chicken sausage with 45% of the meat replaced. The units printed for gumminess and chewiness cannot be right, so compare only within this study. Mushroom printed as \"Pleurotus sajor-caju\", a growers' name for this species; the species was not tested."
+     "caution": "A chicken sausage with 45% of the meat replaced. The units printed for gumminess and chewiness cannot be right, so compare only within this study. Mushroom named “Pleurotus sajor-caju” in the paper; species not tested."
     },
     "rows": [
      {
@@ -36231,7 +36231,7 @@
      "scale_max": "7",
      "scale_words": "1 = dislike extremely, 7 = like extremely",
      "comparison_samples": "sausages with 0, 15, 30, 45 and 60 % mushroom, served with 3-digit codes in random order",
-     "caution": "Contains chicken. Beat the plain chicken sausage on smell, texture, juiciness and overall, but not on colour, flavour or mouthfeel. Mushroom printed as \"Pleurotus sajor-caju\", a growers' name for this species; the species was not tested."
+     "caution": "Contains chicken. Beat the plain chicken sausage on smell, texture, juiciness and overall, but not on colour, flavour or mouthfeel. Mushroom named “Pleurotus sajor-caju” in the paper; species not tested."
     },
     "rows": [
      {
@@ -36298,7 +36298,7 @@
      "test_settings": "compression plate P/75, 1.5 cm slices, load cell 30 kg, pre-test and post-test speed 3.00 mm/s, strain 50%, 2 s between compressions",
      "comparison_samples": "sausages with 0, 15, 30, 45 and 60 % mushroom",
      "columns": "Hardness (kg), Springiness (mm), Cohesiveness (ratio), Gumminess (kg/mm2), Chewiness (kg/mm)",
-     "caution": "A chicken sausage with 60% of the meat replaced. The units printed for gumminess and chewiness cannot be right, so compare only within this study. Mushroom printed as \"Pleurotus sajor-caju\", a growers' name for this species; the species was not tested."
+     "caution": "A chicken sausage with 60% of the meat replaced. The units printed for gumminess and chewiness cannot be right, so compare only within this study. Mushroom named “Pleurotus sajor-caju” in the paper; species not tested."
     },
     "rows": [
      {
@@ -36353,7 +36353,7 @@
      "scale_max": "7",
      "scale_words": "1 = dislike extremely, 7 = like extremely",
      "comparison_samples": "sausages with 0, 15, 30, 45 and 60 % mushroom, served with 3-digit codes in random order",
-     "caution": "Contains chicken. Beat the plain chicken sausage only on texture and juiciness, and lost on colour. Mushroom printed as \"Pleurotus sajor-caju\", a growers' name for this species; the species was not tested."
+     "caution": "Contains chicken. Beat the plain chicken sausage only on texture and juiciness, and lost on colour. Mushroom named “Pleurotus sajor-caju” in the paper; species not tested."
     },
     "rows": [
      {
@@ -36526,7 +36526,7 @@
      "date": "not stated in the document",
      "outcome_words": "The product is a novel food.",
      "strain_or_product": "(Mycelial) Biomass of Phoenix oyster mushroom (Pleurotus pulmonarius) produced by submerged fermentation",
-     "caution": "This covers mycelium grown in tanks, not the mushroom, and it is not an approval."
+     "caution": "Covers mycelium grown in tanks, not the mushroom, and it is not an approval."
     },
     "quote": "The product is a novel food. … There is no information that the mycelium of Pleurotus pulmonarius was used for human consumption to a significant degree in the Union before 15 May 1997.",
     "locator": "Sections 2 and 4",
@@ -36535,14 +36535,14 @@
    {
     "id": "fda-grn-1220/ceased",
     "field": "regulatory_note",
-    "value": "The FDA stopped evaluating P. pulmonarius mycelium as a food ingredient at the maker's request, after asking for more on dietary exposure and fibre safety. This is not a clearance.",
+    "value": "FDA stopped evaluating P. pulmonarius mycelium as a food ingredient at the maker's request, after asking for more on dietary exposure and fibre safety. This is not a clearance",
     "record": {
      "jurisdiction": "United States",
      "identifier": "GRN 001220",
      "date": "2025-08-15",
      "outcome_words": "We have ceased our evaluation of the notice at your request on behalf of Mushlabs’s request",
      "strain_or_product": "mycelial biomass of Pleurotus pulmonarius, Mushlabs GmbH",
-     "caution": "This covers the mycelium, not the mushroom, and the letter does not call the ingredient unsafe."
+     "caution": "Covers the mycelium, not the mushroom, and the letter does not call the ingredient unsafe."
     },
     "quote": "In an email on July 15, 2025, and a phone call on July 22, 2025, we communicated with you as Mushlabs’s representative regarding additional information needed to support a GRAS conclusion. Complete and accurate dietary exposures to mycelial biomass, protein, and fiber from the intended uses of fungal protein are needed. Additionally, a narrative supporting the safety of the dietary exposure to fiber is needed. We have ceased our evaluation of the notice at your request on behalf of Mushlabs’s request.",
     "locator": "p. 1, third and fourth paragraphs; date in the signature, p. 2",
@@ -36641,7 +36641,7 @@
     "record": {
      "material": "fruiting_body",
      "method": "solvent extraction, cold or after steam distillation, then GC-MS",
-     "caution": "Printed as \"Pleurotus sajor-caju\", a growers' name for this species; the species was not tested. This shows the compound is present, not how strongly the mushroom smells of it."
+     "caution": "Mushroom named “Pleurotus sajor-caju” in the paper; species not tested. This shows the compound is present, not how strongly the mushroom smells of it."
     },
     "quote": "The study was focused on the standardization of the extraction of the 1-octen-3-ol which is a characteristic aroma compound of mushrooms",
     "locator": "Section Volatile components; Table 4, cold and hot extraction",
@@ -36654,7 +36654,7 @@
     "record": {
      "material": "fruiting_body",
      "method": "steam distillation at 50 °C for 2 h, dichloromethane, GC-MS",
-     "caution": "Printed as \"Pleurotus sajor-caju\", a growers' name for this species; the species was not tested. Found after two hours of steam distillation, which does not show that it is in the raw mushroom."
+     "caution": "Mushroom named “Pleurotus sajor-caju” in the paper; species not tested. Found after two hours of steam distillation, which does not show that it is in the raw mushroom."
     },
     "quote": "Methional* 33.058 1897 83.22",
     "locator": "Table 4, hot extraction, peak 7",
@@ -36667,7 +36667,7 @@
     "record": {
      "form": "mycelial biomass, dry or wet",
      "process": "submerged fermentation",
-     "caution": "These are the maker's own sales limits, not measurements; eight batches averaged 30.66%, and the FDA stopped its review without clearing the ingredient."
+     "caution": "The maker's own sales limits, not measurements; eight batches averaged 30.66%, and the FDA stopped its review without clearing the ingredient."
     },
     "quote": "Protein 25-55 1ASU L 06.00-7 mod.#",
     "locator": "PDF p. 17 (printed p. 15), Table 2.7, Composition (g/100 g dry weight)",
@@ -36682,7 +36682,7 @@
      "form_used": "fresh mushroom stems, washed, drained and ground",
      "inclusion_level": "45, 50, 55 or 60 % of the mix, with 25 to 10 % chickpea flour and 5 % textured vegetable protein",
      "main_result": "Nuggets A to C were as hard as a commercial chicken nugget and D was softer (Table 2); all were chewier and springier; fat was lower in all; protein and carbohydrate were significantly lower only in nugget A (Table 4)",
-     "caution": "Contains chicken stock powder, so it is not meat-free, and this study had no taste test. Mushroom printed as \"Pleurotus sajor-caju\", a growers' name for this species; the species was not tested."
+     "caution": "Contains chicken stock powder, so it is not meat-free, and this study had no taste test. Mushroom named “Pleurotus sajor-caju” in the paper; species not tested."
     },
     "quote": "These findings also suggested that grey oyster mushroom stems could be a great potential of an alternative Halal meat replacer in production of ICNs since the hardness, cohesiveness, and pH of all ICNs were found similar (P>0.05) to control nugget.",
     "locator": "Abstract; Table 1 for amounts",
@@ -36719,7 +36719,7 @@
      "form_used": "mushroom, blanched, minced and part-dried to 65 % moisture",
      "inclusion_level": "0 to 50 % of the mix; 37.5 % in the best version",
      "main_result": "The version with 37.5 % mushroom and 12.5 % chickpea flour was liked best of the ratios; cooked, it scored 8.17 of 9 against 8.50 for pork",
-     "caution": "Also holds soy protein isolate, wheat gluten and chickpea flour. Tasters were told a meat replacement was being developed. Mushroom printed as \"Pleurotus sajor-caju\", a growers' name for this species; the species was not tested."
+     "caution": "Also holds soy protein isolate, wheat gluten and chickpea flour. Tasters were told a meat replacement was being developed. Mushroom named “Pleurotus sajor-caju” in the paper; species not tested."
     },
     "quote": "For this part of the study, 37.5% w/w PSC mushrooms and 12.5% w/w CF were utilized as these were determined to be the optimum concentrations in the previous section.",
     "locator": "Section 3.4 on canola oil; scores in Tables 7 and 10",
@@ -36731,7 +36731,7 @@
     "value": "A fleshy shell-shaped or spatula-shaped cap on a stem set to the side or in the centre, with gills as long ridges and furrows underneath",
     "record": {
      "structure": "whole mushroom",
-     "caution": "Bought at a market and printed as \"Pleurotus sajor-caju\", a growers' name for this species; the species was not tested."
+     "caution": "Market sample named “Pleurotus sajor-caju” in the paper; species not tested."
     },
     "quote": "Shape Cap is a fleshy shell or is spatula-shaped (pileus); stipe (stalk) is lateral (short or long) or central; gills (lamellae) are lengthy ridges and furrow underneath the pileus. -",
     "locator": "Table 5, row Shape",
@@ -36767,7 +36767,7 @@
     "field": "synonym",
     "value": "A commercial culture obtained as \"P. sajor-caju\" was tested by microscope and DNA and turned out to be P. pulmonarius",
     "record": {
-     "caution": "This is one culture, and a 2012 crossing study called the two separate species, so ask your supplier for proof of species."
+     "caution": "One culture, and a 2012 crossing study called the two separate species, so ask your supplier for proof of species."
     },
     "quote": "With this study, it was confirmed that the species studied was actually P. pulmonarius (99%) in the micro-macroscopic properties (absence of annulus in the stipe, hyphal system monomitic, basidiospore 7.5-11×3-4.5 µm) and molecular analysis of the commercial cultivated mushroom sample obtained as P. sajor-caju.",
     "locator": "p. 87, English abstract, last sentence",
@@ -36868,7 +36868,7 @@
      "form_used": "fresh mushroom, blanched, chopped and drained",
      "inclusion_level": "13.5 % or 27.0 % of the patty, replacing 25 or 50 % of the chicken",
      "main_result": "The patties became softer, darker and less yellow; redness did not change",
-     "caution": "A chicken patty with some mushroom, not a meat-free one, and this study had no taste test. Mushroom printed as \"Pleurotus sajor-caju\", a growers' name for this species; the species was not tested."
+     "caution": "A chicken patty with some mushroom, not a meat-free one, and this study had no taste test. Mushroom named “Pleurotus sajor-caju” in the paper; species not tested."
     },
     "quote": "In summary, the addition of oyster mushroom in chicken patties has decreased the lightness, yellowness, hardness and chewiness while no changes were noted in the redness of the patties.",
     "locator": "Abstract, last sentence; Table 1 for amounts",
@@ -36883,7 +36883,7 @@
      "form_used": "fresh mushroom, ground with the chicken",
      "inclusion_level": "15, 30, 45 or 60 % of the meat part",
      "main_result": "Hardness and protein fell as mushroom rose; the version with 45 % mushroom had the highest overall score, but not significantly above the other mushroom versions",
-     "caution": "A chicken sausage with some mushroom, not a meat-free one. Mushroom printed as \"Pleurotus sajor-caju\", a growers' name for this species; the species was not tested."
+     "caution": "A chicken sausage with some mushroom, not a meat-free one. Mushroom named “Pleurotus sajor-caju” in the paper; species not tested."
     },
     "quote": "Chicken sausage with 45% of fresh oyster mushroom was the most acceptable formulation with providing fat-lowering and fiber-improving effects when compared to the control sausage.",
     "locator": "Abstract, last sentence; Tables 3, 4 and 5",
@@ -37938,7 +37938,7 @@
      "strain_or_product": "R. oligosporus grown at the University of Borås, 4 L bioreactor, glucose and yeast extract medium, oven-dried at 70 °C; strain not stated",
      "protein_method": "Kjeldahl",
      "nitrogen_factor": "not stated (the paper says ingredient-specific factors were used and does not give them)",
-     "caution": "The paper does not say how it turned nitrogen into protein."
+     "caution": "Nitrogen factor not stated."
     },
     "rows": [
      {
@@ -38965,7 +38965,7 @@
    {
     "id": "eu-fi-2022/not-novel",
     "field": "regulatory_note",
-    "value": "In the EU, dried R. oligosporus mycelium powder grown in liquid culture is not a novel food, because the mycelium was eaten in tempeh before 15 May 1997",
+    "value": "Dried R. oligosporus mycelium powder grown in liquid culture is not a novel food; the mycelium was eaten in tempeh before 15 May 1997",
     "record": {
      "jurisdiction": "European Union (Finland)",
      "identifier": "Ares(2022)4204527",
@@ -39003,7 +39003,7 @@
    {
     "id": "eu-se-2022/not-novel",
     "field": "regulatory_note",
-    "value": "In the EU, R. oligosporus mycelium grown in liquid culture is not a novel food in dried or fresh form, including fresh use as a meat substitute",
+    "value": "R. oligosporus mycelium grown in liquid culture is not a novel food, dried or fresh, including fresh use as a meat substitute",
     "record": {
      "jurisdiction": "European Union (Sweden)",
      "identifier": "Ares(2022)4515555",
@@ -39214,7 +39214,7 @@
    {
     "id": "jennessen-2005/tempeh-time",
     "field": "safety_note",
-    "value": "The authors judge the toxins unlikely in a 24 h tempeh fermentation, since the R. oligosporus strains made none in 5 to 21 days",
+    "value": "The authors judge the toxins unlikely in a 24 h tempeh fermentation: the R. oligosporus strains made none in 5 to 21 days",
     "record": {
      "material": "lab cultures of six R. oligosporus strains on agar media, brown rice and maize; no tempeh was tested"
     },
@@ -39225,7 +39225,7 @@
    {
     "id": "jennessen-2005/infection-oligosporus",
     "field": "safety_note",
-    "value": "Up to 2005, the authors counted one human infection from which R. oligosporus had been isolated, and thought that strain may have been a degenerated R. microsporus",
+    "value": "One human infection with R. oligosporus isolated was counted up to 2005. The authors thought that strain may have been a degenerated R. microsporus",
     "record": {
      "material": "R. oligosporus, the tempeh mould"
     },
@@ -39338,12 +39338,12 @@
    {
     "id": "tempehplant-2026/product",
     "field": "product",
-    "value": "Tempeh Soy Organic, 200 g: soybean tempeh whose starter is R. oligosporus with rice flour",
+    "value": "Tempeh Soy Organic, 200 g: soybean tempeh made with a starter of R. oligosporus and rice flour",
     "record": {
      "company": "Tempehplant (Hong Kong)",
      "product_type": "soybean tempeh",
      "date_read": "2026-12-23",
-     "caution": "This is soybean tempeh: beans with the mould growing on them, not mycoprotein."
+     "caution": "Soybean tempeh: beans with the mould growing on them, not mycoprotein."
     },
     "quote": "Tempeh Soy Organic HK$45.00 … Ingredients Non-GMO Soybean , Water , Tempeh Starter ( Rhizopus Oligosporus，Rice Flour)",
     "locator": "Ingredients",
@@ -39352,12 +39352,12 @@
    {
     "id": "tofurky-2023/product",
     "field": "product",
-    "value": "Organic Soy Tempeh (food service, 12 packs of 1 lb): soybean tempeh with a R. oligosporus starter. Label per 85 g: 170 calories, protein 13 g, fat 6 g, fibre 4 g",
+    "value": "Organic Soy Tempeh for food service: soybean tempeh made with R. oligosporus, 13 g protein per 85 g",
     "record": {
      "company": "The Tofurky Company (USA)",
      "product_type": "soybean tempeh",
      "date_read": "2026-12-23 (sheet marked v.031523)",
-     "caution": "This is soybean tempeh: beans with the mould growing on them, not mycoprotein."
+     "caution": "Soybean tempeh: beans with the mould growing on them, not mycoprotein."
     },
     "quote": "Ingredients: Water, organic soybeans, organic apple cider vinegar, starter culture (rhizopus oligosporous). Contains: Soy. … Serv. Size: 3oz (85g), Amounts per serving: Calories 170, Total Fat 6g … Dietary Fiber 4g … Protein 13g",
     "locator": "Page 2, Organic Soy TEMPEH",
@@ -39414,7 +39414,7 @@
    {
     "id": "wimbasara-2025/burger-texture",
     "field": "texture_note",
-    "value": "The panels named the fibrous and firm texture of the patty as its most appealing feature",
+    "value": "The panels named the patty's fibrous, firm texture as its most appealing feature",
     "record": {
      "material": "test_product",
      "how_judged": "written comments from 60 untrained consumer panelists"
@@ -40257,7 +40257,7 @@
      "strain_or_product": "cultivated in Thailand on sawdust in bags; control at 0 µM methyl jasmonate; dried at 60 °C and ground",
      "protein_method": "Kjeldahl",
      "nitrogen_factor": "5.71",
-     "caution": "The paper calls this dry weight, but the powder still held 5.7% water, and crude fibre is a method that misses much of a mushroom's fibre."
+     "caution": "Listed as dry weight, but the powder still held 5.7% water, and crude fibre is a method that misses much of a mushroom's fibre."
     },
     "rows": [
      {
@@ -40406,7 +40406,7 @@
      "scale_max": "15",
      "scale_words": "0 none, 15 extremely high",
      "comparison_samples": "none: one product, two batches, scored against reference foods",
-     "caution": "This is a salty liquid pressed from the mushroom, not the mushroom itself."
+     "caution": "A salty liquid pressed from the mushroom, not the mushroom itself."
     },
     "rows": [
      {
@@ -40539,7 +40539,7 @@
     "locator": "Table 3, printed per 100 g of the liquid extract, so neither a dry nor a fresh mushroom basis. Keys as printed, with 5_cmp, 5_amp, 5_gmp, 5_ump and equivalent_umami_concentration",
     "record": {
      "method": "free amino acids by amino acid analyser, 5'-nucleotides by HPLC; umami concentration calculated",
-     "caution": "These are for a pressed liquid, not the mushroom, and the umami figure is calculated: tasters found the liquid less umami than water with 0.35% MSG."
+     "caution": "For a pressed liquid, not the mushroom, and the umami figure is calculated: tasters found the liquid less umami than water with 0.35% MSG."
     },
     "rows": [
      {
@@ -40678,7 +40678,7 @@
      "scale_max": "15",
      "scale_words": "0 none, 15 extremely high",
      "comparison_samples": "the other soups in Table 5",
-     "caution": "This is a chicken soup with no mushroom in it, shown for comparison."
+     "caution": "A chicken soup with no mushroom in it, for comparison."
     },
     "rows": [
      {
@@ -40712,7 +40712,7 @@
      "scale_max": "15",
      "scale_words": "0 none, 15 extremely high",
      "comparison_samples": "the other soups in Table 5, including the regular-salt control without extract",
-     "caution": "This is a chicken soup with no mushroom in it, shown for comparison."
+     "caution": "A chicken soup with no mushroom in it, for comparison."
     },
     "rows": [
      {
@@ -40829,7 +40829,7 @@
      "instrument": "TA-XT2i texture analyser, Stable Micro Systems",
      "test_settings": "cylinder 2.0 cm deep and 2.5 cm wide, 50 mm cylindrical probe, two compressions to 50% of the height, 1 s apart, 5 mm/s, 5 g trigger",
      "comparison_samples": "0, 25, 50 and 75% mushroom powder",
-     "caution": "This is plain chicken gel with no mushroom in it, shown for comparison."
+     "caution": "Plain chicken gel with no mushroom in it, for comparison."
     },
     "rows": [
      {
@@ -40874,7 +40874,7 @@
      "instrument": "TA-XT2i texture analyser, Stable Micro Systems",
      "test_settings": "cylinder 2.0 cm deep and 2.5 cm wide, 50 mm cylindrical probe, two compressions to 50% of the height, 1 s apart, 5 mm/s, 5 g trigger",
      "comparison_samples": "0, 25, 50 and 75% mushroom powder",
-     "caution": "This is chicken gel with dried mushroom powder, measured by a machine, and nobody tasted it."
+     "caution": "Chicken gel with dried mushroom powder, measured by a machine. Not tasted."
     },
     "rows": [
      {
@@ -40912,7 +40912,7 @@
      "instrument": "TA-XT2i texture analyser, Stable Micro Systems",
      "test_settings": "cylinder 2.0 cm deep and 2.5 cm wide, 50 mm cylindrical probe, two compressions to 50% of the height, 1 s apart, 5 mm/s, 5 g trigger",
      "comparison_samples": "0, 25, 50 and 75% mushroom powder",
-     "caution": "This is chicken gel with dried mushroom powder, measured by a machine, and nobody tasted it."
+     "caution": "Chicken gel with dried mushroom powder, measured by a machine. Not tasted."
     },
     "rows": [
      {
@@ -40957,7 +40957,7 @@
      "instrument": "TA-XT2i texture analyser, Stable Micro Systems",
      "test_settings": "cylinder 2.0 cm deep and 2.5 cm wide, 50 mm cylindrical probe, two compressions to 50% of the height, 1 s apart, 5 mm/s, 5 g trigger",
      "comparison_samples": "0, 25, 50 and 75% mushroom powder",
-     "caution": "This is chicken gel with dried mushroom powder, measured by a machine, and nobody tasted it."
+     "caution": "Chicken gel with dried mushroom powder, measured by a machine. Not tasted."
     },
     "rows": [
      {
@@ -41001,7 +41001,7 @@
      "strain_or_product": "wild, collected on the Mizoram University campus in the 2021-2022 rainy seasons, voucher TPZ/18/023; oven-dried at 45-50 °C for three days and ground",
      "protein_method": "AOAC, method not named",
      "nitrogen_factor": "not stated",
-     "caution": "The paper calls this dry weight, but the powder still held about 13% water, so fully dry mushroom would read higher, and crude fibre is a method that reads low."
+     "caution": "Listed as dry weight, but the powder still held about 13% water, so fully dry mushroom would read higher, and crude fibre is a method that reads low."
     },
     "rows": [
      {
@@ -41084,7 +41084,7 @@
      "scale_max": "7",
      "scale_words": "1 extremely dislike, 7 extremely like",
      "comparison_samples": "the other five sausages in the table",
-     "caution": "This is the chicken sausage with no mushroom in it, shown for comparison."
+     "caution": "The chicken sausage with no mushroom in it, for comparison."
     },
     "rows": [
      {
@@ -41132,7 +41132,7 @@
      "scale_max": "7",
      "scale_words": "1 extremely dislike, 7 extremely like",
      "comparison_samples": "the other five sausages in the table, including the chicken control (CT)",
-     "caution": "This sausage is made from tempeh (fermented soybeans) with no mushroom in it, shown for comparison."
+     "caution": "This sausage is made from tempeh (fermented soybeans) with no mushroom in it, for comparison."
     },
     "rows": [
      {
@@ -41361,7 +41361,7 @@
      "strain_or_product": "S. commune CBS 462.62, shake-flask liquid culture in malt extract broth, freeze-dried",
      "protein_method": "Dumas combustion (AOAC 2006)",
      "nitrogen_factor": "4.4",
-     "caution": "This is lab-grown mycelium, not the mushroom, and protein is nitrogen times 4.4, so it cannot be compared directly with values that use 5.71 or 6.25."
+     "caution": "Lab-grown mycelium, not the mushroom, and protein is nitrogen times 4.4, so it cannot be compared directly with values that use 5.71 or 6.25."
     },
     "rows": [
      {
@@ -41382,7 +41382,7 @@
     "record": {
      "strain_or_product": "S. commune CBS 462.62, shake-flask liquid culture in malt extract broth, freeze-dried",
      "hydrolysis_method": "ISO 13903 and ISO 13904: phenylalanine and tyrosine by acid hydrolysis; tryptophan by alkaline hydrolysis; all other amino acids by oxidation before hydrolysis",
-     "caution": "This is mycelium grown in liquid in a lab, not the mushroom that people eat."
+     "caution": "Mycelium grown in liquid in a lab, not the mushroom that people eat."
     },
     "rows": [
      {
@@ -41530,7 +41530,7 @@
     "record": {
      "strain_or_product": "S. commune CBS 462.62, shake-flask liquid culture in malt extract broth, freeze-dried",
      "hydrolysis_method": "ISO 13903 and ISO 13904: phenylalanine and tyrosine by acid hydrolysis; tryptophan by alkaline hydrolysis; all other amino acids by oxidation before hydrolysis",
-     "caution": "This is mycelium grown in liquid in a lab, not the mushroom that people eat."
+     "caution": "Mycelium grown in liquid in a lab, not the mushroom that people eat."
     },
     "rows": [
      {
@@ -41657,7 +41657,7 @@
     "locator": "Fig. 1, p. 4 (S. commune Myc is the highest bar) with the text of section 3.1.1, which prints the top of the range. Key equivalent_umami_concentration",
     "record": {
      "method": "calculated from umami free amino acids and 5'-nucleotides by the equation of Yamaguchi et al. (1971); UPLC",
-     "caution": "This is calculated from a chemical analysis of mycelium and nobody tasted it, so it does not mean the mycelium contains this much MSG."
+     "caution": "Calculated from a chemical analysis of mycelium and nobody tasted it, so it does not mean the mycelium contains this much MSG."
     },
     "rows": [
      {
@@ -41879,7 +41879,7 @@
      "form_used": "pressed extract of the steamed fruiting body",
      "inclusion_level": "5 to 12.5% of the soup",
      "main_result": "with 12.5% extract, soups with 18.75 to 31.25% less added salt were rated as salty as the control",
-     "caution": "This is a chicken soup flavoured with a mushroom liquid that is itself salty, not a protein food made from the mushroom."
+     "caution": "Chicken soup flavoured with a salty mushroom liquid, not a protein food."
     },
     "quote": "It should also be noted that all reduced-salt soups (18.75–31.25% salt reduction) with 12.5% of SGME were rated as salty as (p > 0.05) the control soup with regular salt content.",
     "locator": "section 3.2.2",
@@ -41892,7 +41892,7 @@
     "record": {
      "material": "pressed extract of the steamed fruiting body",
      "how_judged": "nine highly trained panelists, 15 cm line scale",
-     "caution": "This is a salty liquid pressed from the mushroom, not the mushroom itself."
+     "caution": "A salty liquid pressed from the mushroom, not the mushroom itself."
     },
     "quote": "Mushroom identity, bitter aromatic, dark brown, meaty, and musty aromatic notes were perceived at moderate intensity levels (score 5.0–10.0 on a 15-point scale), while briny, sour aromatic, sweet aromatic, earthy, woody, and dry aromatic notes were detected at lower intensity levels (score < 5 on a 15-point scale). For taste, SGME was described as salty and umami.",
     "locator": "section 3.1",
@@ -41931,7 +41931,7 @@
      "date": "2019-11-27",
      "outcome_words": "한시적인정식품원료",
      "strain_or_product": "치마버섯 균사체 배양물 (mycelium culture), (주)큐젠바이오텍",
-     "caution": "This covers one company's culture in very small amounts in drinks, not the mushroom and not a protein food."
+     "caution": "Covers one company's culture in very small amounts in drinks, not the mushroom and not a protein food."
     },
     "quote": "과채음료, 혼합음료 : 0.105g 이하",
     "locator": "entry 11, 치마버섯 균사체 배양물",
@@ -41947,7 +41947,7 @@
      "date": "2022-12-19",
      "outcome_words": "한시적인정식품원료",
      "strain_or_product": "치마버섯 균사체 배양물(액상) (liquid mycelium culture), (주)큐젠바이오텍",
-     "caution": "This covers one company's liquid culture in drinks, with at most 0.1 g of mycelium powder per 100 g, not a protein food."
+     "caution": "Covers one company's liquid culture in drinks, with at most 0.1 g of mycelium powder per 100 g, not a protein food."
     },
     "quote": "원료명치마버섯 균사체 배양물(액상)(Schizophyllum commune) [...] 과·채음료 : 0.95g아하 [...] 혼합음료 : 2.63g 이하",
     "locator": "entry 33, 치마버섯 균사체 배양물(액상)",
@@ -41962,7 +41962,7 @@
      "form_used": "dried fruiting body powder",
      "inclusion_level": "25, 50 or 75% of the chicken meat replaced",
      "main_result": "at 25% cohesiveness and springiness held, but the gel was softer; at 50 and 75% the gel weakened and lost water",
-     "caution": "This is a test gel that still contains chicken, and nobody tasted it."
+     "caution": "Still contains chicken. Not tasted."
     },
     "quote": "At this level, hybrid gels exhibited superior gelation properties, demonstrating elasticity dominance, as indicated by a higher storage modulus (G′) than loss modulus (G″), along with stable cohesiveness and unaffected springiness (p > 0.05). However, hardness, gumminess, and chewiness were significantly lower than the control (p < 0.05). Higher SGM levels (50–75%) markedly weakened the gels, reducing viscoelasticity, increasing porosity and water release, and causing discoloration.",
     "locator": "Abstract",
@@ -41997,7 +41997,7 @@
      "form_used": "split gill mushroom (the title says extracts; Table 1 lists the mushroom)",
      "inclusion_level": "100, 200, 300 or 400 parts of mushroom in the recipe, alone or with tempeh, in place of 400 parts of chicken breast",
      "main_result": "the 3:1 tempeh and mushroom sausage was liked best of the five without chicken, below the chicken control; the all-mushroom sausage scored lowest",
-     "caution": "The best-liked sausage without chicken was three parts tempeh (fermented soybeans) to one part mushroom, it still scored below the chicken one, and all versions contain shrimp paste, so none is vegan."
+     "caution": "The best-liked sausage without chicken was three parts tempeh (fermented soybeans) to one part mushroom, it still scored below the chicken one, and all versions contain shrimp paste."
     },
     "quote": "Formulation R2, with a 3:1 ratio of tempeh to split gill mushrooms, also demonstrated moderate levels of consumer satisfaction. In contrast, formulations R1 (tempeh), R4 (1:3 of tempeh: mushroom ratio), and R5 (split gill mushroom) were rated lower due to unfavorable texture and taste, with R5 receiving the lowest scores overall (Table 8).",
     "locator": "Acceptance test, p. 708, and Table 1, p. 699",
@@ -42012,7 +42012,7 @@
      "form_used": "mycelium",
      "inclusion_level": "liquid culture at 5% of the dry weight of the barley",
      "main_result": "heavy sour and fermented smell, low overall acceptability",
-     "caution": "This is mostly barley, and the panel only smelled the powder and did not eat it."
+     "caution": "Mostly barley, and the panel only smelled the powder and did not eat it."
     },
     "quote": "SC-HB showed a heavy sour and fermented odor with a low overall acceptability.",
     "locator": "sensory evaluation paragraph (Figure 5); fermentation in the methods",
@@ -42025,7 +42025,7 @@
     "record": {
      "material": "highland barley fermented with mycelium",
      "how_judged": "ten trained food students, by sniffing, 0-10 scale",
-     "caution": "This is the smell of fermented barley, not of the fungus alone."
+     "caution": "The smell of fermented barley, not of the fungus alone."
     },
     "quote": "SC-HB showed a heavy sour and fermented odor with a low overall acceptability.",
     "locator": "sensory evaluation paragraph (Figure 5); panel in the methods",
@@ -42037,7 +42037,7 @@
     "value": "The fungus can infect people, though this is uncommon. It mainly affects the airways, after its spores are breathed in.",
     "record": {
      "material": "airborne spores",
-     "caution": "This is about breathing in the spores, and the paper does not look at eating the mushroom."
+     "caution": "About breathing in spores, not eating the mushroom."
     },
     "quote": "The associated mycotic infections mainly targets the respiratory tract, owing to the fact that the pathogen releases basidiospores into the atmosphere which are subsequently inhaled (2).",
     "locator": "Discussion, first paragraph; 'uncommon' in the Introduction",
@@ -42049,7 +42049,7 @@
     "value": "People with normal immunity are rarely affected, but they can be.",
     "record": {
      "material": "airborne spores",
-     "caution": "This is about breathing in the spores, and the paper does not look at eating the mushroom."
+     "caution": "About breathing in spores, not eating the mushroom."
     },
     "quote": "It not yet clear which people are susceptible to S. commune, although people without previous underlying diseases and immunodeficiencies can still be affected. [...] While immunocompetent individuals are rarely affected, prolonged humidifier use may aerosolize environmental fungi",
     "locator": "Discussion, first paragraph",
@@ -42058,12 +42058,12 @@
    {
     "id": "yusran-2023/market",
     "field": "product",
-    "value": "Sold fresh in traditional markets in Central Sulawesi, and sometimes ready to eat, cooked with coconut milk (Utadada Tanggidi).",
+    "value": "Sold fresh in traditional markets in Central Sulawesi, and sometimes cooked with coconut milk (Utadada Tanggidi)",
     "record": {
      "company": "none named: traditional markets, Palu valley, Indonesia",
      "product_type": "fresh mushroom and ready-to-eat dish",
      "date_read": "2026-12-23",
-     "caution": "This is the plain mushroom and a home-style dish seen at local markets by researchers, not a packaged protein food."
+     "caution": "Plain mushroom and a home-style dish at local markets, not a packaged protein food."
     },
     "quote": "This fungus is sold in fresh condition and sometimes in a processed form that is ready to be consumed, especially processed mixed with coconut milk (Utadada Tanggidi), which is a favorite dish among the Kaili tribe along the Palu-Koro fault as shown in Fig. 4.",
     "locator": "section 3.1",
@@ -42090,7 +42090,7 @@
      "form_used": "mycelium, strain CBS 462.62",
      "inclusion_level": "0.1 g dry mycelium suspension per 100 g substrate, fermented for 8 days",
      "main_result": "mycelium cover was slightly less dense than in most other fermentations, and it had the lowest ergosterol-based fungal biomass of the brown rice products, 0.5 g/100 g DW",
-     "caution": "This is mostly rice with very little fungus in it, and no taste panel tried it."
+     "caution": "Mostly rice with very little fungus in it, and no taste panel tried it."
     },
     "quote": "S. rugosoannulata and P. pulmonarius on BSG, and S. commune on brown rice produced a slightly less dense distribution of mycelium on the product",
     "locator": "Results, visual inspection of the solid-state fermentations (Fig. 3), and the fungal biomass paragraph (Fig. 4B); inoculation in the methods, Solid-state fermentation",
@@ -42103,7 +42103,7 @@
     "record": {
      "form": "mycelium",
      "process": "shake-flask liquid culture in malt extract broth",
-     "caution": "This is food for the fungus that was used up and lost, mostly as gas, so a high number is a cost and not a benefit."
+     "caution": "Growth medium used up and lost, mostly as gas. A high number is a cost."
     },
     "quote": "Highest loss in dry matter was observed in S. commune, with 68.4 %.",
     "locator": "Results, substrate use in liquid culture (Fig. 2)",
@@ -42116,7 +42116,7 @@
     "record": {
      "reference_pattern": "FAO 2013, pre-school child (0.5-3 y)",
      "material": "mycelium",
-     "caution": "This is for lab-grown mycelium, not the mushroom, and the authors say the child pattern they used is not the right basis for official protein claims."
+     "caution": "For lab-grown mycelium, not the mushroom, and the authors say the child pattern used is not a basis for protein claims."
     },
     "quote": "Six basidiomycetous mycelia contained complete amino acid profiles, except V. volvacea and S. rugosoannulata mycelia, which were deficient in SAA and tryptophan, respectively.",
     "locator": "Discussion, p. 8; lowest amino acid from the colour of the S. commune bar in Fig. 4, p. 6",
