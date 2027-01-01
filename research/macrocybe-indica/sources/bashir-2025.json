@@ -1,0 +1,108 @@
+{
+ "source": {
+  "id": "bashir-2025",
+  "kind": "journal",
+  "authors": "Bashir R, Mahi MH, Ferdous T, Gani MA, Elias SM, Yesmin S, Islam MS, Khandakar J",
+  "year": 2025,
+  "title": "Using spent mushroom substrate (SMS) as a casing boosted bacterial activity and enhanced the mineral profile of the Calocybe indica",
+  "venue": "Scientific Reports 15",
+  "doi": "10.1038/s41598-024-83015-0",
+  "url": "https://doi.org/10.1038/s41598-024-83015-0",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12290025/fullTextXML",
+  "funding": "Krishi Gobesona Foundation (KGF) Bangladesh, grant TF141-C/23"
+ },
+ "sets": [
+  {
+   "id": "bashir-2025/size-sms",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 2, SMS row",
+   "record": {
+    "strain_or_product": "Calocybe indica culture from the Mushroom Development Institute, Savar, Bangladesh",
+    "conditions": "grown on rice straw, cased with spent mushroom substrate",
+    "method": "method not stated"
+   },
+   "rows": [
+    {
+     "key": "stem_length",
+     "value": 10.2,
+     "unit": "cm",
+     "quote": "SMS | 2.6a ± 0.63 | 6.5a ± 0.71 | 10.2a ± 0.19 | 2.7a ± 0.15 | 6.4a ± 0.49 | 2.3a ± 0.33"
+    },
+    {
+     "key": "stem_diameter",
+     "value": 2.7,
+     "unit": "cm",
+     "quote": "SMS | 2.6a ± 0.63 | 6.5a ± 0.71 | 10.2a ± 0.19 | 2.7a ± 0.15 | 6.4a ± 0.49 | 2.3a ± 0.33"
+    },
+    {
+     "key": "cap_diameter",
+     "value": 6.4,
+     "unit": "cm",
+     "quote": "SMS | 2.6a ± 0.63 | 6.5a ± 0.71 | 10.2a ± 0.19 | 2.7a ± 0.15 | 6.4a ± 0.49 | 2.3a ± 0.33"
+    },
+    {
+     "key": "cap_thickness",
+     "value": 2.3,
+     "unit": "cm",
+     "quote": "SMS | 2.6a ± 0.63 | 6.5a ± 0.71 | 10.2a ± 0.19 | 2.7a ± 0.15 | 6.4a ± 0.49 | 2.3a ± 0.33"
+    }
+   ]
+  },
+  {
+   "id": "bashir-2025/size-ls",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 2, LS row",
+   "record": {
+    "strain_or_product": "Calocybe indica culture from the Mushroom Development Institute, Savar, Bangladesh",
+    "conditions": "grown on rice straw, cased with loamy soil",
+    "method": "method not stated"
+   },
+   "rows": [
+    {
+     "key": "stem_length",
+     "value": 8.3,
+     "unit": "cm",
+     "quote": "LS | 2.3a ± 0.65 | 6.8a ± 0.74 | 8.3b ± 0.54 | 2.5a ± 0.17 | 6.6a ± 0.26 | 2.4a ± 0.09"
+    },
+    {
+     "key": "stem_diameter",
+     "value": 2.5,
+     "unit": "cm",
+     "quote": "LS | 2.3a ± 0.65 | 6.8a ± 0.74 | 8.3b ± 0.54 | 2.5a ± 0.17 | 6.6a ± 0.26 | 2.4a ± 0.09"
+    },
+    {
+     "key": "cap_diameter",
+     "value": 6.6,
+     "unit": "cm",
+     "quote": "LS | 2.3a ± 0.65 | 6.8a ± 0.74 | 8.3b ± 0.54 | 2.5a ± 0.17 | 6.6a ± 0.26 | 2.4a ± 0.09"
+    },
+    {
+     "key": "cap_thickness",
+     "value": 2.4,
+     "unit": "cm",
+     "quote": "LS | 2.3a ± 0.65 | 6.8a ± 0.74 | 8.3b ± 0.54 | 2.5a ± 0.17 | 6.6a ± 0.26 | 2.4a ± 0.09"
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "rejected": [
+  {
+   "what": "Table 3, minerals",
+   "why": "Phosphorus of 4.20 mg/kg dry weight is about a thousand times lower than in the other papers, so the table's units cannot be trusted."
+  },
+  {
+   "what": "'Meat-like taste' and 'distinctive texture' in the introduction",
+   "why": "Repeated from other papers; nobody tasted or measured it here."
+  },
+  {
+   "what": "The ± values",
+   "why": "The paper does not say whether they are standard deviations or errors."
+  }
+ ]
+}

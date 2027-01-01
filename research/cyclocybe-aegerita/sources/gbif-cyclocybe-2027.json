@@ -1,0 +1,47 @@
+{
+ "source": {
+  "id": "gbif-cyclocybe-2027",
+  "kind": "taxonomy_db",
+  "authors": "GBIF Secretariat",
+  "year": 2027,
+  "title": "Cyclocybe aegerita (V.Brig.) Vizzini, GBIF Backbone Taxonomy",
+  "venue": "GBIF",
+  "doi": null,
+  "url": "https://www.gbif.org/species/7941167",
+  "access": "full_text",
+  "read_at": "https://api.gbif.org/v1/species/7941167",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "gbif-cyclocybe-2027/name",
+   "field": "accepted_name",
+   "value": "Cyclocybe aegerita (V.Brig.) Vizzini",
+   "record": {
+    "authority": "(V.Brig.) Vizzini"
+   },
+   "quote": "\"scientificName\":\"Cyclocybe aegerita (V.Brig.) Vizzini\" [...] \"taxonomicStatus\":\"ACCEPTED\"",
+   "locator": "record 7941167, scientificName and taxonomicStatus"
+  },
+  {
+   "id": "gbif-cyclocybe-2027/lineage",
+   "field": "lineage",
+   "value": "Fungi, Basidiomycota, Agaricomycetes, Agaricales, Tubariaceae, Cyclocybe",
+   "record": {
+    "rank": "species"
+   },
+   "quote": "\"kingdom\":\"Fungi\",\"phylum\":\"Basidiomycota\",\"order\":\"Agaricales\",\"family\":\"Tubariaceae\",\"genus\":\"Cyclocybe\" [...] \"class\":\"Agaricomycetes\"",
+   "locator": "record 7941167, kingdom to genus, and class"
+  },
+  {
+   "id": "gbif-cyclocybe-2027/synonym",
+   "field": "synonym",
+   "value": "Pholiota aegerita (V.Brig.) Quél.",
+   "record": {},
+   "quote": "\"scientificName\":\"Pholiota aegerita (V.Brig.) Quél.\" [...] \"taxonomicStatus\":\"SYNONYM\"",
+   "locator": "https://api.gbif.org/v1/species/7941167/synonyms?limit=50"
+  }
+ ],
+ "rejected": []
+}

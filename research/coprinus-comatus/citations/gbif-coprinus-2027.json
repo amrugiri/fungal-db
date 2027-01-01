@@ -1,0 +1,17 @@
+{
+  "id": "gbif-coprinus-2027",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": null,
+    "year": null
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Read https://api.gbif.org/v1/species/7987658. It returns key 7987658, scientificName 'Coprinus comatus (O.F.Mull.) Pers.', rank SPECIES, status ACCEPTED, family Agaricaceae, basionym Agaricus comatus O.F.Mull.",
+    "The record was last crawled 2023-08-22. The record's year 2027 is the date read, so the year cannot be matched. first_author is null because the author is the institution.",
+    "Taxonomy database, not peer-reviewed."
+  ]
+}

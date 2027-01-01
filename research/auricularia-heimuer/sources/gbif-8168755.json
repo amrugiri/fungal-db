@@ -1,0 +1,69 @@
+{
+ "source": {
+  "id": "gbif-8168755",
+  "kind": "taxonomy_db",
+  "authors": "GBIF Secretariat",
+  "year": 2023,
+  "title": "Auricularia heimuer F.Wu, B.K.Cui & Y.C.Dai, GBIF Backbone Taxonomy",
+  "venue": "GBIF Backbone Taxonomy",
+  "doi": null,
+  "url": "https://www.gbif.org/species/8168755",
+  "access": "full_text",
+  "read_at": "https://api.gbif.org/v1/species/8168755",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "gbif-8168755/name",
+   "field": "accepted_name",
+   "value": "Auricularia heimuer F.Wu, B.K.Cui & Y.C.Dai",
+   "record": {
+    "authority": "F.Wu, B.K.Cui & Y.C.Dai"
+   },
+   "quote": "\"scientificName\":\"Auricularia heimuer F.Wu, B.K.Cui & Y.C.Dai\" … \"taxonomicStatus\":\"ACCEPTED\"",
+   "locator": "Fields scientificName and taxonomicStatus"
+  },
+  {
+   "id": "gbif-8168755/phylum",
+   "field": "lineage",
+   "value": "Basidiomycota",
+   "record": {
+    "rank": "phylum"
+   },
+   "quote": "\"phylum\":\"Basidiomycota\"",
+   "locator": "Field phylum"
+  },
+  {
+   "id": "gbif-8168755/class",
+   "field": "lineage",
+   "value": "Agaricomycetes",
+   "record": {
+    "rank": "class"
+   },
+   "quote": "\"class\":\"Agaricomycetes\"",
+   "locator": "Field class"
+  },
+  {
+   "id": "gbif-8168755/order",
+   "field": "lineage",
+   "value": "Auriculariales",
+   "record": {
+    "rank": "order"
+   },
+   "quote": "\"order\":\"Auriculariales\"",
+   "locator": "Field order"
+  },
+  {
+   "id": "gbif-8168755/family",
+   "field": "lineage",
+   "value": "Auriculariaceae",
+   "record": {
+    "rank": "family"
+   },
+   "quote": "\"family\":\"Auriculariaceae\"",
+   "locator": "Field family"
+  }
+ ],
+ "rejected": []
+}

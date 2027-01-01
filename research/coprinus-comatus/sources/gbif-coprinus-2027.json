@@ -1,0 +1,63 @@
+{
+ "source": {
+  "id": "gbif-coprinus-2027",
+  "kind": "taxonomy_db",
+  "authors": "GBIF Secretariat",
+  "year": 2027,
+  "title": "Coprinus comatus (O.F.Müll.) Pers., GBIF Backbone Taxonomy",
+  "venue": "GBIF",
+  "doi": null,
+  "url": "https://www.gbif.org/species/7987658",
+  "access": "full_text",
+  "read_at": "https://api.gbif.org/v1/species/7987658",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "gbif-coprinus-2027/name",
+   "field": "accepted_name",
+   "value": "Coprinus comatus (O.F.Müll.) Pers.",
+   "record": {
+    "authority": "(O.F.Müll.) Pers."
+   },
+   "quote": "\"scientificName\":\"Coprinus comatus (O.F.Müll.) Pers.\" [...] \"taxonomicStatus\":\"ACCEPTED\"",
+   "locator": "record 7987658"
+  },
+  {
+   "id": "gbif-coprinus-2027/lineage",
+   "field": "lineage",
+   "value": "Fungi, Basidiomycota, Agaricomycetes, Agaricales, Agaricaceae, Coprinus",
+   "record": {
+    "rank": "species"
+   },
+   "quote": "\"kingdom\":\"Fungi\",\"phylum\":\"Basidiomycota\",\"order\":\"Agaricales\",\"family\":\"Agaricaceae\",\"genus\":\"Coprinus\" [...] \"class\":\"Agaricomycetes\"",
+   "locator": "record 7987658"
+  },
+  {
+   "id": "gbif-coprinus-2027/synonym",
+   "field": "synonym",
+   "value": "Agaricus comatus O.F.Müll.",
+   "record": {},
+   "quote": "\"basionym\":\"Agaricus comatus O.F.Müll.\"",
+   "locator": "record 7987658, basionym"
+  },
+  {
+   "id": "gbif-coprinus-2027/common",
+   "field": "common_name",
+   "value": "shaggy inkcap",
+   "record": {},
+   "quote": "\"vernacularName\":\"Shaggy Inkcap\"",
+   "locator": "record 7987658, vernacularName"
+  },
+  {
+   "id": "gbif-coprinus-2027/mane",
+   "field": "common_name",
+   "value": "shaggy mane",
+   "record": {},
+   "quote": "\"vernacularName\":\"Shaggy Mane\"",
+   "locator": "https://api.gbif.org/v1/species/7987658/vernacularNames?limit=60"
+  }
+ ],
+ "rejected": []
+}

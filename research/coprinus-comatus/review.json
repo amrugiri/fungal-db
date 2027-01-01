@@ -1,0 +1,127 @@
+{
+ "rejected": {},
+ "cautions": {
+  "lin-2026-coprinus/byproduct": {
+   "note": "Measured on a grower's by-products, a batch the paper does not describe; with the fibre it also reports, the parts add up to about 110 g per 100 g, so treat these figures as approximate."
+  },
+  "lin-2026-coprinus/extrudate": {
+   "note": "Mostly soy protein, and nobody tasted it; the authors prefer 20% mushroom powder, yet their own cutting test gave the highest fibre score at 30%."
+  },
+  "lin-2026-coprinus/extrudate-0": {
+   "note": "This is the comparison sample: soy protein with no mushroom in it."
+  },
+  "lin-2026-coprinus/extrudate-10": {
+   "note": "Mostly soy protein, with mushroom powder as 10% of the dry mix; measured by machine only, with no meat for comparison."
+  },
+  "lin-2026-coprinus/extrudate-20": {
+   "note": "Mostly soy protein, with mushroom powder as 20% of the dry mix; measured by machine only, with no meat for comparison."
+  },
+  "lin-2026-coprinus/extrudate-30": {
+   "note": "Mostly soy protein, with mushroom powder as 30% of the dry mix; this sample has the highest fibre score, but the authors say its fibres looked broken under inspection."
+  },
+  "lin-2026-coprinus/extrudate-40": {
+   "note": "Mostly soy protein, with mushroom powder as 40% of the dry mix; it is the hardest sample, but its fibre score is lower than at 20% or 30%."
+  },
+  "stilinovic-2020/dry": {
+   "note": "One supplement powder sold in pharmacies; the fibre was measured as crude fibre, which misses part of a mushroom's fibre, so the true fibre is probably higher and the carbohydrate lower."
+  },
+  "stilinovic-2020/minerals": {
+   "note": "One supplement powder; iron in this mushroom differs many times over between papers, so do not use this high figure as typical."
+  },
+  "stilinovic-2020/metals": {
+   "note": "One product only; wild mushrooms from polluted ground can hold far more, so each supply needs its own test."
+  },
+  "yuan-2021/texture-cc": {
+   "note": "Mostly soy protein with 15% mushroom powder; it was still much harder than beef (84.17 g against 43.17 g), and the shiitake version came just as close."
+  },
+  "yuan-2021/extruded-cc": {
+   "note": "Mostly soy protein, and the finished sausage also contained egg white powder and meat flavour powder, so it was not vegan."
+  },
+  "zheng-2027/free-amino-fresh": {
+   "note": "These are only the free amino acids, which affect taste; they do not show how good the protein is."
+  },
+  "zheng-2027/nucleotides-fresh": {
+   "note": "The umami figure is calculated from the chemistry, and nobody tasted the mushrooms."
+  },
+  "zheng-2027/acids-fresh": {
+   "note": "Measured in raw mushrooms from one farm, and nobody tasted them."
+  },
+  "zheng-2027/panel-fresh": {
+   "note": "Ten trained people looked at, smelled and touched the raw mushrooms but did not taste them, so this says nothing about flavour when eaten."
+  },
+  "zheng-2027/panel-20c-day4": {
+   "note": "Ten trained people looked at, smelled and touched the raw mushrooms but did not taste them, so this shows spoilage and not flavour."
+  },
+  "zheng-2027/panel-4c-day4": {
+   "note": "Ten trained people looked at, smelled and touched the raw mushrooms but did not taste them, so this shows freshness and not flavour."
+  },
+  "zheng-2027/shelf-life": {
+   "note": "These are the days on which the mushrooms were judged to have lost their sale value, so plan to use them sooner."
+  },
+  "zheng-2027/flavour-fresh": {
+   "note": "This describes the smell of the raw mushroom; nobody tasted it, raw or cooked."
+  },
+  "zheng-2027/octanal": {
+   "note": "Worked out from the amount present and a published smell threshold, not by people smelling the compound."
+  },
+  "peng-2020-coprinus/cold": {
+   "note": "One kind from one grower, checked only every five days, so the mushrooms may have become unsaleable before day 10."
+  },
+  "falandysz-2016-coprinus/scrapyard": {
+   "note": "This is the worst of eight wild sites in the study and does not describe farmed mushrooms."
+  },
+  "falandysz-2016-coprinus/soil": {
+   "note": "This concerns wild mushrooms; for farmed ones, check the growing material and test the crop."
+  },
+  "nowakowski-2020-coprinus/lookalike": {
+   "note": "The alcohol reaction comes from the other mushroom, the common ink cap, and not from the shaggy ink cap itself."
+  },
+  "blv-2025/listed": {
+   "note": "This is a general list for the mushroom itself, not a permit for a product; extracts, isolates and mycelium may still need approval as novel foods."
+  },
+  "aesan-2019-coprinus/mycelium-novel": {
+   "note": "This is not an approval: a novel food must be authorised before it can be sold in the EU."
+  },
+  "aesan-2019-coprinus/fruiting-body-history": {
+   "note": "This is a remark on past use in a decision about the mycelium, not an approval."
+  },
+  "kraeuterbine-2027/powder": {
+   "note": "A seasoning used at 1 to 2 g per portion, not a protein food; the page calls it a food for the kitchen but also says the shop's products are made and sold only for animals.",
+   "ladder": false
+  },
+  "campi-2016/specimen": {
+   "note": "One wild specimen from Paraguay, so farmed mushrooms may differ in size."
+  },
+  "atcc-22314/strain": {
+   "note": "Sold for laboratory research only, not for eating; the catalogue gives no data to support the mycoprotein use."
+  },
+  "dsm-3342/strain": {
+   "note": "The catalogue does not say whether the strain is suitable for food."
+  }
+ },
+ "notes": [
+  "METHOD: this review reopened the full texts of lin-2026-coprinus, yuan-2021, stilinovic-2020, zheng-2027, peng-2020-coprinus, nowakowski-2020-coprinus, falandysz-2016-coprinus and winterboer-1983, the Swiss document, and the shop, ATCC and DSMZ pages. Nothing was rejected.",
+  "lin-2026-coprinus/byproduct, KEPT: the paper prints 'On a dry weight basis' and then 13.90 soluble fibre, 58.47 insoluble fibre, 23.58 protein, 11.54 ash and 2.35 fat, which add up to 109.84. A likely reason, not stated by the paper, is double counting: chitin is part of the fibre, and its nitrogen is also counted as crude protein. No method or nitrogen factor is given for any of these figures. Protein (23.58) is close to stilinovic-2020 (23.07).",
+  "lin-2026-coprinus/byproduct, MATERIAL: the introduction says fruiting bodies that fail appearance standards are often discarded as by-products and have similar nutritional value. The methods do not say what this batch was. Both readers chose fruiting_body, and it stays. If the authors say the batch was mostly stem bases or trimmings, the material must change.",
+  "lin-2026-coprinus, THE PAPER DISAGREES WITH ITSELF: the abstract, conclusion and section 3.8 put the best fibres at 20% or less and describe disrupted fibres from 30%, from images and protein structure. Section 3.5 and Table 3 give the highest texturization degree at 30% (2.41, against 2.05 at 20%, with different significance letters), and that section calls up to 30% an improvement. At 40% it falls to 1.60, still above the 1.09 of soy alone. Hardness and chewiness rise all the way to 40%. The fact follows the abstract and is fair to its quote; the caution gives the other side. The optimum applies only to this extruder and these settings, as the conclusion says.",
+  "yuan-2021, MUSHROOM SHARE: 15% mushroom powder with soy protein isolate and 35% water (w/w). The paper does not say whether the 15% is of the dry powders or of the whole mix, so the share of the wet extrudate is not certain, but it is about a tenth or more either way. The step stays whole. The share in the finished sausage is lower, since the extrudate was soaked and mixed with 19% oil and 5% egg white powder; it is not printed in the main text.",
+  "yuan-2021, 'CLOSER TO BEEF': fair only against the oyster mushroom version (322.00 g) and the mixture (268.00 g). At 84.17 g the extrudate is nearly twice as hard as beef (43.17 g), with a different significance letter, and shiitake (83.17 g) is just as close. The paper's abstract says 'close textural profiles to real beef', which is stronger than its table. The record already says 'though still harder than beef', so no rewording is needed.",
+  "FIBRE, disagreement: stilinovic-2020 prints 21.13 under 'dietary fibre', but its methods describe crude fibre (AOAC 973.18). lin-2026-coprinus reports 13.90 soluble and 58.47 insoluble dietary fibre, not stored because no total is printed. The gap is mainly a matter of method. In stilinovic-2020 carbohydrate is by difference, so fibre missed by the crude method sits inside the 40.42.",
+  "IRON, disagreement: stilinovic-2020 measured 1471 mg/kg. The same paper cites 3640 mg/kg for this species from Yamac and others. nowakowski-2020-coprinus cites 237.9 mg/kg from Tel and others 2014 for wild mushrooms. Magnesium is close in both (1334 and 1348.5). The high iron agrees with the paper's own intake column, so it is not a printing slip; the paper does not test whether soil or milling added iron. Both outside figures are repeated from other papers and are not stored.",
+  "stilinovic-2020, MATERIAL: a supplement, but 100% whole cultivated mushroom with nothing added, so it counts as composition of the fungus. The record says 'freeze-dried and powdered (100%)'.",
+  "STORAGE, no real disagreement: zheng-2027 sets the loss of sale value at 8 days at 4 °C; peng-2020-coprinus finds browning and cap opening after 5 days and unsaleable mushrooms at day 10, with checks only every 5 days. nowakowski-2020-coprinus repeats a much shorter limit: use, process or ice within 4 to 6 hours, with self-digestion within 2 days when stored.",
+  "zheng-2027/shelf-life: reworded as the review asked. The paper sets the endpoint at the time the mushrooms 'lost commercial value'; on day 4 at 20 °C the overall score was 2.55, below the 3.5 limit.",
+  "SOLUBLE PROTEIN, disagreement: 63.62 mg/g fresh in zheng-2027 and 3.78 mg/g fresh in peng-2020-coprinus, both by the Bradford method. The first is hard to believe: it would be more than all the crude protein expected in a fresh mushroom that is mostly water, going by the 23% of dry weight found elsewhere. Neither is stored, and neither should be used as a protein figure. The doubt concerns this measurement and not the other tables in zheng-2027.",
+  "zheng-2027, PANEL: ten trained people used a 5-point scale the paper calls hedonic, in random order, three times each. The assessment was visual, by smell and by touch only. The scale ends are printed, so the scores are usable. Only scores printed in the text are stored; the rest are in a figure and a supplement.",
+  "blv-2025/listed, KEPT AS APPROVAL: under data/fields.json an approval is a regulator clearing a food use. The Swiss office names the species in Part B, 'Speisepilze, die in den Verkehr gebracht werden können', after a new assessment that moved unsuitable species to Part A. That is a positive statement that it may be sold, not only a remark on past use. Against this: the letter is for information, the list is not exhaustive, Swiss law has allowed all safe foods by default since 2017, and the seller must still check and document that the product may be sold. This matches the Italian list for cyclocybe-aegerita, also filed as approval. If the owner wants 'approved' to mean an individual authorisation, both should become regulatory_note and this step would then have no proof.",
+  "kraeuterbine-2027/powder, KEPT, LIMITED: the page was in stock at the time of reading and says '100 % Coprinus comatus', a food for the kitchen, about 1 to 2 g per portion, origin China. The same page speaks of 'Fütterungskonzepte' (feeding plans) and says 'Unsere angebotenen Produkte werden nur für nicht der Lebensmittelgewinnung dienende Tiere hergestellt und verkauft', meaning animals not kept for food, while its legal note says the products are foods. The nutrition table is empty. A maker with a clear human-food page would be better proof.",
+  "falandysz-2016-coprinus: the scrap yard site (place 3, Kartuzy) has the highest medians of the eight places; the lowest is 0.24 in caps. stilinovic-2020 found 0.019 mg/kg in a cultivated powder. These do not conflict: they are wild mushrooms on polluted ground against one cultivated product. The author leaves open how much of the mercury the body takes up.",
+  "nowakowski-2020-coprinus, A REVIEW: both stored facts are general statements and not measurements repeated as new, so they stay. The look-alike fact names the other species and is fair to its quote. The review adds, in a badly built sentence, that C. comatus does not contain coprine, which supports the caution. 'Young only' agrees with the Swiss list ('Jung (weiss) essbar').",
+  "AMINO ACIDS: none is stored for protein quality. Reyes and others 2009 prints mg/100 g with no basis and no account of sample preparation, so it stays out under bases_note, and the review's 'dry weight' label for the same numbers cannot be relied on. The free amino acids in zheng-2027 describe taste only. No PDCAAS, DIAAS, digestibility or limiting amino acid is on file; the page should say so.",
+  "winterboer-1983, DRAFT, for a person to decide: whether the South African journal (Suid-Afrikaanse Tydskrif vir Natuurwetenskap en Tegnologie) reviewed papers in 1983. The article page says only 'Original Research', the policy pages did not open, and the paper prints no received or accepted dates. Evidence to look for: the journal's instructions to authors from 1982 to 1984, or a statement from its publisher, the South African Academy for Science and Arts. This review did not change the status.",
+  "winterboer-1983/cap, settled by the species lead: the review read 13 to 15 cm as the height of the whole mushroom. The sentence runs over a page break: p. 140 ends 'Die pileus van' (the cap of) and p. 141 goes on ''n volwasse basidiokarp is voor outolise 13-15 cm hoog en 4-5 cm in deursnee'. So both sizes are the cap's, and they fit a stem of up to 24 cm. The quote now shows the start of the sentence.",
+  "dsm-3342/strain: the first wording said 'before June 1985' where the catalogue says 'before 12.06.1985', so the second reader marked it false. The wording was corrected to 12 June 1985 and a fresh reader checked it again.",
+  "SIZES: campi-2016 is one wild specimen with a 50 mm stem; winterboer-1983 (draft) describes laboratory-grown mushrooms with a stem of up to 24 cm. Size varies widely with age and growing conditions.",
+  "LADDER: composition has proof (stilinovic-2020, lin-2026-coprinus). Tested has proof (lin-2026-coprinus at 10 to 40% of the dry mix; yuan-2021 at 15%), both mostly soy, with no taste result on file. Approved rests only on the Swiss list. On sale is limited: one seasoning powder."
+ ]
+}

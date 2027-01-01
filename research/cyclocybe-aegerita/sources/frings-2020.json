@@ -1,0 +1,94 @@
+{
+ "source": {
+  "id": "frings-2020",
+  "kind": "journal",
+  "authors": "Frings RA, Maciá-Vicente JG, Buße S, Čmoková A, Kellner H, Hofrichter M, Hennicke F",
+  "year": 2020,
+  "title": "Multilocus phylogeny- and fruiting feature-assisted delimitation of European Cyclocybe aegerita from a new Asian species complex and related species",
+  "venue": "Mycological Progress 19: 1001-1016",
+  "doi": "10.1007/s11557-020-01599-z",
+  "url": "https://doi.org/10.1007/s11557-020-01599-z",
+  "access": "full_text",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7541202/",
+  "funding": "This work was funded by the Senckenberg Gesellschaft für Naturforschung. JGMV and FH gratefully acknowledge support from the Deutsche Forschungsgemeinschaft (DFG) under the grants MA7171/1-1 and HE 7849/3-1."
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "frings-2020/name",
+   "field": "accepted_name",
+   "value": "Cyclocybe aegerita (V. Brig.) Vizzini",
+   "record": {
+    "authority": "(V. Brig.) Vizzini"
+   },
+   "quote": "its currently valid name being Cyclocybe aegerita (V. Brig.) Vizzini",
+   "locator": "Introduction, second paragraph"
+  },
+  {
+   "id": "frings-2020/synonym",
+   "field": "synonym",
+   "value": "Agrocybe aegerita (V. Brig.) Singer",
+   "record": {},
+   "quote": "The Black Poplar Mushroom Cyclocybe aegerita (V. Brig.) Vizzini (synonym: Agrocybe aegerita (V. Brig.) Singer)",
+   "locator": "Introduction, first sentence"
+  },
+  {
+   "id": "frings-2020/common",
+   "field": "common_name",
+   "value": "black poplar mushroom",
+   "record": {},
+   "quote": "The Black Poplar Mushroom Cyclocybe aegerita (V. Brig.) Vizzini (synonym: Agrocybe aegerita (V. Brig.) Singer)",
+   "locator": "Introduction, first sentence"
+  },
+  {
+   "id": "frings-2020/asian-strains",
+   "field": "lineage",
+   "value": "Strains from Asia form a separate lineage from the European Cyclocybe aegerita; the authors call it, for now, Cyclocybe chaxingu agg., which may hold several species",
+   "record": {
+    "rank": "species complex"
+   },
+   "quote": "We propose to delimit these Asian strains from the European C. aegerita as a clearly separate monophylum, preliminarily referred to as Cyclocybe chaxingu agg., which may comprise several species (species complex).",
+   "locator": "Results, section on the multilocus tree"
+  },
+  {
+   "id": "frings-2020/size",
+   "field": "morphology",
+   "value": "European strains tend to form more mushrooms, with smaller caps and shorter stems, than Asian strains",
+   "record": {
+    "structure": "cap and stem"
+   },
+   "quote": "strains from the Asian clade and C. parasitica tend to form larger basidiomes with relatively big caps and long stipes and strains from the European clade exhibit a more variable fruiting productivity with the tendency to form more basidiomes, with smaller caps and shorter stipes",
+   "locator": "Abstract"
+  },
+  {
+   "id": "frings-2020/aae-3",
+   "field": "strain",
+   "value": "AAE-3, the strain with a sequenced genome; its parent strain 4022 is reported to come from Italy",
+   "record": {
+    "collection": "Sylvan Inc. (Horst, Netherlands)",
+    "number": "AAE-3",
+    "used_for": "genome sequencing and fruiting studies"
+   },
+   "quote": "Cyclocybe aegerita AAE-3 | Parent strain C. aegerita 4022 reportedly isolated from Buxus sempervirens L. in Italy, 1970s (C. Chevalier, personal communication) | Sylvan Inc. (Horst, Netherlands)",
+   "locator": "Table 1, first row; \"Genome-sequenced strain C. aegerita AAE-3\" in the caption of Fig. 3"
+  },
+  {
+   "id": "frings-2020/dsm-22459",
+   "field": "strain",
+   "value": "DSM 22459, isolated in Germany, groups with the Asian strains and not with the European Cyclocybe aegerita; the authors think it is a species of its own",
+   "record": {
+    "collection": "DSMZ",
+    "number": "DSM 22459",
+    "used_for": "producing wild-type peroxygenase, an enzyme"
+   },
+   "quote": "It clearly separates from its second lineage made up by strains from Asia (except for the East German straw heap isolate Cyclocybe sp. DSM 22459 that seems to represent a species of its own to be described in the future).",
+   "locator": "Results, section on the multilocus tree; use of the strain in the Discussion"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Cap, stem and spore sizes",
+   "why": "Printed only as graphs (Fig. 4k and Fig. 5), and the mushrooms were grown on agar plates."
+  }
+ ]
+}

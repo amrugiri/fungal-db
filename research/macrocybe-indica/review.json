@@ -1,0 +1,104 @@
+{
+  "rejected": {},
+  "cautions": {
+    "azeez-2020/ca1": {
+      "note": "This is less than half of the other dry-weight protein values shown on this page, and it comes from one Indian isolate, so do not treat it as typical."
+    },
+    "alam-2008/fresh": {
+      "note": "Protein was measured with a colour test (Lowry), not from nitrogen, and crude fibre misses much of a mushroom's fibre, which then ends up in the carbohydrate figure."
+    },
+    "alam-2008/dry": {
+      "note": "Protein was measured with a colour test (Lowry), not from nitrogen, and crude fibre misses much of a mushroom's fibre, which then ends up in the carbohydrate figure."
+    },
+    "adhikari-2022/fresh": {
+      "note": "The paper does not say how nitrogen was turned into protein, and crude fibre misses much of a mushroom's fibre, which then ends up in the carbohydrate figure."
+    },
+    "adhikari-2022/cabinet-dried": {
+      "note": "The paper does not say how nitrogen was turned into protein, and crude fibre misses much of a mushroom's fibre, which then ends up in the carbohydrate figure."
+    },
+    "adhikari-2022/solar-dried": {
+      "note": "The paper does not say how nitrogen was turned into protein, and crude fibre misses much of a mushroom's fibre, which then ends up in the carbohydrate figure."
+    },
+    "sardar-2020/wheat-straw": {
+      "note": "Protein was counted as nitrogen × 6.24, which reads higher than the lower factors some mushroom papers use."
+    },
+    "sardar-2020/rice-straw": {
+      "note": "Protein was counted as nitrogen × 6.24, which reads higher than the lower factors some mushroom papers use."
+    },
+    "sardar-2020/cotton-waste": {
+      "note": "Protein was counted as nitrogen × 6.24, which reads higher than the lower factors some mushroom papers use."
+    },
+    "kumar-2023-micronutrients/vitamins": {
+      "note": "One strain from one study, and the niacin figure is about twice that of button mushrooms in the same table, so have it tested again before using it on a label."
+    },
+    "kumar-2023-micronutrients/minerals": {
+      "note": "One strain from one study, and its potassium is two to three times what another paper here reports, so minerals may vary widely between crops."
+    },
+    "nath-2023/size-range": {
+      "note": "The smallest and largest averages among 33 strains, so the two ends of each range can come from different strains, and the paper calls its cap measurement \"length\"."
+    },
+    "nandikolmath-2024/size": {
+      "note": "One wild find, with the stem measured at its widest bulge, so it looks much thicker here than in the papers on farmed mushrooms."
+    },
+    "nandikolmath-2024/clamps": {
+      "note": "The paper describes these in mycelium grown on a lab plate and does not clearly say whether they were also seen in the mushroom itself."
+    },
+    "nath-2023/dmro-299": {
+      "note": "The highest yield in one trial on wheat straw, which says nothing about its taste, texture or protein."
+    },
+    "sardar-2020/temperature": {
+      "note": "This is the best temperature for mycelium on lab plates, not for the mushrooms themselves, which the same study grew at 30 to 35 °C."
+    },
+    "adhikari-2022/rehydration": {
+      "note": "Measured on large pieces, about 3 × 3 × 5 cm, so thinner slices may take up water differently, and the paper reports no texture or taste results."
+    },
+    "sittisart-2024/kombucha": {
+      "note": "A fermented tea drink, not a protein food; the paper does not say how much mushroom flour was added, and no tasting is reported.",
+      "ladder": false
+    },
+    "bmmushroom-2027/dried": {
+      "note": "A dried mushroom for cooking, not a protein food or a meat substitute; the seller uses the older name Calocybe indica.",
+      "ladder": false
+    },
+    "milkymushroomsfarm-2027/powder": {
+      "note": "Plain mushroom powder for cooking, not a protein concentrate or a finished protein food.",
+      "ladder": false
+    },
+    "milkymushroomsfarm-2027/slices": {
+      "note": "A dried mushroom for cooking, not a protein food or a meat substitute.",
+      "ladder": false
+    },
+    "mycelia-m8401/strain": {
+      "note": "Sold to mushroom growers by a commercial supplier under the older name Calocybe indica, not held as a numbered strain in a public collection."
+    },
+    "speciesfungorum-856790/accepted-name": {
+      "note": "The name changed in 2026, so most food papers and sellers still call this mushroom Calocybe indica."
+    },
+    "ncbi-taxonomy-282373/accepted-name": {
+      "note": "The name changed in 2026, so most food papers and sellers still call this mushroom Calocybe indica."
+    },
+    "razzaq-2026/accepted-name": {
+      "note": "The name changed in 2026, so most food papers and sellers still call this mushroom Calocybe indica."
+    },
+    "speciesfungorum-856790/lineage-family": {
+      "note": "Some sources that use the older name Calocybe indica place it in another family, such as Lyophyllaceae; the mushroom is the same."
+    }
+  },
+  "notes": [
+    "REJECTED: nothing. This review reopened the papers by Alam, Adhikari, Sardar, Kumar, Azeez, Nandikolmath, Nath and Sittisart, and both product pages. Every composition set has its basis in words. The unusable tables were already left out by the researcher.",
+    "BASIS: alam-2008 Table 2 is headed 'dried mushrooms (g/100 g)', and the abstract says 'on the basis of dry weight'; the row adds up to 100.85 without water. adhikari-2022 Table 1 is headed '% wet basis' and Table 2 'dry basis'; Table 2 prints no unit, but the abstract gives its figures in g/100 g, and both chosen columns add up to 100.00 without water. sardar-2020 states dry weight in the text above Table 3. kumar-2023-micronutrients prints DW in every row. azeez-2020 prints 'on dry weight basis' for protein.",
+    "DISAGREEMENT, protein by dry weight: azeez-2020 9.51 (factor 6.25); sardar-2020 19.33 to 23.67 by growing material (6.24); alam-2008 21.4 (Lowry); adhikari-2022 21.52 and 22.85 (factor not stated). The factor cannot explain the low value, since 6.25 is the highest used. azeez-2020 assayed powder dried to 10-11% moisture; even if that water had not been corrected for, it would explain only about one point. Strain and growing material remain as likely causes. All stay.",
+    "For us only: nath-2023 reports 7.40 to 12.44% protein for its strains, with no basis printed (left out by the researcher). It cannot be used, but it is a reason not to dismiss azeez-2020 as an error.",
+    "DISAGREEMENT, minerals by dry weight: potassium 4.1 g/100 g in kumar-2023-micronutrients against 1,400 to 1,966 mg/100 g in sardar-2020; phosphorus 0.58 g/100 g against 356.33 to 441.33 mg/100 g. Strain and growing material differ. Ash runs from 7.33 to 13.1 across papers. All stay.",
+    "VITAMINS, kumar-2023-micronutrients: niacin 96.99 mg/100 g is copied correctly and the authors call their range comparable with one earlier study and different from two others. The same table prints vitamin B6 in button mushroom as 15.1 mg/100 g beside a USDA value of 0.077 quoted in the text, so the vitamin table as a whole deserves care. Kept with a caution.",
+    "FIBRE AND CARBOHYDRATE: alam-2008 prints the formula, 100 minus water, fat, protein, ash and crude fibre. adhikari-2022 cites only Ranganna (1986), but its rows add up to 100 exactly, so the same method is very likely. Neither paper measured dietary fibre, beta-glucan or chitin.",
+    "adhikari-2022: crude fat of the fresh mushroom (1.02) is in the text but not in Table 1. Samples were taken in batches, so the small gaps between cabinet and solar drying may come from the batch and not the dryer. The abstract says sensory qualities were analysed, but no sensory method or result is printed.",
+    "alam-2008: the ± values are standard errors of 5 trials. Worked back from the fresh row, dry ash would be near 10, not 13.1; the other rows fit better. Both are kept as printed.",
+    "IDENTITY, nandikolmath-2024: the specimen was named from its form and an ITS tree, but no percentage match is printed, and it was collected from wooden logs, which is unusual for a mushroom normally grown with a soil casing. White colour, no ring and notched gills fit. Kept, because the authors make a clear DNA-based identification; a person could check the sequence.",
+    "SIZES: nath-2023 gives the smallest cap as 4.00 cm in the range and as 4.03 cm for the named strain DMRO-325; the range is kept as printed. Stem width is 1.13 to 2.97 cm in nath-2023, 1.70 to 2.60 in sardar-2020 and 2.5 to 2.7 in bashir-2025, against 5.5 at the bulge in nandikolmath-2024. For the 3D model, the farmed sizes are the safer guide. The full-text service for bashir-2025 was down during this review; the article page confirmed the ranges, not each cell.",
+    "sardar-2020/temperature: the conclusion says 'milky mushroom', but the test was of mycelium on agar. The authors' comparison with other cultivated mushrooms is not tested in the paper, so the fact leaves it out. Fruiting rooms were held at 30 to 35 °C.",
+    "NAME: Species Fungorum and NCBI use Macrocybe indica (2026). GBIF and the food papers use Calocybe indica. GBIF places it in Lyophyllaceae, bashir-2025 in Tricholomataceae. The renaming paper was read only as an abstract, so its own fact stays draft; the two databases carry the name.",
+    "PRODUCTS: on the Milky Mushrooms Farm page the species name is printed for the fresh mushrooms and the spawn, not in the powder or slices text. Both shops are in India.",
+    "LADDER: composition has proof. Tested is limited: one kombucha with an unstated amount of flour. Approved has no proof. On sale is limited: plain dried mushroom and powder only, treated the same way as dried mushrooms on other species pages."
+  ]
+}

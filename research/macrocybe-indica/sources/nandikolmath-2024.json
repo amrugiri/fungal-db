@@ -1,0 +1,107 @@
+{
+ "source": {
+  "id": "nandikolmath-2024",
+  "kind": "journal",
+  "authors": "Nandikolmath V, Manjula NG, Kalva PK, Bhoomika S, Chaitanya N, Harshitha GK",
+  "year": 2024,
+  "title": "Identification and nutritional characterization of a wild Calocybe indica strain from Anantapur forest",
+  "venue": "Mushroom Research 33(1): 21-30",
+  "doi": "10.36036/mr.33.1.2024.133630",
+  "url": "https://doi.org/10.36036/mr.33.1.2024.133630",
+  "access": "full_text",
+  "read_at": "https://epubs.icar.org.in/index.php/MR/article/download/133630/55253",
+  "funding": null
+ },
+ "sets": [
+  {
+   "id": "nandikolmath-2024/size",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 1, footnote",
+   "record": {
+    "strain_or_product": "wild strain of Calocybe indica from Anantapur, India, identified by ITS sequence",
+    "conditions": "wild specimen",
+    "method": "average of the specimen's parts; stem width taken at the bulge"
+   },
+   "rows": [
+    {
+     "key": "cap_diameter",
+     "value": 6.3,
+     "unit": "cm",
+     "quote": "The average diameter of each structure is a) Pileus (diameter) 6.3cm. b) Stipe (length) - 13.5 cm. c) Total length-15 cm. d) Width of stipe (bulged part- diameter) -5.5cm."
+    },
+    {
+     "key": "stem_length",
+     "value": 13.5,
+     "unit": "cm",
+     "quote": "The average diameter of each structure is a) Pileus (diameter) 6.3cm. b) Stipe (length) - 13.5 cm. c) Total length-15 cm. d) Width of stipe (bulged part- diameter) -5.5cm."
+    },
+    {
+     "key": "stem_diameter",
+     "value": 5.5,
+     "unit": "cm",
+     "quote": "The average diameter of each structure is a) Pileus (diameter) 6.3cm. b) Stipe (length) - 13.5 cm. c) Total length-15 cm. d) Width of stipe (bulged part- diameter) -5.5cm."
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "nandikolmath-2024/cap",
+   "field": "morphology",
+   "value": "Cap broadly convex, white, round, with the edge curled inwards",
+   "record": {
+    "structure": "cap"
+   },
+   "quote": "1 Cap/Pileus Broadly convex, white, entire, Orbicular, Involute, Dull.",
+   "locator": "Table 1, row 1"
+  },
+  {
+   "id": "nandikolmath-2024/stem",
+   "field": "morphology",
+   "value": "Stem central, white, club-shaped, fleshy and solid",
+   "record": {
+    "structure": "stem"
+   },
+   "quote": "2 Stalk/ Stipe Centrally attached, white, clavate, reticulate, fleshy, solid and basal tomentum.",
+   "locator": "Table 1, row 2"
+  },
+  {
+   "id": "nandikolmath-2024/gills",
+   "field": "morphology",
+   "value": "Gills white, crowded and notched near the stem",
+   "record": {
+    "structure": "gills"
+   },
+   "quote": "The specimen had white, sinuate, crowded and eroded gills. The gills were numerous and closely arranged. They were sinuate as the gills are notched near the stipe.",
+   "locator": "Results, paragraph 2"
+  },
+  {
+   "id": "nandikolmath-2024/ring",
+   "field": "morphology",
+   "value": "No ring on the stem",
+   "record": {
+    "structure": "ring"
+   },
+   "quote": "4 Annulus/ Ring absent",
+   "locator": "Table 1, row 4"
+  },
+  {
+   "id": "nandikolmath-2024/clamps",
+   "field": "morphology",
+   "value": "Hyphae are branched, divided by cross-walls, and have clamp connections",
+   "record": {
+    "structure": "hyphae"
+   },
+   "quote": "Cotton blue staining showed septa, multinucleate and branched mycelium (Fig 1). Hyphae showed clamp connection",
+   "locator": "Results, page 26"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Table 3, nutrition (protein 25.67 g per 100 g sample)",
+   "why": "The table never says dry or fresh. It prints 88.7% moisture beside 25.67 g protein and 45.25 g carbohydrate, which cannot both belong to the same 100 g, and the rest adds up to only 95.8."
+  }
+ ]
+}

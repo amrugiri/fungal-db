@@ -1,0 +1,31 @@
+{
+  "reader": "claude-opus-5-6, verifier (fresh context, third reading)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3432902/fullTextXML",
+  "sets": {},
+  "facts": {
+    "samuels-2012/name": {
+      "found": true,
+      "value": "Trichoderma reesei E.G. Simmons is the name used for species 17; published in Abstr. Second International Mycological Congress, p. 618 (1977)",
+      "quote": "17. Trichoderma reesei E.G. Simmons, Abstr. Second International Mycological Congress Vol. M–Z. p. 618 (1977).",
+      "agrees": true
+    },
+    "samuels-2012/teleomorph": {
+      "found": true,
+      "value": "The teleomorph (sexual stage) is Hypocrea jecorina Berk. & Broome (1873)",
+      "quote": "Teleomorph: Hypocrea jecorina Berk. & Broome, J. Linn. Soc. Bot. 14: 112 (1873).",
+      "agrees": true
+    },
+    "samuels-2012/ex-type": {
+      "found": true,
+      "value": "Ex-type culture QM 6a, the same as ATCC 13631 and CBS 383.78",
+      "quote": "Ex-type culture: QM 6a = ATCC 13631 = CBS 383.78",
+      "agrees": true
+    },
+    "samuels-2012/colony": {
+      "found": true,
+      "value": "T. reesei and its near relatives all fill a 9 cm PDA plate within 72 h at 35°C, and produce a diffusing yellow pigment and conidia on PDA within 48 h at 25–35°C",
+      "quote": "All fill a 9-cm-diam PDA Petri plate within 72 h at 35°C and produce diffusing yellow pigment and conidia on PDA within 48 h at 25–35°C.",
+      "agrees": true
+    }
+  }
+}

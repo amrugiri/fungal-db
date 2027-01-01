@@ -1,0 +1,126 @@
+{
+ "source": {
+  "id": "alam-2008",
+  "kind": "journal",
+  "authors": "Alam N, Amin R, Khan A, Ara I, Shim MJ, Lee MW, Lee TS",
+  "year": 2008,
+  "title": "Nutritional Analysis of Cultivated Mushrooms in Bangladesh - Pleurotus ostreatus, Pleurotus sajor-caju, Pleurotus florida and Calocybe indica",
+  "venue": "Mycobiology 36(4): 228-232",
+  "doi": "10.4489/myco.2008.36.4.228",
+  "url": "https://doi.org/10.4489/myco.2008.36.4.228",
+  "access": "full_text",
+  "read_at": "https://pmc-oa-opendata.s3.amazonaws.com/PMC3755200.1/PMC3755200.1.pdf",
+  "funding": null
+ },
+ "sets": [
+  {
+   "id": "alam-2008/fresh",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "fresh_weight",
+   "locator": "Table 1, C. indica row",
+   "record": {
+    "strain_or_product": "Calocybe indica, strain not stated, grown at the National Mushroom Development and Extension Centre, Savar, Bangladesh",
+    "protein_method": "Lowry, on a sodium hydroxide extract (not from nitrogen)",
+    "nitrogen_factor": "not applicable (Lowry method)"
+   },
+   "rows": [
+    {
+     "key": "moisture",
+     "value": 87.4,
+     "unit": "%",
+     "quote": "C. indica 87.4 ± 0.55 2.75 ± 0.2b 0.65 ± 0.06a 1.63 ± 0.2c 1.28 ± 0.06b 6.8 ± 0.5b"
+    },
+    {
+     "key": "protein",
+     "value": 2.75,
+     "unit": "g/100 g",
+     "quote": "C. indica 87.4 ± 0.55 2.75 ± 0.2b 0.65 ± 0.06a 1.63 ± 0.2c 1.28 ± 0.06b 6.8 ± 0.5b"
+    },
+    {
+     "key": "fat",
+     "value": 0.65,
+     "unit": "g/100 g",
+     "quote": "C. indica 87.4 ± 0.55 2.75 ± 0.2b 0.65 ± 0.06a 1.63 ± 0.2c 1.28 ± 0.06b 6.8 ± 0.5b"
+    },
+    {
+     "key": "fibre",
+     "value": 1.63,
+     "unit": "g/100 g",
+     "quote": "C. indica 87.4 ± 0.55 2.75 ± 0.2b 0.65 ± 0.06a 1.63 ± 0.2c 1.28 ± 0.06b 6.8 ± 0.5b"
+    },
+    {
+     "key": "ash",
+     "value": 1.28,
+     "unit": "g/100 g",
+     "quote": "C. indica 87.4 ± 0.55 2.75 ± 0.2b 0.65 ± 0.06a 1.63 ± 0.2c 1.28 ± 0.06b 6.8 ± 0.5b"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 6.8,
+     "unit": "g/100 g",
+     "quote": "C. indica 87.4 ± 0.55 2.75 ± 0.2b 0.65 ± 0.06a 1.63 ± 0.2c 1.28 ± 0.06b 6.8 ± 0.5b"
+    }
+   ]
+  },
+  {
+   "id": "alam-2008/dry",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 2, C. indica row; dry basis in the abstract",
+   "record": {
+    "strain_or_product": "Calocybe indica, strain not stated, grown at the National Mushroom Development and Extension Centre, Savar, Bangladesh",
+    "protein_method": "Lowry, on a sodium hydroxide extract (not from nitrogen)",
+    "nitrogen_factor": "not applicable (Lowry method)"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 21.4,
+     "unit": "g/100 g",
+     "quote": "C. indica 21.4 ± 1.86a, b 4.95 ± 0.4b 12.9 ± 2.5b 13.1 ± 0.45c 48.5 ± 2.4c"
+    },
+    {
+     "key": "fat",
+     "value": 4.95,
+     "unit": "g/100 g",
+     "quote": "C. indica 21.4 ± 1.86a, b 4.95 ± 0.4b 12.9 ± 2.5b 13.1 ± 0.45c 48.5 ± 2.4c"
+    },
+    {
+     "key": "fibre",
+     "value": 12.9,
+     "unit": "g/100 g",
+     "quote": "C. indica 21.4 ± 1.86a, b 4.95 ± 0.4b 12.9 ± 2.5b 13.1 ± 0.45c 48.5 ± 2.4c"
+    },
+    {
+     "key": "ash",
+     "value": 13.1,
+     "unit": "g/100 g",
+     "quote": "C. indica 21.4 ± 1.86a, b 4.95 ± 0.4b 12.9 ± 2.5b 13.1 ± 0.45c 48.5 ± 2.4c"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 48.5,
+     "unit": "g/100 g",
+     "quote": "C. indica 21.4 ± 1.86a, b 4.95 ± 0.4b 12.9 ± 2.5b 13.1 ± 0.45c 48.5 ± 2.4c"
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "rejected": [
+  {
+   "what": "Table 3, minerals",
+   "why": "The table and the text disagree tenfold on arsenic (0.54 mg and 54 µg per 100 g), so the C. indica column cannot be trusted."
+  },
+  {
+   "what": "The ± values",
+   "why": "They are standard errors, not standard deviations."
+  },
+  {
+   "what": "Figure 4, cap, gills and stem",
+   "why": "Only a graph."
+  }
+ ]
+}

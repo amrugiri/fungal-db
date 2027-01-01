@@ -1,0 +1,40 @@
+{
+ "source": {
+  "id": "guo-2022-coprinus",
+  "kind": "journal",
+  "authors": "Guo H-B, Zhang Z-F, Wang J-Q, Wang S-Y, Yang J-K, Xing X-Y, Qi X-J, Yu X-D",
+  "year": 2022,
+  "title": "Transcriptome analysis of genes associated with autolysis of Coprinus comatus",
+  "venue": "Scientific Reports 12, 2476",
+  "doi": "10.1038/s41598-022-06103-z",
+  "url": "https://doi.org/10.1038/s41598-022-06103-z",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8847592/fullTextXML",
+  "funding": "National Natural Science Foundation of China (31770014); Science and Technology Plan Project of Liaoning Province (2020-MZLH-33)"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "guo-2022-coprinus/output",
+   "field": "production",
+   "value": "China grew 148,678,870 kg in 2018, down from 189,207,012 kg in 2017. The authors blame most of the fall on the mushroom dissolving itself.",
+   "record": {
+    "form": "fruiting body",
+    "process": "cultivation, national total"
+   },
+   "quote": "C. comatus production dropped from 189,207,012 kg in 2017 to 148,678,870 kg in 2018 (data from Edible Fungi Society of China). The main reason for this 21% decline is the autolysis that occurs as the C. comatus fruiting body ages.",
+   "locator": "Introduction, first paragraph"
+  },
+  {
+   "id": "guo-2022-coprinus/gills",
+   "field": "morphology",
+   "value": "The gills turn from white to pink to black as the mushroom ages. In the black stage their cell walls are broken.",
+   "record": {
+    "structure": "gills"
+   },
+   "quote": "Stage | Lamellae | Basidiospores | Basidia | Hyphae of trama I | White | Absent | Cell walls entire | Cell walls entire M | White | Numerous hyaline spores | Cell walls entire | Cell walls entire D | Pink | Numerous, nearly equal numbers of hyaline and dark spores | Cell walls entire but beginning to expand | Cell walls entire A | Black | Numerous black spores | Cell walls expanded and broken | Cell walls broken",
+   "locator": "Table 2"
+  }
+ ],
+ "rejected": []
+}

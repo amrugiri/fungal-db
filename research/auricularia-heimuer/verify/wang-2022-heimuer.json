@@ -1,0 +1,38 @@
+{
+  "reader": "verifier (blind second reading)",
+  "read_at": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0275565&type=manuscript",
+  "sets": {
+    "wang-2022-heimuer/tensile": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Freshly harvested mature leaves (ear pieces) of cultivar Heishan, cut to an effective length of 15–30 mm and width of 4–8 mm, ends wrapped in PE medical tape",
+        "instrument": "DWD electronic universal material testing machine (Shenzhen Suns), rated load 5 kN",
+        "test_settings": "loading speed 15 mm/min; five repeats",
+        "comparison_samples": "none"
+      },
+      "rows": {
+        "tensile_strength": {
+          "value": 0.454,
+          "unit": "MPa",
+          "sd": 0.028,
+          "quote": "Table 8, Mean, Tensile resistance (MPa): 0.454; σ 0.028"
+        },
+        "youngs_modulus": {
+          "value": 0.947,
+          "unit": "MPa",
+          "sd": 0.07,
+          "quote": "Table 8, Mean, Elastic modulus (MPa): 0.947; σ 0.070"
+        }
+      }
+    }
+  },
+  "facts": {
+    "wang-2022-heimuer/common-name": {
+      "found": true,
+      "value": "Black fungus, wood ear, jelly ear",
+      "quote": "Black fungus, known as wood ear, jelly ear, Auricularia auricula, belongs to edible Auriculariales fungus",
+      "agrees": true
+    }
+  }
+}

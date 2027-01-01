@@ -1,0 +1,64 @@
+{
+ "source": {
+  "id": "samuels-2012",
+  "kind": "journal",
+  "authors": "Samuels GJ, Ismaiel A, Mulaw TB, et al.",
+  "year": 2012,
+  "title": "The Longibrachiatum Clade of Trichoderma: a revision with new species",
+  "venue": "Fungal Diversity",
+  "doi": "10.1007/s13225-012-0152-2",
+  "url": "https://doi.org/10.1007/s13225-012-0152-2",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3432902/fullTextXML",
+  "funding": "Austrian Science Fund (FWF P-19340-MOB and P22081-B17); collecting in Sri Lanka supported by NSF grant DEB 0089474"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "samuels-2012/name",
+   "field": "accepted_name",
+   "value": "Trichoderma reesei E.G. Simmons",
+   "record": {
+    "authority": "E.G. Simmons"
+   },
+   "quote": "17. Trichoderma reesei E.G. Simmons, Abstr. Second International Mycological Congress Vol. M–Z. p. 618 (1977).",
+   "locator": "Species 17"
+  },
+  {
+   "id": "samuels-2012/teleomorph",
+   "field": "synonym",
+   "value": "Hypocrea jecorina Berk. & Broome, the name of its sexual stage",
+   "record": {},
+   "quote": "Teleomorph: Hypocrea jecorina Berk. & Broome, J. Linn. Soc. Bot. 14: 112 (1873).",
+   "locator": "Species 17"
+  },
+  {
+   "id": "samuels-2012/ex-type",
+   "field": "strain",
+   "value": "QM 6a is the ex-type culture, held as ATCC 13631 and CBS 383.78",
+   "record": {
+    "collection": "ATCC; CBS",
+    "number": "ATCC 13631; CBS 383.78",
+    "used_for": "ex-type culture"
+   },
+   "quote": "Ex-type culture: QM 6a = ATCC 13631 = CBS 383.78",
+   "locator": "Species 17"
+  },
+  {
+   "id": "samuels-2012/colony",
+   "field": "morphology",
+   "value": "Cultures give off a yellow pigment and form conidia on potato dextrose agar within 48 h at 25–35 °C",
+   "record": {
+    "structure": "colony"
+   },
+   "quote": "All fill a 9-cm-diam PDA Petri plate within 72 h at 35°C and produce diffusing yellow pigment and conidia on PDA within 48 h at 25–35°C.",
+   "locator": "Species 17, last paragraph"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Conidium and phialide sizes of other species in the clade",
+   "why": "T. reesei is listed without measurements; the sizes belong to its relatives."
+  }
+ ]
+}

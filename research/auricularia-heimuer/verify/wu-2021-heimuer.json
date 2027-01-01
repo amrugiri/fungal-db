@@ -1,0 +1,152 @@
+{
+  "reader": "verifier (blind second reading)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8625027/fullTextXML",
+  "sets": {
+    "wu-2021-heimuer/size-fresh": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "Auricularia heimuer; species description taken from Wu et al. [5], specimen not stated for the measurement",
+        "conditions": "fresh",
+        "method": "not stated"
+      },
+      "rows": {
+        "cap_thickness": {
+          "min": 0.8,
+          "max": 1.5,
+          "unit": "mm",
+          "quote": "Gelatinous when fresh, fawn to reddish brown, solitary or caespitose, sessile or substipitate; pileus auriculate or petaloid, margin entire, projecting up to 12 cm, 0.8–1.5 mm thick, 0.04–0.24 mm thick and greyish brown to vinaceous brown when dry; upper surface pilose, sometimes with folds; hymenophore surface smooth, sometimes with shallow folds."
+        }
+      }
+    },
+    "wu-2021-heimuer/size-dry": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "Auricularia heimuer; species description taken from Wu et al. [5], specimen not stated for the measurement",
+        "conditions": "dry",
+        "method": "not stated"
+      },
+      "rows": {
+        "cap_thickness": {
+          "min": 0.04,
+          "max": 0.24,
+          "unit": "mm",
+          "quote": "Gelatinous when fresh, fawn to reddish brown, solitary or caespitose, sessile or substipitate; pileus auriculate or petaloid, margin entire, projecting up to 12 cm, 0.8–1.5 mm thick, 0.04–0.24 mm thick and greyish brown to vinaceous brown when dry; upper surface pilose, sometimes with folds; hymenophore surface smooth, sometimes with shallow folds."
+        }
+      }
+    },
+    "wu-2021-heimuer/microscopic": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "Auricularia heimuer; species description taken from Wu et al. [5], specimen not stated for the measurement",
+        "conditions": "dried basidiomata, cross-sections",
+        "method": "Sections mounted in 5% KOH and 1% Congo Red, examined at 1000× with a Nikon Eclipse 80i microscope; basidiospores measured in Cotton Blue; 5% of measurements from each end of the range excluded and given in parentheses; spores n = 120 from 4 specimens"
+      },
+      "rows": {
+        "hypha_diameter": {
+          "min": 0.5,
+          "max": 3,
+          "unit": "µm",
+          "quote": "Medulla present in the middle of the cross-section; crystals absent; abhymenial hairs with a slightly swollen base, hyaline, thick-walled, with a narrow lumen, apical tips acute or obtuse, single or tufted, 50–150 × 4–6.5 µm; hyphae with clamp connections, 0.5–3 µm in diam in KOH; basidia clavate, transversely 3-septate, with oil guttules, 40–67 × 3–6.5 µm, sterigmata frequently observed; cystidioles absent."
+        },
+        "basidium_length": {
+          "min": 40,
+          "max": 67,
+          "unit": "µm",
+          "quote": "Medulla present in the middle of the cross-section; crystals absent; abhymenial hairs with a slightly swollen base, hyaline, thick-walled, with a narrow lumen, apical tips acute or obtuse, single or tufted, 50–150 × 4–6.5 µm; hyphae with clamp connections, 0.5–3 µm in diam in KOH; basidia clavate, transversely 3-septate, with oil guttules, 40–67 × 3–6.5 µm, sterigmata frequently observed; cystidioles absent."
+        },
+        "basidium_width": {
+          "min": 3,
+          "max": 6.5,
+          "unit": "µm",
+          "quote": "Medulla present in the middle of the cross-section; crystals absent; abhymenial hairs with a slightly swollen base, hyaline, thick-walled, with a narrow lumen, apical tips acute or obtuse, single or tufted, 50–150 × 4–6.5 µm; hyphae with clamp connections, 0.5–3 µm in diam in KOH; basidia clavate, transversely 3-septate, with oil guttules, 40–67 × 3–6.5 µm, sterigmata frequently observed; cystidioles absent."
+        },
+        "spore_length": {
+          "min": 11,
+          "max": 13,
+          "unit": "µm",
+          "quote": "Basidiospores allantoid, hyaline, thin-walled, smooth, usually with one or two large guttules, IKI–, CB–, 11–13(–13.1) × 4–5(–5.1) µm, L = 12 µm, W = 4.71 µm, Q = 2.43–2.74 (n = 120/4)."
+        },
+        "spore_width": {
+          "min": 4,
+          "max": 5,
+          "unit": "µm",
+          "quote": "Basidiospores allantoid, hyaline, thin-walled, smooth, usually with one or two large guttules, IKI–, CB–, 11–13(–13.1) × 4–5(–5.1) µm, L = 12 µm, W = 4.71 µm, Q = 2.43–2.74 (n = 120/4)."
+        }
+      }
+    }
+  },
+  "facts": {
+    "wu-2021-heimuer/name": {
+      "found": true,
+      "value": "Auricularia heimuer",
+      "record": {
+        "authority": "F. Wu, B.K. Cui, Y.C. Dai"
+      },
+      "quote": "(17) Auricularia heimuer F. Wu, B.K. Cui, Y.C. Dai",
+      "agrees": true
+    },
+    "wu-2021-heimuer/misapplied-name": {
+      "found": true,
+      "value": "The cultivated Chinese 'Heimuer' has been mistakenly named A. auricula-judae, a species originally described from Europe; it is a different species, A. heimuer",
+      "quote": "Another Chinese species named as “Heimuer”, the most important cultivated species of Auricularia in China, has been mistakenly named A. auricula-judae (Bull.) Quél., a species originally described from Europe [21], but it is a new species, A. heimuer [5].",
+      "agrees": true
+    },
+    "wu-2021-heimuer/common-name": {
+      "found": true,
+      "value": "Heimuer",
+      "quote": "Another Chinese species named as “Heimuer”, the most important cultivated species of Auricularia in China",
+      "agrees": true
+    },
+    "wu-2021-heimuer/shape": {
+      "found": true,
+      "value": "Gelatinous when fresh, fawn to reddish brown, solitary or caespitose, sessile or substipitate, ear-shaped or petal-shaped, projecting up to 12 cm",
+      "record": {
+        "structure": "basidiomata (fruiting body, pileus)"
+      },
+      "quote": "Gelatinous when fresh, fawn to reddish brown, solitary or caespitose, sessile or substipitate; pileus auriculate or petaloid, margin entire, projecting up to 12 cm, 0.8–1.5 mm thick, 0.04–0.24 mm thick and greyish brown to vinaceous brown when dry",
+      "agrees": true
+    },
+    "wu-2021-heimuer/surfaces": {
+      "found": true,
+      "value": "Upper surface pilose, sometimes with folds; hymenophore surface smooth, sometimes with shallow folds",
+      "record": {
+        "structure": "upper surface and hymenophore surface"
+      },
+      "quote": "upper surface pilose, sometimes with folds; hymenophore surface smooth, sometimes with shallow folds",
+      "agrees": true
+    },
+    "wu-2021-heimuer/inside": {
+      "found": true,
+      "value": "A medulla is present in the middle of the cross-section",
+      "record": {
+        "structure": "internal features (cross-section: medulla, abhymenial hairs, hyphae, basidia)"
+      },
+      "quote": "Medulla present in the middle of the cross-section",
+      "agrees": true
+    },
+    "wu-2021-heimuer/cultivated": {
+      "found": true,
+      "value": "Widely cultivated; the second most important edible species in China, after Lentinula edodes",
+      "record": {
+        "form": "not stated (fresh weight given)",
+        "process": "cultivation; method not stated"
+      },
+      "quote": "The species is widely cultivated and is the second most important edible species, after Lentinula edodes (Berk.) Pegler, in China.",
+      "agrees": true
+    },
+    "wu-2021-heimuer/heishan": {
+      "found": true,
+      "value": "Heishan, from China, listed as A. heimuer with four DNA sequences; it groups with the other A. heimuer samples in the family tree (Figure 2)",
+      "record": {
+        "collection": "not stated",
+        "number": "Heishan (sample name)",
+        "used_for": "DNA sequences in the phylogenetic analysis"
+      },
+      "quote": "A. heimuer | Heishan | China | KM396778 | KM396831 | KY418981 | KY419034",
+      "agrees": true
+    }
+  }
+}

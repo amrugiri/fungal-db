@@ -13,7 +13,7 @@ export const source = (s: Species, id: string) => s.sources.find((x) => x.id ===
 /* Some papers print PDCAAS out of 100 and most out of 1. Say which, so 36 never sits beside 0.76 as if it were larger. */
 export const unitOf = (r: Row) => (/^(none|not stated|n\/a|-|score|ratio)?$/i.test(r.unit) ? (["pdcaas", "diaas"].includes(r.key) && (r.value ?? 0) > 2 ? "of 100" : "") : plain(r.unit));
 /* One spelling for one unit. The basis is printed beside every value, so "dw", "DM" and "d.m." after the unit go. */
-export const plain = (u: string) => u.replace(/\s+(dry mass|dw sample|dw|DW|DM|dm|d\.m\.|d\.w\.|f\.w\.|of dry (matter|powder|mass|weight))$/, "").replace(/^%,?\s?w\/w$/, "%").replace(/^(\S+)·100 g[–−-]1$/, "$1/100 g").replace(/ 100 g(−1|-1)$/, "/100 g").replace(/µ/g, "μ").replace(/proteína/, "protein").replace(/^% (total AA|of total AA)$/, "% of total amino acids");
+export const plain = (u: string) => u.replace(/\s+(dry mass|dw sample|dw|DW|DM|dm|d\.m\.|d\.w\.|f\.w\.|of dry (matter|powder|mass|weight))$/, "").replace(/^%,?\s?\(?w\/w\)?$/, "%").replace(/^(\S+)\/100g$/, "$1/100 g").replace(/^(\S+)·100 g[–−-]1$/, "$1/100 g").replace(/ 100 g(−1|-1)$/, "/100 g").replace(/µ/g, "μ").replace(/proteína/, "protein").replace(/^% (total AA|of total AA)$/, "% of total amino acids").replace(/^(\S+?)[·\s]?(g|kg)[−-]1( FW)?$/, "$1/$2");
 /* How a protein-quality score was reached. A lab digestion is not a feeding trial, so it is never left unsaid. */
 export const how = (x: MSet) => { const m = String(x.record.digestibility_method ?? ""); return /in vitro/i.test(m) ? "in vitro" : !m || /not stated/i.test(m) ? "method not stated" : /\brats?\b/i.test(m) ? "measured in rats" : /human|ileostom|volunteer/i.test(m) ? "measured in people" : ""; };
 /* Regulator filings are allowed, but they are not peer review, so the page says which numbers rest on one. */
@@ -38,6 +38,11 @@ export const quality = (s: Species, k: string) => hits(s, "protein_quality", k).
 export const spread = (h: Hit, all: Hit[]) => {
   const v = (x: Hit) => x.row.value ?? x.row.min!, like = all.filter((x) => x.set.source === h.set.source && x.set.material === h.set.material && x.set.basis === h.set.basis && x.row.unit === h.row.unit && x.set.record.age_group === h.set.record.age_group).map(v), lo = Math.min(...like), hi = Math.max(...like);
   return like.length < 2 || lo === hi ? "" : `${v(h) === lo ? "the lowest" : v(h) === hi ? "the highest" : "one"} of ${like.length} results, ${lo} to ${hi}`;
+};
+/* Where studies of the same material disagree, the lowest and highest are named beside the one shown. Dry weight in % and in g/100 g is the same unit. */
+export const range = (h: Hit, all: Hit[]) => {
+  const unit = (x: Hit) => unitOf(x.row).replace(/^g\/100 g$/, "%"), like = all.filter((x) => x.row.value != null && x.set.material === h.set.material && x.set.basis === h.set.basis && unit(x) === unit(h)).map((x) => x.row.value!), lo = Math.min(...like), hi = Math.max(...like);
+  return like.length < 2 || lo === hi ? "" : `${like.length} results, ${lo} to ${hi}`;
 };
 /* Dry weight first. One measured only as sold or fresh is shown as that, never as dry. */
 /* A value that never says how protein was counted can't lead while another does. */

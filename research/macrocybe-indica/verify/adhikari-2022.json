@@ -1,0 +1,152 @@
+{
+  "reader": "verifier (blind second reading)",
+  "read_at": "https://www.nepjol.info/index.php/tujfst/article/download/49935/37208",
+  "sets": {
+    "adhikari-2022/fresh": {
+      "material": "fruiting_body",
+      "basis": "fresh_weight",
+      "record": {
+        "strain_or_product": "milky white mushroom (Calocybe indica), strain not stated; bought in Urlabari-6, Manglabare, Morang district, Nepal",
+        "protein_method": "crude protein, method as per Ranganna (1986)",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "moisture": {
+          "value": 85.6,
+          "unit": "g/100 g",
+          "sd": 1.6,
+          "quote": "The moisture content, crude protein, crude fat, crude fibre, total ash and carbohydrate content of raw milky white mushroom was found to be 85.6, 3.12, 1.02, 1.28, 1.24 and 7.73 g/100 g of fresh edible portion as in average of three batches"
+        },
+        "protein": {
+          "value": 3.12,
+          "unit": "g/100 g",
+          "sd": 0.1,
+          "quote": "The moisture content, crude protein, crude fat, crude fibre, total ash and carbohydrate content of raw milky white mushroom was found to be 85.6, 3.12, 1.02, 1.28, 1.24 and 7.73 g/100 g of fresh edible portion as in average of three batches"
+        },
+        "fat": {
+          "value": 1.02,
+          "unit": "g/100 g",
+          "quote": "The moisture content, crude protein, crude fat, crude fibre, total ash and carbohydrate content of raw milky white mushroom was found to be 85.6, 3.12, 1.02, 1.28, 1.24 and 7.73 g/100 g of fresh edible portion as in average of three batches"
+        },
+        "fibre": {
+          "value": 1.28,
+          "unit": "g/100 g",
+          "sd": 0.19,
+          "quote": "The moisture content, crude protein, crude fat, crude fibre, total ash and carbohydrate content of raw milky white mushroom was found to be 85.6, 3.12, 1.02, 1.28, 1.24 and 7.73 g/100 g of fresh edible portion as in average of three batches"
+        },
+        "ash": {
+          "value": 1.24,
+          "unit": "g/100 g",
+          "sd": 0.14,
+          "quote": "The moisture content, crude protein, crude fat, crude fibre, total ash and carbohydrate content of raw milky white mushroom was found to be 85.6, 3.12, 1.02, 1.28, 1.24 and 7.73 g/100 g of fresh edible portion as in average of three batches"
+        },
+        "carbohydrate": {
+          "value": 7.73,
+          "unit": "g/100 g",
+          "sd": 1.68,
+          "quote": "The moisture content, crude protein, crude fat, crude fibre, total ash and carbohydrate content of raw milky white mushroom was found to be 85.6, 3.12, 1.02, 1.28, 1.24 and 7.73 g/100 g of fresh edible portion as in average of three batches"
+        }
+      }
+    },
+    "adhikari-2022/cabinet-dried": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "milky white mushroom (Calocybe indica), strain not stated; bought in Urlabari-6, Manglabare, Morang district, Nepal; cabinet dried at 60±2°C, no pretreatment",
+        "protein_method": "crude protein, method as per Ranganna (1986)",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "protein": {
+          "value": 22.85,
+          "unit": "g/100 g",
+          "sd": 0.14,
+          "quote": "Crude protein 22.85 ± 0.140a"
+        },
+        "fat": {
+          "value": 4.81,
+          "unit": "g/100 g",
+          "sd": 0.273,
+          "quote": "Crude fat 4.81 ± 0.273a"
+        },
+        "fibre": {
+          "value": 13.16,
+          "unit": "g/100 g",
+          "sd": 0.04,
+          "quote": "Crude fibre 13.16 ± 0.040a"
+        },
+        "ash": {
+          "value": 8.01,
+          "unit": "g/100 g",
+          "sd": 0.458,
+          "quote": "Total ash 8.01 ± 0.458a"
+        },
+        "carbohydrate": {
+          "value": 51.17,
+          "unit": "g/100 g",
+          "sd": 0.136,
+          "quote": "Carbohydrate 51.17 ± 0.136a"
+        }
+      }
+    },
+    "adhikari-2022/solar-dried": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "milky white mushroom (Calocybe indica), strain not stated; bought in Urlabari-6, Manglabare, Morang district, Nepal; solar dried at 40±2°C, no pretreatment",
+        "protein_method": "crude protein, method as per Ranganna (1986)",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "protein": {
+          "value": 21.52,
+          "unit": "g/100 g",
+          "sd": 0.13,
+          "quote": "Crude protein 21.52 ± 0.130a"
+        },
+        "fat": {
+          "value": 4.14,
+          "unit": "g/100 g",
+          "sd": 0.065,
+          "quote": "Crude fat 4.14 ± 0.065a"
+        },
+        "fibre": {
+          "value": 12.44,
+          "unit": "g/100 g",
+          "sd": 0.12,
+          "quote": "Crude fibre 12.44 ± 0.120a"
+        },
+        "ash": {
+          "value": 10.66,
+          "unit": "g/100 g",
+          "sd": 0.202,
+          "quote": "Total ash 10.66 ± 0.202ac"
+        },
+        "carbohydrate": {
+          "value": 51.24,
+          "unit": "g/100 g",
+          "sd": 0.1,
+          "quote": "Carbohydrate 51.24 ± 0.100a"
+        }
+      }
+    }
+  },
+  "facts": {
+    "adhikari-2022/common-name": {
+      "found": true,
+      "value": "milky white mushroom; also \"Summer Mushroom\"",
+      "quote": "One of the potential edible mushroom varieties is milky white mushroom (Calocyble indica) (Srivastava and Kumar, 2002).",
+      "agrees": true
+    },
+    "adhikari-2022/rehydration": {
+      "found": true,
+      "value": "Rehydration ratio 2.87 ± 0.023 for untreated (\"Fresh\") cabinet-dried pieces: drained weight of the rehydrated sample divided by the weight of the dehydrated sample",
+      "record": {
+        "form": "dried mushroom pieces, no pretreatment",
+        "process": "cabinet dryer at 60±2°C, then in water at 45°C for 60 min"
+      },
+      "quote": "Cabinet drying Fresh 2.87 ± 0.023c 0.43 ± 0.003c 66.46 ± 0.265c … The dehydrated samples of 5 g each were placed in glass beakers, 100 ml of water was added and heated at 45°C for 60 min. … Rehydration ratio = c/d where, c= drained weight of rehydrated samples, g d= weight of dehydration samples taken for rehydration test, g",
+      "agrees": true
+    }
+  }
+}

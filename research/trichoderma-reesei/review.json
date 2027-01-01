@@ -1,0 +1,63 @@
+{
+ "rejected": {
+  "grn-1249-notice/ovalbumin-pdcaas": "This is an amino acid score presented as a PDCAAS: the maker supplied a digestibility of 1.0 taken from papers on egg, nobody measured it, and no reference pattern is named."
+ },
+ "cautions": {
+  "fda-grn-863/letter": {
+   "note": "This covers a cow's milk protein that the mould makes, not eating the mould itself.",
+   "ladder": false
+  },
+  "fda-grn-1249/letter": {
+   "note": "This covers an egg protein that the mould makes, not eating the mould itself.",
+   "ladder": false
+  },
+  "grn-1249-notice/ovalbumin-powder": {
+   "note": "This is an egg protein powder that the mould makes, not the mould itself, and the figures come from the maker.",
+   "ladder": false
+  },
+  "grn-1249-notice/ovalbumin-amino-acids": {
+   "note": "These are the amino acids of an egg protein powder that the mould makes, not of the mould itself, and the figures come from the maker.",
+   "ladder": false
+  },
+  "velamuri-2026/drink": {
+   "note": "The drink is made with a cow's milk protein that the mould makes, not with the mould itself, and it was bought in 2023, so it may no longer be sold.",
+   "ladder": false
+  },
+  "acnfp-176-lactoglobulin/application": {
+   "note": "This is about a cow's milk protein that the mould makes, not about eating the mould itself."
+  },
+  "acnfp-2026/lactoglobulin-negative": {
+   "note": "This is a step towards a negative opinion, not a final decision, and it is about a milk protein that the mould makes, not the mould itself."
+  },
+  "castillo-2016/mycelium-dry": {
+   "note": "This is a lab strain with one gene removed, and its protein was measured with a colour test, so it cannot be compared directly with protein worked out from nitrogen."
+  },
+  "fitz-2019/k1-hyphae": {
+   "note": "This is a genetically engineered lab strain, and the width varied a lot from one thread to the next."
+  },
+  "frisvad-2018/mycotoxins": {
+   "note": "Three of the five authors worked for Novozymes, a company that makes enzymes with moulds."
+  },
+  "grn-863-notice/lactoglobulin-p0193": {
+   "note": "This is a cow's milk protein powder that the mould makes, not the mould itself, and the figures come from the maker.",
+   "ladder": false
+  }
+ },
+ "notes": [
+  "velamuri-2026, arithmetic checked against UniProt P02754 without its 16-residue signal peptide (162 residues, free amino acid weights, Asn counted with Asp and Gln with Glu). Sequence, paper's 'β-Lactoglobulin' column, drink: lysine 10.35, 2.64, 10.33; arginine 2.47, 7.88, 2.58; glutamic acid 17.36, 9.28, 17.12; tyrosine 3.42, 7.87, 3.26; valine 4.98, 2.69, 4.89; leucine 13.62, 13.99, 13.32. Over all 18 amino acids the drink differs from the real sequence by about 7% on average, using the paper's own measure, and from the paper's column by about 52%. These recalculated figures are for us only and must never be published.",
+  "velamuri-2026, what follows: the paper says a deviation of about 7% means about 95% β-lactoglobulin. Its amino acid argument for 5 to 10% β-lactoglobulin therefore points the other way once the column is corrected. A rough mix with 89 secreted T. reesei proteins from UniProt fits the drink best at about 10% fungal protein, and poorly at 70% or more. That is a plausibility check, not a measurement of the drink.",
+  "velamuri-2026, other evidence: its ELISA gives 13.4% β-lactoglobulin and its proteomics 24.9% and 31.8%, while the maker reports 99.5 to 100% of protein in three lots of powder (GRN 863, PDF page 9). The maker has an interest, and so do the paper's funders, which include the Non-GMO Project and the Organic and Natural Health Association. We cannot say which test is wrong. The safety fact on the share of mould protein was withdrawn from the source file because the paper contradicts itself, not because of who paid. Reconsider it if the journal corrects Table 2.",
+  "grn-863-notice: PDF page 55 is page 1 of report 2580005-0 (lot P0164), but PDF pages 56 and 57 are pages 2 and 3 of report 2577407-0. Lot P0193 on PDF pages 58 to 60 is one complete report, 2704783-0, and its own last page says the results apply to the sample as received. It replaced the first set, from P0164.",
+  "grn-1249-notice/ovalbumin-amino-acids: the amino acids add up to 93.92 and protein is 88.2. Both are right as printed. Free amino acids weigh more than the same amino acids joined in a protein, because each takes up water when the protein is split, and protein here is nitrogen times 6.25. The notice itself compares the two below Table 8.",
+  "grn-1249-notice, Table 8: the 'NOVA mean values (mol. %)' column is in fact each amino acid's share of the total weight (alanine averages 5.85 of 92.89, which is 6.3%). The notice compares it with true mol % for hen ovalbumin, so that comparison is unsound. Neither column is recorded here.",
+  "grn-1249-notice: ovalbumin is 85.8% of the protein in batch 1, and the notice says host proteins make up part of the rest. The powder is not pure ovalbumin. The basis is sound: the certificates for batch 1 (PDF pages 65 and 75) say results apply to the sample as received.",
+  "grn-1249-notice, rejected PDCAAS: the certificate on PDF page 74 prints an amino acid score of 1.17, the note 'Protein digestibility provided by client', digestibility 1.00 and PDCAAS 1.00. The notice says this 'confirmed the high digestibility', which it cannot do.",
+  "castillo-2016: the fat figure is the sum of free fatty acids, ergosterol and three lipid classes, and the three classes were calculated from measured fatty acids and a measured ratio. Ergosterol is already inside the fat figure, so the two must not be added. The main components in the table add up to about 85%, so some of the biomass is not accounted for.",
+  "castillo-2016: this is the only nutrition data here on the mould itself. The culture was grown to build a computer model, not as food, and the removed gene, mus53, was deleted to make later strain building easier.",
+  "acnfp-2026 names neither the mould nor the company. The link is application RP1571, which acnfp-176-lactoglobulin names as Perfect Day's β-lactoglobulin made by T. reesei. The link is sound. The minutes end the risk assessment and ask for the draft advice to be updated with a negative opinion; they are not a final decision on authorisation.",
+  "The United States and the United Kingdom differ on the same company's β-lactoglobulin. FDA had no questions in 2020; the UK committee moved to a negative opinion in 2026 over inorganic arsenic from a filter material. The sources do not say whether the US and UK products are made in the same way. Both stay.",
+  "frisvad-2018: the review weighs the one report of a mycotoxin, trichodermin, and says later work rejected it. The authors' employer is a reason for a caution, not for rejection.",
+  "Eating the mould itself: no source here shows the biomass eaten as food, cleared as food or made into a food. ATCC lists 'potential strain for mycoprotein production' with no data, which was rightly left out.",
+  "velamuri-2026/drink stays: that the drink was bought online does not depend on the protein tests."
+ ]
+}

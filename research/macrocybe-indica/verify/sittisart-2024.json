@@ -1,0 +1,19 @@
+{
+  "reader": "verifier (blind second reading)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11439377/fullTextXML",
+  "sets": {},
+  "facts": {
+    "sittisart-2024/kombucha": {
+      "found": true,
+      "value": "Kombucha with milky mushroom flour (T2) compared with the same recipe without the flour (T1, control); both contain hemp leaves",
+      "record": {
+        "product_type": "kombucha, a fermented tea beverage",
+        "form_used": "milky mushrooms dried at 60 °C for 18 h, then ground (flour)",
+        "inclusion_level": "not stated",
+        "main_result": "at 21 days pH 3.23 with mushroom flour, approximately 3.63 without"
+      },
+      "quote": "The recipe with the addition of milky mushroom flour (T2; treatment supplemented with milky mushroom flour) followed the same steps as T1, except the milky flour was added together with granulated sugar. … T2 samples (kombucha produced with the addition of hemp leaves and milky mushroom flour) fermented for 21 days revealed the lowest pH value of 3.23. Meanwhile, T1 (kombucha produced with the addition of hemp leaves (control treatment)) showed a pH value of approximately 3.63.",
+      "agrees": true
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "reader": "claude-opus-5-6 (second reader, blind); facts re-read against the final text by a fresh reader, claude-opus-5-6, on 2027-01-01",
+  "read_at": "https://www.atcc.org/products/22314",
+  "sets": {},
+  "facts": {
+    "atcc-22314/strain": {
+      "found": true,
+      "value": "ATCC 22314, isolated from tissue of the stipe, Maryland, United States; applications listed are bioremediation and food production research; 'Potential strain for mycoprotein production'",
+      "record": {
+        "collection": "ATCC",
+        "number": "22314",
+        "used_for": "Listed applications: bioremediation; food production research. \"Potential bioremediation agent: heavy metal\"; \"Potential strain for mycoprotein production\". Sold for laboratory research use only"
+      },
+      "quote": "Isolation source Tissue of stipe Geographical isolation United States; Maryland Applications Bioremediation Food production research [...] Potential strain for mycoprotein production",
+      "agrees": true
+    }
+  }
+}

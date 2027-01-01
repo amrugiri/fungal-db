@@ -1,0 +1,87 @@
+{
+  "reader": "claude-opus-5-6 (second reader, blind) for the sets; fact stilinovic-2020/metals re-read in the source, with the reworded draft open (not blind), by a fresh reader, claude-opus-5-6, on 2027-01-01; the minerals set record was also compared with the source, set readings unchanged",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7540769/fullTextXML",
+  "sets": {
+    "stilinovic-2020/dry": {
+      "material": "commercial_product",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "commercial preparation: whole, cultivated, lyophilized C. comatus (100%), fine powder (20 mesh), sold in Serbian pharmacies as a food supplement; brand and strain not stated",
+        "protein_method": "Kjeldahl, AOAC 950.36, total N × 6.25",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": {
+        "protein": {
+          "value": 23.07,
+          "unit": "g/100 g",
+          "sd": 0.28,
+          "quote": "proteins (g/100 g d.m.) | 23.07 ± 0.28"
+        },
+        "fat": {
+          "value": 2.04,
+          "unit": "g/100 g",
+          "sd": 0.03,
+          "quote": "fat (g/100 g d.m.) | 2.04 ± 0.03"
+        },
+        "carbohydrate": {
+          "value": 40.42,
+          "unit": "g/100 g",
+          "sd": 0.48,
+          "quote": "carbohydrates (g/100 g d.m.) | 40.42 ± 0.48"
+        },
+        "fibre": {
+          "value": 21.13,
+          "unit": "g/100 g",
+          "sd": 0.34,
+          "quote": "dietary fibre (g/100 g d.m.) | 21.13 ± 0.34"
+        },
+        "ash": {
+          "value": 13.24,
+          "unit": "g/100 g",
+          "sd": 0.19,
+          "quote": "ash (g/100 g d.m.) | 13.24 ± 0.19"
+        }
+      }
+    },
+    "stilinovic-2020/minerals": {
+      "material": "commercial_product",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "commercial preparation: whole, cultivated, lyophilized C. comatus (100%), fine powder (20 mesh), sold in Serbian pharmacies as a food supplement; brand and strain not stated",
+        "protein_method": "not applicable (minerals by atomic absorption spectrometry)",
+        "nitrogen_factor": "not applicable"
+      },
+      "rows": {
+        "iron": {
+          "value": 1471.0,
+          "unit": "mg kg−1 d.w.",
+          "sd": 51.32,
+          "quote": "Fe | 1471 ± 51.32"
+        },
+        "magnesium": {
+          "value": 1334.0,
+          "unit": "mg kg−1 d.w.",
+          "sd": 47.69,
+          "quote": "Mg | 1334 ± 47.69"
+        },
+        "zinc": {
+          "value": 31.73,
+          "unit": "mg kg−1 d.w.",
+          "sd": 1.92,
+          "quote": "Zn | 31.73 ± 1.92"
+        }
+      }
+    }
+  },
+  "facts": {
+    "stilinovic-2020/metals": {
+      "found": true,
+      "value": "In one commercial powder of cultivated mushrooms (n = 3): Pb 0.172 ± 0.04, Cd 0.14 ± 0.08, Hg 0.019 ± 0.00 and As 0.38 ± 0.03 mg kg−1 d.w.; the authors state that none of these concentrations exceeded the statutory limits set by FAO/WHO",
+      "record": {
+        "material": "commercial preparation: fine powder (20 mesh) of whole, cultivated, lyophilized mushrooms (100%)"
+      },
+      "quote": "Pb | 0.172 ± 0.04 | 0.005 ± 0.001 (0.33 of PTWI)b [...] Cd | 0.14 ± 0.08 [...] Hg | 0.019 ± 0.00 [...] As | 0.38 ± 0.03 [...] none of the toxic metal concentrations (Pb, Cd, Hg and As) nor PTWI exceeded the statutory limits set by FAO/WHO",
+      "agrees": true
+    }
+  }
+}

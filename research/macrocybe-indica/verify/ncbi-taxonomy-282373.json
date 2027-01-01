@@ -1,0 +1,16 @@
+{
+  "reader": "verifier (blind second reading)",
+  "read_at": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=taxonomy&id=282373&retmode=xml",
+  "sets": {},
+  "facts": {
+    "ncbi-taxonomy-282373/accepted-name": {
+      "found": true,
+      "value": "Macrocybe indica",
+      "record": {
+        "authority": "(Purkay. & A. Chandra) Khalid, F. Razzaq & Haqnawaz, 2026"
+      },
+      "quote": "<ScientificName>Macrocybe indica</ScientificName> … <DispName>Macrocybe indica (Purkay. &amp; A. Chandra) Khalid, F. Razzaq &amp; Haqnawaz, 2026</DispName>",
+      "agrees": true
+    }
+  }
+}

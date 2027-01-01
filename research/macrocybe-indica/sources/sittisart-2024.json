@@ -1,0 +1,41 @@
+{
+ "source": {
+  "id": "sittisart-2024",
+  "kind": "journal",
+  "authors": "Sittisart P, Mahidsanan T, Yuvanatemiya V, Srinamngoen P",
+  "year": 2024,
+  "title": "Technological quality and fungal community of Kombucha fermented with hemp leaves and milky mushroom flour (Calocybe indica)",
+  "venue": "PeerJ 12: e18116",
+  "doi": "10.7717/peerj.18116",
+  "url": "https://doi.org/10.7717/peerj.18116",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11439377/fullTextXML",
+  "funding": "Fundamental Fund Burapha University (Project code: 026/2566)"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "sittisart-2024/kombucha",
+   "field": "analogue_study",
+   "value": "Milky mushroom flour added to kombucha, compared with the same drink without it",
+   "record": {
+    "product_type": "fermented tea drink (kombucha)",
+    "form_used": "dried, ground fruiting body",
+    "inclusion_level": "not stated",
+    "main_result": "after 21 days the drink with mushroom flour was more acidic: pH 3.23 against about 3.63 without it"
+   },
+   "quote": "T2 samples (kombucha produced with the addition of hemp leaves and milky mushroom flour) fermented for 21 days revealed the lowest pH value of 3.23. Meanwhile, T1 (kombucha produced with the addition of hemp leaves (control treatment)) showed a pH value of approximately 3.63.",
+   "locator": "Results, pH; recipe in 'Fermentation of tea broth and sampling'"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Phenolics, flavonoids and antioxidant activity",
+   "why": "Health-related measurements, out of scope."
+  },
+  {
+   "what": "Sugars in the mushroom flour",
+   "why": "Printed without saying dry or fresh, and they add up to more than 100 g per 100 g."
+  }
+ ]
+}

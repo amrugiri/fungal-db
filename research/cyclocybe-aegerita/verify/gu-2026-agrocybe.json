@@ -1,0 +1,134 @@
+{
+  "reader": "verifier (second reader), 2027-01-01",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13676911/fullTextXML",
+  "sets": {
+    "gu-2026-agrocybe/cap-bc": {
+      "material": "cap",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "BC, white strain Baicha No. 1; harvested at the mature stage and stored at −80 °C; state at the test (raw, thawed) not stated",
+        "instrument": "Texture analyzer TMS-Touch, Food Technology Corporation",
+        "test_settings": "TPA; 75 mm flat disk probe; pre-test, test and post-test speeds 60, 60 and 120 mm/min; 60% deformation; 2 s interval; 0.1 N trigger force; n = 3",
+        "comparison_samples": "the other strain (CS), and stem"
+      },
+      "rows": {
+        "hardness": {
+          "value": 5.96,
+          "unit": "N",
+          "sd": 0.6,
+          "quote": "Cap | BC | 5.96 ± 0.60 | 0.35 ± 0.04 | 1.94 ± 0.26 | 2.09 ± 0.15 | 4.06 ± 0.69"
+        },
+        "cohesiveness": {
+          "value": 0.35,
+          "unit": "Ratio",
+          "sd": 0.04,
+          "quote": "Cap | BC | 5.96 ± 0.60 | 0.35 ± 0.04 | 1.94 ± 0.26 | 2.09 ± 0.15 | 4.06 ± 0.69"
+        },
+        "chewiness": {
+          "value": 4.06,
+          "unit": "mj",
+          "sd": 0.69,
+          "quote": "Cap | BC | 5.96 ± 0.60 | 0.35 ± 0.04 | 1.94 ± 0.26 | 2.09 ± 0.15 | 4.06 ± 0.69"
+        }
+      }
+    },
+    "gu-2026-agrocybe/cap-cs": {
+      "material": "cap",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "CS, brown strain Gucha No. 2; harvested at the mature stage and stored at −80 °C; state at the test (raw, thawed) not stated",
+        "instrument": "Texture analyzer TMS-Touch, Food Technology Corporation",
+        "test_settings": "TPA; 75 mm flat disk probe; pre-test, test and post-test speeds 60, 60 and 120 mm/min; 60% deformation; 2 s interval; 0.1 N trigger force; n = 3",
+        "comparison_samples": "the other strain (BC), and stem"
+      },
+      "rows": {
+        "hardness": {
+          "value": 3.99,
+          "unit": "N",
+          "sd": 0.64,
+          "quote": "Cap | CS | 3.99 ± 0.64 | 0.32 ± 0.04 | 1.61 ± 0.26 | 1.28 ± 0.23 | 2.10 ± 0.70"
+        },
+        "cohesiveness": {
+          "value": 0.32,
+          "unit": "Ratio",
+          "sd": 0.04,
+          "quote": "Cap | CS | 3.99 ± 0.64 | 0.32 ± 0.04 | 1.61 ± 0.26 | 1.28 ± 0.23 | 2.10 ± 0.70"
+        },
+        "chewiness": {
+          "value": 2.1,
+          "unit": "mj",
+          "sd": 0.7,
+          "quote": "Cap | CS | 3.99 ± 0.64 | 0.32 ± 0.04 | 1.61 ± 0.26 | 1.28 ± 0.23 | 2.10 ± 0.70"
+        }
+      }
+    },
+    "gu-2026-agrocybe/stem-bc": {
+      "material": "stem",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "BC, white strain Baicha No. 1; harvested at the mature stage and stored at −80 °C; state at the test (raw, thawed) not stated",
+        "instrument": "Texture analyzer TMS-Touch, Food Technology Corporation",
+        "test_settings": "TPA; 75 mm flat disk probe; pre-test, test and post-test speeds 60, 60 and 120 mm/min; 60% deformation; 2 s interval; 0.1 N trigger force; n = 3",
+        "comparison_samples": "the other strain (CS), and cap"
+      },
+      "rows": {
+        "hardness": {
+          "value": 40.5,
+          "unit": "N",
+          "sd": 3.04,
+          "quote": "Stem | BC | 40.50 ± 3.04 | 0.32 ± 0.04 | 2.15 ± 0.42 | 12.97 ± 2.24 | 28.48 ± 10.00"
+        },
+        "cohesiveness": {
+          "value": 0.32,
+          "unit": "Ratio",
+          "sd": 0.04,
+          "quote": "Stem | BC | 40.50 ± 3.04 | 0.32 ± 0.04 | 2.15 ± 0.42 | 12.97 ± 2.24 | 28.48 ± 10.00"
+        },
+        "chewiness": {
+          "value": 28.48,
+          "unit": "mj",
+          "sd": 10.0,
+          "quote": "Stem | BC | 40.50 ± 3.04 | 0.32 ± 0.04 | 2.15 ± 0.42 | 12.97 ± 2.24 | 28.48 ± 10.00"
+        }
+      }
+    },
+    "gu-2026-agrocybe/stem-cs": {
+      "material": "stem",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "CS, brown strain Gucha No. 2; harvested at the mature stage and stored at −80 °C; state at the test (raw, thawed) not stated",
+        "instrument": "Texture analyzer TMS-Touch, Food Technology Corporation",
+        "test_settings": "TPA; 75 mm flat disk probe; pre-test, test and post-test speeds 60, 60 and 120 mm/min; 60% deformation; 2 s interval; 0.1 N trigger force; n = 3",
+        "comparison_samples": "the other strain (BC), and cap"
+      },
+      "rows": {
+        "hardness": {
+          "value": 33.92,
+          "unit": "N",
+          "sd": 1.4,
+          "quote": "Stem | CS | 33.92 ± 1.40 | 0.25 ± 0.02 | 1.87 ± 0.24 | 7.77 ± 0.92 | 14.62 ± 3.11"
+        },
+        "cohesiveness": {
+          "value": 0.25,
+          "unit": "Ratio",
+          "sd": 0.02,
+          "quote": "Stem | CS | 33.92 ± 1.40 | 0.25 ± 0.02 | 1.87 ± 0.24 | 7.77 ± 0.92 | 14.62 ± 3.11"
+        },
+        "chewiness": {
+          "value": 14.62,
+          "unit": "mj",
+          "sd": 3.11,
+          "quote": "Stem | CS | 33.92 ± 1.40 | 0.25 ± 0.02 | 1.87 ± 0.24 | 7.77 ± 0.92 | 14.62 ± 3.11"
+        }
+      }
+    }
+  },
+  "facts": {
+    "gu-2026-agrocybe/aroma": {
+      "found": true,
+      "value": "1-Octen-3-one (mushroom, earthy, musty) was the most significant contributor to the aroma of both the white and the brown strain of Agrocybe cylindracea; headspace GC-MS of powder heated at 90 °C, ranked with odour thresholds in water",
+      "quote": "In the present study, 1-octen-3-one was identified as the most significant contributor to the aroma of both BC and CS",
+      "agrees": true
+    }
+  }
+}

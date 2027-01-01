@@ -1,0 +1,25 @@
+{
+  "reader": "claude-opus-5-6 (second reader, blind); facts re-read against the final text by a fresh reader, claude-opus-5-6, on 2027-01-01",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7754439/fullTextXML",
+  "sets": {},
+  "facts": {
+    "nowakowski-2020-coprinus/lookalike": {
+      "found": true,
+      "value": "C. comatus can be confused mainly with Coprinopsis atramentaria, which contains coprine and causes a disulfiram-like reaction, with flushing, nausea and vomiting among its effects, when eaten with alcohol",
+      "record": {
+        "material": "fruiting body"
+      },
+      "quote": "Coprinus comatus can sometimes be confused, mainly with the Coprinopsis atramentaria (Bull.) Redhead, Vilgalys, and Moncalvo. [...] Coprinopsis atramentaria is edible, but contains coprine, which causes negative disulfiram‐like reaction related to consuming this Basidiomycota with ethanol.",
+      "agrees": true
+    },
+    "nowakowski-2020-coprinus/young-only": {
+      "found": true,
+      "value": "Edible only when young; the old mushroom is inedible and turns into inky, black fluid by autodigestion",
+      "record": {
+        "material": "fruiting body"
+      },
+      "quote": "CC is edible only when it is young, the old mushroom becomes inedible. At maturity, spores and hymenia transform through the process of autodigestion into inky, black fluid",
+      "agrees": true
+    }
+  }
+}

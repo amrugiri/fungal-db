@@ -3,6 +3,8 @@ const HUES: Record<string, number> = {
   "agaricus-bisporus": 48, "agaricus-subrufescens": 72, "aspergillus-oryzae": 118, "flammulina-filiformis": 95, "fusarium-venenatum": 20, "hericium-erinaceus": 215, "lentinula-edodes": 55,
   "neurospora-crassa": 38, "paecilomyces-variotii": 155, "pleurotus-eryngii": 80, "pleurotus-ostreatus": 275, "pleurotus-pulmonarius": 330, "rhizopus-microsporus": 185, "schizophyllum-commune": 350,
   "pleurotus-djamor": 5, "pleurotus-citrinopileatus": 100, "cordyceps-militaris": 52, "neurospora-intermedia": 44, "volvariella-volvacea": 250, "cyberlindnera-jadinii": 200, "rhizopus-arrhizus": 75,
+  "auricularia-heimuer": 40, "trichoderma-reesei": 165, "cyclocybe-aegerita": 68, "coprinus-comatus": 235, "macrocybe-indica": 125, "grifola-frondosa": 58, "aspergillus-sojae": 130, "hypsizygus-tessulatus": 78, "pholiota-nameko": 62, "pholiota-microspora": 62,
+  "stropharia-rugosoannulata": 14, "laetiporus-sulphureus": 46, "sparassis-crispa": 92, "sparassis-latifolia": 92, "tremella-fuciformis": 260, "cantharellus-cibarius": 84, "calvatia-gigantea": 245, "tricholoma-matsutake": 32, "tuber-borchii": 26, "ustilago-maydis": 285, "ganoderma-lucidum": 22, "aspergillus-niger": 268,
 };
 /* Greens and blues look harsher than warm colours at the same strength, so they are softened. */
 export const soft = (h: number) => (h > 140 && h < 300 ? 0.045 : 0.075);

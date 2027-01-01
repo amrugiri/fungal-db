@@ -1,0 +1,30 @@
+{
+  "reader": "claude-opus-5-6, verifier (fresh context, third reading)",
+  "read_at": "https://www.fda.gov/media/188998/download",
+  "sets": {},
+  "facts": {
+    "fda-grn-1249/letter": {
+      "found": true,
+      "value": "FDA (United States), GRN 001249, signed by the division director 2025-09-16: no questions about Onego's conclusion that ovalbumin preparation from T. reesei TR112, carrying a Gallus gallus gene, is GRAS as a source of protein and as a foaming, gelling and binding agent; not for infant formula or USDA products",
+      "quote": "The subject of the notice is ovalbumin preparation produced by Trichoderma reesei “TR112” expressing a gene encoding for ovalbumin from Gallus gallus (ovalbumin preparation) for use as a source of protein and as a foaming, gelling, and binding agent in a variety of food categories … we have no questions at this time regarding Onego’s conclusion that ovalbumin preparation is GRAS under its intended conditions of use.",
+      "agrees": true,
+      "reworded": {
+        "wording": "FDA released a “no questions letter” on the GRAS conclusion for ovalbumin, a hen's egg protein made by T. reesei, as a source of protein and a foaming, gelling and binding agent",
+        "read_on": "2027-01-01",
+        "checked_against": "https://www.fda.gov/media/188998/download"
+      }
+    },
+    "fda-grn-1249/process": {
+      "found": true,
+      "value": "After fermentation the cells are removed; the liquid is clarified by multi-step filtration, concentrated by ultrafiltration and diafiltration, filter sterilized and dried; the product is a white to off-white powder",
+      "quote": "After fermentation, the T. reesei “TR112” cells are removed, and the resulting culture liquid is clarified through a multi-step filtration process and then concentrated via ultrafiltration and diafiltration. The resulting liquid is filter sterilized and dried to produce the final product.",
+      "agrees": true
+    },
+    "fda-grn-1249/egg-allergy": {
+      "found": true,
+      "value": "Ovalbumin preparation requires allergen labelling because it contains protein derived from egg",
+      "quote": "Ovalbumin preparation requires labeling under the FD&C Act because it contains protein derived from egg.",
+      "agrees": true
+    }
+  }
+}

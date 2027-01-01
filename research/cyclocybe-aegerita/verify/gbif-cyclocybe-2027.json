@@ -1,0 +1,25 @@
+{
+  "reader": "verifier (second reader), 2027-01-01",
+  "read_at": "https://api.gbif.org/v1/species/7941167",
+  "sets": {},
+  "facts": {
+    "gbif-cyclocybe-2027/name": {
+      "found": true,
+      "value": "Cyclocybe aegerita (V.Brig.) Vizzini, status accepted",
+      "quote": "\"scientificName\":\"Cyclocybe aegerita (V.Brig.) Vizzini\" [...] \"taxonomicStatus\":\"ACCEPTED\"",
+      "agrees": true
+    },
+    "gbif-cyclocybe-2027/lineage": {
+      "found": true,
+      "value": "Fungi, Basidiomycota, Agaricomycetes, Agaricales, Tubariaceae, Cyclocybe; rank species",
+      "quote": "\"kingdom\":\"Fungi\",\"phylum\":\"Basidiomycota\",\"order\":\"Agaricales\",\"family\":\"Tubariaceae\",\"genus\":\"Cyclocybe\" [...] \"class\":\"Agaricomycetes\"",
+      "agrees": true
+    },
+    "gbif-cyclocybe-2027/synonym": {
+      "found": true,
+      "value": "Pholiota aegerita (V.Brig.) Quél. is one of five names listed as synonyms",
+      "quote": "\"scientificName\":\"Pholiota aegerita (V.Brig.) Quél.\" [...] \"taxonomicStatus\":\"SYNONYM\"",
+      "agrees": true
+    }
+  }
+}

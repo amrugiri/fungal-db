@@ -1,0 +1,60 @@
+{
+ "source": {
+  "id": "wang-2022-heimuer",
+  "kind": "journal",
+  "authors": "Wang S, Song W, Wang M, Wang J, Ding T, Zhou D, Ma S",
+  "year": 2022,
+  "title": "Tests and analyses on physical and mechanical properties of fresh black fungus in picking season",
+  "venue": "PLOS ONE",
+  "doi": "10.1371/journal.pone.0275565",
+  "url": "https://doi.org/10.1371/journal.pone.0275565",
+  "access": "full_text",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9560542/",
+  "funding": "Fundamental Research Funds of the Central Public Research Institutes; National Key Research and Development Program of China; China Agriculture Research System (CARS-20)"
+ },
+ "sets": [
+  {
+   "id": "wang-2022-heimuer/tensile",
+   "kind": "texture",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 8, row Mean (tensile strength is the column headed Tensile resistance, MPa)",
+   "record": {
+    "preparation": "freshly harvested mature fruiting bodies of cultivar Heishan, printed as Auricularia auricula; strips 15–30 mm long and 4–8 mm wide",
+    "instrument": "DWD universal testing machine, Shenzhen Suns Company",
+    "test_settings": "pulled to breaking at 15 mm/min; five specimens",
+    "comparison_samples": "none"
+   },
+   "rows": [
+    {
+     "key": "tensile_strength",
+     "value": 0.454,
+     "unit": "MPa",
+     "quote": "Mean | -- | 0.454 | 0.947 | 0.445 | 0.327"
+    },
+    {
+     "key": "youngs_modulus",
+     "value": 0.947,
+     "unit": "MPa",
+     "quote": "Mean | -- | 0.454 | 0.947 | 0.445 | 0.327"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "wang-2022-heimuer/common-name",
+   "field": "common_name",
+   "value": "Black fungus, wood ear, jelly ear",
+   "record": {},
+   "quote": "Black fungus, known as wood ear, jelly ear, Auricularia auricula, belongs to edible Auriculariales fungus",
+   "locator": "Introduction, first sentence"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Standard deviation of the elastic modulus, 0.070",
+   "why": "It does not match the five values printed above it, so it is left out"
+  }
+ ]
+}

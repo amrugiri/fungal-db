@@ -1,0 +1,29 @@
+{
+ "source": {
+  "id": "ncbi-taxonomy-282373",
+  "kind": "taxonomy_db",
+  "authors": "NCBI",
+  "year": 2027,
+  "title": "Macrocybe indica, taxonomy ID 282373",
+  "venue": "NCBI Taxonomy, read 2027-01-01",
+  "doi": null,
+  "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=282373",
+  "access": "full_text",
+  "read_at": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=taxonomy&id=282373&retmode=xml",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "ncbi-taxonomy-282373/accepted-name",
+   "field": "accepted_name",
+   "value": "Macrocybe indica",
+   "record": {
+    "authority": "(Purkay. & A. Chandra) Khalid, F. Razzaq & Haqnawaz, 2026"
+   },
+   "quote": "<DispName>Macrocybe indica (Purkay. &amp; A. Chandra) Khalid, F. Razzaq &amp; Haqnawaz, 2026</DispName>",
+   "locator": "ScientificName and OtherNames"
+  }
+ ],
+ "rejected": []
+}

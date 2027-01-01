@@ -31,6 +31,7 @@ Used for the 28 species carried over from the first site. Every check stays; the
 
 Notes in `review.json` are for us. Readers see only values, facts and `cautions`. So the evidence-reviewer writes a caution, one plain sentence, wherever a value is right but would mislead alone: a food that is mostly soy or grain, tasters who knew what they ate, a score out of 100, a protein extract and not the fungus, a method that reads low, papers that disagree widely, a name under dispute. Mark `"ladder": false` on an approval or product that is not a protein food.
 
+- Write facts the way a person would say them: short, plain, no filler. For FDA's answer to a GRAS notice write: FDA released a “no questions letter” on the GRAS conclusion for …
 - Keep a study's control sample when it prints one: a texture number means little without it.
 - Source ids are shared by the whole database. Run `node scripts/check.mjs` with no slug before you finish, and add the species to an id that clashes.
 - Never retype a quote to satisfy the checker, not even a space.

@@ -1,0 +1,222 @@
+{
+ "source": {
+  "id": "grn-1249-notice",
+  "kind": "regulatory",
+  "authors": "Onego Bio, Inc.",
+  "year": 2024,
+  "title": "GRAS Notice (GRN) No. 1249: ovalbumin from fermentation by Trichoderma reesei",
+  "venue": "FDA GRAS Notice Inventory, docket FDA-2025-N-1927",
+  "doi": null,
+  "url": "https://downloads.regulations.gov/FDA-2025-N-1927-0097/attachment_1.pdf",
+  "access": "full_text",
+  "read_at": "https://downloads.regulations.gov/FDA-2025-N-1927-0097/attachment_1.pdf",
+  "funding": "written and submitted by the maker"
+ },
+ "sets": [
+  {
+   "id": "grn-1249-notice/ovalbumin-powder",
+   "kind": "composition",
+   "material": "protein_isolate",
+   "basis": "as_sold",
+   "locator": "PDF page 21 (printed page 20), Table 6, column Batch 1 ID-7695 (g per 100 g of the powder itself); protein is the row \"Protein Dumas\"; factor on PDF page 23, below Table 8. These pages are images: render them",
+   "record": {
+    "strain_or_product": "Ovalbumin powder made by T. reesei TR112 (NOVA), batch 1, ID-7695",
+    "protein_method": "Dumas",
+    "nitrogen_factor": "6.25"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 88.2,
+     "unit": "g/100g",
+     "quote": "Protein Dumas g/100g ≥ 75 88.2 85.7 84.6"
+    },
+    {
+     "key": "moisture",
+     "value": 8.0,
+     "unit": "g/100g",
+     "quote": "Moisture g/100g ≤ 10 8.0 6.9 4.9"
+    },
+    {
+     "key": "ash",
+     "value": 3.0,
+     "unit": "g/100g",
+     "quote": "Ash g/100g ≤ 5 3.0 3.2 4.4"
+    }
+   ]
+  },
+  {
+   "id": "grn-1249-notice/ovalbumin-amino-acids",
+   "kind": "amino_acids",
+   "material": "protein_isolate",
+   "basis": "as_sold",
+   "locator": "PDF page 23 (printed page 22), Table 8, column Batch 1 ID-7695 (g per 100 g of the powder itself, see the text below the table); aspartic_acid is the row \"Asparagine + aspartic acid\", glutamic_acid is \"Glutamine + glutamic acid\", cysteine is \"Cystine\", total is \"Sum of amino acids\". The page is an image: render it",
+   "record": {
+    "strain_or_product": "Ovalbumin powder made by T. reesei TR112 (NOVA), batch 1, ID-7695",
+    "hydrolysis_method": "not stated"
+   },
+   "rows": [
+    {
+     "key": "alanine",
+     "value": 5.96,
+     "unit": "g/100g",
+     "quote": "Alanine 5.96 5.72 5.86"
+    },
+    {
+     "key": "arginine",
+     "value": 5.01,
+     "unit": "g/100g",
+     "quote": "Arginine 5.01 5.07 5.01"
+    },
+    {
+     "key": "aspartic_acid",
+     "value": 8.57,
+     "unit": "g/100g",
+     "quote": "Asparagine + aspartic acid 8.57 8.33 8.10"
+    },
+    {
+     "key": "cysteine",
+     "value": 1.2,
+     "unit": "g/100g",
+     "quote": "Cystine 1.20 1.21 1.24"
+    },
+    {
+     "key": "glutamic_acid",
+     "value": 13.1,
+     "unit": "g/100g",
+     "quote": "Glutamine + glutamic acid 13.1 13.0 13.1"
+    },
+    {
+     "key": "glycine",
+     "value": 3.14,
+     "unit": "g/100g",
+     "quote": "Glycine 3.14 3.00 2.90"
+    },
+    {
+     "key": "histidine",
+     "value": 1.96,
+     "unit": "g/100g",
+     "quote": "Histidine 1.96 1.94 1.93"
+    },
+    {
+     "key": "isoleucine",
+     "value": 5.64,
+     "unit": "g/100g",
+     "quote": "Isoleucine 5.64 5.69 5.67"
+    },
+    {
+     "key": "leucine",
+     "value": 8.07,
+     "unit": "g/100g",
+     "quote": "Leucine 8.07 8.04 7.96"
+    },
+    {
+     "key": "lysine",
+     "value": 6.21,
+     "unit": "g/100g",
+     "quote": "Lysine 6.21 6.23 6.12"
+    },
+    {
+     "key": "methionine",
+     "value": 3.78,
+     "unit": "g/100g",
+     "quote": "Methionine 3.78 3.80 3.91"
+    },
+    {
+     "key": "phenylalanine",
+     "value": 6.15,
+     "unit": "g/100g",
+     "quote": "Phenylalanine 6.15 6.10 6.07"
+    },
+    {
+     "key": "proline",
+     "value": 3.43,
+     "unit": "g/100g",
+     "quote": "Proline 3.43 3.29 3.25"
+    },
+    {
+     "key": "serine",
+     "value": 6.64,
+     "unit": "g/100g",
+     "quote": "Serine 6.64 6.57 6.59"
+    },
+    {
+     "key": "threonine",
+     "value": 3.83,
+     "unit": "g/100g",
+     "quote": "Threonine 3.83 3.74 3.52"
+    },
+    {
+     "key": "tryptophan",
+     "value": 1.38,
+     "unit": "g/100g",
+     "quote": "Tryptophane 1.38 1.29 1.27"
+    },
+    {
+     "key": "tyrosine",
+     "value": 3.76,
+     "unit": "g/100g",
+     "quote": "Tyrosine 3.76 3.62 3.53"
+    },
+    {
+     "key": "valine",
+     "value": 6.09,
+     "unit": "g/100g",
+     "quote": "Valine 6.09 6.03 6.06"
+    },
+    {
+     "key": "total",
+     "value": 93.92,
+     "unit": "g/100g",
+     "quote": "Sum of amino acids 93.92 92.67 92.09"
+    }
+   ]
+  },
+  {
+   "id": "grn-1249-notice/ovalbumin-pdcaas",
+   "kind": "protein_quality",
+   "material": "protein_isolate",
+   "basis": "not_applicable",
+   "locator": "PDF pages 16-17 (printed pages 15-16), section 2.1.3.5 (no unit is printed: leave the unit empty). Page 17 is an image: render it",
+   "record": {
+    "strain_or_product": "Ovalbumin powder made by T. reesei TR112 (NOVA), three batches",
+    "reference_pattern": "not named; the method is cited to the US Federal Register, Vol 58, Nr 3",
+    "age_group": "not stated",
+    "digestibility_method": "not measured: a factor of 1.0 was assumed from reports on egg and egg white",
+    "subjects": "none",
+    "funding": "not stated; the notice was submitted by the maker, Onego Bio"
+   },
+   "rows": [
+    {
+     "key": "pdcaas",
+     "value": 1.0,
+     "unit": "",
+     "quote": "The results confirmed the high digestibility of ovalbumin produced by T. reesei, with a PDCAAS of 1.0 across all NOVA batches analyzed, comparable to that of conventional egg white protein."
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "rejected": [
+  {
+   "what": "Batches 2 and 3 of Tables 6 and 8",
+   "why": "The same product again and close to batch 1; one batch is enough."
+  },
+  {
+   "what": "Mean amino acids in mol % and the values for hen ovalbumin",
+   "why": "Mol % is another unit, and the hen values are calculated from the gene sequence, not measured."
+  },
+  {
+   "what": "Carbohydrates, 3.9",
+   "why": "Worked out by difference from another protein test (85.1, Kjeldahl, PDF page 65), so with the Dumas protein in the same table the rows add up to more than 100."
+  },
+  {
+   "what": "Total fat, < LOQ",
+   "why": "The limit is not printed beside it."
+  },
+  {
+   "what": "Heavy metals and mycotoxins",
+   "why": "No field fits them; all were below or near their limits."
+  }
+ ]
+}

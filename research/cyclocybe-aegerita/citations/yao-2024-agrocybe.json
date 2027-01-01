@@ -1,0 +1,17 @@
+{
+  "id": "yao-2024-agrocybe",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": true,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Crossref record read 2027-01-01 at https://api.crossref.org/works/10.1016/j.fochx.2024.101323: title, first author (Yao) and year match the source file. Crossref lists no update-to or updated-by, and https://api.crossref.org/works?filter=updates:10.1016/j.fochx.2024.101323 returns 0 results.",
+    "Europe PMC record for PMC11228446 read 2027-01-01: publication type research-article, no correction or retraction notice listed; the PMC page in read_at is the same article.",
+    "Crossref volume 22, article 101323, issued 2024-06, matching the source venue. Journal article in Food Chemistry: X (Elsevier). Crossref's funder list (Ministry of Agriculture and Rural Affairs of China; Fujian provincial and academy projects) agrees with the declared funding."
+  ]
+}

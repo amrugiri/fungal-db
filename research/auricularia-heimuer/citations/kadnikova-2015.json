@@ -1,0 +1,20 @@
+{
+  "id": "kadnikova-2015",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": true,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "PROBLEM: the DOI 10.12691/jfnr-3-8-1 does not resolve. Crossref API returns 404; doi.org returns 404 and the handle API returns responseCode 100 (not found), although doi.org/doiRA lists Crossref as registration agency for prefix 10.12691. A Crossref title search did not find the paper. The DOI is printed on the publisher's own article page, but it is not registered. Citations should link to the publisher page.",
+    "Article is live at https://pubs.sciepub.com/jfnr/3/8/1/ (HTTP 200). Title, first author Kadnikova and year 2015 match the page (Vol. 3, No. 8, 2015, pp 478-482). Received 2015-08-13, revised 2015-09-09, accepted 2015-10-08.",
+    "Peer review, as the publisher states it: the article page carries a 'PEER-REVIEWED' label; the publisher home page (sciepub.com) says 'All SciEP journals have a high standard of peer review'. I found no statement of the review model (single or double blind, number of reviewers); the policy pages I tried returned 404 or 403 and were not worked around. The label is the publisher's claim and was not independently confirmed. peer_reviewed is set true on that basis only.",
+    "CONCERN ABOUT THE PUBLISHER: Science and Education Publishing (SciEP, sciepub.com) appears as 'Science and Education (SciEP sciepub.com)' in the original Beall's list of potential predatory publishers, read through the unofficial mirror beallslist.net (the list is not maintained by an authority and the entry has no notes). Treat this source with care and weigh against other sources.",
+    "Retraction status: Crossref holds no record, so no update relations could be checked. No retraction, correction or concern notice is shown on the article page. Status 'none' means none seen, not confirmed by Crossref.",
+    "The record's read_at is the PDF https://pubs.sciepub.com/jfnr/3/8/1/jfnr-3-8-1.pdf; I read the HTML article page, not the PDF."
+  ]
+}

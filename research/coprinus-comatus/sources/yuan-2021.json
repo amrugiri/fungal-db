@@ -1,0 +1,73 @@
+{
+ "source": {
+  "id": "yuan-2021",
+  "kind": "journal",
+  "authors": "Xinyue Yuan et al.",
+  "year": 2021,
+  "title": "Textural, Sensory and Volatile Compounds Analyses in Formulations of Sausages Analogue Elaborated with Edible Mushrooms and Soy Protein Isolate as Meat Substitute",
+  "venue": "Foods",
+  "doi": "10.3390/foods11010052",
+  "url": "https://doi.org/10.3390/foods11010052",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8750815/fullTextXML",
+  "funding": "National Natural Science Foundation of China (32072335, 31822040); National Key R&D Program of China (2018YFC1602300)"
+ },
+ "sets": [
+  {
+   "id": "yuan-2021/texture-cc",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 2, row CC",
+   "record": {
+    "preparation": "Extruded meat analogue: 15% C. comatus powder with soy protein isolate, 35% water",
+    "instrument": "CT3 texture analyzer (Brookfield), TA44 probe, 4 mm",
+    "test_settings": "two compressions to 50%, 2.00 mm/s",
+    "comparison_samples": "beef (hardness 43.17 g); the same analogue with Lentinus edodes (83.17 g), Pleurotus ostreatus (322.00 g) or a mixture (268.00 g)",
+    "columns": "Species, aw, Hardness (g), Springiness (mm), Fracture Property (g), Viscous Force (g)",
+    "note": "The ± values are standard errors, so they are not stored as sd"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 84.17,
+     "unit": "g",
+     "quote": "CC | 0.85 ± 0.00 b | 84.17 ± 6.11 c | 61.31 ± 0.30 a | 55.53 ± 3.71 b | 3.33 ± 0.29 a"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "yuan-2021/extruded-cc",
+   "field": "analogue_study",
+   "value": "Soy protein extruded with 15% mushroom powder. The authors chose this mushroom over shiitake and oyster mushroom for their sausage.",
+   "record": {
+    "product_type": "extruded meat analogue, then a sausage analogue",
+    "form_used": "mushroom ground to powder (60 mesh)",
+    "inclusion_level": "15% mushroom powder with soy protein isolate, 35% water",
+    "main_result": "Even, fibrous structure; softer than the oyster mushroom version and closer to beef in hardness, though still harder than beef"
+   },
+   "quote": "Compared with extrudates made from PO and the mixture, the extrudates with LE and CC appeared more homogeneous, with an orderly fibrous structure. [...] Therefore, the CC edible mushroom was used for formulating the meat analogue.",
+   "locator": "Section 3.1, after Table 2"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Springiness (61.31 mm)",
+   "why": "About 60 mm of spring is not possible in this test on a small sample; the unit looks wrong."
+  },
+  {
+   "what": "Fracture property and viscous force",
+   "why": "No key in data/fields.json."
+  },
+  {
+   "what": "Sausage panel scores",
+   "why": "Printed only in a supplementary table we did not read."
+  },
+  {
+   "what": "Sausage volatiles",
+   "why": "The sausage holds spices and meat flavour powder, which supply most of them."
+  }
+ ]
+}

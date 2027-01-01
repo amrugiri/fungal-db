@@ -1,0 +1,120 @@
+{
+  "reader": "verifier (blind second reading)",
+  "read_at": "https://www.mdpi.com/2311-7524/9/7/763/htm",
+  "sets": {
+    "lu-2023-heimuer/texture-mean": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Dried fruiting bodies soaked in clean water for 12 h, cut 2 cm long and 1 cm wide",
+        "instrument": "not stated (TPA mode; probe P5)",
+        "test_settings": "pretest speed 1 mm/s; test speed 2 mm/s; post-test speed 1 mm/s; test distance 2 mm; trigger force Auto 5 g; 400 pps; three replicates of each strain",
+        "comparison_samples": "strains of a mapping population (138 mononuclear strains from strain 119-5 crossed with A184-57)"
+      },
+      "rows": {
+        "hardness": {
+          "value": 728.24,
+          "unit": "g",
+          "quote": "Table 3, Hardness, Mean: 728.24 ± 20.83; text: The mean hardness was 728.24 ± 20.83 g, with a distribution range of 190.44–1380.36 g"
+        },
+        "springiness": {
+          "value": 0.87,
+          "unit": "not stated",
+          "quote": "Table 3, Springiness, Mean: 0.87 ± 0"
+        },
+        "cohesiveness": {
+          "value": 0.75,
+          "unit": "not stated",
+          "quote": "Table 3, Cohesiveness, Mean: 0.75 ± 0.01"
+        },
+        "gumminess": {
+          "value": 521,
+          "unit": "not stated",
+          "quote": "Table 3, Gumminess, Mean: 521 ± 17.36"
+        },
+        "chewiness": {
+          "value": 455.33,
+          "unit": "not stated",
+          "quote": "Table 3, Chewiness, Mean: 455.33 ± 15.41"
+        },
+        "resilience": {
+          "value": 1,
+          "unit": "not stated",
+          "quote": "Table 3, Resilience, Mean: 1 ± 0.03"
+        }
+      }
+    },
+    "lu-2023-heimuer/texture-range": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Dried fruiting bodies soaked in clean water for 12 h, cut 2 cm long and 1 cm wide",
+        "instrument": "not stated (TPA mode; probe P5)",
+        "test_settings": "pretest speed 1 mm/s; test speed 2 mm/s; post-test speed 1 mm/s; test distance 2 mm; trigger force Auto 5 g; 400 pps; three replicates of each strain",
+        "comparison_samples": "strains of a mapping population (138 mononuclear strains from strain 119-5 crossed with A184-57)"
+      },
+      "rows": {
+        "hardness": {
+          "min": 190.44,
+          "max": 1380.36,
+          "unit": "g",
+          "quote": "Table 3, Hardness, Scope: 190.44–1380.36; text: The mean hardness was 728.24 ± 20.83 g, with a distribution range of 190.44–1380.36 g"
+        },
+        "springiness": {
+          "min": 0.74,
+          "max": 0.95,
+          "unit": "not stated",
+          "quote": "Table 3, Springiness, Scope: 0.74–0.95"
+        },
+        "cohesiveness": {
+          "min": 0.49,
+          "max": 0.94,
+          "unit": "not stated",
+          "quote": "Table 3, Cohesiveness, Scope: 0.49–0.94"
+        },
+        "gumminess": {
+          "min": 137.4,
+          "max": 1093.77,
+          "unit": "not stated",
+          "quote": "Table 3, Gumminess, Scope: 137.40–1093.77"
+        },
+        "chewiness": {
+          "min": 105.96,
+          "max": 995.82,
+          "unit": "not stated",
+          "quote": "Table 3, Chewiness, Scope: 105.96–995.82"
+        },
+        "resilience": {
+          "min": 0.33,
+          "max": 1.67,
+          "unit": "not stated",
+          "quote": "Table 3, Resilience, Scope: 0.33–1.67"
+        }
+      }
+    }
+  },
+  "facts": {
+    "lu-2023-heimuer/qihei-1": {
+      "found": true,
+      "value": "A14 (Qihei No. 1), a widely cultivated strain in China; source of the mononuclear strain A14-5",
+      "record": {
+        "collection": "Jilin Agricultural University, Changchun, China",
+        "number": "A14",
+        "used_for": "source of the mononuclear strain A14-5, a parent of hybrid 119-5, from which the mapping population was isolated"
+      },
+      "quote": "Strains A14 (Qihei No. 1, Jilin Agricultural University, Changchun, China) and A18 (Qihei No. 2, Jilin Agricultural University, Changchun, China), which show significant differences in quality traits, are widely cultivated strains in China.",
+      "agrees": true
+    },
+    "lu-2023-heimuer/qihei-2": {
+      "found": true,
+      "value": "A18 (Qihei No. 2), a widely cultivated strain in China; source of the mononuclear strain A18-119",
+      "record": {
+        "collection": "Jilin Agricultural University, Changchun, China",
+        "number": "A18",
+        "used_for": "source of the mononuclear strain A18-119, a parent of hybrid 119-5, from which the mapping population was isolated"
+      },
+      "quote": "Strains A14 (Qihei No. 1, Jilin Agricultural University, Changchun, China) and A18 (Qihei No. 2, Jilin Agricultural University, Changchun, China), which show significant differences in quality traits, are widely cultivated strains in China.",
+      "agrees": true
+    }
+  }
+}

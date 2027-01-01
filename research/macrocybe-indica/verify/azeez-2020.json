@@ -1,0 +1,23 @@
+{
+  "reader": "verifier (blind second reading)",
+  "read_at": "http://web.archive.org/web/20220117044000id_/https://jhs.iihr.res.in/index.php/jhs/article/download/951/566",
+  "sets": {
+    "azeez-2020/ca1": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "ICAR-IIHR-CA1, Calocybe indica, West Bengal isolate",
+        "protein_method": "calculated from nitrogen, N × 6.25",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": {
+        "protein": {
+          "value": 9.51,
+          "unit": "%",
+          "quote": "5 ICAR-IIHR-CA1 Calocybe indica - West Bengal isolate 1.52 9.51 19.75fg 63.26h"
+        }
+      }
+    }
+  },
+  "facts": {}
+}

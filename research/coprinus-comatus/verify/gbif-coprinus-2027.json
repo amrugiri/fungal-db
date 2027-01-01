@@ -1,0 +1,46 @@
+{
+  "reader": "claude-opus-5-6 (second reader, blind); facts re-read against the final text by a fresh reader, claude-opus-5-6, on 2027-01-01",
+  "read_at": "https://api.gbif.org/v1/species/7987658",
+  "sets": {},
+  "facts": {
+    "gbif-coprinus-2027/name": {
+      "found": true,
+      "value": "Coprinus comatus (O.F.Müll.) Pers., status ACCEPTED",
+      "record": {
+        "authority": "(O.F.Müll.) Pers."
+      },
+      "quote": "\"scientificName\":\"Coprinus comatus (O.F.Müll.) Pers.\" [...] \"taxonomicStatus\":\"ACCEPTED\"",
+      "agrees": true
+    },
+    "gbif-coprinus-2027/lineage": {
+      "found": true,
+      "value": "Kingdom Fungi, phylum Basidiomycota, class Agaricomycetes, order Agaricales, family Agaricaceae, genus Coprinus; rank SPECIES",
+      "record": {
+        "rank": "record rank SPECIES; kingdom, phylum, class, order, family and genus given"
+      },
+      "quote": "\"kingdom\":\"Fungi\",\"phylum\":\"Basidiomycota\",\"order\":\"Agaricales\",\"family\":\"Agaricaceae\",\"genus\":\"Coprinus\" [...] \"class\":\"Agaricomycetes\"",
+      "agrees": true
+    },
+    "gbif-coprinus-2027/synonym": {
+      "found": true,
+      "value": "Basionym: Agaricus comatus O.F.Müll.",
+      "record": {},
+      "quote": "\"basionym\":\"Agaricus comatus O.F.Müll.\"",
+      "agrees": true
+    },
+    "gbif-coprinus-2027/common": {
+      "found": true,
+      "value": "Vernacular name: Shaggy Inkcap",
+      "record": {},
+      "quote": "\"vernacularName\":\"Shaggy Inkcap\"",
+      "agrees": true
+    },
+    "gbif-coprinus-2027/mane": {
+      "found": true,
+      "value": "Shaggy Mane, English, in the record's list of vernacular names, from two Vermont checklists",
+      "record": {},
+      "quote": "\"vernacularName\":\"Shaggy Mane\"",
+      "agrees": true
+    }
+  }
+}

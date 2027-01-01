@@ -1,0 +1,250 @@
+{
+ "source": {
+  "id": "sardar-2020",
+  "kind": "journal",
+  "authors": "Sardar H, Anjum MA, Nawaz A, Naz S, Ejaz S, Ali S, Haider ST",
+  "year": 2020,
+  "title": "Effect of different agro-wastes, casing materials and supplements on the growth, yield and nutrition of milky mushroom (Calocybe indica)",
+  "venue": "Folia Horticulturae 32(1): 115-124",
+  "doi": "10.2478/fhort-2020-0011",
+  "url": "https://doi.org/10.2478/fhort-2020-0011",
+  "access": "full_text",
+  "read_at": "https://www.sciendo.com/pdf/10.2478/fhort-2020-0011",
+  "funding": "Higher Education Commission (HEC) of Pakistan, SRGP#1071"
+ },
+ "sets": [
+  {
+   "id": "sardar-2020/wheat-straw",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 3, Wheat straw row; dry basis in the paragraph above it",
+   "record": {
+    "strain_or_product": "Calocybe indica, strain not stated, grown on wheat straw",
+    "protein_method": "AOAC (1990), micro Kjeldahl",
+    "nitrogen_factor": "6.24"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 23.67,
+     "unit": "%",
+     "quote": "Wheat straw 3.78 ± 0.10 a 389.33 ± 8.08 b 1,966 ± 62.60 a 10.00 ± 0.40 a 85.00 ± 0.81 a 23.67 ± 0.62 a"
+    },
+    {
+     "key": "ash",
+     "value": 10.0,
+     "unit": "%",
+     "quote": "Wheat straw 3.78 ± 0.10 a 389.33 ± 8.08 b 1,966 ± 62.60 a 10.00 ± 0.40 a 85.00 ± 0.81 a 23.67 ± 0.62 a"
+    },
+    {
+     "key": "phosphorus",
+     "value": 389.33,
+     "unit": "mg/100 g",
+     "quote": "Wheat straw 3.78 ± 0.10 a 389.33 ± 8.08 b 1,966 ± 62.60 a 10.00 ± 0.40 a 85.00 ± 0.81 a 23.67 ± 0.62 a"
+    },
+    {
+     "key": "potassium",
+     "value": 1966,
+     "unit": "mg/100 g",
+     "quote": "Wheat straw 3.78 ± 0.10 a 389.33 ± 8.08 b 1,966 ± 62.60 a 10.00 ± 0.40 a 85.00 ± 0.81 a 23.67 ± 0.62 a"
+    }
+   ]
+  },
+  {
+   "id": "sardar-2020/rice-straw",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 3, Rice straw row; dry basis in the paragraph above it",
+   "record": {
+    "strain_or_product": "Calocybe indica, strain not stated, grown on rice straw",
+    "protein_method": "AOAC (1990), micro Kjeldahl",
+    "nitrogen_factor": "6.24"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 19.33,
+     "unit": "%",
+     "quote": "Rice straw 3.09 ± 0.10 b 441.33 ± 6.88 a 1,700 ± 40.98 b 7.33 ± 0.85 b 85.00 ± 1.22 a 19.33 ± 0.62 b"
+    },
+    {
+     "key": "ash",
+     "value": 7.33,
+     "unit": "%",
+     "quote": "Rice straw 3.09 ± 0.10 b 441.33 ± 6.88 a 1,700 ± 40.98 b 7.33 ± 0.85 b 85.00 ± 1.22 a 19.33 ± 0.62 b"
+    },
+    {
+     "key": "phosphorus",
+     "value": 441.33,
+     "unit": "mg/100 g",
+     "quote": "Rice straw 3.09 ± 0.10 b 441.33 ± 6.88 a 1,700 ± 40.98 b 7.33 ± 0.85 b 85.00 ± 1.22 a 19.33 ± 0.62 b"
+    },
+    {
+     "key": "potassium",
+     "value": 1700,
+     "unit": "mg/100 g",
+     "quote": "Rice straw 3.09 ± 0.10 b 441.33 ± 6.88 a 1,700 ± 40.98 b 7.33 ± 0.85 b 85.00 ± 1.22 a 19.33 ± 0.62 b"
+    }
+   ]
+  },
+  {
+   "id": "sardar-2020/cotton-waste",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 3, Cotton waste row; dry basis in the paragraph above it",
+   "record": {
+    "strain_or_product": "Calocybe indica, strain not stated, grown on cotton waste",
+    "protein_method": "AOAC (1990), micro Kjeldahl",
+    "nitrogen_factor": "6.24"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 21.67,
+     "unit": "%",
+     "quote": "Cotton waste 3.46 ± 0.10 ab 356.33 ± 4.51 c 1,400 ± 40.98 c 8.33 ± 0.62 b 83.00 ± 0.40 a 21.67 ± 0.62 ab"
+    },
+    {
+     "key": "ash",
+     "value": 8.33,
+     "unit": "%",
+     "quote": "Cotton waste 3.46 ± 0.10 ab 356.33 ± 4.51 c 1,400 ± 40.98 c 8.33 ± 0.62 b 83.00 ± 0.40 a 21.67 ± 0.62 ab"
+    },
+    {
+     "key": "phosphorus",
+     "value": 356.33,
+     "unit": "mg/100 g",
+     "quote": "Cotton waste 3.46 ± 0.10 ab 356.33 ± 4.51 c 1,400 ± 40.98 c 8.33 ± 0.62 b 83.00 ± 0.40 a 21.67 ± 0.62 ab"
+    },
+    {
+     "key": "potassium",
+     "value": 1400,
+     "unit": "mg/100 g",
+     "quote": "Cotton waste 3.46 ± 0.10 ab 356.33 ± 4.51 c 1,400 ± 40.98 c 8.33 ± 0.62 b 83.00 ± 0.40 a 21.67 ± 0.62 ab"
+    }
+   ]
+  },
+  {
+   "id": "sardar-2020/size-control",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 7, Wheat straw (control) row",
+   "record": {
+    "strain_or_product": "Calocybe indica, strain not stated",
+    "conditions": "grown on wheat straw (control)",
+    "method": "measured on harvested fruiting bodies, method not stated"
+   },
+   "rows": [
+    {
+     "key": "stem_length",
+     "value": 7.1,
+     "unit": "cm",
+     "quote": "Wheat straw (control) 26.33 ± 0.62 a 7.10 ± 0.08 c 4.88 ± 0.09 c 1.70 ± 0.08 b"
+    },
+    {
+     "key": "cap_diameter",
+     "value": 4.88,
+     "unit": "cm",
+     "quote": "Wheat straw (control) 26.33 ± 0.62 a 7.10 ± 0.08 c 4.88 ± 0.09 c 1.70 ± 0.08 b"
+    },
+    {
+     "key": "stem_diameter",
+     "value": 1.7,
+     "unit": "cm",
+     "quote": "Wheat straw (control) 26.33 ± 0.62 a 7.10 ± 0.08 c 4.88 ± 0.09 c 1.70 ± 0.08 b"
+    }
+   ]
+  },
+  {
+   "id": "sardar-2020/size-wheat-bran",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 7, Wheat bran row",
+   "record": {
+    "strain_or_product": "Calocybe indica, strain not stated",
+    "conditions": "grown on wheat straw with wheat bran",
+    "method": "measured on harvested fruiting bodies, method not stated"
+   },
+   "rows": [
+    {
+     "key": "stem_length",
+     "value": 8.33,
+     "unit": "cm",
+     "quote": "Wheat bran 20.21 ± 0.62 b 8.33 ± 0.10 a 6.14 ± 0.14 a 2.60 ± 0.08 a"
+    },
+    {
+     "key": "cap_diameter",
+     "value": 6.14,
+     "unit": "cm",
+     "quote": "Wheat bran 20.21 ± 0.62 b 8.33 ± 0.10 a 6.14 ± 0.14 a 2.60 ± 0.08 a"
+    },
+    {
+     "key": "stem_diameter",
+     "value": 2.6,
+     "unit": "cm",
+     "quote": "Wheat bran 20.21 ± 0.62 b 8.33 ± 0.10 a 6.14 ± 0.14 a 2.60 ± 0.08 a"
+    }
+   ]
+  },
+  {
+   "id": "sardar-2020/size-rice-bran",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 7, Rice bran row",
+   "record": {
+    "strain_or_product": "Calocybe indica, strain not stated",
+    "conditions": "grown on wheat straw with rice bran",
+    "method": "measured on harvested fruiting bodies, method not stated"
+   },
+   "rows": [
+    {
+     "key": "stem_length",
+     "value": 7.7,
+     "unit": "cm",
+     "quote": "Rice bran 24.28 ± 0.62 a 7.70 ± 0.80 b 5.44 ± 0.10 b 2.23 ± 0.06 a"
+    },
+    {
+     "key": "cap_diameter",
+     "value": 5.44,
+     "unit": "cm",
+     "quote": "Rice bran 24.28 ± 0.62 a 7.70 ± 0.80 b 5.44 ± 0.10 b 2.23 ± 0.06 a"
+    },
+    {
+     "key": "stem_diameter",
+     "value": 2.23,
+     "unit": "cm",
+     "quote": "Rice bran 24.28 ± 0.62 a 7.70 ± 0.80 b 5.44 ± 0.10 b 2.23 ± 0.06 a"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "sardar-2020/temperature",
+   "field": "production",
+   "value": "On agar plates at 25, 30 and 35 °C, the mycelium grew best at 30 °C.",
+   "record": {
+    "form": "mycelium",
+    "process": "growth on agar plates (PDA and MEA)"
+   },
+   "quote": "mycelial growth was maximal at 30°C on both agar media",
+   "locator": "Results, Experiment No. 1 (a); temperatures tested in the methods"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Table 3, moisture",
+   "why": "Water in the fresh mushroom, printed in a table headed dry weight."
+  },
+  {
+   "what": "The ± values",
+   "why": "They are standard errors, not standard deviations."
+  }
+ ]
+}

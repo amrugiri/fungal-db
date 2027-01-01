@@ -1,0 +1,91 @@
+{
+ "source": {
+  "id": "kleofas-2014",
+  "kind": "journal",
+  "authors": "Kleofas V, Sommer L, Fraatz MA, Zorn H, Rühl M",
+  "year": 2014,
+  "title": "Fruiting Body Production and Aroma Profile Analysis of Agrocybe aegerita Cultivated on Different Substrates",
+  "venue": "Natural Resources 5(6): 233-240",
+  "doi": "10.4236/nr.2014.56022",
+  "url": "https://doi.org/10.4236/nr.2014.56022",
+  "access": "full_text",
+  "read_at": "https://www.scirp.org/journal/paperinformation?paperid=45561",
+  "funding": "excellence initiative of the Hessian Ministry of Science and Art (LOEWE focus \"integrative fungal research\"); DFG and the State of Hesse for equipment; black tea pomace provided by Plantextrakt"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "kleofas-2014/mushroom",
+   "field": "aroma_compound",
+   "value": "Oct-1-en-3-one and oct-1-en-3-ol: mushroom smell",
+   "record": {
+    "material": "fruiting_body",
+    "method": "solvent extract of frozen mushrooms, smelled at the outlet of a gas chromatograph (GC/MS/MS/O)"
+   },
+   "quote": "Beside the typical mushroom flavours oct-1-en-3-one and oct-1-en-3-ol",
+   "locator": "Results and Discussion, paragraph before Table 1; Table 1"
+  },
+  {
+   "id": "kleofas-2014/rose",
+   "field": "aroma_compound",
+   "value": "2-Phenylethanol: rose-like smell",
+   "record": {
+    "material": "fruiting_body",
+    "method": "solvent extract of frozen mushrooms, smelled at the outlet of a gas chromatograph (GC/MS/MS/O)"
+   },
+   "quote": "a bloomy, rose like flavour was perceived, which was identified as 2-phenylethanol",
+   "locator": "Results and Discussion, paragraph before Table 1; Table 1"
+  },
+  {
+   "id": "kleofas-2014/almond",
+   "field": "aroma_compound",
+   "value": "Benzaldehyde: almond smell",
+   "record": {
+    "material": "fruiting_body",
+    "method": "solvent extract of frozen mushrooms, smelled at the outlet of a gas chromatograph (GC/MS/MS/O)"
+   },
+   "quote": "benzaldehyde (almond flavour)",
+   "locator": "Results and Discussion, paragraph before Table 1; Table 1"
+  },
+  {
+   "id": "kleofas-2014/acids",
+   "field": "aroma_compound",
+   "value": "Butanoic, isovaleric and pentanoic acid: cheese smell, identified tentatively",
+   "record": {
+    "material": "fruiting_body",
+    "method": "solvent extract of frozen mushrooms, smelled at the outlet of a gas chromatograph (GC/MS/MS/O)"
+   },
+   "quote": "In addition, three acids (butanoic acid, isovaleric acid and pentanoic acid) were tentatively identified",
+   "locator": "Results and Discussion, paragraph before Table 1; Table 1 (peaks 8 to 10, odour impression \"Cheese\")"
+  },
+  {
+   "id": "kleofas-2014/common",
+   "field": "common_name",
+   "value": "pioppino (Italy), Samthaube (Germany)",
+   "record": {},
+   "quote": "also known as “Pioppino” in Italy or “Samthaube” in Germany",
+   "locator": "Abstract"
+  },
+  {
+   "id": "kleofas-2014/tea",
+   "field": "production",
+   "value": "Growing on wheat straw with 45% black tea pomace made no significant difference to the aroma profile of mushroom extracts, compared with straw alone",
+   "record": {
+    "form": "fruiting bodies, strain 4022",
+    "process": "bags of wheat straw, with or without 45% black tea pomace"
+   },
+   "quote": "The overall aroma profile of A. aegerita grown on BT/WS showed no significant differences compared to the cultivation on WS.",
+   "locator": "Results and Discussion"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Number and size of mushrooms",
+   "why": "Printed only as a graph (Figure 3)."
+  },
+  {
+   "what": "\"Hexane\" as a green note",
+   "why": "The text says hexane, Table 1 says hexanal; the table is probably right, but the paper contradicts itself."
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+  "reader": "claude-opus-5-6 (second reader, blind); facts re-read against the final text by a fresh reader, claude-opus-5-6, on 2027-01-01",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8750815/fullTextXML",
+  "sets": {
+    "yuan-2021/texture-cc": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "single-screw extruded meat analogue of soy protein isolate with 15% C. comatus powder, 35% water; the text gives 8 h soaking as the rehydration time used",
+        "instrument": "CT3 texture analyzer (Brookfield), TA44 probe, 4 mm cylinder",
+        "test_settings": "two compression cycles, up to 50% compression, 2.00 mm/s",
+        "comparison_samples": "beef; the same analogue with Lentinus edodes, Pleurotus ostreatus, and a mixture of equal proportions"
+      },
+      "rows": {
+        "hardness": {
+          "value": 84.17,
+          "unit": "g",
+          "sd": 6.11,
+          "quote": "CC | 0.85 ± 0.00 b | 84.17 ± 6.11 c | 61.31 ± 0.30 a | 55.53 ± 3.71 b | 3.33 ± 0.29 a"
+        }
+      }
+    }
+  },
+  "facts": {
+    "yuan-2021/extruded-cc": {
+      "found": true,
+      "value": "Soy protein isolate extruded with 15% mushroom powder at 35% water; the C. comatus version was homogeneous with an orderly fibrous structure, 84.17 g hard against 322.00 g for oyster mushroom and 43.17 g for beef, and was chosen for the sausage analogue",
+      "record": {
+        "product_type": "extruded meat analogue, later used in a sausage analogue",
+        "form_used": "mushroom powder (60-mesh)",
+        "inclusion_level": "15% mushroom with soy protein isolate, 35% water",
+        "main_result": "hardness 84.17 g against 43.17 g for beef; L. edodes 83.17 g; fibrous structure"
+      },
+      "quote": "Compared with extrudates made from PO and the mixture, the extrudates with LE and CC appeared more homogeneous, with an orderly fibrous structure. [...] Therefore, the CC edible mushroom was used for formulating the meat analogue.",
+      "agrees": true
+    }
+  }
+}

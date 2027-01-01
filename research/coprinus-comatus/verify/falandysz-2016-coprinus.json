@@ -1,0 +1,25 @@
+{
+  "reader": "claude-opus-5-6 (second reader, blind); facts re-read against the final text by a fresh reader, claude-opus-5-6, on 2027-01-01",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4846694/fullTextXML",
+  "sets": {},
+  "facts": {
+    "falandysz-2016-coprinus/scrapyard": {
+      "found": true,
+      "value": "At place 3 in the town of Kartuzy, where a scrap-heap and recycling company is active, the median mercury content was 9.2 mg/kg dry matter in caps and 5.2 mg/kg in stipes",
+      "record": {
+        "material": "caps and stipes of wild young fruiting bodies, dried"
+      },
+      "quote": "Hg content of fruiting bodies from that stand was high and median value was 9.2-mg kg−1 dm in caps and 5.2-mg kg−1 dm in stipes, An elevated content of Hg in topsoil and hence also in flesh of mushrooms at the stand no 3 could be explained by character of the ground usage there, where a scrap-heap and recycling company is active from a year.",
+      "agrees": true
+    },
+    "falandysz-2016-coprinus/soil": {
+      "found": true,
+      "value": "Mercury in caps and stipes correlated positively with mercury in the soil beneath, over eight places in northern Poland; specimens from urban soils can be considerably or highly contaminated",
+      "record": {
+        "material": "wild fruiting bodies (caps and stipes)"
+      },
+      "quote": "The contents of Hg in caps and stipes of C. comatus in this study correlated positively with the levels of soil contamination (Fig. 2). [...] the specimens of C. comatus emerged in urban soils can be considerably or highly contaminated with mercury.",
+      "agrees": true
+    }
+  }
+}

@@ -1,0 +1,97 @@
+{
+ "source": {
+  "id": "gbif-trichoderma-2027",
+  "kind": "taxonomy_db",
+  "authors": "GBIF Secretariat",
+  "year": 2027,
+  "title": "Trichoderma reesei E.G.Simmons, taxon 5251344",
+  "venue": "GBIF Backbone Taxonomy, read 2027-01-01",
+  "doi": null,
+  "url": "https://www.gbif.org/species/5251344",
+  "access": "full_text",
+  "read_at": "https://api.gbif.org/v1/species/5251344",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "gbif-trichoderma-2027/accepted-name",
+   "field": "accepted_name",
+   "value": "Trichoderma reesei E.G.Simmons",
+   "record": {
+    "authority": "E.G.Simmons"
+   },
+   "quote": "\"scientificName\":\"Trichoderma reesei E.G.Simmons\" … \"taxonomicStatus\":\"ACCEPTED\"",
+   "locator": "fields scientificName and taxonomicStatus"
+  },
+  {
+   "id": "gbif-trichoderma-2027/synonym-jecorina",
+   "field": "synonym",
+   "value": "Hypocrea jecorina Berk. & Broome",
+   "record": {},
+   "quote": "\"accepted\":\"Trichoderma reesei E.G.Simmons\",\"scientificName\":\"Hypocrea jecorina Berk. & Broome\" … \"taxonomicStatus\":\"SYNONYM\"",
+   "locator": "https://api.gbif.org/v1/species/2561459, fields accepted, scientificName and taxonomicStatus"
+  },
+  {
+   "id": "gbif-trichoderma-2027/kingdom",
+   "field": "lineage",
+   "value": "Fungi",
+   "record": {
+    "rank": "kingdom"
+   },
+   "quote": "\"kingdom\":\"Fungi\"",
+   "locator": "field kingdom"
+  },
+  {
+   "id": "gbif-trichoderma-2027/phylum",
+   "field": "lineage",
+   "value": "Ascomycota",
+   "record": {
+    "rank": "phylum"
+   },
+   "quote": "\"phylum\":\"Ascomycota\"",
+   "locator": "field phylum"
+  },
+  {
+   "id": "gbif-trichoderma-2027/class",
+   "field": "lineage",
+   "value": "Sordariomycetes",
+   "record": {
+    "rank": "class"
+   },
+   "quote": "\"class\":\"Sordariomycetes\"",
+   "locator": "field class"
+  },
+  {
+   "id": "gbif-trichoderma-2027/order",
+   "field": "lineage",
+   "value": "Hypocreales",
+   "record": {
+    "rank": "order"
+   },
+   "quote": "\"order\":\"Hypocreales\"",
+   "locator": "field order"
+  },
+  {
+   "id": "gbif-trichoderma-2027/family",
+   "field": "lineage",
+   "value": "Hypocreaceae",
+   "record": {
+    "rank": "family"
+   },
+   "quote": "\"family\":\"Hypocreaceae\"",
+   "locator": "field family"
+  },
+  {
+   "id": "gbif-trichoderma-2027/genus",
+   "field": "lineage",
+   "value": "Trichoderma",
+   "record": {
+    "rank": "genus"
+   },
+   "quote": "\"genus\":\"Trichoderma\"",
+   "locator": "field genus"
+  }
+ ],
+ "rejected": []
+}

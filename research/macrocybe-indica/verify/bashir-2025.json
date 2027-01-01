@@ -1,0 +1,69 @@
+{
+  "reader": "verifier (blind second reading)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12290025/fullTextXML",
+  "sets": {
+    "bashir-2025/size-sms": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "Calocybe indica pure culture from the Mushroom Development Institute, Savar, Dhaka; strain not stated",
+        "conditions": "rice straw substrate, casing of spent mushroom substrate (SMS)",
+        "method": "length and diameter of stalk, diameter and thickness of pileus in cm; instrument not stated; meaning of ± not stated"
+      },
+      "rows": {
+        "stem_length": {
+          "value": 10.2,
+          "unit": "cm",
+          "quote": "SMS | 2.6a ± 0.63 | 6.5a ± 0.71 | 10.2a ± 0.19 | 2.7a ± 0.15 | 6.4a ± 0.49 | 2.3a ± 0.33"
+        },
+        "stem_diameter": {
+          "value": 2.7,
+          "unit": "cm",
+          "quote": "SMS | 2.6a ± 0.63 | 6.5a ± 0.71 | 10.2a ± 0.19 | 2.7a ± 0.15 | 6.4a ± 0.49 | 2.3a ± 0.33"
+        },
+        "cap_diameter": {
+          "value": 6.4,
+          "unit": "cm",
+          "quote": "SMS | 2.6a ± 0.63 | 6.5a ± 0.71 | 10.2a ± 0.19 | 2.7a ± 0.15 | 6.4a ± 0.49 | 2.3a ± 0.33"
+        },
+        "cap_thickness": {
+          "value": 2.3,
+          "unit": "cm",
+          "quote": "SMS | 2.6a ± 0.63 | 6.5a ± 0.71 | 10.2a ± 0.19 | 2.7a ± 0.15 | 6.4a ± 0.49 | 2.3a ± 0.33"
+        }
+      }
+    },
+    "bashir-2025/size-ls": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "Calocybe indica pure culture from the Mushroom Development Institute, Savar, Dhaka; strain not stated",
+        "conditions": "rice straw substrate, casing of loamy soil (LS)",
+        "method": "length and diameter of stalk, diameter and thickness of pileus in cm; instrument not stated; meaning of ± not stated"
+      },
+      "rows": {
+        "stem_length": {
+          "value": 8.3,
+          "unit": "cm",
+          "quote": "LS | 2.3a ± 0.65 | 6.8a ± 0.74 | 8.3b ± 0.54 | 2.5a ± 0.17 | 6.6a ± 0.26 | 2.4a ± 0.09"
+        },
+        "stem_diameter": {
+          "value": 2.5,
+          "unit": "cm",
+          "quote": "LS | 2.3a ± 0.65 | 6.8a ± 0.74 | 8.3b ± 0.54 | 2.5a ± 0.17 | 6.6a ± 0.26 | 2.4a ± 0.09"
+        },
+        "cap_diameter": {
+          "value": 6.6,
+          "unit": "cm",
+          "quote": "LS | 2.3a ± 0.65 | 6.8a ± 0.74 | 8.3b ± 0.54 | 2.5a ± 0.17 | 6.6a ± 0.26 | 2.4a ± 0.09"
+        },
+        "cap_thickness": {
+          "value": 2.4,
+          "unit": "cm",
+          "quote": "LS | 2.3a ± 0.65 | 6.8a ± 0.74 | 8.3b ± 0.54 | 2.5a ± 0.17 | 6.6a ± 0.26 | 2.4a ± 0.09"
+        }
+      }
+    }
+  },
+  "facts": {}
+}

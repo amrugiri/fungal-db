@@ -1,0 +1,74 @@
+{
+ "source": {
+  "id": "grn-863-notice",
+  "kind": "regulatory",
+  "authors": "Perfect Day, Inc.",
+  "year": 2019,
+  "title": "GRAS Notice (GRN) No. 863: non-animal whey protein from fermentation by Trichoderma reesei",
+  "venue": "FDA GRAS Notice Inventory",
+  "doi": null,
+  "url": "https://www.fda.gov/media/136754/download",
+  "access": "full_text",
+  "read_at": "https://www.fda.gov/media/136754/download",
+  "funding": "written and submitted by the maker"
+ },
+ "sets": [
+  {
+   "id": "grn-863-notice/lactoglobulin-p0193",
+   "kind": "composition",
+   "material": "protein_isolate",
+   "basis": "as_sold",
+   "locator": "PDF pages 58-60, certificate of analysis 2704783-0, lot P0193: results on page 58, methods on pages 58-59, basis (the sample as received) on page 60",
+   "record": {
+    "strain_or_product": "β-lactoglobulin powder made by T. reesei, Perfect Day, lot P0193",
+    "protein_method": "Dumas",
+    "nitrogen_factor": "6.38"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 96.1,
+     "unit": "%",
+     "quote": "Protein (N x 6.38) Dumas Method Protein 96.1 %"
+    },
+    {
+     "key": "fat",
+     "value": 0.1,
+     "unit": "%",
+     "quote": "Fat by Base Hydrolysis Fat 0.1 %"
+    },
+    {
+     "key": "ash",
+     "value": 1.42,
+     "unit": "%",
+     "quote": "Ash Ash 1.42 %"
+    },
+    {
+     "key": "moisture",
+     "value": 2.78,
+     "unit": "%",
+     "quote": "Moisture by M100_T100 Moisture 2.78 %"
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "rejected": [
+  {
+   "what": "Table 2, three lots with 94.1-97.2% protein",
+   "why": "Prints no basis and no nitrogen factor."
+  },
+  {
+   "what": "Lot P0164, PDF page 55",
+   "why": "Its certificate is incomplete: the pages after it, including the one that gives the basis, belong to another report."
+  },
+  {
+   "what": "The certificate on PDF page 61",
+   "why": "The same product again; one lot is enough."
+  },
+  {
+   "what": "Amino acids and PDCAAS",
+   "why": "The notice gives none for this powder."
+  }
+ ]
+}

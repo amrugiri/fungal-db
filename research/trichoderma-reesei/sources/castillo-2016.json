@@ -1,0 +1,76 @@
+{
+ "source": {
+  "id": "castillo-2016",
+  "kind": "journal",
+  "authors": "Castillo S, Barth D, Arvas M, et al.",
+  "year": 2016,
+  "title": "Whole-genome metabolic model of Trichoderma reesei built by comparative reconstruction",
+  "venue": "Biotechnology for Biofuels",
+  "doi": "10.1186/s13068-016-0665-0",
+  "url": "https://doi.org/10.1186/s13068-016-0665-0",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5117618/fullTextXML",
+  "funding": "European Union FP7 (BIOLEDGE, FP7-KBBE-289126) and the Finnish Funding Agency for Innovation TEKES (Living Factories, 40128/14)"
+ },
+ "sets": [
+  {
+   "id": "castillo-2016/mycelium-dry",
+   "kind": "composition",
+   "material": "mycelium",
+   "basis": "dry_weight",
+   "locator": "Table 2, main component rows (not the indented ones, except ergosterol); fat is the row \"Lipids\"; copy the unit from the column head; strain, sampling and protein test in Methods, \"Biomass measurements in T. reesei\"; dry basis in \"Construction of the biomass equation\"",
+   "record": {
+    "strain_or_product": "T. reesei VTT D-00775 Δmus53, grown in bioreactors on cellobiose and sampled at 40 h",
+    "protein_method": "Copper sulphate colour test on ground, freeze-dried mycelium, absorbance at 555 nm",
+    "nitrogen_factor": "none: not calculated from nitrogen"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 45.1,
+     "unit": "% (w/w)",
+     "quote": "Proteins 45.100a"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 23.19,
+     "unit": "% (w/w)",
+     "quote": "Carbohydrates 23.190a"
+    },
+    {
+     "key": "rna",
+     "value": 6.122,
+     "unit": "% (w/w)",
+     "quote": "RNA 6.122a b"
+    },
+    {
+     "key": "fat",
+     "value": 4.176,
+     "unit": "% (w/w)",
+     "quote": "Lipids 4.176g"
+    },
+    {
+     "key": "ergosterol",
+     "value": 0.278,
+     "unit": "% (w/w)",
+     "quote": "Ergosterol 0.278a"
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "rejected": [
+  {
+   "what": "The 20 amino acids in Table 2",
+   "why": "Not measured. Footnote b: calculated from codon ratios in gene expression data."
+  },
+  {
+   "what": "Chitin, 7.820",
+   "why": "Not measured. Footnote c: estimated from the chitin content of Aspergillus oryzae."
+  },
+  {
+   "what": "Ash, 5.100",
+   "why": "Footnote f: measured on another strain, Rut-C30, grown on lactose, and taken from an earlier paper."
+  }
+ ]
+}

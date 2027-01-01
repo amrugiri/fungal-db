@@ -1,0 +1,59 @@
+{
+ "source": {
+  "id": "yue-2026-heimuer",
+  "kind": "journal",
+  "authors": "Yue X, Song S, Zhang X, Zhao Y, Jiang Y, Zhou S, Zhang X, Han C, Dai X",
+  "year": 2026,
+  "title": "Breeding of Early Maturity, High-Quality Auricularia heimuer Strains Using Protoplast Fusion",
+  "venue": "Journal of Fungi",
+  "doi": "10.3390/jof12080591",
+  "url": "https://doi.org/10.3390/jof12080591",
+  "access": "full_text",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13514120/",
+  "funding": "Research business expenses of provincial research institutes of Heilongjiang Province (CZBZ202506003)"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "yue-2026-heimuer/soaking",
+   "field": "texture_note",
+   "value": "Strains that took up more water on soaking were softer and less chewy; soaked weight was about 11 to 15 times dry weight after 6 h",
+   "record": {
+    "material": "fruiting_body, dried then soaked 6 h at room temperature",
+    "how_judged": "texture profile analysis of three strains"
+   },
+   "quote": "This indicates that the higher the ratio of absorbed water of the fruiting body, the softer its texture, and the lower its hardness, springiness, chewiness, and resilience. … Rehydration rate | 1: (11.21 ± 0.81 b) | 1: (13.26 ± 0.80 a) | 1: (14.54 ± 0.48 a)",
+   "locator": "Section 3.4.1 and Table 3"
+  },
+  {
+   "id": "yue-2026-heimuer/8808",
+   "field": "strain",
+   "value": "8808, a cultivar from Northeast China bred in 1988",
+   "record": {
+    "collection": "National Edible Mushroom Germplasm Resource Bank (Heilongjiang)",
+    "number": "HMCC50024",
+    "used_for": "parent strain in breeding; used in production for over 30 years"
+   },
+   "quote": "The A. heimuer strains “8808” (HMCC50024) and “HW15” (CGMCC8553) were both provided by the National Edible Mushroom Germplasm Resource Bank (Heilongjiang). … The 8808 strain is a traditional A. heimuer cultivar in Northeast China. It was bred in 1988",
+   "locator": "Section 2.1 and Introduction"
+  },
+  {
+   "id": "yue-2026-heimuer/hw15",
+   "field": "strain",
+   "value": "HW15, a late-maturing cultivar with single-shaped fruiting bodies, currently in use",
+   "record": {
+    "collection": "CGMCC number; supplied by the National Edible Mushroom Germplasm Resource Bank (Heilongjiang)",
+    "number": "CGMCC8553",
+    "used_for": "parent strain in breeding"
+   },
+   "quote": "The A. heimuer strains “8808” (HMCC50024) and “HW15” (CGMCC8553) were both provided by the National Edible Mushroom Germplasm Resource Bank (Heilongjiang). … “HW15” is currently in use, single-shaped, and has a high quality.",
+   "locator": "Section 2.1 and Introduction"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Table 3, texture profile numbers",
+   "why": "Hardness is printed as 2303 to 4321 N, which a jelly fungus cannot reach; the unit is almost certainly wrong and no test settings are given"
+  }
+ ]
+}

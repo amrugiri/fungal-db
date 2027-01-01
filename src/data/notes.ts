@@ -78,6 +78,8 @@ const DECISION: Record<string, string> = {
   "aesan-2019-eryngii/mycelium-novel": "Novel food", "aesan-2019-eryngii/mushroom-history": "History of use", "eu-de-pulmonarius-2025/mycelium-novel": "Novel food", "fda-grn-1220/ceased": "Review stopped",
   "codex-2013/tempe-standard": "Named in standard", "eu-fi-2022/not-novel": "Not novel", "eu-se-2022/not-novel": "Not novel", "mfds-schizophyllum-2026/dried": "Temporary", "mfds-schizophyllum-2026/liquid": "Temporary",
   "eu-nfc-09242/novel-food": "Novel, not authorised", "nhc-2014-10/new-food-ingredient": "Allowed", "wirasathien-2026/thai-limit": "Supplement limit", "cfr-172-896/approval": "Allowed, folic acid limit", "fsai-2022/not-novel": "Not novel", "us-cfr-173-130/enzyme": "Enzyme allowed",
+  "aesan-2019-coprinus/mycelium-novel": "Novel food", "aesan-2019-coprinus/fruiting-body-history": "History of use", "blv-2025/listed": "May be sold", "italy-1995-dpr376/fresh": "May be sold", "italy-1995-dpr376/preserved": "May be sold",
+  "acnfp-176-lactoglobulin/application": "Applied", "acnfp-2026/lactoglobulin-negative": "Negative draft", "fda-grn-1249/letter": "No questions letter", "fda-grn-863/letter": "No questions letter",
 };
 /* Long legal wording stays behind the source number; a cell holds only a short decision. */
 export const decision = (f: Fact) => { const own = String(f.record?.outcome_words ?? ""); return DECISION[f.id] ?? (own.length <= 40 ? own : ""); };
@@ -87,12 +89,16 @@ const SHORT: Record<string, string> = { "United States": "US", "European Union":
 /* Where a species is cleared as a protein food. Only called when the check found such a clearance. */
 export const cleared = (s: Species) => [...new Set(facts(s, "approval").map((f) => SHORT[place(f)] ?? place(f)))].join(", ");
 
+/* What a limited approval or product covers. Most are supplements or plain mushrooms; for some species it is a protein the mould makes. */
+const MAKES = ["trichoderma-reesei"];
+export const limited = (s: Species, step: "approved" | "on_sale") => (MAKES.includes(s.slug) ? "Only proteins it makes" : step === "approved" ? "Other uses only" : "Not as a protein food");
+
 /* What each safety finding is about, so findings on one hazard sit together. */
 const TOPIC: [RegExp, string][] = [
   [/agaritine$/, "Agaritine"], [/^fsc-2009-agaricus\/rat-test$/, "Rat test"], [/^liu-20(08|21|26).*(cadmium|strain-uptake|cap-stem|bioaccessible)/, "Cadmium"],
   [/^(fda-grn-829|frisvad-2019|lehmbeck-2025|desouza-2026|samson-2009|urquhart-2019|vandam-2024\/mycotoxins)/, "Mould toxins"], [/^(cdc-2023-enoki|fda-ia-25-21)/, "Listeria"], [/^fda-grn-945\/allergy/, "Allergy"], [/^nette-2026/, "Skin rash"],
   [/^lozy-2022/, "Rat feeding"], [/^acnfp-2026\/hazards/, "Open questions"], [/^(sprute-2021|walther-2019|xue-2025|jennessen-2005\/infection)/, "Infection"], [/^vagsholm-2026\/qps/, "EFSA list"], [/^aesan-2019\/mycelium-status/, "Mycelium"], [/^lavrijssen-2020/, "Spore allergy"], [/^vandam-2024\/peptide/, "Peptide toxins"], [/^(jennessen-2005|lackner-2011|eu-fi-2022)/, "Toxins"],
-  [/ustiloxin/, "Mould toxins"], [/not-for-children/, "Who should avoid it"], [/kidney/, "Supplements"], [/nucleic/, "Nucleic acids"], [/^(nordic-2012|trim-1999)|look-?alike/, "Poisonous look-alikes"], [/^veerabahu-2025/, "Invasive spread"],
+  [/ustiloxin/, "Mould toxins"], [/not-for-children/, "Who should avoid it"], [/kidney/, "Supplements"], [/nucleic/, "Nucleic acids"], [/^(nordic-2012|trim-1999)|look-?alike/, "Poisonous look-alikes"], [/^veerabahu-2025/, "Invasive spread"], [/bongkrekic/, "Bongkrekic acid poisoning"], [/^falandysz/, "Mercury"], [/young-only/, "When to eat it"], [/ageritin/, "Ageritin"], [/residues|pesticide/, "Pesticides"], [/paracelsin/, "Peptides"],
   // For facts not named above, the last word of the id says what they are about.
   [/mycotoxin/, "Mould toxins"], [/cadmium/, "Cadmium"], [/mercury|lead|arsenic|metal/, "Heavy metals"], [/infection/, "Infection"], [/allerg/, "Allergy"], [/toxin|toxic/, "Toxins"],
 ];

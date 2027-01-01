@@ -1,0 +1,19 @@
+{
+  "reader": "verifier (second reader), 2027-01-01",
+  "read_at": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1995-07-14;376",
+  "sets": {},
+  "facts": {
+    "italy-1995-dpr376/fresh": {
+      "found": true,
+      "value": "Agrocybe aegerita (Pholiota aegerita) is no. 47 in Annex I, the fresh wild and cultivated species whose sale is permitted",
+      "quote": "È consentita la commercializzazione delle specie di funghi freschi spontanei e coltivati, elencate all'allegato I. [...] 47) Agrocybe aegerita (Pholiota aegerita);",
+      "agrees": true
+    },
+    "italy-1995-dpr376/preserved": {
+      "found": true,
+      "value": "Agrocybe aegerita (Pholiota aegerita) is no. 37 in Annex II, the species that may be preserved in oil, vinegar or brine, frozen, deep-frozen or otherwise prepared",
+      "quote": "I funghi delle specie elencate nell'allegato II possono essere conservati sott'olio, sott'aceto, in salamoia, congelati, surgelati o altrimenti preparati. [...] 37) Agrocybe aegerita (Pholiota aegerita);",
+      "agrees": true
+    }
+  }
+}

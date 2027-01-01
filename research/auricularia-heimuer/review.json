@@ -1,0 +1,116 @@
+{
+  "rejected": {
+    "lu-2023-heimuer/texture-mean#resilience": "The paper gives no unit or definition. Resilience is normally the share of energy a sample gives back, which cannot pass 1, yet these values run up to 1.67.",
+    "lu-2023-heimuer/texture-range#resilience": "The paper gives no unit or definition. Resilience is normally the share of energy a sample gives back, which cannot pass 1, yet these values run up to 1.67.",
+    "wang-2019-auricularia/noodles-0#sodium": "The paper says the plain noodles were only flour and water, yet prints 1200 mg of sodium per 100 g for them. Salt must have been added or the column is wrong, so the sodium values say nothing about wood ear.",
+    "wang-2019-auricularia/noodles-10#sodium": "The paper says the plain noodles were only flour and water, yet prints 1200 mg of sodium per 100 g for them. Salt must have been added or the column is wrong, so the sodium values say nothing about wood ear.",
+    "wang-2019-auricularia/noodles-0-amino#total_essential": "The printed total, 2083.80, does not match the seven amino acids above it, which add up to 2153.80."
+  },
+  "cautions": {
+    "kadnikova-2015/composition": {
+      "note": "Measured on dried wood ear, which takes up many times its weight in water before it is eaten, and the shop sample was sold under an older name without a species test. The publisher is on an unofficial list of questionable journals, and its DOI does not work, so treat this with care."
+    },
+    "kadnikova-2015/energy": {
+      "note": "This is for fully dry wood ear, so the soaked food has far less energy per 100 g."
+    },
+    "kadnikova-2015/moisture": {
+      "note": "This is the water in the dried fungus as bought, not in soaked wood ear."
+    },
+    "kadnikova-2015/amino-acids": {
+      "note": "The printed total leaves out proline, tryptophan was not measured, and the values are for dried wood ear from a shop, with no species test. The publisher is on an unofficial list of questionable journals, and its DOI does not work, so treat this with care."
+    },
+    "kadnikova-2015/limiting": {
+      "note": "The paper gives no scores, and tryptophan was not measured, so it could also be limiting. The publisher is on an unofficial list of questionable journals, and its DOI does not work, so treat this with care."
+    },
+    "hao-2022-auricularia/sawdust-4-0": {
+      "note": "Measured on dried wood ear, not the soaked food, and the strain was named Auricularia auricula without a species test."
+    },
+    "hao-2022-auricularia/walnut-1-3": {
+      "note": "Measured on dried wood ear, not the soaked food, and the strain was named Auricularia auricula without a species test."
+    },
+    "hao-2022-auricularia/sawdust-4-0-moisture": {
+      "note": "The protein and minerals from this study are for the dried fungus, so they must not be read together with this water content."
+    },
+    "hao-2022-auricularia/walnut-1-3-moisture": {
+      "note": "The protein and minerals from this study are for the dried fungus, so they must not be read together with this water content."
+    },
+    "lu-2023-heimuer/texture-mean": {
+      "note": "These are experimental breeding crosses, soaked but not cooked, and not wood ear as sold."
+    },
+    "lu-2023-heimuer/texture-range": {
+      "note": "These are experimental breeding crosses, soaked but not cooked, and not wood ear as sold."
+    },
+    "wang-2022-heimuer/tensile": {
+      "note": "Five raw, freshly picked strips of one cultivar, with no other food tested for comparison."
+    },
+    "wang-2022-heimuer/common-name": {
+      "note": "These names are also used for other Auricularia species."
+    },
+    "wang-2019-auricularia/noodles": {
+      "note": "These are wheat noodles with at most a quarter wood ear powder, and protein did not rise, so they are not a protein food.",
+      "ladder": false
+    },
+    "wang-2019-auricularia/sensory-0": {
+      "note": "These are plain wheat noodles without wood ear, shown only for comparison."
+    },
+    "wang-2019-auricularia/sensory-5": {
+      "note": "The noodles are mostly wheat, and the score adds up seven separate marks, so it does not show what the tasters liked or disliked."
+    },
+    "wang-2019-auricularia/sensory-15": {
+      "note": "The noodles are mostly wheat, and the score adds up seven separate marks, so it does not show what the tasters liked or disliked."
+    },
+    "wang-2019-auricularia/sensory-20": {
+      "note": "The noodles are mostly wheat, and the score adds up seven separate marks, so it does not show what the tasters liked or disliked."
+    },
+    "wang-2019-auricularia/sensory-25": {
+      "note": "The noodles are mostly wheat, and the score adds up seven separate marks, so it does not show what the tasters liked or disliked."
+    },
+    "wang-2019-auricularia/sensory-10": {
+      "note": "The noodles are 90 % wheat flour, and their small lead over plain noodles (80.39 against 79.29) is not statistically significant."
+    },
+    "wang-2019-auricularia/noodles-10": {
+      "note": "These are dried, uncooked noodles made with 90 % wheat flour, so most of the protein comes from wheat, and it is no higher than in plain noodles."
+    },
+    "wang-2019-auricularia/noodles-0": {
+      "note": "These are plain wheat noodles without wood ear, shown only for comparison."
+    },
+    "wang-2019-auricularia/noodles-10-amino": {
+      "note": "The noodles are made with 90 % wheat flour, so these are mostly the amino acids of wheat, not of wood ear."
+    },
+    "wang-2019-auricularia/noodles-0-amino": {
+      "note": "These are plain wheat noodles without wood ear, and one of the essential amino acids or their printed total is wrong, because they do not add up."
+    },
+    "yue-2026-heimuer/soaking": {
+      "note": "Only three strains were compared, and two of them did not clearly differ from each other."
+    },
+    "yue-2026-heimuer/8808": {
+      "note": "The paper says this cultivar is gradually being withdrawn from production because of its shape."
+    },
+    "zhang-2023-bongkrekic/outbreaks": {
+      "note": "The toxin is made by bacteria that can grow in the food, not by the fungus, and the paper uses an older name without a species test."
+    },
+    "cfs-hk-2024-bongkrekic/long-soaking": {
+      "note": "This is not a safe limit: the same page warns about leaving the fungus at room temperature for more than a day."
+    },
+    "clearsource-wood-ear/dried": {
+      "note": "This is plain dried wood ear sold as an ingredient, not a protein food, and the seller uses an older name that does not prove the species.",
+      "ladder": false
+    }
+  },
+  "notes": [
+    "Species names. Wu 2021 says the cultivated Chinese Heimuer was wrongly called A. auricula-judae and is A. heimuer, but also that A. villosula is grown in China and sold as A. heimuer. An older name on a Chinese cultivated sample is therefore good but not certain support. All seven older-name sources stay.",
+    "Support by source. Strongest: wang-2022-heimuer, because Wu 2021 lists a strain called Heishan under A. heimuer (same name, not proven to be the same culture). Good: wang-2019-auricularia, which separates 黑木耳 from 毛木耳 and buys it in Heilongjiang. Fair: kadnikova-2015 (Harbin shop, described as cultivated). Weaker: hao-2022-auricularia (Guizhou) and clearsource-wood-ear (Yunnan), which give no DNA or spore evidence. The two bongkrekic acid sources concern the food, whichever species it was.",
+    "Protein factor. kadnikova-2015 uses 6.25 (12.5 g/100 g dry), hao-2022-auricularia uses 4.38 (9.82 and 9.76 %). The factor alone can explain the gap, so the papers do not disagree. wang-2019-auricularia does not print a factor for the noodles.",
+    "kadnikova-2015 amino acids. The 16 values without proline add up to exactly 75.83 mg/g, the printed total; with proline they add up to 81.63. The essential total, 26.35, counts cysteine and tyrosine but not histidine. The amino acids come to well under the 12.5 g/100 g crude protein, which fits with nitrogen times 6.25 reading high.",
+    "kadnikova-2015 limiting amino acids. The paper cites FAO/WHO 1991 but prints neither the pattern nor any score. Our own check, never to be published, agrees that methionine plus cysteine is lowest and isoleucine next; lysine and leucine are also below the 1991 pattern if the 12.5 g crude protein is the base.",
+    "kadnikova-2015 publisher. SciEP is on an unofficial list of questionable publishers, the DOI is not registered, and the paper's mineral table contradicts its own ash. Its proximate values and amino acids are plausible and consistent with each other, so they stay, but it is the only amino acid source for the fungus itself. A second source is worth finding.",
+    "hao-2022-auricularia. The tables do not print the basis. Section 2 says samples were dried to constant weight before analysis unless stated, which settles protein, fat and minerals as dry. Moisture near 89 % can only be the undried fungus.",
+    "lu-2023-heimuer. The mapping lines were crossed with a line from a wild strain, A184, before fruiting, so the fruiting bodies are not simply Qihei No. 1 crossed with Qihei No. 2. Resilience was rejected; yue-2026-heimuer reports 0.16 to 0.39 for the same property. The units of gumminess and chewiness are not stated.",
+    "wang-2022-heimuer. Section 2 gives a loading speed of 15 mm/min for the leaf tensile test; the record was corrected. The printed standard deviation of the modulus (0.070) does not fit the five values, but both means do.",
+    "wang-2019-auricularia protein. The abstract says protein rose significantly. Table 8 shows 10.98 against 11.02 with no mark of significance, so for wood ear (黑木耳) noodles the abstract is wrong.",
+    "wang-2019-auricularia amino acids. The control's seven essential amino acids add up to 2153.80, not 2083.80. The paper's claim of an 8.85 % rise rests on the lower figure and must not be quoted. The ten non-essential values do add up to their printed total.",
+    "wang-2019-auricularia scores. Plain noodles scored 79.29 in the wood ear series and 78.07 in the A. polytricha series, a gap as large as the lead claimed for 10 % wood ear. Energy was measured by burning the sample, so it is not the usual label energy.",
+    "yue-2026-heimuer. HW15 and R33 share a significance letter for water uptake, hardness, springiness, chewiness and resilience, so the trend rests mainly on 8808 against the other two.",
+    "Ladder. Composition is proven. Tested is limited: the only food study is wheat noodles. Approved has no source. On sale is limited: a plain dried ingredient. The citation check read it as sold out, but those words are hidden template text: the shop's own product data listed both sizes as available on 2027-01-01."
+  ]
+}

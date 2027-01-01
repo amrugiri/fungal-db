@@ -1,0 +1,39 @@
+{
+  "reader": "verifier (blind second reading)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13514120/fullTextXML",
+  "sets": {},
+  "facts": {
+    "yue-2026-heimuer/soaking": {
+      "found": true,
+      "value": "The more water the fruiting body absorbed, the softer it was and the lower its hardness, springiness, chewiness and resilience; soaked weight to dry weight was 11.21, 13.26 and 14.54 in three strains after 6 h at room temperature",
+      "record": {
+        "material": "fruiting bodies of strains 8808, HW15 and hybrid R33, water uptake after soaking 6 h at room temperature",
+        "how_judged": "texture profile analysis (TPA) by instrument, and rehydration ratio"
+      },
+      "quote": "This indicates that the higher the ratio of absorbed water of the fruiting body, the softer its texture, and the lower its hardness, springiness, chewiness, and resilience. … Rehydration rate | 1: (11.21 ± 0.81 b) | 1: (13.26 ± 0.80 a) | 1: (14.54 ± 0.48 a)",
+      "agrees": true
+    },
+    "yue-2026-heimuer/8808": {
+      "found": true,
+      "value": "8808 (HMCC50024), a traditional cultivar in Northeast China, bred in 1988, in production for over 30 years; parental strain here",
+      "record": {
+        "collection": "National Edible Mushroom Germplasm Resource Bank (Heilongjiang)",
+        "number": "HMCC50024",
+        "used_for": "cultivation for over 30 years; parental strain for protoplast fusion"
+      },
+      "quote": "The A. heimuer strains “8808” (HMCC50024) and “HW15” (CGMCC8553) were both provided by the National Edible Mushroom Germplasm Resource Bank (Heilongjiang). … The 8808 strain is a traditional A. heimuer cultivar in Northeast China. It was bred in 1988",
+      "agrees": true
+    },
+    "yue-2026-heimuer/hw15": {
+      "found": true,
+      "value": "HW15 (CGMCC8553), late-maturing, single-shaped, currently in use; parental strain here",
+      "record": {
+        "collection": "CGMCC (number prefix); provided by the National Edible Mushroom Germplasm Resource Bank (Heilongjiang)",
+        "number": "CGMCC8553",
+        "used_for": "cultivation; parental strain for protoplast fusion"
+      },
+      "quote": "The A. heimuer strains “8808” (HMCC50024) and “HW15” (CGMCC8553) were both provided by the National Edible Mushroom Germplasm Resource Bank (Heilongjiang). … “HW15” is currently in use, single-shaped, and has a high quality.",
+      "agrees": true
+    }
+  }
+}

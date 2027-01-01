@@ -1,0 +1,49 @@
+{
+  "reader": "verifier (second reader), 2027-01-01",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7541202/fullTextXML",
+  "sets": {},
+  "facts": {
+    "frings-2020/name": {
+      "found": true,
+      "value": "Cyclocybe aegerita (V. Brig.) Vizzini, given as the currently valid name",
+      "quote": "its currently valid name being Cyclocybe aegerita (V. Brig.) Vizzini",
+      "agrees": true
+    },
+    "frings-2020/synonym": {
+      "found": true,
+      "value": "Agrocybe aegerita (V. Brig.) Singer",
+      "quote": "The Black Poplar Mushroom Cyclocybe aegerita (V. Brig.) Vizzini (synonym: Agrocybe aegerita (V. Brig.) Singer)",
+      "agrees": true
+    },
+    "frings-2020/common": {
+      "found": true,
+      "value": "Black Poplar Mushroom",
+      "quote": "The Black Poplar Mushroom Cyclocybe aegerita (V. Brig.) Vizzini (synonym: Agrocybe aegerita (V. Brig.) Singer)",
+      "agrees": true
+    },
+    "frings-2020/asian-strains": {
+      "found": true,
+      "value": "The Asian strains form a clearly separate monophylum from the European C. aegerita, preliminarily called Cyclocybe chaxingu agg., which may comprise several species (species complex)",
+      "quote": "We propose to delimit these Asian strains from the European C. aegerita as a clearly separate monophylum, preliminarily referred to as Cyclocybe chaxingu agg., which may comprise several species (species complex).",
+      "agrees": true
+    },
+    "frings-2020/size": {
+      "found": true,
+      "value": "European strains tend to form more basidiomes, with smaller caps and shorter stipes; Asian strains (and C. parasitica) tend to form larger ones with relatively big caps and long stipes",
+      "quote": "strains from the Asian clade and C. parasitica tend to form larger basidiomes with relatively big caps and long stipes and strains from the European clade exhibit a more variable fruiting productivity with the tendency to form more basidiomes, with smaller caps and shorter stipes",
+      "agrees": true
+    },
+    "frings-2020/aae-3": {
+      "found": true,
+      "value": "C. aegerita AAE-3, genome-sequenced and fruited in this study; source Sylvan Inc. (Horst, Netherlands); parent strain 4022 reportedly isolated in Italy in the 1970s",
+      "quote": "Cyclocybe aegerita AAE-3 | Parent strain C. aegerita 4022 reportedly isolated from Buxus sempervirens L. in Italy, 1970s (C. Chevalier, personal communication) | Sylvan Inc. (Horst, Netherlands)",
+      "agrees": true
+    },
+    "frings-2020/dsm-22459": {
+      "found": true,
+      "value": "Cyclocybe sp. DSM 22459, isolated from straw in Jena, East Germany; falls in the Asian lineage and seems to be a species of its own; prototypical producer of wild-type peroxygenase",
+      "quote": "It clearly separates from its second lineage made up by strains from Asia (except for the East German straw heap isolate Cyclocybe sp. DSM 22459 that seems to represent a species of its own to be described in the future).",
+      "agrees": true
+    }
+  }
+}

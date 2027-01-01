@@ -1,0 +1,200 @@
+{
+ "source": {
+  "id": "adhikari-2022",
+  "kind": "journal",
+  "authors": "Adhikari B, Humagain B, Pradhananga M",
+  "year": 2022,
+  "title": "Study on the Dehydration Properties of Mushroom (Calocybe indica) under Different Pretreatment Conditions and Drying Mechanisms",
+  "venue": "Tribhuvan University Journal of Food Science and Technology 1: 38-45",
+  "doi": "10.3126/tujfst.v1i1.49935",
+  "url": "https://doi.org/10.3126/tujfst.v1i1.49935",
+  "access": "full_text",
+  "read_at": "https://www.nepjol.info/index.php/tujfst/article/download/49935/37208",
+  "funding": null
+ },
+ "sets": [
+  {
+   "id": "adhikari-2022/fresh",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "fresh_weight",
+   "locator": "Results, 'Proximate composition of fresh milky white mushroom' (text above Table 1)",
+   "record": {
+    "strain_or_product": "Calocybe indica, strain not stated, bought in Morang district, Nepal, raw",
+    "protein_method": "crude protein, method of Ranganna (1986)",
+    "nitrogen_factor": "not stated"
+   },
+   "rows": [
+    {
+     "key": "moisture",
+     "value": 85.6,
+     "unit": "g/100 g",
+     "quote": "The moisture content, crude protein, crude fat, crude fibre, total ash and carbohydrate content of raw milky white mushroom was found to be 85.6, 3.12, 1.02, 1.28, 1.24 and 7.73 g/100 g of fresh edible portion"
+    },
+    {
+     "key": "protein",
+     "value": 3.12,
+     "unit": "g/100 g",
+     "quote": "The moisture content, crude protein, crude fat, crude fibre, total ash and carbohydrate content of raw milky white mushroom was found to be 85.6, 3.12, 1.02, 1.28, 1.24 and 7.73 g/100 g of fresh edible portion"
+    },
+    {
+     "key": "fat",
+     "value": 1.02,
+     "unit": "g/100 g",
+     "quote": "The moisture content, crude protein, crude fat, crude fibre, total ash and carbohydrate content of raw milky white mushroom was found to be 85.6, 3.12, 1.02, 1.28, 1.24 and 7.73 g/100 g of fresh edible portion"
+    },
+    {
+     "key": "fibre",
+     "value": 1.28,
+     "unit": "g/100 g",
+     "quote": "The moisture content, crude protein, crude fat, crude fibre, total ash and carbohydrate content of raw milky white mushroom was found to be 85.6, 3.12, 1.02, 1.28, 1.24 and 7.73 g/100 g of fresh edible portion"
+    },
+    {
+     "key": "ash",
+     "value": 1.24,
+     "unit": "g/100 g",
+     "quote": "The moisture content, crude protein, crude fat, crude fibre, total ash and carbohydrate content of raw milky white mushroom was found to be 85.6, 3.12, 1.02, 1.28, 1.24 and 7.73 g/100 g of fresh edible portion"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 7.73,
+     "unit": "g/100 g",
+     "quote": "The moisture content, crude protein, crude fat, crude fibre, total ash and carbohydrate content of raw milky white mushroom was found to be 85.6, 3.12, 1.02, 1.28, 1.24 and 7.73 g/100 g of fresh edible portion"
+    }
+   ]
+  },
+  {
+   "id": "adhikari-2022/cabinet-dried",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 2, cabinet drying, column A (no pretreatment)",
+   "record": {
+    "strain_or_product": "Calocybe indica, strain not stated, bought in Morang district, Nepal, cabinet-dried at 60 °C with no pretreatment",
+    "protein_method": "crude protein, method of Ranganna (1986)",
+    "nitrogen_factor": "not stated"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 22.85,
+     "unit": "g/100 g",
+     "sd": 0.14,
+     "quote": "Crude protein 22.85 ± 0.140a 21.19 ± 0.160b 23.17 ± 0.075c 21.583 ± 0.245d"
+    },
+    {
+     "key": "fat",
+     "value": 4.81,
+     "unit": "g/100 g",
+     "sd": 0.273,
+     "quote": "Crude fat 4.81 ± 0.273a 3.99 ± 0.025b 5.01 ± 0.115a 4.32 ± 0.237b"
+    },
+    {
+     "key": "fibre",
+     "value": 13.16,
+     "unit": "g/100 g",
+     "sd": 0.04,
+     "quote": "Crude fibre 13.16 ± 0.040a 12.82 ± 0.078b 13.62 ± 0.230c 13.04 ± 0.086ab"
+    },
+    {
+     "key": "ash",
+     "value": 8.01,
+     "unit": "g/100 g",
+     "sd": 0.458,
+     "quote": "Total ash 8.01 ± 0.458a 9.94 ± 0.064b 6.26 ± 0.056c 7.55 ± 0.087d"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 51.17,
+     "unit": "g/100 g",
+     "sd": 0.136,
+     "quote": "Carbohydrate 51.17 ± 0.136a 52.36 ± 0.280b 51.94 ± 0.142c 53.52 ± 0.030d"
+    }
+   ]
+  },
+  {
+   "id": "adhikari-2022/solar-dried",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 2, solar drying, column A (no pretreatment)",
+   "record": {
+    "strain_or_product": "Calocybe indica, strain not stated, bought in Morang district, Nepal, solar-dried at 40 °C with no pretreatment",
+    "protein_method": "crude protein, method of Ranganna (1986)",
+    "nitrogen_factor": "not stated"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 21.52,
+     "unit": "g/100 g",
+     "sd": 0.13,
+     "quote": "Crude protein 21.52 ± 0.130a 20.85 ± 0.315b 22.57 ± 0.265c 21.15 ± 0.055ab"
+    },
+    {
+     "key": "fat",
+     "value": 4.14,
+     "unit": "g/100 g",
+     "sd": 0.065,
+     "quote": "Crude fat 4.14 ± 0.065a 3.51 ± 0.560b 4.47 ± 0.191a 4.07 ± 0.056a"
+    },
+    {
+     "key": "fibre",
+     "value": 12.44,
+     "unit": "g/100 g",
+     "sd": 0.12,
+     "quote": "Crude fibre 12.44 ± 0.120a 12.04 ± 0.072b 13.11 ± 0.119c 12.19 ± 0.060b"
+    },
+    {
+     "key": "ash",
+     "value": 10.66,
+     "unit": "g/100 g",
+     "sd": 0.202,
+     "quote": "Total ash 10.66 ± 0.202ac 11.05 ± 0.197a 8.53 ± 0.290b 10.27 ± 0.270c"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 51.24,
+     "unit": "g/100 g",
+     "sd": 0.1,
+     "quote": "Carbohydrate 51.24 ± 0.100a 52.32 ± 0.094b 51.64 ± 0.140c 52.55 ± 0.317d"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "adhikari-2022/common-name",
+   "field": "common_name",
+   "value": "Milky white mushroom",
+   "record": {},
+   "quote": "One of the potential edible mushroom varieties is milky white mushroom",
+   "locator": "Introduction, paragraph 1"
+  },
+  {
+   "id": "adhikari-2022/rehydration",
+   "field": "production",
+   "value": "Untreated pieces dried at 60 °C weighed 2.87 times their dried weight after soaking in water at 45 °C for 60 minutes.",
+   "record": {
+    "form": "dried pieces of the fruiting body",
+    "process": "cabinet drying at 60 °C, then soaking at 45 °C for 60 min"
+   },
+   "quote": "Cabinet drying Fresh 2.87 ± 0.023c 0.43 ± 0.003c 66.46 ± 0.265c",
+   "locator": "Table 3, cabinet drying, fresh; soaking method in 'Determination of rehydration ratio'"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Table 2, sun drying",
+   "why": "Two of its ash values repeat the cabinet-dried ones (6.26 and 7.55), and those columns add up to only 97.8 and 96.6, so the rows look copied in error."
+  },
+  {
+   "what": "Table 2, moisture rows",
+   "why": "Water left in the dried pieces; the other rows add up to 100 without it, so it is not part of the dry-weight set."
+  },
+  {
+   "what": "Blanched and sulfited samples",
+   "why": "Pretreated before drying; the untreated samples are the ones to compare with other papers."
+  }
+ ]
+}

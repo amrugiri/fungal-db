@@ -1,0 +1,127 @@
+{
+ "source": {
+  "id": "stilinovic-2020",
+  "kind": "journal",
+  "authors": "Stilinović N, Čapo I, Vukmirović S, Rašković A, Tomas A, Popović M, Sabo A",
+  "year": 2020,
+  "title": "Chemical composition, nutritional profile and in vivo antioxidant properties of the cultivated mushroom Coprinus comatus",
+  "venue": "Royal Society Open Science 7, 200900",
+  "doi": "10.1098/rsos.200900",
+  "url": "https://doi.org/10.1098/rsos.200900",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7540769/fullTextXML",
+  "funding": "Ministry of Education, Science and Technological Development of the Republic of Serbia (41012 and 172050)"
+ },
+ "sets": [
+  {
+   "id": "stilinovic-2020/dry",
+   "kind": "composition",
+   "material": "commercial_product",
+   "basis": "dry_weight",
+   "locator": "Table 1",
+   "record": {
+    "strain_or_product": "commercial preparation of whole cultivated mushrooms, freeze-dried and powdered (100%), sold in Serbian pharmacies as a food supplement",
+    "protein_method": "Kjeldahl, AOAC 950.36",
+    "nitrogen_factor": "6.25"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 23.07,
+     "unit": "g/100 g",
+     "sd": 0.28,
+     "quote": "proteins (g/100 g d.m.) | 23.07 ± 0.28"
+    },
+    {
+     "key": "fat",
+     "value": 2.04,
+     "unit": "g/100 g",
+     "sd": 0.03,
+     "quote": "fat (g/100 g d.m.) | 2.04 ± 0.03"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 40.42,
+     "unit": "g/100 g",
+     "sd": 0.48,
+     "quote": "carbohydrates (g/100 g d.m.) | 40.42 ± 0.48"
+    },
+    {
+     "key": "fibre",
+     "value": 21.13,
+     "unit": "g/100 g",
+     "sd": 0.34,
+     "quote": "dietary fibre (g/100 g d.m.) | 21.13 ± 0.34"
+    },
+    {
+     "key": "ash",
+     "value": 13.24,
+     "unit": "g/100 g",
+     "sd": 0.19,
+     "quote": "ash (g/100 g d.m.)a | 13.24 ± 0.19"
+    }
+   ]
+  },
+  {
+   "id": "stilinovic-2020/minerals",
+   "kind": "composition",
+   "material": "commercial_product",
+   "basis": "dry_weight",
+   "locator": "Table 2, concentration column",
+   "record": {
+    "strain_or_product": "commercial preparation of whole cultivated mushrooms, freeze-dried and powdered (100%), sold in Serbian pharmacies as a food supplement",
+    "protein_method": "not applicable",
+    "nitrogen_factor": "not applicable"
+   },
+   "rows": [
+    {
+     "key": "iron",
+     "value": 1471,
+     "unit": "mg kg−1 d.w.",
+     "sd": 51.32,
+     "quote": "Fe | 1471 ± 51.32"
+    },
+    {
+     "key": "magnesium",
+     "value": 1334,
+     "unit": "mg kg−1 d.w.",
+     "sd": 47.69,
+     "quote": "Mg | 1334 ± 47.69"
+    },
+    {
+     "key": "zinc",
+     "value": 31.73,
+     "unit": "mg kg−1 d.w.",
+     "sd": 1.92,
+     "quote": "Zn | 31.73 ± 1.92"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "stilinovic-2020/metals",
+   "field": "safety_note",
+   "value": "In one cultivated, powdered product, lead was 0.172, cadmium 0.14, mercury 0.019 and arsenic 0.38 mg per kg of dry weight. The authors found none of them above the FAO/WHO limits.",
+   "record": {
+    "material": "commercial powder of cultivated mushrooms"
+   },
+   "quote": "Pb | 0.172 ± 0.04 | 0.005 ± 0.001 (0.33 of PTWI)b [...] Cd | 0.14 ± 0.08 [...] Hg | 0.019 ± 0.00 [...] As | 0.38 ± 0.03 [...] none of the toxic metal concentrations (Pb, Cd, Hg and As) nor PTWI exceeded the statutory limits set by FAO/WHO",
+   "locator": "Table 2 and section 3.1.2"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Moisture (8.63) and energy (272.32 kcal/100 g)",
+   "why": "Moisture belongs to the powder as sold and energy prints no basis, so neither fits the dry-weight set."
+  },
+  {
+   "what": "Copper, selenium, fatty acids, phenolics",
+   "why": "No key in data/fields.json."
+  },
+  {
+   "what": "Rat liver results",
+   "why": "Health effects are out of scope."
+  }
+ ]
+}

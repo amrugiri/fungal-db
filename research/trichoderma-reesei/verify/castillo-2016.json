@@ -1,0 +1,43 @@
+{
+  "reader": "claude-opus-5-6, verifier (fresh context, third reading)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5117618/fullTextXML",
+  "sets": {
+    "castillo-2016/mycelium-dry": {
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "T. reesei VTT D-00775 Δmus53, grown in bioreactors on minimal medium with cellobiose; mycelium sampled at 40 h; three replicate cultures",
+        "protein_method": "Cellular protein by a copper assay: NaOH at boiling, CuSO4 added, absorbance at 555 nm against standard protein solutions",
+        "nitrogen_factor": "not stated (not a nitrogen method)"
+      },
+      "rows": {
+        "protein": {
+          "value": 45.1,
+          "unit": "% (w/w)",
+          "quote": "Proteins | 45.100 a"
+        },
+        "carbohydrate": {
+          "value": 23.19,
+          "unit": "% (w/w)",
+          "quote": "Carbohydrates | 23.190 a"
+        },
+        "rna": {
+          "value": 6.122,
+          "unit": "% (w/w)",
+          "quote": "RNA | 6.122 a b"
+        },
+        "fat": {
+          "value": 4.176,
+          "unit": "% (w/w)",
+          "quote": "Lipids | 4.176 g"
+        },
+        "ergosterol": {
+          "value": 0.278,
+          "unit": "% (w/w)",
+          "quote": "Ergosterol | 0.278a"
+        }
+      }
+    }
+  },
+  "facts": {}
+}

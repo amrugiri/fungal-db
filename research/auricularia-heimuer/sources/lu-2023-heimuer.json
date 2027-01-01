@@ -1,0 +1,152 @@
+{
+ "source": {
+  "id": "lu-2023-heimuer",
+  "kind": "journal",
+  "authors": "Lu J, Fang M, Yao F, Lu L, Ma X, Meng J, Shao K",
+  "year": 2023,
+  "title": "Improved Genetic Map and Localization of Quantitative Trait Loci for Quality Traits in Auricularia heimuer",
+  "venue": "Horticulturae",
+  "doi": "10.3390/horticulturae9070763",
+  "url": "https://doi.org/10.3390/horticulturae9070763",
+  "access": "full_text",
+  "read_at": "https://www.mdpi.com/2311-7524/9/7/763/htm",
+  "funding": "China Agriculture Research System (CARS-20); Guizhou Key Laboratory of Edible Fungi Breeding; Jilin Provincial Department of Education"
+ },
+ "sets": [
+  {
+   "id": "lu-2023-heimuer/texture-mean",
+   "kind": "texture",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 3, column Mean; units in section 3.3 text; settings in section 2.9",
+   "record": {
+    "preparation": "dried fruiting bodies of test crosses of a mapping population, soaked in clean water for 12 h, cut to 2 × 1 cm",
+    "instrument": "texture meter, model not stated",
+    "test_settings": "probe P5; pretest 1 mm/s, test 2 mm/s, post-test 1 mm/s; distance 2 mm; trigger 5 g; three replicates of each strain",
+    "comparison_samples": "the test crosses against each other"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 728.24,
+     "unit": "g",
+     "quote": "Hardness | 728.24 ± 20.83 | 190.44–1380.36 … with a distribution range of 190.44–1380.36 g"
+    },
+    {
+     "key": "springiness",
+     "value": 0.87,
+     "unit": "not stated",
+     "quote": "Springiness | 0.87 ± 0 | 0.74–0.95"
+    },
+    {
+     "key": "cohesiveness",
+     "value": 0.75,
+     "unit": "not stated",
+     "quote": "Cohesiveness | 0.75 ± 0.01 | 0.49–0.94"
+    },
+    {
+     "key": "gumminess",
+     "value": 521,
+     "unit": "not stated",
+     "quote": "Gumminess | 521 ± 17.36 | 137.40–1093.77"
+    },
+    {
+     "key": "chewiness",
+     "value": 455.33,
+     "unit": "not stated",
+     "quote": "Chewiness | 455.33 ± 15.41 | 105.96–995.82"
+    },
+    {
+     "key": "resilience",
+     "value": 1,
+     "unit": "not stated",
+     "quote": "Resilience | 1 ± 0.03 | 0.33–1.67"
+    }
+   ]
+  },
+  {
+   "id": "lu-2023-heimuer/texture-range",
+   "kind": "texture",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 3, column Scope (lowest to highest strain); settings in section 2.9",
+   "record": {
+    "preparation": "dried fruiting bodies of test crosses of a mapping population, soaked in clean water for 12 h, cut to 2 × 1 cm",
+    "instrument": "texture meter, model not stated",
+    "test_settings": "probe P5; pretest 1 mm/s, test 2 mm/s, post-test 1 mm/s; distance 2 mm; trigger 5 g; three replicates of each strain",
+    "comparison_samples": "the test crosses against each other"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "min": 190.44,
+     "max": 1380.36,
+     "unit": "g",
+     "quote": "Hardness | 728.24 ± 20.83 | 190.44–1380.36 … with a distribution range of 190.44–1380.36 g"
+    },
+    {
+     "key": "springiness",
+     "min": 0.74,
+     "max": 0.95,
+     "unit": "not stated",
+     "quote": "Springiness | 0.87 ± 0 | 0.74–0.95"
+    },
+    {
+     "key": "cohesiveness",
+     "min": 0.49,
+     "max": 0.94,
+     "unit": "not stated",
+     "quote": "Cohesiveness | 0.75 ± 0.01 | 0.49–0.94"
+    },
+    {
+     "key": "gumminess",
+     "min": 137.4,
+     "max": 1093.77,
+     "unit": "not stated",
+     "quote": "Gumminess | 521 ± 17.36 | 137.40–1093.77"
+    },
+    {
+     "key": "chewiness",
+     "min": 105.96,
+     "max": 995.82,
+     "unit": "not stated",
+     "quote": "Chewiness | 455.33 ± 15.41 | 105.96–995.82"
+    },
+    {
+     "key": "resilience",
+     "min": 0.33,
+     "max": 1.67,
+     "unit": "not stated",
+     "quote": "Resilience | 1 ± 0.03 | 0.33–1.67"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "lu-2023-heimuer/qihei-1",
+   "field": "strain",
+   "value": "Qihei No. 1 (A14), widely cultivated in China",
+   "record": {
+    "collection": "Jilin Agricultural University, Changchun, China",
+    "number": "A14",
+    "used_for": "source of a single-nucleus line used to make the mapping population"
+   },
+   "quote": "Strains A14 (Qihei No. 1, Jilin Agricultural University, Changchun, China) and A18 (Qihei No. 2, Jilin Agricultural University, Changchun, China), which show significant differences in quality traits, are widely cultivated strains in China.",
+   "locator": "Section 2.1"
+  },
+  {
+   "id": "lu-2023-heimuer/qihei-2",
+   "field": "strain",
+   "value": "Qihei No. 2 (A18), widely cultivated in China",
+   "record": {
+    "collection": "Jilin Agricultural University, Changchun, China",
+    "number": "A18",
+    "used_for": "source of a single-nucleus line used to make the mapping population"
+   },
+   "quote": "Strains A14 (Qihei No. 1, Jilin Agricultural University, Changchun, China) and A18 (Qihei No. 2, Jilin Agricultural University, Changchun, China), which show significant differences in quality traits, are widely cultivated strains in China.",
+   "locator": "Section 2.1"
+  }
+ ],
+ "rejected": []
+}

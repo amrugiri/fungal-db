@@ -1,0 +1,19 @@
+{
+  "id": "wang-2019-auricularia",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": true,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "PROBLEM: Crossref does not hold DOI 10.7506/spkx1002-6630-20190608-079 (API returns 404; a Crossref title search did not find it). doi.org/doiRA lists ISTIC as registration agency for prefix 10.7506. The DOI does resolve at doi.org, redirecting to the journal's own page https://www.spkx.net.cn/CN/10.7506/spkx1002-6630-20190608-079 (HTTP 200).",
+    "Journal page matches: 食品科学 (Food Science) 2019, Vol. 40, Issue 21, pp 43-50; English title 'Effects of Auricularia Powder on Dough Rheological Properties and Noodle Quality Characteristics'; first author Wang Dan (王丹); published 2019-11-15. The record's read_at HTML page (2019-40-21-007.shtml) is live.",
+    "Retraction status: Crossref could not be used. No retraction, correction or concern notice is shown on the article page. Status 'none' means none seen on the journal page; the journal's own notices list was not searched.",
+    "Peer review: no explicit peer-review statement found on the article page. peer_reviewed is true because this is a full research article (基础研究) in the regular issue of a long-established journal; this is an inference, not a statement from the publisher.",
+    "Two authors are at Jiangsu Alphay Bio-technology Co. Ltd. (江苏安惠生物科技有限公司), as the record says."
+  ]
+}

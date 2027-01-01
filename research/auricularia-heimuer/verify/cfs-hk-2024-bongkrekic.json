@@ -1,0 +1,34 @@
+{
+  "reader": "verifier (blind second reading)",
+  "read_at": "https://www.cfs.gov.hk/english/multimedia/multimedia_pub/multimedia_pub_fsf_213_01.html",
+  "sets": {},
+  "facts": {
+    "cfs-hk-2024-bongkrekic/long-soaking": {
+      "found": true,
+      "value": "In the bongkrekic acid outbreaks linked to silver ear fungus and black fungus, the mushrooms had typically been soaked for more than two days",
+      "record": {
+        "material": "soaked black fungus (and silver ear fungus)"
+      },
+      "quote": "Typically, these mushrooms were found to be soaked for more than two days in these outbreaks",
+      "agrees": true
+    },
+    "cfs-hk-2024-bongkrekic/refrigerate": {
+      "found": true,
+      "value": "Black fungus and silver ear fungus should be soaked under refrigeration if they must be soaked overnight",
+      "record": {
+        "material": "black fungus (and silver ear fungus) being soaked"
+      },
+      "quote": "For silver ear fungus or black fungus, they should be soaked under refrigeration, if it is necessary to soak them overnight.",
+      "agrees": true
+    },
+    "cfs-hk-2024-bongkrekic/heat-stable": {
+      "found": true,
+      "value": "Bongkrekic acid is a heat-stable toxin produced by the bacterium Burkholderia gladioli pathovar cocovenenans",
+      "record": {
+        "material": "the toxin itself; no food named in this sentence"
+      },
+      "quote": "Bongkrekic acid is a heat-stable toxin produced by the bacterium Burkholderia gladioli pathovar cocovenenans",
+      "agrees": true
+    }
+  }
+}

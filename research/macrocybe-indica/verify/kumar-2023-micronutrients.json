@@ -1,0 +1,84 @@
+{
+  "reader": "verifier (blind second reading)",
+  "read_at": "https://epubs.icar.org.in/index.php/MR/article/download/141871/53515",
+  "sets": {
+    "kumar-2023-micronutrients/vitamins": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Calocybe indica DMRO-302, ICAR-Directorate of Mushroom Research, Solan; first-flush sporocarps dried at 40-45°C",
+        "protein_method": "not stated (protein not measured)",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "riboflavin": {
+          "value": 0.646,
+          "unit": "mg/100 g",
+          "quote": "Vitamin B2 mg/100g DW 1.5 0.646 0.189 0.551 1.625"
+        },
+        "niacin": {
+          "value": 96.99,
+          "unit": "mg/100 g",
+          "quote": "Vitamin B3 mg/100g DW 49.68 96.99 78.14 42.62 98.16"
+        },
+        "folate": {
+          "value": 0.145,
+          "unit": "mg/100 g",
+          "quote": "Vitamin B9 mg/100g DW 0.148 0.145 0.121 0.214 0.172"
+        },
+        "vitamin_c": {
+          "value": 24.2,
+          "unit": "mg/100 g",
+          "quote": "Vitamin C mg/100g DW 34.6 24.2 60.0 67.7 81.1"
+        }
+      }
+    },
+    "kumar-2023-micronutrients/minerals": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Calocybe indica DMRO-302, ICAR-Directorate of Mushroom Research, Solan; first-flush sporocarps dried at 40-45°C",
+        "protein_method": "not stated (protein not measured)",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "potassium": {
+          "value": 4.1,
+          "unit": "g/100 g",
+          "quote": "Potassium (K) g/100g DW 5.6 4.1 3.7 6.2 5.3"
+        },
+        "phosphorus": {
+          "value": 0.58,
+          "unit": "g/100 g",
+          "quote": "Phosphorus (P) g/100g DW 1.42 0.58 0.61 1.22 1.40"
+        },
+        "magnesium": {
+          "value": 0.11,
+          "unit": "g/100 g",
+          "quote": "Magnesium (Mg) g/100g DW 0.13 0.11 0.24 0.17 0.13"
+        },
+        "calcium": {
+          "value": 40,
+          "unit": "mg/100 g",
+          "quote": "Calcium (Ca) mg/100g DW 31.3 40.0 88.3 72.0 39.3"
+        },
+        "sodium": {
+          "value": 101.4,
+          "unit": "mg/100 g",
+          "quote": "Sodium (Na) mg/100g DW 87.6 101.4 27.38 53.9 69.8"
+        },
+        "iron": {
+          "value": 13.7,
+          "unit": "mg/100 g",
+          "quote": "Iron (Fe) mg/100g DW 6.45 13.7 6.58 29.4 28.2"
+        },
+        "zinc": {
+          "value": 2.39,
+          "unit": "mg/100 g",
+          "quote": "Zinc (Zn) mg/100g DW 5.272 2.39 4.786 8.725 8.307"
+        }
+      }
+    }
+  },
+  "facts": {}
+}

@@ -1,0 +1,52 @@
+{
+  "reader": "verifier (blind second reading)",
+  "read_at": "https://api.gbif.org/v1/species/8168755",
+  "sets": {},
+  "facts": {
+    "gbif-8168755/name": {
+      "found": true,
+      "value": "Auricularia heimuer F.Wu, B.K.Cui & Y.C.Dai, status ACCEPTED",
+      "record": {
+        "authority": "F.Wu, B.K.Cui & Y.C.Dai"
+      },
+      "quote": "\"scientificName\":\"Auricularia heimuer F.Wu, B.K.Cui & Y.C.Dai\" … \"taxonomicStatus\":\"ACCEPTED\"",
+      "agrees": true
+    },
+    "gbif-8168755/phylum": {
+      "found": true,
+      "value": "Basidiomycota",
+      "record": {
+        "rank": "phylum"
+      },
+      "quote": "\"phylum\":\"Basidiomycota\"",
+      "agrees": true
+    },
+    "gbif-8168755/class": {
+      "found": true,
+      "value": "Agaricomycetes",
+      "record": {
+        "rank": "class"
+      },
+      "quote": "\"class\":\"Agaricomycetes\"",
+      "agrees": true
+    },
+    "gbif-8168755/order": {
+      "found": true,
+      "value": "Auriculariales",
+      "record": {
+        "rank": "order"
+      },
+      "quote": "\"order\":\"Auriculariales\"",
+      "agrees": true
+    },
+    "gbif-8168755/family": {
+      "found": true,
+      "value": "Auriculariaceae",
+      "record": {
+        "rank": "family"
+      },
+      "quote": "\"family\":\"Auriculariaceae\"",
+      "agrees": true
+    }
+  }
+}

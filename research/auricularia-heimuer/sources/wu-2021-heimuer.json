@@ -1,0 +1,195 @@
+{
+ "source": {
+  "id": "wu-2021-heimuer",
+  "kind": "journal",
+  "authors": "Wu F, Tohtirjap A, Fan LF, Zhou LW, Alvarenga RLM, Gibertoni TB, Dai YC",
+  "year": 2021,
+  "title": "Global Diversity and Updated Phylogeny of Auricularia (Auriculariales, Basidiomycota)",
+  "venue": "Journal of Fungi",
+  "doi": "10.3390/jof7110933",
+  "url": "https://doi.org/10.3390/jof7110933",
+  "access": "full_text",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8625027/",
+  "funding": "National Natural Science Foundation of China; Capes; CNPq; FACEPE (Brazil)"
+ },
+ "sets": [
+  {
+   "id": "wu-2021-heimuer/size-fresh",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Species 17, Auricularia heimuer, Basidiomata, thickness when fresh",
+   "record": {
+    "strain_or_product": "description of the species, taken by the authors from Wu et al. 2014",
+    "conditions": "fresh",
+    "method": "not stated"
+   },
+   "rows": [
+    {
+     "key": "cap_thickness",
+     "min": 0.8,
+     "max": 1.5,
+     "unit": "mm",
+     "quote": "Gelatinous when fresh, fawn to reddish brown, solitary or caespitose, sessile or substipitate; pileus auriculate or petaloid, margin entire, projecting up to 12 cm, 0.8–1.5 mm thick, 0.04–0.24 mm thick and greyish brown to vinaceous brown when dry"
+    }
+   ]
+  },
+  {
+   "id": "wu-2021-heimuer/size-dry",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Species 17, Auricularia heimuer, Basidiomata, thickness when dry",
+   "record": {
+    "strain_or_product": "description of the species, taken by the authors from Wu et al. 2014",
+    "conditions": "dry",
+    "method": "not stated"
+   },
+   "rows": [
+    {
+     "key": "cap_thickness",
+     "min": 0.04,
+     "max": 0.24,
+     "unit": "mm",
+     "quote": "Gelatinous when fresh, fawn to reddish brown, solitary or caespitose, sessile or substipitate; pileus auriculate or petaloid, margin entire, projecting up to 12 cm, 0.8–1.5 mm thick, 0.04–0.24 mm thick and greyish brown to vinaceous brown when dry"
+    }
+   ]
+  },
+  {
+   "id": "wu-2021-heimuer/microscopic",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Species 17, Auricularia heimuer, Internal features and Spores (main range, without the outliers in brackets)",
+   "record": {
+    "strain_or_product": "description of the species, taken by the authors from Wu et al. 2014",
+    "conditions": "in KOH for hyphae; spores n = 120 from 4 specimens",
+    "method": "microscope"
+   },
+   "rows": [
+    {
+     "key": "hypha_diameter",
+     "min": 0.5,
+     "max": 3,
+     "unit": "µm",
+     "quote": "hyphae with clamp connections, 0.5–3 µm in diam in KOH; basidia clavate, transversely 3-septate, with oil guttules, 40–67 × 3–6.5 µm"
+    },
+    {
+     "key": "basidium_length",
+     "min": 40,
+     "max": 67,
+     "unit": "µm",
+     "quote": "hyphae with clamp connections, 0.5–3 µm in diam in KOH; basidia clavate, transversely 3-septate, with oil guttules, 40–67 × 3–6.5 µm"
+    },
+    {
+     "key": "basidium_width",
+     "min": 3,
+     "max": 6.5,
+     "unit": "µm",
+     "quote": "hyphae with clamp connections, 0.5–3 µm in diam in KOH; basidia clavate, transversely 3-septate, with oil guttules, 40–67 × 3–6.5 µm"
+    },
+    {
+     "key": "spore_length",
+     "min": 11,
+     "max": 13,
+     "unit": "µm",
+     "quote": "11–13(–13.1) × 4–5(–5.1) µm"
+    },
+    {
+     "key": "spore_width",
+     "min": 4,
+     "max": 5,
+     "unit": "µm",
+     "quote": "11–13(–13.1) × 4–5(–5.1) µm"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "wu-2021-heimuer/name",
+   "field": "accepted_name",
+   "value": "Auricularia heimuer",
+   "record": {
+    "authority": "F. Wu, B.K. Cui, Y.C. Dai"
+   },
+   "quote": "(17) Auricularia heimuer F. Wu, B.K. Cui, Y.C. Dai",
+   "locator": "Section 3.2, species 17"
+  },
+  {
+   "id": "wu-2021-heimuer/misapplied-name",
+   "field": "synonym",
+   "value": "Auricularia auricula-judae, a name given by mistake to the cultivated Chinese fungus. It is not a true synonym: it belongs to a species described from Europe",
+   "record": {},
+   "quote": "Another Chinese species named as “Heimuer”, the most important cultivated species of Auricularia in China, has been mistakenly named A. auricula-judae (Bull.) Quél., a species originally described from Europe [21], but it is a new species, A. heimuer [5].",
+   "locator": "Introduction, third paragraph"
+  },
+  {
+   "id": "wu-2021-heimuer/common-name",
+   "field": "common_name",
+   "value": "Heimuer",
+   "record": {},
+   "quote": "Another Chinese species named as “Heimuer”, the most important cultivated species of Auricularia in China",
+   "locator": "Introduction, third paragraph"
+  },
+  {
+   "id": "wu-2021-heimuer/shape",
+   "field": "morphology",
+   "value": "Jelly-like when fresh, fawn to reddish brown, ear- or petal-shaped, single or in clusters, with no stem or only a short one, reaching up to 12 cm",
+   "record": {
+    "structure": "whole fruiting body"
+   },
+   "quote": "Gelatinous when fresh, fawn to reddish brown, solitary or caespitose, sessile or substipitate; pileus auriculate or petaloid, margin entire, projecting up to 12 cm, 0.8–1.5 mm thick, 0.04–0.24 mm thick and greyish brown to vinaceous brown when dry",
+   "locator": "Species 17, Basidiomata"
+  },
+  {
+   "id": "wu-2021-heimuer/surfaces",
+   "field": "morphology",
+   "value": "The upper side is finely hairy, sometimes with folds; the spore-bearing side is smooth, sometimes with shallow folds",
+   "record": {
+    "structure": "upper and lower surfaces"
+   },
+   "quote": "upper surface pilose, sometimes with folds; hymenophore surface smooth, sometimes with shallow folds",
+   "locator": "Species 17, Basidiomata"
+  },
+  {
+   "id": "wu-2021-heimuer/inside",
+   "field": "morphology",
+   "value": "A cut through the flesh shows a middle layer (medulla)",
+   "record": {
+    "structure": "cross-section"
+   },
+   "quote": "Medulla present in the middle of the cross-section",
+   "locator": "Species 17, Internal features"
+  },
+  {
+   "id": "wu-2021-heimuer/cultivated",
+   "field": "production",
+   "value": "Widely cultivated; the second most important edible species in China after shiitake",
+   "record": {
+    "form": "fruiting bodies",
+    "process": "not stated"
+   },
+   "quote": "The species is widely cultivated and is the second most important edible species, after Lentinula edodes (Berk.) Pegler, in China.",
+   "locator": "Introduction, first paragraph"
+  },
+  {
+   "id": "wu-2021-heimuer/heishan",
+   "field": "strain",
+   "value": "Heishan, a strain from China identified as Auricularia heimuer by DNA",
+   "record": {
+    "collection": "not stated",
+    "number": "Heishan (no collection number given)",
+    "used_for": "DNA family tree"
+   },
+   "quote": "A. heimuer | Heishan | China | KM396778 | KM396831 | KY418981 | KY419034",
+   "locator": "Table 1, row A. heimuer, Heishan"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Diameter \"up to 12 cm\" as a number",
+   "why": "Only an upper limit is printed; kept in the shape fact"
+  }
+ ]
+}

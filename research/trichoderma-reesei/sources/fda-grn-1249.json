@@ -1,0 +1,59 @@
+{
+ "source": {
+  "id": "fda-grn-1249",
+  "kind": "regulatory",
+  "authors": "US Food and Drug Administration",
+  "year": 2025,
+  "title": "GRAS Notice No. GRN 001249: ovalbumin produced by Trichoderma reesei, response letter",
+  "venue": "FDA GRAS Notice Inventory",
+  "doi": null,
+  "url": "https://www.fda.gov/media/188998/download",
+  "access": "full_text",
+  "read_at": "https://www.fda.gov/media/188998/download",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "fda-grn-1249/letter",
+   "field": "approval",
+   "value": "FDA released a “no questions letter” on the GRAS conclusion for ovalbumin, a hen's egg protein made by T. reesei, as a source of protein and a foaming, gelling and binding agent",
+   "record": {
+    "jurisdiction": "United States",
+    "identifier": "GRN 001249",
+    "date": "2025-09-16",
+    "outcome_words": "we have no questions at this time regarding Onego’s conclusion that ovalbumin preparation is GRAS under its intended conditions of use",
+    "strain_or_product": "ovalbumin preparation from T. reesei TR112, Onego Bio, Inc."
+   },
+   "quote": "The subject of the notice is ovalbumin preparation produced by Trichoderma reesei “TR112” expressing a gene encoding for ovalbumin from Gallus gallus (ovalbumin preparation) for use as a source of protein and as a foaming, gelling, and binding agent in a variety of food categories at the maximum use levels as described in Table 1 … we have no questions at this time regarding Onego’s conclusion that ovalbumin preparation is GRAS under its intended conditions of use.",
+   "locator": "Page 1 and page 5 (conclusions); the date is the signature date on page 6"
+  },
+  {
+   "id": "fda-grn-1249/process",
+   "field": "production",
+   "value": "The mould's cells are removed after fermentation; the liquid is filtered, sterilised by filter and dried to a powder",
+   "record": {
+    "form": "dried protein powder, without the mould",
+    "process": "fermentation, removal of cells, filtration, ultrafiltration and diafiltration, filter sterilisation, drying"
+   },
+   "quote": "After fermentation, the T. reesei “TR112” cells are removed, and the resulting culture liquid is clarified through a multi-step filtration process and then concentrated via ultrafiltration and diafiltration. The resulting liquid is filter sterilized and dried to produce the final product.",
+   "locator": "Page 3"
+  },
+  {
+   "id": "fda-grn-1249/egg-allergy",
+   "field": "safety_note",
+   "value": "US labels must declare egg when a food contains this ovalbumin",
+   "record": {
+    "material": "protein_isolate, ovalbumin made by T. reesei"
+   },
+   "quote": "Ovalbumin preparation requires labeling under the FD&C Act because it contains protein derived from egg.",
+   "locator": "Pages 4 and 5, \"Allergen Labeling\""
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Protein ≥ 75% and the other limits on page 3",
+   "why": "Specification limits, not measurements."
+  }
+ ]
+}

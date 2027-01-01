@@ -1,0 +1,84 @@
+{
+  "reader": "verifier (second reader), 2027-01-01",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7249068/fullTextXML",
+  "sets": {
+    "koutrotsios-2020/an": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Cyclocybe cylindracea LGAM 496 (Table 2 caption; section 3.1 says LGAM 445), grown on almond and walnut shells 1:1 w/w (AN)",
+        "protein_method": "not stated",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "calcium": {
+          "value": 1.16,
+          "unit": "g·kg⁻¹",
+          "sd": 0.02,
+          "quote": "Ca* C.cl | 1.16 (0.02) | 0.52 (0.08)"
+        },
+        "magnesium": {
+          "value": 2.56,
+          "unit": "g·kg⁻¹",
+          "sd": 0.53,
+          "quote": "Mg* C.cl | 2.56 (0.53) | 1.85 (0.24)"
+        },
+        "iron": {
+          "value": 0.05,
+          "unit": "g·kg⁻¹",
+          "sd": 0.01,
+          "quote": "Fe* C.cl | 0.05 (0.01) | 0.07 (0.00)"
+        },
+        "zinc": {
+          "value": 104.29,
+          "unit": "mg·kg⁻¹",
+          "sd": 1.69,
+          "quote": "Zn C.cl | 104.29 (1.69 | 50.48 (0.46)"
+        }
+      }
+    },
+    "koutrotsios-2020/cc": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Cyclocybe cylindracea LGAM 496 (Table 2 caption; section 3.1 says LGAM 445), grown on corn cobs (CC)",
+        "protein_method": "not stated",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "calcium": {
+          "value": 0.52,
+          "unit": "g·kg⁻¹",
+          "sd": 0.08,
+          "quote": "Ca* C.cl | 1.16 (0.02) | 0.52 (0.08)"
+        },
+        "magnesium": {
+          "value": 1.85,
+          "unit": "g·kg⁻¹",
+          "sd": 0.24,
+          "quote": "Mg* C.cl | 2.56 (0.53) | 1.85 (0.24)"
+        },
+        "iron": {
+          "value": 0.07,
+          "unit": "g·kg⁻¹",
+          "sd": 0.0,
+          "quote": "Fe* C.cl | 0.05 (0.01) | 0.07 (0.00)"
+        },
+        "zinc": {
+          "value": 50.48,
+          "unit": "mg·kg⁻¹",
+          "sd": 0.46,
+          "quote": "Zn C.cl | 104.29 (1.69 | 50.48 (0.46)"
+        }
+      }
+    }
+  },
+  "facts": {
+    "koutrotsios-2020/cadmium": {
+      "found": true,
+      "value": "Cadmium had a bioaccumulation factor above 2.00 in all substrates, and its level in C. cylindracea followed the level in the substrate (r = 0.90); the authors say heavy metals in the cultivated mushrooms are at levels that raise no health-related concerns",
+      "quote": "According to the findings of the present and previous studies, heavy metal concentrations in cultivated C. cylindracea and P. ostreatus mushrooms are found at levels which do not raise any health-related concerns [...] Relatively high bioaccumulation factor values (BCF > 2.00) were noted for Cd, Cu, Mg and Zn by both species in all substrates",
+      "agrees": true
+    }
+  }
+}

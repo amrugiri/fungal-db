@@ -1,0 +1,17 @@
+{
+  "id": "clearsource-wood-ear",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Page is live (HTTP 200) but the URL in the record redirects to https://clearsourceherbs.com/products/wood-ear-hei-mu-er-organic-grade (new slug). The record's URL still works through the redirect.",
+    "Title matches ('Wood Ear (Black Fungus) - Auriculariae Fructificatio - Hei Mu Er - Organic Grade'). Page gives 'Botanical Name: Auricularia auricula', not A. heimuer, so the page does not name this species. Origin Yunnan, 4 oz and 1 lb sizes as recorded.",
+    "Both sizes showed as sold out on 2027-01-01; the listing may disappear. Seller page, not peer reviewed."
+  ]
+}

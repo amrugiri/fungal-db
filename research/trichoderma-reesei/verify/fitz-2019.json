@@ -1,0 +1,30 @@
+{
+  "reader": "last-reader (independent blind reading, fresh context)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6798449/fullTextXML",
+  "sets": {
+    "fitz-2019/k1-hyphae": {
+      "material": "mycelium",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "T. reesei K1, the reference strain: QM9414 Δtku70 transformed with pK1 to overexpress the endoglucanase CEL12A",
+        "conditions": "liquid shake flask culture on MA (Mandels-Andreotti) medium + lactose for 27 h at 28 °C and 250 rpm",
+        "method": "Mycelium spread on a microscope slide, Leica Microscope DMi8 with a 63× objective, pictures measured in Image J; n = 25 per strain; mean values and standard deviation"
+      },
+      "rows": {
+        "hypha_diameter": {
+          "value": 4.3,
+          "sd": 1.5,
+          "unit": "µm",
+          "quote": "Diameter (µm) | 4.3 ± 1.5 | 6.4 ± 0.4"
+        },
+        "hyphal_length": {
+          "value": 498.8,
+          "sd": 128.0,
+          "unit": "µm",
+          "quote": "Central hyphal length (µm) | 498.8 ± 128.0 | 214.4 ± 80.3"
+        }
+      }
+    }
+  },
+  "facts": {}
+}

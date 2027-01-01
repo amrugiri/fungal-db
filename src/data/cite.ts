@@ -17,7 +17,7 @@ export function refs(s: Species) {
 }
 
 /* Short form of a picture credit for tight places. The credits list gives every name. */
-export const maker = (i: Img) => { const n = i.creator.split(/,\s*/); return n.length > 3 ? `${n[0]} et al.` : i.creator; };
+export const maker = (i: Img) => { const n = i.creator.split(/,\s*/); return n.length > 3 ? `${n[0]} et al.` : i.creator.replace(/; [^)]*\)$/, ")"); };
 
 const tex = (t: string) => t.replace(/([&%$#_{}])/g, "\\$1");
 const TYPE: Record<string, string> = { journal: "article", review: "article" };

@@ -1,0 +1,200 @@
+{
+ "source": {
+  "id": "gu-2026-agrocybe",
+  "kind": "journal",
+  "authors": "Gu C, Lin Y, Hao M, Lin Z, Fang J, Luo J, Sun S",
+  "year": 2026,
+  "title": "White agrocybe cylindracea outperforms the brown strain in nutritional value, flavor profile, and anticancer activity",
+  "venue": "Food Chemistry: X 39: 104579",
+  "doi": "10.1016/j.fochx.2026.104579",
+  "url": "https://doi.org/10.1016/j.fochx.2026.104579",
+  "access": "full_text",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13676911/",
+  "funding": "not stated"
+ },
+ "sets": [
+  {
+   "id": "gu-2026-agrocybe/cap-bc",
+   "kind": "texture",
+   "material": "cap",
+   "basis": "not_applicable",
+   "locator": "Table 1, cap rows, BC; settings under \"Texture determination\"",
+   "record": {
+    "strain_or_product": "Agrocybe cylindracea, white strain Baicha No. 1 (BC)",
+    "preparation": "cap of the white strain (BC); harvested and stored at −80 °C; state at testing not stated",
+    "instrument": "TMS-Touch texture analyzer, 75 mm flat disk probe",
+    "test_settings": "60% deformation, 60 mm/min test speed, 2 s interval, 0.1 N trigger force, n = 3",
+    "comparison_samples": "white and brown strains, cap and stem"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 5.96,
+     "unit": "N",
+     "sd": 0.6,
+     "quote": "Cap | BC | 5.96 ± 0.60a | 0.35 ± 0.04a | 1.94 ± 0.26a | 2.09 ± 0.15a | 4.06 ± 0.69a"
+    },
+    {
+     "key": "cohesiveness",
+     "value": 0.35,
+     "unit": "Ratio",
+     "sd": 0.04,
+     "quote": "Cap | BC | 5.96 ± 0.60a | 0.35 ± 0.04a | 1.94 ± 0.26a | 2.09 ± 0.15a | 4.06 ± 0.69a"
+    },
+    {
+     "key": "chewiness",
+     "value": 4.06,
+     "unit": "mj",
+     "sd": 0.69,
+     "quote": "Cap | BC | 5.96 ± 0.60a | 0.35 ± 0.04a | 1.94 ± 0.26a | 2.09 ± 0.15a | 4.06 ± 0.69a"
+    }
+   ]
+  },
+  {
+   "id": "gu-2026-agrocybe/cap-cs",
+   "kind": "texture",
+   "material": "cap",
+   "basis": "not_applicable",
+   "locator": "Table 1, cap rows, CS; settings under \"Texture determination\"",
+   "record": {
+    "strain_or_product": "Agrocybe cylindracea, brown strain Gucha No. 2 (CS)",
+    "preparation": "cap of the brown strain (CS); harvested and stored at −80 °C; state at testing not stated",
+    "instrument": "TMS-Touch texture analyzer, 75 mm flat disk probe",
+    "test_settings": "60% deformation, 60 mm/min test speed, 2 s interval, 0.1 N trigger force, n = 3",
+    "comparison_samples": "white and brown strains, cap and stem"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 3.99,
+     "unit": "N",
+     "sd": 0.64,
+     "quote": "CS | 3.99 ± 0.64b | 0.32 ± 0.04a | 1.61 ± 0.26a | 1.28 ± 0.23b | 2.10 ± 0.70b"
+    },
+    {
+     "key": "cohesiveness",
+     "value": 0.32,
+     "unit": "Ratio",
+     "sd": 0.04,
+     "quote": "CS | 3.99 ± 0.64b | 0.32 ± 0.04a | 1.61 ± 0.26a | 1.28 ± 0.23b | 2.10 ± 0.70b"
+    },
+    {
+     "key": "chewiness",
+     "value": 2.1,
+     "unit": "mj",
+     "sd": 0.7,
+     "quote": "CS | 3.99 ± 0.64b | 0.32 ± 0.04a | 1.61 ± 0.26a | 1.28 ± 0.23b | 2.10 ± 0.70b"
+    }
+   ]
+  },
+  {
+   "id": "gu-2026-agrocybe/stem-bc",
+   "kind": "texture",
+   "material": "stem",
+   "basis": "not_applicable",
+   "locator": "Table 1, stem rows, BC; settings under \"Texture determination\"",
+   "record": {
+    "strain_or_product": "Agrocybe cylindracea, white strain Baicha No. 1 (BC)",
+    "preparation": "stem of the white strain (BC); harvested and stored at −80 °C; state at testing not stated",
+    "instrument": "TMS-Touch texture analyzer, 75 mm flat disk probe",
+    "test_settings": "60% deformation, 60 mm/min test speed, 2 s interval, 0.1 N trigger force, n = 3",
+    "comparison_samples": "white and brown strains, cap and stem"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 40.5,
+     "unit": "N",
+     "sd": 3.04,
+     "quote": "Stem | BC | 40.50 ± 3.04a | 0.32 ± 0.04a | 2.15 ± 0.42a | 12.97 ± 2.24a | 28.48 ± 10.00a"
+    },
+    {
+     "key": "cohesiveness",
+     "value": 0.32,
+     "unit": "Ratio",
+     "sd": 0.04,
+     "quote": "Stem | BC | 40.50 ± 3.04a | 0.32 ± 0.04a | 2.15 ± 0.42a | 12.97 ± 2.24a | 28.48 ± 10.00a"
+    },
+    {
+     "key": "chewiness",
+     "value": 28.48,
+     "unit": "mj",
+     "sd": 10.0,
+     "quote": "Stem | BC | 40.50 ± 3.04a | 0.32 ± 0.04a | 2.15 ± 0.42a | 12.97 ± 2.24a | 28.48 ± 10.00a"
+    }
+   ]
+  },
+  {
+   "id": "gu-2026-agrocybe/stem-cs",
+   "kind": "texture",
+   "material": "stem",
+   "basis": "not_applicable",
+   "locator": "Table 1, stem rows, CS; settings under \"Texture determination\"",
+   "record": {
+    "strain_or_product": "Agrocybe cylindracea, brown strain Gucha No. 2 (CS)",
+    "preparation": "stem of the brown strain (CS); harvested and stored at −80 °C; state at testing not stated",
+    "instrument": "TMS-Touch texture analyzer, 75 mm flat disk probe",
+    "test_settings": "60% deformation, 60 mm/min test speed, 2 s interval, 0.1 N trigger force, n = 3",
+    "comparison_samples": "white and brown strains, cap and stem"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 33.92,
+     "unit": "N",
+     "sd": 1.4,
+     "quote": "CS | 33.92 ± 1.40b | 0.25 ± 0.02a | 1.87 ± 0.24b | 7.77 ± 0.92b | 14.62 ± 3.11b"
+    },
+    {
+     "key": "cohesiveness",
+     "value": 0.25,
+     "unit": "Ratio",
+     "sd": 0.02,
+     "quote": "CS | 33.92 ± 1.40b | 0.25 ± 0.02a | 1.87 ± 0.24b | 7.77 ± 0.92b | 14.62 ± 3.11b"
+    },
+    {
+     "key": "chewiness",
+     "value": 14.62,
+     "unit": "mj",
+     "sd": 3.11,
+     "quote": "CS | 33.92 ± 1.40b | 0.25 ± 0.02a | 1.87 ± 0.24b | 7.77 ± 0.92b | 14.62 ± 3.11b"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "gu-2026-agrocybe/aroma",
+   "field": "aroma_compound",
+   "value": "1-Octen-3-one, with a mushroom and earthy smell, contributed most to the aroma of both the white and the brown strain",
+   "record": {
+    "material": "fruiting_body",
+    "method": "headspace GC-MS of powder heated at 90 °C; contribution worked out from odour thresholds in water"
+   },
+   "quote": "In the present study, 1-octen-3-one was identified as the most significant contributor to the aroma of both BC and CS",
+   "locator": "Discussion; Table 7"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Free amino acids (Tables 2 and 3), nucleotides, equivalent umami concentration",
+   "why": "Printed as mg/g with no word on dry or fresh weight."
+  },
+  {
+   "what": "Crude polysaccharide, soluble protein, crude fibre",
+   "why": "No word on dry or fresh weight; soluble protein by dye binding is not crude protein."
+  },
+  {
+   "what": "Texture columns headed Resilience (mm) and Adhesiveness (mj)",
+   "why": "The text and methods describe springiness and gumminess instead, so the columns are mislabelled."
+  },
+  {
+   "what": "Electronic tongue and nose",
+   "why": "Sensor responses, not human tasting."
+  },
+  {
+   "what": "Anticancer tests",
+   "why": "Health claims are out of scope."
+  }
+ ]
+}

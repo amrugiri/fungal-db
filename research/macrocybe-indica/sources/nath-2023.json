@@ -1,0 +1,92 @@
+{
+ "source": {
+  "id": "nath-2023",
+  "kind": "journal",
+  "authors": "Nath M, Barh A, Sharma A, Verma P, Bairwa RK, Kamal S, Sharma VP, Annepu SK, Sharma K, Bhatt D, Bhatt P, Gupta D, Singh AR",
+  "year": 2023,
+  "title": "Identification of Eight High Yielding Strains via Morpho-Molecular Characterization of Thirty-Three Wild Strains of Calocybe indica",
+  "venue": "Foods 12(11): 2119",
+  "doi": "10.3390/foods12112119",
+  "url": "https://doi.org/10.3390/foods12112119",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10253166/fullTextXML",
+  "funding": "This research received no external funding."
+ },
+ "sets": [
+  {
+   "id": "nath-2023/size-range",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Section 3.1, paragraph 1",
+   "record": {
+    "strain_or_product": "33 wild strains of Calocybe indica from the ICAR-DMR culture bank, India",
+    "conditions": "grown on wheat straw at 32 °C",
+    "method": "average per strain; the paper calls the cap measurement 'pileus (cap) length'"
+   },
+   "rows": [
+    {
+     "key": "cap_diameter",
+     "min": 4.0,
+     "max": 10.17,
+     "unit": "cm",
+     "quote": "Variations were observed for pileus (cap) length in the thirty-three strains, ranging from 4.00 to 10.17 cm."
+    },
+    {
+     "key": "stem_length",
+     "min": 2.17,
+     "max": 14.8,
+     "unit": "cm",
+     "quote": "highest stipe length was recorded in DMRO-299 (14.80 cm) followed by DMRO-46 (9.30 cm). Minimum stipe length was observed in DMRO-81 (2.17 cm)."
+    },
+    {
+     "key": "stem_diameter",
+     "min": 1.13,
+     "max": 2.97,
+     "unit": "cm",
+     "quote": "Stipe width diameter was maximum in DMRO-454 and DMRO-528 (2.97 cm) and minimum in DMRO-325 (1.13 cm)."
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "nath-2023/common-name",
+   "field": "common_name",
+   "value": "Milky mushroom",
+   "record": {},
+   "quote": "Calocybe indica, generally referred as milky mushroom, is one of the edible mushroom species suitable for cultivation in the tropical and sub-tropical regions of the world.",
+   "locator": "Abstract"
+  },
+  {
+   "id": "nath-2023/dmro-302",
+   "field": "strain",
+   "value": "DMRO-302 (DMR Milky-334), a commercially released strain",
+   "record": {
+    "collection": "ICAR-Directorate of Mushroom Research, Solan, India",
+    "number": "DMRO-302",
+    "used_for": "commercial cultivation in India"
+   },
+   "quote": "the control, i.e., commercially released strain DMR Milky-334 (DMRO-302)",
+   "locator": "Section 3.1, paragraph 1"
+  },
+  {
+   "id": "nath-2023/dmro-299",
+   "field": "strain",
+   "value": "DMRO-299, the highest-yielding of 33 wild strains",
+   "record": {
+    "collection": "ICAR-Directorate of Mushroom Research, Solan, India",
+    "number": "DMRO-299",
+    "used_for": "cultivation trial"
+   },
+   "quote": "highest yield (BE %) was observed in DMRO-299 (64.08%)",
+   "locator": "Section 3.1, paragraph 1"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Section 3.5 and Figure 9, protein 7.40 to 12.44%, carbohydrate, fat, fibre and ash",
+   "why": "The paper never prints whether the values are for dry or fresh weight."
+  }
+ ]
+}

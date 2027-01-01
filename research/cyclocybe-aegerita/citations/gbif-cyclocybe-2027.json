@@ -1,0 +1,16 @@
+{
+  "id": "gbif-cyclocybe-2027",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "GBIF API read 2027-01-01 at https://api.gbif.org/v1/species/7941167: scientificName \"Cyclocybe aegerita (V.Brig.) Vizzini\", taxonomicStatus ACCEPTED, rank SPECIES, kingdom Fungi, phylum Basidiomycota, class Agaricomycetes, order Agaricales, family Tubariaceae, genus Cyclocybe, no issues listed. The synonyms endpoint lists Pholiota aegerita (V.Brig.) Quel. as SYNONYM, as the source says (it also lists Agaricus aegerita, Agrocybe aegerita, Dryophila aegerita and Pholiota aegerita Fr.).",
+    "Taxonomy database, not peer-reviewed. The record year 2027 is the read date; the GBIF Backbone Taxonomy dataset shows modified 2026-12-25. The source's authors field (GBIF Secretariat) and title were not printed on the record and are the researcher's wording."
+  ]
+}

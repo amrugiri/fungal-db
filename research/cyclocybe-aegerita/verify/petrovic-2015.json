@@ -1,0 +1,142 @@
+{
+  "reader": "verifier (second reader), 2027-01-01",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4573151/",
+  "sets": {
+    "petrovic-2015/wild": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "wild Agrocybe aegerita collected from poplar wood logs at Jabučki rit, Northern Serbia, April 2012; voucher Aa-001-2012; freeze-dried",
+        "protein_method": "macro-Kjeldahl, crude protein N × 4.38 (AOAC)",
+        "nitrogen_factor": "4.38"
+      },
+      "rows": {
+        "ash": {
+          "value": 6.69,
+          "unit": "g/100 g dw",
+          "sd": 0.33,
+          "quote": "6.69 ± 0.33 | 6.68 ± 0.26 | 2.13 ± 0.02 | 84.50 ± 0.24 | 383.90 ± 1.02"
+        },
+        "protein": {
+          "value": 6.68,
+          "unit": "g/100 g dw",
+          "sd": 0.26,
+          "quote": "6.69 ± 0.33 | 6.68 ± 0.26 | 2.13 ± 0.02 | 84.50 ± 0.24 | 383.90 ± 1.02"
+        },
+        "fat": {
+          "value": 2.13,
+          "unit": "g/100 g dw",
+          "sd": 0.02,
+          "quote": "6.69 ± 0.33 | 6.68 ± 0.26 | 2.13 ± 0.02 | 84.50 ± 0.24 | 383.90 ± 1.02"
+        },
+        "carbohydrate": {
+          "value": 84.5,
+          "unit": "g/100 g dw",
+          "sd": 0.24,
+          "quote": "6.69 ± 0.33 | 6.68 ± 0.26 | 2.13 ± 0.02 | 84.50 ± 0.24 | 383.90 ± 1.02"
+        },
+        "energy": {
+          "value": 383.9,
+          "unit": "kcal/100 g dw",
+          "sd": 1.02,
+          "quote": "6.69 ± 0.33 | 6.68 ± 0.26 | 2.13 ± 0.02 | 84.50 ± 0.24 | 383.90 ± 1.02"
+        }
+      }
+    },
+    "petrovic-2015/sugars-acids": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "method": "Sugars by HPLC with refraction index detector (internal standard raffinose); organic acids by UFLC with photodiode array detector at 215 nm"
+      },
+      "rows": {
+        "mannitol": {
+          "value": 0.93,
+          "unit": "g/100 g dw",
+          "sd": 0.01,
+          "quote": "0.93 ± 0.01 | 12.49 ± 0.09 | 13.42 ± 0.08"
+        },
+        "trehalose": {
+          "value": 12.49,
+          "unit": "g/100 g dw",
+          "sd": 0.09,
+          "quote": "0.93 ± 0.01 | 12.49 ± 0.09 | 13.42 ± 0.08"
+        },
+        "oxalic_acid": {
+          "value": 0.09,
+          "unit": "g/100 g dw",
+          "sd": 0.01,
+          "quote": "0.09 ± 0.01 | 1.82 ± 2.21 | 0.88 ± 0.01 | 0.26 ± 0.01 | 3.06 ± 2.23"
+        },
+        "malic_acid": {
+          "value": 1.82,
+          "unit": "g/100 g dw",
+          "sd": 2.21,
+          "quote": "0.09 ± 0.01 | 1.82 ± 2.21 | 0.88 ± 0.01 | 0.26 ± 0.01 | 3.06 ± 2.23"
+        },
+        "citric_acid": {
+          "value": 0.88,
+          "unit": "g/100 g dw",
+          "sd": 0.01,
+          "quote": "0.09 ± 0.01 | 1.82 ± 2.21 | 0.88 ± 0.01 | 0.26 ± 0.01 | 3.06 ± 2.23"
+        },
+        "fumaric_acid": {
+          "value": 0.26,
+          "unit": "g/100 g dw",
+          "sd": 0.01,
+          "quote": "0.09 ± 0.01 | 1.82 ± 2.21 | 0.88 ± 0.01 | 0.26 ± 0.01 | 3.06 ± 2.23"
+        }
+      }
+    },
+    "petrovic-2015/cheese-plain": {
+      "material": "commercial_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Full-fat cream cheese “a la Kajmak” from cow milk (Mlekara Šabac), bought in a local supermarket, kept at +4 °C; no mushroom",
+        "comparison_samples": "cream cheese with A. aegerita powder, 3 g/100 g",
+        "panel_size": "75",
+        "panel_type": "untrained; all staff members of the Department of Plant Physiology of the authors' institute",
+        "scale_min": "1",
+        "scale_max": "5",
+        "scale_words": "1-extremely dislike, 2-dislike, 3-neither like nor dislike, 4-like, 5-extremely like"
+      },
+      "rows": {
+        "overall_acceptability": {
+          "value": 3.86,
+          "unit": "score",
+          "sd": 0.68,
+          "quote": "Cream cheese | Cream cheese + A. aegerita | 3.86 ± 0.68 | 4.39 ± 0.48"
+        }
+      }
+    },
+    "petrovic-2015/cheese-mushroom": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Dry powder of Agrocybe aegerita mixed into cream cheese (3 g/100 g of cream cheese), left to stand for 24 h",
+        "comparison_samples": "cream cheese alone (control)",
+        "panel_size": "75",
+        "panel_type": "untrained; all staff members of the Department of Plant Physiology of the authors' institute",
+        "scale_min": "1",
+        "scale_max": "5",
+        "scale_words": "1-extremely dislike, 2-dislike, 3-neither like nor dislike, 4-like, 5-extremely like"
+      },
+      "rows": {
+        "overall_acceptability": {
+          "value": 4.39,
+          "unit": "score",
+          "sd": 0.48,
+          "quote": "Cream cheese | Cream cheese + A. aegerita | 3.86 ± 0.68 | 4.39 ± 0.48"
+        }
+      }
+    }
+  },
+  "facts": {
+    "petrovic-2015/cheese": {
+      "found": true,
+      "value": "Full-fat cream cheese mixed with dry A. aegerita powder, 3 g per 100 g of cream cheese; 75 untrained staff members gave it 4.39 on a scale of 1 to 5, and the plain cream cheese 3.86",
+      "quote": "The product was made simply by mixing the dry powder of Agrocybe aegerita (3 g/100 g of cream cheese) with cream cheese allowing the mixture to stand for 24 h (in order to allow cream cheese to fully absorb the taste and smell of mushroom).",
+      "agrees": true
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "reader": "claude-opus-5-6, verifier (fresh context, third reading)",
+  "read_at": "https://www.fda.gov/media/136751/download",
+  "sets": {},
+  "facts": {
+    "fda-grn-863/letter": {
+      "found": true,
+      "value": "FDA (United States), GRN 000863, signed 2020-03-25: no questions about Perfect Day's conclusion that β-lactoglobulin from T. reesei QM6a-PD1, identical to the protein of the domestic cow, is GRAS as a source of protein in food at levels up to 35%; not for infant formula or USDA-regulated products",
+      "quote": "The subject of the notice is β-lactoglobulin produced by Trichoderma reesei (β-lactoglobulin) for use as a source of protein in food at levels up to 35%. … we have no questions at this time regarding Perfect Day’s conclusion that β-lactoglobulin is GRAS under its intended conditions of use.",
+      "agrees": true,
+      "reworded": {
+        "wording": "FDA released a “no questions letter” on the GRAS conclusion for β-lactoglobulin, a cow's milk protein made by T. reesei, as a source of protein in food at up to 35%",
+        "read_on": "2027-01-01",
+        "checked_against": "https://www.fda.gov/media/136751/download"
+      }
+    },
+    "fda-grn-863/process": {
+      "found": true,
+      "value": "Submerged fermentation; β-lactoglobulin is secreted into the medium; centrifugation separates the biomass; pH adjustment; optional filtration and polishing; ultrafiltration/diafiltration; spray drying",
+      "quote": "Perfect Day describes the manufacturing process for β-lactoglobulin by submerged fermentation of a pure culture of the production strain under controlled conditions. β-lactoglobulin is secreted into the fermentation media. After fermentation, the culture is subjected to centrifugation to separate the biomass from the fermentation media that contains soluble β-lactoglobulin. The pH is then adjusted to concentrate the β-lactoglobulin. … The β-lactoglobulin is then concentrated via ultrafiltration/diafiltration and spray-dried to yield the final product.",
+      "agrees": true
+    },
+    "fda-grn-863/milk-allergy": {
+      "found": true,
+      "value": "Perfect Day states it will produce a milk protein allergy in individuals with milk allergies; FDA says it requires allergen labelling because it contains protein derived from milk",
+      "quote": "Perfect Day states that because β-lactoglobulin produced by fermentation is identical to the protein found in bovine milk, it will produce a milk protein allergy when consumed by individuals with milk allergies. … β-lactoglobulin produced by fermentation requires labeling under the FD&C Act because it contains protein derived from milk.",
+      "agrees": true
+    }
+  }
+}

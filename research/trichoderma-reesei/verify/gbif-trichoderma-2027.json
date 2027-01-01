@@ -1,0 +1,55 @@
+{
+  "reader": "claude-opus-5-6, verifier (fresh context, third reading)",
+  "read_at": "https://api.gbif.org/v1/species/5251344",
+  "sets": {},
+  "facts": {
+    "gbif-trichoderma-2027/accepted-name": {
+      "found": true,
+      "value": "Trichoderma reesei E.G.Simmons, status ACCEPTED",
+      "quote": "\"scientificName\":\"Trichoderma reesei E.G.Simmons\" … \"taxonomicStatus\":\"ACCEPTED\"",
+      "agrees": true
+    },
+    "gbif-trichoderma-2027/synonym-jecorina": {
+      "found": true,
+      "value": "Hypocrea jecorina Berk. & Broome, a synonym of Trichoderma reesei E.G.Simmons",
+      "quote": "\"accepted\":\"Trichoderma reesei E.G.Simmons\",\"scientificName\":\"Hypocrea jecorina Berk. & Broome\" … \"taxonomicStatus\":\"SYNONYM\"",
+      "agrees": true
+    },
+    "gbif-trichoderma-2027/kingdom": {
+      "found": true,
+      "value": "Fungi",
+      "quote": "\"kingdom\":\"Fungi\"",
+      "agrees": true
+    },
+    "gbif-trichoderma-2027/phylum": {
+      "found": true,
+      "value": "Ascomycota",
+      "quote": "\"phylum\":\"Ascomycota\"",
+      "agrees": true
+    },
+    "gbif-trichoderma-2027/class": {
+      "found": true,
+      "value": "Sordariomycetes",
+      "quote": "\"class\":\"Sordariomycetes\"",
+      "agrees": true
+    },
+    "gbif-trichoderma-2027/order": {
+      "found": true,
+      "value": "Hypocreales",
+      "quote": "\"order\":\"Hypocreales\"",
+      "agrees": true
+    },
+    "gbif-trichoderma-2027/family": {
+      "found": true,
+      "value": "Hypocreaceae",
+      "quote": "\"family\":\"Hypocreaceae\"",
+      "agrees": true
+    },
+    "gbif-trichoderma-2027/genus": {
+      "found": true,
+      "value": "Trichoderma",
+      "quote": "\"genus\":\"Trichoderma\"",
+      "agrees": true
+    }
+  }
+}

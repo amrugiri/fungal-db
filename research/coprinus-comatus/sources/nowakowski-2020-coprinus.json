@@ -1,0 +1,52 @@
+{
+ "source": {
+  "id": "nowakowski-2020-coprinus",
+  "kind": "review",
+  "authors": "Nowakowski P, Naliwajko SK, Markiewicz-Żukowska R, Borawska MH, Socha K",
+  "year": 2020,
+  "title": "The two faces of Coprinus comatus—Functional properties and potential hazards",
+  "venue": "Phytotherapy Research 34, 2932–2944",
+  "doi": "10.1002/ptr.6741",
+  "url": "https://doi.org/10.1002/ptr.6741",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7754439/fullTextXML",
+  "funding": "Medical University of Bialystok (N/ST/MN/18/001/2216, SUB/2/DN/19/002/2216)"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "nowakowski-2020-coprinus/lookalike",
+   "field": "safety_note",
+   "value": "It can be mistaken for the common ink cap (Coprinopsis atramentaria), which contains coprine and makes people ill if they also drink alcohol.",
+   "record": {
+    "material": "Coprinopsis atramentaria mistaken for C. comatus"
+   },
+   "quote": "Coprinus comatus can sometimes be confused, mainly with the Coprinopsis atramentaria (Bull.) Redhead, Vilgalys, and Moncalvo. [...] Coprinopsis atramentaria is edible, but contains coprine, which causes negative disulfiram‐like reaction related to consuming this Basidiomycota with ethanol.",
+   "locator": "Section 4.2"
+  },
+  {
+   "id": "nowakowski-2020-coprinus/young-only",
+   "field": "safety_note",
+   "value": "Only the young mushroom is edible. The old one turns into a black, inky fluid.",
+   "record": {
+    "material": "fruiting_body"
+   },
+   "quote": "CC is edible only when it is young, the old mushroom becomes inedible. At maturity, spores and hymenia transform through the process of autodigestion into inky, black fluid",
+   "locator": "Section 4.3"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Protein, energy and mineral figures",
+   "why": "Repeated from other papers, which are the sources."
+  },
+  {
+   "what": "Amino acids, Table 1 (from Reyes and others 2009, Journal of Agricultural Technology 5(2): 299-316)",
+   "why": "We read the original. Its Table 4 prints mg/100 g with no basis, does not say how the sample was prepared or broken down, and the amounts look like free amino acids. The review prints the same numbers as dry weight, and lists some against the wrong amino acid."
+  },
+  {
+   "what": "Skin patch test in people with atopic dermatitis",
+   "why": "The extract was put on skin, not eaten; the original paper (Fischer 1999) is the source."
+  }
+ ]
+}

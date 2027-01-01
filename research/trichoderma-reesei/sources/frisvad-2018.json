@@ -1,0 +1,54 @@
+{
+ "source": {
+  "id": "frisvad-2018",
+  "kind": "review",
+  "authors": "Frisvad JC, Møller LLH, Larsen TO, Kumar R, Arnau J",
+  "year": 2018,
+  "title": "Safety of the fungal workhorses of industrial biotechnology: update on the mycotoxin and secondary metabolite potential of Aspergillus niger, Aspergillus oryzae, and Trichoderma reesei",
+  "venue": "Applied Microbiology and Biotechnology",
+  "doi": "10.1007/s00253-018-9354-1",
+  "url": "https://doi.org/10.1007/s00253-018-9354-1",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6208954/fullTextXML",
+  "funding": "not stated; three of the five authors worked for the enzyme maker Novozymes"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "frisvad-2018/correct-name",
+   "field": "accepted_name",
+   "value": "Trichoderma reesei is considered the correct name; the fungus has also been called Hypocrea jecorina",
+   "record": {
+    "authority": "not stated"
+   },
+   "quote": "Trichoderma reesei (anamorph) has also been named Hypocrea jecorina (teleomorph and holomorph), but with the new nomenclatural system used after 2011, Trichoderma reesei is considered the correct name for this fungus",
+   "locator": "Section \"Trichoderma reesei\" under taxonomy"
+  },
+  {
+   "id": "frisvad-2018/mycotoxins",
+   "field": "safety_note",
+   "value": "A 2018 review found no convincing evidence that T. reesei produces any mycotoxin",
+   "record": {
+    "material": "the species in general"
+   },
+   "quote": "T. reesei has not been convincingly shown to produce any mycotoxins.",
+   "locator": "Section \"Toxicity of fungal mycotoxins relevant for A. niger, A. oryzae, and T. reesei\", after Table 5"
+  },
+  {
+   "id": "frisvad-2018/paracelsins",
+   "field": "safety_note",
+   "value": "Two strains, QM 6a and QM 9414, are reported to make paracelsins, antimicrobial peptides with no toxicity data",
+   "record": {
+    "material": "strains QM 6a and QM 9414"
+   },
+   "quote": "The paracelsins were reported from an authentic strain of T. reesei (QM 9414 (mutant of QM 6a) = ATCC 26421 = CBS 392.92 and the wild ex type strain from cotton duck shelter, Bougainville Island QM 6a (= ATCC 13631 = CBS 383.78). … These compounds have shown antimicrobial activity. There are no data on the toxicity of the paracelsins.",
+   "locator": "Section \"Secondary metabolites described in T. reesei\""
+  }
+ ],
+ "rejected": [
+  {
+   "what": "QM 9414 = ATCC 26421",
+   "why": "Conflicts with the collection: ATCC lists QM 9414 as 26921. Probably a misprint, so no strain is recorded from here."
+  }
+ ]
+}

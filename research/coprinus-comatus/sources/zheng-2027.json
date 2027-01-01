@@ -1,0 +1,401 @@
+{
+ "source": {
+  "id": "zheng-2027",
+  "kind": "journal",
+  "authors": "Zheng Z, Zhang Y, Zhou H, Qu H, Yang H",
+  "year": 2027,
+  "title": "Exploring the metabolic mechanism of volatile and non-volatile flavor components in Coprinus comatus during storage",
+  "venue": "Food Chemistry: X, 104965",
+  "doi": "10.1016/j.fochx.2026.104965",
+  "url": "https://doi.org/10.1016/j.fochx.2026.104965",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13914641/fullTextXML",
+  "funding": "National Natural Science Foundation of China (32272377 and 32202123); Zhejiang Provincial “San Nong Jiu Fang” Science and Technology Collaboration Program (2026SNJF022)"
+ },
+ "sets": [
+  {
+   "id": "zheng-2027/free-amino-fresh",
+   "kind": "taste_compounds",
+   "material": "fruiting_body",
+   "basis": "fresh_weight",
+   "locator": "Table 1, column Control (fresh); the table note explains N.D. as not detected",
+   "record": {
+    "method": "free amino acids only, HPLC after OPA derivatization"
+   },
+   "rows": [
+    {
+     "key": "histidine",
+     "value": 0.42,
+     "unit": "mg g−1 FW",
+     "sd": 0.02,
+     "quote": "Histidine | 0.42 ± 0.02ab"
+    },
+    {
+     "key": "glutamic_acid",
+     "value": 0.29,
+     "unit": "mg g−1 FW",
+     "sd": 0.01,
+     "quote": "Glutamate | 0.29 ± 0.01bc"
+    },
+    {
+     "key": "tyrosine",
+     "value": 0.24,
+     "unit": "mg g−1 FW",
+     "sd": 0.0,
+     "quote": "Tyrosine | 0.24 ± 0.00d"
+    },
+    {
+     "key": "alanine",
+     "value": 0.23,
+     "unit": "mg g−1 FW",
+     "sd": 0.01,
+     "quote": "Alanine | 0.23 ± 0.01a"
+    },
+    {
+     "key": "arginine",
+     "value": 0.18,
+     "unit": "mg g−1 FW",
+     "sd": 0.03,
+     "quote": "Arginine | 0.18 ± 0.03d"
+    },
+    {
+     "key": "phenylalanine",
+     "value": 0.1,
+     "unit": "mg g−1 FW",
+     "sd": 0.02,
+     "quote": "Phenylalanine | 0.10 ± 0.02b"
+    },
+    {
+     "key": "asparagine",
+     "value": 0.07,
+     "unit": "mg g−1 FW",
+     "sd": 0.01,
+     "quote": "Asparagine | 0.07 ± 0.01b"
+    },
+    {
+     "key": "tryptophan",
+     "value": 0.06,
+     "unit": "mg g−1 FW",
+     "sd": 0.01,
+     "quote": "Tryptophan | 0.06 ± 0.01b"
+    },
+    {
+     "key": "valine",
+     "value": 0.06,
+     "unit": "mg g−1 FW",
+     "sd": 0.0,
+     "quote": "Valine | 0.06 ± 0.00c"
+    },
+    {
+     "key": "threonine",
+     "value": 0.05,
+     "unit": "mg g−1 FW",
+     "sd": 0.02,
+     "quote": "Threonine | 0.05 ± 0.02a"
+    },
+    {
+     "key": "serine",
+     "value": 0.05,
+     "unit": "mg g−1 FW",
+     "sd": 0.0,
+     "quote": "Serine | 0.05 ± 0.00ab"
+    },
+    {
+     "key": "aspartic_acid",
+     "value": 0.03,
+     "unit": "mg g−1 FW",
+     "sd": 0.01,
+     "quote": "Aspartic acid | 0.03 ± 0.01b"
+    },
+    {
+     "key": "umami_amino_acids",
+     "value": 0.39,
+     "unit": "mg g−1 FW",
+     "sd": 0.02,
+     "quote": "Umami amino | 0.39 ± 0.02de"
+    },
+    {
+     "key": "sweet_amino_acids",
+     "value": 0.34,
+     "unit": "mg g−1 FW",
+     "sd": 0.02,
+     "quote": "Sweet amino | 0.34 ± 0.02a"
+    },
+    {
+     "key": "bitter_amino_acids",
+     "value": 0.85,
+     "unit": "mg g−1 FW",
+     "sd": 0.06,
+     "quote": "Bitter amino | 0.85 ± 0.06c"
+    },
+    {
+     "key": "methionine",
+     "value": null,
+     "text": "not detected",
+     "unit": "mg g−1 FW",
+     "quote": "Methionine | N.D."
+    }
+   ]
+  },
+  {
+   "id": "zheng-2027/nucleotides-fresh",
+   "kind": "taste_compounds",
+   "material": "fruiting_body",
+   "basis": "fresh_weight",
+   "locator": "Table 3, row Control (fresh); columns 5'-CMP, 5'-UMP, 5'-GMP, 5'-AMP, 5'-IMP, Total, EUC",
+   "record": {
+    "method": "5′-nucleotides by HPLC; EUC, the equivalent umami concentration, is calculated from them and the free amino acids"
+   },
+   "rows": [
+    {
+     "key": "cmp",
+     "value": 2.66,
+     "unit": "mg g−1 FW",
+     "sd": 0.87,
+     "quote": "Control | 2.66 ± 0.87c | 0.09 ± 0.03d | 0.08 ± 0.01bc | 0.04 ± 0.02e | 0.011 ± 0.003b | 2.87 ± 0.85cd | 0.71 ± 0.05c"
+    },
+    {
+     "key": "ump",
+     "value": 0.09,
+     "unit": "mg g−1 FW",
+     "sd": 0.03,
+     "quote": "Control | 2.66 ± 0.87c | 0.09 ± 0.03d | 0.08 ± 0.01bc | 0.04 ± 0.02e | 0.011 ± 0.003b | 2.87 ± 0.85cd | 0.71 ± 0.05c"
+    },
+    {
+     "key": "gmp",
+     "value": 0.08,
+     "unit": "mg g−1 FW",
+     "sd": 0.01,
+     "quote": "Control | 2.66 ± 0.87c | 0.09 ± 0.03d | 0.08 ± 0.01bc | 0.04 ± 0.02e | 0.011 ± 0.003b | 2.87 ± 0.85cd | 0.71 ± 0.05c"
+    },
+    {
+     "key": "amp",
+     "value": 0.04,
+     "unit": "mg g−1 FW",
+     "sd": 0.02,
+     "quote": "Control | 2.66 ± 0.87c | 0.09 ± 0.03d | 0.08 ± 0.01bc | 0.04 ± 0.02e | 0.011 ± 0.003b | 2.87 ± 0.85cd | 0.71 ± 0.05c"
+    },
+    {
+     "key": "imp",
+     "value": 0.011,
+     "unit": "mg g−1 FW",
+     "sd": 0.003,
+     "quote": "Control | 2.66 ± 0.87c | 0.09 ± 0.03d | 0.08 ± 0.01bc | 0.04 ± 0.02e | 0.011 ± 0.003b | 2.87 ± 0.85cd | 0.71 ± 0.05c"
+    },
+    {
+     "key": "total_nucleotides",
+     "value": 2.87,
+     "unit": "mg g−1 FW",
+     "sd": 0.85,
+     "quote": "Control | 2.66 ± 0.87c | 0.09 ± 0.03d | 0.08 ± 0.01bc | 0.04 ± 0.02e | 0.011 ± 0.003b | 2.87 ± 0.85cd | 0.71 ± 0.05c"
+    },
+    {
+     "key": "equivalent_umami_concentration",
+     "value": 0.71,
+     "unit": "g MSG/100 g",
+     "sd": 0.05,
+     "quote": "Control | 2.66 ± 0.87c | 0.09 ± 0.03d | 0.08 ± 0.01bc | 0.04 ± 0.02e | 0.011 ± 0.003b | 2.87 ± 0.85cd | 0.71 ± 0.05c"
+    }
+   ]
+  },
+  {
+   "id": "zheng-2027/acids-fresh",
+   "kind": "taste_compounds",
+   "material": "fruiting_body",
+   "basis": "fresh_weight",
+   "locator": "Table 4, row Control (fresh)",
+   "record": {
+    "method": "organic acids by HPLC"
+   },
+   "rows": [
+    {
+     "key": "malic_acid",
+     "value": 1.67,
+     "unit": "mg g−1 FW",
+     "sd": 0.09,
+     "quote": "Control | 1.67 ± 0.09c | 1.29 ± 0.28c | 0.69 ± 0.20b | 0.65 ± 0.05abc | 0.60 ± 0.01d | 0.41 ± 0.06b | 0.01 ± 0.00b | 5.31 ± 0.12c"
+    },
+    {
+     "key": "succinic_acid",
+     "value": 1.29,
+     "unit": "mg g−1 FW",
+     "sd": 0.28,
+     "quote": "Control | 1.67 ± 0.09c | 1.29 ± 0.28c | 0.69 ± 0.20b | 0.65 ± 0.05abc | 0.60 ± 0.01d | 0.41 ± 0.06b | 0.01 ± 0.00b | 5.31 ± 0.12c"
+    },
+    {
+     "key": "citric_acid",
+     "value": 0.69,
+     "unit": "mg g−1 FW",
+     "sd": 0.2,
+     "quote": "Control | 1.67 ± 0.09c | 1.29 ± 0.28c | 0.69 ± 0.20b | 0.65 ± 0.05abc | 0.60 ± 0.01d | 0.41 ± 0.06b | 0.01 ± 0.00b | 5.31 ± 0.12c"
+    },
+    {
+     "key": "fumaric_acid",
+     "value": 0.65,
+     "unit": "mg g−1 FW",
+     "sd": 0.05,
+     "quote": "Control | 1.67 ± 0.09c | 1.29 ± 0.28c | 0.69 ± 0.20b | 0.65 ± 0.05abc | 0.60 ± 0.01d | 0.41 ± 0.06b | 0.01 ± 0.00b | 5.31 ± 0.12c"
+    },
+    {
+     "key": "acetic_acid",
+     "value": 0.6,
+     "unit": "mg g−1 FW",
+     "sd": 0.01,
+     "quote": "Control | 1.67 ± 0.09c | 1.29 ± 0.28c | 0.69 ± 0.20b | 0.65 ± 0.05abc | 0.60 ± 0.01d | 0.41 ± 0.06b | 0.01 ± 0.00b | 5.31 ± 0.12c"
+    },
+    {
+     "key": "oxalic_acid",
+     "value": 0.41,
+     "unit": "mg g−1 FW",
+     "sd": 0.06,
+     "quote": "Control | 1.67 ± 0.09c | 1.29 ± 0.28c | 0.69 ± 0.20b | 0.65 ± 0.05abc | 0.60 ± 0.01d | 0.41 ± 0.06b | 0.01 ± 0.00b | 5.31 ± 0.12c"
+    },
+    {
+     "key": "tartaric_acid",
+     "value": 0.01,
+     "unit": "mg g−1 FW",
+     "sd": 0.0,
+     "quote": "Control | 1.67 ± 0.09c | 1.29 ± 0.28c | 0.69 ± 0.20b | 0.65 ± 0.05abc | 0.60 ± 0.01d | 0.41 ± 0.06b | 0.01 ± 0.00b | 5.31 ± 0.12c"
+    },
+    {
+     "key": "total_organic_acids",
+     "value": 5.31,
+     "unit": "mg g−1 FW",
+     "sd": 0.12,
+     "quote": "Control | 1.67 ± 0.09c | 1.29 ± 0.28c | 0.69 ± 0.20b | 0.65 ± 0.05abc | 0.60 ± 0.01d | 0.41 ± 0.06b | 0.01 ± 0.00b | 5.31 ± 0.12c"
+    }
+   ]
+  },
+  {
+   "id": "zheng-2027/panel-fresh",
+   "kind": "sensory_panel",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Section 3.3, text on Fig. 3D",
+   "record": {
+    "preparation": "raw, fresh",
+    "panel_size": 10,
+    "panel_type": "trained; they looked at, smelled and touched the raw mushrooms and did not taste them",
+    "scale_min": 1,
+    "scale_max": 5,
+    "scale_words": "1 extremely poor, 2 poor, 3 acceptable, 4 good, 5 excellent; overall below 3.5 counted as no longer fit for sale",
+    "comparison_samples": "the same mushrooms fresh and after storage at 20 °C and 4 °C"
+   },
+   "rows": [
+    {
+     "key": "aroma",
+     "value": 4.8,
+     "unit": "score",
+     "quote": "Fresh C. comatus received an aroma score of 4.80, with panelists describing fresh, sweet, and mushroom-like notes."
+    }
+   ]
+  },
+  {
+   "id": "zheng-2027/panel-20c-day4",
+   "kind": "sensory_panel",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Section 3.3, text on Fig. 3D",
+   "record": {
+    "preparation": "raw, after 4 days at 20 °C in polyethylene bags",
+    "panel_size": 10,
+    "panel_type": "trained; they looked at, smelled and touched the raw mushrooms and did not taste them",
+    "scale_min": 1,
+    "scale_max": 5,
+    "scale_words": "1 extremely poor, 2 poor, 3 acceptable, 4 good, 5 excellent; overall below 3.5 counted as no longer fit for sale",
+    "comparison_samples": "the same mushrooms fresh and after storage at 20 °C and 4 °C"
+   },
+   "rows": [
+    {
+     "key": "aroma",
+     "value": 2.3,
+     "unit": "score",
+     "quote": "by day 4, the score had dropped further to 2.30 as an offensive odor was perceived"
+    },
+    {
+     "key": "overall_acceptability",
+     "value": 2.55,
+     "unit": "score",
+     "quote": "the overall acceptance score of the RT group declined by 22.96% as early as day 2 (Supplementary Table S1), plummeting to only 2.55 by day 4"
+    }
+   ]
+  },
+  {
+   "id": "zheng-2027/panel-4c-day4",
+   "kind": "sensory_panel",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Section 3.3, text on Fig. 3D",
+   "record": {
+    "preparation": "raw, after 4 days at 4 °C in polyethylene bags",
+    "panel_size": 10,
+    "panel_type": "trained; they looked at, smelled and touched the raw mushrooms and did not taste them",
+    "scale_min": 1,
+    "scale_max": 5,
+    "scale_words": "1 extremely poor, 2 poor, 3 acceptable, 4 good, 5 excellent; overall below 3.5 counted as no longer fit for sale",
+    "comparison_samples": "the same mushrooms fresh and after storage at 20 °C and 4 °C"
+   },
+   "rows": [
+    {
+     "key": "aroma",
+     "value": 4.1,
+     "unit": "score",
+     "quote": "the LT group retained an aroma score of 4.10 on day 4, with no detectable off odors reported"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "zheng-2027/shelf-life",
+   "field": "production",
+   "value": "Picked mushrooms in plastic bags had lost their sale value by day 4 at 20 °C and by day 8 at 4 °C.",
+   "record": {
+    "form": "fresh fruiting body",
+    "process": "stored in polyethylene bags"
+   },
+   "quote": "The shelf-life endpoint was defined as the time point at which the fruiting bodies lost commercial value. Based on the preliminary experiments (Supplementary Fig. S1), the endpoint was set to 4 days for the RT group and 8 days for the LT group.",
+   "locator": "Section 2.1"
+  },
+  {
+   "id": "zheng-2027/flavour-fresh",
+   "field": "flavour",
+   "value": "Fresh mushrooms smelled fresh, sweet and mushroom-like.",
+   "record": {
+    "material": "fruiting_body, raw and fresh",
+    "how_judged": "smelled by 10 trained panellists"
+   },
+   "quote": "Fresh C. comatus received an aroma score of 4.80, with panelists describing fresh, sweet, and mushroom-like notes.",
+   "locator": "Section 3.3"
+  },
+  {
+   "id": "zheng-2027/octanal",
+   "field": "aroma_compound",
+   "value": "Octanal, which smells of citrus, was named a main contributor to the smell of the fresh mushroom.",
+   "record": {
+    "material": "fruiting_body",
+    "method": "HS-SPME-GC-MS, with odour activity values from published thresholds"
+   },
+   "quote": "Octanal, the second most abundant volatile, imparts a citrus-like aroma and, with an OAV of 227.14, was identified as a principal flavor contributor",
+   "locator": "Section 3.3"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Soluble sugars, Table 2",
+   "why": "Measured after the extract was broken down with acid, so they include sugars from larger carbohydrates."
+  },
+  {
+   "what": "Norvaline",
+   "why": "Not a food protein amino acid; a marker of doubtful identity here."
+  },
+  {
+   "what": "Soluble protein (63.62 mg/g fresh)",
+   "why": "Soluble protein by dye binding, not crude protein; no key."
+  },
+  {
+   "what": "Values for days 2 to 8",
+   "why": "Only the fresh mushroom is kept; the storage trend is given as a fact and panel scores."
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "atcc-22314",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": null,
+    "year": null
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Opened the page. It is the ATCC 22314 product page, titled 'Coprinus comatus Fries, teleomorph'. The page gives no strain name beyond the catalogue number and marks it as not a type strain.",
+    "The page shows no publication, deposit or revision date. The only date is the footer '(c) ATCC 2026'. The record's year 2027 is therefore the date read, not a date printed on the page, so the year cannot be matched. first_author is null because the author is the institution.",
+    "Catalogue page, not peer-reviewed."
+  ]
+}

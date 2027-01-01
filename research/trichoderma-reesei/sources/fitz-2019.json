@@ -1,0 +1,56 @@
+{
+ "source": {
+  "id": "fitz-2019",
+  "kind": "journal",
+  "authors": "Fitz E, Gamauf C, Seiboth B, Wanka F",
+  "year": 2019,
+  "title": "Deletion of the small GTPase rac1 in Trichoderma reesei provokes hyperbranching and impacts growth and cellulase production",
+  "venue": "Fungal Biology and Biotechnology",
+  "doi": "10.1186/s40694-019-0078-5",
+  "url": "https://doi.org/10.1186/s40694-019-0078-5",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6798449/fullTextXML",
+  "funding": "Austrian COMET programme, managed by the Austrian Research Promotion Agency FFG"
+ },
+ "sets": [
+  {
+   "id": "fitz-2019/k1-hyphae",
+   "kind": "dimensions",
+   "material": "mycelium",
+   "basis": "not_applicable",
+   "locator": "Table 1, column K1 (the reference strain, not the deletion strain); hypha_diameter is the row \"Diameter\", hyphal_length is the row \"Central hyphal length\"; conditions in the table title and Methods, \"Microscopy\"",
+   "record": {
+    "strain_or_product": "Reference strain K1, built from T. reesei QM9414 Δtku70",
+    "conditions": "liquid culture on lactose, 27 h, 28 °C, 250 rpm",
+    "method": "Leica DMi8 microscope, 63× objective, measured in ImageJ, n = 25"
+   },
+   "rows": [
+    {
+     "key": "hypha_diameter",
+     "value": 4.3,
+     "unit": "µm",
+     "sd": 1.5,
+     "quote": "Diameter (µm) 4.3 ± 1.5 6.4 ± 0.4"
+    },
+    {
+     "key": "hyphal_length",
+     "value": 498.8,
+     "unit": "µm",
+     "sd": 128.0,
+     "quote": "Central hyphal length (µm) 498.8 ± 128.0 214.4 ± 80.3"
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "rejected": [
+  {
+   "what": "Mycelium length, average branch length and number of tips",
+   "why": "No field in data/fields.json fits them."
+  },
+  {
+   "what": "The Δrac1 column",
+   "why": "A mutant made to branch abnormally, not the normal form of the species."
+  }
+ ]
+}

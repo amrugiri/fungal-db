@@ -1,0 +1,33 @@
+{
+  "reader": "claude-opus-5-6 (second reader, blind); facts re-read against the final text by a fresh reader, claude-opus-5-6, on 2027-01-01",
+  "read_at": "https://food.ec.europa.eu/system/files/2019-10/novel-food_consult-status_coprinus-comatus_aesan.pdf",
+  "sets": {},
+  "facts": {
+    "aesan-2019-coprinus/mycelium-novel": {
+      "found": true,
+      "value": "Status: Novel Food. The dehydrated mycelium powder has no history of safe and significant consumption in the EU before 15 May 1997, and equivalence with the fruiting body could not be established",
+      "record": {
+        "jurisdiction": "European Union; recipient Member State Spain (AESAN)",
+        "identifier": "Ref. Ares(2019)6700914; Article 4(2) of Regulation (EU) 2015/2283",
+        "date": "29/10/2019",
+        "outcome_words": "is considered as novel food",
+        "strain_or_product": "Coprinus comatus dehydrated mycelium powder, intended as food supplement and for smoothies; strain not stated"
+      },
+      "quote": "The dehydrated mycelium powder of the fungus Coprinus comatus is considered as novel food since it does not present history of safe and significant consumption in the European Union before May 15, 1997",
+      "agrees": true
+    },
+    "aesan-2019-coprinus/fruiting-body-history": {
+      "found": true,
+      "value": "The carpophore has a history of safe and significant consumption in the EU before 15 May 1997; this is not valid for the mycelium",
+      "record": {
+        "jurisdiction": "European Union; recipient Member State Spain (AESAN)",
+        "identifier": "Ref. Ares(2019)6700914; Article 4(2) of Regulation (EU) 2015/2283",
+        "date": "29/10/2019",
+        "outcome_words": "has a history of safe and significant consumption in the European Union before May 15, 1997",
+        "strain_or_product": "carpophore (reproductive part) of Coprinus comatus; strain not stated"
+      },
+      "quote": "Although the carpophore (reproductive part) has a history of safe and significant consumption in the European Union before May 15, 1997, this consumption history is not valid for the mycelium (vegetative part)",
+      "agrees": true
+    }
+  }
+}

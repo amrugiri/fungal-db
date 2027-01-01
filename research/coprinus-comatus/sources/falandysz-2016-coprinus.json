@@ -1,0 +1,44 @@
+{
+ "source": {
+  "id": "falandysz-2016-coprinus",
+  "kind": "journal",
+  "authors": "Falandysz J",
+  "year": 2016,
+  "title": "Mercury bio-extraction by fungus Coprinus comatus: a possible bioindicator and mycoremediator of polluted soils?",
+  "venue": "Environmental Science and Pollution Research 23, 7444",
+  "doi": "10.1007/s11356-015-5971-8",
+  "url": "https://doi.org/10.1007/s11356-015-5971-8",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4846694/fullTextXML",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "falandysz-2016-coprinus/scrapyard",
+   "field": "safety_note",
+   "value": "Wild mushrooms picked beside a scrap yard in a Polish town held a median of 9.2 mg of mercury per kg of dry cap and 5.2 mg per kg of dry stem.",
+   "record": {
+    "material": "wild fruiting bodies, caps and stems, Kartuzy, Poland"
+   },
+   "quote": "Hg content of fruiting bodies from that stand was high and median value was 9.2-mg kg−1 dm in caps and 5.2-mg kg−1 dm in stipes, An elevated content of Hg in topsoil and hence also in flesh of mushrooms at the stand no 3 could be explained by character of the ground usage there, where a scrap-heap and recycling company is active from a year.",
+   "locator": "Results and discussion, first paragraph; Table 2, place 3"
+  },
+  {
+   "id": "falandysz-2016-coprinus/soil",
+   "field": "safety_note",
+   "value": "The more mercury in the soil, the more the mushroom held. The author warns that mushrooms from city ground can be highly contaminated.",
+   "record": {
+    "material": "wild fruiting bodies and the soil under them, eight places in northern Poland"
+   },
+   "quote": "The contents of Hg in caps and stipes of C. comatus in this study correlated positively with the levels of soil contamination (Fig. 2). [...] the specimens of C. comatus emerged in urban soils can be considerably or highly contaminated with mercury.",
+   "locator": "Results and discussion"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Mercury values from other countries, Table 3",
+   "why": "Repeated from older papers, which are the sources."
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "source": {
+  "id": "mycelia-m8401",
+  "kind": "catalogue",
+  "authors": "Mycelia NV",
+  "year": 2027,
+  "title": "M8401 Calocybe indica",
+  "venue": "Mycelia strain shop, read 2027-01-01",
+  "doi": null,
+  "url": "https://mycelia.be/m8401-calocybe-indica/",
+  "access": "full_text",
+  "read_at": "https://mycelia.be/m8401-calocybe-indica/",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "mycelia-m8401/strain",
+   "field": "strain",
+   "value": "Mycelia M8401, sold as mother culture, mother spawn or inoculum",
+   "record": {
+    "collection": "Mycelia (commercial culture supplier, Belgium)",
+    "number": "M8401",
+    "used_for": "mushroom growing"
+   },
+   "quote": "M8401 Calocybe indica … Mother culture - TubeMother culture - Petri dishMother culture - CryovialMother spawn – Large syringeMother spawn - BagInoculum - Bag",
+   "locator": "Product title and options"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Cap 10-14 cm in diameter",
+   "why": "A seller's description; sizes need a journal."
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "source": {
+  "id": "winterboer-1983",
+  "kind": "journal",
+  "authors": "Winterboer A, Eicker A",
+  "year": 1983,
+  "title": "’n Bydrae tot die basidiokarpmorfologie van Coprinus comatus (A contribution to the basidiocarp morphology of Coprinus comatus)",
+  "venue": "Suid-Afrikaanse Tydskrif vir Natuurwetenskap en Tegnologie 2(3), 140–145",
+  "doi": "10.4102/satnt.v2i3.1118",
+  "url": "https://doi.org/10.4102/satnt.v2i3.1118",
+  "access": "full_text",
+  "read_at": "https://journals.satnt.aosis.co.za/index.php/satnt/article/download/1118/2282",
+  "funding": "University of Pretoria and the CSIR (WNNR), as thanked in the acknowledgements"
+ },
+ "sets": [
+  {
+   "id": "winterboer-1983/mature",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "pp. 140-141; the sentence on the cap starts at the foot of p. 140 (\"Die pileus van\") and goes on under Figure 1. Stem diameter is approximate; stem length is a maximum",
+   "record": {
+    "strain_or_product": "not stated",
+    "conditions": "grown in the laboratory, mature, before the cap dissolves",
+    "method": "not stated"
+   },
+   "rows": [
+    {
+     "key": "cap_diameter",
+     "min": 4,
+     "max": 5,
+     "unit": "cm",
+     "quote": "’n volwasse basidiokarp is voor outolise 13-15 cm hoog en 4 - 5 cm in deursnee. Die steel het ’n deursnee van ongeveer 3 cm en kan ’n lengte van tot 24 cm bereik."
+    },
+    {
+     "key": "stem_diameter",
+     "value": 3,
+     "unit": "cm",
+     "quote": "’n volwasse basidiokarp is voor outolise 13-15 cm hoog en 4 - 5 cm in deursnee. Die steel het ’n deursnee van ongeveer 3 cm en kan ’n lengte van tot 24 cm bereik."
+    },
+    {
+     "key": "stem_length",
+     "value": 24,
+     "unit": "cm",
+     "quote": "’n volwasse basidiokarp is voor outolise 13-15 cm hoog en 4 - 5 cm in deursnee. Die steel het ’n deursnee van ongeveer 3 cm en kan ’n lengte van tot 24 cm bereik."
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "winterboer-1983/cap",
+   "field": "morphology",
+   "value": "A mature cap stands 13 to 15 cm tall before it dissolves. It starts egg-shaped, turns into a cylinder, then a bell.",
+   "record": {
+    "structure": "cap"
+   },
+   "quote": "Die pileus van die onvolwasse basidiokarp is aan- vanklik ovaalvormig, word later silindervormig en by verdere ontwikkeling word dit klokvormig [...] Die pileus van [...] ’n volwasse basidiokarp is voor outolise 13-15 cm hoog",
+   "locator": "pp. 140-141; the sentence on height starts at the foot of p. 140 and goes on under Figure 1"
+  },
+  {
+   "id": "winterboer-1983/scales",
+   "field": "morphology",
+   "value": "The cap is covered in hairy scales made of fungal threads that run lengthwise.",
+   "record": {
+    "structure": "cap surface"
+   },
+   "quote": "Die buitenste oppervlak van die pileus is bedek met harige skubbe wat bestaan uit lengtever- lopende hifes.",
+   "locator": "p. 141"
+  },
+  {
+   "id": "winterboer-1983/stem-hyphae",
+   "field": "morphology",
+   "value": "The stem is built from two kinds of thread, wide swollen ones and narrow ones, running lengthwise.",
+   "record": {
+    "structure": "stem tissue"
+   },
+   "quote": "Die hifes in die steel het versterkende dwarswande en is in ’n lengteverlopende patroon gerangskik (Fig. 3). [...] bevat die steel ook twee soorte hifes, naamlik breë, opgeblase hifes en nouer draadagtige hifes",
+   "locator": "p. 141, Figs 3 and 5"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Keeps up to 6 days in a refrigerator",
+   "why": "Repeated from three older works, which are the sources."
+  }
+ ]
+}

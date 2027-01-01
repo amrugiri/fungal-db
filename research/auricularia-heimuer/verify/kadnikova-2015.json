@@ -1,0 +1,214 @@
+{
+  "reader": "verifier (blind second reading)",
+  "read_at": "https://pubs.sciepub.com/jfnr/3/8/1/jfnr-3-8-1.pdf",
+  "sets": {
+    "kadnikova-2015/composition": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Dry Auricularia auricula-judae (so named), bought at a local supermarket in Harbin (Kharbin), China",
+        "protein_method": "Kjeldahl (AOAC 981.10), Kjeltec auto 1030 Tecator",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": {
+        "ash": {
+          "value": 3.6,
+          "unit": "g/100 g",
+          "sd": 1.0,
+          "quote": "Table 1 (g/100 g of dry matter): ash 3.6±1.0"
+        },
+        "protein": {
+          "value": 12.5,
+          "unit": "g/100 g",
+          "sd": 0.4,
+          "quote": "Table 1 (g/100 g of dry matter): protein 12.5±0.4"
+        },
+        "fat": {
+          "value": 1.7,
+          "unit": "g/100 g",
+          "sd": 0.2,
+          "quote": "Table 1 (g/100 g of dry matter): fat 1.7±0.2"
+        },
+        "carbohydrate": {
+          "value": 66.1,
+          "unit": "g/100 g",
+          "sd": 4.0,
+          "quote": "Table 1 (g/100 g of dry matter): total carbohydrate 66.1±4.0"
+        },
+        "chitin": {
+          "value": 5.4,
+          "unit": "g/100 g",
+          "sd": 0.5,
+          "quote": "Table 1 (g/100 g of dry matter): chitin 5.4±0.5"
+        }
+      }
+    },
+    "kadnikova-2015/energy": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Dry Auricularia auricula-judae (so named), bought at a local supermarket in Harbin (Kharbin), China",
+        "protein_method": "Kjeldahl (AOAC 981.10), Kjeltec auto 1030 Tecator",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": {
+        "energy": {
+          "value": 327.7,
+          "unit": "kcal/100 g",
+          "quote": "Its average calorific value is 327.7 kcal/100 g of dry matter."
+        }
+      }
+    },
+    "kadnikova-2015/moisture": {
+      "material": "fruiting_body",
+      "basis": "as_sold",
+      "record": {
+        "strain_or_product": "Dry Auricularia auricula-judae (so named), bought at a local supermarket in Harbin (Kharbin), China",
+        "protein_method": "Kjeldahl (AOAC 981.10), Kjeltec auto 1030 Tecator",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": {
+        "moisture": {
+          "value": 12.3,
+          "unit": "%",
+          "quote": "Moisture content of dry mushrooms is 12.3%."
+        }
+      }
+    },
+    "kadnikova-2015/amino-acids": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Dry Auricularia auricula-judae (so named), bought at a local supermarket in Harbin (Kharbin), China",
+        "hydrolysis_method": "6 N HCl under vacuum, 110 °C, 24 h; amino acid analyzer Hitachi L-8800, ninhydrin; tryptophan not determined"
+      },
+      "rows": {
+        "aspartic_acid": {
+          "value": 8.8,
+          "unit": "mg/g",
+          "sd": 0.13,
+          "quote": "Table 5 (mg/ g of dry matter): Asp 8.80±0.13"
+        },
+        "threonine": {
+          "value": 4.89,
+          "unit": "mg/g",
+          "sd": 0.58,
+          "quote": "Table 5 (mg/ g of dry matter): Thr 4.89±0.58"
+        },
+        "serine": {
+          "value": 9.75,
+          "unit": "mg/g",
+          "sd": 0.5,
+          "quote": "Table 5 (mg/ g of dry matter): Ser 9.75± 0.50"
+        },
+        "glutamic_acid": {
+          "value": 10.3,
+          "unit": "mg/g",
+          "sd": 0.92,
+          "quote": "Table 5 (mg/ g of dry matter): Glu 10.30±0.92"
+        },
+        "glycine": {
+          "value": 7.3,
+          "unit": "mg/g",
+          "sd": 0.6,
+          "quote": "Table 5 (mg/ g of dry matter): Gly 7.30±0.60"
+        },
+        "alanine": {
+          "value": 7.49,
+          "unit": "mg/g",
+          "sd": 0.91,
+          "quote": "Table 5 (mg/ g of dry matter): Ala 7.49±0.91"
+        },
+        "valine": {
+          "value": 3.53,
+          "unit": "mg/g",
+          "sd": 0.65,
+          "quote": "Table 5 (mg/ g of dry matter): Val 3.53±0.65"
+        },
+        "cysteine": {
+          "value": 0.5,
+          "unit": "mg/g",
+          "sd": 0.23,
+          "quote": "Table 5 (mg/ g of dry matter): Cys 0.50±0.23"
+        },
+        "methionine": {
+          "value": 0.29,
+          "unit": "mg/g",
+          "sd": 0.03,
+          "quote": "Table 5 (mg/ g of dry matter): Met 0.29±0.03"
+        },
+        "isoleucine": {
+          "value": 1.89,
+          "unit": "mg/g",
+          "sd": 0.24,
+          "quote": "Table 5 (mg/ g of dry matter): Ile 1.89±0.24"
+        },
+        "leucine": {
+          "value": 4.89,
+          "unit": "mg/g",
+          "sd": 0.71,
+          "quote": "Table 5 (mg/ g of dry matter): Leu 4.89±0.71"
+        },
+        "tyrosine": {
+          "value": 3.56,
+          "unit": "mg/g",
+          "sd": 0.65,
+          "quote": "Table 5 (mg/ g of dry matter): Tyr 3.56±0.65"
+        },
+        "phenylalanine": {
+          "value": 2.76,
+          "unit": "mg/g",
+          "sd": 0.15,
+          "quote": "Table 5 (mg/ g of dry matter): Phe 2.76±0.15"
+        },
+        "lysine": {
+          "value": 4.04,
+          "unit": "mg/g",
+          "sd": 0.63,
+          "quote": "Table 5 (mg/ g of dry matter): Lys 4.04±0.63"
+        },
+        "histidine": {
+          "value": 2.16,
+          "unit": "mg/g",
+          "sd": 0.22,
+          "quote": "Table 5 (mg/ g of dry matter): His 2.16±0.22"
+        },
+        "arginine": {
+          "value": 3.68,
+          "unit": "mg/g",
+          "sd": 0.71,
+          "quote": "Table 5 (mg/ g of dry matter): Arg 3.68±0.71"
+        },
+        "proline": {
+          "value": 5.8,
+          "unit": "mg/g",
+          "sd": 1.0,
+          "quote": "Table 5 (mg/ g of dry matter): Pro 5.80±1.0"
+        },
+        "total": {
+          "value": 75.83,
+          "unit": "mg/g",
+          "sd": 0.52,
+          "quote": "Table 5 (mg/ g of dry matter): Total 75.83±0.52"
+        },
+        "total_essential": {
+          "value": 26.35,
+          "unit": "mg/g",
+          "quote": "Table 5 (mg/ g of dry matter): Total Essential AA 26.35"
+        }
+      }
+    }
+  },
+  "facts": {
+    "kadnikova-2015/limiting": {
+      "found": true,
+      "value": "Methionine, cystine and isoleucine, against the FAO/WHO standard protein (reference 36, FAO/WHO 1991)",
+      "record": {
+        "reference_pattern": "FAO/WHO standard protein (ref. 36: FAO/WHO 1991, Protein quality evaluation)",
+        "material": "dry fruiting body bought at a supermarket"
+      },
+      "quote": "shows methionine, cystine, and isoleucine are limiting amino acids of A. auricula-judae protein.",
+      "agrees": true
+    }
+  }
+}

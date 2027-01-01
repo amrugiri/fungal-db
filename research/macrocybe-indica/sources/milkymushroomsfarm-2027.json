@@ -1,0 +1,52 @@
+{
+ "source": {
+  "id": "milkymushroomsfarm-2027",
+  "kind": "product_page",
+  "authors": "Milky Mushrooms Farm",
+  "year": 2027,
+  "title": "Milky Mushrooms shop",
+  "venue": "milkymushroom.in, read 2027-01-01",
+  "doi": null,
+  "url": "https://www.milkymushroom.in/shop",
+  "access": "full_text",
+  "read_at": "https://www.milkymushroom.in/shop",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "milkymushroomsfarm-2027/powder",
+   "field": "product",
+   "value": "Milky mushroom powder, 250 g pack, ground from dried mushrooms",
+   "record": {
+    "company": "Milky Mushrooms Farm, Dindigul, India",
+    "product_type": "dried mushroom powder",
+    "date_read": "2027-01-01"
+   },
+   "quote": "100% pure organic Milky Mushroom powder. Ground from dried, selected mushrooms",
+   "locator": "Organic Milky Mushroom Powder"
+  },
+  {
+   "id": "milkymushroomsfarm-2027/slices",
+   "field": "product",
+   "value": "Dried milky mushroom slices, 250 g pack",
+   "record": {
+    "company": "Milky Mushrooms Farm, Dindigul, India",
+    "product_type": "dried sliced mushroom",
+    "date_read": "2027-01-01"
+   },
+   "quote": "Premium sundried Milky Mushroom slices with intense earthy aroma.",
+   "locator": "Dehydrated Milky Mushroom Slices"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Premium Fresh Milky Mushrooms",
+   "why": "Marked sold out on the day it was read."
+  },
+  {
+   "what": "Health claims and 'firm, meaty texture'",
+   "why": "A seller's own words, not a measurement."
+  }
+ ]
+}

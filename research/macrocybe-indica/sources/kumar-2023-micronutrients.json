@@ -1,0 +1,122 @@
+{
+ "source": {
+  "id": "kumar-2023-micronutrients",
+  "kind": "journal",
+  "authors": "Kumar S, Sagar A",
+  "year": 2023,
+  "title": "Micronutrient status of cultivated mushrooms of India",
+  "venue": "Mushroom Research 32(2): 123-131",
+  "doi": "10.36036/mr.32.2.2023.141871",
+  "url": "https://doi.org/10.36036/mr.32.2.2023.141871",
+  "access": "full_text",
+  "read_at": "https://epubs.icar.org.in/index.php/MR/article/download/141871/53515",
+  "funding": null
+ },
+ "sets": [
+  {
+   "id": "kumar-2023-micronutrients/vitamins",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 1, Calocybe indica column",
+   "record": {
+    "strain_or_product": "Calocybe indica, strain DMRO-302, first flush, dried at 40-45 °C",
+    "protein_method": "no protein reported",
+    "nitrogen_factor": "not applicable"
+   },
+   "rows": [
+    {
+     "key": "riboflavin",
+     "value": 0.646,
+     "unit": "mg/100 g",
+     "quote": "3 Vitamin B2 mg/100g DW 1.5 0.646 0.189 0.551 1.625"
+    },
+    {
+     "key": "niacin",
+     "value": 96.99,
+     "unit": "mg/100 g",
+     "quote": "4 Vitamin B3 mg/100g DW 49.68 96.99 78.14 42.62 98.16"
+    },
+    {
+     "key": "folate",
+     "value": 0.145,
+     "unit": "mg/100 g",
+     "quote": "7 Vitamin B9 mg/100g DW 0.148 0.145 0.121 0.214 0.172"
+    },
+    {
+     "key": "vitamin_c",
+     "value": 24.2,
+     "unit": "mg/100 g",
+     "quote": "9 Vitamin C mg/100g DW 34.6 24.2 60.0 67.7 81.1"
+    }
+   ]
+  },
+  {
+   "id": "kumar-2023-micronutrients/minerals",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 2, Calocybe indica column",
+   "record": {
+    "strain_or_product": "Calocybe indica, strain DMRO-302, first flush, dried at 40-45 °C",
+    "protein_method": "no protein reported",
+    "nitrogen_factor": "not applicable"
+   },
+   "rows": [
+    {
+     "key": "potassium",
+     "value": 4.1,
+     "unit": "g/100 g",
+     "quote": "1 Potassium (K) g/100g DW 5.6 4.1 3.7 6.2 5.3"
+    },
+    {
+     "key": "phosphorus",
+     "value": 0.58,
+     "unit": "g/100 g",
+     "quote": "2 Phosphorus (P) g/100g DW 1.42 0.58 0.61 1.22 1.40"
+    },
+    {
+     "key": "magnesium",
+     "value": 0.11,
+     "unit": "g/100 g",
+     "quote": "3 Magnesium (Mg) g/100g DW 0.13 0.11 0.24 0.17 0.13"
+    },
+    {
+     "key": "calcium",
+     "value": 40.0,
+     "unit": "mg/100 g",
+     "quote": "4 Calcium (Ca) mg/100g DW 31.3 40.0 88.3 72.0 39.3"
+    },
+    {
+     "key": "sodium",
+     "value": 101.4,
+     "unit": "mg/100 g",
+     "quote": "5 Sodium (Na) mg/100g DW 87.6 101.4 27.38 53.9 69.8"
+    },
+    {
+     "key": "iron",
+     "value": 13.7,
+     "unit": "mg/100 g",
+     "quote": "7 Iron (Fe) mg/100g DW 6.45 13.7 6.58 29.4 28.2"
+    },
+    {
+     "key": "zinc",
+     "value": 2.39,
+     "unit": "mg/100 g",
+     "quote": "10 Zinc (Zn) mg/100g DW 5.272 2.39 4.786 8.725 8.307"
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "rejected": [
+  {
+   "what": "Vitamin B12 (0.96)",
+   "why": "The row says µg per 100 g and the footnote says µg per 100 mg, a thousandfold difference."
+  },
+  {
+   "what": "Vitamin D (0.379 mg/100 g)",
+   "why": "The paper does not say whether it is vitamin D2."
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+  "reader": "verifier (blind second reading)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10253166/fullTextXML",
+  "sets": {
+    "nath-2023/size-range": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "thirty-three wild strains of C. indica from the ICAR-DMR culture bank, Solan",
+        "conditions": "pasteurised wheat straw, casing of 75% garden soil and 25% sand, 32 ± 2 °C, relative humidity 85 ± 5%, 1000 lux for 6 h",
+        "method": "pileus length and stipe length/width recorded in cm; instrument not stated; range of strain values"
+      },
+      "rows": {
+        "cap_diameter": {
+          "min": 4,
+          "max": 10.17,
+          "unit": "cm",
+          "quote": "Variations were observed for pileus (cap) length in the thirty-three strains, ranging from 4.00 to 10.17 cm."
+        },
+        "stem_length": {
+          "min": 2.17,
+          "max": 14.8,
+          "unit": "cm",
+          "quote": "highest stipe length was recorded in DMRO-299 (14.80 cm) followed by DMRO-46 (9.30 cm). Minimum stipe length was observed in DMRO-81 (2.17 cm)."
+        },
+        "stem_diameter": {
+          "min": 1.13,
+          "max": 2.97,
+          "unit": "cm",
+          "quote": "Stipe width diameter was maximum in DMRO-454 and DMRO-528 (2.97 cm) and minimum in DMRO-325 (1.13 cm)."
+        }
+      }
+    }
+  },
+  "facts": {
+    "nath-2023/common-name": {
+      "found": true,
+      "value": "milky mushroom",
+      "quote": "Calocybe indica, generally referred as milky mushroom, is one of the edible mushroom species suitable for cultivation in the tropical and sub-tropical regions of the world.",
+      "agrees": true
+    },
+    "nath-2023/dmro-302": {
+      "found": true,
+      "value": "DMRO-302, also DMR Milky-334, the commercially released strain used as the control",
+      "record": {
+        "collection": "ICAR-Directorate of Mushroom Research (ICAR-DMR), Solan, India",
+        "number": "DMRO-302",
+        "used_for": "commercial cultivation in India; control in the trial"
+      },
+      "quote": "the control, i.e., commercially released strain DMR Milky-334 (DMRO-302) … very few strains were reported for commercial cultivation in India viz. APK-2 [8,9], Directorate of Mushroom Research (DMR)-Milky-985, DMR-Milky-334 (DMRO-302)",
+      "agrees": true
+    },
+    "nath-2023/dmro-299": {
+      "found": true,
+      "value": "DMRO-299, highest yield of the thirty-three wild strains (64.08% biological efficiency)",
+      "record": {
+        "collection": "culture bank, ICAR-Directorate of Mushroom Research (ICAR-DMR), Solan, India",
+        "number": "DMRO-299",
+        "used_for": "cultivation trial"
+      },
+      "quote": "Notably, highest yield (BE %) was observed in DMRO-299 (64.08%) followed by DMRO-321(56.84%).",
+      "agrees": true
+    }
+  }
+}

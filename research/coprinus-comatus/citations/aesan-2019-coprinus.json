@@ -1,0 +1,17 @@
+{
+  "id": "aesan-2019-coprinus",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Downloaded the PDF and read its text. It carries 'Ref. Ares(2019)6700914 - 29/10/2019', names the Spanish Agency for Food Safety and Nutrition (AESAN) as Recipient Member State, and concerns 'Coprinus comatus dehydrated mycelium powder'. Number and date match the record.",
+    "The record title is a composed title ('Coprinus comatus dehydrated mycelium powder: consultation to determine...'). The document's own heading is 'Application for consultation to determine the status of a novel food, pursuant to Article 4(2) of Regulation (EU) 2015/2283'. Not verbatim, but the same document.",
+    "Regulatory record, not a journal article, so peer_reviewed is false. It is a member-state consultation request, not a Commission decision."
+  ]
+}

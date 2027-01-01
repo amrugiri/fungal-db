@@ -1,0 +1,17 @@
+{
+  "id": "gbif-8168755",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "GBIF API record https://api.gbif.org/v1/species/8168755 is live and matches: Auricularia heimuer F.Wu, B.K.Cui & Y.C.Dai, ACCEPTED, Fungi > Basidiomycota > Agaricomycetes > Auriculariales > Auriculariaceae. Record year 2023 matches lastCrawled 2023-08-22.",
+    "The human page https://www.gbif.org/species/8168755 returned HTTP 403 (bot check) and was not opened or worked around; the API record is the one read, as in read_at.",
+    "Taxonomy database, not peer reviewed."
+  ]
+}

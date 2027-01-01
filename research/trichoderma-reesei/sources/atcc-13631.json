@@ -1,0 +1,36 @@
+{
+ "source": {
+  "id": "atcc-13631",
+  "kind": "catalogue",
+  "authors": "American Type Culture Collection",
+  "year": 2027,
+  "title": "Trichoderma reesei Simmons, ATCC 13631",
+  "venue": "ATCC online catalogue, read 2027-01-01",
+  "doi": null,
+  "url": "https://www.atcc.org/products/13631",
+  "access": "full_text",
+  "read_at": "https://www.atcc.org/products/13631",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "atcc-13631/strain",
+   "field": "strain",
+   "value": "ATCC 13631, the type strain QM 6a, isolated from a cotton duck shelter on Bougainville Island",
+   "record": {
+    "collection": "ATCC",
+    "number": "13631",
+    "used_for": "food production research, biofuel production and agricultural research"
+   },
+   "quote": "Strain designation QM 6a [CBS 383.78, IMI 192654, IMI 45548, T.V. B117] … Type strain Yes … Isolation source Cotton duck shelter … Geographical isolation Papua New Guinea; Bougainville Island … Applications Biofuel production Food production research Agricultural research",
+   "locator": "Product details"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "\"Potential strain for mycoprotein production\"",
+   "why": "The catalogue lists this as a possible use, with no study or data behind it."
+  }
+ ]
+}

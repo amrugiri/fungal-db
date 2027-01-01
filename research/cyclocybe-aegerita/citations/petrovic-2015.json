@@ -1,0 +1,17 @@
+{
+  "id": "petrovic-2015",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": true,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Crossref record read 2027-01-01 at https://api.crossref.org/works/10.1007/s13197-015-1783-6: title, first author (Petrović) and year match the source file. Crossref lists no update-to or updated-by, and https://api.crossref.org/works?filter=updates:10.1007/s13197-015-1783-6 returns 0 results.",
+    "Europe PMC record for PMC4573151 read 2027-01-01: publication type research-article, no correction or retraction notice listed; the PMC page in read_at is the same article.",
+    "Crossref volume 52, issue 10, pages 6711-6718, published online 2015-03-07 and in print 2015-10, matching the source venue. The source year 2015 matches both dates. Journal article in Journal of Food Science and Technology (Springer)."
+  ]
+}

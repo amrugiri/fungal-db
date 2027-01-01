@@ -1,0 +1,26 @@
+{
+  "reader": "claude-opus-5-6 (second reader, blind); facts re-read against the final text by a fresh reader, claude-opus-5-6, on 2027-01-01",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8847592/fullTextXML",
+  "sets": {},
+  "facts": {
+    "guo-2022-coprinus/output": {
+      "found": true,
+      "value": "Production in China dropped from 189,207,012 kg in 2017 to 148,678,870 kg in 2018; the main reason given for this 21% decline is autolysis as the fruiting body ages",
+      "record": {
+        "form": "fruiting body",
+        "process": "cultivation; method not stated"
+      },
+      "quote": "C. comatus production dropped from 189,207,012 kg in 2017 to 148,678,870 kg in 2018 (data from Edible Fungi Society of China). The main reason for this 21% decline is the autolysis that occurs as the C. comatus fruiting body ages.",
+      "agrees": true
+    },
+    "guo-2022-coprinus/gills": {
+      "found": true,
+      "value": "Lamellae are white in the infant and mature stages, pink in the discolored stage and black in the autolysis stage, when the cell walls of basidia and trama hyphae are broken",
+      "record": {
+        "structure": "gills (lamellae)"
+      },
+      "quote": "Stage | Lamellae | Basidiospores | Basidia | Hyphae of trama I | White | Absent | Cell walls entire | Cell walls entire M | White | Numerous hyaline spores | Cell walls entire | Cell walls entire D | Pink | Numerous, nearly equal numbers of hyaline and dark spores | Cell walls entire but beginning to expand | Cell walls entire A | Black | Numerous black spores | Cell walls expanded and broken | Cell walls broken",
+      "agrees": true
+    }
+  }
+}

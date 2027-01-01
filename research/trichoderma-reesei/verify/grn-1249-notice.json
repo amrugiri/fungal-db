@@ -1,0 +1,162 @@
+{
+  "reader": "claude-opus-5-6, verifier (fresh context, third reading)",
+  "read_at": "https://downloads.regulations.gov/FDA-2025-N-1927-0097/attachment_1.pdf",
+  "sets": {
+    "grn-1249-notice/ovalbumin-powder": {
+      "material": "protein_isolate",
+      "basis": "as_sold",
+      "record": {
+        "strain_or_product": "NOVA, Onego Bio ovalbumin powder from T. reesei TR112, Batch 1 ID-7695; certificates say results apply to the sample as received",
+        "protein_method": "Dumas (TCD), N x 6.25, AOAC 968.06 and 992.15, modified",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": {
+        "protein": {
+          "value": 88.2,
+          "unit": "g/100g",
+          "quote": "Protein Dumas | g/100g | ≥ 75 | 88.2 | 85.7 | 84.6"
+        },
+        "moisture": {
+          "value": 8.0,
+          "unit": "g/100g",
+          "quote": "Moisture | g/100g | ≤ 10 | 8.0 | 6.9 | 4.9"
+        },
+        "ash": {
+          "value": 3.0,
+          "unit": "g/100g",
+          "quote": "Ash | g/100g | ≤ 5 | 3.0 | 3.2 | 4.4"
+        },
+        "carbohydrate": {
+          "value": 3.9,
+          "unit": "g/100g",
+          "quote": "Carbohydrates | g/100g | ≤ 20 | 3.9 | 4.1 | 6.1"
+        }
+      }
+    },
+    "grn-1249-notice/ovalbumin-amino-acids": {
+      "material": "protein_isolate",
+      "basis": "as_sold",
+      "record": {
+        "strain_or_product": "NOVA, Onego Bio ovalbumin powder from T. reesei TR112, Batch 1 ID-7695",
+        "hydrolysis_method": "not stated; certificate (PDF page 74) gives LC-FLD|UV, Agilent Application Note 5990-4547, and tryptophan by HPLC, AOAC 988.15"
+      },
+      "rows": {
+        "alanine": {
+          "value": 5.96,
+          "unit": "g/100g",
+          "quote": "Alanine | 5.96 | 5.72 | 5.86"
+        },
+        "arginine": {
+          "value": 5.01,
+          "unit": "g/100g",
+          "quote": "Arginine | 5.01 | 5.07 | 5.01"
+        },
+        "aspartic_acid": {
+          "value": 8.57,
+          "unit": "g/100g",
+          "quote": "Asparagine + aspartic acid | 8.57 | 8.33 | 8.10"
+        },
+        "cysteine": {
+          "value": 1.2,
+          "unit": "g/100g",
+          "quote": "Cystine | 1.20 | 1.21 | 1.24"
+        },
+        "glutamic_acid": {
+          "value": 13.1,
+          "unit": "g/100g",
+          "quote": "Glutamine + glutamic acid | 13.1 | 13.0 | 13.1"
+        },
+        "glycine": {
+          "value": 3.14,
+          "unit": "g/100g",
+          "quote": "Glycine | 3.14 | 3.00 | 2.90"
+        },
+        "histidine": {
+          "value": 1.96,
+          "unit": "g/100g",
+          "quote": "Histidine | 1.96 | 1.94 | 1.93"
+        },
+        "isoleucine": {
+          "value": 5.64,
+          "unit": "g/100g",
+          "quote": "Isoleucine | 5.64 | 5.69 | 5.67"
+        },
+        "leucine": {
+          "value": 8.07,
+          "unit": "g/100g",
+          "quote": "Leucine | 8.07 | 8.04 | 7.96"
+        },
+        "lysine": {
+          "value": 6.21,
+          "unit": "g/100g",
+          "quote": "Lysine | 6.21 | 6.23 | 6.12"
+        },
+        "methionine": {
+          "value": 3.78,
+          "unit": "g/100g",
+          "quote": "Methionine | 3.78 | 3.80 | 3.91"
+        },
+        "phenylalanine": {
+          "value": 6.15,
+          "unit": "g/100g",
+          "quote": "Phenylalanine | 6.15 | 6.10 | 6.07"
+        },
+        "proline": {
+          "value": 3.43,
+          "unit": "g/100g",
+          "quote": "Proline | 3.43 | 3.29 | 3.25"
+        },
+        "serine": {
+          "value": 6.64,
+          "unit": "g/100g",
+          "quote": "Serine | 6.64 | 6.57 | 6.59"
+        },
+        "threonine": {
+          "value": 3.83,
+          "unit": "g/100g",
+          "quote": "Threonine | 3.83 | 3.74 | 3.52"
+        },
+        "tryptophan": {
+          "value": 1.38,
+          "unit": "g/100g",
+          "quote": "Tryptophane | 1.38 | 1.29 | 1.27"
+        },
+        "tyrosine": {
+          "value": 3.76,
+          "unit": "g/100g",
+          "quote": "Tyrosine | 3.76 | 3.62 | 3.53"
+        },
+        "valine": {
+          "value": 6.09,
+          "unit": "g/100g",
+          "quote": "Valine | 6.09 | 6.03 | 6.06"
+        },
+        "total": {
+          "value": 93.92,
+          "unit": "g/100g",
+          "quote": "Sum of amino acids | 93.92 | 92.67 | 92.09"
+        }
+      }
+    },
+    "grn-1249-notice/ovalbumin-pdcaas": {
+      "material": "protein_isolate",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "NOVA, Onego Bio ovalbumin powder from T. reesei TR112; three non-consecutive production lots",
+        "reference_pattern": "not named; method as in US Federal Register, Vol 58, Nr 3",
+        "age_group": "not stated",
+        "digestibility_method": "Not measured: a digestibility factor of 1.0 was used, based on the reported digestibility of egg and egg white protein",
+        "subjects": "none; calculated",
+        "funding": "not stated; the notice is by the maker, Onego Bio, Inc."
+      },
+      "rows": {
+        "pdcaas": {
+          "value": 1.0,
+          "unit": "",
+          "quote": "The results confirmed the high digestibility of ovalbumin produced by T. reesei, with a PDCAAS of 1.0 across all NOVA batches analyzed, comparable to that of conventional egg white protein."
+        }
+      }
+    }
+  },
+  "facts": {}
+}

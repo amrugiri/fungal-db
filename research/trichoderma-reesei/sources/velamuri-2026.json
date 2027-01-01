@@ -1,0 +1,44 @@
+{
+ "source": {
+  "id": "velamuri-2026",
+  "kind": "journal",
+  "authors": "Velamuri R, Yertha T, Fagan J",
+  "year": 2026,
+  "title": "Multi-omics profiling finds synbio milk differs nutritionally from bovine milk and contains 93 uncharacterized fungal metabolites and 236 fungal proteins",
+  "venue": "Scientific Reports",
+  "doi": "10.1038/s41598-026-38994-7",
+  "url": "https://doi.org/10.1038/s41598-026-38994-7",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13199567/fullTextXML",
+  "funding": "Organic and Natural Health Association, Non-GMO Project, Abby Rockefeller, Foundation for Agricultural Integrity and Health Research Institute"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "velamuri-2026/drink",
+   "field": "product",
+   "value": "A milk replacement drink made with β-lactoglobulin from T. reesei was bought online in 2023 for this study; the paper does not name the brand",
+   "record": {
+    "company": "not named in the paper",
+    "product_type": "milk replacement drink",
+    "date_read": "paper read 2027-01-01; first lot bought in April 2023, a second sample in August 2023"
+   },
+   "quote": "a widely available milk replacement product which uses genetically modified bovine β-lactoglobulin (β-LG), produced by fermentation of recombinant Trichoderma reesei (T. reesei) fungus … Samples of synbio “milk” were purchased online at the brand’s website and at an online vendor site. … We purchased the first lot in April 2023 and then purchased a second sample in August, 2023",
+   "locator": "First paragraph of Results; Methods, milk samples"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "The share of the mould's own protein in the drink, 68.2% to 95% by lot and method",
+   "why": "The paper's own amino acid table contradicts it: the drink closely matches real β-lactoglobulin, which the paper missed because its reference column is wrong. See review.json."
+  },
+  {
+   "what": "Amino acids, Table 2",
+   "why": "The column for pure β-lactoglobulin does not match that protein's known sequence (UniProt P02754): it prints lysine 2.64 and arginine 7.88, where the sequence gives about 10.4 and 2.5. The table cannot be relied on."
+  },
+  {
+   "what": "7.53 g protein per 243.9 g of drink",
+   "why": "An unusual basis, and the drink is not the fungus."
+  }
+ ]
+}

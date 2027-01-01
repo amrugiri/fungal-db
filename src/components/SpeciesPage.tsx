@@ -3,8 +3,8 @@
 import Link from "next/link";
 import { useMemo } from "react";
 import { maker, refs } from "@/data/cite";
-import { cleared, decision, leading, tidy } from "@/data/notes";
-import { BASIS, best, cite, common, facts, hero, how, label, link, MATERIAL, sample, sets, source, spread, studies, type Hit } from "@/data/select";
+import { cleared, decision, leading, limited, tidy } from "@/data/notes";
+import { BASIS, best, cite, common, facts, hero, how, label, link, MATERIAL, protein, range, sample, sets, source, spread, studies, type Hit } from "@/data/select";
 import type { Kin } from "@/data/notes";
 import type { Fact, MSet, Species } from "@/data/types";
 import { AllData, Amino, Credits, Foods, hasNotes, Label, Limiting, MoreQuality, Name, Notes, Production, Products, ProteinTable, QualityTable, Rulings, Safety, SaveBib, SaveCsv, Strains, Synonyms, Taste, Texture } from "./blocks";
@@ -35,12 +35,12 @@ function Glance({ s }: { s: Species }) {
   const say = (k: "pdcaas" | "diaas", all: Hit[]) => (h: Hit) => [MATERIAL[h.set.material], how(h.set), spread(h, all)].filter(Boolean).join(", ").replace(/^./, (c) => c.toUpperCase());
   const l = leading(s), sold = facts(s, "product")[0], ok = facts(s, "approval"), all = (k: string) => sets(s, "protein_quality").flatMap((set) => set.rows.filter((r) => r.key === k).map((row) => ({ set, row })));
   return <dl className="glance" aria-label="Key facts">
-    <N t="Protein" h={best.protein(s)} say={(h) => up(`${BASIS[h.set.basis]}, ${MATERIAL[h.set.material]}`)} />
+    <N t="Protein" h={best.protein(s)} say={(h) => up([`${BASIS[h.set.basis]}, ${MATERIAL[h.set.material]}`, range(h, protein(s))].filter(Boolean).join(". "))} />
     <N t="PDCAAS" h={best.pdcaas(s)} say={say("pdcaas", all("pdcaas"))} />
     <N t="DIAAS" h={best.diaas(s)} say={say("diaas", all("diaas"))} />
     <W t="Limiting amino acid" no="No data" v={l?.name ?? null} f={l?.fact} note={l ? up(MATERIAL[l.fact.record?.material ?? ""] ?? l.fact.record?.material ?? "") : undefined} />
-    <W t="Cleared as a protein food" v={s.ladder.approved === true ? cleared(s) : s.ladder.approved ? "Other uses only" : null} f={ok[0]} note={s.ladder.approved === true ? decision(ok[0]!) : undefined} />
-    <W t="On sale" v={s.ladder.on_sale === true ? "Yes" : s.ladder.on_sale ? "Not as a protein food" : null} f={sold} note={sold ? tidy(sold.value).split(/[:,.;]/)[0] : undefined} />
+    <W t="Cleared as a protein food" v={s.ladder.approved === true ? cleared(s) : s.ladder.approved ? limited(s, "approved") : null} f={ok[0]} note={s.ladder.approved === true ? decision(ok[0]!) : undefined} />
+    <W t="On sale" v={s.ladder.on_sale === true ? "Yes" : s.ladder.on_sale ? limited(s, "on_sale") : null} f={sold} note={sold ? tidy(sold.value).split(/[:,;]|(?<=[a-z]{2})\.\s/)[0] : undefined} />
   </dl>;
 }
 

@@ -1,0 +1,270 @@
+{
+ "source": {
+  "id": "kadnikova-2015",
+  "kind": "journal",
+  "authors": "Kadnikova IA, Costa R, Kalenik TK, Guruleva ON, Yanguo S",
+  "year": 2015,
+  "title": "Chemical Composition and Nutritional Value of the Mushroom Auricularia auricula-judae",
+  "venue": "Journal of Food and Nutrition Research",
+  "doi": null,
+  "url": "https://pubs.sciepub.com/jfnr/3/8/1/",
+  "access": "full_text",
+  "read_at": "https://pubs.sciepub.com/jfnr/3/8/1/jfnr-3-8-1.pdf",
+  "funding": "Russian Science Foundation (project 14-50-00034); work done within project 13-06-0610-m_a"
+ },
+ "sets": [
+  {
+   "id": "kadnikova-2015/composition",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 1, column A. auricular-judae; section 2.2",
+   "record": {
+    "strain_or_product": "dried fruiting bodies bought in a supermarket in Harbin, China; printed as Auricularia auricula-judae and described as cultivated",
+    "protein_method": "Kjeldahl (AOAC 981.10)",
+    "nitrogen_factor": "6.25"
+   },
+   "rows": [
+    {
+     "key": "ash",
+     "value": 3.6,
+     "unit": "g/100 g",
+     "sd": 1.0,
+     "quote": "ash 3.6±1.0"
+    },
+    {
+     "key": "protein",
+     "value": 12.5,
+     "unit": "g/100 g",
+     "sd": 0.4,
+     "quote": "protein 12.5±0.4"
+    },
+    {
+     "key": "fat",
+     "value": 1.7,
+     "unit": "g/100 g",
+     "sd": 0.2,
+     "quote": "fat 1.7±0.2"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 66.1,
+     "unit": "g/100 g",
+     "sd": 4.0,
+     "quote": "total carbohydrate 66.1±4.0"
+    },
+    {
+     "key": "chitin",
+     "value": 5.4,
+     "unit": "g/100 g",
+     "sd": 0.5,
+     "quote": "chitin 5.4±0.5"
+    }
+   ]
+  },
+  {
+   "id": "kadnikova-2015/energy",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Abstract, average calorific value",
+   "record": {
+    "strain_or_product": "dried fruiting bodies bought in a supermarket in Harbin, China; printed as Auricularia auricula-judae and described as cultivated",
+    "protein_method": "Kjeldahl (AOAC 981.10)",
+    "nitrogen_factor": "6.25"
+   },
+   "rows": [
+    {
+     "key": "energy",
+     "value": 327.7,
+     "unit": "kcal/100 g",
+     "quote": "Its average calorific value is 327.7 kcal/100 g of dry matter."
+    }
+   ]
+  },
+  {
+   "id": "kadnikova-2015/moisture",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "as_sold",
+   "locator": "Section 3.1, moisture of the dry mushrooms",
+   "record": {
+    "strain_or_product": "dried fruiting bodies bought in a supermarket in Harbin, China; printed as Auricularia auricula-judae and described as cultivated",
+    "protein_method": "Kjeldahl (AOAC 981.10)",
+    "nitrogen_factor": "6.25"
+   },
+   "rows": [
+    {
+     "key": "moisture",
+     "value": 12.3,
+     "unit": "%",
+     "quote": "Moisture content of dry mushrooms is 12.3%."
+    }
+   ]
+  },
+  {
+   "id": "kadnikova-2015/amino-acids",
+   "kind": "amino_acids",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 5, column Auricularia auricula; section 2.5",
+   "record": {
+    "strain_or_product": "dried fruiting bodies bought in a supermarket in Harbin, China; printed as Auricularia auricula-judae and described as cultivated",
+    "hydrolysis_method": "6 N HCl under vacuum, 110 °C, 24 h; tryptophan not determined"
+   },
+   "rows": [
+    {
+     "key": "aspartic_acid",
+     "value": 8.8,
+     "unit": "mg/g",
+     "sd": 0.13,
+     "quote": "Asp 8.80±0.13"
+    },
+    {
+     "key": "threonine",
+     "value": 4.89,
+     "unit": "mg/g",
+     "sd": 0.58,
+     "quote": "Thr 4.89±0.58"
+    },
+    {
+     "key": "serine",
+     "value": 9.75,
+     "unit": "mg/g",
+     "sd": 0.5,
+     "quote": "Ser 9.75± 0.50"
+    },
+    {
+     "key": "glutamic_acid",
+     "value": 10.3,
+     "unit": "mg/g",
+     "sd": 0.92,
+     "quote": "Glu 10.30±0.92"
+    },
+    {
+     "key": "glycine",
+     "value": 7.3,
+     "unit": "mg/g",
+     "sd": 0.6,
+     "quote": "Gly 7.30±0.60"
+    },
+    {
+     "key": "alanine",
+     "value": 7.49,
+     "unit": "mg/g",
+     "sd": 0.91,
+     "quote": "Ala 7.49±0.91"
+    },
+    {
+     "key": "valine",
+     "value": 3.53,
+     "unit": "mg/g",
+     "sd": 0.65,
+     "quote": "Val 3.53±0.65"
+    },
+    {
+     "key": "cysteine",
+     "value": 0.5,
+     "unit": "mg/g",
+     "sd": 0.23,
+     "quote": "Cys 0.50±0.23"
+    },
+    {
+     "key": "methionine",
+     "value": 0.29,
+     "unit": "mg/g",
+     "sd": 0.03,
+     "quote": "Met 0.29±0.03"
+    },
+    {
+     "key": "isoleucine",
+     "value": 1.89,
+     "unit": "mg/g",
+     "sd": 0.24,
+     "quote": "Ile 1.89±0.24"
+    },
+    {
+     "key": "leucine",
+     "value": 4.89,
+     "unit": "mg/g",
+     "sd": 0.71,
+     "quote": "Leu 4.89±0.71"
+    },
+    {
+     "key": "tyrosine",
+     "value": 3.56,
+     "unit": "mg/g",
+     "sd": 0.65,
+     "quote": "Tyr 3.56±0.65"
+    },
+    {
+     "key": "phenylalanine",
+     "value": 2.76,
+     "unit": "mg/g",
+     "sd": 0.15,
+     "quote": "Phe 2.76±0.15"
+    },
+    {
+     "key": "lysine",
+     "value": 4.04,
+     "unit": "mg/g",
+     "sd": 0.63,
+     "quote": "Lys 4.04±0.63"
+    },
+    {
+     "key": "histidine",
+     "value": 2.16,
+     "unit": "mg/g",
+     "sd": 0.22,
+     "quote": "His 2.16±0.22"
+    },
+    {
+     "key": "arginine",
+     "value": 3.68,
+     "unit": "mg/g",
+     "sd": 0.71,
+     "quote": "Arg 3.68±0.71"
+    },
+    {
+     "key": "proline",
+     "value": 5.8,
+     "unit": "mg/g",
+     "sd": 1.0,
+     "quote": "Pro 5.80±1.0"
+    },
+    {
+     "key": "total",
+     "value": 75.83,
+     "unit": "mg/g",
+     "sd": 0.52,
+     "quote": "Total 75.83±0.52"
+    },
+    {
+     "key": "total_essential",
+     "value": 26.35,
+     "unit": "mg/g",
+     "quote": "Total Essential AA 26.35"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "kadnikova-2015/limiting",
+   "field": "limiting_amino_acid",
+   "value": "Methionine, cystine and isoleucine",
+   "record": {
+    "reference_pattern": "standard protein stipulated by the FAO/WHO; the paper cites the 1991 report on protein quality evaluation",
+    "material": "fruiting_body"
+   },
+   "quote": "shows methionine, cystine, and … isoleucine are limiting amino acids of A. auricula-judae",
+   "locator": "Section 3.4"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Table 3, mineral elements",
+   "why": "Calcium, sodium, potassium and magnesium add up to 38 g/kg, more than the 36 g/kg of ash in Table 1, so the table contradicts the paper's own ash value"
+  }
+ ]
+}

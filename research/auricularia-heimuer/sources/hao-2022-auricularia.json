@@ -1,0 +1,182 @@
+{
+ "source": {
+  "id": "hao-2022-auricularia",
+  "kind": "journal",
+  "authors": "Hao Z, Zhang W, Tian F, Wei R, Pan X",
+  "year": 2022,
+  "title": "Enhancing the Nutritional and Functional Properties of Auricularia auricula through the Exploitation of Walnut Branch Waste",
+  "venue": "Foods",
+  "doi": "10.3390/foods11203242",
+  "url": "https://doi.org/10.3390/foods11203242",
+  "access": "full_text",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9602012/",
+  "funding": "National Natural Science Foundation of China; Guizhou Province programmes"
+ },
+ "sets": [
+  {
+   "id": "hao-2022-auricularia/sawdust-4-0",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Tables 2 and 3, row MS:WS 4:0; drying and protein factor in section 2",
+   "record": {
+    "strain_or_product": "commercial strain of Guizhou University, accession 2020062301, printed as A. auricula; grown on mixed sawdust (control)",
+    "protein_method": "Kjeldahl",
+    "nitrogen_factor": "4.38"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 9.82,
+     "unit": "%",
+     "sd": 0.05,
+     "quote": "4:0 | 9.82 ±0.05 a | 1.08 ± 0.03 c | 87.19 ± 1.70 c | 131.77 ± 8.73 d | 95.55 ± 8.13 b | 65.55 ± 2.32 a | 89.76 ± 0.12 a"
+    },
+    {
+     "key": "fat",
+     "value": 1.08,
+     "unit": "%",
+     "sd": 0.03,
+     "quote": "4:0 | 9.82 ±0.05 a | 1.08 ± 0.03 c | 87.19 ± 1.70 c | 131.77 ± 8.73 d | 95.55 ± 8.13 b | 65.55 ± 2.32 a | 89.76 ± 0.12 a"
+    },
+    {
+     "key": "calcium",
+     "value": 2.85,
+     "unit": "mg/g",
+     "sd": 0.07,
+     "quote": "4:0 | 2.85 ± 0.07 b | 1.37 ± 0.03 c | 431.77 ± 15.81 bc | 9.73 ± 0.47 c | 41.56 ± 0.78 c | 216.67 ± 1.80 bc"
+    },
+    {
+     "key": "magnesium",
+     "value": 1.37,
+     "unit": "mg/g",
+     "sd": 0.03,
+     "quote": "4:0 | 2.85 ± 0.07 b | 1.37 ± 0.03 c | 431.77 ± 15.81 bc | 9.73 ± 0.47 c | 41.56 ± 0.78 c | 216.67 ± 1.80 bc"
+    },
+    {
+     "key": "iron",
+     "value": 431.77,
+     "unit": "mg/kg",
+     "sd": 15.81,
+     "quote": "4:0 | 2.85 ± 0.07 b | 1.37 ± 0.03 c | 431.77 ± 15.81 bc | 9.73 ± 0.47 c | 41.56 ± 0.78 c | 216.67 ± 1.80 bc"
+    },
+    {
+     "key": "zinc",
+     "value": 41.56,
+     "unit": "mg/kg",
+     "sd": 0.78,
+     "quote": "4:0 | 2.85 ± 0.07 b | 1.37 ± 0.03 c | 431.77 ± 15.81 bc | 9.73 ± 0.47 c | 41.56 ± 0.78 c | 216.67 ± 1.80 bc"
+    }
+   ]
+  },
+  {
+   "id": "hao-2022-auricularia/sawdust-4-0-moisture",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "fresh_weight",
+   "locator": "Table 2, row MS:WS 4:0, moisture content",
+   "record": {
+    "strain_or_product": "commercial strain of Guizhou University, accession 2020062301, printed as A. auricula; grown on mixed sawdust (control)",
+    "protein_method": "Kjeldahl",
+    "nitrogen_factor": "4.38"
+   },
+   "rows": [
+    {
+     "key": "moisture",
+     "value": 89.76,
+     "unit": "%",
+     "sd": 0.12,
+     "quote": "4:0 | 9.82 ±0.05 a | 1.08 ± 0.03 c | 87.19 ± 1.70 c | 131.77 ± 8.73 d | 95.55 ± 8.13 b | 65.55 ± 2.32 a | 89.76 ± 0.12 a"
+    }
+   ]
+  },
+  {
+   "id": "hao-2022-auricularia/walnut-1-3",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Tables 2 and 3, row MS:WS 1:3; drying and protein factor in section 2",
+   "record": {
+    "strain_or_product": "commercial strain of Guizhou University, accession 2020062301, printed as A. auricula; grown on one part mixed sawdust to three parts walnut sawdust",
+    "protein_method": "Kjeldahl",
+    "nitrogen_factor": "4.38"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 9.76,
+     "unit": "%",
+     "sd": 0.07,
+     "quote": "1:3 | 9.76 ± 0.07 a | 1.33 ± 0.02 a | 99.70 ± 1.73 a | 172.44 ± 9.36 bc | 90.80 ± 7.48 bc | 55.55 ± 1.88 b | 88.89 ± 0.07 b"
+    },
+    {
+     "key": "fat",
+     "value": 1.33,
+     "unit": "%",
+     "sd": 0.02,
+     "quote": "1:3 | 9.76 ± 0.07 a | 1.33 ± 0.02 a | 99.70 ± 1.73 a | 172.44 ± 9.36 bc | 90.80 ± 7.48 bc | 55.55 ± 1.88 b | 88.89 ± 0.07 b"
+    },
+    {
+     "key": "calcium",
+     "value": 3.36,
+     "unit": "mg/g",
+     "sd": 0.15,
+     "quote": "1:3 | 3.36 ± 0.15 a | 1.49 ± 0.06 b | 545.94 ± 28.31 a | 12.94 ± 0.77 a | 37.01 ± 1.15 d | 227.22 ± 2.36 a"
+    },
+    {
+     "key": "magnesium",
+     "value": 1.49,
+     "unit": "mg/g",
+     "sd": 0.06,
+     "quote": "1:3 | 3.36 ± 0.15 a | 1.49 ± 0.06 b | 545.94 ± 28.31 a | 12.94 ± 0.77 a | 37.01 ± 1.15 d | 227.22 ± 2.36 a"
+    },
+    {
+     "key": "iron",
+     "value": 545.94,
+     "unit": "mg/kg",
+     "sd": 28.31,
+     "quote": "1:3 | 3.36 ± 0.15 a | 1.49 ± 0.06 b | 545.94 ± 28.31 a | 12.94 ± 0.77 a | 37.01 ± 1.15 d | 227.22 ± 2.36 a"
+    },
+    {
+     "key": "zinc",
+     "value": 37.01,
+     "unit": "mg/kg",
+     "sd": 1.15,
+     "quote": "1:3 | 3.36 ± 0.15 a | 1.49 ± 0.06 b | 545.94 ± 28.31 a | 12.94 ± 0.77 a | 37.01 ± 1.15 d | 227.22 ± 2.36 a"
+    }
+   ]
+  },
+  {
+   "id": "hao-2022-auricularia/walnut-1-3-moisture",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "fresh_weight",
+   "locator": "Table 2, row MS:WS 1:3, moisture content",
+   "record": {
+    "strain_or_product": "commercial strain of Guizhou University, accession 2020062301, printed as A. auricula; grown on one part mixed sawdust to three parts walnut sawdust",
+    "protein_method": "Kjeldahl",
+    "nitrogen_factor": "4.38"
+   },
+   "rows": [
+    {
+     "key": "moisture",
+     "value": 88.89,
+     "unit": "%",
+     "sd": 0.07,
+     "quote": "1:3 | 9.76 ± 0.07 a | 1.33 ± 0.02 a | 99.70 ± 1.73 a | 172.44 ± 9.36 bc | 90.80 ± 7.48 bc | 55.55 ± 1.88 b | 88.89 ± 0.07 b"
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "rejected": [
+  {
+   "what": "Total sugar, 65.55 g/100 g",
+   "why": "A total of all carbohydrate-type sugars, not free sugars; no matching field"
+  },
+  {
+   "what": "Polysaccharide, phenols, flavonoids",
+   "why": "Out of scope"
+  }
+ ]
+}

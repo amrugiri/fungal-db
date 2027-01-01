@@ -1,0 +1,79 @@
+{
+  "reader": "verifier (blind second reading)",
+  "read_at": "https://epubs.icar.org.in/index.php/MR/article/download/133630/55253",
+  "sets": {
+    "nandikolmath-2024/size": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "wild Calocybe indica strain from Reddipalli village, Anantapur, Andhra Pradesh; no strain number stated",
+        "conditions": "wild specimen, fresh samples, tropical forest of Anantapur",
+        "method": "average of each structure; instrument and number measured not stated; stipe width is at the bulged part"
+      },
+      "rows": {
+        "cap_diameter": {
+          "value": 6.3,
+          "unit": "cm",
+          "quote": "The average diameter of each structure is a) Pileus (diameter) 6.3cm. b) Stipe (length) - 13.5 cm. c) Total length-15 cm. d) Width of stipe (bulged part- diameter) -5.5cm."
+        },
+        "stem_length": {
+          "value": 13.5,
+          "unit": "cm",
+          "quote": "The average diameter of each structure is a) Pileus (diameter) 6.3cm. b) Stipe (length) - 13.5 cm. c) Total length-15 cm. d) Width of stipe (bulged part- diameter) -5.5cm."
+        },
+        "stem_diameter": {
+          "value": 5.5,
+          "unit": "cm",
+          "quote": "The average diameter of each structure is a) Pileus (diameter) 6.3cm. b) Stipe (length) - 13.5 cm. c) Total length-15 cm. d) Width of stipe (bulged part- diameter) -5.5cm."
+        }
+      }
+    }
+  },
+  "facts": {
+    "nandikolmath-2024/cap": {
+      "found": true,
+      "value": "Cap broadly convex, white, entire, orbicular (more or less round), involute (edge curled downwards and inwards), dull",
+      "record": {
+        "structure": "cap (pileus)"
+      },
+      "quote": "1 Cap/Pileus Broadly convex, white, entire, Orbicular, Involute, Dull. … Shape of the pileus was more or less round (orbicular). The edge of the cap was curled downwards and inwards toward itself (involute).",
+      "agrees": true
+    },
+    "nandikolmath-2024/stem": {
+      "found": true,
+      "value": "Stem centrally attached, white, clavate, reticulate, fleshy, solid, with basal tomentum",
+      "record": {
+        "structure": "stem (stipe)"
+      },
+      "quote": "2 Stalk/ Stipe Centrally attached, white, clavate, reticulate, fleshy, solid and basal tomentum.",
+      "agrees": true
+    },
+    "nandikolmath-2024/gills": {
+      "found": true,
+      "value": "Gills white, sinuate (notched near the stem), crowded, eroded",
+      "record": {
+        "structure": "gills"
+      },
+      "quote": "The specimen had white, sinuate, crowded and eroded gills. The gills were numerous and closely arranged. They were sinuate as the gills are notched near the stipe.",
+      "agrees": true
+    },
+    "nandikolmath-2024/ring": {
+      "found": true,
+      "value": "Ring absent",
+      "record": {
+        "structure": "ring (annulus)"
+      },
+      "quote": "4 Annulus/ Ring absent",
+      "agrees": true
+    },
+    "nandikolmath-2024/clamps": {
+      "found": true,
+      "value": "Mycelium septate, multinucleate and branched; hyphae with clamp connections",
+      "record": {
+        "structure": "hyphae of the mycelium"
+      },
+      "quote": "Cotton blue staining showed septa, multinucleate and branched mycelium (Fig 1). Hyphae showed clamp connection, which occurs during karyogamy in basidiomycetes.",
+      "agrees": true
+    }
+  }
+}

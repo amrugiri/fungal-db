@@ -1,0 +1,259 @@
+{
+  "reader": "claude-opus-5-6 (second reader, blind); facts re-read against the final text by a fresh reader, claude-opus-5-6, on 2027-01-01",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13543972/fullTextXML",
+  "sets": {
+    "lin-2026-coprinus/byproduct": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "C. comatus by-products (fruiting bodies that do not meet commercial appearance standards), Gutian Fujia Edible Fungi Professional Cooperative, Ningde, China; strain not stated",
+        "protein_method": "not stated (\"crude protein\")",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "protein": {
+          "value": 23.58,
+          "unit": "g/100 g",
+          "sd": 0.28,
+          "quote": "Its other basic nutritional components include 23.58 ± 0.28 g/100 g crude protein, 11.54 ± 0.07 g/100 g ash and 2.35 ± 0.06 g/100 g crude fat."
+        },
+        "ash": {
+          "value": 11.54,
+          "unit": "g/100 g",
+          "sd": 0.07,
+          "quote": "Its other basic nutritional components include 23.58 ± 0.28 g/100 g crude protein, 11.54 ± 0.07 g/100 g ash and 2.35 ± 0.06 g/100 g crude fat."
+        },
+        "fat": {
+          "value": 2.35,
+          "unit": "g/100 g",
+          "sd": 0.06,
+          "quote": "Its other basic nutritional components include 23.58 ± 0.28 g/100 g crude protein, 11.54 ± 0.07 g/100 g ash and 2.35 ± 0.06 g/100 g crude fat."
+        }
+      }
+    },
+    "lin-2026-coprinus/extrudate-0": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "high-moisture twin-screw extrudate of soy protein isolate and C. comatus by-product powder at 100/0 dry-basis mass ratio; cooling die 70 °C; stored frozen at −18 °C (control, no mushroom)",
+        "instrument": "texture analyzer with P50 probe (TPA); A/CKB probe in shear mode for texturization degree",
+        "test_settings": "25 × 25 mm squares; pre-test, test and post-test speeds 2, 1 and 1 mm/s; 15% compression; 10 s between two cycles; 5 replicates. Shear: trigger 0.3 N, 60 mm/min, return 120 mm/min; texturization degree = shear force perpendicular / parallel to extrusion direction",
+        "comparison_samples": "SPI-CC0, SPI-CC10, SPI-CC20, SPI-CC30, SPI-CC40; no meat sample"
+      },
+      "rows": {
+        "hardness": {
+          "value": 35.77,
+          "unit": "N",
+          "sd": 0.87,
+          "quote": "SPI-CC0 | 35.77 ± 0.87 | 0.73 ± 0.02 | 28.81 ± 1.86 | 21.12 ± 1.83 | 1.09 ± 0.02"
+        },
+        "springiness": {
+          "value": 0.73,
+          "unit": "mm",
+          "sd": 0.02,
+          "quote": "SPI-CC0 | 35.77 ± 0.87 | 0.73 ± 0.02 | 28.81 ± 1.86 | 21.12 ± 1.83 | 1.09 ± 0.02"
+        },
+        "gumminess": {
+          "value": 28.81,
+          "unit": "N",
+          "sd": 1.86,
+          "quote": "SPI-CC0 | 35.77 ± 0.87 | 0.73 ± 0.02 | 28.81 ± 1.86 | 21.12 ± 1.83 | 1.09 ± 0.02"
+        },
+        "chewiness": {
+          "value": 21.12,
+          "unit": "mj",
+          "sd": 1.83,
+          "quote": "SPI-CC0 | 35.77 ± 0.87 | 0.73 ± 0.02 | 28.81 ± 1.86 | 21.12 ± 1.83 | 1.09 ± 0.02"
+        },
+        "fibrousness": {
+          "value": 1.09,
+          "unit": "none",
+          "sd": 0.02,
+          "quote": "SPI-CC0 | 35.77 ± 0.87 | 0.73 ± 0.02 | 28.81 ± 1.86 | 21.12 ± 1.83 | 1.09 ± 0.02"
+        }
+      }
+    },
+    "lin-2026-coprinus/extrudate-10": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "high-moisture twin-screw extrudate of soy protein isolate and C. comatus by-product powder at 90/10 dry-basis mass ratio; cooling die 70 °C; stored frozen at −18 °C",
+        "instrument": "texture analyzer with P50 probe (TPA); A/CKB probe in shear mode for texturization degree",
+        "test_settings": "25 × 25 mm squares; pre-test, test and post-test speeds 2, 1 and 1 mm/s; 15% compression; 10 s between two cycles; 5 replicates. Shear: trigger 0.3 N, 60 mm/min, return 120 mm/min; texturization degree = shear force perpendicular / parallel to extrusion direction",
+        "comparison_samples": "SPI-CC0, SPI-CC10, SPI-CC20, SPI-CC30, SPI-CC40; no meat sample"
+      },
+      "rows": {
+        "hardness": {
+          "value": 46.03,
+          "unit": "N",
+          "sd": 2.15,
+          "quote": "SPI-CC10 | 46.03 ± 2.15 | 0.77 ± 0.02 | 36.95 ± 3.40 | 28.52 ± 3.44 | 1.76 ± 0.16"
+        },
+        "springiness": {
+          "value": 0.77,
+          "unit": "mm",
+          "sd": 0.02,
+          "quote": "SPI-CC10 | 46.03 ± 2.15 | 0.77 ± 0.02 | 36.95 ± 3.40 | 28.52 ± 3.44 | 1.76 ± 0.16"
+        },
+        "gumminess": {
+          "value": 36.95,
+          "unit": "N",
+          "sd": 3.4,
+          "quote": "SPI-CC10 | 46.03 ± 2.15 | 0.77 ± 0.02 | 36.95 ± 3.40 | 28.52 ± 3.44 | 1.76 ± 0.16"
+        },
+        "chewiness": {
+          "value": 28.52,
+          "unit": "mj",
+          "sd": 3.44,
+          "quote": "SPI-CC10 | 46.03 ± 2.15 | 0.77 ± 0.02 | 36.95 ± 3.40 | 28.52 ± 3.44 | 1.76 ± 0.16"
+        },
+        "fibrousness": {
+          "value": 1.76,
+          "unit": "none",
+          "sd": 0.16,
+          "quote": "SPI-CC10 | 46.03 ± 2.15 | 0.77 ± 0.02 | 36.95 ± 3.40 | 28.52 ± 3.44 | 1.76 ± 0.16"
+        }
+      }
+    },
+    "lin-2026-coprinus/extrudate-20": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "high-moisture twin-screw extrudate of soy protein isolate and C. comatus by-product powder at 80/20 dry-basis mass ratio; cooling die 70 °C; stored frozen at −18 °C",
+        "instrument": "texture analyzer with P50 probe (TPA); A/CKB probe in shear mode for texturization degree",
+        "test_settings": "25 × 25 mm squares; pre-test, test and post-test speeds 2, 1 and 1 mm/s; 15% compression; 10 s between two cycles; 5 replicates. Shear: trigger 0.3 N, 60 mm/min, return 120 mm/min; texturization degree = shear force perpendicular / parallel to extrusion direction",
+        "comparison_samples": "SPI-CC0, SPI-CC10, SPI-CC20, SPI-CC30, SPI-CC40; no meat sample"
+      },
+      "rows": {
+        "hardness": {
+          "value": 59.28,
+          "unit": "N",
+          "sd": 1.23,
+          "quote": "SPI-CC20 | 59.28 ± 1.23 | 0.76 ± 0.02 | 48.24 ± 1.64 | 36.54 ± 1.79 | 2.05 ± 0.03"
+        },
+        "springiness": {
+          "value": 0.76,
+          "unit": "mm",
+          "sd": 0.02,
+          "quote": "SPI-CC20 | 59.28 ± 1.23 | 0.76 ± 0.02 | 48.24 ± 1.64 | 36.54 ± 1.79 | 2.05 ± 0.03"
+        },
+        "gumminess": {
+          "value": 48.24,
+          "unit": "N",
+          "sd": 1.64,
+          "quote": "SPI-CC20 | 59.28 ± 1.23 | 0.76 ± 0.02 | 48.24 ± 1.64 | 36.54 ± 1.79 | 2.05 ± 0.03"
+        },
+        "chewiness": {
+          "value": 36.54,
+          "unit": "mj",
+          "sd": 1.79,
+          "quote": "SPI-CC20 | 59.28 ± 1.23 | 0.76 ± 0.02 | 48.24 ± 1.64 | 36.54 ± 1.79 | 2.05 ± 0.03"
+        },
+        "fibrousness": {
+          "value": 2.05,
+          "unit": "none",
+          "sd": 0.03,
+          "quote": "SPI-CC20 | 59.28 ± 1.23 | 0.76 ± 0.02 | 48.24 ± 1.64 | 36.54 ± 1.79 | 2.05 ± 0.03"
+        }
+      }
+    },
+    "lin-2026-coprinus/extrudate-30": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "high-moisture twin-screw extrudate of soy protein isolate and C. comatus by-product powder at 70/30 dry-basis mass ratio; cooling die 70 °C; stored frozen at −18 °C",
+        "instrument": "texture analyzer with P50 probe (TPA); A/CKB probe in shear mode for texturization degree",
+        "test_settings": "25 × 25 mm squares; pre-test, test and post-test speeds 2, 1 and 1 mm/s; 15% compression; 10 s between two cycles; 5 replicates. Shear: trigger 0.3 N, 60 mm/min, return 120 mm/min; texturization degree = shear force perpendicular / parallel to extrusion direction",
+        "comparison_samples": "SPI-CC0, SPI-CC10, SPI-CC20, SPI-CC30, SPI-CC40; no meat sample"
+      },
+      "rows": {
+        "hardness": {
+          "value": 68.58,
+          "unit": "N",
+          "sd": 1.61,
+          "quote": "SPI-CC30 | 68.58 ± 1.61 | 0.82 ± 0.03 | 57.11 ± 2.24 | 46.62 ± 2.08 | 2.41 ± 0.27"
+        },
+        "springiness": {
+          "value": 0.82,
+          "unit": "mm",
+          "sd": 0.03,
+          "quote": "SPI-CC30 | 68.58 ± 1.61 | 0.82 ± 0.03 | 57.11 ± 2.24 | 46.62 ± 2.08 | 2.41 ± 0.27"
+        },
+        "gumminess": {
+          "value": 57.11,
+          "unit": "N",
+          "sd": 2.24,
+          "quote": "SPI-CC30 | 68.58 ± 1.61 | 0.82 ± 0.03 | 57.11 ± 2.24 | 46.62 ± 2.08 | 2.41 ± 0.27"
+        },
+        "chewiness": {
+          "value": 46.62,
+          "unit": "mj",
+          "sd": 2.08,
+          "quote": "SPI-CC30 | 68.58 ± 1.61 | 0.82 ± 0.03 | 57.11 ± 2.24 | 46.62 ± 2.08 | 2.41 ± 0.27"
+        },
+        "fibrousness": {
+          "value": 2.41,
+          "unit": "none",
+          "sd": 0.27,
+          "quote": "SPI-CC30 | 68.58 ± 1.61 | 0.82 ± 0.03 | 57.11 ± 2.24 | 46.62 ± 2.08 | 2.41 ± 0.27"
+        }
+      }
+    },
+    "lin-2026-coprinus/extrudate-40": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "high-moisture twin-screw extrudate of soy protein isolate and C. comatus by-product powder at 60/40 dry-basis mass ratio; cooling die 70 °C; stored frozen at −18 °C",
+        "instrument": "texture analyzer with P50 probe (TPA); A/CKB probe in shear mode for texturization degree",
+        "test_settings": "25 × 25 mm squares; pre-test, test and post-test speeds 2, 1 and 1 mm/s; 15% compression; 10 s between two cycles; 5 replicates. Shear: trigger 0.3 N, 60 mm/min, return 120 mm/min; texturization degree = shear force perpendicular / parallel to extrusion direction",
+        "comparison_samples": "SPI-CC0, SPI-CC10, SPI-CC20, SPI-CC30, SPI-CC40; no meat sample"
+      },
+      "rows": {
+        "hardness": {
+          "value": 90.4,
+          "unit": "N",
+          "sd": 2.5,
+          "quote": "SPI-CC40 | 90.40 ± 2.50 | 0.76 ± 0.01 | 72.75 ± 3.97 | 55.14 ± 4.00 | 1.60 ± 0.09"
+        },
+        "springiness": {
+          "value": 0.76,
+          "unit": "mm",
+          "sd": 0.01,
+          "quote": "SPI-CC40 | 90.40 ± 2.50 | 0.76 ± 0.01 | 72.75 ± 3.97 | 55.14 ± 4.00 | 1.60 ± 0.09"
+        },
+        "gumminess": {
+          "value": 72.75,
+          "unit": "N",
+          "sd": 3.97,
+          "quote": "SPI-CC40 | 90.40 ± 2.50 | 0.76 ± 0.01 | 72.75 ± 3.97 | 55.14 ± 4.00 | 1.60 ± 0.09"
+        },
+        "chewiness": {
+          "value": 55.14,
+          "unit": "mj",
+          "sd": 4.0,
+          "quote": "SPI-CC40 | 90.40 ± 2.50 | 0.76 ± 0.01 | 72.75 ± 3.97 | 55.14 ± 4.00 | 1.60 ± 0.09"
+        },
+        "fibrousness": {
+          "value": 1.6,
+          "unit": "none",
+          "sd": 0.09,
+          "quote": "SPI-CC40 | 90.40 ± 2.50 | 0.76 ± 0.01 | 72.75 ± 3.97 | 55.14 ± 4.00 | 1.60 ± 0.09"
+        }
+      }
+    }
+  },
+  "facts": {
+    "lin-2026-coprinus/extrudate": {
+      "found": true,
+      "value": "Soy protein isolate extruded at high moisture with by-product powder at 0 to 40% of the dry mix: at 20% or less, better fibre formation, elasticity and chewiness; at 30% or more, disrupted fibres, hardening and discoloration (darker colour in the conclusion)",
+      "record": {
+        "product_type": "high-moisture extruded soy-based meat analogue",
+        "form_used": "powder of by-product fruiting bodies",
+        "inclusion_level": "0, 10, 20, 30 and 40% of the dry mix with soy protein isolate",
+        "main_result": "≤20% enhanced fibre formation, elasticity and chewiness; ≥30% disrupted fibres, hardened and discoloured. Table 3 puts the highest texturization degree at 30%"
+      },
+      "quote": "At addition levels ≤20%, the by-products directed SPI molecular alignment and ordered aggregation, promoting β-sheet formation, enhancing fiber formation in the extrudates, and improving elasticity and chewiness. In contrast, additions ≥30% induced excessive phase separation and steric hindrance, disrupting the protein matrix continuity and causing disrupted fibrous structures, textural hardening, and discoloration.",
+      "agrees": true
+    }
+  }
+}

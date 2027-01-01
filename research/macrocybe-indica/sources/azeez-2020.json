@@ -1,0 +1,48 @@
+{
+ "source": {
+  "id": "azeez-2020",
+  "kind": "journal",
+  "authors": "Azeez S, Pandey M, Jasmin MR, Rachitha R, Satisha GC, Roy TK, Chandrashekara C, Shivashankara KS",
+  "year": 2020,
+  "title": "Amino acid profile of eighteen isolates of different edible macrofungal species",
+  "venue": "Journal of Horticultural Sciences 15(2): 207-220",
+  "doi": "10.24154/jhs.v15i2.951",
+  "url": "https://doi.org/10.24154/jhs.v15i2.951",
+  "access": "full_text",
+  "read_at": "http://web.archive.org/web/20220117044000/https://jhs.iihr.res.in/index.php/jhs/article/download/951/566",
+  "funding": "Indian Council of Agricultural Research (acknowledgment)"
+ },
+ "sets": [
+  {
+   "id": "azeez-2020/ca1",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 5, row 5 (journal p. 212); factor and basis under 'Protein content', p. 211",
+   "record": {
+    "strain_or_product": "Calocybe indica ICAR-IIHR-CA1, West Bengal isolate",
+    "protein_method": "from nitrogen",
+    "nitrogen_factor": "6.25"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 9.51,
+     "unit": "%",
+     "quote": "5 ICAR-IIHR-CA1 Calocybe indica - 1.52 9.51 19.75fg 63.26h West Bengal isolate"
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "rejected": [
+  {
+   "what": "Amino acid values for IIHR-CA1 in the text (free leucine 2.4 mg/100 g, isoleucine score 312%)",
+   "why": "Only scattered values are printed and the full profile is in a supplement that was not found. The bound amino acids come from a hydrolysis in 2 N alkali then 2 N acid, far milder than the usual 6 N acid, and isoleucine dominates in a way no protein does."
+  },
+  {
+   "what": "Row 6, Gujarat isolate IIHR-CAJ (14.50% protein)",
+   "why": "Named only as Calocybe spp."
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "li-2024-pioppino",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": true,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Crossref record read 2027-01-01 at https://api.crossref.org/works/10.3390/horticulturae10030234: title, first author (Li) and year match the source file. Crossref lists no update-to or updated-by, and https://api.crossref.org/works?filter=updates:10.3390/horticulturae10030234 returns 0 results.",
+    "Crossref volume 10, issue 3, article 234, published online 2024-02-28, matching the source venue. Journal article in Horticulturae (MDPI).",
+    "Europe PMC has no record of this article, so no second retraction source beyond Crossref. The source file reads the MDPI page and its supplement, not PMC; I did not open the supplement."
+  ]
+}

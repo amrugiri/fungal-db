@@ -1,0 +1,18 @@
+{
+  "id": "kleofas-2014",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": true,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Crossref record read 2027-01-01 at https://api.crossref.org/works/10.4236/nr.2014.56022: title, first author (Kleofas) and year match the source file. Crossref lists no update-to or updated-by, and https://api.crossref.org/works?filter=updates:10.4236/nr.2014.56022 returns 0 results.",
+    "Crossref title is double-escaped HTML (italic tags around Agrocybe aegerita); after unescaping it matches the source title. Crossref volume 5, issue 6, pages 233-240, issued 2014, publisher Scientific Research Publishing, ISSN 2158-706X / 2158-7086, matching the source venue.",
+    "Peer review: the article page (https://www.scirp.org/journal/paperinformation?paperid=45561) gives no received or accepted date and no peer-review statement for this article; its footer only links to generic 'Peer-Review Issues'. The journal itself does state it: Natural Resources, Aims & Scope (https://www.scirp.org/journal/aimscope?journalid=192): \"All manuscripts must be prepared in English and are subject to a rigorous and fair peer-review process.\" The publisher's general page (https://www.scirp.org/journal/peer-review) says all manuscripts undergo peer review, single blind, with at least two external reviewers. peer_reviewed is true on the strength of that published policy only; I saw no article-level review record, and the publisher's statement is not independent evidence.",
+    "Retraction: none found. The article page shows no correction, erratum, retraction or concern notice (the only 'Retraction' link is the site-wide policy page). Europe PMC has no record, so no second source beyond Crossref and the publisher page."
+  ]
+}

@@ -1,0 +1,106 @@
+{
+ "source": {
+  "id": "speciesfungorum-856790",
+  "kind": "taxonomy_db",
+  "authors": "Royal Botanic Gardens, Kew",
+  "year": 2026,
+  "title": "Macrocybe indica (Purkay. & A. Chandra) Khalid, F. Razzaq & Haqnawaz, record 856790",
+  "venue": "Species Fungorum, read 2027-01-01",
+  "doi": null,
+  "url": "https://www.speciesfungorum.org/Names/SynSpecies.asp?RecordID=856790",
+  "access": "full_text",
+  "read_at": "https://www.speciesfungorum.org/Names/SynSpecies.asp?RecordID=856790",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "speciesfungorum-856790/accepted-name",
+   "field": "accepted_name",
+   "value": "Macrocybe indica",
+   "record": {
+    "authority": "(Purkay. & A. Chandra) Khalid, F. Razzaq & Haqnawaz (2026)"
+   },
+   "quote": "Macrocybe indica (Purkay. & A. Chandra) Khalid, F. Razzaq & Haqnawaz, in Razzaq, Haqnawaz, Shahid, Ashraf, Afshan, Khalid & Niazi, Microsc. Res. Tech. 89(1): 106 (2026)",
+   "locator": "Species synonyms page, heading"
+  },
+  {
+   "id": "speciesfungorum-856790/synonym-calocybe",
+   "field": "synonym",
+   "value": "Calocybe indica Purkay. & A. Chandra",
+   "record": {},
+   "quote": "Synonymy: Calocybe indica Purkay. & A. Chandra, Trans. Br. mycol. Soc. 62(2): 415 (1974)",
+   "locator": "Species synonyms page, synonymy"
+  },
+  {
+   "id": "speciesfungorum-856790/lineage-kingdom",
+   "field": "lineage",
+   "value": "Fungi",
+   "record": {
+    "rank": "kingdom"
+   },
+   "quote": "Position in classification: Macrocybe , Callistosporiaceae , Agaricales , Agaricomycetidae , Agaricomycetes , Basidiomycota , Fungi",
+   "locator": "Species synonyms page, position in classification"
+  },
+  {
+   "id": "speciesfungorum-856790/lineage-phylum",
+   "field": "lineage",
+   "value": "Basidiomycota",
+   "record": {
+    "rank": "phylum"
+   },
+   "quote": "Position in classification: Macrocybe , Callistosporiaceae , Agaricales , Agaricomycetidae , Agaricomycetes , Basidiomycota , Fungi",
+   "locator": "Species synonyms page, position in classification"
+  },
+  {
+   "id": "speciesfungorum-856790/lineage-class",
+   "field": "lineage",
+   "value": "Agaricomycetes",
+   "record": {
+    "rank": "class"
+   },
+   "quote": "Position in classification: Macrocybe , Callistosporiaceae , Agaricales , Agaricomycetidae , Agaricomycetes , Basidiomycota , Fungi",
+   "locator": "Species synonyms page, position in classification"
+  },
+  {
+   "id": "speciesfungorum-856790/lineage-order",
+   "field": "lineage",
+   "value": "Agaricales",
+   "record": {
+    "rank": "order"
+   },
+   "quote": "Position in classification: Macrocybe , Callistosporiaceae , Agaricales , Agaricomycetidae , Agaricomycetes , Basidiomycota , Fungi",
+   "locator": "Species synonyms page, position in classification"
+  },
+  {
+   "id": "speciesfungorum-856790/lineage-family",
+   "field": "lineage",
+   "value": "Callistosporiaceae",
+   "record": {
+    "rank": "family"
+   },
+   "quote": "Position in classification: Macrocybe , Callistosporiaceae , Agaricales , Agaricomycetidae , Agaricomycetes , Basidiomycota , Fungi",
+   "locator": "Species synonyms page, position in classification"
+  },
+  {
+   "id": "speciesfungorum-856790/lineage-genus",
+   "field": "lineage",
+   "value": "Macrocybe",
+   "record": {
+    "rank": "genus"
+   },
+   "quote": "Position in classification: Macrocybe , Callistosporiaceae , Agaricales , Agaricomycetidae , Agaricomycetes , Basidiomycota , Fungi",
+   "locator": "Species synonyms page, position in classification"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "The older record 310085 (Calocybe indica) on the same site, whose position in classification still reads Calocybe, Lyophyllaceae",
+   "why": "The page names Macrocybe indica as the current name; only the classification line has not caught up."
+  },
+  {
+   "what": "Calocybe gambosa var. indica",
+   "why": "No such name was found in Index Fungorum, GBIF or Catalogue of Life. C. gambosa is a different, European species."
+  }
+ ]
+}

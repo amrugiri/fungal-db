@@ -1,0 +1,62 @@
+{
+  "reader": "claude-opus-5-6 (second reader, blind); facts re-read against the final text by a fresh reader, claude-opus-5-6, on 2027-01-01",
+  "read_at": "https://journals.satnt.aosis.co.za/index.php/satnt/article/download/1118/2282",
+  "sets": {
+    "winterboer-1983/mature": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "not stated",
+        "conditions": "mature fruiting body before autolysis, grown in the laboratory by the method of Winterboer (1981)",
+        "method": "not stated for the sizes"
+      },
+      "rows": {
+        "cap_diameter": {
+          "min": 4,
+          "max": 5,
+          "unit": "cm",
+          "quote": "Die pileus van ’n volwasse basidiokarp is voor outolise 13-15 cm hoog en 4 - 5 cm in deursnee. Die steel het ’n deursnee van ongeveer 3 cm en kan ’n lengte van tot 24 cm bereik."
+        },
+        "stem_diameter": {
+          "value": 3,
+          "unit": "cm",
+          "quote": "Die pileus van ’n volwasse basidiokarp is voor outolise 13-15 cm hoog en 4 - 5 cm in deursnee. Die steel het ’n deursnee van ongeveer 3 cm en kan ’n lengte van tot 24 cm bereik."
+        },
+        "stem_length": {
+          "value": 24,
+          "unit": "cm",
+          "quote": "Die pileus van ’n volwasse basidiokarp is voor outolise 13-15 cm hoog en 4 - 5 cm in deursnee. Die steel het ’n deursnee van ongeveer 3 cm en kan ’n lengte van tot 24 cm bereik."
+        }
+      }
+    }
+  },
+  "facts": {
+    "winterboer-1983/cap": {
+      "found": true,
+      "value": "The cap is first oval, then cylindrical, then bell-shaped; the cap of a mature fruiting body is 13-15 cm high before autolysis (sentence runs from p. 140 to p. 141)",
+      "record": {
+        "structure": "cap (pileus)"
+      },
+      "quote": "Die pileus van die onvolwasse basidiokarp is aan- vanklik ovaalvormig, word later silindervormig en by verdere ontwikkeling word dit klokvormig [...] Die pileus van [...] ’n volwasse basidiokarp is voor outolise 13-15 cm hoog",
+      "agrees": true
+    },
+    "winterboer-1983/scales": {
+      "found": true,
+      "value": "The outer surface of the cap is covered with hairy scales that consist of lengthwise hyphae",
+      "record": {
+        "structure": "cap surface scales"
+      },
+      "quote": "Die buitenste oppervlak van die pileus is bedek met harige skubbe wat bestaan uit lengtever- lopende hifes.",
+      "agrees": true
+    },
+    "winterboer-1983/stem-hyphae": {
+      "found": true,
+      "value": "The stem hyphae run lengthwise and are of two kinds: broad, inflated hyphae and narrower thread-like hyphae",
+      "record": {
+        "structure": "stem hyphae"
+      },
+      "quote": "Die hifes in die steel het versterkende dwarswande en is in ’n lengteverlopende patroon gerangskik (Fig. 3). [...] bevat die steel ook twee soorte hifes, naamlik breë, opgeblase hifes en nouer draadagtige hifes",
+      "agrees": true
+    }
+  }
+}

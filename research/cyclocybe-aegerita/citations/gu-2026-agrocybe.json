@@ -1,0 +1,18 @@
+{
+  "id": "gu-2026-agrocybe",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": true,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Crossref record read 2027-01-01 at https://api.crossref.org/works/10.1016/j.fochx.2026.104579: title, first author (Gu) and year match the source file. Crossref lists no update-to or updated-by, and https://api.crossref.org/works?filter=updates:10.1016/j.fochx.2026.104579 returns 0 results.",
+    "Europe PMC record for PMC13676911 read 2027-01-01: publication type research-article, no correction or retraction notice listed; the PMC page in read_at is the same article.",
+    "Crossref volume 39, article 104579, issued 2026-10, matching the source venue. Journal article in Food Chemistry: X (Elsevier).",
+    "Not a citation fault, but for the reviewer: the title and the source's own strain record name Agrocybe cylindracea (white strain Baicha No. 1), not Agrocybe aegerita / Cyclocybe aegerita. I checked the citation only, not which species the texture set belongs to."
+  ]
+}

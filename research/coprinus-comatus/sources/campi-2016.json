@@ -1,0 +1,101 @@
+{
+ "source": {
+  "id": "campi-2016",
+  "kind": "journal",
+  "authors": "Campi M, Miranda B, Maubet Y",
+  "year": 2016,
+  "title": "Coprinus comatus (O.F. Müll.) Pers. (Agaricaceae-Basidiomycota), hongo de interés medicinal y gastronómico, nueva cita para el Paraguay",
+  "venue": "Steviana 8(2), 68–74",
+  "doi": "10.56152/StevianaFacenV8N2A4_2016",
+  "url": "https://doi.org/10.56152/StevianaFacenV8N2A4_2016",
+  "access": "full_text",
+  "read_at": "https://revistascientificas.una.py/index.php/stevia/article/download/1219/1210",
+  "funding": null
+ },
+ "sets": [
+  {
+   "id": "campi-2016/specimen",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "pp. 69-70, description",
+   "record": {
+    "strain_or_product": "one wild specimen, FACEN 3382, Alto Paraná, Paraguay",
+    "conditions": "wild, April 2015",
+    "method": "large parts from fresh material; spores (30 measured) and basidia under a light microscope"
+   },
+   "rows": [
+    {
+     "key": "cap_diameter",
+     "min": 24,
+     "max": 45,
+     "unit": "mm",
+     "quote": "Píleo de 24 -45 mm de diám. x 40 -120 mm de longitud"
+    },
+    {
+     "key": "stem_length",
+     "value": 50,
+     "unit": "mm",
+     "quote": "Estípite central, hueco, de 50 mm de longitud x 15 mm de diám."
+    },
+    {
+     "key": "stem_diameter",
+     "value": 15,
+     "unit": "mm",
+     "quote": "Estípite central, hueco, de 50 mm de longitud x 15 mm de diám."
+    },
+    {
+     "key": "spore_length",
+     "min": 10,
+     "max": 11,
+     "unit": "μm",
+     "quote": "Basidioporas 10-11 x 7-9 μm Q= 1,3; n= 30; N=1"
+    },
+    {
+     "key": "spore_width",
+     "min": 7,
+     "max": 9,
+     "unit": "μm",
+     "quote": "Basidioporas 10-11 x 7-9 μm Q= 1,3; n= 30; N=1"
+    },
+    {
+     "key": "basidium_length",
+     "min": 22,
+     "max": 32,
+     "unit": "μm",
+     "quote": "Basidios de [...] 22-32 x 10-14 μm, tetrasporados"
+    },
+    {
+     "key": "basidium_width",
+     "min": 10,
+     "max": 14,
+     "unit": "μm",
+     "quote": "Basidios de [...] 22-32 x 10-14 μm, tetrasporados"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "campi-2016/stem",
+   "field": "morphology",
+   "value": "The stem is hollow, widens towards the base and carries a fragile ring.",
+   "record": {
+    "structure": "stem and ring"
+   },
+   "quote": "Estípite central, hueco, de 50 mm de longitud x 15 mm de diám., ensanchándose hacia la base [...] Anillo quebradizo, concoloro al píleo.",
+   "locator": "p. 69"
+  },
+  {
+   "id": "campi-2016/family",
+   "field": "lineage",
+   "value": "Coprinus comatus sits in the family Agaricaceae, in one branch with Coprinus sterquilinus and close to Agaricus.",
+   "record": {
+    "rank": "family"
+   },
+   "quote": "Coprinus comatus (O. F. Müll.) Pers. y Coprinus sterquilinus (Fr.) Fr. forman un clado dentro de Agaricaceae Fr. junto al género Agaricus L.",
+   "locator": "Introduction, p. 68"
+  }
+ ],
+ "rejected": []
+}

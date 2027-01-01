@@ -1,0 +1,38 @@
+{
+  "reader": "claude-opus-5-6, verifier (fresh context, third reading)",
+  "read_at": "https://www.fda.gov/media/136754/download",
+  "sets": {
+    "grn-863-notice/lactoglobulin-p0193": {
+      "material": "protein_isolate",
+      "basis": "as_sold",
+      "record": {
+        "strain_or_product": "Non-animal whey protein (β-lactoglobulin) powder, Perfect Day, Inc.; sample PDF_00889, lot P0193. Production strain named in the notice: Trichoderma reesei QM6a-PD1",
+        "protein_method": "Dumas Method (DGEN_S); AOAC INTERNATIONAL, 18th Ed., Methods 968.06 and 992.15 (Modified)",
+        "nitrogen_factor": "6.38"
+      },
+      "rows": {
+        "protein": {
+          "value": 96.1,
+          "unit": "%",
+          "quote": "Protein (N x 6.38) Dumas Method … Protein 96.1 %"
+        },
+        "fat": {
+          "value": 0.1,
+          "unit": "%",
+          "quote": "Fat by Base Hydrolysis … Fat 0.1 %"
+        },
+        "ash": {
+          "value": 1.42,
+          "unit": "%",
+          "quote": "Ash … Ash 1.42 %"
+        },
+        "moisture": {
+          "value": 2.78,
+          "unit": "%",
+          "quote": "Moisture by M100_T100 … Moisture 2.78 %"
+        }
+      }
+    }
+  },
+  "facts": {}
+}

@@ -1,0 +1,25 @@
+{
+  "reader": "claude-opus-5-6, verifier (fresh context, third reading)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6208954/fullTextXML",
+  "sets": {},
+  "facts": {
+    "frisvad-2018/correct-name": {
+      "found": true,
+      "value": "Trichoderma reesei is considered the correct name under the nomenclatural system used after 2011; it has also been named Hypocrea jecorina. No author of the name is given",
+      "quote": "Trichoderma reesei (anamorph) has also been named Hypocrea jecorina (teleomorph and holomorph), but with the new nomenclatural system used after 2011, Trichoderma reesei is considered the correct name for this fungus",
+      "agrees": true
+    },
+    "frisvad-2018/mycotoxins": {
+      "found": true,
+      "value": "T. reesei has not been convincingly shown to produce any mycotoxins (said of the species)",
+      "quote": "T. reesei has not been convincingly shown to produce any mycotoxins.",
+      "agrees": true
+    },
+    "frisvad-2018/paracelsins": {
+      "found": true,
+      "value": "Paracelsins were reported from QM 9414 and the ex-type strain QM 6a; they are linear peptides with antimicrobial activity, and there are no data on their toxicity",
+      "quote": "The paracelsins were reported from an authentic strain of T. reesei (QM 9414 (mutant of QM 6a) = ATCC 26421 = CBS 392.92 and the wild ex type strain from cotton duck shelter, Bougainville Island QM 6a (= ATCC 13631 = CBS 383.78). Paracelsins are linear peptides … These compounds have shown antimicrobial activity. There are no data on the toxicity of the paracelsins.",
+      "agrees": true
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+ "source": {
+  "id": "peng-2020-coprinus",
+  "kind": "journal",
+  "authors": "Peng Y, Li T, Jiang H, Gu Y, Chen Q, Yang C, Qi WL, Liu SQ, Zhang X",
+  "year": 2020,
+  "title": "Postharvest biochemical characteristics and ultrastructure of Coprinus comatus",
+  "venue": "PeerJ 8, e8508",
+  "doi": "10.7717/peerj.8508",
+  "url": "https://doi.org/10.7717/peerj.8508",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7007737/fullTextXML",
+  "funding": "Technology of Sichuan Province (2016NFP0091); National Natural Science Foundation (31870309)"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "peng-2020-coprinus/cold",
+   "field": "production",
+   "value": "At 4 °C, caps began to brown and open within 5 days. By day 10 the mushrooms ran with black juice and could not be sold.",
+   "record": {
+    "form": "fresh fruiting body, no. C.c 77",
+    "process": "stored in sealed polyethylene bags at 4 °C and 90% humidity"
+   },
+   "quote": "C. comatus exhibited some degree of browning, cap opening and wilting of the whole fruit body after 5 days of storage [...] After 10 days of storage, mushrooms appeared acutely browning, cap opening, stipe extending and flowing black juice, rendering the mushrooms commercially unacceptable.",
+   "locator": "Results, Appearance and browning evaluation"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Soluble protein (3.78 mg/g fresh)",
+   "why": "Soluble protein by dye binding, not crude protein; no key."
+  },
+  {
+   "what": "Enzymes, phenolics, colour",
+   "why": "No key in data/fields.json."
+  }
+ ]
+}
