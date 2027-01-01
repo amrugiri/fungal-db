@@ -1,0 +1,37 @@
+{
+ "source": {
+  "id": "li-2026-tremella-yogurt",
+  "kind": "journal",
+  "authors": "Li S, Fang Z, Yang X, Wu J, Fang X",
+  "year": 2026,
+  "title": "Effects of Tremella fuciformis Powder with Varying Particle Sizes on the Gel Properties of Soy Yogurt",
+  "venue": "Foods 15(6):1000",
+  "doi": "10.3390/foods15061000",
+  "url": "https://doi.org/10.3390/foods15061000",
+  "access": "full_text",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13025506/",
+  "funding": "Science and Technology Program (2024B03J1354); Guangdong Province Seed Industry Revitalization Special Program (2024-WPY-00-008); Guangdong Basic and Applied Basic Research Foundation (2023A1515110563); Guangzhou Basic and Applied Basic Research Foundation (2024A04J4043)"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "li-2026-tremella-yogurt/soy-yogurt",
+   "field": "analogue_study",
+   "value": "Soy yogurt thickened with whole snow fungus powder. At 2% the finest powder raised the water it held from 37% to 99.44%",
+   "record": {
+    "product_type": "soy yogurt",
+    "form_used": "whole fungus, dried and powdered",
+    "inclusion_level": "1.0, 1.5 or 2.0% (w/v) of the soymilk",
+    "main_result": "Water holding capacity rose from 37% without the powder to 99.44% with 2% of the finest powder (TFP800)"
+   },
+   "quote": "the WHC of soy yogurt without TFP was as low as 37%. … with WHC reaching 99.12% and 99.44% upon addition of 2% TFP500 and TFP800, respectively.",
+   "locator": "Section 3.2.5, text on Figure 7; recipe in section 2"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Viscosity and gel strength",
+   "why": "Flow measurements have no key here"
+  }
+ ]
+}

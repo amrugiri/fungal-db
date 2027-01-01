@@ -1,0 +1,19 @@
+{
+  "id": "ma-2016-sparassis",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": true,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Not in Crossref: the DOI returns 404 at api.crossref.org, and a Crossref title search (English and Chinese) did not find it. doi.org/api/handles reports responseCode 100 (handle not found) and https://doi.org/10.7506/spkx1002-6630-201605038 returns 404. doi.org/doiRA shows the prefix 10.7506 belongs to ISTIC (the Chinese DOI agency), so the prefix is real but this DOI does not resolve through doi.org. The Chinese DOI portal (chinadoi.cn) did not answer (connection failed, HTTP 000), so it was not checked there.",
+    "Resolved at the journal's own page instead (https://www.spkx.net.cn/fileup/HTML/201605038.shtml, HTTP 200, no captcha or login). The page prints the title, authors Ma Lu, Lin Yanquan, Ying Zhenghe, Jiang Xiaoling, and the citation 'Food Science, 2016, 37(5): 214-218', with DOI 10.7506/spkx1002-6630-201605038 and received date 2015-01-30. All agree with the source file, including the DOI string. The journal page shows no retraction or correction notice.",
+    "Retraction status rests on the journal page only, because there is no Crossref record to check for update-to or updated-by.",
+    "Peer review: Food Science (Shipin Kexue) is a Chinese journal with a received date and a published citation; I did not find a statement of its review process on the page. Marked peer reviewed on that basis.",
+    "The source file's title joins the Chinese title and the English one in brackets; both are on the page."
+  ]
+}

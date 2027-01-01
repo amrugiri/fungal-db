@@ -1,0 +1,103 @@
+{
+ "source": {
+  "id": "chen-2026-tremella",
+  "kind": "journal",
+  "authors": "Chen J, Deng Y, Chen Y, Zhu K, Yao X, Yang S, Chen L, Sun S",
+  "year": 2026,
+  "title": "Effects of Cultivation Substrate Differences on Quality Formation and Polysaccharide Composition Characteristics of Tremella fuciformis",
+  "venue": "Journal of Fungi 12(4):261",
+  "doi": "10.3390/jof12040261",
+  "url": "https://doi.org/10.3390/jof12040261",
+  "access": "full_text",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13117257/",
+  "funding": "Agriculture Guiding Project in Fujian Province (2024N0055)"
+ },
+ "sets": [
+  {
+   "id": "chen-2026-tremella/cottonseed-size",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 1, columns Diameter and Ear Piece Thickness",
+   "record": {
+    "strain_or_product": "TYH-SD1, grown on cottonseed hulls (MZK)",
+    "conditions": "grown 43 days at 20–25 °C and 80–90% relative humidity",
+    "method": "as in an earlier paper by the same group",
+    "note": "cap_diameter is the width of the whole fruiting body; cap_thickness is the thickness of one ear piece"
+   },
+   "rows": [
+    {
+     "key": "cap_diameter",
+     "value": 114.99,
+     "unit": "mm",
+     "quote": "MZK | 91.33 ± 4.10 c | 24.78 ± 1.33 c | 84.43 ± 3.55 c | 47.01 ± 5.63 a | 114.99 ± 13.09 ab | 0.17 ± 0.02 b | 40.29 ± 1.41 c",
+     "sd": 13.09
+    },
+    {
+     "key": "cap_thickness",
+     "value": 0.17,
+     "unit": "mm",
+     "quote": "MZK | 91.33 ± 4.10 c | 24.78 ± 1.33 c | 84.43 ± 3.55 c | 47.01 ± 5.63 a | 114.99 ± 13.09 ab | 0.17 ± 0.02 b | 40.29 ± 1.41 c",
+     "sd": 0.02
+    }
+   ]
+  },
+  {
+   "id": "chen-2026-tremella/sawdust-size",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 1, columns Diameter and Ear Piece Thickness",
+   "record": {
+    "strain_or_product": "TYH-SD1, grown on Machilus pauhoi sawdust (BNM)",
+    "conditions": "grown 43 days at 20–25 °C and 80–90% relative humidity",
+    "method": "as in an earlier paper by the same group",
+    "note": "cap_diameter is the width of the whole fruiting body; cap_thickness is the thickness of one ear piece"
+   },
+   "rows": [
+    {
+     "key": "cap_diameter",
+     "value": 121.5,
+     "unit": "mm",
+     "quote": "BNM | 123.33 ± 15.72 a | 27.72 ± 4.58 c | 115.57 ± 15.79 a | 47.31 ± 7.19 a | 121.50 ± 11.58 a | 0.18 ± 0.02 ab | 54.41 ± 7.08 a",
+     "sd": 11.58
+    },
+    {
+     "key": "cap_thickness",
+     "value": 0.18,
+     "unit": "mm",
+     "quote": "BNM | 123.33 ± 15.72 a | 27.72 ± 4.58 c | 115.57 ± 15.79 a | 47.31 ± 7.19 a | 121.50 ± 11.58 a | 0.18 ± 0.02 ab | 54.41 ± 7.08 a",
+     "sd": 0.02
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "chen-2026-tremella/strain",
+   "field": "strain",
+   "value": "CCTCC NO: M 2023494, strain TYH-SD1 (Fuyin Yellow Fungus), bred from Tr21 and TWW01-AX",
+   "record": {
+    "collection": "CCTCC (China Center for Type Culture Collection)",
+    "number": "M 2023494",
+    "used_for": "growing fruiting bodies"
+   },
+   "quote": "“Fuyin Yellow Fungus” (No. TYH-SD1) is a novel T. fuciformis strain developed in our laboratory through monosporic hybridization, with parental strains Tr21 and TWW01-AX. Its non-major crop variety identification code is Min. ID 2022007, and it has been deposited in the China Center for Type Culture Collection (CCTCC) under the accession number CCTCC NO: M 2023494.",
+   "locator": "Section 2.1"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Protein, 2.73 and 3.05 g per 100 g",
+   "why": "The paper does not say whether this is per dry or fresh weight"
+  },
+  {
+   "what": "Texture and electronic-tongue taste scores",
+   "why": "Shown only in a figure"
+  },
+  {
+   "what": "Height of the fruiting body",
+   "why": "No key"
+  }
+ ]
+}

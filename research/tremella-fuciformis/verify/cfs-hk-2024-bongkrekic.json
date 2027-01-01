@@ -1,0 +1,34 @@
+{
+  "reader": "verifier (second reader)",
+  "read_at": "https://www.cfs.gov.hk/english/multimedia/multimedia_pub/multimedia_pub_fsf_213_01.html",
+  "sets": {},
+  "facts": {
+    "cfs-hk-2024-bongkrekic/long-soaking": {
+      "found": true,
+      "value": "In the outbreaks linked to silver ear fungus and black fungus, the mushrooms had typically been soaked for more than two days",
+      "record": {
+        "material": "soaked silver ear fungus (snow fungus) and black fungus"
+      },
+      "quote": "The mushrooms implicated in these outbreaks were silver ear fungus (snow fungus) and black fungus, with more cases involving the latter reported . Typically, these mushrooms were found to be soaked for more than two days in these outbreaks",
+      "agrees": true
+    },
+    "cfs-hk-2024-bongkrekic/refrigerate": {
+      "found": true,
+      "value": "Soak silver ear fungus or black fungus under refrigeration if it must be soaked overnight",
+      "record": {
+        "material": "silver ear fungus or black fungus, being soaked"
+      },
+      "quote": "For silver ear fungus or black fungus, they should be soaked under refrigeration, if it is necessary to soak them overnight.",
+      "agrees": true
+    },
+    "cfs-hk-2024-bongkrekic/heat-stable": {
+      "found": true,
+      "value": "Bongkrekic acid is a heat-stable toxin produced by the bacterium Burkholderia gladioli pathovar cocovenenans",
+      "record": {
+        "material": "bongkrekic acid, the toxin itself"
+      },
+      "quote": "Bongkrekic acid is a heat-stable toxin produced by the bacterium Burkholderia gladioli pathovar cocovenenans (B. cocovenenans), which is ubiquitous in soil and plants.",
+      "agrees": true
+    }
+  }
+}

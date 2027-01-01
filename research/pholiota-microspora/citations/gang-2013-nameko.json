@@ -1,0 +1,19 @@
+{
+  "id": "gang-2013-nameko",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": true,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Not in Crossref (title search found nothing, and the journal page gives no DOI; the source file correctly has doi null). Checked on the journal's own page https://www.spkx.net.cn/CN/Y2013/V34/I21/321.",
+    "Journal page: title 滑菇菌丝体和子实体蛋白质营养价值的评价, authors 冮洁 and 李文静 (Gang Jie, Li Wenjing), volume 34, issue 21, first page 321, published 2013-11-15. Title, first author and year match the source file.",
+    "Retraction: none noted on the journal page; Crossref cannot be queried, so this rests on the journal page alone.",
+    "The PDF at read_at (sciengine.com) returned a PDF (154 KB) but no text tool was available, so its text was not compared; identification rests on the journal page.",
+    "Judgement: Food Science (食品科学) is a Chinese core journal with external review, treated as peer-reviewed."
+  ]
+}

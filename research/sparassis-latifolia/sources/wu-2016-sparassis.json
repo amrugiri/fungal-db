@@ -1,0 +1,302 @@
+{
+ "source": {
+  "id": "wu-2016-sparassis",
+  "kind": "journal",
+  "authors": "Wu Y, Han I, Park BG, Li J, Yang H, Shin HJ",
+  "year": 2016,
+  "title": "Effects of Dried Medicinal Mushroom (Sparassis crispa) Powder on Wheat Flour Dough and Bread Properties",
+  "venue": "KSBB Journal 31(3): 171-177",
+  "doi": "10.7841/ksbbj.2016.31.3.171",
+  "url": "https://doi.org/10.7841/ksbbj.2016.31.3.171",
+  "access": "full_text",
+  "read_at": "https://koreascience.or.kr/article/JAKO201612256376499.pdf",
+  "funding": "Korea Forest Service (S110912L020100)"
+ },
+ "sets": [
+  {
+   "id": "wu-2016-sparassis/bread-0",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 3, column FDSCP 0",
+   "record": {
+    "preparation": "wheat bread without mushroom (control)",
+    "instrument": "Lloyd TA+ texture analyser, 30 mm cylinder probe",
+    "test_settings": "2 mm/s before, during and after the test; 50% compression; 1 h after baking",
+    "comparison_samples": "bread with 0, 0.3, 0.5 and 0.8% powder"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 161.61,
+     "unit": "gw",
+     "sd": 0.9,
+     "quote": "Hardness (gw) | 161.61±0.90 | 171.89±23.66 | 219.80±38.80 | 360.95±34.67"
+    },
+    {
+     "key": "adhesiveness",
+     "value": -0.99,
+     "unit": "",
+     "sd": 0.63,
+     "quote": "Adhesiveness | -0.99±0.63 | -4.353±0.60 | -4.06±0.73 | -5.76±3.25"
+    },
+    {
+     "key": "springiness",
+     "value": 0.93,
+     "unit": "",
+     "sd": 0.0,
+     "quote": "Springiness | 0.93±0.00 | 0.92±0.01 | 0.91±0.01 | 0.88±0.02"
+    },
+    {
+     "key": "cohesiveness",
+     "value": 0.82,
+     "unit": "",
+     "sd": 0.02,
+     "quote": "Cohesiveness | 0.82±0.02 | 0.80±0.01 | 0.80±0.01 | 0.74±0.04"
+    },
+    {
+     "key": "gumminess",
+     "value": 133.21,
+     "unit": "gw",
+     "sd": 2.98,
+     "quote": "Gumminess (gw) | 133.21±2.98 | 136.94±20.80 | 165.84±29.20 | 267.25±16.15"
+    },
+    {
+     "key": "chewiness",
+     "value": 124.25,
+     "unit": "gw",
+     "sd": 2.98,
+     "quote": "Chewiness (gw) | 124.25±2.98 | 126.05±19.52 | 150.03±24.97 | 234.31±16.69"
+    },
+    {
+     "key": "resilience",
+     "value": 0.43,
+     "unit": "",
+     "sd": 0.02,
+     "quote": "Resilience | 0.43±0.02 | 0.39±0.01 | 0.36±0.02 | 0.33±0.01"
+    }
+   ]
+  },
+  {
+   "id": "wu-2016-sparassis/bread-03",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 3, column FDSCP 0.3%",
+   "record": {
+    "preparation": "wheat bread with 0.3% freeze-dried cauliflower mushroom powder (printed as Sparassis crispa; the paper does not say how the species was checked)",
+    "instrument": "Lloyd TA+ texture analyser, 30 mm cylinder probe",
+    "test_settings": "2 mm/s before, during and after the test; 50% compression; 1 h after baking",
+    "comparison_samples": "bread with 0, 0.3, 0.5 and 0.8% powder"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 171.89,
+     "unit": "gw",
+     "sd": 23.66,
+     "quote": "Hardness (gw) | 161.61±0.90 | 171.89±23.66 | 219.80±38.80 | 360.95±34.67"
+    },
+    {
+     "key": "adhesiveness",
+     "value": -4.353,
+     "unit": "",
+     "sd": 0.6,
+     "quote": "Adhesiveness | -0.99±0.63 | -4.353±0.60 | -4.06±0.73 | -5.76±3.25"
+    },
+    {
+     "key": "springiness",
+     "value": 0.92,
+     "unit": "",
+     "sd": 0.01,
+     "quote": "Springiness | 0.93±0.00 | 0.92±0.01 | 0.91±0.01 | 0.88±0.02"
+    },
+    {
+     "key": "cohesiveness",
+     "value": 0.8,
+     "unit": "",
+     "sd": 0.01,
+     "quote": "Cohesiveness | 0.82±0.02 | 0.80±0.01 | 0.80±0.01 | 0.74±0.04"
+    },
+    {
+     "key": "gumminess",
+     "value": 136.94,
+     "unit": "gw",
+     "sd": 20.8,
+     "quote": "Gumminess (gw) | 133.21±2.98 | 136.94±20.80 | 165.84±29.20 | 267.25±16.15"
+    },
+    {
+     "key": "chewiness",
+     "value": 126.05,
+     "unit": "gw",
+     "sd": 19.52,
+     "quote": "Chewiness (gw) | 124.25±2.98 | 126.05±19.52 | 150.03±24.97 | 234.31±16.69"
+    },
+    {
+     "key": "resilience",
+     "value": 0.39,
+     "unit": "",
+     "sd": 0.01,
+     "quote": "Resilience | 0.43±0.02 | 0.39±0.01 | 0.36±0.02 | 0.33±0.01"
+    }
+   ]
+  },
+  {
+   "id": "wu-2016-sparassis/bread-05",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 3, column FDSCP 0.5%",
+   "record": {
+    "preparation": "wheat bread with 0.5% freeze-dried cauliflower mushroom powder (printed as Sparassis crispa; the paper does not say how the species was checked)",
+    "instrument": "Lloyd TA+ texture analyser, 30 mm cylinder probe",
+    "test_settings": "2 mm/s before, during and after the test; 50% compression; 1 h after baking",
+    "comparison_samples": "bread with 0, 0.3, 0.5 and 0.8% powder"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 219.8,
+     "unit": "gw",
+     "sd": 38.8,
+     "quote": "Hardness (gw) | 161.61±0.90 | 171.89±23.66 | 219.80±38.80 | 360.95±34.67"
+    },
+    {
+     "key": "adhesiveness",
+     "value": -4.06,
+     "unit": "",
+     "sd": 0.73,
+     "quote": "Adhesiveness | -0.99±0.63 | -4.353±0.60 | -4.06±0.73 | -5.76±3.25"
+    },
+    {
+     "key": "springiness",
+     "value": 0.91,
+     "unit": "",
+     "sd": 0.01,
+     "quote": "Springiness | 0.93±0.00 | 0.92±0.01 | 0.91±0.01 | 0.88±0.02"
+    },
+    {
+     "key": "cohesiveness",
+     "value": 0.8,
+     "unit": "",
+     "sd": 0.01,
+     "quote": "Cohesiveness | 0.82±0.02 | 0.80±0.01 | 0.80±0.01 | 0.74±0.04"
+    },
+    {
+     "key": "gumminess",
+     "value": 165.84,
+     "unit": "gw",
+     "sd": 29.2,
+     "quote": "Gumminess (gw) | 133.21±2.98 | 136.94±20.80 | 165.84±29.20 | 267.25±16.15"
+    },
+    {
+     "key": "chewiness",
+     "value": 150.03,
+     "unit": "gw",
+     "sd": 24.97,
+     "quote": "Chewiness (gw) | 124.25±2.98 | 126.05±19.52 | 150.03±24.97 | 234.31±16.69"
+    },
+    {
+     "key": "resilience",
+     "value": 0.36,
+     "unit": "",
+     "sd": 0.02,
+     "quote": "Resilience | 0.43±0.02 | 0.39±0.01 | 0.36±0.02 | 0.33±0.01"
+    }
+   ]
+  },
+  {
+   "id": "wu-2016-sparassis/bread-08",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 3, column FDSCP 0.8%",
+   "record": {
+    "preparation": "wheat bread with 0.8% freeze-dried cauliflower mushroom powder (printed as Sparassis crispa; the paper does not say how the species was checked)",
+    "instrument": "Lloyd TA+ texture analyser, 30 mm cylinder probe",
+    "test_settings": "2 mm/s before, during and after the test; 50% compression; 1 h after baking",
+    "comparison_samples": "bread with 0, 0.3, 0.5 and 0.8% powder"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 360.95,
+     "unit": "gw",
+     "sd": 34.67,
+     "quote": "Hardness (gw) | 161.61±0.90 | 171.89±23.66 | 219.80±38.80 | 360.95±34.67"
+    },
+    {
+     "key": "adhesiveness",
+     "value": -5.76,
+     "unit": "",
+     "sd": 3.25,
+     "quote": "Adhesiveness | -0.99±0.63 | -4.353±0.60 | -4.06±0.73 | -5.76±3.25"
+    },
+    {
+     "key": "springiness",
+     "value": 0.88,
+     "unit": "",
+     "sd": 0.02,
+     "quote": "Springiness | 0.93±0.00 | 0.92±0.01 | 0.91±0.01 | 0.88±0.02"
+    },
+    {
+     "key": "cohesiveness",
+     "value": 0.74,
+     "unit": "",
+     "sd": 0.04,
+     "quote": "Cohesiveness | 0.82±0.02 | 0.80±0.01 | 0.80±0.01 | 0.74±0.04"
+    },
+    {
+     "key": "gumminess",
+     "value": 267.25,
+     "unit": "gw",
+     "sd": 16.15,
+     "quote": "Gumminess (gw) | 133.21±2.98 | 136.94±20.80 | 165.84±29.20 | 267.25±16.15"
+    },
+    {
+     "key": "chewiness",
+     "value": 234.31,
+     "unit": "gw",
+     "sd": 16.69,
+     "quote": "Chewiness (gw) | 124.25±2.98 | 126.05±19.52 | 150.03±24.97 | 234.31±16.69"
+    },
+    {
+     "key": "resilience",
+     "value": 0.33,
+     "unit": "",
+     "sd": 0.01,
+     "quote": "Resilience | 0.43±0.02 | 0.39±0.01 | 0.36±0.02 | 0.33±0.01"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "wu-2016-sparassis/bread",
+   "field": "analogue_study",
+   "value": "Wheat bread was baked with 0.3, 0.5 and 0.8% freeze-dried cauliflower mushroom powder",
+   "record": {
+    "product_type": "wheat bread",
+    "form_used": "freeze-dried powder of fruiting bodies",
+    "inclusion_level": "0.3 to 0.8%",
+    "main_result": "Loaf volume fell from 1335.4 mL with no mushroom to 1115.9 mL at 0.3% and 837.6 mL at 0.8%. Hardness rose from 161.61 to 360.95 gw at 0.8%."
+   },
+   "quote": "Bread volume (mL) | 1335.4±18.4 | 1115.9±11.6 | 1085.5±13.1 | 837.6±10.3 […] Hardness (gw) | 161.61±0.90 | 171.89±23.66 | 219.80±38.80 | 360.95±34.67",
+   "locator": "Tables 2 and 3"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Taste panel, Table 4",
+   "why": "The method gives a scale from 1 to 9, but the table prints scores from -0.28 to 1.32, so the scale is not known"
+  },
+  {
+   "what": "The statement that hardness decreases at 0.8%",
+   "why": "Table 3 shows the highest hardness at 0.8%"
+  },
+  {
+   "what": "The claim that the bread is already on sale",
+   "why": "No company or product is named, and page 2 says it was still being assessed before sale"
+  }
+ ]
+}

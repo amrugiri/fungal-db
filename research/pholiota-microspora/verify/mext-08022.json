@@ -1,0 +1,105 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=8_08022_7",
+  "sets": {
+    "mext-08022/canned": {
+      "material": "fruiting_body",
+      "basis": "as_sold",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "as_sold",
+        "strain_or_product": "なめこ 水煮缶詰 (nameko, canned in brine), food number 08022; no brand or strain stated",
+        "protein_method": "not stated",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "moisture": {
+          "value": 95.5,
+          "unit": "g/100 g",
+          "quote": "水分 95.5 g"
+        },
+        "fibre": {
+          "value": 2.5,
+          "unit": "g/100 g",
+          "quote": "食物繊維総量 2.5 g"
+        },
+        "ash": {
+          "value": 0.2,
+          "unit": "g/100 g",
+          "quote": "灰分 0.2 g"
+        },
+        "sodium": {
+          "value": 8,
+          "unit": "mg/100 g",
+          "quote": "ナトリウム 8 mg"
+        },
+        "potassium": {
+          "value": 100,
+          "unit": "mg/100 g",
+          "quote": "カリウム 100 mg"
+        },
+        "calcium": {
+          "value": 3,
+          "unit": "mg/100 g",
+          "quote": "カルシウム 3 mg"
+        },
+        "magnesium": {
+          "value": 5,
+          "unit": "mg/100 g",
+          "quote": "マグネシウム 5 mg"
+        },
+        "phosphorus": {
+          "value": 39,
+          "unit": "mg/100 g",
+          "quote": "リン 39 mg"
+        },
+        "iron": {
+          "value": 0.8,
+          "unit": "mg/100 g",
+          "quote": "鉄 0.8 mg"
+        },
+        "zinc": {
+          "value": 0.5,
+          "unit": "mg/100 g",
+          "quote": "亜鉛 0.5 mg"
+        },
+        "riboflavin": {
+          "value": 0.07,
+          "unit": "mg/100 g",
+          "quote": "ビタミンB2 0.07 mg"
+        },
+        "niacin": {
+          "value": 2.1,
+          "unit": "mg/100 g",
+          "quote": "ナイアシン 2.1 mg"
+        },
+        "folate": {
+          "value": 13,
+          "unit": "μg/100 g",
+          "quote": "葉酸 13 μg"
+        },
+        "protein": {
+          "value": 1.0,
+          "unit": "g/100 g",
+          "quote": "たんぱく質 1.0 g"
+        },
+        "fat": {
+          "value": 0.1,
+          "unit": "g/100 g",
+          "quote": "脂質 0.1 g"
+        },
+        "carbohydrate": {
+          "value": 3.2,
+          "unit": "g/100 g",
+          "quote": "炭水化物 3.2 g"
+        },
+        "energy": {
+          "value": 13,
+          "unit": "kcal/100 g",
+          "quote": "エネルギー 13 kcal"
+        }
+      }
+    }
+  },
+  "facts": {}
+}

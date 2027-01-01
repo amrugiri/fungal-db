@@ -1,0 +1,16 @@
+{
+  "reader": "verifier (second reader)",
+  "read_at": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=9833544",
+  "sets": {},
+  "facts": {
+    "zhang-2023-bongkrekic/snow-fungus": {
+      "found": true,
+      "value": "Tremella was the implicated food in one bongkrekic acid outbreak in 2012 (Shandong): 52 cases, 52 hospitalizations, 0 deaths",
+      "record": {
+        "material": "Tremella fuciformis, commercial retail food"
+      },
+      "quote": "Tremella | 2012 | Commercial retail foods | East China (Shandong) | 1 | 52 | 52 | 0",
+      "agrees": true
+    }
+  }
+}

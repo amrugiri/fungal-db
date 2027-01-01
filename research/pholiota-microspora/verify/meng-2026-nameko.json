@@ -1,0 +1,44 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12891698/fullTextXML",
+  "sets": {
+    "meng-2026-nameko/fruiting-body": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "dry_weight",
+        "strain_or_product": "fruiting bodies from Yan’an Junjian Biotechnology Co., Ltd.; freeze-dried powder; strain not stated",
+        "protein_method": "Kjeldahl, GB 5009.5-2016",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": {
+        "protein": {
+          "value": 205,
+          "unit": "mg/g",
+          "quote": "The protein and free amino acid contents of P. nameko were 205 mg/g and 12.31 mg/g, respectively."
+        }
+      }
+    }
+  },
+  "facts": {
+    "meng-2026-nameko/precook": {
+      "found": true,
+      "value": "The factory boils 2000 kg of fresh nameko at 95 °C for 10 min, separates the liquid, then pickles and packages the mushrooms",
+      "quote": "2000 kg of fresh P. nameko fruiting bodies are boiled in water at 95 °C for 10 min. Subsequently, solid-liquid separation is performed, yielding approximately 1500 L of pre-cooking solution. The pre-cooked fruiting bodies are then pickled and packaged for sale.",
+      "agrees": true
+    },
+    "meng-2026-nameko/liquid-viscosity": {
+      "found": true,
+      "value": "Pre-cooking liquid: viscosity 63.59 ± 0.19 mPa·s",
+      "quote": "The pre-cooking liquid, with a neutral pH of 7.63 ± 0.05 (4D) and medium viscosity of 63.59 ± 0.19 mPa·s (4E), is suitable as a natural thickener for food and pharmaceuticals.",
+      "agrees": true
+    },
+    "meng-2026-nameko/protein-loss": {
+      "found": true,
+      "value": "Pre-cooking (95 °C water, 10 min) transferred 41.04% of the protein and 84.24% of the free amino acids to the liquid",
+      "quote": "Pre-cooking transferred 41.04% of the protein (84.42 mg/g) and 84.24% of the free amino acids (10.37 mg/g) to the liquid, which became the main functional component.",
+      "agrees": true
+    }
+  }
+}

@@ -1,0 +1,110 @@
+{
+ "source": {
+  "id": "neda-2008",
+  "kind": "journal",
+  "authors": "Neda H",
+  "year": 2008,
+  "title": "Correct name for “nameko”",
+  "venue": "Mycoscience 49: 88–91",
+  "doi": "10.1007/s10267-007-0391-3",
+  "url": "https://doi.org/10.1007/s10267-007-0391-3",
+  "access": "full_text",
+  "read_at": "https://www.jstage.jst.go.jp/article/mycosci/49/1/49_MYC49088/_pdf",
+  "funding": null
+ },
+ "sets": [
+  {
+   "id": "neda-2008/fruiting-body",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "p. 90, species description, right column",
+   "record": {
+    "strain_or_product": "Pholiota microspora, description from herbarium specimens",
+    "conditions": "not stated",
+    "method": "not stated"
+   },
+   "rows": [
+    {
+     "key": "cap_diameter",
+     "min": 25,
+     "max": 100,
+     "unit": "mm",
+     "quote": "Pileus 25–100 mm broad, hemispherical to weakly conic then convex to plane; surface bay-brown at the center, paler on the margin, then becoming paler with age, smooth, gla- brous, very glutinous"
+    },
+    {
+     "key": "stem_length",
+     "min": 25,
+     "max": 80,
+     "unit": "mm",
+     "quote": "Stipe 25–80 mm long, 3– 15 mm thick"
+    },
+    {
+     "key": "stem_diameter",
+     "min": 3,
+     "max": 15,
+     "unit": "mm",
+     "quote": "Stipe 25–80 mm long, 3– 15 mm thick"
+    },
+    {
+     "key": "spore_length",
+     "min": 4,
+     "max": 6,
+     "unit": "μm",
+     "quote": "Spores dull brown or dark rust brown in mass, ellipsoidal, oblong or subovate, obtuse, not truncate at the ends, smooth, 4–6 × 2.5–4 μm, 1–2 guttulate"
+    },
+    {
+     "key": "spore_width",
+     "min": 2.5,
+     "max": 4,
+     "unit": "μm",
+     "quote": "Spores dull brown or dark rust brown in mass, ellipsoidal, oblong or subovate, obtuse, not truncate at the ends, smooth, 4–6 × 2.5–4 μm, 1–2 guttulate"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "neda-2008/name",
+   "field": "accepted_name",
+   "value": "Pholiota microspora",
+   "record": {
+    "authority": "(Berk.) Sacc., 1887"
+   },
+   "quote": "Therefore, I conclude they are identical species. Pholiota micorospora has priority over P. nameko; hence, the name should be adopted as the correct name for the present “nameko” (Art. 11.4., ICBN Vienna Code).",
+   "locator": "p. 90, end of left column"
+  },
+  {
+   "id": "neda-2008/synonym",
+   "field": "synonym",
+   "value": "Pholiota nameko (T. Ito) S. Ito & S. Imai",
+   "record": {},
+   "quote": "The author concludes P. nameko is a synonym of P. microspora.",
+   "locator": "p. 88, abstract"
+  },
+  {
+   "id": "neda-2008/common-name",
+   "field": "common_name",
+   "value": "Nameko (Japanese)",
+   "record": {},
+   "quote": "Japanese name: “Nameko” (“Namesugitake”)",
+   "locator": "p. 90, species description"
+  },
+  {
+   "id": "neda-2008/cap",
+   "field": "morphology",
+   "value": "Cap smooth, hairless and very glutinous, bay-brown at the centre and paler at the margin",
+   "record": {
+    "structure": "cap"
+   },
+   "quote": "Pileus 25–100 mm broad, hemispherical to weakly conic then convex to plane; surface bay-brown at the center, paler on the margin, then becoming paler with age, smooth, gla- brous, very glutinous",
+   "locator": "p. 90, species description"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Size of the 1850 type specimen (cap 27–43 mm)",
+   "why": "Three pieces of dried fruit bodies; the full description covers fresh size"
+  }
+ ]
+}

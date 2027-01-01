@@ -1,0 +1,338 @@
+{
+  "reader": "verifier (second reader)",
+  "read_at": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=8_08008_7",
+  "sets": {
+    "mext-08008/dried": {
+      "material": "fruiting_body",
+      "basis": "as_sold",
+      "record": {
+        "strain_or_product": "しろきくらげ 乾 (white jelly fungus, dried, raw), food number 08008",
+        "protein_method": "from reference nitrogen (基準窒素) times the conversion factor",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": {
+        "energy": {
+          "value": 170,
+          "unit": "kcal/100 g",
+          "quote": "エネルギー | 170 | kcal"
+        },
+        "moisture": {
+          "value": 14.6,
+          "unit": "g/100 g",
+          "quote": "水分 | 14.6 | g"
+        },
+        "protein": {
+          "value": 4.9,
+          "unit": "g/100 g",
+          "quote": "たんぱく質 | 4.9 | g"
+        },
+        "fat": {
+          "value": 0.7,
+          "unit": "g/100 g",
+          "quote": "脂質 | 0.7 | g"
+        },
+        "carbohydrate": {
+          "value": 74.5,
+          "unit": "g/100 g",
+          "quote": "炭水化物 | 74.5 | g"
+        },
+        "fibre": {
+          "value": 68.7,
+          "unit": "g/100 g",
+          "quote": "食物繊維総量 | 68.7 | g"
+        },
+        "ash": {
+          "value": 5.3,
+          "unit": "g/100 g",
+          "quote": "灰分 | 5.3 | g"
+        },
+        "sodium": {
+          "value": 28,
+          "unit": "mg/100 g",
+          "quote": "ナトリウム | 28 | mg"
+        },
+        "potassium": {
+          "value": 1400,
+          "unit": "mg/100 g",
+          "quote": "カリウム | 1400 | mg"
+        },
+        "calcium": {
+          "value": 240,
+          "unit": "mg/100 g",
+          "quote": "カルシウム | 240 | mg"
+        },
+        "magnesium": {
+          "value": 67,
+          "unit": "mg/100 g",
+          "quote": "マグネシウム | 67 | mg"
+        },
+        "phosphorus": {
+          "value": 260,
+          "unit": "mg/100 g",
+          "quote": "リン | 260 | mg"
+        },
+        "iron": {
+          "value": 4.4,
+          "unit": "mg/100 g",
+          "quote": "鉄 | 4.4 | mg"
+        },
+        "zinc": {
+          "value": 3.6,
+          "unit": "mg/100 g",
+          "quote": "亜鉛 | 3.6 | mg"
+        },
+        "riboflavin": {
+          "value": 0.7,
+          "unit": "mg/100 g",
+          "quote": "ビタミンB2 | 0.70 | mg"
+        },
+        "niacin": {
+          "value": 2.2,
+          "unit": "mg/100 g",
+          "quote": "ナイアシン | 2.2 | mg"
+        },
+        "folate": {
+          "value": 76,
+          "unit": "µg/100 g",
+          "quote": "葉酸 | 76 | μg"
+        },
+        "vitamin_c": {
+          "value": 0,
+          "unit": "mg/100 g",
+          "quote": "ビタミンC | 0 | mg"
+        }
+      }
+    },
+    "mext-08008/dried-amino-acids": {
+      "material": "fruiting_body",
+      "basis": "as_sold",
+      "record": {
+        "strain_or_product": "しろきくらげ 乾 (white jelly fungus, dried, raw), food number 08008",
+        "hydrolysis_method": "not stated"
+      },
+      "rows": {
+        "isoleucine": {
+          "value": 160,
+          "unit": "mg/100 g",
+          "quote": "イソロイシン | 160 | mg"
+        },
+        "leucine": {
+          "value": 270,
+          "unit": "mg/100 g",
+          "quote": "ロイシン | 270 | mg"
+        },
+        "lysine": {
+          "value": 210,
+          "unit": "mg/100 g",
+          "quote": "リシン(リジン) | 210 | mg"
+        },
+        "methionine": {
+          "value": 57,
+          "unit": "mg/100 g",
+          "quote": "メチオニン | 57 | mg"
+        },
+        "cysteine": {
+          "value": 110,
+          "unit": "mg/100 g",
+          "quote": "シスチン | 110 | mg"
+        },
+        "methionine_cysteine": {
+          "value": 170,
+          "unit": "mg/100 g",
+          "quote": "含硫アミノ酸合計 | 170 | mg"
+        },
+        "phenylalanine": {
+          "value": 170,
+          "unit": "mg/100 g",
+          "quote": "フェニルアラニン | 170 | mg"
+        },
+        "tyrosine": {
+          "value": 180,
+          "unit": "mg/100 g",
+          "quote": "チロシン | 180 | mg"
+        },
+        "phenylalanine_tyrosine": {
+          "value": 360,
+          "unit": "mg/100 g",
+          "quote": "芳香族アミノ酸合計 | 360 | mg"
+        },
+        "threonine": {
+          "value": 250,
+          "unit": "mg/100 g",
+          "quote": "トレオニン(スレオニン) | 250 | mg"
+        },
+        "tryptophan": {
+          "value": 89,
+          "unit": "mg/100 g",
+          "quote": "トリプトファン | 89 | mg"
+        },
+        "valine": {
+          "value": 220,
+          "unit": "mg/100 g",
+          "quote": "バリン | 220 | mg"
+        },
+        "histidine": {
+          "value": 90,
+          "unit": "mg/100 g",
+          "quote": "ヒスチジン | 90 | mg"
+        },
+        "arginine": {
+          "value": 350,
+          "unit": "mg/100 g",
+          "quote": "アルギニン | 350 | mg"
+        },
+        "alanine": {
+          "value": 240,
+          "unit": "mg/100 g",
+          "quote": "アラニン | 240 | mg"
+        },
+        "aspartic_acid": {
+          "value": 430,
+          "unit": "mg/100 g",
+          "quote": "アスパラギン酸 | 430 | mg"
+        },
+        "glutamic_acid": {
+          "value": 450,
+          "unit": "mg/100 g",
+          "quote": "グルタミン酸 | 450 | mg"
+        },
+        "glycine": {
+          "value": 230,
+          "unit": "mg/100 g",
+          "quote": "グリシン | 230 | mg"
+        },
+        "proline": {
+          "value": 210,
+          "unit": "mg/100 g",
+          "quote": "プロリン | 210 | mg"
+        },
+        "serine": {
+          "value": 260,
+          "unit": "mg/100 g",
+          "quote": "セリン | 260 | mg"
+        },
+        "total": {
+          "value": 4000,
+          "unit": "mg/100 g",
+          "quote": "アミノ酸組成計 | 4000 | mg"
+        }
+      }
+    },
+    "mext-08008/per-g-crude-protein": {
+      "material": "fruiting_body",
+      "basis": "per_g_protein",
+      "record": {
+        "strain_or_product": "しろきくらげ 乾 (white jelly fungus, dried, raw), food number 08008",
+        "hydrolysis_method": "not stated"
+      },
+      "rows": {
+        "isoleucine": {
+          "value": 33,
+          "unit": "mg/g",
+          "quote": "イソロイシン | 33 | mg"
+        },
+        "leucine": {
+          "value": 56,
+          "unit": "mg/g",
+          "quote": "ロイシン | 56 | mg"
+        },
+        "lysine": {
+          "value": 43,
+          "unit": "mg/g",
+          "quote": "リシン(リジン) | 43 | mg"
+        },
+        "methionine": {
+          "value": 12,
+          "unit": "mg/g",
+          "quote": "メチオニン | 12 | mg"
+        },
+        "cysteine": {
+          "value": 23,
+          "unit": "mg/g",
+          "quote": "シスチン | 23 | mg"
+        },
+        "methionine_cysteine": {
+          "value": 34,
+          "unit": "mg/g",
+          "quote": "含硫アミノ酸合計 | 34 | mg"
+        },
+        "phenylalanine": {
+          "value": 36,
+          "unit": "mg/g",
+          "quote": "フェニルアラニン | 36 | mg"
+        },
+        "tyrosine": {
+          "value": 38,
+          "unit": "mg/g",
+          "quote": "チロシン | 38 | mg"
+        },
+        "phenylalanine_tyrosine": {
+          "value": 73,
+          "unit": "mg/g",
+          "quote": "芳香族アミノ酸合計 | 73 | mg"
+        },
+        "threonine": {
+          "value": 51,
+          "unit": "mg/g",
+          "quote": "トレオニン(スレオニン) | 51 | mg"
+        },
+        "tryptophan": {
+          "value": 18,
+          "unit": "mg/g",
+          "quote": "トリプトファン | 18 | mg"
+        },
+        "valine": {
+          "value": 46,
+          "unit": "mg/g",
+          "quote": "バリン | 46 | mg"
+        },
+        "histidine": {
+          "value": 18,
+          "unit": "mg/g",
+          "quote": "ヒスチジン | 18 | mg"
+        },
+        "arginine": {
+          "value": 71,
+          "unit": "mg/g",
+          "quote": "アルギニン | 71 | mg"
+        },
+        "alanine": {
+          "value": 48,
+          "unit": "mg/g",
+          "quote": "アラニン | 48 | mg"
+        },
+        "aspartic_acid": {
+          "value": 88,
+          "unit": "mg/g",
+          "quote": "アスパラギン酸 | 88 | mg"
+        },
+        "glutamic_acid": {
+          "value": 93,
+          "unit": "mg/g",
+          "quote": "グルタミン酸 | 93 | mg"
+        },
+        "glycine": {
+          "value": 47,
+          "unit": "mg/g",
+          "quote": "グリシン | 47 | mg"
+        },
+        "proline": {
+          "value": 42,
+          "unit": "mg/g",
+          "quote": "プロリン | 42 | mg"
+        },
+        "serine": {
+          "value": 53,
+          "unit": "mg/g",
+          "quote": "セリン | 53 | mg"
+        },
+        "total": {
+          "value": 810,
+          "unit": "mg/g",
+          "quote": "アミノ酸組成計 | 810 | mg"
+        }
+      }
+    }
+  },
+  "facts": {}
+}

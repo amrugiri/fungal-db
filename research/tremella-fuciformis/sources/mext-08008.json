@@ -1,0 +1,437 @@
+{
+ "source": {
+  "id": "mext-08008",
+  "kind": "regulatory",
+  "authors": "Ministry of Education, Culture, Sports, Science and Technology (MEXT), Japan",
+  "year": 2023,
+  "title": "しろきくらげ 乾 (white jelly fungus, dried), food number 08008",
+  "venue": "Standard Tables of Food Composition in Japan, 8th revised edition, 2023 supplement",
+  "doi": null,
+  "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=8_08008_7",
+  "access": "full_text",
+  "read_at": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=8_08008_7",
+  "funding": null
+ },
+ "sets": [
+  {
+   "id": "mext-08008/dried",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "as_sold",
+   "locator": "Table 01, per 100 g edible part; the nitrogen factor is at the foot of Table 03 (https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=8_08008_7&MODE=2)",
+   "record": {
+    "strain_or_product": "dried snow fungus (しろきくらげ 乾), Tremella fuciformis",
+    "protein_method": "not stated on the page",
+    "nitrogen_factor": "6.25",
+    "note": "The same page gives 3.4 g for protein counted from its amino acids"
+   },
+   "rows": [
+    {
+     "key": "energy",
+     "value": 170,
+     "unit": "kcal/100 g",
+     "quote": "エネルギー | 170 | kcal"
+    },
+    {
+     "key": "moisture",
+     "value": 14.6,
+     "unit": "g/100 g",
+     "quote": "水分 | 14.6 | g"
+    },
+    {
+     "key": "protein",
+     "value": 4.9,
+     "unit": "g/100 g",
+     "quote": "たんぱく質 | 4.9 | g"
+    },
+    {
+     "key": "fat",
+     "value": 0.7,
+     "unit": "g/100 g",
+     "quote": "脂質 | 0.7 | g"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 74.5,
+     "unit": "g/100 g",
+     "quote": "炭水化物 | 74.5 | g"
+    },
+    {
+     "key": "fibre",
+     "value": 68.7,
+     "unit": "g/100 g",
+     "quote": "食物繊維総量 | 68.7 | g"
+    },
+    {
+     "key": "ash",
+     "value": 5.3,
+     "unit": "g/100 g",
+     "quote": "灰分 | 5.3 | g"
+    },
+    {
+     "key": "sodium",
+     "value": 28,
+     "unit": "mg/100 g",
+     "quote": "ナトリウム | 28 | mg"
+    },
+    {
+     "key": "potassium",
+     "value": 1400,
+     "unit": "mg/100 g",
+     "quote": "カリウム | 1400 | mg"
+    },
+    {
+     "key": "calcium",
+     "value": 240,
+     "unit": "mg/100 g",
+     "quote": "カルシウム | 240 | mg"
+    },
+    {
+     "key": "magnesium",
+     "value": 67,
+     "unit": "mg/100 g",
+     "quote": "マグネシウム | 67 | mg"
+    },
+    {
+     "key": "phosphorus",
+     "value": 260,
+     "unit": "mg/100 g",
+     "quote": "リン | 260 | mg"
+    },
+    {
+     "key": "iron",
+     "value": 4.4,
+     "unit": "mg/100 g",
+     "quote": "鉄 | 4.4 | mg"
+    },
+    {
+     "key": "zinc",
+     "value": 3.6,
+     "unit": "mg/100 g",
+     "quote": "亜鉛 | 3.6 | mg"
+    },
+    {
+     "key": "riboflavin",
+     "value": 0.7,
+     "unit": "mg/100 g",
+     "quote": "ビタミンB2 | 0.70 | mg"
+    },
+    {
+     "key": "niacin",
+     "value": 2.2,
+     "unit": "mg/100 g",
+     "quote": "ナイアシン | 2.2 | mg"
+    },
+    {
+     "key": "folate",
+     "value": 76,
+     "unit": "µg/100 g",
+     "quote": "葉酸 | 76 | μg"
+    },
+    {
+     "key": "vitamin_c",
+     "value": 0,
+     "unit": "mg/100 g",
+     "quote": "ビタミンC | 0 | mg"
+    }
+   ]
+  },
+  {
+   "id": "mext-08008/dried-amino-acids",
+   "kind": "amino_acids",
+   "material": "fruiting_body",
+   "basis": "as_sold",
+   "locator": "Table 02, per 100 g edible part (https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=8_08008_7&MODE=1)",
+   "record": {
+    "strain_or_product": "dried snow fungus (しろきくらげ 乾), Tremella fuciformis",
+    "hydrolysis_method": "not stated"
+   },
+   "rows": [
+    {
+     "key": "isoleucine",
+     "value": 160,
+     "unit": "mg/100 g",
+     "quote": "イソロイシン | 160 | mg"
+    },
+    {
+     "key": "leucine",
+     "value": 270,
+     "unit": "mg/100 g",
+     "quote": "ロイシン | 270 | mg"
+    },
+    {
+     "key": "lysine",
+     "value": 210,
+     "unit": "mg/100 g",
+     "quote": "リシン (リジン) | 210 | mg"
+    },
+    {
+     "key": "methionine",
+     "value": 57,
+     "unit": "mg/100 g",
+     "quote": "メチオニン | 57 | mg"
+    },
+    {
+     "key": "cysteine",
+     "value": 110,
+     "unit": "mg/100 g",
+     "quote": "シスチン | 110 | mg"
+    },
+    {
+     "key": "methionine_cysteine",
+     "value": 170,
+     "unit": "mg/100 g",
+     "quote": "含硫アミノ酸 […] 合計 | 170 | mg"
+    },
+    {
+     "key": "phenylalanine",
+     "value": 170,
+     "unit": "mg/100 g",
+     "quote": "フェニルアラニン | 170 | mg"
+    },
+    {
+     "key": "tyrosine",
+     "value": 180,
+     "unit": "mg/100 g",
+     "quote": "チロシン | 180 | mg"
+    },
+    {
+     "key": "phenylalanine_tyrosine",
+     "value": 360,
+     "unit": "mg/100 g",
+     "quote": "芳香族アミノ酸 […] 合計 | 360 | mg"
+    },
+    {
+     "key": "threonine",
+     "value": 250,
+     "unit": "mg/100 g",
+     "quote": "トレオニン (スレオニン) | 250 | mg"
+    },
+    {
+     "key": "tryptophan",
+     "value": 89,
+     "unit": "mg/100 g",
+     "quote": "トリプトファン | 89 | mg"
+    },
+    {
+     "key": "valine",
+     "value": 220,
+     "unit": "mg/100 g",
+     "quote": "バリン | 220 | mg"
+    },
+    {
+     "key": "histidine",
+     "value": 90,
+     "unit": "mg/100 g",
+     "quote": "ヒスチジン | 90 | mg"
+    },
+    {
+     "key": "arginine",
+     "value": 350,
+     "unit": "mg/100 g",
+     "quote": "アルギニン | 350 | mg"
+    },
+    {
+     "key": "alanine",
+     "value": 240,
+     "unit": "mg/100 g",
+     "quote": "アラニン | 240 | mg"
+    },
+    {
+     "key": "aspartic_acid",
+     "value": 430,
+     "unit": "mg/100 g",
+     "quote": "アスパラギン酸 | 430 | mg"
+    },
+    {
+     "key": "glutamic_acid",
+     "value": 450,
+     "unit": "mg/100 g",
+     "quote": "グルタミン酸 | 450 | mg"
+    },
+    {
+     "key": "glycine",
+     "value": 230,
+     "unit": "mg/100 g",
+     "quote": "グリシン | 230 | mg"
+    },
+    {
+     "key": "proline",
+     "value": 210,
+     "unit": "mg/100 g",
+     "quote": "プロリン | 210 | mg"
+    },
+    {
+     "key": "serine",
+     "value": 260,
+     "unit": "mg/100 g",
+     "quote": "セリン | 260 | mg"
+    },
+    {
+     "key": "total",
+     "value": 4000,
+     "unit": "mg/100 g",
+     "quote": "アミノ酸組成計 | 4000 | mg"
+    }
+   ]
+  },
+  {
+   "id": "mext-08008/per-g-crude-protein",
+   "kind": "amino_acids",
+   "material": "fruiting_body",
+   "basis": "per_g_protein",
+   "locator": "Table 05, per 1 g of protein counted from nitrogen (https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=8_08008_7&MODE=10)",
+   "record": {
+    "strain_or_product": "dried snow fungus (しろきくらげ 乾), Tremella fuciformis",
+    "hydrolysis_method": "not stated"
+   },
+   "rows": [
+    {
+     "key": "isoleucine",
+     "value": 33,
+     "unit": "mg/g",
+     "quote": "イソロイシン | 33 | mg"
+    },
+    {
+     "key": "leucine",
+     "value": 56,
+     "unit": "mg/g",
+     "quote": "ロイシン | 56 | mg"
+    },
+    {
+     "key": "lysine",
+     "value": 43,
+     "unit": "mg/g",
+     "quote": "リシン (リジン) | 43 | mg"
+    },
+    {
+     "key": "methionine",
+     "value": 12,
+     "unit": "mg/g",
+     "quote": "メチオニン | 12 | mg"
+    },
+    {
+     "key": "cysteine",
+     "value": 23,
+     "unit": "mg/g",
+     "quote": "シスチン | 23 | mg"
+    },
+    {
+     "key": "methionine_cysteine",
+     "value": 34,
+     "unit": "mg/g",
+     "quote": "含硫アミノ酸 […] 合計 | 34 | mg"
+    },
+    {
+     "key": "phenylalanine",
+     "value": 36,
+     "unit": "mg/g",
+     "quote": "フェニルアラニン | 36 | mg"
+    },
+    {
+     "key": "tyrosine",
+     "value": 38,
+     "unit": "mg/g",
+     "quote": "チロシン | 38 | mg"
+    },
+    {
+     "key": "phenylalanine_tyrosine",
+     "value": 73,
+     "unit": "mg/g",
+     "quote": "芳香族アミノ酸 […] 合計 | 73 | mg"
+    },
+    {
+     "key": "threonine",
+     "value": 51,
+     "unit": "mg/g",
+     "quote": "トレオニン (スレオニン) | 51 | mg"
+    },
+    {
+     "key": "tryptophan",
+     "value": 18,
+     "unit": "mg/g",
+     "quote": "トリプトファン | 18 | mg"
+    },
+    {
+     "key": "valine",
+     "value": 46,
+     "unit": "mg/g",
+     "quote": "バリン | 46 | mg"
+    },
+    {
+     "key": "histidine",
+     "value": 18,
+     "unit": "mg/g",
+     "quote": "ヒスチジン | 18 | mg"
+    },
+    {
+     "key": "arginine",
+     "value": 71,
+     "unit": "mg/g",
+     "quote": "アルギニン | 71 | mg"
+    },
+    {
+     "key": "alanine",
+     "value": 48,
+     "unit": "mg/g",
+     "quote": "アラニン | 48 | mg"
+    },
+    {
+     "key": "aspartic_acid",
+     "value": 88,
+     "unit": "mg/g",
+     "quote": "アスパラギン酸 | 88 | mg"
+    },
+    {
+     "key": "glutamic_acid",
+     "value": 93,
+     "unit": "mg/g",
+     "quote": "グルタミン酸 | 93 | mg"
+    },
+    {
+     "key": "glycine",
+     "value": 47,
+     "unit": "mg/g",
+     "quote": "グリシン | 47 | mg"
+    },
+    {
+     "key": "proline",
+     "value": 42,
+     "unit": "mg/g",
+     "quote": "プロリン | 42 | mg"
+    },
+    {
+     "key": "serine",
+     "value": 53,
+     "unit": "mg/g",
+     "quote": "セリン | 53 | mg"
+    },
+    {
+     "key": "total",
+     "value": 810,
+     "unit": "mg/g",
+     "quote": "アミノ酸組成計 | 810 | mg"
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "rejected": [
+  {
+   "what": "Protein counted from amino acids, 3.4 g per 100 g",
+   "why": "No separate key; noted in the record of the dried set"
+  },
+  {
+   "what": "Amino acids per gram of protein counted from amino acids (Table 04)",
+   "why": "A second scale for the same analysis; Table 05 matches the crude protein value shown"
+  },
+  {
+   "what": "Vitamin D 15.0 μg per 100 g",
+   "why": "The page does not say D2 or D3"
+  },
+  {
+   "what": "Vitamin B12 and cholesterol, printed in brackets",
+   "why": "Bracketed figures are estimates, not measurements"
+  }
+ ]
+}

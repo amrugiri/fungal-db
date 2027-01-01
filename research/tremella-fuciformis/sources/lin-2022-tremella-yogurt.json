@@ -1,0 +1,37 @@
+{
+ "source": {
+  "id": "lin-2022-tremella-yogurt",
+  "kind": "journal",
+  "authors": "Lin Y, Xu Q, Li X, Shao P",
+  "year": 2022,
+  "title": "Tremella fuciformis polysaccharides as a fat substitute on the rheological, texture and sensory attributes of low-fat yogurt",
+  "venue": "Current Research in Food Science 5",
+  "doi": "10.1016/j.crfs.2022.06.007",
+  "url": "https://doi.org/10.1016/j.crfs.2022.06.007",
+  "access": "full_text",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9241049/",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "lin-2022-tremella-yogurt/fat-replacer",
+   "field": "analogue_study",
+   "value": "On day 1, low-fat dairy yogurt with 0.025% of a polysaccharide extract from snow fungus scored 8.56 out of 9. Full-fat yogurt scored 8.61 and plain low-fat yogurt 7.81",
+   "record": {
+    "product_type": "low-fat dairy yogurt",
+    "form_used": "purchased polysaccharide extract (TFPS powder), not the whole fungus",
+    "inclusion_level": "0.025 to 0.100%",
+    "main_result": "Overall acceptability on day 1: 8.56 with 0.025% extract, 8.61 for full-fat yogurt, 7.81 for plain low-fat yogurt; 9-point scale, ten tasters"
+   },
+   "quote": "over acceptability | 3.0% FFY | 8.61 ± 0.01a … LY Control | 7.81 ± 0.01d … 0.025%TLY | 8.56 ± 0.01b",
+   "locator": "Table 2, rows for overall acceptability, day 1; panel and scale in the sensory methods; extract in Materials"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Texture of the yogurt",
+   "why": "Shown in a figure, and it describes dairy yogurt with a trace of extract"
+  }
+ ]
+}

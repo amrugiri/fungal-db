@@ -1,0 +1,78 @@
+{
+ "source": {
+  "id": "liu-2014-nameko",
+  "kind": "journal",
+  "authors": "Liu T, Chen X, Xu Y, Zhang Y",
+  "year": 2014,
+  "title": "滑菇在冰淇淋生产中的增稠稳定作用 (Thickening and Stabilization Effects of Pholiota nameko on Ice Cream)",
+  "venue": "Food Science (食品科学) 35(14): 273–279",
+  "doi": "10.7506/spkx1002-6630-201414052",
+  "url": "https://doi.org/10.7506/spkx1002-6630-201414052",
+  "access": "full_text",
+  "read_at": "https://files.sciengine.com/pdfs/1002-6630/3FFBCFB61D8342F3B9366C7A7F9FCE6A.pdf",
+  "funding": "National Key Technology R&D Program of China, 12th Five-Year Plan (2013BAD16B08)"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "liu-2014-nameko/ice-cream",
+   "field": "analogue_study",
+   "value": "Ice cream was made with 4% nameko purée in place of gelatin",
+   "record": {
+    "product_type": "ice cream",
+    "form_used": "purée of fresh nameko, pressure-cooked and blended with water 1:3",
+    "inclusion_level": "4% purée",
+    "main_result": "The chosen recipe used 4% purée, 0.4% monoglyceride and 0.1% CMC-Na, with no gelatin"
+   },
+   "quote": "确定产品的最佳配方为A2B3C1D2，即添加量分别为滑菇4%、单甘酯0.4%、CMC-Na 0.1%，不添加明胶。",
+   "locator": "Section 2.4.1, last paragraph"
+  },
+  {
+   "id": "liu-2014-nameko/viscosity-boiled",
+   "field": "texture_note",
+   "value": "Purée from nameko boiled at normal pressure: viscosity 137.8 mPa·s after 10 min, rising to 251.5 mPa·s after 30 min",
+   "record": {
+    "material": "fruiting_body, cooked and blended with water, 1 part mushroom to 3 parts water",
+    "how_judged": "rotational viscometer (NDJ-8S, rotor 3, 60 r/min, room temperature)"
+   },
+   "quote": "处理时间/min 10 15 20 25 30 … 黏度/（mPa·s） 137.8 156.3 192.9 220.3 251.5",
+   "locator": "Table 4; method in section 1.3.2"
+  },
+  {
+   "id": "liu-2014-nameko/viscosity-pressure",
+   "field": "texture_note",
+   "value": "Purée from nameko pressure-cooked at 0.15 MPa (absolute): viscosity 519.1 mPa·s after 10 min, highest at 25 min (756.1 mPa·s), then 718.7 mPa·s at 30 min",
+   "record": {
+    "material": "fruiting_body, cooked and blended with water, 1 part mushroom to 3 parts water",
+    "how_judged": "rotational viscometer (NDJ-8S, rotor 3, 60 r/min, room temperature)"
+   },
+   "quote": "处理时间/min 10 15 20 25 30 … 黏度/（mPa·s） 519.1 640.3 720.3 756.1 718.7",
+   "locator": "Table 5; method in section 1.3.2"
+  },
+  {
+   "id": "liu-2014-nameko/mix-viscosity",
+   "field": "texture_note",
+   "value": "Adding nameko purée raised the viscosity of the ice cream mix",
+   "record": {
+    "material": "test_product, ice cream mix",
+    "how_judged": "rotational viscometer (NDJ-8S, rotor 3, 60 r/min, room temperature)"
+   },
+   "quote": "未加入滑菇的原始冰淇淋混合浆料黏度明显低于加入滑菇的冰淇淋混合浆料和传统牛奶冰淇淋混合浆料。",
+   "locator": "Section 2.7, below Figure 7"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Table 3, fresh nameko: water 94%, sugar 66.7%, protein 20.8%, fat 4.2%",
+   "why": "Water is on fresh weight and the rest cannot be; the basis is not printed"
+  },
+  {
+   "what": "Hardness, mix viscosity and melting in Figures 5 to 8",
+   "why": "Graphs only"
+  },
+  {
+   "what": "Ice cream panel scores in Table 6",
+   "why": "One combined score out of 100 for colour, taste, structure and flavour; no plain ice cream was scored"
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "gbif-sparassis-2027",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "GBIF API record 2550245 read: Sparassis latifolia Y.C.Dai & Zheng Wang, rank SPECIES, status ACCEPTED, lastInterpreted 2023-08-22, which matches the year 2023 in the source file. Taxonomy database, not peer reviewed. The id says 2027 but the record year is 2023 (2027 is the read date, so the id is only a label)."
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "reader": "verifier (second reader)",
+  "read_at": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=6403202",
+  "sets": {},
+  "facts": {
+    "zhao-2019-tremella/key": {
+      "found": true,
+      "value": "Basidiomata foliose, larger than 3 cm in diameter; basidia less than 10 μm long and globose to subglobose, where T. yokohamensis, the other species at that step, has clavate basidia with stalks",
+      "record": {
+        "structure": "basidiomata (fruiting body) and basidia"
+      },
+      "quote": "Basidiomata foliose, larger than 3 cm in diameter and basidia < 10 μm long | 4 … Basidia globose to subglobose | T. fuciformis … Basidia clavate with stalks | T. yokohamensis",
+      "agrees": true
+    },
+    "zhao-2019-tremella/cbs-6970": {
+      "found": true,
+      "value": "CBS 6970 (printed with a superscript R), Taiwan",
+      "record": {
+        "collection": "CBS",
+        "number": "6970",
+        "used_for": "ITS and D1/D2 sequences in the molecular phylogenetic analysis"
+      },
+      "quote": "Tremella fuciformis | CBS 6970R |  | Taiwan | KY105683 | AF075476",
+      "agrees": true
+    }
+  }
+}

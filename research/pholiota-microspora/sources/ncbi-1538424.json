@@ -1,0 +1,102 @@
+{
+ "source": {
+  "id": "ncbi-1538424",
+  "kind": "taxonomy_db",
+  "authors": "National Center for Biotechnology Information",
+  "year": 2027,
+  "title": "Pholiota microspora, taxonomy ID 1538424",
+  "venue": "NCBI Taxonomy, read 2027-01-01",
+  "doi": null,
+  "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1538424",
+  "access": "full_text",
+  "read_at": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=taxonomy&id=1538424",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "ncbi-1538424/name",
+   "field": "accepted_name",
+   "value": "Pholiota microspora",
+   "record": {
+    "authority": "(Berk.) Sacc., 1887"
+   },
+   "quote": "<ScientificName>Pholiota microspora</ScientificName> … <DispName>Pholiota microspora (Berk.) Sacc., 1887</DispName>",
+   "locator": "ScientificName and OtherNames"
+  },
+  {
+   "id": "ncbi-1538424/synonym",
+   "field": "synonym",
+   "value": "Pholiota nameko (T. Itô) S. Ito & S. Imai, 1933",
+   "record": {},
+   "quote": "<Synonym>Pholiota nameko</Synonym> … <DispName>Pholiota nameko (T. Itô) S. Ito &amp; S. Imai, 1933</DispName>",
+   "locator": "OtherNames"
+  },
+  {
+   "id": "ncbi-1538424/kingdom",
+   "field": "lineage",
+   "value": "Fungi",
+   "record": {
+    "rank": "kingdom"
+   },
+   "quote": "<Lineage>cellular organisms; Eukaryota; Opisthokonta; Fungi; Dikarya; Basidiomycota; Agaricomycotina; Agaricomycetes; Agaricomycetidae; Agaricales; Agaricineae; Strophariaceae; Pholiota</Lineage>",
+   "locator": "Lineage; ranks are in LineageEx"
+  },
+  {
+   "id": "ncbi-1538424/phylum",
+   "field": "lineage",
+   "value": "Basidiomycota",
+   "record": {
+    "rank": "phylum"
+   },
+   "quote": "<Lineage>cellular organisms; Eukaryota; Opisthokonta; Fungi; Dikarya; Basidiomycota; Agaricomycotina; Agaricomycetes; Agaricomycetidae; Agaricales; Agaricineae; Strophariaceae; Pholiota</Lineage>",
+   "locator": "Lineage; ranks are in LineageEx"
+  },
+  {
+   "id": "ncbi-1538424/class",
+   "field": "lineage",
+   "value": "Agaricomycetes",
+   "record": {
+    "rank": "class"
+   },
+   "quote": "<Lineage>cellular organisms; Eukaryota; Opisthokonta; Fungi; Dikarya; Basidiomycota; Agaricomycotina; Agaricomycetes; Agaricomycetidae; Agaricales; Agaricineae; Strophariaceae; Pholiota</Lineage>",
+   "locator": "Lineage; ranks are in LineageEx"
+  },
+  {
+   "id": "ncbi-1538424/order",
+   "field": "lineage",
+   "value": "Agaricales",
+   "record": {
+    "rank": "order"
+   },
+   "quote": "<Lineage>cellular organisms; Eukaryota; Opisthokonta; Fungi; Dikarya; Basidiomycota; Agaricomycotina; Agaricomycetes; Agaricomycetidae; Agaricales; Agaricineae; Strophariaceae; Pholiota</Lineage>",
+   "locator": "Lineage; ranks are in LineageEx"
+  },
+  {
+   "id": "ncbi-1538424/family",
+   "field": "lineage",
+   "value": "Strophariaceae",
+   "record": {
+    "rank": "family"
+   },
+   "quote": "<Lineage>cellular organisms; Eukaryota; Opisthokonta; Fungi; Dikarya; Basidiomycota; Agaricomycotina; Agaricomycetes; Agaricomycetidae; Agaricales; Agaricineae; Strophariaceae; Pholiota</Lineage>",
+   "locator": "Lineage; ranks are in LineageEx"
+  },
+  {
+   "id": "ncbi-1538424/genus",
+   "field": "lineage",
+   "value": "Pholiota",
+   "record": {
+    "rank": "genus"
+   },
+   "quote": "<Lineage>cellular organisms; Eukaryota; Opisthokonta; Fungi; Dikarya; Basidiomycota; Agaricomycotina; Agaricomycetes; Agaricomycetidae; Agaricales; Agaricineae; Strophariaceae; Pholiota</Lineage>",
+   "locator": "Lineage; ranks are in LineageEx"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "GBIF backbone entries 9751347 and 2534290",
+   "why": "GBIF lists Pholiota microspora and Pholiota nameko as two accepted species, which Neda (2008) and NCBI do not"
+  }
+ ]
+}

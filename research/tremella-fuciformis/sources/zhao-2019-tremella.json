@@ -1,0 +1,41 @@
+{
+ "source": {
+  "id": "zhao-2019-tremella",
+  "kind": "journal",
+  "authors": "Zhao Y, Liu X, Bai F",
+  "year": 2019,
+  "title": "Four new species of Tremella (Tremellales, Basidiomycota) based on morphology and DNA sequence data",
+  "venue": "MycoKeys 47",
+  "doi": "10.3897/mycokeys.47.29180",
+  "url": "https://doi.org/10.3897/mycokeys.47.29180",
+  "access": "full_text",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6403202/",
+  "funding": "National Natural Science Foundation of China (31670020); Youth Innovation Promotion Association of the Chinese Academy of Sciences (2017125)"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "zhao-2019-tremella/key",
+   "field": "morphology",
+   "value": "Leafy and more than 3 cm across. Its spore-bearing cells (basidia) are round or nearly round, which separates it from the similar T. yokohamensis",
+   "record": {
+    "structure": "fruiting body and basidia"
+   },
+   "quote": "Basidiomata foliose, larger than 3 cm in diameter and basidia < 10 μm long | 4 … Basidia globose to subglobose | T. fuciformis … Basidia clavate with stalks | T. yokohamensis",
+   "locator": "Key to the whitish species in Tremella s. s., steps 2 and 4"
+  },
+  {
+   "id": "zhao-2019-tremella/cbs-6970",
+   "field": "strain",
+   "value": "CBS 6970, from Taiwan",
+   "record": {
+    "collection": "CBS",
+    "number": "6970",
+    "used_for": "DNA comparison"
+   },
+   "quote": "Tremella fuciformis | CBS 6970R |  | Taiwan | KY105683 | AF075476",
+   "locator": "Table 1"
+  }
+ ],
+ "rejected": []
+}

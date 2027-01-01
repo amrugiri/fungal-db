@@ -1,0 +1,110 @@
+{
+  "reader": "verifier (second reader)",
+  "read_at": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=8_08009_7",
+  "sets": {
+    "mext-08009/boiled": {
+      "material": "fruiting_body",
+      "basis": "fresh_weight",
+      "record": {
+        "strain_or_product": "しろきくらげ ゆで (white jelly fungus, dried, boiled), food number 08009",
+        "protein_method": "not stated",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "energy": {
+          "value": 15,
+          "unit": "kcal/100 g",
+          "quote": "エネルギー | 15 | kcal"
+        },
+        "moisture": {
+          "value": 92.6,
+          "unit": "g/100 g",
+          "quote": "水分 | 92.6 | g"
+        },
+        "protein": {
+          "value": 0.4,
+          "unit": "g/100 g",
+          "quote": "たんぱく質 | 0.4 | g"
+        },
+        "fat": {
+          "value": null,
+          "unit": "g/100 g",
+          "text": "Tr",
+          "quote": "脂質 | Tr | g"
+        },
+        "carbohydrate": {
+          "value": 6.7,
+          "unit": "g/100 g",
+          "quote": "炭水化物 | 6.7 | g"
+        },
+        "fibre": {
+          "value": 6.4,
+          "unit": "g/100 g",
+          "quote": "食物繊維総量 | 6.4 | g"
+        },
+        "ash": {
+          "value": 0.3,
+          "unit": "g/100 g",
+          "quote": "灰分 | 0.3 | g"
+        },
+        "sodium": {
+          "value": 2,
+          "unit": "mg/100 g",
+          "quote": "ナトリウム | 2 | mg"
+        },
+        "potassium": {
+          "value": 79,
+          "unit": "mg/100 g",
+          "quote": "カリウム | 79 | mg"
+        },
+        "calcium": {
+          "value": 27,
+          "unit": "mg/100 g",
+          "quote": "カルシウム | 27 | mg"
+        },
+        "magnesium": {
+          "value": 8,
+          "unit": "mg/100 g",
+          "quote": "マグネシウム | 8 | mg"
+        },
+        "phosphorus": {
+          "value": 11,
+          "unit": "mg/100 g",
+          "quote": "リン | 11 | mg"
+        },
+        "iron": {
+          "value": 0.2,
+          "unit": "mg/100 g",
+          "quote": "鉄 | 0.2 | mg"
+        },
+        "zinc": {
+          "value": 0.3,
+          "unit": "mg/100 g",
+          "quote": "亜鉛 | 0.3 | mg"
+        },
+        "riboflavin": {
+          "value": 0.05,
+          "unit": "mg/100 g",
+          "quote": "ビタミンB2 | 0.05 | mg"
+        },
+        "niacin": {
+          "value": null,
+          "unit": "mg/100 g",
+          "text": "Tr",
+          "quote": "ナイアシン | Tr | mg"
+        },
+        "folate": {
+          "value": 1,
+          "unit": "µg/100 g",
+          "quote": "葉酸 | 1 | μg"
+        },
+        "vitamin_c": {
+          "value": 0,
+          "unit": "mg/100 g",
+          "quote": "ビタミンC | 0 | mg"
+        }
+      }
+    }
+  },
+  "facts": {}
+}

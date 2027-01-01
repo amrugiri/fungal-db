@@ -1,0 +1,95 @@
+{
+ "reader": "verifier (blind second reading)",
+ "read_at": "https://koreascience.or.kr/article/JAKO201631642280133.pdf",
+ "sets": {
+  "seo-2016-sparassis/fronds": {
+   "material": "cap",
+   "basis": "fresh_weight",
+   "record": {
+    "strain_or_product": "Sparassis crispa (so named), pileus; grown in 2015, bought fresh from Baegasan farming cooperative, Hwasun, Korea; strain not stated",
+    "protein_method": "AOAC method; protein method not named",
+    "nitrogen_factor": "not stated"
+   },
+   "rows": {
+    "moisture": {
+     "value": 92.5,
+     "unit": "%",
+     "quote": "Moisture 92.5±0.08 91.9±0.07",
+     "sd": 0.08
+    },
+    "ash": {
+     "value": 0.5,
+     "unit": "%",
+     "quote": "Crude ash 0.5±0.01 0.3±0.01",
+     "sd": 0.01
+    },
+    "carbohydrate": {
+     "value": 3.5,
+     "unit": "%",
+     "quote": "Carbohydrate 3.5±0.10 4.4±0.14",
+     "sd": 0.1
+    },
+    "protein": {
+     "value": 1.5,
+     "unit": "%",
+     "quote": "Crude protein 1.5±0.01 0.9±0.02",
+     "sd": 0.01
+    },
+    "fibre": {
+     "value": 2.0,
+     "unit": "%",
+     "quote": "Crude fiber 2.0±0.08 2.5±0.14",
+     "sd": 0.08
+    }
+   }
+  },
+  "seo-2016-sparassis/base": {
+   "material": "stem",
+   "basis": "fresh_weight",
+   "record": {
+    "strain_or_product": "Sparassis crispa (so named), stipe; grown in 2015, bought fresh from Baegasan farming cooperative, Hwasun, Korea; strain not stated",
+    "protein_method": "AOAC method; protein method not named",
+    "nitrogen_factor": "not stated"
+   },
+   "rows": {
+    "moisture": {
+     "value": 91.9,
+     "unit": "%",
+     "quote": "Moisture 92.5±0.08 91.9±0.07",
+     "sd": 0.07
+    },
+    "ash": {
+     "value": 0.3,
+     "unit": "%",
+     "quote": "Crude ash 0.5±0.01 0.3±0.01",
+     "sd": 0.01
+    },
+    "carbohydrate": {
+     "value": 4.4,
+     "unit": "%",
+     "quote": "Carbohydrate 3.5±0.10 4.4±0.14",
+     "sd": 0.14
+    },
+    "protein": {
+     "value": 0.9,
+     "unit": "%",
+     "quote": "Crude protein 1.5±0.01 0.9±0.02",
+     "sd": 0.02
+    },
+    "fibre": {
+     "value": 2.5,
+     "unit": "%",
+     "quote": "Crude fiber 2.0±0.08 2.5±0.14",
+     "sd": 0.14
+    },
+    "fat": {
+     "value": 0.1,
+     "unit": "%",
+     "quote": "Crude fat - 0.1±0.01",
+     "sd": 0.01
+    }
+   }
+  }
+ },
+ "facts": {}
+}

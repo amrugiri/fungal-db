@@ -1,0 +1,360 @@
+{
+ "reader": "verifier (blind second reading)",
+ "read_at": "https://koreascience.or.kr/article/JAKO201302334341079.pdf",
+ "sets": {
+  "jang-2013-sparassis/cake-0": {
+   "material": "test_product",
+   "basis": "not_applicable",
+   "record": {
+    "preparation": "yellow layer cake, AACC method 10-90, baked 20 min; control without S. crispa powder",
+    "instrument": "TA-XT Express texture analyzer, Stable Micro Systems",
+    "test_settings": "2×2×2 cm3 piece from the centre; 16 mm cylinder probe; pre-test 2.0 mm/s, test and post-test 5.0 mm/s",
+    "comparison_samples": "control (0%) and cakes with 1, 2, 4 and 8% S. crispa powder"
+   },
+   "rows": {
+    "hardness": {
+     "value": 2979.9,
+     "unit": "g/cm2",
+     "quote": "Hardness (g/cm2) 2,979.9±345.4 2,853.4±403.6 2,756.7±479.0 2,444.9±431.0 2,362.2±479.6",
+     "sd": 345.4
+    },
+    "gumminess": {
+     "value": 1407.2,
+     "unit": "g",
+     "quote": "Gumminess (g) 1,407.2±147.5 1,340.1±159.1 1,269.4±210.8 1,149.4±187.2 1,110.2±196.1",
+     "sd": 147.5
+    },
+    "chewiness": {
+     "value": 510.5,
+     "unit": "g",
+     "quote": "Chewiness (g) 510.5±40.3 488.5±44.8 462.0±49.9 432.9±40.1 421.4±55.4",
+     "sd": 40.3
+    }
+   }
+  },
+  "jang-2013-sparassis/cake-1": {
+   "material": "test_product",
+   "basis": "not_applicable",
+   "record": {
+    "preparation": "yellow layer cake, AACC method 10-90, baked 20 min; 1% S. crispa powder (hot-air dried fruiting body, 200 mesh) in place of cake flour",
+    "instrument": "TA-XT Express texture analyzer, Stable Micro Systems",
+    "test_settings": "2×2×2 cm3 piece from the centre; 16 mm cylinder probe; pre-test 2.0 mm/s, test and post-test 5.0 mm/s",
+    "comparison_samples": "control (0%) and cakes with 1, 2, 4 and 8% S. crispa powder"
+   },
+   "rows": {
+    "hardness": {
+     "value": 2853.4,
+     "unit": "g/cm2",
+     "quote": "Hardness (g/cm2) 2,979.9±345.4 2,853.4±403.6 2,756.7±479.0 2,444.9±431.0 2,362.2±479.6",
+     "sd": 403.6
+    },
+    "gumminess": {
+     "value": 1340.1,
+     "unit": "g",
+     "quote": "Gumminess (g) 1,407.2±147.5 1,340.1±159.1 1,269.4±210.8 1,149.4±187.2 1,110.2±196.1",
+     "sd": 159.1
+    },
+    "chewiness": {
+     "value": 488.5,
+     "unit": "g",
+     "quote": "Chewiness (g) 510.5±40.3 488.5±44.8 462.0±49.9 432.9±40.1 421.4±55.4",
+     "sd": 44.8
+    }
+   }
+  },
+  "jang-2013-sparassis/cake-2": {
+   "material": "test_product",
+   "basis": "not_applicable",
+   "record": {
+    "preparation": "yellow layer cake, AACC method 10-90, baked 20 min; 2% S. crispa powder (hot-air dried fruiting body, 200 mesh) in place of cake flour",
+    "instrument": "TA-XT Express texture analyzer, Stable Micro Systems",
+    "test_settings": "2×2×2 cm3 piece from the centre; 16 mm cylinder probe; pre-test 2.0 mm/s, test and post-test 5.0 mm/s",
+    "comparison_samples": "control (0%) and cakes with 1, 2, 4 and 8% S. crispa powder"
+   },
+   "rows": {
+    "hardness": {
+     "value": 2756.7,
+     "unit": "g/cm2",
+     "quote": "Hardness (g/cm2) 2,979.9±345.4 2,853.4±403.6 2,756.7±479.0 2,444.9±431.0 2,362.2±479.6",
+     "sd": 479.0
+    },
+    "gumminess": {
+     "value": 1269.4,
+     "unit": "g",
+     "quote": "Gumminess (g) 1,407.2±147.5 1,340.1±159.1 1,269.4±210.8 1,149.4±187.2 1,110.2±196.1",
+     "sd": 210.8
+    },
+    "chewiness": {
+     "value": 462.0,
+     "unit": "g",
+     "quote": "Chewiness (g) 510.5±40.3 488.5±44.8 462.0±49.9 432.9±40.1 421.4±55.4",
+     "sd": 49.9
+    }
+   }
+  },
+  "jang-2013-sparassis/cake-4": {
+   "material": "test_product",
+   "basis": "not_applicable",
+   "record": {
+    "preparation": "yellow layer cake, AACC method 10-90, baked 20 min; 4% S. crispa powder (hot-air dried fruiting body, 200 mesh) in place of cake flour",
+    "instrument": "TA-XT Express texture analyzer, Stable Micro Systems",
+    "test_settings": "2×2×2 cm3 piece from the centre; 16 mm cylinder probe; pre-test 2.0 mm/s, test and post-test 5.0 mm/s",
+    "comparison_samples": "control (0%) and cakes with 1, 2, 4 and 8% S. crispa powder"
+   },
+   "rows": {
+    "hardness": {
+     "value": 2444.9,
+     "unit": "g/cm2",
+     "quote": "Hardness (g/cm2) 2,979.9±345.4 2,853.4±403.6 2,756.7±479.0 2,444.9±431.0 2,362.2±479.6",
+     "sd": 431.0
+    },
+    "gumminess": {
+     "value": 1149.4,
+     "unit": "g",
+     "quote": "Gumminess (g) 1,407.2±147.5 1,340.1±159.1 1,269.4±210.8 1,149.4±187.2 1,110.2±196.1",
+     "sd": 187.2
+    },
+    "chewiness": {
+     "value": 432.9,
+     "unit": "g",
+     "quote": "Chewiness (g) 510.5±40.3 488.5±44.8 462.0±49.9 432.9±40.1 421.4±55.4",
+     "sd": 40.1
+    }
+   }
+  },
+  "jang-2013-sparassis/cake-8": {
+   "material": "test_product",
+   "basis": "not_applicable",
+   "record": {
+    "preparation": "yellow layer cake, AACC method 10-90, baked 20 min; 8% S. crispa powder (hot-air dried fruiting body, 200 mesh) in place of cake flour",
+    "instrument": "TA-XT Express texture analyzer, Stable Micro Systems",
+    "test_settings": "2×2×2 cm3 piece from the centre; 16 mm cylinder probe; pre-test 2.0 mm/s, test and post-test 5.0 mm/s",
+    "comparison_samples": "control (0%) and cakes with 1, 2, 4 and 8% S. crispa powder"
+   },
+   "rows": {
+    "hardness": {
+     "value": 2362.2,
+     "unit": "g/cm2",
+     "quote": "Hardness (g/cm2) 2,979.9±345.4 2,853.4±403.6 2,756.7±479.0 2,444.9±431.0 2,362.2±479.6",
+     "sd": 479.6
+    },
+    "gumminess": {
+     "value": 1110.2,
+     "unit": "g",
+     "quote": "Gumminess (g) 1,407.2±147.5 1,340.1±159.1 1,269.4±210.8 1,149.4±187.2 1,110.2±196.1",
+     "sd": 196.1
+    },
+    "chewiness": {
+     "value": 421.4,
+     "unit": "g",
+     "quote": "Chewiness (g) 510.5±40.3 488.5±44.8 462.0±49.9 432.9±40.1 421.4±55.4",
+     "sd": 55.4
+    }
+   }
+  },
+  "jang-2013-sparassis/panel-0": {
+   "material": "test_product",
+   "basis": "not_applicable",
+   "record": {
+    "preparation": "yellow layer cake, AACC method 10-90, baked 20 min; control without S. crispa powder; kept 24 h at room temperature, 2×2×2 cm3 pieces",
+    "panel_size": "20",
+    "panel_type": "staff of 63 Bakery, Yeouido, Seoul, trained on the aim and the items",
+    "scale_min": "not stated",
+    "scale_max": "not stated",
+    "scale_words": "9-point scale (9점 척도); end words not stated",
+    "comparison_samples": "control (0%) and cakes with 1, 2, 4 and 8% S. crispa powder"
+   },
+   "rows": {
+    "crust_colour": {
+     "value": 6.4,
+     "unit": "score",
+     "quote": "껍질색상은 꽃송이버섯 분말을 1%와 2% 첨가한 케이크에서 각각 7.0과 7.2로 나타나 대조군(6.4)보다 높게 평가되었으나 4% 첨가군(5.7)과 8% 첨가군(5.0)은 대조군보다 낮은 점수를 받았다."
+    },
+    "crumb_colour": {
+     "value": 6.3,
+     "unit": "score",
+     "quote": "내부색상의 경우에도 1% 첨가군(6.9)과 2% 첨가군(7.1)은 대조군(6.3)에 비해 높은 점수를 받았으나"
+    },
+    "flavour": {
+     "value": 6.0,
+     "unit": "score",
+     "quote": "풍미와 맛에서는 꽃송이버섯 분말을 2% 첨가한 케이크(풍미 6.6, 맛 7.2)가 가장 좋은 평가를 받았고 1% 첨가군(풍미 6.4, 맛 6.6)도 대조군(풍미 6.0, 맛 6.3)보다 높은 점수를 받았으나"
+    },
+    "taste": {
+     "value": 6.3,
+     "unit": "score",
+     "quote": "풍미와 맛에서는 꽃송이버섯 분말을 2% 첨가한 케이크(풍미 6.6, 맛 7.2)가 가장 좋은 평가를 받았고 1% 첨가군(풍미 6.4, 맛 6.6)도 대조군(풍미 6.0, 맛 6.3)보다 높은 점수를 받았으나"
+    },
+    "texture": {
+     "value": 6.0,
+     "unit": "score",
+     "quote": "물성의 경우에는 꽃송이버섯 분말을 8% 첨가한 케이크(6.0)를 제외하고는 모두 대조군(6.0)보다 좋은 평가를 받았으며 특히 1%와 2% 첨가군이 6.8로 가장 높은 점수를 받았다."
+    },
+    "overall_acceptability": {
+     "value": 6.6,
+     "unit": "score",
+     "quote": "전체적 기호도에서 꽃송이버섯 분말을 2% 첨가한 케이크(6.9)가 가장 좋은 평가를 받았으며 1% 첨가군(6.8) 역시 대조군(6.6)보다 높은 점수를 받았다. 그러나 4% 첨가군(6.1)과 8% 첨가군(5.8)은 대조군에 비해 전체적인 기호도가 떨어졌다."
+    }
+   }
+  },
+  "jang-2013-sparassis/panel-1": {
+   "material": "test_product",
+   "basis": "not_applicable",
+   "record": {
+    "preparation": "yellow layer cake, AACC method 10-90, baked 20 min; 1% S. crispa powder (hot-air dried fruiting body, 200 mesh) in place of cake flour; kept 24 h at room temperature, 2×2×2 cm3 pieces",
+    "panel_size": "20",
+    "panel_type": "staff of 63 Bakery, Yeouido, Seoul, trained on the aim and the items",
+    "scale_min": "not stated",
+    "scale_max": "not stated",
+    "scale_words": "9-point scale (9점 척도); end words not stated",
+    "comparison_samples": "control (0%) and cakes with 1, 2, 4 and 8% S. crispa powder"
+   },
+   "rows": {
+    "crust_colour": {
+     "value": 7.0,
+     "unit": "score",
+     "quote": "껍질색상은 꽃송이버섯 분말을 1%와 2% 첨가한 케이크에서 각각 7.0과 7.2로 나타나 대조군(6.4)보다 높게 평가되었으나 4% 첨가군(5.7)과 8% 첨가군(5.0)은 대조군보다 낮은 점수를 받았다."
+    },
+    "crumb_colour": {
+     "value": 6.9,
+     "unit": "score",
+     "quote": "내부색상의 경우에도 1% 첨가군(6.9)과 2% 첨가군(7.1)은 대조군(6.3)에 비해 높은 점수를 받았으나"
+    },
+    "flavour": {
+     "value": 6.4,
+     "unit": "score",
+     "quote": "풍미와 맛에서는 꽃송이버섯 분말을 2% 첨가한 케이크(풍미 6.6, 맛 7.2)가 가장 좋은 평가를 받았고 1% 첨가군(풍미 6.4, 맛 6.6)도 대조군(풍미 6.0, 맛 6.3)보다 높은 점수를 받았으나"
+    },
+    "taste": {
+     "value": 6.6,
+     "unit": "score",
+     "quote": "풍미와 맛에서는 꽃송이버섯 분말을 2% 첨가한 케이크(풍미 6.6, 맛 7.2)가 가장 좋은 평가를 받았고 1% 첨가군(풍미 6.4, 맛 6.6)도 대조군(풍미 6.0, 맛 6.3)보다 높은 점수를 받았으나"
+    },
+    "texture": {
+     "value": 6.8,
+     "unit": "score",
+     "quote": "물성의 경우에는 꽃송이버섯 분말을 8% 첨가한 케이크(6.0)를 제외하고는 모두 대조군(6.0)보다 좋은 평가를 받았으며 특히 1%와 2% 첨가군이 6.8로 가장 높은 점수를 받았다."
+    },
+    "overall_acceptability": {
+     "value": 6.8,
+     "unit": "score",
+     "quote": "전체적 기호도에서 꽃송이버섯 분말을 2% 첨가한 케이크(6.9)가 가장 좋은 평가를 받았으며 1% 첨가군(6.8) 역시 대조군(6.6)보다 높은 점수를 받았다. 그러나 4% 첨가군(6.1)과 8% 첨가군(5.8)은 대조군에 비해 전체적인 기호도가 떨어졌다."
+    }
+   }
+  },
+  "jang-2013-sparassis/panel-2": {
+   "material": "test_product",
+   "basis": "not_applicable",
+   "record": {
+    "preparation": "yellow layer cake, AACC method 10-90, baked 20 min; 2% S. crispa powder (hot-air dried fruiting body, 200 mesh) in place of cake flour; kept 24 h at room temperature, 2×2×2 cm3 pieces",
+    "panel_size": "20",
+    "panel_type": "staff of 63 Bakery, Yeouido, Seoul, trained on the aim and the items",
+    "scale_min": "not stated",
+    "scale_max": "not stated",
+    "scale_words": "9-point scale (9점 척도); end words not stated",
+    "comparison_samples": "control (0%) and cakes with 1, 2, 4 and 8% S. crispa powder"
+   },
+   "rows": {
+    "crust_colour": {
+     "value": 7.2,
+     "unit": "score",
+     "quote": "껍질색상은 꽃송이버섯 분말을 1%와 2% 첨가한 케이크에서 각각 7.0과 7.2로 나타나 대조군(6.4)보다 높게 평가되었으나 4% 첨가군(5.7)과 8% 첨가군(5.0)은 대조군보다 낮은 점수를 받았다."
+    },
+    "crumb_colour": {
+     "value": 7.1,
+     "unit": "score",
+     "quote": "내부색상의 경우에도 1% 첨가군(6.9)과 2% 첨가군(7.1)은 대조군(6.3)에 비해 높은 점수를 받았으나"
+    },
+    "flavour": {
+     "value": 6.6,
+     "unit": "score",
+     "quote": "풍미와 맛에서는 꽃송이버섯 분말을 2% 첨가한 케이크(풍미 6.6, 맛 7.2)가 가장 좋은 평가를 받았고 1% 첨가군(풍미 6.4, 맛 6.6)도 대조군(풍미 6.0, 맛 6.3)보다 높은 점수를 받았으나"
+    },
+    "taste": {
+     "value": 7.2,
+     "unit": "score",
+     "quote": "풍미와 맛에서는 꽃송이버섯 분말을 2% 첨가한 케이크(풍미 6.6, 맛 7.2)가 가장 좋은 평가를 받았고 1% 첨가군(풍미 6.4, 맛 6.6)도 대조군(풍미 6.0, 맛 6.3)보다 높은 점수를 받았으나"
+    },
+    "texture": {
+     "value": 6.8,
+     "unit": "score",
+     "quote": "물성의 경우에는 꽃송이버섯 분말을 8% 첨가한 케이크(6.0)를 제외하고는 모두 대조군(6.0)보다 좋은 평가를 받았으며 특히 1%와 2% 첨가군이 6.8로 가장 높은 점수를 받았다."
+    },
+    "overall_acceptability": {
+     "value": 6.9,
+     "unit": "score",
+     "quote": "전체적 기호도에서 꽃송이버섯 분말을 2% 첨가한 케이크(6.9)가 가장 좋은 평가를 받았으며 1% 첨가군(6.8) 역시 대조군(6.6)보다 높은 점수를 받았다. 그러나 4% 첨가군(6.1)과 8% 첨가군(5.8)은 대조군에 비해 전체적인 기호도가 떨어졌다."
+    }
+   }
+  },
+  "jang-2013-sparassis/panel-4": {
+   "material": "test_product",
+   "basis": "not_applicable",
+   "record": {
+    "preparation": "yellow layer cake, AACC method 10-90, baked 20 min; 4% S. crispa powder (hot-air dried fruiting body, 200 mesh) in place of cake flour; kept 24 h at room temperature, 2×2×2 cm3 pieces",
+    "panel_size": "20",
+    "panel_type": "staff of 63 Bakery, Yeouido, Seoul, trained on the aim and the items",
+    "scale_min": "not stated",
+    "scale_max": "not stated",
+    "scale_words": "9-point scale (9점 척도); end words not stated",
+    "comparison_samples": "control (0%) and cakes with 1, 2, 4 and 8% S. crispa powder"
+   },
+   "rows": {
+    "crust_colour": {
+     "value": 5.7,
+     "unit": "score",
+     "quote": "껍질색상은 꽃송이버섯 분말을 1%와 2% 첨가한 케이크에서 각각 7.0과 7.2로 나타나 대조군(6.4)보다 높게 평가되었으나 4% 첨가군(5.7)과 8% 첨가군(5.0)은 대조군보다 낮은 점수를 받았다."
+    },
+    "overall_acceptability": {
+     "value": 6.1,
+     "unit": "score",
+     "quote": "전체적 기호도에서 꽃송이버섯 분말을 2% 첨가한 케이크(6.9)가 가장 좋은 평가를 받았으며 1% 첨가군(6.8) 역시 대조군(6.6)보다 높은 점수를 받았다. 그러나 4% 첨가군(6.1)과 8% 첨가군(5.8)은 대조군에 비해 전체적인 기호도가 떨어졌다."
+    }
+   }
+  },
+  "jang-2013-sparassis/panel-8": {
+   "material": "test_product",
+   "basis": "not_applicable",
+   "record": {
+    "preparation": "yellow layer cake, AACC method 10-90, baked 20 min; 8% S. crispa powder (hot-air dried fruiting body, 200 mesh) in place of cake flour; kept 24 h at room temperature, 2×2×2 cm3 pieces",
+    "panel_size": "20",
+    "panel_type": "staff of 63 Bakery, Yeouido, Seoul, trained on the aim and the items",
+    "scale_min": "not stated",
+    "scale_max": "not stated",
+    "scale_words": "9-point scale (9점 척도); end words not stated",
+    "comparison_samples": "control (0%) and cakes with 1, 2, 4 and 8% S. crispa powder"
+   },
+   "rows": {
+    "crust_colour": {
+     "value": 5.0,
+     "unit": "score",
+     "quote": "껍질색상은 꽃송이버섯 분말을 1%와 2% 첨가한 케이크에서 각각 7.0과 7.2로 나타나 대조군(6.4)보다 높게 평가되었으나 4% 첨가군(5.7)과 8% 첨가군(5.0)은 대조군보다 낮은 점수를 받았다."
+    },
+    "texture": {
+     "value": 6.0,
+     "unit": "score",
+     "quote": "물성의 경우에는 꽃송이버섯 분말을 8% 첨가한 케이크(6.0)를 제외하고는 모두 대조군(6.0)보다 좋은 평가를 받았으며 특히 1%와 2% 첨가군이 6.8로 가장 높은 점수를 받았다."
+    },
+    "overall_acceptability": {
+     "value": 5.8,
+     "unit": "score",
+     "quote": "전체적 기호도에서 꽃송이버섯 분말을 2% 첨가한 케이크(6.9)가 가장 좋은 평가를 받았으며 1% 첨가군(6.8) 역시 대조군(6.6)보다 높은 점수를 받았다. 그러나 4% 첨가군(6.1)과 8% 첨가군(5.8)은 대조군에 비해 전체적인 기호도가 떨어졌다."
+    }
+   }
+  }
+ },
+ "facts": {
+  "jang-2013-sparassis/cake": {
+   "found": true,
+   "value": "Yellow layer cake with 1, 2, 4 or 8% of the cake flour replaced by S. crispa powder; hardness 2,979.9 g/cm2 in the control and 2,362.2 at 8%; overall acceptability 6.6 control, 6.8 at 1%, 6.9 at 2%, 6.1 at 4%, 5.8 at 8%",
+   "record": {
+    "product_type": "yellow layer cake",
+    "form_used": "hot-air dried fruiting bodies, milled and sieved (200 mesh)",
+    "inclusion_level": "1, 2, 4 and 8% of flour weight",
+    "main_result": "hardness fell as powder rose; 2% scored best overall"
+   },
+   "quote": "Hardness (g/cm2) | 2,979.9±345.4a1) | 2,853.4±403.6ab | 2,756.7±479.0b | 2,444.9±431.0bc | 2,362.2±479.6c […] 꽃송이버섯 분말을 2% 첨가한 케이크(6.9)가 가장 좋은 평가를 받았으며 1% 첨가군(6.8) 역시 대조군(6.6)보다 높은 점수를 받았다. 그러나 4% 첨가군(6.1)과 8% 첨가군(5.8)은 대조군에 비해 전체적인 기호도가 떨어졌다.",
+   "agrees": true
+  }
+ }
+}

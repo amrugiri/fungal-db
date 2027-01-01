@@ -1,0 +1,17 @@
+{
+  "id": "oigawa-shop",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Maker's shop page opened (HTTP 200, no login or captcha). Page title is 'Hanabiratake online shop, Oigawa Electric Co. mushroom department' (Japanese), which matches the file's title and author (Oigawa Electric, mushroom department). Footer copyright is 2019; the page has no publication date, so year 2027 is the date read.",
+    "The page lists prices and pack sizes for HOHOHOTAKE, Hohoho no Ko and a tsukudani (simmered preserve) of hanabiratake, and a holiday notice for 2026-12-26 to 2027-01-05. On the text I extracted it does not name the species Sparassis crispa or latifolia (it says hanabiratake only) and shows no composition data.",
+    "Company shop page, not peer reviewed. No retraction applies."
+  ]
+}

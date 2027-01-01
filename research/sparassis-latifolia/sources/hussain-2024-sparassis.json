@@ -1,0 +1,135 @@
+{
+ "source": {
+  "id": "hussain-2024-sparassis",
+  "kind": "journal",
+  "authors": "Hussain S, Nisar M, Sher H, Ali H, Nazir N",
+  "year": 2024,
+  "title": "Phylogenetic study of two unreported edible polypores from Pakistan: Sparassis latifolia and Grifola frondosa",
+  "venue": "Pakistan Journal of Botany 56(3): 1151-1162",
+  "doi": "10.30848/PJB2024-3(3)",
+  "url": "http://www.pakbs.org/pjbot/paper_details.php?id=12200",
+  "access": "full_text",
+  "read_at": "http://www.pakbs.org/pjbot/papers/1710931246.pdf",
+  "funding": null
+ },
+ "sets": [
+  {
+   "id": "hussain-2024-sparassis/size",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Page 1157, description of Sparassis latifolia",
+   "record": {
+    "strain_or_product": "wild mushrooms from Swat, Pakistan, identified by DNA and microscope",
+    "conditions": "wild, in mixed conifer forest, on roots of dead fir stumps or on the ground near fir (Abies pindrow)",
+    "method": "large features noted in the field, small ones measured under a microscope with ImageJ; cap_diameter here is the width of the whole cluster"
+   },
+   "rows": [
+    {
+     "key": "cap_diameter",
+     "min": 15,
+     "max": 30,
+     "unit": "cm",
+     "quote": "Basidiocarp large sized, solitary, annual, stipitate, imbricate, about 15-30 cm across, 10-12 cm high, consisting of multiple, dissected, highly contorted flabellae, forming irregular rosette arise from stout subcylindrical rooted stipe."
+    },
+    {
+     "key": "stem_diameter",
+     "min": 3,
+     "max": 5,
+     "unit": "cm",
+     "quote": "Stipe is short, stout, and branched, up to 6 cm long and 3-5 cm in diam., sub cylindrical to flattened and white colored"
+    },
+    {
+     "key": "basidium_length",
+     "min": 25,
+     "max": 30,
+     "unit": "µm",
+     "quote": "Basidia: sub-clavate, 4-sterigmate, short sterigmata, with a simple septum and clamp at the base, 25–30 (28.5) × 6.5–7.5 (7.3) μm."
+    },
+    {
+     "key": "basidium_width",
+     "min": 6.5,
+     "max": 7.5,
+     "unit": "µm",
+     "quote": "Basidia: sub-clavate, 4-sterigmate, short sterigmata, with a simple septum and clamp at the base, 25–30 (28.5) × 6.5–7.5 (7.3) μm."
+    },
+    {
+     "key": "spore_length",
+     "min": 4.0,
+     "max": 7.3,
+     "unit": "µm",
+     "quote": "non-amyloid, 4.0–7.3 × 3.8–5μm, L = 5.7 μm, W = 4.4 μm, Q = 1.0-1.6, (n = 30/2)"
+    },
+    {
+     "key": "spore_width",
+     "min": 3.8,
+     "max": 5,
+     "unit": "µm",
+     "quote": "non-amyloid, 4.0–7.3 × 3.8–5μm, L = 5.7 μm, W = 4.4 μm, Q = 1.0-1.6, (n = 30/2)"
+    },
+    {
+     "key": "hypha_diameter",
+     "min": 4.4,
+     "max": 9.5,
+     "unit": "µm",
+     "quote": "Contextual hyphae are wider pale 4.4-9.5 (7.0) µm, frequently septate and rarely branched"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "hussain-2024-sparassis/cluster",
+   "field": "morphology",
+   "value": "A rosette of many curled, divided fronds on one stout, rooted stem, 15 to 30 cm across and 10 to 12 cm high",
+   "record": {
+    "structure": "whole fruiting body"
+   },
+   "quote": "Basidiocarp large sized, solitary, annual, stipitate, imbricate, about 15-30 cm across, 10-12 cm high, consisting of multiple, dissected, highly contorted flabellae, forming irregular rosette arise from stout subcylindrical rooted stipe.",
+   "locator": "Page 1157"
+  },
+  {
+   "id": "hussain-2024-sparassis/fronds",
+   "field": "morphology",
+   "value": "White to cream fronds, about 1.5 to 3 cm broad, 2.5 to 3.5 cm long and 0.5 mm thick",
+   "record": {
+    "structure": "fronds"
+   },
+   "quote": "Flabellae: white to cream colored, azonate, non-bruising, approximately 1.5-3 cm broad, 2.5-3.5 cm long, and 0.5 mm thick.",
+   "locator": "Page 1157"
+  },
+  {
+   "id": "hussain-2024-sparassis/stem",
+   "field": "morphology",
+   "value": "A short, stout, branched white stem, up to 6 cm long and 3 to 5 cm thick",
+   "record": {
+    "structure": "stem"
+   },
+   "quote": "Stipe is short, stout, and branched, up to 6 cm long and 3-5 cm in diam., sub cylindrical to flattened and white colored",
+   "locator": "Page 1157"
+  },
+  {
+   "id": "hussain-2024-sparassis/taste",
+   "field": "flavour",
+   "value": "A pungent smell and a pleasant walnut taste",
+   "record": {
+    "material": "fruiting body, wild, Pakistan",
+    "how_judged": "the authors' description of wild specimens; no taste panel"
+   },
+   "quote": "Basidiocarps having pungent odor, pleasant walnut taste, leathery-textured when fresh and become lightweight and crumbly when dry.",
+   "locator": "Page 1157"
+  },
+  {
+   "id": "hussain-2024-sparassis/texture",
+   "field": "texture_note",
+   "value": "Leathery when fresh, light and crumbly when dry",
+   "record": {
+    "material": "fruiting body, wild, Pakistan",
+    "how_judged": "the authors' description of wild specimens; no instrument"
+   },
+   "quote": "Basidiocarps having pungent odor, pleasant walnut taste, leathery-textured when fresh and become lightweight and crumbly when dry.",
+   "locator": "Page 1157"
+  }
+ ],
+ "rejected": []
+}

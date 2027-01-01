@@ -1,0 +1,96 @@
+{
+ "source": {
+  "id": "lee-2016-sparassis",
+  "kind": "journal",
+  "authors": "Lee JJ, Son HY, Choi YM, Cho JH, Min JK, Oh HK",
+  "year": 2016,
+  "title": "Physicochemical components and antioxidant activity of Sparassis crispa mixture fermented by lactic acid bacteria",
+  "venue": "Korean Journal of Food Preservation 23(3): 361-368",
+  "doi": "10.11002/kjfp.2016.23.3.361",
+  "url": "https://www.ekosfop.or.kr/archive/view_article?pid=kjfp-23-3-361",
+  "access": "full_text",
+  "read_at": "https://www.ekosfop.or.kr/archive/view_article?pid=kjfp-23-3-361",
+  "funding": null
+ },
+ "sets": [
+  {
+   "id": "lee-2016-sparassis/powder",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "as_sold",
+   "locator": "Tables 2 and 3, column Sparassis crispa (not the fermented mixture)",
+   "record": {
+    "strain_or_product": "hot-air dried and milled fruiting bodies, farmed in Cheongsong, Korea, 2015, heated at 121 °C for 15 min; printed as Sparassis crispa; the paper does not say how the species was checked",
+    "protein_method": "micro-Kjeldahl",
+    "nitrogen_factor": "not stated",
+    "note": "Per 100 g of the dried powder, which still holds 4.21% water; carbohydrate is what was left over, so it includes the fibre"
+   },
+   "rows": [
+    {
+     "key": "moisture",
+     "value": 4.21,
+     "unit": "%",
+     "sd": 0.01,
+     "quote": "Moisture | 4.21±0.01b2) | 5.41±0.08a"
+    },
+    {
+     "key": "fat",
+     "value": 3.86,
+     "unit": "%",
+     "sd": 0.12,
+     "quote": "Crude lipid | 3.86±0.12b | 22.18±0.11a"
+    },
+    {
+     "key": "protein",
+     "value": 13.11,
+     "unit": "%",
+     "sd": 0.23,
+     "quote": "Crude protein | 13.11±0.23a | 11.19±0.63b"
+    },
+    {
+     "key": "ash",
+     "value": 3.71,
+     "unit": "%",
+     "sd": 0.1,
+     "quote": "Crude ash | 3.71±0.10b | 9.94±0.06a"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 75.11,
+     "unit": "%",
+     "sd": 0.16,
+     "quote": "Carbohydrate1) | 75.11±0.16a | 51.28±0.78b"
+    },
+    {
+     "key": "fibre",
+     "value": 51.71,
+     "unit": "%",
+     "sd": 1.45,
+     "quote": "Total dietary fiber | 51.71±1.45a1) | 34.95±0.16b"
+    },
+    {
+     "key": "beta_glucan",
+     "value": 38.03,
+     "unit": "%",
+     "sd": 1.75,
+     "quote": "β-glucan | 38.03±1.75a | 5.44±0.36b"
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "rejected": [
+  {
+   "what": "The fermented mixture",
+   "why": "Mostly rice bran: 910 g of bran to 80 g of mushroom powder"
+  },
+  {
+   "what": "Free sugars (glucose 4.96%, fructose 1.77%)",
+   "why": "No field holds single sugars, and no total is printed"
+  },
+  {
+   "what": "Antioxidant tests",
+   "why": "Out of scope"
+  }
+ ]
+}

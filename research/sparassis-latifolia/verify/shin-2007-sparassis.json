@@ -1,0 +1,312 @@
+{
+ "reader": "verifier (blind second reading)",
+ "read_at": "https://koreascience.or.kr/article/JAKO200736038247406.pdf",
+ "sets": {
+  "shin-2007-sparassis/minerals": {
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "record": {
+    "strain_or_product": "Sparassis crispa (so named) fruiting body from Jeollanamdo Forest Environmental Research Station, Naju, Korea; fully dried and milled; strain not stated",
+    "protein_method": "not stated (protein not reported)",
+    "nitrogen_factor": "not stated"
+   },
+   "rows": {
+    "calcium": {
+     "value": 8.39,
+     "unit": "mg/100 g",
+     "quote": "Ca 8.39"
+    },
+    "iron": {
+     "value": 7.61,
+     "unit": "mg/100 g",
+     "quote": "Fe 7.61"
+    },
+    "zinc": {
+     "value": 6.37,
+     "unit": "mg/100 g",
+     "quote": "Zn 6.37"
+    },
+    "magnesium": {
+     "value": 54.86,
+     "unit": "mg/100 g",
+     "quote": "Mg 54.86"
+    },
+    "phosphorus": {
+     "value": 104.73,
+     "unit": "mg/100 g",
+     "quote": "P 104.73"
+    },
+    "sodium": {
+     "value": 98.21,
+     "unit": "mg/100 g",
+     "quote": "Na 98.21"
+    },
+    "potassium": {
+     "value": 1299.44,
+     "unit": "mg/100 g",
+     "quote": "K 1,299.44"
+    }
+   }
+  },
+  "shin-2007-sparassis/vitamins": {
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "record": {
+    "strain_or_product": "Sparassis crispa (so named) fruiting body from Jeollanamdo Forest Environmental Research Station, Naju, Korea; fully dried and milled; strain not stated",
+    "protein_method": "not stated (protein not reported)",
+    "nitrogen_factor": "not stated"
+   },
+   "rows": {
+    "riboflavin": {
+     "value": 3.22,
+     "unit": "mg/100 g",
+     "quote": "Vitamin B2 3.22"
+    },
+    "vitamin_c": {
+     "value": 21.58,
+     "unit": "mg/100 g",
+     "quote": "Vitamin C 21.58"
+    },
+    "niacin": {
+     "value": 15.94,
+     "unit": "mg/100 g",
+     "quote": "Niacin 15.94"
+    },
+    "folate": {
+     "value": null,
+     "text": "not detected",
+     "unit": "mg/100 g",
+     "quote": "Folic acid ND"
+    },
+    "vitamin_b12": {
+     "value": null,
+     "text": "not detected",
+     "unit": "mg/100 g",
+     "quote": "Vitamin B12 ND"
+    }
+   }
+  },
+  "shin-2007-sparassis/total-amino": {
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "record": {
+    "strain_or_product": "Sparassis crispa (so named) fruiting body from Jeollanamdo Forest Environmental Research Station, Naju, Korea; fully dried and milled; strain not stated",
+    "hydrolysis_method": "6 N HCl, 110±5 °C, 24 h under N2; Pico-Tag HPLC"
+   },
+   "rows": {
+    "threonine": {
+     "value": 344.0,
+     "unit": "mg/100 g",
+     "quote": "Threonine 344"
+    },
+    "valine": {
+     "value": 323.0,
+     "unit": "mg/100 g",
+     "quote": "Valine 323"
+    },
+    "methionine": {
+     "value": 62.0,
+     "unit": "mg/100 g",
+     "quote": "Methionine 62"
+    },
+    "isoleucine": {
+     "value": 240.0,
+     "unit": "mg/100 g",
+     "quote": "Isoleucine 240"
+    },
+    "leucine": {
+     "value": 607.0,
+     "unit": "mg/100 g",
+     "quote": "Leucine 607"
+    },
+    "phenylalanine": {
+     "value": 253.0,
+     "unit": "mg/100 g",
+     "quote": "Phenylalanine 253"
+    },
+    "lysine": {
+     "value": 464.0,
+     "unit": "mg/100 g",
+     "quote": "Lysine 464"
+    },
+    "tryptophan": {
+     "value": 692.0,
+     "unit": "mg/100 g",
+     "quote": "Tryptophan 692"
+    },
+    "aspartic_acid": {
+     "value": 968.0,
+     "unit": "mg/100 g",
+     "quote": "Asparagine and Aspartic acid 968"
+    },
+    "glutamic_acid": {
+     "value": 1960.0,
+     "unit": "mg/100 g",
+     "quote": "Glutamine and Glutamic acid 1960"
+    },
+    "serine": {
+     "value": 392.0,
+     "unit": "mg/100 g",
+     "quote": "Serine 392"
+    },
+    "glycine": {
+     "value": 343.0,
+     "unit": "mg/100 g",
+     "quote": "Glycine 343"
+    },
+    "histidine": {
+     "value": 174.0,
+     "unit": "mg/100 g",
+     "quote": "Histidine 174"
+    },
+    "arginine": {
+     "value": 409.0,
+     "unit": "mg/100 g",
+     "quote": "Arginine 409"
+    },
+    "alanine": {
+     "value": 492.0,
+     "unit": "mg/100 g",
+     "quote": "Alanine 492"
+    },
+    "proline": {
+     "value": 253.0,
+     "unit": "mg/100 g",
+     "quote": "Proline 253"
+    },
+    "tyrosine": {
+     "value": 47.0,
+     "unit": "mg/100 g",
+     "quote": "Tyrosine 47"
+    },
+    "cysteine": {
+     "value": 207.0,
+     "unit": "mg/100 g",
+     "quote": "Cystine 207"
+    },
+    "total": {
+     "value": 8230.0,
+     "unit": "mg/100 g",
+     "quote": "Total 8,230"
+    }
+   }
+  },
+  "shin-2007-sparassis/free-amino": {
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "record": {
+    "method": "75% ethanol extraction at 80 °C for 40 min; PITC derivatives, Pico-Tag column HPLC, 254 nm"
+   },
+   "rows": {
+    "threonine": {
+     "value": 63.0,
+     "unit": "mg/100 g",
+     "quote": "Threonine 63"
+    },
+    "valine": {
+     "value": 50.0,
+     "unit": "mg/100 g",
+     "quote": "Valine 50"
+    },
+    "methionine": {
+     "value": 10.0,
+     "unit": "mg/100 g",
+     "quote": "Methionine 10"
+    },
+    "isoleucine": {
+     "value": 25.0,
+     "unit": "mg/100 g",
+     "quote": "Isoleucine 25"
+    },
+    "leucine": {
+     "value": 150.0,
+     "unit": "mg/100 g",
+     "quote": "Leucine 150"
+    },
+    "phenylalanine": {
+     "value": 2.0,
+     "unit": "mg/100 g",
+     "quote": "Phenylalanine 2"
+    },
+    "lysine": {
+     "value": 123.0,
+     "unit": "mg/100 g",
+     "quote": "Lysine 123"
+    },
+    "tryptophan": {
+     "value": 590.0,
+     "unit": "mg/100 g",
+     "quote": "Tryptophan 590"
+    },
+    "aspartic_acid": {
+     "value": 267.0,
+     "unit": "mg/100 g",
+     "quote": "Aspartic acid 267"
+    },
+    "glutamic_acid": {
+     "value": 724.0,
+     "unit": "mg/100 g",
+     "quote": "Glutamic acid 724"
+    },
+    "serine": {
+     "value": 88.0,
+     "unit": "mg/100 g",
+     "quote": "Serine 88"
+    },
+    "glycine": {
+     "value": 29.0,
+     "unit": "mg/100 g",
+     "quote": "Glycine 29"
+    },
+    "histidine": {
+     "value": 34.0,
+     "unit": "mg/100 g",
+     "quote": "Histidine 34"
+    },
+    "arginine": {
+     "value": 238.0,
+     "unit": "mg/100 g",
+     "quote": "Arginine 238"
+    },
+    "alanine": {
+     "value": 115.0,
+     "unit": "mg/100 g",
+     "quote": "Alanine 115"
+    },
+    "proline": {
+     "value": 22.0,
+     "unit": "mg/100 g",
+     "quote": "Proline 22"
+    },
+    "tyrosine": {
+     "value": null,
+     "text": "not detected",
+     "unit": "mg/100 g",
+     "quote": "Tyrosine ND"
+    },
+    "cystine": {
+     "value": null,
+     "text": "not detected",
+     "unit": "mg/100 g",
+     "quote": "Cystine ND"
+    },
+    "asparagine": {
+     "value": 148.0,
+     "unit": "mg/100 g",
+     "quote": "Asparagine 148"
+    },
+    "glutamine": {
+     "value": 546.0,
+     "unit": "mg/100 g",
+     "quote": "Glutamine 546"
+    },
+    "total": {
+     "value": 3224.0,
+     "unit": "mg/100 g",
+     "quote": "Total 3,224"
+    }
+   }
+  }
+ },
+ "facts": {}
+}

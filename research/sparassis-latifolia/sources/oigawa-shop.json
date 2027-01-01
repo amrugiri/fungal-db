@@ -1,0 +1,36 @@
+{
+ "source": {
+  "id": "oigawa-shop",
+  "kind": "product_page",
+  "authors": "Oigawa Electric Co., Ltd., mushroom department (大井川電機製作所きのこ部)",
+  "year": 2027,
+  "title": "はなびらたけ通販 (hanabiratake online shop)",
+  "venue": "Maker's own shop page, read 2027-01-01",
+  "doi": null,
+  "url": "https://oigawa-kinoko.com/shop/shop.html",
+  "access": "full_text",
+  "read_at": "https://oigawa-kinoko.com/shop/shop.html",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "oigawa-shop/packs",
+   "field": "product",
+   "value": "Hohohotake, hanabiratake grown in Shizuoka, Japan, sold online: four packs of 80 g for 2,600 yen, delivery included",
+   "record": {
+    "company": "Oigawa Electric Co., Ltd.",
+    "product_type": "mushroom",
+    "date_read": "2027-01-01"
+   },
+   "quote": "ホホホタケ … 静岡県産はなびらたけ … 80g×4パック … 2,600円（税込・送料込）",
+   "locator": "Product categories (商品カテゴリー) and product list (商品一覧)"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Hanabiratake simmered in soy sauce (佃煮), 100 g packs",
+   "why": "The page gives no ingredients"
+  }
+ ]
+}

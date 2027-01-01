@@ -82,8 +82,10 @@ const DECISION: Record<string, string> = {
   "efsa-fez-2026-dap/opinion": "No safety concern", "aesan-2019-grifola/mycelium-novel": "Novel food", "aesan-2019-grifola/fruiting-body-history": "History of use",
   "acnfp-176-lactoglobulin/application": "Applied", "acnfp-2026/lactoglobulin-negative": "Negative draft", "fda-grn-1249/letter": "No questions letter", "fda-grn-863/letter": "No questions letter",
 };
+/* The EU novel food catalogue prints its answers as codes. */
+const CATALOGUE: Record<string, string> = { NOT_NOVEL_IN_FOOD: "Not novel", NOT_YET_AUTHORISED_NOVEL_FOOD: "Novel, not authorised", NOT_NOVEL_IN_FOOD_SUPPLEMENT: "Not novel in supplements" };
 /* Long legal wording stays behind the source number; a cell holds only a short decision. */
-export const decision = (f: Fact) => { const own = String(f.record?.outcome_words ?? ""); return DECISION[f.id] ?? (own.length <= 40 ? own : ""); };
+export const decision = (f: Fact) => { const own = CATALOGUE[String(f.record?.outcome_words)] ?? String(f.record?.outcome_words ?? ""); return DECISION[f.id] ?? (own.length <= 40 ? own : ""); };
 export const place = (f: Fact) => String(f.record?.jurisdiction ?? "").replace(/^European Union \((.+)\)$/, "European Union, $1").replace(/ \(regional standard\)$/, "");
 export const years = (f: Fact) => { const d = String(f.record?.date ?? ""); return /^not stated/i.test(d) ? "" : (d.replace(/;.*$/, "").match(/\b(19|20)\d\d\b/g) ?? []).slice(0, 3).join(", "); };
 const SHORT: Record<string, string> = { "United States": "US", "European Union": "EU", "United Kingdom": "UK" };
@@ -99,7 +101,7 @@ const TOPIC: [RegExp, string][] = [
   [/agaritine$/, "Agaritine"], [/^fsc-2009-agaricus\/rat-test$/, "Rat test"], [/^liu-20(08|21|26).*(cadmium|strain-uptake|cap-stem|bioaccessible)/, "Cadmium"],
   [/^(fda-grn-829|frisvad-2019|lehmbeck-2025|desouza-2026|samson-2009|urquhart-2019|vandam-2024\/mycotoxins)/, "Mould toxins"], [/^(cdc-2023-enoki|fda-ia-25-21)/, "Listeria"], [/^fda-grn-945\/allergy/, "Allergy"], [/^nette-2026/, "Skin rash"],
   [/^lozy-2022/, "Rat feeding"], [/^acnfp-2026\/hazards/, "Open questions"], [/^(sprute-2021|walther-2019|xue-2025|jennessen-2005\/infection)/, "Infection"], [/^vagsholm-2026\/qps/, "EFSA list"], [/^aesan-2019\/mycelium-status/, "Mycelium"], [/^lavrijssen-2020/, "Spore allergy"], [/^vandam-2024\/peptide/, "Peptide toxins"], [/^(jennessen-2005|lackner-2011|eu-fi-2022)/, "Toxins"],
-  [/ustiloxin/, "Mould toxins"], [/not-for-children/, "Who should avoid it"], [/kidney/, "Supplements"], [/nucleic/, "Nucleic acids"], [/^(nordic-2012|trim-1999)|look-?alike/, "Poisonous look-alikes"], [/^veerabahu-2025/, "Invasive spread"], [/bongkrekic/, "Bongkrekic acid poisoning"], [/^falandysz/, "Mercury"], [/young-only/, "When to eat it"], [/ageritin/, "Ageritin"], [/residues|pesticide/, "Pesticides"], [/paracelsin/, "Peptides"], [/^tanaka-2004/, "Breathing in spores"], [/^blv-2025\/wild/, "Wild mushrooms"], [/psilocybin/, "Psilocybin"],
+  [/ustiloxin/, "Mould toxins"], [/not-for-children/, "Who should avoid it"], [/kidney/, "Supplements"], [/nucleic/, "Nucleic acids"], [/^(nordic-2012|trim-1999)|look-?alike/, "Poisonous look-alikes"], [/^veerabahu-2025/, "Invasive spread"], [/bongkrekic/, "Bongkrekic acid poisoning"], [/^falandysz/, "Mercury"], [/young-only/, "When to eat it"], [/ageritin/, "Ageritin"], [/residues|pesticide/, "Pesticides"], [/paracelsin/, "Peptides"], [/^tanaka-2004|^ishii-1994/, "Breathing in spores"], [/^blv-2025\/wild/, "Wild mushrooms"], [/psilocybin/, "Psilocybin"],
   // For facts not named above, the last word of the id says what they are about.
   [/mycotoxin/, "Mould toxins"], [/cadmium/, "Cadmium"], [/mercury|lead|arsenic|metal/, "Heavy metals"], [/infection/, "Infection"], [/allerg/, "Allergy"], [/toxin|toxic/, "Toxins"],
 ];

@@ -1,0 +1,236 @@
+{
+ "reader": "verifier (blind second reading)",
+ "read_at": "https://koreascience.or.kr/article/JAKO201612256376499.pdf",
+ "sets": {
+  "wu-2016-sparassis/bread-0": {
+   "material": "test_product",
+   "basis": "not_applicable",
+   "record": {
+    "preparation": "wheat bread, straight dough, baked 200 °C 45 min, freeze-dried S. crispa powder (FDSCP) 0",
+    "instrument": "Lloyd TA+ texture analyzer (AMETEK)",
+    "test_settings": "30 mm cylinder probe; pre-test, test and post speed 2 mm/s; compression 50%; 1 h after baking",
+    "comparison_samples": "FDSCP 0, 0.3%, 0.5% and 0.8%"
+   },
+   "rows": {
+    "hardness": {
+     "value": 161.61,
+     "unit": "gw",
+     "quote": "Hardness (gw) 161.61±0.90 171.89±23.66 219.80±38.80 360.95±34.67",
+     "sd": 0.9
+    },
+    "adhesiveness": {
+     "value": -0.99,
+     "unit": "",
+     "quote": "Adhesiveness -0.99±0.63 -4.353±0.60 -4.06±0.73 -5.76±3.25",
+     "sd": 0.63
+    },
+    "springiness": {
+     "value": 0.93,
+     "unit": "",
+     "quote": "Springiness 0.93±0.00 0.92±0.01 0.91±0.01 0.88±0.02",
+     "sd": 0.0
+    },
+    "cohesiveness": {
+     "value": 0.82,
+     "unit": "",
+     "quote": "Cohesiveness 0.82±0.02 0.80±0.01 0.80±0.01 0.74±0.04",
+     "sd": 0.02
+    },
+    "gumminess": {
+     "value": 133.21,
+     "unit": "gw",
+     "quote": "Gumminess (gw) 133.21±2.98 136.94±20.80 165.84±29.20 267.25±16.15",
+     "sd": 2.98
+    },
+    "chewiness": {
+     "value": 124.25,
+     "unit": "gw",
+     "quote": "Chewiness (gw) 124.25±2.98 126.05±19.52 150.03±24.97 234.31±16.69",
+     "sd": 2.98
+    },
+    "resilience": {
+     "value": 0.43,
+     "unit": "",
+     "quote": "Resilience 0.43±0.02 0.39±0.01 0.36±0.02 0.33±0.01",
+     "sd": 0.02
+    }
+   }
+  },
+  "wu-2016-sparassis/bread-03": {
+   "material": "test_product",
+   "basis": "not_applicable",
+   "record": {
+    "preparation": "wheat bread, straight dough, baked 200 °C 45 min, freeze-dried S. crispa powder (FDSCP) 0.3%",
+    "instrument": "Lloyd TA+ texture analyzer (AMETEK)",
+    "test_settings": "30 mm cylinder probe; pre-test, test and post speed 2 mm/s; compression 50%; 1 h after baking",
+    "comparison_samples": "FDSCP 0, 0.3%, 0.5% and 0.8%"
+   },
+   "rows": {
+    "hardness": {
+     "value": 171.89,
+     "unit": "gw",
+     "quote": "Hardness (gw) 161.61±0.90 171.89±23.66 219.80±38.80 360.95±34.67",
+     "sd": 23.66
+    },
+    "adhesiveness": {
+     "value": -4.353,
+     "unit": "",
+     "quote": "Adhesiveness -0.99±0.63 -4.353±0.60 -4.06±0.73 -5.76±3.25",
+     "sd": 0.6
+    },
+    "springiness": {
+     "value": 0.92,
+     "unit": "",
+     "quote": "Springiness 0.93±0.00 0.92±0.01 0.91±0.01 0.88±0.02",
+     "sd": 0.01
+    },
+    "cohesiveness": {
+     "value": 0.8,
+     "unit": "",
+     "quote": "Cohesiveness 0.82±0.02 0.80±0.01 0.80±0.01 0.74±0.04",
+     "sd": 0.01
+    },
+    "gumminess": {
+     "value": 136.94,
+     "unit": "gw",
+     "quote": "Gumminess (gw) 133.21±2.98 136.94±20.80 165.84±29.20 267.25±16.15",
+     "sd": 20.8
+    },
+    "chewiness": {
+     "value": 126.05,
+     "unit": "gw",
+     "quote": "Chewiness (gw) 124.25±2.98 126.05±19.52 150.03±24.97 234.31±16.69",
+     "sd": 19.52
+    },
+    "resilience": {
+     "value": 0.39,
+     "unit": "",
+     "quote": "Resilience 0.43±0.02 0.39±0.01 0.36±0.02 0.33±0.01",
+     "sd": 0.01
+    }
+   }
+  },
+  "wu-2016-sparassis/bread-05": {
+   "material": "test_product",
+   "basis": "not_applicable",
+   "record": {
+    "preparation": "wheat bread, straight dough, baked 200 °C 45 min, freeze-dried S. crispa powder (FDSCP) 0.5%",
+    "instrument": "Lloyd TA+ texture analyzer (AMETEK)",
+    "test_settings": "30 mm cylinder probe; pre-test, test and post speed 2 mm/s; compression 50%; 1 h after baking",
+    "comparison_samples": "FDSCP 0, 0.3%, 0.5% and 0.8%"
+   },
+   "rows": {
+    "hardness": {
+     "value": 219.8,
+     "unit": "gw",
+     "quote": "Hardness (gw) 161.61±0.90 171.89±23.66 219.80±38.80 360.95±34.67",
+     "sd": 38.8
+    },
+    "adhesiveness": {
+     "value": -4.06,
+     "unit": "",
+     "quote": "Adhesiveness -0.99±0.63 -4.353±0.60 -4.06±0.73 -5.76±3.25",
+     "sd": 0.73
+    },
+    "springiness": {
+     "value": 0.91,
+     "unit": "",
+     "quote": "Springiness 0.93±0.00 0.92±0.01 0.91±0.01 0.88±0.02",
+     "sd": 0.01
+    },
+    "cohesiveness": {
+     "value": 0.8,
+     "unit": "",
+     "quote": "Cohesiveness 0.82±0.02 0.80±0.01 0.80±0.01 0.74±0.04",
+     "sd": 0.01
+    },
+    "gumminess": {
+     "value": 165.84,
+     "unit": "gw",
+     "quote": "Gumminess (gw) 133.21±2.98 136.94±20.80 165.84±29.20 267.25±16.15",
+     "sd": 29.2
+    },
+    "chewiness": {
+     "value": 150.03,
+     "unit": "gw",
+     "quote": "Chewiness (gw) 124.25±2.98 126.05±19.52 150.03±24.97 234.31±16.69",
+     "sd": 24.97
+    },
+    "resilience": {
+     "value": 0.36,
+     "unit": "",
+     "quote": "Resilience 0.43±0.02 0.39±0.01 0.36±0.02 0.33±0.01",
+     "sd": 0.02
+    }
+   }
+  },
+  "wu-2016-sparassis/bread-08": {
+   "material": "test_product",
+   "basis": "not_applicable",
+   "record": {
+    "preparation": "wheat bread, straight dough, baked 200 °C 45 min, freeze-dried S. crispa powder (FDSCP) 0.8%",
+    "instrument": "Lloyd TA+ texture analyzer (AMETEK)",
+    "test_settings": "30 mm cylinder probe; pre-test, test and post speed 2 mm/s; compression 50%; 1 h after baking",
+    "comparison_samples": "FDSCP 0, 0.3%, 0.5% and 0.8%"
+   },
+   "rows": {
+    "hardness": {
+     "value": 360.95,
+     "unit": "gw",
+     "quote": "Hardness (gw) 161.61±0.90 171.89±23.66 219.80±38.80 360.95±34.67",
+     "sd": 34.67
+    },
+    "adhesiveness": {
+     "value": -5.76,
+     "unit": "",
+     "quote": "Adhesiveness -0.99±0.63 -4.353±0.60 -4.06±0.73 -5.76±3.25",
+     "sd": 3.25
+    },
+    "springiness": {
+     "value": 0.88,
+     "unit": "",
+     "quote": "Springiness 0.93±0.00 0.92±0.01 0.91±0.01 0.88±0.02",
+     "sd": 0.02
+    },
+    "cohesiveness": {
+     "value": 0.74,
+     "unit": "",
+     "quote": "Cohesiveness 0.82±0.02 0.80±0.01 0.80±0.01 0.74±0.04",
+     "sd": 0.04
+    },
+    "gumminess": {
+     "value": 267.25,
+     "unit": "gw",
+     "quote": "Gumminess (gw) 133.21±2.98 136.94±20.80 165.84±29.20 267.25±16.15",
+     "sd": 16.15
+    },
+    "chewiness": {
+     "value": 234.31,
+     "unit": "gw",
+     "quote": "Chewiness (gw) 124.25±2.98 126.05±19.52 150.03±24.97 234.31±16.69",
+     "sd": 16.69
+    },
+    "resilience": {
+     "value": 0.33,
+     "unit": "",
+     "quote": "Resilience 0.43±0.02 0.39±0.01 0.36±0.02 0.33±0.01",
+     "sd": 0.01
+    }
+   }
+  }
+ },
+ "facts": {
+  "wu-2016-sparassis/bread": {
+   "found": true,
+   "value": "Wheat bread with 0.3, 0.5 or 0.8% freeze-dried S. crispa powder; volume 1335.4, 1115.9, 1085.5 and 837.6 mL and hardness 161.61, 171.89, 219.80 and 360.95 gw at 0, 0.3, 0.5 and 0.8%",
+   "record": {
+    "product_type": "wheat bread",
+    "form_used": "freeze-dried fruiting body powder",
+    "inclusion_level": "0.3, 0.5 and 0.8%",
+    "main_result": "smaller and, in Table 3, harder loaves as powder rose"
+   },
+   "quote": "Bread volume (mL) | 1335.4±18.4 | 1115.9±11.6 | 1085.5±13.1 | 837.6±10.3 […] Hardness (gw) | 161.61±0.90 | 171.89±23.66 | 219.80±38.80 | 360.95±34.67",
+   "agrees": true
+  }
+ }
+}

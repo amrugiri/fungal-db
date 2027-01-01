@@ -1,0 +1,97 @@
+{
+ "source": {
+  "id": "gbif-sparassis-2027",
+  "kind": "taxonomy_db",
+  "authors": "GBIF Secretariat",
+  "year": 2023,
+  "title": "Sparassis latifolia Y.C.Dai & Zheng Wang, GBIF Backbone Taxonomy",
+  "venue": "GBIF species record 2550245, interpreted 2023-08-22",
+  "doi": null,
+  "url": "https://www.gbif.org/species/2550245",
+  "access": "full_text",
+  "read_at": "https://api.gbif.org/v1/species/2550245",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "gbif-sparassis-2027/name",
+   "field": "accepted_name",
+   "value": "Sparassis latifolia Y.C.Dai & Zheng Wang",
+   "record": {
+    "authority": "Y.C.Dai & Zheng Wang, published in Mycologia 98(4): 586 (2006)"
+   },
+   "quote": "\"scientificName\":\"Sparassis latifolia Y.C.Dai & Zheng Wang\" … \"taxonomicStatus\":\"ACCEPTED\" … \"publishedIn\":\"(2006). In Dai, Wang, Binder & Hibbett, Mycologia 98(4): 586.\"",
+   "locator": "Fields scientificName, taxonomicStatus and publishedIn"
+  },
+  {
+   "id": "gbif-sparassis-2027/common-name",
+   "field": "common_name",
+   "value": "Asian cauliflower mushroom",
+   "record": {},
+   "quote": "\"vernacularName\":\"Asian cauliflower mushroom\"",
+   "locator": "Field vernacularName"
+  },
+  {
+   "id": "gbif-sparassis-2027/kingdom",
+   "field": "lineage",
+   "value": "Fungi",
+   "record": {
+    "rank": "kingdom"
+   },
+   "quote": "\"kingdom\":\"Fungi\"",
+   "locator": "Field kingdom"
+  },
+  {
+   "id": "gbif-sparassis-2027/phylum",
+   "field": "lineage",
+   "value": "Basidiomycota",
+   "record": {
+    "rank": "phylum"
+   },
+   "quote": "\"phylum\":\"Basidiomycota\"",
+   "locator": "Field phylum"
+  },
+  {
+   "id": "gbif-sparassis-2027/class",
+   "field": "lineage",
+   "value": "Agaricomycetes",
+   "record": {
+    "rank": "class"
+   },
+   "quote": "\"class\":\"Agaricomycetes\"",
+   "locator": "Field class"
+  },
+  {
+   "id": "gbif-sparassis-2027/order",
+   "field": "lineage",
+   "value": "Polyporales",
+   "record": {
+    "rank": "order"
+   },
+   "quote": "\"order\":\"Polyporales\"",
+   "locator": "Field order"
+  },
+  {
+   "id": "gbif-sparassis-2027/family",
+   "field": "lineage",
+   "value": "Sparassidaceae",
+   "record": {
+    "rank": "family"
+   },
+   "quote": "\"family\":\"Sparassidaceae\"",
+   "locator": "Field family"
+  },
+  {
+   "id": "gbif-sparassis-2027/genus",
+   "field": "lineage",
+   "value": "Sparassis",
+   "record": {
+    "rank": "genus"
+   },
+   "quote": "\"genus\":\"Sparassis\"",
+   "locator": "Field genus"
+  }
+ ],
+ "rejected": []
+}

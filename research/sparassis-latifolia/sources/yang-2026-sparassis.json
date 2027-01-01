@@ -1,0 +1,66 @@
+{
+ "source": {
+  "id": "yang-2026-sparassis",
+  "kind": "review",
+  "authors": "Yang C, Lin Z, Huang J, Xiao D, Jiang X, Lin H, Wang X, Lin Y, Ma L",
+  "year": 2026,
+  "title": "Cauliflower Mushroom (Sparassis spp.): Basic Biology and Industrialization Progress in China",
+  "venue": "Horticulturae 12(10): 1270",
+  "doi": "10.3390/horticulturae12101270",
+  "url": "https://www.mdpi.com/2311-7524/12/10/1270",
+  "access": "full_text",
+  "read_at": "https://www.mdpi.com/2311-7524/12/10/1270",
+  "funding": "Fujian Province edible fungi research fund; two authors work for mushroom companies"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "yang-2026-sparassis/species-in-china",
+   "field": "production",
+   "value": "Most cauliflower mushroom strains grown and sold in China are S. latifolia; S. crispa grows wild in Europe, North America and parts of Central Asia",
+   "record": {
+    "form": "mushroom",
+    "process": "farmed"
+   },
+   "quote": "As a result, the majority of Sparassis strains that are commercially cultivated and marketed in China today are classified as S. latifolia. […] Two economically important species are distinguished: Sparassis crispa (S. crispa), naturally distributed across temperate zones of Europe, North America and parts of Central Asia, and Sparassis latifolia (S. latifolia), the core cultivated species endemic to East Asia and the sole commercial cauliflower mushroom in China",
+   "locator": "Section 3.1 and Introduction"
+  },
+  {
+   "id": "yang-2026-sparassis/growing",
+   "field": "production",
+   "value": "Grown on softwood sawdust: 20 to 25 days of mycelium growth at 23 to 25 °C, 25 to 35 days to form buds, then 25 to 30 days to harvest",
+   "record": {
+    "form": "fruiting body",
+    "process": "indoor farming on pine and Chinese fir sawdust"
+   },
+   "quote": "Coniferous sawdust (pine and Chinese fir sawdust) is the traditional main substrate for S. latifolia cultivation, matching its natural nutritional preference. […] After inoculation, the culture room is kept at 23–25 °C in darkness for 20–25 days. Then the culture containers are transferred to the fruiting room for low-temperature stimulation to induce primordia formation within 25–35 days. During fruiting, temperature, humidity, light and ventilation are strictly controlled, and harvesting is conducted 25–30 days later when branches are fully expanded.",
+   "locator": "Sections 4.1 and 4.3"
+  },
+  {
+   "id": "yang-2026-sparassis/minxiu-1",
+   "field": "strain",
+   "value": "Minxiu No. 1, also called SP-C, the most widely grown cultivar in China",
+   "record": {
+    "collection": "not stated",
+    "number": "Minxiu No.1 (SP-C)",
+    "used_for": "Commercial growing in China"
+   },
+   "quote": "More importantly, Minxiu No.1 (also called SP-C), the first officially recognized and most widely cultivated cultivar of S. latifolia in China, belongs to this species.",
+   "locator": "Section 3.1"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Yearly output in China (about 12,220 tons)",
+   "why": "From the authors' market research, with no method given; the same paper also quotes 12,826 tons for 2024"
+  },
+  {
+   "what": "Health claims",
+   "why": "Out of scope"
+  },
+  {
+   "what": "Rotting type given as white rot",
+   "why": "Other papers on this species report brown rot"
+  }
+ ]
+}

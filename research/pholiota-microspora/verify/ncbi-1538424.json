@@ -1,0 +1,55 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=taxonomy&id=1538424",
+  "sets": {},
+  "facts": {
+    "ncbi-1538424/name": {
+      "found": true,
+      "value": "Pholiota microspora (Berk.) Sacc., 1887",
+      "quote": "<ScientificName>Pholiota microspora</ScientificName> … <DispName>Pholiota microspora (Berk.) Sacc., 1887</DispName>",
+      "agrees": true
+    },
+    "ncbi-1538424/synonym": {
+      "found": true,
+      "value": "Pholiota nameko (T. Itô) S. Ito & S. Imai, 1933",
+      "quote": "<Synonym>Pholiota nameko</Synonym> … <DispName>Pholiota nameko (T. Itô) S. Ito &amp; S. Imai, 1933</DispName>",
+      "agrees": true
+    },
+    "ncbi-1538424/kingdom": {
+      "found": true,
+      "value": "Fungi, rank kingdom in LineageEx",
+      "quote": "<Lineage>cellular organisms; Eukaryota; Opisthokonta; Fungi; Dikarya; Basidiomycota; Agaricomycotina; Agaricomycetes; Agaricomycetidae; Agaricales; Agaricineae; Strophariaceae; Pholiota</Lineage>",
+      "agrees": true
+    },
+    "ncbi-1538424/phylum": {
+      "found": true,
+      "value": "Basidiomycota, rank phylum in LineageEx",
+      "quote": "<Lineage>cellular organisms; Eukaryota; Opisthokonta; Fungi; Dikarya; Basidiomycota; Agaricomycotina; Agaricomycetes; Agaricomycetidae; Agaricales; Agaricineae; Strophariaceae; Pholiota</Lineage>",
+      "agrees": true
+    },
+    "ncbi-1538424/class": {
+      "found": true,
+      "value": "Agaricomycetes, rank class in LineageEx",
+      "quote": "<Lineage>cellular organisms; Eukaryota; Opisthokonta; Fungi; Dikarya; Basidiomycota; Agaricomycotina; Agaricomycetes; Agaricomycetidae; Agaricales; Agaricineae; Strophariaceae; Pholiota</Lineage>",
+      "agrees": true
+    },
+    "ncbi-1538424/order": {
+      "found": true,
+      "value": "Agaricales, rank order in LineageEx",
+      "quote": "<Lineage>cellular organisms; Eukaryota; Opisthokonta; Fungi; Dikarya; Basidiomycota; Agaricomycotina; Agaricomycetes; Agaricomycetidae; Agaricales; Agaricineae; Strophariaceae; Pholiota</Lineage>",
+      "agrees": true
+    },
+    "ncbi-1538424/family": {
+      "found": true,
+      "value": "Strophariaceae, rank family in LineageEx",
+      "quote": "<Lineage>cellular organisms; Eukaryota; Opisthokonta; Fungi; Dikarya; Basidiomycota; Agaricomycotina; Agaricomycetes; Agaricomycetidae; Agaricales; Agaricineae; Strophariaceae; Pholiota</Lineage>",
+      "agrees": true
+    },
+    "ncbi-1538424/genus": {
+      "found": true,
+      "value": "Pholiota, rank genus in LineageEx",
+      "quote": "<Lineage>cellular organisms; Eukaryota; Opisthokonta; Fungi; Dikarya; Basidiomycota; Agaricomycotina; Agaricomycetes; Agaricomycetidae; Agaricales; Agaricineae; Strophariaceae; Pholiota</Lineage>",
+      "agrees": true
+    }
+  }
+}

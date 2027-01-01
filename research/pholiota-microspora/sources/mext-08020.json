@@ -1,0 +1,508 @@
+{
+ "source": {
+  "id": "mext-08020",
+  "kind": "regulatory",
+  "authors": "Ministry of Education, Culture, Sports, Science and Technology (MEXT), Japan",
+  "year": 2023,
+  "title": "なめこ 株採り 生 (nameko, raw), food number 08020",
+  "venue": "Standard Tables of Food Composition in Japan, 8th revised edition, 2023 supplement",
+  "doi": null,
+  "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=8_08020_7",
+  "access": "full_text",
+  "read_at": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=8_08020_7",
+  "funding": null
+ },
+ "sets": [
+  {
+   "id": "mext-08020/raw",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "fresh_weight",
+   "locator": "Table 01, per 100 g edible part; the nitrogen factor is at the foot of Table 03 (https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=8_08020_7&MODE=2)",
+   "record": {
+    "strain_or_product": "raw nameko harvested as whole clusters (株採り), Pholiota microspora",
+    "protein_method": "not stated on the page",
+    "nitrogen_factor": "6.25",
+    "note": "The same page gives 1.0 g for protein counted from its amino acids"
+   },
+   "rows": [
+    {
+     "key": "energy",
+     "value": 21,
+     "unit": "kcal/100 g",
+     "quote": "エネルギー | 21 | kcal"
+    },
+    {
+     "key": "moisture",
+     "value": 92.1,
+     "unit": "g/100 g",
+     "quote": "水分 | 92.1 | g"
+    },
+    {
+     "key": "protein",
+     "value": 1.8,
+     "unit": "g/100 g",
+     "quote": "たんぱく質 | 1.8 | g"
+    },
+    {
+     "key": "fat",
+     "value": 0.2,
+     "unit": "g/100 g",
+     "quote": "脂質 | 0.2 | g"
+    },
+    {
+     "key": "fibre",
+     "value": 3.4,
+     "unit": "g/100 g",
+     "quote": "食物繊維総量 | 3.4 | g"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 5.4,
+     "unit": "g/100 g",
+     "quote": "炭水化物 | 5.4 | g"
+    },
+    {
+     "key": "ash",
+     "value": 0.5,
+     "unit": "g/100 g",
+     "quote": "灰分 | 0.5 | g"
+    },
+    {
+     "key": "sodium",
+     "value": 3,
+     "unit": "mg/100 g",
+     "quote": "ナトリウム | 3 | mg"
+    },
+    {
+     "key": "potassium",
+     "value": 240,
+     "unit": "mg/100 g",
+     "quote": "カリウム | 240 | mg"
+    },
+    {
+     "key": "calcium",
+     "value": 4,
+     "unit": "mg/100 g",
+     "quote": "カルシウム | 4 | mg"
+    },
+    {
+     "key": "magnesium",
+     "value": 10,
+     "unit": "mg/100 g",
+     "quote": "マグネシウム | 10 | mg"
+    },
+    {
+     "key": "phosphorus",
+     "value": 68,
+     "unit": "mg/100 g",
+     "quote": "リン | 68 | mg"
+    },
+    {
+     "key": "iron",
+     "value": 0.7,
+     "unit": "mg/100 g",
+     "quote": "鉄 | 0.7 | mg"
+    },
+    {
+     "key": "zinc",
+     "value": 0.5,
+     "unit": "mg/100 g",
+     "quote": "亜鉛 | 0.5 | mg"
+    },
+    {
+     "key": "riboflavin",
+     "value": 0.12,
+     "unit": "mg/100 g",
+     "quote": "ビタミンB2 | 0.12 | mg"
+    },
+    {
+     "key": "niacin",
+     "value": 5.3,
+     "unit": "mg/100 g",
+     "quote": "ナイアシン | 5.3 | mg"
+    },
+    {
+     "key": "folate",
+     "value": 60,
+     "unit": "μg/100 g",
+     "quote": "葉酸 | 60 | μg"
+    }
+   ]
+  },
+  {
+   "id": "mext-08020/raw-amino-acids",
+   "kind": "amino_acids",
+   "material": "fruiting_body",
+   "basis": "fresh_weight",
+   "locator": "Table 02, per 100 g edible part (https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=8_08020_7&MODE=1)",
+   "record": {
+    "strain_or_product": "raw nameko harvested as whole clusters (株採り), Pholiota microspora",
+    "hydrolysis_method": "not stated"
+   },
+   "rows": [
+    {
+     "key": "isoleucine",
+     "value": 62,
+     "unit": "mg/100 g",
+     "quote": "イソロイシン | 62 | mg"
+    },
+    {
+     "key": "leucine",
+     "value": 98,
+     "unit": "mg/100 g",
+     "quote": "ロイシン | 98 | mg"
+    },
+    {
+     "key": "lysine",
+     "value": 66,
+     "unit": "mg/100 g",
+     "quote": "リシン (リジン) | 66 | mg"
+    },
+    {
+     "key": "methionine",
+     "value": 18,
+     "unit": "mg/100 g",
+     "quote": "メチオニン | 18 | mg"
+    },
+    {
+     "key": "cysteine",
+     "value": 15,
+     "unit": "mg/100 g",
+     "quote": "シスチン | 15 | mg"
+    },
+    {
+     "key": "phenylalanine",
+     "value": 38,
+     "unit": "mg/100 g",
+     "quote": "フェニルアラニン | 38 | mg"
+    },
+    {
+     "key": "tyrosine",
+     "value": 20,
+     "unit": "mg/100 g",
+     "quote": "チロシン | 20 | mg"
+    },
+    {
+     "key": "threonine",
+     "value": 79,
+     "unit": "mg/100 g",
+     "quote": "トレオニン (スレオニン) | 79 | mg"
+    },
+    {
+     "key": "tryptophan",
+     "value": 11,
+     "unit": "mg/100 g",
+     "quote": "トリプトファン | 11 | mg"
+    },
+    {
+     "key": "valine",
+     "value": 77,
+     "unit": "mg/100 g",
+     "quote": "バリン | 77 | mg"
+    },
+    {
+     "key": "histidine",
+     "value": 36,
+     "unit": "mg/100 g",
+     "quote": "ヒスチジン | 36 | mg"
+    },
+    {
+     "key": "arginine",
+     "value": 79,
+     "unit": "mg/100 g",
+     "quote": "アルギニン | 79 | mg"
+    },
+    {
+     "key": "alanine",
+     "value": 87,
+     "unit": "mg/100 g",
+     "quote": "アラニン | 87 | mg"
+    },
+    {
+     "key": "aspartic_acid",
+     "value": 110,
+     "unit": "mg/100 g",
+     "quote": "アスパラギン酸 | 110 | mg"
+    },
+    {
+     "key": "glutamic_acid",
+     "value": 190,
+     "unit": "mg/100 g",
+     "quote": "グルタミン酸 | 190 | mg"
+    },
+    {
+     "key": "glycine",
+     "value": 64,
+     "unit": "mg/100 g",
+     "quote": "グリシン | 64 | mg"
+    },
+    {
+     "key": "proline",
+     "value": 65,
+     "unit": "mg/100 g",
+     "quote": "プロリン | 65 | mg"
+    },
+    {
+     "key": "serine",
+     "value": 77,
+     "unit": "mg/100 g",
+     "quote": "セリン | 77 | mg"
+    }
+   ]
+  },
+  {
+   "id": "mext-08020/per-g-protein",
+   "kind": "amino_acids",
+   "material": "fruiting_body",
+   "basis": "per_g_protein",
+   "locator": "Table 04, per 1 g of protein counted from amino acids (https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=8_08020_7&MODE=3)",
+   "record": {
+    "strain_or_product": "raw nameko harvested as whole clusters (株採り), Pholiota microspora",
+    "hydrolysis_method": "not stated"
+   },
+   "rows": [
+    {
+     "key": "isoleucine",
+     "value": 61,
+     "unit": "mg/g",
+     "quote": "イソロイシン | 61 | mg"
+    },
+    {
+     "key": "leucine",
+     "value": 96,
+     "unit": "mg/g",
+     "quote": "ロイシン | 96 | mg"
+    },
+    {
+     "key": "lysine",
+     "value": 64,
+     "unit": "mg/g",
+     "quote": "リシン (リジン) | 64 | mg"
+    },
+    {
+     "key": "methionine",
+     "value": 18,
+     "unit": "mg/g",
+     "quote": "メチオニン | 18 | mg"
+    },
+    {
+     "key": "cysteine",
+     "value": 15,
+     "unit": "mg/g",
+     "quote": "シスチン | 15 | mg"
+    },
+    {
+     "key": "phenylalanine",
+     "value": 37,
+     "unit": "mg/g",
+     "quote": "フェニルアラニン | 37 | mg"
+    },
+    {
+     "key": "tyrosine",
+     "value": 19,
+     "unit": "mg/g",
+     "quote": "チロシン | 19 | mg"
+    },
+    {
+     "key": "threonine",
+     "value": 78,
+     "unit": "mg/g",
+     "quote": "トレオニン (スレオニン) | 78 | mg"
+    },
+    {
+     "key": "tryptophan",
+     "value": 11,
+     "unit": "mg/g",
+     "quote": "トリプトファン | 11 | mg"
+    },
+    {
+     "key": "valine",
+     "value": 75,
+     "unit": "mg/g",
+     "quote": "バリン | 75 | mg"
+    },
+    {
+     "key": "histidine",
+     "value": 35,
+     "unit": "mg/g",
+     "quote": "ヒスチジン | 35 | mg"
+    },
+    {
+     "key": "arginine",
+     "value": 77,
+     "unit": "mg/g",
+     "quote": "アルギニン | 77 | mg"
+    },
+    {
+     "key": "alanine",
+     "value": 85,
+     "unit": "mg/g",
+     "quote": "アラニン | 85 | mg"
+    },
+    {
+     "key": "aspartic_acid",
+     "value": 110,
+     "unit": "mg/g",
+     "quote": "アスパラギン酸 | 110 | mg"
+    },
+    {
+     "key": "glutamic_acid",
+     "value": 180,
+     "unit": "mg/g",
+     "quote": "グルタミン酸 | 180 | mg"
+    },
+    {
+     "key": "glycine",
+     "value": 63,
+     "unit": "mg/g",
+     "quote": "グリシン | 63 | mg"
+    },
+    {
+     "key": "proline",
+     "value": 64,
+     "unit": "mg/g",
+     "quote": "プロリン | 64 | mg"
+    },
+    {
+     "key": "serine",
+     "value": 76,
+     "unit": "mg/g",
+     "quote": "セリン | 76 | mg"
+    }
+   ]
+  },
+  {
+   "id": "mext-08020/per-g-crude-protein",
+   "kind": "amino_acids",
+   "material": "fruiting_body",
+   "basis": "per_g_protein",
+   "locator": "Table 05, per 1 g of protein counted from nitrogen (https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=8_08020_7&MODE=10)",
+   "record": {
+    "strain_or_product": "raw nameko harvested as whole clusters (株採り), Pholiota microspora",
+    "hydrolysis_method": "not stated"
+   },
+   "rows": [
+    {
+     "key": "isoleucine",
+     "value": 35,
+     "unit": "mg/g",
+     "quote": "イソロイシン | 35 | mg"
+    },
+    {
+     "key": "leucine",
+     "value": 56,
+     "unit": "mg/g",
+     "quote": "ロイシン | 56 | mg"
+    },
+    {
+     "key": "lysine",
+     "value": 37,
+     "unit": "mg/g",
+     "quote": "リシン (リジン) | 37 | mg"
+    },
+    {
+     "key": "methionine",
+     "value": 10,
+     "unit": "mg/g",
+     "quote": "メチオニン | 10 | mg"
+    },
+    {
+     "key": "cysteine",
+     "value": 8.4,
+     "unit": "mg/g",
+     "quote": "シスチン | 8.4 | mg"
+    },
+    {
+     "key": "phenylalanine",
+     "value": 22,
+     "unit": "mg/g",
+     "quote": "フェニルアラニン | 22 | mg"
+    },
+    {
+     "key": "tyrosine",
+     "value": 11,
+     "unit": "mg/g",
+     "quote": "チロシン | 11 | mg"
+    },
+    {
+     "key": "threonine",
+     "value": 45,
+     "unit": "mg/g",
+     "quote": "トレオニン (スレオニン) | 45 | mg"
+    },
+    {
+     "key": "tryptophan",
+     "value": 6.4,
+     "unit": "mg/g",
+     "quote": "トリプトファン | 6.4 | mg"
+    },
+    {
+     "key": "valine",
+     "value": 44,
+     "unit": "mg/g",
+     "quote": "バリン | 44 | mg"
+    },
+    {
+     "key": "histidine",
+     "value": 20,
+     "unit": "mg/g",
+     "quote": "ヒスチジン | 20 | mg"
+    },
+    {
+     "key": "arginine",
+     "value": 45,
+     "unit": "mg/g",
+     "quote": "アルギニン | 45 | mg"
+    },
+    {
+     "key": "alanine",
+     "value": 49,
+     "unit": "mg/g",
+     "quote": "アラニン | 49 | mg"
+    },
+    {
+     "key": "aspartic_acid",
+     "value": 63,
+     "unit": "mg/g",
+     "quote": "アスパラギン酸 | 63 | mg"
+    },
+    {
+     "key": "glutamic_acid",
+     "value": 110,
+     "unit": "mg/g",
+     "quote": "グルタミン酸 | 110 | mg"
+    },
+    {
+     "key": "glycine",
+     "value": 36,
+     "unit": "mg/g",
+     "quote": "グリシン | 36 | mg"
+    },
+    {
+     "key": "proline",
+     "value": 37,
+     "unit": "mg/g",
+     "quote": "プロリン | 37 | mg"
+    },
+    {
+     "key": "serine",
+     "value": 44,
+     "unit": "mg/g",
+     "quote": "セリン | 44 | mg"
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "rejected": [
+  {
+   "what": "Protein counted from amino acids, 1.0 g per 100 g",
+   "why": "No separate key; noted in the record of the raw set"
+  },
+  {
+   "what": "Cut nameko, food number 08058",
+   "why": "The page leaves the Latin name empty"
+  }
+ ]
+}

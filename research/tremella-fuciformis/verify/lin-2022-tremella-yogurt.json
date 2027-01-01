@@ -1,0 +1,19 @@
+{
+  "reader": "verifier (second reader)",
+  "read_at": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=9241049",
+  "sets": {},
+  "facts": {
+    "lin-2022-tremella-yogurt/fat-replacer": {
+      "found": true,
+      "value": "Overall acceptability on day 1: 8.56 for low-fat yogurt with 0.025% TFPS, 8.61 for full-fat yogurt, 7.81 for the low-fat control, on a 9-point scale",
+      "record": {
+        "product_type": "low-fat dairy yogurt",
+        "form_used": "purchased TFPS (polysaccharide) powder",
+        "inclusion_level": "0.025%, 0.050%, 0.075% and 0.100%",
+        "main_result": "overall acceptability on day 1: 8.56 with 0.025% TFPS, 8.61 full-fat, 7.81 low-fat control; ten reviewers, 9-point hedonic scale"
+      },
+      "quote": "over acceptability | 3.0% FFY | 8.61 ± 0.01a … LY Control | 7.81 ± 0.01d … 0.025%TLY | 8.56 ± 0.01b",
+      "agrees": true
+    }
+  }
+}

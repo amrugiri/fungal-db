@@ -1,0 +1,77 @@
+{
+ "reader": "verifier (blind second reading)",
+ "read_at": "https://api.gbif.org/v1/species/2550245",
+ "sets": {},
+ "facts": {
+  "gbif-sparassis-2027/name": {
+   "found": true,
+   "value": "Sparassis latifolia Y.C.Dai & Zheng Wang, status ACCEPTED",
+   "record": {
+    "authority": "Y.C.Dai & Zheng Wang; published in Dai, Wang, Binder & Hibbett, Mycologia 98(4): 586 (2006)"
+   },
+   "quote": "\"scientificName\":\"Sparassis latifolia Y.C.Dai & Zheng Wang\" … \"taxonomicStatus\":\"ACCEPTED\" … \"publishedIn\":\"(2006). In Dai, Wang, Binder & Hibbett, Mycologia 98(4): 586.\"",
+   "agrees": true
+  },
+  "gbif-sparassis-2027/common-name": {
+   "found": true,
+   "value": "Asian cauliflower mushroom",
+   "record": {},
+   "quote": "\"vernacularName\":\"Asian cauliflower mushroom\"",
+   "agrees": true
+  },
+  "gbif-sparassis-2027/kingdom": {
+   "found": true,
+   "value": "Fungi",
+   "record": {
+    "rank": "kingdom"
+   },
+   "quote": "\"kingdom\":\"Fungi\"",
+   "agrees": true
+  },
+  "gbif-sparassis-2027/phylum": {
+   "found": true,
+   "value": "Basidiomycota",
+   "record": {
+    "rank": "phylum"
+   },
+   "quote": "\"phylum\":\"Basidiomycota\"",
+   "agrees": true
+  },
+  "gbif-sparassis-2027/class": {
+   "found": true,
+   "value": "Agaricomycetes",
+   "record": {
+    "rank": "class"
+   },
+   "quote": "\"class\":\"Agaricomycetes\"",
+   "agrees": true
+  },
+  "gbif-sparassis-2027/order": {
+   "found": true,
+   "value": "Polyporales",
+   "record": {
+    "rank": "order"
+   },
+   "quote": "\"order\":\"Polyporales\"",
+   "agrees": true
+  },
+  "gbif-sparassis-2027/family": {
+   "found": true,
+   "value": "Sparassidaceae",
+   "record": {
+    "rank": "family"
+   },
+   "quote": "\"family\":\"Sparassidaceae\"",
+   "agrees": true
+  },
+  "gbif-sparassis-2027/genus": {
+   "found": true,
+   "value": "Sparassis",
+   "record": {
+    "rank": "genus"
+   },
+   "quote": "\"genus\":\"Sparassis\"",
+   "agrees": true
+  }
+ }
+}

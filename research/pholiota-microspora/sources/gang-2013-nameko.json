@@ -1,0 +1,232 @@
+{
+ "source": {
+  "id": "gang-2013-nameko",
+  "kind": "journal",
+  "authors": "Gang J, Li W",
+  "year": 2013,
+  "title": "滑菇菌丝体和子实体蛋白质营养价值的评价 (Protein nutrition value evaluation of mycelium and fruiting bodies of Pholiota nameko)",
+  "venue": "Food Science (食品科学) 34(21): 321",
+  "doi": null,
+  "url": "https://www.spkx.net.cn/CN/Y2013/V34/I21/321",
+  "access": "full_text",
+  "read_at": "https://www.sciengine.com/doi/pdf/34D472C1CBD6476CB9CFA347B0CF79B7",
+  "funding": "Fundamental Research Funds for the Central Universities (DC10020106); State Ethnic Affairs Commission research project 2012"
+ },
+ "sets": [
+  {
+   "id": "gang-2013-nameko/fruiting-body-protein",
+   "kind": "amino_acids",
+   "material": "fruiting_body",
+   "basis": "per_g_protein",
+   "locator": "Table 2, last column (子实体)",
+   "record": {
+    "strain_or_product": "fruiting bodies bought in a Dalian supermarket",
+    "hydrolysis_method": "6 mol/L HCl, 110 °C, 24 h; tryptophan and cysteine were not detected"
+   },
+   "rows": [
+    {
+     "key": "isoleucine",
+     "value": 19,
+     "unit": "mg/g protein",
+     "quote": "异亮氨酸 66 40 32 19"
+    },
+    {
+     "key": "leucine",
+     "value": 50,
+     "unit": "mg/g protein",
+     "quote": "亮氨酸 88 70 92 50"
+    },
+    {
+     "key": "lysine",
+     "value": 28,
+     "unit": "mg/g protein",
+     "quote": "赖氨酸 64 55 58 28"
+    },
+    {
+     "key": "methionine",
+     "value": 8,
+     "unit": "mg/g protein",
+     "quote": "蛋氨酸 55 35 22 8"
+    },
+    {
+     "key": "phenylalanine_tyrosine",
+     "value": 40,
+     "unit": "mg/g protein",
+     "quote": "苯丙氨酸+酪氨酸 100 60 84 40"
+    },
+    {
+     "key": "threonine",
+     "value": 20,
+     "unit": "mg/g protein",
+     "quote": "苏氨酸 51 40 41 20"
+    },
+    {
+     "key": "valine",
+     "value": 34,
+     "unit": "mg/g protein",
+     "quote": "缬氨酸 73 50 44 34"
+    },
+    {
+     "key": "total_essential",
+     "value": 199,
+     "unit": "mg/g protein",
+     "quote": "必需氨基酸总量 497 350 373 199"
+    }
+   ]
+  },
+  {
+   "id": "gang-2013-nameko/mycelium-protein",
+   "kind": "amino_acids",
+   "material": "mycelium",
+   "basis": "per_g_protein",
+   "locator": "Table 2, column 菌丝体",
+   "record": {
+    "strain_or_product": "mycelium grown in liquid culture, washed and dried at 60 °C",
+    "hydrolysis_method": "6 mol/L HCl, 110 °C, 24 h; tryptophan and cysteine were not detected"
+   },
+   "rows": [
+    {
+     "key": "isoleucine",
+     "value": 32,
+     "unit": "mg/g protein",
+     "quote": "异亮氨酸 66 40 32 19"
+    },
+    {
+     "key": "leucine",
+     "value": 92,
+     "unit": "mg/g protein",
+     "quote": "亮氨酸 88 70 92 50"
+    },
+    {
+     "key": "lysine",
+     "value": 58,
+     "unit": "mg/g protein",
+     "quote": "赖氨酸 64 55 58 28"
+    },
+    {
+     "key": "methionine",
+     "value": 22,
+     "unit": "mg/g protein",
+     "quote": "蛋氨酸 55 35 22 8"
+    },
+    {
+     "key": "phenylalanine_tyrosine",
+     "value": 84,
+     "unit": "mg/g protein",
+     "quote": "苯丙氨酸+酪氨酸 100 60 84 40"
+    },
+    {
+     "key": "threonine",
+     "value": 41,
+     "unit": "mg/g protein",
+     "quote": "苏氨酸 51 40 41 20"
+    },
+    {
+     "key": "valine",
+     "value": 44,
+     "unit": "mg/g protein",
+     "quote": "缬氨酸 73 50 44 34"
+    },
+    {
+     "key": "total_essential",
+     "value": 373,
+     "unit": "mg/g protein",
+     "quote": "必需氨基酸总量 497 350 373 199"
+    }
+   ]
+  },
+  {
+   "id": "gang-2013-nameko/fruiting-body-score",
+   "kind": "protein_quality",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 3, bottom row (amino acid score, 子实体), and Table 4, row 子实体",
+   "record": {
+    "strain_or_product": "fruiting bodies bought in a Dalian supermarket",
+    "reference_pattern": "FAO/WHO pattern for the amino acid score (Table 2)",
+    "age_group": "not stated",
+    "digestibility_method": "none; calculated from amino acids",
+    "subjects": "none",
+    "funding": "Fundamental Research Funds for the Central Universities (DC10020106)"
+   },
+   "rows": [
+    {
+     "key": "amino_acid_score",
+     "value": 22.86,
+     "unit": "none",
+     "quote": "评分 62.86 22.86 53.30 36.33"
+    },
+    {
+     "key": "essential_amino_acid_index",
+     "value": 36.11,
+     "unit": "none",
+     "quote": "子实体 36.11 27.66 7.87"
+    },
+    {
+     "key": "biological_value",
+     "value": 27.66,
+     "unit": "none",
+     "quote": "子实体 36.11 27.66 7.87"
+    }
+   ]
+  },
+  {
+   "id": "gang-2013-nameko/mycelium-score",
+   "kind": "protein_quality",
+   "material": "mycelium",
+   "basis": "not_applicable",
+   "locator": "Table 3, bottom row (amino acid score, 菌丝体), and Table 4, row 菌丝体",
+   "record": {
+    "strain_or_product": "mycelium grown in liquid culture, washed and dried at 60 °C",
+    "reference_pattern": "FAO/WHO pattern for the amino acid score (Table 2)",
+    "age_group": "not stated",
+    "digestibility_method": "none; calculated from amino acids",
+    "subjects": "none",
+    "funding": "Fundamental Research Funds for the Central Universities (DC10020106)"
+   },
+   "rows": [
+    {
+     "key": "amino_acid_score",
+     "value": 62.86,
+     "unit": "none",
+     "quote": "评分 62.86 22.86 53.30 36.33"
+    },
+    {
+     "key": "essential_amino_acid_index",
+     "value": 68.39,
+     "unit": "none",
+     "quote": "菌丝体 68.39 62.85 16.65"
+    },
+    {
+     "key": "biological_value",
+     "value": 62.85,
+     "unit": "none",
+     "quote": "菌丝体 68.39 62.85 16.65"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "gang-2013-nameko/limiting",
+   "field": "limiting_amino_acid",
+   "value": "Sulphur amino acids (methionine) first, isoleucine second",
+   "record": {
+    "reference_pattern": "FAO/WHO and egg patterns",
+    "material": "fruiting_body and mycelium"
+   },
+   "quote": "两者的第一限制氨基酸都为含硫氨基酸（蛋氨酸），第二限制氨基酸都为异亮氨酸",
+   "locator": "Section 2.4, above Table 3"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Protein 21.80% (fruiting body) and 24.35% (mycelium), and Table 1 amino acids in %",
+   "why": "The paper never says whether these are per dry or fresh weight"
+  },
+  {
+   "what": "Chemical score and nutritional index",
+   "why": "No key for them"
+  }
+ ]
+}

@@ -1,0 +1,151 @@
+{
+  "rejected": {
+    "ma-2016-sparassis/fruiting-amino#methionine": "Not believable: 1.61% would make methionine the largest amino acid in the mushroom, above glutamic acid. Another paper on cauliflower mushroom finds 62 mg per 100 g, about 26 times less (shin-2007), and the paper does not explain it.",
+    "ma-2016-sparassis/fruiting-quality": "All three numbers depend on the methionine figure that we do not trust: the index and the biological value include it, and the score is the lowest only if methionine is as high as printed.",
+    "ma-2016-sparassis/limiting-fruiting": "Lysine and isoleucine come out as the scarcest amino acids only if the methionine figure is right, and we do not trust that figure.",
+    "shin-2007-sparassis/total-amino#tryptophan": "Not believable: the strong acid used in this test normally destroys tryptophan, yet the paper prints it as the third largest entry, above leucine, and gives no separate test for it.",
+    "shin-2007-sparassis/free-amino#tryptophan": "Not believable: 590 mg per 100 g would make tryptophan almost a fifth of all the free amino acids. The paper remarks that it is high but does not confirm it, and a wrongly named peak is likely.",
+    "seo-2016-sparassis/fronds": "The paper prints only \"%\" and never says whether the figures are for fresh or dry weight. It dried and milled the mushroom before testing, so \"fresh weight\" was inferred from the 92.5% water in the same table.",
+    "seo-2016-sparassis/base": "The paper prints only \"%\" and never says whether the figures are for fresh or dry weight. It dried and milled the mushroom before testing, so \"fresh weight\" was inferred from the 91.9% water in the same table."
+  },
+  "cautions": {
+    "sharma-2022-sparassis/asian-name": {
+      "note": "Sparassis crispa is also the correct name of a separate European species, so check which one a paper or supplier means."
+    },
+    "nbrc-109380/strain": {
+      "note": "The collection lists this strain as Sparassis crispa; its page links DNA sequences but does not say they were used to confirm the species, so check before you order."
+    },
+    "oigawa-hohohotake/fresh": {
+      "note": "The plain mushroom, not a finished protein food. The maker calls it Sparassis crispa, and the species was not checked.",
+      "ladder": false
+    },
+    "ma-2016-sparassis/minxiu-1": {
+      "note": "The number is an official variety registration, not a culture collection number you can order from."
+    },
+    "wu-2026-sparassis/octenone": {
+      "note": "Worked out from lab measurements and published smell limits; nobody smelled the powder in this study. Even the \"unfermented\" powder had been microwaved and mixed with the bacteria just before sampling."
+    },
+    "hussain-2024-sparassis/size": {
+      "note": "The cap width here is the width of the whole cluster, because this mushroom has no single cap."
+    },
+    "lee-2016-sparassis/powder": {
+      "note": "The paper calls this mushroom Sparassis crispa and does not say how the species was checked. The figures are for powder that still held 4.21% water, so fully dry mushroom would read slightly higher."
+    },
+    "shin-2007-sparassis/minerals": {
+      "note": "The paper calls this mushroom Sparassis crispa and does not say how the species was checked."
+    },
+    "shin-2007-sparassis/vitamins": {
+      "note": "The paper calls this mushroom Sparassis crispa and does not say how the species was checked. \"Not detected\" does not prove absence, and we left out the vitamin D and E figures in the same table as not believable."
+    },
+    "shin-2007-sparassis/total-amino": {
+      "note": "The paper calls this mushroom Sparassis crispa and does not say how the species was checked. The printed total still includes a tryptophan value that we rejected as not believable."
+    },
+    "shin-2007-sparassis/free-amino": {
+      "note": "The paper calls this mushroom Sparassis crispa and does not say how the species was checked. The printed total still includes a tryptophan value that we rejected as not believable."
+    },
+    "ma-2016-sparassis/fruiting-amino": {
+      "note": "Both printed totals still include a methionine value that we rejected as not believable, and tryptophan was not measured."
+    },
+    "ma-2016-sparassis/mycelium-corn-protein": {
+      "note": "Grown in small lab flasks on sugar with a little flour, so a larger tank may give a different figure."
+    },
+    "ma-2016-sparassis/mycelium-corn-amino": {
+      "note": "Tryptophan was not measured, and the essential total leaves out histidine."
+    },
+    "ma-2016-sparassis/mycelium-corn-quality": {
+      "note": "A score above 100 does not prove a complete protein here: the paper compared each amino acid with the amino acids it measured, not with all the protein. Everything was calculated; digestion was not tested."
+    },
+    "ma-2016-sparassis/mycelium-wheat-protein": {
+      "note": "Grown in small lab flasks on sugar with a little flour, so a larger tank may give a different figure."
+    },
+    "ma-2016-sparassis/mycelium-wheat-amino": {
+      "note": "Tryptophan was not measured, and the essential total leaves out histidine."
+    },
+    "ma-2016-sparassis/mycelium-wheat-quality": {
+      "note": "The score looks higher than it should: the paper compared each amino acid with the amino acids it measured, not with all the protein. Everything was calculated; digestion was not tested."
+    },
+    "ma-2016-sparassis/mycelium-rice-protein": {
+      "note": "Grown in small lab flasks on sugar with a little flour, so a larger tank may give a different figure."
+    },
+    "ma-2016-sparassis/mycelium-rice-amino": {
+      "note": "Tryptophan was not measured, and the essential total leaves out histidine."
+    },
+    "ma-2016-sparassis/mycelium-rice-quality": {
+      "note": "The score looks higher than it should: the paper compared each amino acid with the amino acids it measured, not with all the protein. Everything was calculated; digestion was not tested."
+    },
+    "ma-2016-sparassis/limiting-mycelium": {
+      "note": "With corn flour, isoleucine was only the lowest and still met the target as the paper counted it. Tryptophan was not measured, so it could also be short."
+    },
+    "jang-2013-sparassis/panel-0": {
+      "note": "Tasters were bakery staff who were told the aim of the study. Higher is better on this 9-point scale, but the paper does not describe its ends."
+    },
+    "jang-2013-sparassis/panel-1": {
+      "note": "The paper calls this mushroom Sparassis crispa and does not say how the species was checked. Tasters were bakery staff who were told the aim of the study. Higher is better on this 9-point scale, but the paper does not describe its ends."
+    },
+    "jang-2013-sparassis/panel-2": {
+      "note": "The paper calls this mushroom Sparassis crispa and does not say how the species was checked. Tasters were bakery staff who were told the aim of the study. Higher is better on this 9-point scale, but the paper does not describe its ends."
+    },
+    "jang-2013-sparassis/panel-4": {
+      "note": "The paper calls this mushroom Sparassis crispa and does not say how the species was checked. Tasters were bakery staff who were told the aim of the study. Higher is better on this 9-point scale, but the paper does not describe its ends."
+    },
+    "jang-2013-sparassis/panel-8": {
+      "note": "The paper calls this mushroom Sparassis crispa and does not say how the species was checked. Tasters were bakery staff who were told the aim of the study. Higher is better on this 9-point scale, but the paper does not describe its ends."
+    },
+    "jang-2013-sparassis/cake-1": {
+      "note": "The paper calls this mushroom Sparassis crispa and does not say how the species was checked. The cake was not clearly softer than the plain one at this level."
+    },
+    "jang-2013-sparassis/cake-2": {
+      "note": "The paper calls this mushroom Sparassis crispa and does not say how the species was checked."
+    },
+    "jang-2013-sparassis/cake-4": {
+      "note": "The paper calls this mushroom Sparassis crispa and does not say how the species was checked."
+    },
+    "jang-2013-sparassis/cake-8": {
+      "note": "The paper calls this mushroom Sparassis crispa and does not say how the species was checked. This was the softest cake, but tasters liked it least."
+    },
+    "jang-2013-sparassis/cake": {
+      "note": "A sweet wheat cake with a little mushroom powder, not a protein food. The paper calls this mushroom Sparassis crispa and does not say how the species was checked.",
+      "ladder": false
+    },
+    "wu-2016-sparassis/bread": {
+      "note": "A wheat bread with less than 1% mushroom powder, not a protein food. The paper calls this mushroom Sparassis crispa and does not say how the species was checked.",
+      "ladder": false
+    },
+    "wu-2016-sparassis/bread-03": {
+      "note": "The paper calls this mushroom Sparassis crispa and does not say how the species was checked."
+    },
+    "wu-2016-sparassis/bread-05": {
+      "note": "The paper calls this mushroom Sparassis crispa and does not say how the species was checked."
+    },
+    "wu-2016-sparassis/bread-08": {
+      "note": "The paper calls this mushroom Sparassis crispa and does not say how the species was checked. Its text says hardness fell at this level, but its table, used here, shows the hardest bread."
+    },
+    "oigawa-shop/packs": {
+      "note": "The plain mushroom, not a finished protein food. The shop page gives only the Japanese name, hanabiratake, and the maker's other site calls it Sparassis crispa.",
+      "ladder": false
+    },
+    "hussain-2024-sparassis/taste": {
+      "note": "The authors' own description of wild mushrooms, not a taste test; they also say more work is needed to confirm that the species is edible."
+    }
+  },
+  "notes": [
+    "NAME: the Korean and Japanese sources that print Sparassis crispa stay on this page (shin-2007, lee-2016, jang-2013, wu-2016, nbrc-109380, oigawa-hohohotake). sharma-2022 says Asian material named S. crispa differs from the European and American species and that the predominant Asian isolate was named S. latifolia. yang-2026 calls S. latifolia the core cultivated species of East Asia and describes its commercial growing in Japan, South Korea and China. This is an inference from origin: none of the six reports how the species was checked, so each carries a caution.",
+    "THIRD READING, lee-2016-sparassis/powder: readers 1 and 3 filed the set as as_sold, reader 2 as dry_weight; the numbers did not differ. The third reading replaced the second in verify/. Two of three agree on as_sold.",
+    "BASIS, lee-2016-sparassis/powder: as_sold stands, meaning powder as analysed. Table 2 prints carbohydrate as 100 minus moisture, protein, fat and ash, so these are shares of the powder with its 4.21% water, not of dry matter. The abstract gives the fibre as a content of the dried powder. The powder was not bought; as_sold is the nearest basis the format has.",
+    "BASIS, seo-2016-sparassis, REJECTED: the mushrooms were bought fresh, then dried at 50 °C for 10 h and milled for the tests. Figure 1 is headed only 'unit: %'. The columns add up to 100.0 and 100.1 with water, so fresh weight is very likely, but the rule does not allow it to be inferred. Same choice as samakradhamrongthai-2024 in volvariella-volvacea. Both sets could return if the authors confirm the basis. Their fibre is crude fibre and must not be compared with the dietary fibre in lee-2016.",
+    "BASIS, shin-2007 and ma-2016: both sound. Every table in shin-2007 says mg per 100 g of dry mushroom. ma-2016 dried all samples at 40 °C to constant weight and says protein and amino acids were measured in the dried product.",
+    "ma-2016, METHIONINE: 1.61% in the fruiting body against 0.34 to 0.54% in mycelium with twice the protein. The text repeats the figure, so it is not a slip in one table. The same fault was rejected in pleurotus-ostreatus, flammulina-filiformis, grifola-frondosa and pholiota-microspora. The printed index of 89.54 is reproduced only when methionine + cystine enters uncapped at about 2.9 times egg, so the fruiting body's lead over the mycelium rests on it.",
+    "ma-2016, SCORES: Table 2 divides each amino acid by the sum of the amino acids measured, not by crude protein. Divided by crude protein, isoleucine in corn-flour mycelium would fall below the target, while the first limiting amino acid would stay the same in all three media. So the limiting fact is kept and the scores carry a caution. Biological value is 1.09 × index − 11.7, not a feeding test. The pattern's numbers (40, 70, 35, 60, 40, 50, 55) are those of the 1973 FAO/WHO pattern; the paper does not print the year.",
+    "ma-2016, PROTEIN: the nitrogen factor is not printed. The amino acids measured, without the rejected methionine, are about 66% of the crude protein in the fruiting body and 76 to 84% in the mycelium, so part of the fruiting body's nitrogen is probably not protein.",
+    "DISAGREEMENT, amino acids of the fruiting body, ma-2016 against shin-2007, % of dry weight: lysine agrees (0.46 and 0.464) and leucine is near (0.73 and 0.607), but valine (0.58 and 0.323), isoleucine (0.39 and 0.24), tyrosine (0.27 and 0.047) and cystine (0.07 and 0.207) do not. shin-2007 measured no protein, so no limiting amino acid can be stated for the fruiting body.",
+    "AGREEMENT, protein of the dried fruiting body: 13.4% (ma-2016, dry weight) and 13.11% (lee-2016, powder with 4.21% water). Neither prints its factor.",
+    "shin-2007, TRYPTOPHAN: 590 mg of the 692 mg total would be free. Free tryptophan was rejected for the same reason in lentinula-edodes and pleurotus-eryngii. The other rows add up to the printed totals with tryptophan included.",
+    "wu-2016, HARDNESS: the table is taken as right. At 0.8%, hardness times cohesiveness (360.95 × 0.74) gives the printed gumminess, and the abstract says hardness rose. Only one sentence of the text disagrees.",
+    "DISAGREEMENT, baking: the powder made cake softer (jang-2013, up to 8% of the flour) but bread harder and smaller (wu-2016, at 0.3 to 0.8%). The foods and the drying methods differ, so both stay.",
+    "jang-2013, PANEL: kept because the text makes the direction clear (the highest score is called the best evaluation). The caption of Figure 2 calls the scores intensity ratings, but the text and abstract read them as quality and liking. The lowest score and the words at the ends are not printed, and the text reports no significance for the panel scores. Samples carried random three-digit codes, but the 20 bakery staff were trained to know the purpose of the experiment.",
+    "hussain-2024: the species rests on ITS and nrLSU sequences. cap_diameter holds the width of the whole cluster, because the format has no key for it. Single fronds are 1.5 to 3 cm broad. A 3D model must not draw a cap of 15 to 30 cm.",
+    "gbif-sparassis-2027: the authority is right as written. GBIF prints Y.C.Dai & Zheng Wang, published in Dai, Wang, Binder & Hibbett, Mycologia 98(4): 586 (2006).",
+    "WORDING, the corrected facts: gbif name and ma-2016 minxiu-1 are right as they stand. oigawa-hohohotake/fresh no longer says where the mushroom is grown, which its page does not state outright; the maker's shop page (oigawa-shop) does say its hanabiratake is from Shimada, Shizuoka. yang-2026 contradicts itself on China: section 3.1 says the majority of strains grown and sold are S. latifolia, while the introduction says it is the sole commercial one. The fact now says most, the more careful of the two, and that is right. Both product facts now have product_type mushroom, and the jang-2013 panel sets give scale_max as not stated, because the paper says only 9-point scale; both changes are right.",
+    "LADDER: composition has proof. Tested is limited: a sweet cake and a wheat bread, both with a little powder. Approved has none on file. On sale is limited: one plain mushroom, sold in packs with prices on the maker's own shop page (oigawa-shop). That page prints no scientific name; GBIF lists its Japanese name, ハナビラタケ, for S. latifolia, which supports the species but does not prove it."
+  ]
+}

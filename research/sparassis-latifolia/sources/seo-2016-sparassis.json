@@ -1,0 +1,139 @@
+{
+ "source": {
+  "id": "seo-2016-sparassis",
+  "kind": "journal",
+  "authors": "Seo SH, Park SE, Moon YS, Lee YM, Na CS, Son HS",
+  "year": 2016,
+  "title": "Component analysis and immuno-stimulating activity of Sparassis crispa stipe",
+  "venue": "Korean Journal of Food Science and Technology 48(5): 515-520",
+  "doi": "10.9721/KJFST.2016.48.5.515",
+  "url": "https://doi.org/10.9721/KJFST.2016.48.5.515",
+  "access": "full_text",
+  "read_at": "https://koreascience.or.kr/article/JAKO201631642280133.pdf",
+  "funding": null
+ },
+ "sets": [
+  {
+   "id": "seo-2016-sparassis/fronds",
+   "kind": "composition",
+   "material": "cap",
+   "basis": "fresh_weight",
+   "locator": "Figure 1, S. crispa pileus",
+   "record": {
+    "strain_or_product": "fronds (pileus), farmed in Hwasun, Korea, 2015; printed as Sparassis crispa; the paper does not say how the species was checked",
+    "protein_method": "AOAC",
+    "nitrogen_factor": "not stated",
+    "note": "Fibre is crude fibre, not dietary fibre; carbohydrate is listed apart from it"
+   },
+   "rows": [
+    {
+     "key": "moisture",
+     "value": 92.5,
+     "unit": "%",
+     "sd": 0.08,
+     "quote": "Moisture | 92.5±0.08 | 91.9±0.07"
+    },
+    {
+     "key": "ash",
+     "value": 0.5,
+     "unit": "%",
+     "sd": 0.01,
+     "quote": "Crude ash | 0.5±0.01 | 0.3±0.01"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 3.5,
+     "unit": "%",
+     "sd": 0.1,
+     "quote": "Carbohydrate | 3.5±0.10 | 4.4±0.14"
+    },
+    {
+     "key": "protein",
+     "value": 1.5,
+     "unit": "%",
+     "sd": 0.01,
+     "quote": "Crude protein | 1.5±0.01 | 0.9±0.02"
+    },
+    {
+     "key": "fibre",
+     "value": 2.0,
+     "unit": "%",
+     "sd": 0.08,
+     "quote": "Crude fiber | 2.0±0.08 | 2.5±0.14"
+    }
+   ]
+  },
+  {
+   "id": "seo-2016-sparassis/base",
+   "kind": "composition",
+   "material": "stem",
+   "basis": "fresh_weight",
+   "locator": "Figure 1, S. crispa stipe",
+   "record": {
+    "strain_or_product": "base (stipe), farmed in Hwasun, Korea, 2015; printed as Sparassis crispa; the paper does not say how the species was checked",
+    "protein_method": "AOAC",
+    "nitrogen_factor": "not stated",
+    "note": "Fibre is crude fibre, not dietary fibre; carbohydrate is listed apart from it"
+   },
+   "rows": [
+    {
+     "key": "moisture",
+     "value": 91.9,
+     "unit": "%",
+     "sd": 0.07,
+     "quote": "Moisture | 92.5±0.08 | 91.9±0.07"
+    },
+    {
+     "key": "ash",
+     "value": 0.3,
+     "unit": "%",
+     "sd": 0.01,
+     "quote": "Crude ash | 0.5±0.01 | 0.3±0.01"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 4.4,
+     "unit": "%",
+     "sd": 0.14,
+     "quote": "Carbohydrate | 3.5±0.10 | 4.4±0.14"
+    },
+    {
+     "key": "protein",
+     "value": 0.9,
+     "unit": "%",
+     "sd": 0.02,
+     "quote": "Crude protein | 1.5±0.01 | 0.9±0.02"
+    },
+    {
+     "key": "fibre",
+     "value": 2.5,
+     "unit": "%",
+     "sd": 0.14,
+     "quote": "Crude fiber | 2.0±0.08 | 2.5±0.14"
+    },
+    {
+     "key": "fat",
+     "value": 0.1,
+     "unit": "%",
+     "sd": 0.01,
+     "quote": "Crude fat | - | 0.1±0.01"
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "rejected": [
+  {
+   "what": "Beta-glucan, 13.3 and 23.7 g/100 g",
+   "why": "Measured on freeze-dried water extracts, not on the mushroom"
+  },
+  {
+   "what": "Fat in the fronds",
+   "why": "Printed as a dash"
+  },
+  {
+   "what": "Immune tests in rats",
+   "why": "Health, out of scope"
+  }
+ ]
+}

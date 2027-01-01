@@ -1,0 +1,40 @@
+{
+  "reader": "verifier (second reader)",
+  "read_at": "https://ec.europa.eu/food/food-feed-portal/backend/api/policy-items/POL-NF-14761",
+  "sets": {},
+  "facts": {
+    "eu-nfc-14761/fruiting-body": {
+      "found": true,
+      "value": "The fruiting body is not novel in food",
+      "record": {
+        "jurisdiction": "European Union",
+        "identifier": "POL-NF-14761",
+        "date": "2025-11-05",
+        "outcome_words": "NOT_NOVEL_IN_FOOD",
+        "strain_or_product": "Fruiting body"
+      },
+      "quote": "NFCItemPart: Fruiting body … NFCStatusCode: NOT_NOVEL_IN_FOOD",
+      "agrees": true
+    },
+    "eu-nfc-14761/mycelium": {
+      "found": true,
+      "value": "The mycelium is a not yet authorised novel food",
+      "record": {
+        "jurisdiction": "European Union",
+        "identifier": "POL-NF-14761",
+        "date": "2025-11-05",
+        "outcome_words": "NOT_YET_AUTHORISED_NOVEL_FOOD",
+        "strain_or_product": "Mycelium"
+      },
+      "quote": "NFCItemPart: Mycelium … NFCStatusCode: NOT_YET_AUTHORISED_NOVEL_FOOD",
+      "agrees": true
+    },
+    "eu-nfc-14761/common-name": {
+      "found": true,
+      "value": "Snow fungus",
+      "record": {},
+      "quote": "commonNames: EN: Snow fungus",
+      "agrees": true
+    }
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.sciengine.com/doi/pdf/34D472C1CBD6476CB9CFA347B0CF79B7",
+  "sets": {
+    "gang-2013-nameko/fruiting-body-protein": {
+      "material": "fruiting_body",
+      "basis": "per_g_protein",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "per_g_protein",
+        "strain_or_product": "fruiting bodies bought at a supermarket, Dalian development zone; same variety as the cultured mycelium",
+        "hydrolysis_method": "6mol/L HCl, 110℃, 24h; Elite-AAA amino acid analyser"
+      },
+      "rows": {
+        "isoleucine": {
+          "value": 19,
+          "unit": "mg/g protein",
+          "quote": "异亮氨酸 66 40 32 19"
+        },
+        "leucine": {
+          "value": 50,
+          "unit": "mg/g protein",
+          "quote": "亮氨酸 88 70 92 50"
+        },
+        "lysine": {
+          "value": 28,
+          "unit": "mg/g protein",
+          "quote": "赖氨酸 64 55 58 28"
+        },
+        "methionine": {
+          "value": 8,
+          "unit": "mg/g protein",
+          "quote": "蛋氨酸 55 35 22 8"
+        },
+        "phenylalanine_tyrosine": {
+          "value": 40,
+          "unit": "mg/g protein",
+          "quote": "苯丙氨酸+酪氨酸 100 60 84 40"
+        },
+        "threonine": {
+          "value": 20,
+          "unit": "mg/g protein",
+          "quote": "苏氨酸 51 40 41 20"
+        },
+        "valine": {
+          "value": 34,
+          "unit": "mg/g protein",
+          "quote": "缬氨酸 73 50 44 34"
+        },
+        "total_essential": {
+          "value": 199,
+          "unit": "mg/g protein",
+          "quote": "必需氨基酸总量 497 350 373 199"
+        }
+      }
+    },
+    "gang-2013-nameko/mycelium-protein": {
+      "material": "mycelium",
+      "basis": "per_g_protein",
+      "record": {
+        "material": "mycelium",
+        "basis": "per_g_protein",
+        "strain_or_product": "Pholiota nameko from 朝阳市食用菌研究所 (Chaoyang edible fungi institute); submerged culture mycelium",
+        "hydrolysis_method": "6mol/L HCl, 110℃, 24h; Elite-AAA amino acid analyser"
+      },
+      "rows": {
+        "isoleucine": {
+          "value": 32,
+          "unit": "mg/g protein",
+          "quote": "异亮氨酸 66 40 32 19"
+        },
+        "leucine": {
+          "value": 92,
+          "unit": "mg/g protein",
+          "quote": "亮氨酸 88 70 92 50"
+        },
+        "lysine": {
+          "value": 58,
+          "unit": "mg/g protein",
+          "quote": "赖氨酸 64 55 58 28"
+        },
+        "methionine": {
+          "value": 22,
+          "unit": "mg/g protein",
+          "quote": "蛋氨酸 55 35 22 8"
+        },
+        "phenylalanine_tyrosine": {
+          "value": 84,
+          "unit": "mg/g protein",
+          "quote": "苯丙氨酸+酪氨酸 100 60 84 40"
+        },
+        "threonine": {
+          "value": 41,
+          "unit": "mg/g protein",
+          "quote": "苏氨酸 51 40 41 20"
+        },
+        "valine": {
+          "value": 44,
+          "unit": "mg/g protein",
+          "quote": "缬氨酸 73 50 44 34"
+        },
+        "total_essential": {
+          "value": 373,
+          "unit": "mg/g protein",
+          "quote": "必需氨基酸总量 497 350 373 199"
+        }
+      }
+    },
+    "gang-2013-nameko/fruiting-body-score": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "not_applicable",
+        "strain_or_product": "fruiting bodies bought at a supermarket, Dalian development zone; same variety as the cultured mycelium",
+        "reference_pattern": "FAO/WHO pattern (amino acid score); egg pattern also printed in Table 2",
+        "age_group": "not stated",
+        "digestibility_method": "none; indices calculated from amino acid composition (Bano et al. method)",
+        "subjects": "none; calculated",
+        "funding": "财政专项-中央高校基本科研业务费资助项目（DC10020106）。2012年度国家民委科研项目。"
+      },
+      "rows": {
+        "amino_acid_score": {
+          "value": 22.86,
+          "unit": "score",
+          "quote": "评分 62.86 22.86 53.30 36.33"
+        },
+        "essential_amino_acid_index": {
+          "value": 36.11,
+          "unit": "score",
+          "quote": "子实体 36.11 27.66 7.87"
+        },
+        "biological_value": {
+          "value": 27.66,
+          "unit": "score",
+          "quote": "子实体 36.11 27.66 7.87"
+        }
+      }
+    },
+    "gang-2013-nameko/mycelium-score": {
+      "material": "mycelium",
+      "basis": "not_applicable",
+      "record": {
+        "material": "mycelium",
+        "basis": "not_applicable",
+        "strain_or_product": "Pholiota nameko from 朝阳市食用菌研究所 (Chaoyang edible fungi institute); submerged culture mycelium",
+        "reference_pattern": "FAO/WHO pattern (amino acid score); egg pattern also printed in Table 2",
+        "age_group": "not stated",
+        "digestibility_method": "none; indices calculated from amino acid composition (Bano et al. method)",
+        "subjects": "none; calculated",
+        "funding": "财政专项-中央高校基本科研业务费资助项目（DC10020106）。2012年度国家民委科研项目。"
+      },
+      "rows": {
+        "amino_acid_score": {
+          "value": 62.86,
+          "unit": "score",
+          "quote": "评分 62.86 22.86 53.30 36.33"
+        },
+        "essential_amino_acid_index": {
+          "value": 68.39,
+          "unit": "score",
+          "quote": "菌丝体 68.39 62.85 16.65"
+        },
+        "biological_value": {
+          "value": 62.85,
+          "unit": "score",
+          "quote": "菌丝体 68.39 62.85 16.65"
+        }
+      }
+    }
+  },
+  "facts": {
+    "gang-2013-nameko/limiting": {
+      "found": true,
+      "value": "In both mycelium and fruiting body the first limiting amino acid is the sulphur amino acids (methionine) and the second is isoleucine",
+      "quote": "菌丝体高于子实体，两者的第一限制氨基酸都为含硫氨基酸（蛋氨酸），第二限制氨基酸都为异亮氨酸。",
+      "agrees": true
+    }
+  }
+}

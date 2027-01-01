@@ -1,0 +1,746 @@
+{
+ "atcc-42262/strain": {
+  "item": "035cb381cb011c93",
+  "reading": "d71d5f9aa04c34fc"
+ },
+ "eu-nfc-16561/fruiting-body": {
+  "item": "be86b7a27d250b47",
+  "reading": "9ce3b902768a0ad0"
+ },
+ "eu-nfc-16561/mycelium": {
+  "item": "8923db117611cdb1",
+  "reading": "6d79164e87379c3b"
+ },
+ "gang-2013-nameko/fruiting-body-protein#isoleucine": {
+  "item": "f39947b552eb2879",
+  "reading": "2a3a795100aa8766"
+ },
+ "gang-2013-nameko/fruiting-body-protein#leucine": {
+  "item": "e5daec59377757ea",
+  "reading": "b88745f7bc8ccc8e"
+ },
+ "gang-2013-nameko/fruiting-body-protein#lysine": {
+  "item": "fa2f2968b19ab455",
+  "reading": "ed005f7c184f5ecc"
+ },
+ "gang-2013-nameko/fruiting-body-protein#methionine": {
+  "item": "0a19ac5d7259bc23",
+  "reading": "c1a096d2aa05d5b2"
+ },
+ "gang-2013-nameko/fruiting-body-protein#phenylalanine_tyrosine": {
+  "item": "c5f419c1afd6379e",
+  "reading": "b6f83b8c4a0073cc"
+ },
+ "gang-2013-nameko/fruiting-body-protein#threonine": {
+  "item": "9208a9b9eb58c523",
+  "reading": "3262a3fa058fc985"
+ },
+ "gang-2013-nameko/fruiting-body-protein#valine": {
+  "item": "4b97673f37868804",
+  "reading": "2f6a07b70390d95f"
+ },
+ "gang-2013-nameko/fruiting-body-protein#total_essential": {
+  "item": "41d181aa8b461b7a",
+  "reading": "86f25de1cd35034e"
+ },
+ "gang-2013-nameko/mycelium-protein#isoleucine": {
+  "item": "66aad26b62e50aad",
+  "reading": "0bfbc58a297c7e30"
+ },
+ "gang-2013-nameko/mycelium-protein#leucine": {
+  "item": "c5b24a60c5dc5288",
+  "reading": "f7dbae4eca574eef"
+ },
+ "gang-2013-nameko/mycelium-protein#lysine": {
+  "item": "4397f953834f83c9",
+  "reading": "522779ea1cebdba0"
+ },
+ "gang-2013-nameko/mycelium-protein#methionine": {
+  "item": "2f0d81a130897683",
+  "reading": "492aad18ddba20e3"
+ },
+ "gang-2013-nameko/mycelium-protein#phenylalanine_tyrosine": {
+  "item": "facc7d0024b76464",
+  "reading": "6b849cd9f7ea53bd"
+ },
+ "gang-2013-nameko/mycelium-protein#threonine": {
+  "item": "52a492aa55800f28",
+  "reading": "029ccc451ea46b03"
+ },
+ "gang-2013-nameko/mycelium-protein#valine": {
+  "item": "e9dd991edc72bcea",
+  "reading": "163eb4435dd99782"
+ },
+ "gang-2013-nameko/mycelium-protein#total_essential": {
+  "item": "358f594e7bfe31f7",
+  "reading": "28f47ed2ea682478"
+ },
+ "hirao-2022/f27": {
+  "item": "88de60192377add4",
+  "reading": "1a800d6457198b19"
+ },
+ "hirao-2022/sawdust": {
+  "item": "1155e456885d1f2f",
+  "reading": "68b5719fbc04a098"
+ },
+ "ishii-1994/spores": {
+  "item": "e67d5557d50d54e4",
+  "reading": "8d77daf3e74110b7"
+ },
+ "kouyama-2015/heated-1#glutamic_acid": {
+  "item": "4e8ce6e520a2bc69",
+  "reading": "2794f3f182a89adb"
+ },
+ "kouyama-2015/heated-1#aspartic_acid": {
+  "item": "98545aad99f6126a",
+  "reading": "6ae7028303f3e3f7"
+ },
+ "kouyama-2015/heated-1#five_gmp": {
+  "item": "241f4a3d57c98a0f",
+  "reading": "2003d5ed96eb5e31"
+ },
+ "kouyama-2015/heated-2#glutamic_acid": {
+  "item": "d997651e5830496b",
+  "reading": "bf55982cd91fa0dd"
+ },
+ "kouyama-2015/heated-2#aspartic_acid": {
+  "item": "58626834648e5fb0",
+  "reading": "8a43334b1351cd0f"
+ },
+ "kouyama-2015/heated-2#five_gmp": {
+  "item": "866387076082c731",
+  "reading": "5b248cf690ff2e7d"
+ },
+ "kouyama-2015/heated-3#glutamic_acid": {
+  "item": "e80286890e27eec8",
+  "reading": "d37497980ce1d9b1"
+ },
+ "kouyama-2015/heated-3#aspartic_acid": {
+  "item": "45999cf726c922e0",
+  "reading": "1069f13d8c74e17e"
+ },
+ "kouyama-2015/heated-3#five_gmp": {
+  "item": "75f2fdfb673d2142",
+  "reading": "834a1b3078992aaa"
+ },
+ "kouyama-2015/frozen-heated-1#glutamic_acid": {
+  "item": "a8151cd6ab42afa5",
+  "reading": "5076ca974568623b"
+ },
+ "kouyama-2015/frozen-heated-1#aspartic_acid": {
+  "item": "8bec2f023df83949",
+  "reading": "f22558c6fda3bf85"
+ },
+ "kouyama-2015/frozen-heated-1#five_gmp": {
+  "item": "00db667d579d282c",
+  "reading": "04bc1853dccd1d5b"
+ },
+ "kouyama-2015/frozen-heated-2#glutamic_acid": {
+  "item": "d984e10e7ea41812",
+  "reading": "e2a37e90047d3c5c"
+ },
+ "kouyama-2015/frozen-heated-2#aspartic_acid": {
+  "item": "e33084d832a36a8d",
+  "reading": "6ae7028303f3e3f7"
+ },
+ "kouyama-2015/frozen-heated-2#five_gmp": {
+  "item": "7df032633ab97469",
+  "reading": "5c569fad0b692335"
+ },
+ "kouyama-2015/frozen-heated-3#glutamic_acid": {
+  "item": "e03869a135746ddf",
+  "reading": "2f338250d1c080f2"
+ },
+ "kouyama-2015/frozen-heated-3#aspartic_acid": {
+  "item": "9347eb88a947699c",
+  "reading": "f0d2bd4bfa45af5b"
+ },
+ "kouyama-2015/frozen-heated-3#five_gmp": {
+  "item": "22572c31a308993e",
+  "reading": "4a209efeb2456526"
+ },
+ "kouyama-2015/frozen-flavour": {
+  "item": "0d1c9544f50467a1",
+  "reading": "d3902c5747523bb5"
+ },
+ "liu-2014-nameko/ice-cream": {
+  "item": "e9289ebcdff4e815",
+  "reading": "89576390f6edd904"
+ },
+ "liu-2014-nameko/viscosity-boiled": {
+  "item": "1eb78a0213041aa5",
+  "reading": "8c2eb274b495e4d6"
+ },
+ "liu-2014-nameko/viscosity-pressure": {
+  "item": "4d70b407f6517fb9",
+  "reading": "832c82e59ee49421"
+ },
+ "liu-2014-nameko/mix-viscosity": {
+  "item": "f0cbeabd513759c3",
+  "reading": "f98d223bb203677e"
+ },
+ "maruko-nameko/boiled": {
+  "item": "6b1af0f87a4ecac3",
+  "reading": "35d5069a05ec3f4a"
+ },
+ "meng-2019-nameko/sawdust-dry#protein": {
+  "item": "7a77e7a36af68d20",
+  "reading": "2aad918caf1deeaf"
+ },
+ "meng-2019-nameko/sawdust-dry#fat": {
+  "item": "59badedfc1458969",
+  "reading": "43f78115951a19c2"
+ },
+ "meng-2019-nameko/sawdust-dry#calcium": {
+  "item": "7e733cbd9f282824",
+  "reading": "3be39e5733807908"
+ },
+ "meng-2019-nameko/sawdust-dry#sodium": {
+  "item": "01ff678fd7539696",
+  "reading": "2acbd4e0a8f977cb"
+ },
+ "meng-2019-nameko/sawdust-dry#magnesium": {
+  "item": "d13648b92e2b261e",
+  "reading": "561fe07c6ecc57c3"
+ },
+ "meng-2019-nameko/sawdust-dry#iron": {
+  "item": "b0b8ac145aaecf5c",
+  "reading": "7838dc054735f889"
+ },
+ "meng-2019-nameko/sawdust-dry#zinc": {
+  "item": "74ad3ea2db5d68cc",
+  "reading": "99fa3a8d5860e4e6"
+ },
+ "meng-2019-nameko/sawdust-fresh#moisture": {
+  "item": "510590e4fce9ba96",
+  "reading": "740ce0cf374d4de4"
+ },
+ "meng-2019-nameko/sawdust-amino-acids#aspartic_acid": {
+  "item": "b75c651b61a2cbdd",
+  "reading": "b2ecd7d1e5b49003"
+ },
+ "meng-2019-nameko/sawdust-amino-acids#threonine": {
+  "item": "db22b70f04672660",
+  "reading": "a435ec765f61c69c"
+ },
+ "meng-2019-nameko/sawdust-amino-acids#serine": {
+  "item": "4487bbfaf49c3753",
+  "reading": "3b16f0e8df9ddee3"
+ },
+ "meng-2019-nameko/sawdust-amino-acids#glutamic_acid": {
+  "item": "e3d569c54819cb67",
+  "reading": "8c6a8e02788be664"
+ },
+ "meng-2019-nameko/sawdust-amino-acids#glycine": {
+  "item": "9d629796ef1d865e",
+  "reading": "21e8f56f5a151c9c"
+ },
+ "meng-2019-nameko/sawdust-amino-acids#alanine": {
+  "item": "d13aa7ee2669be12",
+  "reading": "a9227f8ee713ac6b"
+ },
+ "meng-2019-nameko/sawdust-amino-acids#valine": {
+  "item": "157ca22588cf1bd6",
+  "reading": "097bb35c9046be0a"
+ },
+ "meng-2019-nameko/sawdust-amino-acids#isoleucine": {
+  "item": "9bc9cd38bc5a697f",
+  "reading": "f0a8d45a0afbc8d7"
+ },
+ "meng-2019-nameko/sawdust-amino-acids#leucine": {
+  "item": "5ed4dfbf2273c826",
+  "reading": "52089bada780ef42"
+ },
+ "meng-2019-nameko/sawdust-amino-acids#tyrosine": {
+  "item": "1162b65911b2f428",
+  "reading": "b3ff29f83573f571"
+ },
+ "meng-2019-nameko/sawdust-amino-acids#phenylalanine": {
+  "item": "be40868212f96860",
+  "reading": "0f4028486ad5fab6"
+ },
+ "meng-2019-nameko/sawdust-amino-acids#lysine": {
+  "item": "3bed81686e835957",
+  "reading": "e9ac1dfb93c766cf"
+ },
+ "meng-2019-nameko/sawdust-amino-acids#histidine": {
+  "item": "c0a9d2b5ab0311c0",
+  "reading": "8f4610b87febc360"
+ },
+ "meng-2019-nameko/sawdust-amino-acids#arginine": {
+  "item": "ccbd74bd85bb47a7",
+  "reading": "fe4c676435b3e310"
+ },
+ "meng-2019-nameko/sawdust-amino-acids#proline": {
+  "item": "12283fd0dd8e2ae2",
+  "reading": "964ee167c579bb97"
+ },
+ "meng-2019-nameko/sawdust-amino-acids#total_essential": {
+  "item": "9aafa7e44c72bffd",
+  "reading": "b6680b67539f4181"
+ },
+ "meng-2019-nameko/sawdust-amino-acids#total": {
+  "item": "e937226e312eb6cc",
+  "reading": "51d014d598c84f4f"
+ },
+ "meng-2019-nameko/sawdust-size#cap_diameter": {
+  "item": "bff1bbf7edf4b1d1",
+  "reading": "598761c35cb9b867"
+ },
+ "meng-2019-nameko/sawdust-size#cap_thickness": {
+  "item": "d08bbeb0a574a25a",
+  "reading": "ddf14f6cf8b46fb5"
+ },
+ "meng-2019-nameko/sawdust-size#stem_length": {
+  "item": "2b59dcacea3b2492",
+  "reading": "2d980141aabbf6ed"
+ },
+ "meng-2019-nameko/sawdust-size#stem_diameter": {
+  "item": "c235edebb6e1b357",
+  "reading": "3fc3241e38900b6d"
+ },
+ "meng-2019-nameko/strain": {
+  "item": "7c4cd418c7930328",
+  "reading": "f34e53ad17f4957d"
+ },
+ "meng-2019-nameko/mucus": {
+  "item": "bb5c45b4689d88ff",
+  "reading": "85b148df827433f2"
+ },
+ "meng-2019-nameko/metals": {
+  "item": "d30a088f3bfb7e84",
+  "reading": "a5a724dd85c6fd3a"
+ },
+ "meng-2026-nameko/fruiting-body#protein": {
+  "item": "f5ee82f80f93cc86",
+  "reading": "2bc6d0178514ba2d"
+ },
+ "meng-2026-nameko/precook": {
+  "item": "f3614cd84dfe10d5",
+  "reading": "32acde598f37c097"
+ },
+ "meng-2026-nameko/liquid-viscosity": {
+  "item": "37ed9bcd9320fe00",
+  "reading": "8cfa420e82603902"
+ },
+ "mext-08020/raw#energy": {
+  "item": "cfb55a2ea24d5b3f",
+  "reading": "6590fb27796fc78a"
+ },
+ "mext-08020/raw#moisture": {
+  "item": "baa7e102a4e0b31e",
+  "reading": "ae25b8b3e9b9633c"
+ },
+ "mext-08020/raw#protein": {
+  "item": "1e4291030269592d",
+  "reading": "0977cbb6d1e404cb"
+ },
+ "mext-08020/raw#fat": {
+  "item": "0745b7aebb4fda31",
+  "reading": "fcbdd64881117982"
+ },
+ "mext-08020/raw#fibre": {
+  "item": "5813effc7b9cbeb0",
+  "reading": "cdbd226a81d26229"
+ },
+ "mext-08020/raw#carbohydrate": {
+  "item": "7cd0abffb9408787",
+  "reading": "46f5d5ffb09f0de9"
+ },
+ "mext-08020/raw#ash": {
+  "item": "eb82a4e7a3bed19e",
+  "reading": "1aee5b3b9531fea0"
+ },
+ "mext-08020/raw#sodium": {
+  "item": "5fb3ddeb2b4c5c47",
+  "reading": "df2328411f27ff9c"
+ },
+ "mext-08020/raw#potassium": {
+  "item": "6fe3940fc398ae77",
+  "reading": "94c969ea2b389b96"
+ },
+ "mext-08020/raw#calcium": {
+  "item": "c15e90d6a9196621",
+  "reading": "0384c3aadd91ecb0"
+ },
+ "mext-08020/raw#magnesium": {
+  "item": "2c470059604cc068",
+  "reading": "5a4965caf5cf7194"
+ },
+ "mext-08020/raw#phosphorus": {
+  "item": "6ce9e110010042e2",
+  "reading": "abf825bb490a528a"
+ },
+ "mext-08020/raw#iron": {
+  "item": "50d4840dcc36e0ec",
+  "reading": "ff214a61befdf760"
+ },
+ "mext-08020/raw#zinc": {
+  "item": "467f97a67410e005",
+  "reading": "f0e3a60a1ee6bad0"
+ },
+ "mext-08020/raw#riboflavin": {
+  "item": "a5d1d538e72dc3f9",
+  "reading": "f59d45037131792b"
+ },
+ "mext-08020/raw#niacin": {
+  "item": "20aaa4be784a3ec2",
+  "reading": "90457000792dda6d"
+ },
+ "mext-08020/raw#folate": {
+  "item": "bd4476628904bb82",
+  "reading": "cff5678e2da3bf02"
+ },
+ "mext-08020/raw-amino-acids#isoleucine": {
+  "item": "0567730a8005ae6d",
+  "reading": "94613497f281e35f"
+ },
+ "mext-08020/raw-amino-acids#leucine": {
+  "item": "2fe511f7f36269bd",
+  "reading": "88d8021a29fc1120"
+ },
+ "mext-08020/raw-amino-acids#lysine": {
+  "item": "9dccefa00b5457c2",
+  "reading": "f42addcf79a8036a"
+ },
+ "mext-08020/raw-amino-acids#methionine": {
+  "item": "a68486a2bfef769f",
+  "reading": "a341312344aba0fe"
+ },
+ "mext-08020/raw-amino-acids#cysteine": {
+  "item": "8e7361f26f63e449",
+  "reading": "92d5000578ff935b"
+ },
+ "mext-08020/raw-amino-acids#phenylalanine": {
+  "item": "4255f73d811797f2",
+  "reading": "63e2e52e2f527897"
+ },
+ "mext-08020/raw-amino-acids#tyrosine": {
+  "item": "d16aa2b6bafaa57d",
+  "reading": "ea24ebd43ecbe04e"
+ },
+ "mext-08020/raw-amino-acids#threonine": {
+  "item": "1de998cadd7c8da8",
+  "reading": "877b5543447b117a"
+ },
+ "mext-08020/raw-amino-acids#tryptophan": {
+  "item": "a9cd6588c5c19cf3",
+  "reading": "afc51e825fb5d352"
+ },
+ "mext-08020/raw-amino-acids#valine": {
+  "item": "687165fb7a3fe420",
+  "reading": "c3874e1e4e1401f8"
+ },
+ "mext-08020/raw-amino-acids#histidine": {
+  "item": "7c84db08c476d1ca",
+  "reading": "2fbceebcbb1ca430"
+ },
+ "mext-08020/raw-amino-acids#arginine": {
+  "item": "381a7b8512a32cc7",
+  "reading": "01566a4606cd2284"
+ },
+ "mext-08020/raw-amino-acids#alanine": {
+  "item": "8cd28328361aff15",
+  "reading": "3ba2c75a67763fe8"
+ },
+ "mext-08020/raw-amino-acids#aspartic_acid": {
+  "item": "50b2710060003f26",
+  "reading": "efa610c569eaac68"
+ },
+ "mext-08020/raw-amino-acids#glutamic_acid": {
+  "item": "c374a42868ecf85a",
+  "reading": "89da5c941fe324f6"
+ },
+ "mext-08020/raw-amino-acids#glycine": {
+  "item": "83785586c80b0168",
+  "reading": "9c34d9664df3e0c2"
+ },
+ "mext-08020/raw-amino-acids#proline": {
+  "item": "4771b42966a88a98",
+  "reading": "d724ca9d236c13f4"
+ },
+ "mext-08020/raw-amino-acids#serine": {
+  "item": "5b147cc1f7f85d1e",
+  "reading": "6ee0bed90eeadc2d"
+ },
+ "mext-08020/per-g-protein#isoleucine": {
+  "item": "b40a4210765b68ea",
+  "reading": "d32daeb363c7de05"
+ },
+ "mext-08020/per-g-protein#leucine": {
+  "item": "50d18803468c4602",
+  "reading": "697303a26567f87d"
+ },
+ "mext-08020/per-g-protein#lysine": {
+  "item": "e3750378dc61c21f",
+  "reading": "d7fccda4d74954d2"
+ },
+ "mext-08020/per-g-protein#methionine": {
+  "item": "716e1d75d23aae16",
+  "reading": "5174257707a170ad"
+ },
+ "mext-08020/per-g-protein#cysteine": {
+  "item": "d0c1990b9771b5da",
+  "reading": "11da0209c3ec6828"
+ },
+ "mext-08020/per-g-protein#phenylalanine": {
+  "item": "2123990283b57ddc",
+  "reading": "700ec86d83abafe8"
+ },
+ "mext-08020/per-g-protein#tyrosine": {
+  "item": "7afec2936602bb47",
+  "reading": "840d98a1222b9d0d"
+ },
+ "mext-08020/per-g-protein#threonine": {
+  "item": "968a0877cde5b772",
+  "reading": "432001f0013c3ac5"
+ },
+ "mext-08020/per-g-protein#tryptophan": {
+  "item": "491de60a98976a43",
+  "reading": "b96c111bb591fa5d"
+ },
+ "mext-08020/per-g-protein#valine": {
+  "item": "27b4554629aea96f",
+  "reading": "26936a6e3916b4c8"
+ },
+ "mext-08020/per-g-protein#histidine": {
+  "item": "194a54b992a96f6b",
+  "reading": "b6542d1c5640ac83"
+ },
+ "mext-08020/per-g-protein#arginine": {
+  "item": "0e9c93c574f9f7e5",
+  "reading": "5e70e53e73c0cf81"
+ },
+ "mext-08020/per-g-protein#alanine": {
+  "item": "3f7faf7995351df9",
+  "reading": "2ce0407f00803209"
+ },
+ "mext-08020/per-g-protein#aspartic_acid": {
+  "item": "7b3ac09ce9b6fe8c",
+  "reading": "1e2f90c695d0eb3a"
+ },
+ "mext-08020/per-g-protein#glutamic_acid": {
+  "item": "7b02ba98b09164b5",
+  "reading": "60abebc794b1fcdc"
+ },
+ "mext-08020/per-g-protein#glycine": {
+  "item": "2b93fe572ef0adf6",
+  "reading": "bf151568e2ead6e0"
+ },
+ "mext-08020/per-g-protein#proline": {
+  "item": "4ca69b03cdaf7f65",
+  "reading": "37e651c7d7b90fd9"
+ },
+ "mext-08020/per-g-protein#serine": {
+  "item": "2b99582d230cabe7",
+  "reading": "6e3a6ed58b83418e"
+ },
+ "mext-08020/per-g-crude-protein#isoleucine": {
+  "item": "439943224d6f2745",
+  "reading": "fba40eeaf70bfbb7"
+ },
+ "mext-08020/per-g-crude-protein#leucine": {
+  "item": "e9acbcd850efe36f",
+  "reading": "e30dee11569fdc1b"
+ },
+ "mext-08020/per-g-crude-protein#lysine": {
+  "item": "adac33c4b6e85b70",
+  "reading": "fd180cdad4c2a81e"
+ },
+ "mext-08020/per-g-crude-protein#methionine": {
+  "item": "e0987b28a5cd832b",
+  "reading": "3a53692267339bce"
+ },
+ "mext-08020/per-g-crude-protein#cysteine": {
+  "item": "1da59ca2ba37f1ff",
+  "reading": "afb95b9d2ed15f0f"
+ },
+ "mext-08020/per-g-crude-protein#phenylalanine": {
+  "item": "dcb451ffc8e31478",
+  "reading": "079418ba72257312"
+ },
+ "mext-08020/per-g-crude-protein#tyrosine": {
+  "item": "ac00f251ad0d8aeb",
+  "reading": "42abaae16167a29b"
+ },
+ "mext-08020/per-g-crude-protein#threonine": {
+  "item": "8440792db829cc1f",
+  "reading": "d09e62c049060541"
+ },
+ "mext-08020/per-g-crude-protein#tryptophan": {
+  "item": "9361c554ca26bc8a",
+  "reading": "2a55b209be94e258"
+ },
+ "mext-08020/per-g-crude-protein#valine": {
+  "item": "e50fbb8ef28084a3",
+  "reading": "5ccdef7b2f1af5f8"
+ },
+ "mext-08020/per-g-crude-protein#histidine": {
+  "item": "40246691e8123cf3",
+  "reading": "01243f7ea9be81b4"
+ },
+ "mext-08020/per-g-crude-protein#arginine": {
+  "item": "32226a7e6125af64",
+  "reading": "c3562820612033c2"
+ },
+ "mext-08020/per-g-crude-protein#alanine": {
+  "item": "50d063eae8984055",
+  "reading": "1fcf1ce3c0625a30"
+ },
+ "mext-08020/per-g-crude-protein#aspartic_acid": {
+  "item": "ed2ad945fbe9a321",
+  "reading": "78478c68b5d635d6"
+ },
+ "mext-08020/per-g-crude-protein#glutamic_acid": {
+  "item": "b3e1943841a1bebd",
+  "reading": "a881625a0b08e9b2"
+ },
+ "mext-08020/per-g-crude-protein#glycine": {
+  "item": "8f92b2ed41d66aea",
+  "reading": "39477bd7990e9693"
+ },
+ "mext-08020/per-g-crude-protein#proline": {
+  "item": "04e9a599e26b2874",
+  "reading": "b20c9eb39943bfe1"
+ },
+ "mext-08020/per-g-crude-protein#serine": {
+  "item": "c747cf8d3c64957a",
+  "reading": "f1c75d12bb2888c8"
+ },
+ "mext-08022/canned#energy": {
+  "item": "f48d6bc0ab6c3c03",
+  "reading": "3f66880e635688b4"
+ },
+ "mext-08022/canned#moisture": {
+  "item": "546b28c58eb205b6",
+  "reading": "032f5095458af71d"
+ },
+ "mext-08022/canned#protein": {
+  "item": "457eadfb9f0297eb",
+  "reading": "f270535626be8ecd"
+ },
+ "mext-08022/canned#fat": {
+  "item": "60ea266c6652e258",
+  "reading": "a20adc4f70e07356"
+ },
+ "mext-08022/canned#fibre": {
+  "item": "d0e2eaa216d821a3",
+  "reading": "45fe30df4dc94b78"
+ },
+ "mext-08022/canned#carbohydrate": {
+  "item": "d77c33f12d20beef",
+  "reading": "c6864507fa906557"
+ },
+ "mext-08022/canned#ash": {
+  "item": "841fa768850492e4",
+  "reading": "40d8b4ef3857555f"
+ },
+ "mext-08022/canned#sodium": {
+  "item": "7051e820eb9cdcd9",
+  "reading": "a7568e1d58bb4b70"
+ },
+ "mext-08022/canned#potassium": {
+  "item": "430271b68026544d",
+  "reading": "7aa2f26fa9bc31fb"
+ },
+ "mext-08022/canned#calcium": {
+  "item": "ad7fa63351eb1145",
+  "reading": "4e4045ed3fef37a7"
+ },
+ "mext-08022/canned#magnesium": {
+  "item": "bd46eaba86e69320",
+  "reading": "74583268b2f98a2a"
+ },
+ "mext-08022/canned#phosphorus": {
+  "item": "1622886c11b52242",
+  "reading": "05d4fd8a2f43b853"
+ },
+ "mext-08022/canned#iron": {
+  "item": "2f3f5565171e3b08",
+  "reading": "5165855bc78231e1"
+ },
+ "mext-08022/canned#zinc": {
+  "item": "78b47868eabd7259",
+  "reading": "f0e3a60a1ee6bad0"
+ },
+ "mext-08022/canned#riboflavin": {
+  "item": "f2ea4e06ab553ba5",
+  "reading": "7473ecc1f83408cd"
+ },
+ "mext-08022/canned#niacin": {
+  "item": "144e9c344756815d",
+  "reading": "59437c8e27890b02"
+ },
+ "mext-08022/canned#folate": {
+  "item": "7e772b462c179f46",
+  "reading": "04356ed9f83278db"
+ },
+ "ncbi-1538424/name": {
+  "item": "702ec99aadb93da5",
+  "reading": "08ef7867e5f89181"
+ },
+ "ncbi-1538424/synonym": {
+  "item": "a68798b16c8ea60a",
+  "reading": "e01bc14cd760e9a9"
+ },
+ "ncbi-1538424/kingdom": {
+  "item": "6c42f8d40a875659",
+  "reading": "d899e74a316f05af"
+ },
+ "ncbi-1538424/phylum": {
+  "item": "11eb49d997c7f090",
+  "reading": "7e2bb49479945773"
+ },
+ "ncbi-1538424/class": {
+  "item": "12585cf10a3cca30",
+  "reading": "2ff65d92cdca3281"
+ },
+ "ncbi-1538424/order": {
+  "item": "9adb55086631c742",
+  "reading": "852647b788796e05"
+ },
+ "ncbi-1538424/family": {
+  "item": "c80c4bd965f47e2c",
+  "reading": "653ec628ec21b0a3"
+ },
+ "ncbi-1538424/genus": {
+  "item": "d16d768e99221ca3",
+  "reading": "d199455357cdc3dc"
+ },
+ "neda-2008/fruiting-body#cap_diameter": {
+  "item": "faece5ed7551fa23",
+  "reading": "d219d289aac93b15"
+ },
+ "neda-2008/fruiting-body#stem_length": {
+  "item": "60d8cebed657064a",
+  "reading": "11c622282450ec4f"
+ },
+ "neda-2008/fruiting-body#stem_diameter": {
+  "item": "894e694cd5afbd0a",
+  "reading": "8a9be9784208a8ed"
+ },
+ "neda-2008/fruiting-body#spore_length": {
+  "item": "dfeaa4dcfaa8f6a6",
+  "reading": "0b79cc6abcea2822"
+ },
+ "neda-2008/fruiting-body#spore_width": {
+  "item": "3a60cbd01bcdd767",
+  "reading": "09e7e0dd59ec7be1"
+ },
+ "neda-2008/name": {
+  "item": "c718ab57dd66bbcf",
+  "reading": "05c7f49ad9861f2f"
+ },
+ "neda-2008/synonym": {
+  "item": "9887f15de94bfb61",
+  "reading": "bfe586c21a00ca0a"
+ },
+ "neda-2008/common-name": {
+  "item": "c7d00500bdfc8fb3",
+  "reading": "6584f79c9f2cd00d"
+ },
+ "neda-2008/cap": {
+  "item": "4557d80906dce35c",
+  "reading": "96c04b2f068e7222"
+ }
+}

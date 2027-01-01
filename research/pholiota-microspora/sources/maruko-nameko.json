@@ -1,0 +1,36 @@
+{
+ "source": {
+  "id": "maruko-nameko",
+  "kind": "product_page",
+  "authors": "Maruko Foods (マルコーフーズ株式会社)",
+  "year": 2027,
+  "title": "山形県庄内産水煮なめこ (boiled nameko from Shonai, Yamagata)",
+  "venue": "Company product page, read 2027-01-01",
+  "doi": null,
+  "url": "https://www.maruko-f.co.jp/products/nameko.html",
+  "access": "full_text",
+  "read_at": "https://www.maruko-f.co.jp/products/nameko.html",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "maruko-nameko/boiled",
+   "field": "product",
+   "value": "Boiled nameko from Yamagata in 1.3 kg packs for business customers; nameko is the only ingredient listed. The page gives no Latin name",
+   "record": {
+    "company": "Maruko Foods",
+    "product_type": "boiled nameko mushrooms, ready to eat",
+    "date_read": "2027-01-01"
+   },
+   "quote": "山形県庄内産のなめこを使用した水煮です。開封後すぐにお召し上がりいただけます。 … 規格・入数1.3kg（固形量1kg）×8 産地国産 原材料名なめこ 配合割合ー アレルギーー",
+   "locator": "Product description and specification"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Nutrition label on the page",
+   "why": "The company marks the values as a guide, and product pages are not a source for measurements"
+  }
+ ]
+}

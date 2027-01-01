@@ -1,0 +1,97 @@
+{
+ "source": {
+  "id": "gbif-5237434",
+  "kind": "taxonomy_db",
+  "authors": "GBIF Secretariat",
+  "year": 2023,
+  "title": "Tremella fuciformis Berk., GBIF Backbone Taxonomy",
+  "venue": "GBIF species record 5237434, interpreted 2023-08-22",
+  "doi": null,
+  "url": "https://www.gbif.org/species/5237434",
+  "access": "full_text",
+  "read_at": "https://api.gbif.org/v1/species/5237434",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "gbif-5237434/name",
+   "field": "accepted_name",
+   "value": "Tremella fuciformis Berk.",
+   "record": {
+    "authority": "Berk."
+   },
+   "quote": "\"scientificName\":\"Tremella fuciformis Berk.\"",
+   "locator": "Fields scientificName, authorship and taxonomicStatus"
+  },
+  {
+   "id": "gbif-5237434/common-name",
+   "field": "common_name",
+   "value": "Silver ear",
+   "record": {},
+   "quote": "\"vernacularName\":\"Silver ear\"",
+   "locator": "Field vernacularName"
+  },
+  {
+   "id": "gbif-5237434/kingdom",
+   "field": "lineage",
+   "value": "Fungi",
+   "record": {
+    "rank": "kingdom"
+   },
+   "quote": "\"kingdom\":\"Fungi\"",
+   "locator": "Field kingdom"
+  },
+  {
+   "id": "gbif-5237434/phylum",
+   "field": "lineage",
+   "value": "Basidiomycota",
+   "record": {
+    "rank": "phylum"
+   },
+   "quote": "\"phylum\":\"Basidiomycota\"",
+   "locator": "Field phylum"
+  },
+  {
+   "id": "gbif-5237434/class",
+   "field": "lineage",
+   "value": "Tremellomycetes",
+   "record": {
+    "rank": "class"
+   },
+   "quote": "\"class\":\"Tremellomycetes\"",
+   "locator": "Field class"
+  },
+  {
+   "id": "gbif-5237434/order",
+   "field": "lineage",
+   "value": "Tremellales",
+   "record": {
+    "rank": "order"
+   },
+   "quote": "\"order\":\"Tremellales\"",
+   "locator": "Field order"
+  },
+  {
+   "id": "gbif-5237434/family",
+   "field": "lineage",
+   "value": "Tremellaceae",
+   "record": {
+    "rank": "family"
+   },
+   "quote": "\"family\":\"Tremellaceae\"",
+   "locator": "Field family"
+  },
+  {
+   "id": "gbif-5237434/genus",
+   "field": "lineage",
+   "value": "Tremella",
+   "record": {
+    "rank": "genus"
+   },
+   "quote": "\"genus\":\"Tremella\"",
+   "locator": "Field genus"
+  }
+ ],
+ "rejected": []
+}

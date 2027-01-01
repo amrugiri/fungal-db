@@ -1,0 +1,198 @@
+{
+  "reader": "verifier (second reader)",
+  "read_at": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10137464",
+  "sets": {
+    "zheng-2023-tremella/boiled-1min": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "stem removed, cut in 3 cm pieces, blanched in boiling water 1:10 (w:v) for 1 min",
+        "panel_size": "10",
+        "panel_type": "professionally trained panelists (five male and five female)",
+        "scale_min": "1",
+        "scale_max": "20",
+        "scale_words": "20 = very desirable, 1 = very undesirable",
+        "comparison_samples": "BWB, ULTB and HTS, each at 1, 1.5, 2, 2.5 and 3 min"
+      },
+      "rows": {
+        "color": {
+          "value": 15.8,
+          "unit": "",
+          "sd": 0.42,
+          "quote": "Color | 1 min, BWB | 15.80 ± 0.42"
+        },
+        "texture": {
+          "value": 15.6,
+          "unit": "",
+          "sd": 0.84,
+          "quote": "Texture | 1 min, BWB | 15.60 ± 0.84"
+        },
+        "aroma": {
+          "value": 16.2,
+          "unit": "",
+          "sd": 0.63,
+          "quote": "Aroma | 1 min, BWB | 16.20 ± 0.63"
+        },
+        "appearance": {
+          "value": 16.1,
+          "unit": "",
+          "sd": 0.99,
+          "quote": "Appearance | 1 min, BWB | 16.10 ± 0.99"
+        },
+        "flavor": {
+          "value": 16.1,
+          "unit": "",
+          "sd": 0.88,
+          "quote": "Flavor | 1 min, BWB | 16.10 ± 0.88"
+        }
+      }
+    },
+    "zheng-2023-tremella/boiled-3min": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "stem removed, cut in 3 cm pieces, blanched in boiling water 1:10 (w:v) for 3 min",
+        "panel_size": "10",
+        "panel_type": "professionally trained panelists (five male and five female)",
+        "scale_min": "1",
+        "scale_max": "20",
+        "scale_words": "20 = very desirable, 1 = very undesirable",
+        "comparison_samples": "BWB, ULTB and HTS, each at 1, 1.5, 2, 2.5 and 3 min"
+      },
+      "rows": {
+        "color": {
+          "value": 15.3,
+          "unit": "",
+          "sd": 0.67,
+          "quote": "Color | 3 min, BWB | 15.30 ± 0.67"
+        },
+        "texture": {
+          "value": 13.6,
+          "unit": "",
+          "sd": 0.84,
+          "quote": "Texture | 3 min, BWB | 13.60 ± 0.84"
+        },
+        "aroma": {
+          "value": 14.3,
+          "unit": "",
+          "sd": 0.67,
+          "quote": "Aroma | 3 min, BWB | 14.30 ± 0.67"
+        },
+        "appearance": {
+          "value": 13.5,
+          "unit": "",
+          "sd": 0.71,
+          "quote": "Appearance | 3 min, BWB | 13.50 ± 0.71"
+        },
+        "flavor": {
+          "value": 13.0,
+          "unit": "",
+          "sd": 0.47,
+          "quote": "Flavor | 3 min, BWB | 13.00 ± 0.47"
+        }
+      }
+    },
+    "zheng-2023-tremella/ultrasound-2min": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "stem removed, cut in 3 cm pieces, ultrasonic bath (40 kHz, 300 W, 70 °C) 1:10 (w:v) for 2 min",
+        "panel_size": "10",
+        "panel_type": "professionally trained panelists (five male and five female)",
+        "scale_min": "1",
+        "scale_max": "20",
+        "scale_words": "20 = very desirable, 1 = very undesirable",
+        "comparison_samples": "BWB, ULTB and HTS, each at 1, 1.5, 2, 2.5 and 3 min"
+      },
+      "rows": {
+        "color": {
+          "value": 16.7,
+          "unit": "",
+          "sd": 0.82,
+          "quote": "Color | 2 min, ULTB | 16.70 ± 0.82"
+        },
+        "texture": {
+          "value": 17.8,
+          "unit": "",
+          "sd": 0.79,
+          "quote": "Texture | 2 min, ULTB | 17.80 ± 0.79"
+        },
+        "aroma": {
+          "value": 17.9,
+          "unit": "",
+          "sd": 0.74,
+          "quote": "Aroma | 2 min, ULTB | 17.90 ± 0.74"
+        },
+        "appearance": {
+          "value": 17.5,
+          "unit": "",
+          "sd": 0.97,
+          "quote": "Appearance | 2 min, ULTB | 17.50 ± 0.97"
+        },
+        "flavor": {
+          "value": 17.1,
+          "unit": "",
+          "sd": 0.57,
+          "quote": "Flavor | 2 min, ULTB | 17.10 ± 0.57"
+        }
+      }
+    },
+    "zheng-2023-tremella/steam-1min": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "stem removed, cut in 3 cm pieces, laid flat in a tray and blanched by water vapor for 1 min",
+        "panel_size": "10",
+        "panel_type": "professionally trained panelists (five male and five female)",
+        "scale_min": "1",
+        "scale_max": "20",
+        "scale_words": "20 = very desirable, 1 = very undesirable",
+        "comparison_samples": "BWB, ULTB and HTS, each at 1, 1.5, 2, 2.5 and 3 min"
+      },
+      "rows": {
+        "color": {
+          "value": 14.9,
+          "unit": "",
+          "sd": 0.57,
+          "quote": "Color | 1 min, HTS | 14.90 ± 0.57"
+        },
+        "texture": {
+          "value": 16.6,
+          "unit": "",
+          "sd": 0.97,
+          "quote": "Texture | 1 min, HTS | 16.60 ± 0.97"
+        },
+        "aroma": {
+          "value": 16.7,
+          "unit": "",
+          "sd": 0.48,
+          "quote": "Aroma | 1 min, HTS | 16.70 ± 0.48"
+        },
+        "appearance": {
+          "value": 17.3,
+          "unit": "",
+          "sd": 0.48,
+          "quote": "Appearance | 1 min, HTS | 17.30 ± 0.48"
+        },
+        "flavor": {
+          "value": 16.7,
+          "unit": "",
+          "sd": 0.67,
+          "quote": "Flavor | 1 min, HTS | 16.70 ± 0.67"
+        }
+      }
+    }
+  },
+  "facts": {
+    "zheng-2023-tremella/boiling-softens": {
+      "found": true,
+      "value": "The textural properties (firmness, cohesiveness, viscosity, consistency) of the boiling-water group decreased rapidly with increasing time",
+      "record": {
+        "material": "fruiting body cut into 3 cm pieces, blanched in boiling water, homogenized before the test",
+        "how_judged": "instrument: TA.XT Texture Analyzer with a P/36R probe"
+      },
+      "quote": "The textural properties of the BWB group decreased rapidly with increasing time.",
+      "agrees": true
+    }
+  }
+}

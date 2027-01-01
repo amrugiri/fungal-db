@@ -1,0 +1,91 @@
+{
+  "rejected": {
+    "gang-2013-nameko/fruiting-body-score": "The FAO/WHO target of 35 and the egg value of 55 are for methionine and cysteine together, but the paper sets methionine alone against them because it found no cysteine, so the score, the index and the biological value built on them come out too low.",
+    "gang-2013-nameko/mycelium-score": "The FAO/WHO target of 35 and the egg value of 55 are for methionine and cysteine together, but the paper sets methionine alone against them because it found no cysteine, so the score, the index and the biological value built on them come out too low.",
+    "gang-2013-nameko/limiting": "The order is not shown: methionine alone was set against a target for methionine and cysteine together, and the paper found no cysteine and no tryptophan.",
+    "meng-2019-nameko/sawdust-amino-acids#methionine": "Not believable: 1.57% would make methionine the second largest amino acid in the mushroom. Gang 2013 prints 0.18% for nameko, and in the Japanese food table it is among the smallest. The paper does not explain it.",
+    "meng-2026-nameko/protein-loss": "The percentages only divide the amount in a gram of dried liquid by the amount in a gram of dried mushroom, so they do not show how much moved into the water; by the same sum, glutamic acid would be almost 800%.",
+    "kouyama-2015/frozen-texture": "The paper's own graph does not support it: hardness never differed significantly and was scored slightly higher after freezing in two of three trials, and liking of the bite rose significantly in only one."
+  },
+  "cautions": {
+    "meng-2019-nameko/sawdust-amino-acids": {
+      "note": "Both printed totals still include a methionine value we rejected as not believable; threonine and serine are far below two other sources, and tryptophan and cysteine are missing."
+    },
+    "meng-2019-nameko/metals": {
+      "note": "Amounts in dried mushroom; lead reached 3.64 mg/kg when nameko was grown on corn stalks without sawdust, so test your own supply."
+    },
+    "gang-2013-nameko/fruiting-body-protein": {
+      "note": "Tryptophan and cysteine are missing, and the paper does not say which factor its protein figure uses."
+    },
+    "gang-2013-nameko/mycelium-protein": {
+      "note": "Tryptophan and cysteine are missing, and the paper does not say which factor its protein figure uses."
+    },
+    "mext-08020/raw": {
+      "note": "Protein is nitrogen × 6.25; counted from its amino acids, the same table gives only 1.0 g."
+    },
+    "mext-08020/per-g-protein": {
+      "note": "Per gram of protein counted from amino acids, so these look nearly twice as high as figures per gram of ordinary crude protein."
+    },
+    "meng-2026-nameko/liquid-viscosity": {
+      "note": "The paper does not give the temperature or test settings, or say whether the liquid had been concentrated first."
+    },
+    "liu-2014-nameko/ice-cream": {
+      "note": "A dairy ice cream with 4% purée, which is mostly water, used as a thickener and not as a protein source.",
+      "ladder": false
+    },
+    "liu-2014-nameko/mix-viscosity": {
+      "note": "The paper's graph shows a rise of only about 5%, with no significance test."
+    },
+    "kouyama-2015/frozen-flavour": {
+      "note": "In the third trial the paper's graph shows more bitterness after freezing, while its text says less."
+    },
+    "neda-2008/name": {
+      "note": "Based on appearance, not DNA; the GBIF database still lists P. microspora and P. nameko as two species."
+    },
+    "maruko-nameko/boiled": {
+      "note": "Plain boiled mushrooms, not a protein food or a meat substitute.",
+      "ladder": false
+    },
+    "atcc-42262/strain": {
+      "note": "Sold for laboratory research only, not for food, and commercial use needs a licence from ATCC."
+    },
+    "kouyama-2015/heated-1": {
+      "note": "Counted with the cooking water; the three purchases in this study differ up to three-fold, so do not rely on one."
+    },
+    "kouyama-2015/heated-2": {
+      "note": "Counted with the cooking water; the three purchases in this study differ up to three-fold, so do not rely on one."
+    },
+    "kouyama-2015/heated-3": {
+      "note": "Counted with the cooking water; the three purchases in this study differ up to three-fold, so do not rely on one."
+    },
+    "kouyama-2015/frozen-heated-1": {
+      "note": "Counted with the cooking water; the three purchases in this study differ up to three-fold, so do not rely on one."
+    },
+    "kouyama-2015/frozen-heated-2": {
+      "note": "Counted with the cooking water; the three purchases in this study differ up to three-fold, so do not rely on one."
+    },
+    "kouyama-2015/frozen-heated-3": {
+      "note": "Counted with the cooking water; the three purchases in this study differ up to three-fold, so do not rely on one."
+    },
+    "mext-08020/per-g-crude-protein": {
+      "note": "Per gram of protein counted as nitrogen × 6.25, the usual way; part of that nitrogen is not protein."
+    }
+  },
+  "notes": [
+    "NAME: accepted as P. microspora. Neda 2008 compared the 1850 type from Darjeeling with Japanese nameko by eye and microscope, without DNA, and found one species; NCBI, the EU catalogue, the Japanese food table and hirao-2022 follow it. GBIF keeps both names as accepted (9751347 and 2534290). Papers printing P. nameko stay, because it is the accepted synonym.",
+    "BASIS, meng-2019-nameko: accepted as dry_weight. Section 2.4.1 says the mushrooms were dried at 60 °C to constant weight, powdered and sampled for chemical analysis; 2.4.2 says dried powder for the amino acids. Section 2.4.3 does not repeat it for the minerals, so their basis rests on 2.4.1. Moisture is the fresh mushroom, rightly in its own set.",
+    "BASIS, meng-2026-nameko/fruiting-body: accepted as dry_weight. The methods say freeze-dried powder was studied, and the note to Table 1 says free amino acids are on a dry matter basis. The protein sentence itself prints only mg/g, and no leftover moisture is reported.",
+    "meng-2026-nameko/protein-loss: 84.42 / 205 is 41.2% and 10.37 / 12.31 is 84.2%, so the percentages are ratios of concentrations. In Table 1 glutamic acid is 0.15 mg/g in the mushroom and 1.17 mg/g in the liquid powder. No yield of powder is given, so the true loss cannot be known. The paper also calls a liquid with 9252 ppm dissolved solids lower than tap water, so its discussion needs care.",
+    "DISAGREEMENT, amino acids: per gram of crude protein the Japanese table (its Table 05, mext-08020/per-g-crude-protein) gives leucine 56, lysine 37, threonine 45, isoleucine 35 and methionine 10 mg; gang-2013 gives 50, 28, 20, 19 and 8. Both stay. Most of the gap between gang-2013 and mext-08020/per-g-protein is the protein count: the Japanese table uses a factor of 3.62 for protein from amino acids and 6.25 for crude protein.",
+    "DISAGREEMENT, meng-2019-nameko amino acids: threonine 0.17% and serine 0.05% of dry matter, against 0.44% and 0.59% in gang-2013 (basis not printed there). They stay with a caution. Methionine is high in all five columns (1.29 to 1.76%), which points to the method. Methionine was rejected for the same reason in pleurotus-ostreatus and flammulina-filiformis.",
+    "gang-2013-nameko scores: biological value is 1.09 × index − 11.7, not a feeding test. The true score cannot be worked out without cysteine. The Japanese table, which has cysteine and tryptophan, gives 19 mg sulphur amino acids and 37 mg lysine per gram of crude protein, so lysine may be as short as the sulphur amino acids. No limiting amino acid is shown for this species.",
+    "gang-2013-nameko: the amino acids add up to 10.80% against 21.80% protein in the fruiting body, but 23.35% against 24.35% in the mycelium. Much of the nitrogen in the fruiting body is therefore not protein, which explains part of the gap between the two. The PDF is the authors' version dated 2013-04-27.",
+    "DISAGREEMENT, protein of the dried mushroom: 21.04% (meng-2019, factor not stated) and 205 mg/g (meng-2026, factor 6.25). They agree closely.",
+    "kouyama-2015: Figure 3 was read for this review. Smell was significantly stronger in all three trials and overall liking significantly higher in trials 1 and 2, so the flavour fact holds. Samples carried random letters in random order. Frozen samples boiled 13 minutes, fresh ones 11.",
+    "VISCOSITY: the format has no viscosity key, so these numbers sit in texture_note facts. They describe purée, liquid or ice cream mix, not the bite of the mushroom. A viscosity key would serve slimy species better.",
+    "liu-2014-nameko: the purée is 1 part mushroom to 3 parts water, so the ice cream holds about 1% mushroom. Figure 7 starts its axis at 800 mPa·s and shows about 835 without and 878 with nameko; the ordinary gelatin mix is about 870.",
+    "meng-2019-nameko/metals: the text says arsenic, cadmium and lead were all higher on corn stalks, but Table 6 shows lower arsenic in two of the four mixes. This is not in our fact.",
+    "LADDER: composition has proof. Tested is limited: the only food is a dairy ice cream with nameko as a thickener. Approved has none: the EU entry says the mushroom is not novel, which is not an approval, and the mycelium is not authorised. On sale is limited: plain boiled mushrooms.",
+    "THIRD READING, gang-2013-nameko: the first two readers copied the same numbers but wrote the units differently. A third blind reader gave “mg/g protein” for Table 2, as printed, and no unit for the scores. Two of three agree on “mg/g protein”, so the draft was corrected to it. The scores are rejected for another reason."
+  ]
+}

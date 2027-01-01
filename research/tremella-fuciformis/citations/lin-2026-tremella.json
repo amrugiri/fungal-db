@@ -1,0 +1,19 @@
+{
+  "id": "lin-2026-tremella",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": true,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Rechecked after the source record was corrected. Title now matches Crossref, Europe PMC and PMC ('...beyond dual genomes').",
+    "Crossref: IMA Fungus, volume 17, article number e185345, published 2026-06-15. Record 'IMA Fungus 17' matches the volume; the article number is not in the record.",
+    "Authors: Crossref lists twelve (Lin F, Chen H, Ye J, Xu H, Lin H, Cen L, Luo D, Chen X, Hu H, Wang Z, Deng Y, Deng L). The record gives the first nine then 'et al.'; the first nine are in the same order. Not a conflict, but the list is shortened.",
+    "Peer review: Crossref lists it as a journal-article in IMA Fungus and Europe PMC types it as research-article / Journal Article, so it is a peer-reviewed journal article, not a preprint, thesis or conference abstract.",
+    "Retraction check: no update-to or updated-by in Crossref, filter=updates returned 0 results. The word 'correction' in the PMC text is only the sequencing error-correction step."
+  ]
+}

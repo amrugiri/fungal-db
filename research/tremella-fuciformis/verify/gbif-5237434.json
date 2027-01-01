@@ -1,0 +1,77 @@
+{
+  "reader": "verifier (second reader)",
+  "read_at": "https://api.gbif.org/v1/species/5237434",
+  "sets": {},
+  "facts": {
+    "gbif-5237434/name": {
+      "found": true,
+      "value": "Tremella fuciformis Berk., status accepted",
+      "record": {
+        "authority": "Berk."
+      },
+      "quote": "\"scientificName\":\"Tremella fuciformis Berk.\" … \"authorship\":\"Berk.\" … \"taxonomicStatus\":\"ACCEPTED\"",
+      "agrees": true
+    },
+    "gbif-5237434/common-name": {
+      "found": true,
+      "value": "Silver ear",
+      "record": {},
+      "quote": "\"vernacularName\":\"Silver ear\"",
+      "agrees": true
+    },
+    "gbif-5237434/kingdom": {
+      "found": true,
+      "value": "Fungi",
+      "record": {
+        "rank": "kingdom"
+      },
+      "quote": "\"kingdom\":\"Fungi\"",
+      "agrees": true
+    },
+    "gbif-5237434/phylum": {
+      "found": true,
+      "value": "Basidiomycota",
+      "record": {
+        "rank": "phylum"
+      },
+      "quote": "\"phylum\":\"Basidiomycota\"",
+      "agrees": true
+    },
+    "gbif-5237434/order": {
+      "found": true,
+      "value": "Tremellales",
+      "record": {
+        "rank": "order"
+      },
+      "quote": "\"order\":\"Tremellales\"",
+      "agrees": true
+    },
+    "gbif-5237434/family": {
+      "found": true,
+      "value": "Tremellaceae",
+      "record": {
+        "rank": "family"
+      },
+      "quote": "\"family\":\"Tremellaceae\"",
+      "agrees": true
+    },
+    "gbif-5237434/genus": {
+      "found": true,
+      "value": "Tremella",
+      "record": {
+        "rank": "genus"
+      },
+      "quote": "\"genus\":\"Tremella\"",
+      "agrees": true
+    },
+    "gbif-5237434/class": {
+      "found": true,
+      "value": "Tremellomycetes",
+      "record": {
+        "rank": "class"
+      },
+      "quote": "\"class\":\"Tremellomycetes\"",
+      "agrees": true
+    }
+  }
+}

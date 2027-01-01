@@ -1,0 +1,409 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=8_08020_7",
+  "sets": {
+    "mext-08020/raw": {
+      "material": "fruiting_body",
+      "basis": "fresh_weight",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "fresh_weight",
+        "strain_or_product": "なめこ 株採り 生 (nameko, raw), food number 08020; strain not stated",
+        "protein_method": "reference nitrogen × factor; analytical method not stated on the page",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": {
+        "moisture": {
+          "value": 92.1,
+          "unit": "g/100 g",
+          "quote": "水分 92.1 g"
+        },
+        "fibre": {
+          "value": 3.4,
+          "unit": "g/100 g",
+          "quote": "食物繊維総量 3.4 g"
+        },
+        "ash": {
+          "value": 0.5,
+          "unit": "g/100 g",
+          "quote": "灰分 0.5 g"
+        },
+        "sodium": {
+          "value": 3,
+          "unit": "mg/100 g",
+          "quote": "ナトリウム 3 mg"
+        },
+        "potassium": {
+          "value": 240,
+          "unit": "mg/100 g",
+          "quote": "カリウム 240 mg"
+        },
+        "calcium": {
+          "value": 4,
+          "unit": "mg/100 g",
+          "quote": "カルシウム 4 mg"
+        },
+        "magnesium": {
+          "value": 10,
+          "unit": "mg/100 g",
+          "quote": "マグネシウム 10 mg"
+        },
+        "phosphorus": {
+          "value": 68,
+          "unit": "mg/100 g",
+          "quote": "リン 68 mg"
+        },
+        "iron": {
+          "value": 0.7,
+          "unit": "mg/100 g",
+          "quote": "鉄 0.7 mg"
+        },
+        "zinc": {
+          "value": 0.5,
+          "unit": "mg/100 g",
+          "quote": "亜鉛 0.5 mg"
+        },
+        "riboflavin": {
+          "value": 0.12,
+          "unit": "mg/100 g",
+          "quote": "ビタミンB2 0.12 mg"
+        },
+        "niacin": {
+          "value": 5.3,
+          "unit": "mg/100 g",
+          "quote": "ナイアシン 5.3 mg"
+        },
+        "folate": {
+          "value": 60,
+          "unit": "μg/100 g",
+          "quote": "葉酸 60 μg"
+        },
+        "protein": {
+          "value": 1.8,
+          "unit": "g/100 g",
+          "quote": "たんぱく質 1.8 g"
+        },
+        "fat": {
+          "value": 0.2,
+          "unit": "g/100 g",
+          "quote": "脂質 0.2 g"
+        },
+        "carbohydrate": {
+          "value": 5.4,
+          "unit": "g/100 g",
+          "quote": "炭水化物 5.4 g"
+        },
+        "energy": {
+          "value": 21,
+          "unit": "kcal/100 g",
+          "quote": "エネルギー 21 kcal"
+        }
+      }
+    },
+    "mext-08020/raw-amino-acids": {
+      "material": "fruiting_body",
+      "basis": "fresh_weight",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "fresh_weight",
+        "strain_or_product": "なめこ 株採り 生 (nameko, raw), food number 08020; strain not stated",
+        "hydrolysis_method": "not stated"
+      },
+      "rows": {
+        "isoleucine": {
+          "value": 62,
+          "unit": "mg/100 g",
+          "quote": "イソロイシン 62 mg"
+        },
+        "leucine": {
+          "value": 98,
+          "unit": "mg/100 g",
+          "quote": "ロイシン 98 mg"
+        },
+        "lysine": {
+          "value": 66,
+          "unit": "mg/100 g",
+          "quote": "リシン(リジン) 66 mg"
+        },
+        "methionine": {
+          "value": 18,
+          "unit": "mg/100 g",
+          "quote": "メチオニン 18 mg"
+        },
+        "cysteine": {
+          "value": 15,
+          "unit": "mg/100 g",
+          "quote": "シスチン 15 mg"
+        },
+        "phenylalanine": {
+          "value": 38,
+          "unit": "mg/100 g",
+          "quote": "フェニルアラニン 38 mg"
+        },
+        "tyrosine": {
+          "value": 20,
+          "unit": "mg/100 g",
+          "quote": "チロシン 20 mg"
+        },
+        "threonine": {
+          "value": 79,
+          "unit": "mg/100 g",
+          "quote": "トレオニン(スレオニン) 79 mg"
+        },
+        "tryptophan": {
+          "value": 11,
+          "unit": "mg/100 g",
+          "quote": "トリプトファン 11 mg"
+        },
+        "valine": {
+          "value": 77,
+          "unit": "mg/100 g",
+          "quote": "バリン 77 mg"
+        },
+        "histidine": {
+          "value": 36,
+          "unit": "mg/100 g",
+          "quote": "ヒスチジン 36 mg"
+        },
+        "arginine": {
+          "value": 79,
+          "unit": "mg/100 g",
+          "quote": "アルギニン 79 mg"
+        },
+        "alanine": {
+          "value": 87,
+          "unit": "mg/100 g",
+          "quote": "アラニン 87 mg"
+        },
+        "aspartic_acid": {
+          "value": 110,
+          "unit": "mg/100 g",
+          "quote": "アスパラギン酸 110 mg"
+        },
+        "glutamic_acid": {
+          "value": 190,
+          "unit": "mg/100 g",
+          "quote": "グルタミン酸 190 mg"
+        },
+        "glycine": {
+          "value": 64,
+          "unit": "mg/100 g",
+          "quote": "グリシン 64 mg"
+        },
+        "proline": {
+          "value": 65,
+          "unit": "mg/100 g",
+          "quote": "プロリン 65 mg"
+        },
+        "serine": {
+          "value": 77,
+          "unit": "mg/100 g",
+          "quote": "セリン 77 mg"
+        }
+      }
+    },
+    "mext-08020/per-g-protein": {
+      "material": "fruiting_body",
+      "basis": "per_g_protein",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "per_g_protein",
+        "strain_or_product": "なめこ 株採り 生 (nameko, raw), food number 08020; strain not stated",
+        "hydrolysis_method": "not stated"
+      },
+      "rows": {
+        "isoleucine": {
+          "value": 61,
+          "unit": "mg/g",
+          "quote": "イソロイシン 61 mg"
+        },
+        "leucine": {
+          "value": 96,
+          "unit": "mg/g",
+          "quote": "ロイシン 96 mg"
+        },
+        "lysine": {
+          "value": 64,
+          "unit": "mg/g",
+          "quote": "リシン(リジン) 64 mg"
+        },
+        "methionine": {
+          "value": 18,
+          "unit": "mg/g",
+          "quote": "メチオニン 18 mg"
+        },
+        "cysteine": {
+          "value": 15,
+          "unit": "mg/g",
+          "quote": "シスチン 15 mg"
+        },
+        "phenylalanine": {
+          "value": 37,
+          "unit": "mg/g",
+          "quote": "フェニルアラニン 37 mg"
+        },
+        "tyrosine": {
+          "value": 19,
+          "unit": "mg/g",
+          "quote": "チロシン 19 mg"
+        },
+        "threonine": {
+          "value": 78,
+          "unit": "mg/g",
+          "quote": "トレオニン(スレオニン) 78 mg"
+        },
+        "tryptophan": {
+          "value": 11,
+          "unit": "mg/g",
+          "quote": "トリプトファン 11 mg"
+        },
+        "valine": {
+          "value": 75,
+          "unit": "mg/g",
+          "quote": "バリン 75 mg"
+        },
+        "histidine": {
+          "value": 35,
+          "unit": "mg/g",
+          "quote": "ヒスチジン 35 mg"
+        },
+        "arginine": {
+          "value": 77,
+          "unit": "mg/g",
+          "quote": "アルギニン 77 mg"
+        },
+        "alanine": {
+          "value": 85,
+          "unit": "mg/g",
+          "quote": "アラニン 85 mg"
+        },
+        "aspartic_acid": {
+          "value": 110,
+          "unit": "mg/g",
+          "quote": "アスパラギン酸 110 mg"
+        },
+        "glutamic_acid": {
+          "value": 180,
+          "unit": "mg/g",
+          "quote": "グルタミン酸 180 mg"
+        },
+        "glycine": {
+          "value": 63,
+          "unit": "mg/g",
+          "quote": "グリシン 63 mg"
+        },
+        "proline": {
+          "value": 64,
+          "unit": "mg/g",
+          "quote": "プロリン 64 mg"
+        },
+        "serine": {
+          "value": 76,
+          "unit": "mg/g",
+          "quote": "セリン 76 mg"
+        }
+      }
+    },
+    "mext-08020/per-g-crude-protein": {
+      "material": "fruiting_body",
+      "basis": "per_g_protein",
+      "record": {
+        "strain_or_product": "きのこ類/なめこ/株採り/生 (MUSHROOMS/\"Nameko\", raw), Pholiota microspora, food number 08020; strain not stated",
+        "hydrolysis_method": "not stated"
+      },
+      "rows": {
+        "isoleucine": {
+          "value": 35,
+          "unit": "mg/g",
+          "quote": "イソロイシン 35 mg"
+        },
+        "leucine": {
+          "value": 56,
+          "unit": "mg/g",
+          "quote": "ロイシン 56 mg"
+        },
+        "lysine": {
+          "value": 37,
+          "unit": "mg/g",
+          "quote": "リシン (リジン) 37 mg"
+        },
+        "methionine": {
+          "value": 10,
+          "unit": "mg/g",
+          "quote": "メチオニン 10 mg"
+        },
+        "cysteine": {
+          "value": 8.4,
+          "unit": "mg/g",
+          "quote": "シスチン 8.4 mg"
+        },
+        "phenylalanine": {
+          "value": 22,
+          "unit": "mg/g",
+          "quote": "フェニルアラニン 22 mg"
+        },
+        "tyrosine": {
+          "value": 11,
+          "unit": "mg/g",
+          "quote": "チロシン 11 mg"
+        },
+        "threonine": {
+          "value": 45,
+          "unit": "mg/g",
+          "quote": "トレオニン (スレオニン) 45 mg"
+        },
+        "tryptophan": {
+          "value": 6.4,
+          "unit": "mg/g",
+          "quote": "トリプトファン 6.4 mg"
+        },
+        "valine": {
+          "value": 44,
+          "unit": "mg/g",
+          "quote": "バリン 44 mg"
+        },
+        "histidine": {
+          "value": 20,
+          "unit": "mg/g",
+          "quote": "ヒスチジン 20 mg"
+        },
+        "arginine": {
+          "value": 45,
+          "unit": "mg/g",
+          "quote": "アルギニン 45 mg"
+        },
+        "alanine": {
+          "value": 49,
+          "unit": "mg/g",
+          "quote": "アラニン 49 mg"
+        },
+        "aspartic_acid": {
+          "value": 63,
+          "unit": "mg/g",
+          "quote": "アスパラギン酸 63 mg"
+        },
+        "glutamic_acid": {
+          "value": 110,
+          "unit": "mg/g",
+          "quote": "グルタミン酸 110 mg"
+        },
+        "glycine": {
+          "value": 36,
+          "unit": "mg/g",
+          "quote": "グリシン 36 mg"
+        },
+        "proline": {
+          "value": 37,
+          "unit": "mg/g",
+          "quote": "プロリン 37 mg"
+        },
+        "serine": {
+          "value": 44,
+          "unit": "mg/g",
+          "quote": "セリン 44 mg"
+        }
+      }
+    }
+  },
+  "facts": {}
+}

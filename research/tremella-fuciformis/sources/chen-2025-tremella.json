@@ -1,0 +1,427 @@
+{
+ "source": {
+  "id": "chen-2025-tremella",
+  "kind": "journal",
+  "authors": "Chen J, Wei L, Xie J, Zhang Y, Jia J, Chen L, Sun S",
+  "year": 2025,
+  "title": "Quality Characteristics and Metabolomics Analysis of Two New Varieties of Tremella fuciformis",
+  "venue": "Horticulturae 11(3):273",
+  "doi": "10.3390/horticulturae11030273",
+  "url": "https://doi.org/10.3390/horticulturae11030273",
+  "access": "full_text",
+  "read_at": "https://www.mdpi.com/2311-7524/11/3/273",
+  "funding": "Modern Agricultural Industrial Technology System of Edible Fungi in Fujian Province; Breeding and Industrialized Development of Edible Fungi Featured in Seed Industry Engineering in Fujian Province (zycxny2021011); Application Programme Guiding Project in Fujian Province (2024N0055)"
+ },
+ "sets": [
+  {
+   "id": "chen-2025-tremella/tyh-sd1-composition",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 2, main nutritional components of dried fruiting body",
+   "record": {
+    "strain_or_product": "TYH-SD1, a yellow variety (Fuyin Yellow Fungus)",
+    "protein_method": "GB 5009.5-2016",
+    "nitrogen_factor": "not stated"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 8.88,
+     "unit": "g/100 g",
+     "quote": "TYH-SD1 | 6.3 ± 0.18 | 8.88 ± 0.26 | 1.6 ± 0.05 | 1.3 ± 0.01 | 12.9 ± 0.39 | 7.16 ± 0.21 | 0.1 ± 0.003",
+     "sd": 0.26
+    },
+    {
+     "key": "fat",
+     "value": 1.6,
+     "unit": "g/100 g",
+     "quote": "TYH-SD1 | 6.3 ± 0.18 | 8.88 ± 0.26 | 1.6 ± 0.05 | 1.3 ± 0.01 | 12.9 ± 0.39 | 7.16 ± 0.21 | 0.1 ± 0.003",
+     "sd": 0.05
+    },
+    {
+     "key": "ash",
+     "value": 6.3,
+     "unit": "g/100 g",
+     "quote": "TYH-SD1 | 6.3 ± 0.18 | 8.88 ± 0.26 | 1.6 ± 0.05 | 1.3 ± 0.01 | 12.9 ± 0.39 | 7.16 ± 0.21 | 0.1 ± 0.003",
+     "sd": 0.18
+    },
+    {
+     "key": "riboflavin",
+     "value": 0.1,
+     "unit": "mg/100 g",
+     "quote": "TYH-SD1 | 6.3 ± 0.18 | 8.88 ± 0.26 | 1.6 ± 0.05 | 1.3 ± 0.01 | 12.9 ± 0.39 | 7.16 ± 0.21 | 0.1 ± 0.003",
+     "sd": 0.003
+    }
+   ]
+  },
+  {
+   "id": "chen-2025-tremella/twh-sd2-composition",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 2, main nutritional components of dried fruiting body",
+   "record": {
+    "strain_or_product": "TWH-SD2, a white variety (Fuyin Snow Fungus)",
+    "protein_method": "GB 5009.5-2016",
+    "nitrogen_factor": "not stated"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 8.5,
+     "unit": "g/100 g",
+     "quote": "TWH-SD2 | 6.9 ± 0.20 | 8.5 ± 0.25 | 1.6 ± 0.04 | 1.5 ± 0.01 | 19.7 ± 0.60 | 46.1 ± 1.38 | 0.08 ± 0.002",
+     "sd": 0.25
+    },
+    {
+     "key": "fat",
+     "value": 1.6,
+     "unit": "g/100 g",
+     "quote": "TWH-SD2 | 6.9 ± 0.20 | 8.5 ± 0.25 | 1.6 ± 0.04 | 1.5 ± 0.01 | 19.7 ± 0.60 | 46.1 ± 1.38 | 0.08 ± 0.002",
+     "sd": 0.04
+    },
+    {
+     "key": "ash",
+     "value": 6.9,
+     "unit": "g/100 g",
+     "quote": "TWH-SD2 | 6.9 ± 0.20 | 8.5 ± 0.25 | 1.6 ± 0.04 | 1.5 ± 0.01 | 19.7 ± 0.60 | 46.1 ± 1.38 | 0.08 ± 0.002",
+     "sd": 0.2
+    },
+    {
+     "key": "riboflavin",
+     "value": 0.08,
+     "unit": "mg/100 g",
+     "quote": "TWH-SD2 | 6.9 ± 0.20 | 8.5 ± 0.25 | 1.6 ± 0.04 | 1.5 ± 0.01 | 19.7 ± 0.60 | 46.1 ± 1.38 | 0.08 ± 0.002",
+     "sd": 0.002
+    }
+   ]
+  },
+  {
+   "id": "chen-2025-tremella/tr21-composition",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 2, main nutritional components of dried fruiting body",
+   "record": {
+    "strain_or_product": "Tr21, a yellow main cultivar used as the control",
+    "protein_method": "GB 5009.5-2016",
+    "nitrogen_factor": "not stated"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 8.77,
+     "unit": "g/100 g",
+     "quote": "Tr21 | 6.9 ± 0.20 | 8.77 ± 0.26 | 1.6 ± 0.05 | 1.7 ± 0.01 | 14.2 ± 0.43 | 10.6 ± 0.32 | 0.15 ± 0.004",
+     "sd": 0.26
+    },
+    {
+     "key": "fat",
+     "value": 1.6,
+     "unit": "g/100 g",
+     "quote": "Tr21 | 6.9 ± 0.20 | 8.77 ± 0.26 | 1.6 ± 0.05 | 1.7 ± 0.01 | 14.2 ± 0.43 | 10.6 ± 0.32 | 0.15 ± 0.004",
+     "sd": 0.05
+    },
+    {
+     "key": "ash",
+     "value": 6.9,
+     "unit": "g/100 g",
+     "quote": "Tr21 | 6.9 ± 0.20 | 8.77 ± 0.26 | 1.6 ± 0.05 | 1.7 ± 0.01 | 14.2 ± 0.43 | 10.6 ± 0.32 | 0.15 ± 0.004",
+     "sd": 0.2
+    },
+    {
+     "key": "riboflavin",
+     "value": 0.15,
+     "unit": "mg/100 g",
+     "quote": "Tr21 | 6.9 ± 0.20 | 8.77 ± 0.26 | 1.6 ± 0.05 | 1.7 ± 0.01 | 14.2 ± 0.43 | 10.6 ± 0.32 | 0.15 ± 0.004",
+     "sd": 0.004
+    }
+   ]
+  },
+  {
+   "id": "chen-2025-tremella/tr01-composition",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 2, main nutritional components of dried fruiting body",
+   "record": {
+    "strain_or_product": "Tr01, a white main cultivar used as the control",
+    "protein_method": "GB 5009.5-2016",
+    "nitrogen_factor": "not stated"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 8.96,
+     "unit": "g/100 g",
+     "quote": "Tr01 | 7.1 ± 0.21 | 8.96 ± 0.27 | 1.6 ± 0.04 | 1.6 ± 0.01 | 21.2 ± 0.64 | 21.6 ± 0.65 | 0.1 ± 0.003",
+     "sd": 0.27
+    },
+    {
+     "key": "fat",
+     "value": 1.6,
+     "unit": "g/100 g",
+     "quote": "Tr01 | 7.1 ± 0.21 | 8.96 ± 0.27 | 1.6 ± 0.04 | 1.6 ± 0.01 | 21.2 ± 0.64 | 21.6 ± 0.65 | 0.1 ± 0.003",
+     "sd": 0.04
+    },
+    {
+     "key": "ash",
+     "value": 7.1,
+     "unit": "g/100 g",
+     "quote": "Tr01 | 7.1 ± 0.21 | 8.96 ± 0.27 | 1.6 ± 0.04 | 1.6 ± 0.01 | 21.2 ± 0.64 | 21.6 ± 0.65 | 0.1 ± 0.003",
+     "sd": 0.21
+    },
+    {
+     "key": "riboflavin",
+     "value": 0.1,
+     "unit": "mg/100 g",
+     "quote": "Tr01 | 7.1 ± 0.21 | 8.96 ± 0.27 | 1.6 ± 0.04 | 1.6 ± 0.01 | 21.2 ± 0.64 | 21.6 ± 0.65 | 0.1 ± 0.003",
+     "sd": 0.003
+    }
+   ]
+  },
+  {
+   "id": "chen-2025-tremella/tyh-sd1-texture",
+   "kind": "texture",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 3; settings in section 2.5",
+   "record": {
+    "strain_or_product": "TYH-SD1, a yellow variety (Fuyin Yellow Fungus)",
+    "preparation": "fresh ear pieces, 15 g, TYH-SD1, a yellow variety (Fuyin Yellow Fungus)",
+    "instrument": "Rapid TA+ texture meter, P/36 cylindrical probe",
+    "test_settings": "two compressions 3 s apart, target distance 30 mm, 1 mm/s, trigger force 10 gf",
+    "comparison_samples": "the other three varieties"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 198.2,
+     "unit": "gf",
+     "quote": "TYH-SD1 | 198.20 ± 15.32 b | 0.83 ± 0.02 a | 143.28 ± 1.22 a | 0.87 ± 0.01 a | 0.45",
+     "sd": 15.32
+    },
+    {
+     "key": "springiness",
+     "value": 0.83,
+     "unit": "",
+     "quote": "TYH-SD1 | 198.20 ± 15.32 b | 0.83 ± 0.02 a | 143.28 ± 1.22 a | 0.87 ± 0.01 a | 0.45",
+     "sd": 0.02
+    },
+    {
+     "key": "chewiness",
+     "value": 143.28,
+     "unit": "gf",
+     "quote": "TYH-SD1 | 198.20 ± 15.32 b | 0.83 ± 0.02 a | 143.28 ± 1.22 a | 0.87 ± 0.01 a | 0.45",
+     "sd": 1.22
+    },
+    {
+     "key": "cohesiveness",
+     "value": 0.87,
+     "unit": "",
+     "quote": "TYH-SD1 | 198.20 ± 15.32 b | 0.83 ± 0.02 a | 143.28 ± 1.22 a | 0.87 ± 0.01 a | 0.45",
+     "sd": 0.01
+    },
+    {
+     "key": "resilience",
+     "value": 0.45,
+     "unit": "",
+     "quote": "TYH-SD1 | 198.20 ± 15.32 b | 0.83 ± 0.02 a | 143.28 ± 1.22 a | 0.87 ± 0.01 a | 0.45"
+    }
+   ]
+  },
+  {
+   "id": "chen-2025-tremella/twh-sd2-texture",
+   "kind": "texture",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 3; settings in section 2.5",
+   "record": {
+    "strain_or_product": "TWH-SD2, a white variety (Fuyin Snow Fungus)",
+    "preparation": "fresh ear pieces, 15 g, TWH-SD2, a white variety (Fuyin Snow Fungus)",
+    "instrument": "Rapid TA+ texture meter, P/36 cylindrical probe",
+    "test_settings": "two compressions 3 s apart, target distance 30 mm, 1 mm/s, trigger force 10 gf",
+    "comparison_samples": "the other three varieties"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 125.1,
+     "unit": "gf",
+     "quote": "TWH-SD2 | 125.10 ± 15.42 d | 0.77 ± 0.01 b | 77.13 ± 0.13 c | 0.80 ± 0.02 b | 0.31",
+     "sd": 15.42
+    },
+    {
+     "key": "springiness",
+     "value": 0.77,
+     "unit": "",
+     "quote": "TWH-SD2 | 125.10 ± 15.42 d | 0.77 ± 0.01 b | 77.13 ± 0.13 c | 0.80 ± 0.02 b | 0.31",
+     "sd": 0.01
+    },
+    {
+     "key": "chewiness",
+     "value": 77.13,
+     "unit": "gf",
+     "quote": "TWH-SD2 | 125.10 ± 15.42 d | 0.77 ± 0.01 b | 77.13 ± 0.13 c | 0.80 ± 0.02 b | 0.31",
+     "sd": 0.13
+    },
+    {
+     "key": "cohesiveness",
+     "value": 0.8,
+     "unit": "",
+     "quote": "TWH-SD2 | 125.10 ± 15.42 d | 0.77 ± 0.01 b | 77.13 ± 0.13 c | 0.80 ± 0.02 b | 0.31",
+     "sd": 0.02
+    },
+    {
+     "key": "resilience",
+     "value": 0.31,
+     "unit": "",
+     "quote": "TWH-SD2 | 125.10 ± 15.42 d | 0.77 ± 0.01 b | 77.13 ± 0.13 c | 0.80 ± 0.02 b | 0.31"
+    }
+   ]
+  },
+  {
+   "id": "chen-2025-tremella/tr21-texture",
+   "kind": "texture",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 3; settings in section 2.5",
+   "record": {
+    "strain_or_product": "Tr21, a yellow main cultivar used as the control",
+    "preparation": "fresh ear pieces, 15 g, Tr21, a yellow main cultivar used as the control",
+    "instrument": "Rapid TA+ texture meter, P/36 cylindrical probe",
+    "test_settings": "two compressions 3 s apart, target distance 30 mm, 1 mm/s, trigger force 10 gf",
+    "comparison_samples": "the other three varieties"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 240.1,
+     "unit": "gf",
+     "quote": "Tr21 | 240.10 ± 18.34 a | 0.69 ± 0.01 c | 129.41 ± 0.22 b | 0.78 ± 0.01 b | 0.33",
+     "sd": 18.34
+    },
+    {
+     "key": "springiness",
+     "value": 0.69,
+     "unit": "",
+     "quote": "Tr21 | 240.10 ± 18.34 a | 0.69 ± 0.01 c | 129.41 ± 0.22 b | 0.78 ± 0.01 b | 0.33",
+     "sd": 0.01
+    },
+    {
+     "key": "chewiness",
+     "value": 129.41,
+     "unit": "gf",
+     "quote": "Tr21 | 240.10 ± 18.34 a | 0.69 ± 0.01 c | 129.41 ± 0.22 b | 0.78 ± 0.01 b | 0.33",
+     "sd": 0.22
+    },
+    {
+     "key": "cohesiveness",
+     "value": 0.78,
+     "unit": "",
+     "quote": "Tr21 | 240.10 ± 18.34 a | 0.69 ± 0.01 c | 129.41 ± 0.22 b | 0.78 ± 0.01 b | 0.33",
+     "sd": 0.01
+    },
+    {
+     "key": "resilience",
+     "value": 0.33,
+     "unit": "",
+     "quote": "Tr21 | 240.10 ± 18.34 a | 0.69 ± 0.01 c | 129.41 ± 0.22 b | 0.78 ± 0.01 b | 0.33"
+    }
+   ]
+  },
+  {
+   "id": "chen-2025-tremella/tr01-texture",
+   "kind": "texture",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 3; settings in section 2.5",
+   "record": {
+    "strain_or_product": "Tr01, a white main cultivar used as the control",
+    "preparation": "fresh ear pieces, 15 g, Tr01, a white main cultivar used as the control",
+    "instrument": "Rapid TA+ texture meter, P/36 cylindrical probe",
+    "test_settings": "two compressions 3 s apart, target distance 30 mm, 1 mm/s, trigger force 10 gf",
+    "comparison_samples": "the other three varieties"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 163.0,
+     "unit": "gf",
+     "quote": "Tr01 | 163.00 ± 14.57 c | 0.64 ± 0.01 d | 76.89 ± 0.08 d | 0.74 ± 0.01 c | 0.29",
+     "sd": 14.57
+    },
+    {
+     "key": "springiness",
+     "value": 0.64,
+     "unit": "",
+     "quote": "Tr01 | 163.00 ± 14.57 c | 0.64 ± 0.01 d | 76.89 ± 0.08 d | 0.74 ± 0.01 c | 0.29",
+     "sd": 0.01
+    },
+    {
+     "key": "chewiness",
+     "value": 76.89,
+     "unit": "gf",
+     "quote": "Tr01 | 163.00 ± 14.57 c | 0.64 ± 0.01 d | 76.89 ± 0.08 d | 0.74 ± 0.01 c | 0.29",
+     "sd": 0.08
+    },
+    {
+     "key": "cohesiveness",
+     "value": 0.74,
+     "unit": "",
+     "quote": "Tr01 | 163.00 ± 14.57 c | 0.64 ± 0.01 d | 76.89 ± 0.08 d | 0.74 ± 0.01 c | 0.29",
+     "sd": 0.01
+    },
+    {
+     "key": "resilience",
+     "value": 0.29,
+     "unit": "",
+     "quote": "Tr01 | 163.00 ± 14.57 c | 0.64 ± 0.01 d | 76.89 ± 0.08 d | 0.74 ± 0.01 c | 0.29"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "chen-2025-tremella/aldehydes",
+   "field": "aroma_compound",
+   "value": "Hexanal, nonanal and pentanal were the main aldehydes in two new varieties",
+   "record": {
+    "material": "fresh ear pieces of TYH-SD1 and TWH-SD2",
+    "method": "HS-SPME-GC-MS"
+   },
+   "quote": "The relative contents of n-hexanal, nonanal, and n-pentanal were the largest among the aldehydes in TYH-SD1 and TWH-SD2",
+   "locator": "Section 3.5, text on Figure 4"
+  },
+  {
+   "id": "chen-2025-tremella/alcohols",
+   "field": "aroma_compound",
+   "value": "In the white variety TWH-SD2, alcohols were the largest group: mostly ethanol, 1-octen-3-ol and 1-pentanol",
+   "record": {
+    "material": "fresh ear pieces of TWH-SD2",
+    "method": "HS-SPME-GC-MS"
+   },
+   "quote": "TWH-SD2 contained the largest proportion of alcohols, dominated by ethanol, 1-octen-3-ol and 1-pentanol",
+   "locator": "Discussion, paragraph on volatile aroma substances"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Crude fibre, 1.3 to 1.7 %",
+   "why": "Crude fibre leaves out most fungal fibre and is not dietary fibre; filing it as fibre would mislead"
+  },
+  {
+   "what": "Vitamin D3, 7.16 to 46.1 μg per 100 g",
+   "why": "No key for D3, and D3 is unexpected in a fungus"
+  },
+  {
+   "what": "Statement that the amino acids meet the FAO/WHO pattern",
+   "why": "The paper prints no amino acid table"
+  },
+  {
+   "what": "Crude polysaccharide",
+   "why": "No key"
+  }
+ ]
+}

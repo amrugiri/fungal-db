@@ -1,0 +1,78 @@
+{
+ "source": {
+  "id": "meng-2026-nameko",
+  "kind": "journal",
+  "authors": "Meng Y, Xue J, Zhang L, Ouyang X, Zhou S, Feng L, Zheng C, Chen G, Zhang Y, He X",
+  "year": 2026,
+  "title": "Chemical composition, metabolomics, and functional potential of Pholiota nameko pre-cooking liquid",
+  "venue": "Scientific Reports 16: 5598",
+  "doi": "10.1038/s41598-026-35650-y",
+  "url": "https://doi.org/10.1038/s41598-026-35650-y",
+  "access": "full_text",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12891698/",
+  "funding": "Shaanxi Provincial Education Department, Yan’an University, Shaanxi Province and Yan’an City research programmes"
+ },
+ "sets": [
+  {
+   "id": "meng-2026-nameko/fruiting-body",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Results, section “Protein and amino acids”, first sentence; freeze-dried powder, see Methods",
+   "record": {
+    "strain_or_product": "factory mushrooms from Yan’an Junjian Biotechnology, freeze-dried",
+    "protein_method": "Kjeldahl (GB 5009.5-2016)",
+    "nitrogen_factor": "6.25"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 205,
+     "unit": "mg/g",
+     "quote": "The protein and free amino acid contents of P. nameko were 205 mg/g and 12.31 mg/g, respectively."
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "meng-2026-nameko/precook",
+   "field": "production",
+   "value": "One factory boils fresh nameko at 95 °C for 10 min, then pickles and packs it",
+   "record": {
+    "form": "pre-cooked, pickled mushrooms",
+    "process": "boiled in water at 95 °C for 10 min, drained, pickled and packed"
+   },
+   "quote": "2000 kg of fresh P. nameko fruiting bodies are boiled in water at 95 °C for 10 min. Subsequently, solid-liquid separation is performed, yielding approximately 1500 L of pre-cooking solution. The pre-cooked fruiting bodies are then pickled and packaged for sale.",
+   "locator": "Methods, first section"
+  },
+  {
+   "id": "meng-2026-nameko/liquid-viscosity",
+   "field": "texture_note",
+   "value": "The water left from boiling nameko had a viscosity of 63.59 mPa·s",
+   "record": {
+    "material": "water left from boiling the fruiting bodies at 95 °C for 10 min",
+    "how_judged": "viscometer (NDJ-8S)"
+   },
+   "quote": "The pre-cooking liquid, with a neutral pH of 7.63 ± 0.05 (4D) and medium viscosity of 63.59 ± 0.19 mPa·s (4E), is suitable as a natural thickener for food and pharmaceuticals.",
+   "locator": "Results, section on physicochemical properties (Fig. 4E)"
+  },
+  {
+   "id": "meng-2026-nameko/protein-loss",
+   "field": "production",
+   "value": "Boiling for 10 min at 95 °C moved 41.04% of the protein and 84.24% of the free amino acids into the water",
+   "record": {
+    "form": "pre-cooked mushrooms",
+    "process": "boiled in water at 95 °C for 10 min"
+   },
+   "quote": "Pre-cooking transferred 41.04% of the protein (84.42 mg/g) and 84.24% of the free amino acids (10.37 mg/g) to the liquid, which became the main functional component.",
+   "locator": "Results, section “Protein and amino acids”"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Free amino acids in Table 1, and the umami concentration in Table 2",
+   "why": "The two tables print different amounts of glutamic and aspartic acid for the same samples"
+  }
+ ]
+}

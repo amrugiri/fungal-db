@@ -1,0 +1,397 @@
+{
+ "source": {
+  "id": "shin-2007-sparassis",
+  "kind": "journal",
+  "authors": "Shin HJ, Oh DS, Lee HD, Kang HB, Lee CW, Cha WS",
+  "year": 2007,
+  "title": "Analysis of Mineral, Amino Acid and Vitamin Contents of Fruiting Body of Sparassis crispa",
+  "venue": "Journal of Life Science 17(9): 1290-1293",
+  "doi": "10.5352/JLS.2007.17.9.1290",
+  "url": "https://doi.org/10.5352/JLS.2007.17.9.1290",
+  "access": "full_text",
+  "read_at": "https://koreascience.or.kr/article/JAKO200736038247406.pdf",
+  "funding": null
+ },
+ "sets": [
+  {
+   "id": "shin-2007-sparassis/minerals",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 2",
+   "record": {
+    "strain_or_product": "fruiting bodies from the Jeollanamdo Forest Environment Research Institute, Naju, Korea; printed as Sparassis crispa; the paper does not say how the species was checked",
+    "protein_method": "protein not measured",
+    "nitrogen_factor": "not stated"
+   },
+   "rows": [
+    {
+     "key": "calcium",
+     "value": 8.39,
+     "unit": "mg/100 g",
+     "quote": "Ca | 8.39"
+    },
+    {
+     "key": "iron",
+     "value": 7.61,
+     "unit": "mg/100 g",
+     "quote": "Fe | 7.61"
+    },
+    {
+     "key": "zinc",
+     "value": 6.37,
+     "unit": "mg/100 g",
+     "quote": "Zn | 6.37"
+    },
+    {
+     "key": "magnesium",
+     "value": 54.86,
+     "unit": "mg/100 g",
+     "quote": "Mg | 54.86"
+    },
+    {
+     "key": "phosphorus",
+     "value": 104.73,
+     "unit": "mg/100 g",
+     "quote": "P | 104.73"
+    },
+    {
+     "key": "sodium",
+     "value": 98.21,
+     "unit": "mg/100 g",
+     "quote": "Na | 98.21"
+    },
+    {
+     "key": "potassium",
+     "value": 1299.44,
+     "unit": "mg/100 g",
+     "quote": "K | 1,299.44"
+    }
+   ]
+  },
+  {
+   "id": "shin-2007-sparassis/vitamins",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 5",
+   "record": {
+    "strain_or_product": "fruiting bodies from the Jeollanamdo Forest Environment Research Institute, Naju, Korea; printed as Sparassis crispa; the paper does not say how the species was checked",
+    "protein_method": "protein not measured",
+    "nitrogen_factor": "not stated"
+   },
+   "rows": [
+    {
+     "key": "riboflavin",
+     "value": 3.22,
+     "unit": "mg/100 g",
+     "quote": "Vitamin B2 | 3.22"
+    },
+    {
+     "key": "vitamin_c",
+     "value": 21.58,
+     "unit": "mg/100 g",
+     "quote": "Vitamin C | 21.58"
+    },
+    {
+     "key": "niacin",
+     "value": 15.94,
+     "unit": "mg/100 g",
+     "quote": "Niacin | 15.94"
+    },
+    {
+     "key": "folate",
+     "value": null,
+     "text": "not detected",
+     "unit": "mg/100 g",
+     "quote": "Folic acid | ND"
+    },
+    {
+     "key": "vitamin_b12",
+     "value": null,
+     "text": "not detected",
+     "unit": "mg/100 g",
+     "quote": "Vitamin B12 | ND"
+    }
+   ]
+  },
+  {
+   "id": "shin-2007-sparassis/total-amino",
+   "kind": "amino_acids",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 4",
+   "record": {
+    "strain_or_product": "fruiting bodies from the Jeollanamdo Forest Environment Research Institute, Naju, Korea; printed as Sparassis crispa; the paper does not say how the species was checked",
+    "hydrolysis_method": "6 N HCl, 110 ± 5 °C, 24 h; Pico-Tag column"
+   },
+   "rows": [
+    {
+     "key": "threonine",
+     "value": 344,
+     "unit": "mg/100 g",
+     "quote": "Threonine | 344"
+    },
+    {
+     "key": "valine",
+     "value": 323,
+     "unit": "mg/100 g",
+     "quote": "Valine | 323"
+    },
+    {
+     "key": "methionine",
+     "value": 62,
+     "unit": "mg/100 g",
+     "quote": "Methionine | 62"
+    },
+    {
+     "key": "isoleucine",
+     "value": 240,
+     "unit": "mg/100 g",
+     "quote": "Isoleucine | 240"
+    },
+    {
+     "key": "leucine",
+     "value": 607,
+     "unit": "mg/100 g",
+     "quote": "Leucine | 607"
+    },
+    {
+     "key": "phenylalanine",
+     "value": 253,
+     "unit": "mg/100 g",
+     "quote": "Phenylalanine | 253"
+    },
+    {
+     "key": "lysine",
+     "value": 464,
+     "unit": "mg/100 g",
+     "quote": "Lysine | 464"
+    },
+    {
+     "key": "tryptophan",
+     "value": 692,
+     "unit": "mg/100 g",
+     "quote": "Tryptophan | 692"
+    },
+    {
+     "key": "aspartic_acid",
+     "value": 968,
+     "unit": "mg/100 g",
+     "quote": "Asparagine and Aspartic acid | 968"
+    },
+    {
+     "key": "glutamic_acid",
+     "value": 1960,
+     "unit": "mg/100 g",
+     "quote": "Glutamine and Glutamic acid | 1960"
+    },
+    {
+     "key": "serine",
+     "value": 392,
+     "unit": "mg/100 g",
+     "quote": "Serine | 392"
+    },
+    {
+     "key": "glycine",
+     "value": 343,
+     "unit": "mg/100 g",
+     "quote": "Glycine | 343"
+    },
+    {
+     "key": "histidine",
+     "value": 174,
+     "unit": "mg/100 g",
+     "quote": "Histidine | 174"
+    },
+    {
+     "key": "arginine",
+     "value": 409,
+     "unit": "mg/100 g",
+     "quote": "Arginine | 409"
+    },
+    {
+     "key": "alanine",
+     "value": 492,
+     "unit": "mg/100 g",
+     "quote": "Alanine | 492"
+    },
+    {
+     "key": "proline",
+     "value": 253,
+     "unit": "mg/100 g",
+     "quote": "Proline | 253"
+    },
+    {
+     "key": "tyrosine",
+     "value": 47,
+     "unit": "mg/100 g",
+     "quote": "Tyrosine | 47"
+    },
+    {
+     "key": "cysteine",
+     "value": 207,
+     "unit": "mg/100 g",
+     "quote": "Cystine | 207"
+    },
+    {
+     "key": "total",
+     "value": 8230,
+     "unit": "mg/100 g",
+     "quote": "Total | 8,230"
+    }
+   ]
+  },
+  {
+   "id": "shin-2007-sparassis/free-amino",
+   "kind": "taste_compounds",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 3",
+   "record": {
+    "method": "Free amino acids extracted with 75% ethanol at 80 °C; Pico-Tag column"
+   },
+   "rows": [
+    {
+     "key": "threonine",
+     "value": 63,
+     "unit": "mg/100 g",
+     "quote": "Threonine | 63"
+    },
+    {
+     "key": "valine",
+     "value": 50,
+     "unit": "mg/100 g",
+     "quote": "Valine | 50"
+    },
+    {
+     "key": "methionine",
+     "value": 10,
+     "unit": "mg/100 g",
+     "quote": "Methionine | 10"
+    },
+    {
+     "key": "isoleucine",
+     "value": 25,
+     "unit": "mg/100 g",
+     "quote": "Isoleucine | 25"
+    },
+    {
+     "key": "leucine",
+     "value": 150,
+     "unit": "mg/100 g",
+     "quote": "Leucine | 150"
+    },
+    {
+     "key": "phenylalanine",
+     "value": 2,
+     "unit": "mg/100 g",
+     "quote": "Phenylalanine | 2"
+    },
+    {
+     "key": "lysine",
+     "value": 123,
+     "unit": "mg/100 g",
+     "quote": "Lysine | 123"
+    },
+    {
+     "key": "tryptophan",
+     "value": 590,
+     "unit": "mg/100 g",
+     "quote": "Tryptophan | 590"
+    },
+    {
+     "key": "aspartic_acid",
+     "value": 267,
+     "unit": "mg/100 g",
+     "quote": "Aspartic acid | 267"
+    },
+    {
+     "key": "glutamic_acid",
+     "value": 724,
+     "unit": "mg/100 g",
+     "quote": "Glutamic acid | 724"
+    },
+    {
+     "key": "serine",
+     "value": 88,
+     "unit": "mg/100 g",
+     "quote": "Serine | 88"
+    },
+    {
+     "key": "glycine",
+     "value": 29,
+     "unit": "mg/100 g",
+     "quote": "Glycine | 29"
+    },
+    {
+     "key": "histidine",
+     "value": 34,
+     "unit": "mg/100 g",
+     "quote": "Histidine | 34"
+    },
+    {
+     "key": "arginine",
+     "value": 238,
+     "unit": "mg/100 g",
+     "quote": "Arginine | 238"
+    },
+    {
+     "key": "alanine",
+     "value": 115,
+     "unit": "mg/100 g",
+     "quote": "Alanine | 115"
+    },
+    {
+     "key": "proline",
+     "value": 22,
+     "unit": "mg/100 g",
+     "quote": "Proline | 22"
+    },
+    {
+     "key": "asparagine",
+     "value": 148,
+     "unit": "mg/100 g",
+     "quote": "Asparagine | 148"
+    },
+    {
+     "key": "glutamine",
+     "value": 546,
+     "unit": "mg/100 g",
+     "quote": "Glutamine | 546"
+    },
+    {
+     "key": "total",
+     "value": 3224,
+     "unit": "mg/100 g",
+     "quote": "Total | 3,224"
+    },
+    {
+     "key": "tyrosine",
+     "value": null,
+     "text": "not detected",
+     "unit": "mg/100 g",
+     "quote": "Tyrosine | ND"
+    },
+    {
+     "key": "cystine",
+     "value": null,
+     "text": "not detected",
+     "unit": "mg/100 g",
+     "quote": "Cystine | ND"
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "rejected": [
+  {
+   "what": "Vitamin E 408.5 mg and vitamin D3 0.166 mg per 100 g",
+   "why": "No field for either, and both are far outside what mushrooms hold; fungi make vitamin D2, not D3"
+  },
+  {
+   "what": "Vitamins B1, B6, pantothenic acid, copper, manganese",
+   "why": "No field for them"
+  }
+ ]
+}

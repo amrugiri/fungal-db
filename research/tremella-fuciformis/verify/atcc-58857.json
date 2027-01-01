@@ -1,0 +1,18 @@
+{
+  "reader": "verifier (second reader)",
+  "read_at": "https://www.atcc.org/products/58857",
+  "sets": {},
+  "facts": {
+    "atcc-58857/strain": {
+      "found": true,
+      "value": "ATCC 58857, strain designation 6399-1, freeze-dried, not a type strain",
+      "record": {
+        "collection": "ATCC",
+        "number": "58857",
+        "used_for": "laboratory research use only"
+      },
+      "quote": "Strain designation 6399-1 Type strain No Product format Freeze-dried … This product is intended for laboratory research use only.",
+      "agrees": true
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "reader": "verifier (second reader)",
+  "read_at": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13288022",
+  "sets": {},
+  "facts": {
+    "lin-2026-tremella/partner": {
+      "found": true,
+      "value": "Consistently found with Annulohypoxylon stygium in nature; in this study mixed mycelium of both fungi was used to inoculate the cultivation medium",
+      "record": {
+        "form": "mixed mycelium of T. fuciformis and A. stygium, used to obtain fruiting bodies",
+        "process": "A. stygium grown on a sawdust-based medium, T. fuciformis added and grown with it for 15 days, then the mixed mycelium inoculated onto cultivation medium in bottles"
+      },
+      "quote": "Tremella fuciformis (T. fuciformis) is consistently found in association with Annulohypoxylon stygium (A. stygium) in natural environments. … Subsequently, the mixed mycelium obtained from the co-cultivation was inoculated onto the T. fuciformis cultivation medium already inoculated with A. stygium",
+      "agrees": true
+    },
+    "lin-2026-tremella/shape": {
+      "found": true,
+      "value": "Typically chrysanthemum-like or cockscomb-shaped; soft, white, translucent and elastic",
+      "record": {
+        "structure": "fruiting body"
+      },
+      "quote": "typically forms chrysanthemum-like or cockscomb-shaped fruiting bodies (Huang 1993; Li et al. 2014). These soft, white, translucent, and elastic structures",
+      "agrees": true
+    }
+  }
+}

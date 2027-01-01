@@ -1,0 +1,19 @@
+{
+  "reader": "verifier (second reader)",
+  "read_at": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13025506",
+  "sets": {},
+  "facts": {
+    "li-2026-tremella-yogurt/soy-yogurt": {
+      "found": true,
+      "value": "Water holding capacity of soy yogurt was 37% without the powder and 99.44% with 2% of TFP800, the finest powder; the powder acted as a thickener",
+      "record": {
+        "product_type": "soy yogurt",
+        "form_used": "fresh fungus dried at 60 °C, ground and sieved to powder",
+        "inclusion_level": "1.0%, 1.5% and 2.0% (w/v), added to the soymilk",
+        "main_result": "water holding capacity 37% without powder, 99.12% with 2% TFP500, 99.44% with 2% TFP800"
+      },
+      "quote": "the WHC of soy yogurt without TFP was as low as 37%. … with WHC reaching 99.12% and 99.44% upon addition of 2% TFP500 and TFP800, respectively.",
+      "agrees": true
+    }
+  }
+}

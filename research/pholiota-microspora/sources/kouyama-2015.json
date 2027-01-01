@@ -1,0 +1,237 @@
+{
+ "source": {
+  "id": "kouyama-2015",
+  "kind": "journal",
+  "authors": "Kouyama E, Aoyagi Y",
+  "year": 2015,
+  "title": "キノコは冷凍に適しているか (Are mushrooms suitable for freezing?)",
+  "venue": "Journal for the Integrated Study of Dietary Habits 26(1): 11–19",
+  "doi": "10.2740/jisdh.26.11",
+  "url": "https://doi.org/10.2740/jisdh.26.11",
+  "access": "full_text",
+  "read_at": "https://www.jstage.jst.go.jp/article/jisdh/26/1/26_11/_pdf",
+  "funding": null
+ },
+ "sets": [
+  {
+   "id": "kouyama-2015/heated-1",
+   "kind": "taste_compounds",
+   "material": "fruiting_body",
+   "basis": "fresh_weight",
+   "locator": "Table 1-1, 生加熱, 1回目 (amino acids); p. 15, first paragraph on nameko (5´-GMP)",
+   "record": {
+    "method": "free amino acids by amino acid analyser; 5´-GMP by HPLC",
+    "sample": "supermarket nameko, purchase 1 of 3, heated from raw"
+   },
+   "rows": [
+    {
+     "key": "glutamic_acid",
+     "value": 37.3,
+     "unit": "mg/100 g",
+     "quote": "Glu 39．40 30．30 15．07 37．30 36．70 12．41 39．20 25．20 14．00 38．30 40．50 11．41"
+    },
+    {
+     "key": "aspartic_acid",
+     "value": 11.2,
+     "unit": "mg/100 g",
+     "quote": "Asp 10．40 9．40 4．23 11．20 15．40 4．51 8．90 6．30 3．16 8．90 11．20 3．29"
+    },
+    {
+     "key": "five_gmp",
+     "value": 3.4,
+     "unit": "mg/100 g",
+     "quote": "ナメコは，生鮮重量100 g 当たり加熱試料で1 回目3．40 mg，2 回目1．51 mg，3 回目4．15 mg で，冷凍加熱では1 回目9．95 mg，2 回目6．68 mg，3 回目6．25 mg"
+    }
+   ]
+  },
+  {
+   "id": "kouyama-2015/heated-2",
+   "kind": "taste_compounds",
+   "material": "fruiting_body",
+   "basis": "fresh_weight",
+   "locator": "Table 1-1, 生加熱, 2回目 (amino acids); p. 15, first paragraph on nameko (5´-GMP)",
+   "record": {
+    "method": "free amino acids by amino acid analyser; 5´-GMP by HPLC",
+    "sample": "supermarket nameko, purchase 2 of 3, heated from raw"
+   },
+   "rows": [
+    {
+     "key": "glutamic_acid",
+     "value": 36.7,
+     "unit": "mg/100 g",
+     "quote": "Glu 39．40 30．30 15．07 37．30 36．70 12．41 39．20 25．20 14．00 38．30 40．50 11．41"
+    },
+    {
+     "key": "aspartic_acid",
+     "value": 15.4,
+     "unit": "mg/100 g",
+     "quote": "Asp 10．40 9．40 4．23 11．20 15．40 4．51 8．90 6．30 3．16 8．90 11．20 3．29"
+    },
+    {
+     "key": "five_gmp",
+     "value": 1.51,
+     "unit": "mg/100 g",
+     "quote": "ナメコは，生鮮重量100 g 当たり加熱試料で1 回目3．40 mg，2 回目1．51 mg，3 回目4．15 mg で，冷凍加熱では1 回目9．95 mg，2 回目6．68 mg，3 回目6．25 mg"
+    }
+   ]
+  },
+  {
+   "id": "kouyama-2015/heated-3",
+   "kind": "taste_compounds",
+   "material": "fruiting_body",
+   "basis": "fresh_weight",
+   "locator": "Table 1-1, 生加熱, 3回目 (amino acids); p. 15, first paragraph on nameko (5´-GMP)",
+   "record": {
+    "method": "free amino acids by amino acid analyser; 5´-GMP by HPLC",
+    "sample": "supermarket nameko, purchase 3 of 3, heated from raw"
+   },
+   "rows": [
+    {
+     "key": "glutamic_acid",
+     "value": 12.41,
+     "unit": "mg/100 g",
+     "quote": "Glu 39．40 30．30 15．07 37．30 36．70 12．41 39．20 25．20 14．00 38．30 40．50 11．41"
+    },
+    {
+     "key": "aspartic_acid",
+     "value": 4.51,
+     "unit": "mg/100 g",
+     "quote": "Asp 10．40 9．40 4．23 11．20 15．40 4．51 8．90 6．30 3．16 8．90 11．20 3．29"
+    },
+    {
+     "key": "five_gmp",
+     "value": 4.15,
+     "unit": "mg/100 g",
+     "quote": "ナメコは，生鮮重量100 g 当たり加熱試料で1 回目3．40 mg，2 回目1．51 mg，3 回目4．15 mg で，冷凍加熱では1 回目9．95 mg，2 回目6．68 mg，3 回目6．25 mg"
+    }
+   ]
+  },
+  {
+   "id": "kouyama-2015/frozen-heated-1",
+   "kind": "taste_compounds",
+   "material": "fruiting_body",
+   "basis": "fresh_weight",
+   "locator": "Table 1-1, 冷凍加熱, 1回目 (amino acids); p. 15, first paragraph on nameko (5´-GMP)",
+   "record": {
+    "method": "free amino acids by amino acid analyser; 5´-GMP by HPLC",
+    "sample": "supermarket nameko, purchase 1 of 3, frozen at −20 °C, then heated"
+   },
+   "rows": [
+    {
+     "key": "glutamic_acid",
+     "value": 38.3,
+     "unit": "mg/100 g",
+     "quote": "Glu 39．40 30．30 15．07 37．30 36．70 12．41 39．20 25．20 14．00 38．30 40．50 11．41"
+    },
+    {
+     "key": "aspartic_acid",
+     "value": 8.9,
+     "unit": "mg/100 g",
+     "quote": "Asp 10．40 9．40 4．23 11．20 15．40 4．51 8．90 6．30 3．16 8．90 11．20 3．29"
+    },
+    {
+     "key": "five_gmp",
+     "value": 9.95,
+     "unit": "mg/100 g",
+     "quote": "ナメコは，生鮮重量100 g 当たり加熱試料で1 回目3．40 mg，2 回目1．51 mg，3 回目4．15 mg で，冷凍加熱では1 回目9．95 mg，2 回目6．68 mg，3 回目6．25 mg"
+    }
+   ]
+  },
+  {
+   "id": "kouyama-2015/frozen-heated-2",
+   "kind": "taste_compounds",
+   "material": "fruiting_body",
+   "basis": "fresh_weight",
+   "locator": "Table 1-1, 冷凍加熱, 2回目 (amino acids); p. 15, first paragraph on nameko (5´-GMP)",
+   "record": {
+    "method": "free amino acids by amino acid analyser; 5´-GMP by HPLC",
+    "sample": "supermarket nameko, purchase 2 of 3, frozen at −20 °C, then heated"
+   },
+   "rows": [
+    {
+     "key": "glutamic_acid",
+     "value": 40.5,
+     "unit": "mg/100 g",
+     "quote": "Glu 39．40 30．30 15．07 37．30 36．70 12．41 39．20 25．20 14．00 38．30 40．50 11．41"
+    },
+    {
+     "key": "aspartic_acid",
+     "value": 11.2,
+     "unit": "mg/100 g",
+     "quote": "Asp 10．40 9．40 4．23 11．20 15．40 4．51 8．90 6．30 3．16 8．90 11．20 3．29"
+    },
+    {
+     "key": "five_gmp",
+     "value": 6.68,
+     "unit": "mg/100 g",
+     "quote": "ナメコは，生鮮重量100 g 当たり加熱試料で1 回目3．40 mg，2 回目1．51 mg，3 回目4．15 mg で，冷凍加熱では1 回目9．95 mg，2 回目6．68 mg，3 回目6．25 mg"
+    }
+   ]
+  },
+  {
+   "id": "kouyama-2015/frozen-heated-3",
+   "kind": "taste_compounds",
+   "material": "fruiting_body",
+   "basis": "fresh_weight",
+   "locator": "Table 1-1, 冷凍加熱, 3回目 (amino acids); p. 15, first paragraph on nameko (5´-GMP)",
+   "record": {
+    "method": "free amino acids by amino acid analyser; 5´-GMP by HPLC",
+    "sample": "supermarket nameko, purchase 3 of 3, frozen at −20 °C, then heated"
+   },
+   "rows": [
+    {
+     "key": "glutamic_acid",
+     "value": 11.41,
+     "unit": "mg/100 g",
+     "quote": "Glu 39．40 30．30 15．07 37．30 36．70 12．41 39．20 25．20 14．00 38．30 40．50 11．41"
+    },
+    {
+     "key": "aspartic_acid",
+     "value": 3.29,
+     "unit": "mg/100 g",
+     "quote": "Asp 10．40 9．40 4．23 11．20 15．40 4．51 8．90 6．30 3．16 8．90 11．20 3．29"
+    },
+    {
+     "key": "five_gmp",
+     "value": 6.25,
+     "unit": "mg/100 g",
+     "quote": "ナメコは，生鮮重量100 g 当たり加熱試料で1 回目3．40 mg，2 回目1．51 mg，3 回目4．15 mg で，冷凍加熱では1 回目9．95 mg，2 回目6．68 mg，3 回目6．25 mg"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "kouyama-2015/frozen-flavour",
+   "field": "flavour",
+   "value": "Cooked from frozen, nameko was scored stronger in smell in all three trials, and better overall in two of the three, than cooked from fresh",
+   "record": {
+    "material": "fruiting_body, boiled in water with 0.5% salt",
+    "how_judged": "37 to 41 female students, aged 20 to 22, on a 7-step scale"
+   },
+   "quote": "3 回の結果から，香りの強さは3 回とも有意に冷凍品が好まれ，色の濃さ，旨味の強さ，旨味の好ましさ，総合評価では3 回のうち2 回で冷凍品が強いあるいは好まれる結果となった。",
+   "locator": "p. 16, section 3(4), nameko"
+  },
+  {
+   "id": "kouyama-2015/frozen-texture",
+   "field": "texture_note",
+   "value": "In the authors' summary of three trials, freezing before cooking made nameko softer but raised ratings of its bite",
+   "record": {
+    "material": "fruiting_body, boiled in water with 0.5% salt",
+    "how_judged": "37 to 41 female students, aged 20 to 22, on a 7-step scale"
+   },
+   "quote": "冷凍することで，色が濃くなり，硬さはやわらかくなるが，香りや旨み，歯ごたえに対する評価が高くなり，3 回のうち2 回総合評価で有意に好まれる結果となった。",
+   "locator": "p. 16, section 4, first paragraph"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Panel scores in Figure 3",
+   "why": "Drawn as a graph only, with no numbers printed"
+  },
+  {
+   "what": "Moisture of the three purchases",
+   "why": "One number each, with no other nutrients"
+  }
+ ]
+}

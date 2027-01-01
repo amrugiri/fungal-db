@@ -1,0 +1,148 @@
+{
+ "source": {
+  "id": "mext-08009",
+  "kind": "regulatory",
+  "authors": "Ministry of Education, Culture, Sports, Science and Technology (MEXT), Japan",
+  "year": 2023,
+  "title": "しろきくらげ ゆで (white jelly fungus, dried, boiled), food number 08009",
+  "venue": "Standard Tables of Food Composition in Japan, 8th revised edition, 2023 supplement",
+  "doi": null,
+  "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=8_08009_7",
+  "access": "full_text",
+  "read_at": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=8_08009_7",
+  "funding": null
+ },
+ "sets": [
+  {
+   "id": "mext-08009/boiled",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "fresh_weight",
+   "locator": "Table 01, per 100 g edible part",
+   "record": {
+    "strain_or_product": "dried snow fungus after boiling (しろきくらげ ゆで), Tremella fuciformis",
+    "protein_method": "not stated on the page",
+    "nitrogen_factor": "not stated"
+   },
+   "rows": [
+    {
+     "key": "energy",
+     "value": 15,
+     "unit": "kcal/100 g",
+     "quote": "エネルギー | 15 | kcal"
+    },
+    {
+     "key": "moisture",
+     "value": 92.6,
+     "unit": "g/100 g",
+     "quote": "水分 | 92.6 | g"
+    },
+    {
+     "key": "protein",
+     "value": 0.4,
+     "unit": "g/100 g",
+     "quote": "たんぱく質 | 0.4 | g"
+    },
+    {
+     "key": "fat",
+     "value": null,
+     "unit": "g/100 g",
+     "quote": "脂質 | Tr | g",
+     "text": "Tr"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 6.7,
+     "unit": "g/100 g",
+     "quote": "炭水化物 | 6.7 | g"
+    },
+    {
+     "key": "fibre",
+     "value": 6.4,
+     "unit": "g/100 g",
+     "quote": "食物繊維総量 | 6.4 | g"
+    },
+    {
+     "key": "ash",
+     "value": 0.3,
+     "unit": "g/100 g",
+     "quote": "灰分 | 0.3 | g"
+    },
+    {
+     "key": "sodium",
+     "value": 2,
+     "unit": "mg/100 g",
+     "quote": "ナトリウム | 2 | mg"
+    },
+    {
+     "key": "potassium",
+     "value": 79,
+     "unit": "mg/100 g",
+     "quote": "カリウム | 79 | mg"
+    },
+    {
+     "key": "calcium",
+     "value": 27,
+     "unit": "mg/100 g",
+     "quote": "カルシウム | 27 | mg"
+    },
+    {
+     "key": "magnesium",
+     "value": 8,
+     "unit": "mg/100 g",
+     "quote": "マグネシウム | 8 | mg"
+    },
+    {
+     "key": "phosphorus",
+     "value": 11,
+     "unit": "mg/100 g",
+     "quote": "リン | 11 | mg"
+    },
+    {
+     "key": "iron",
+     "value": 0.2,
+     "unit": "mg/100 g",
+     "quote": "鉄 | 0.2 | mg"
+    },
+    {
+     "key": "zinc",
+     "value": 0.3,
+     "unit": "mg/100 g",
+     "quote": "亜鉛 | 0.3 | mg"
+    },
+    {
+     "key": "riboflavin",
+     "value": 0.05,
+     "unit": "mg/100 g",
+     "quote": "ビタミンB2 | 0.05 | mg"
+    },
+    {
+     "key": "niacin",
+     "value": null,
+     "unit": "mg/100 g",
+     "quote": "ナイアシン | Tr | mg",
+     "text": "Tr"
+    },
+    {
+     "key": "folate",
+     "value": 1,
+     "unit": "µg/100 g",
+     "quote": "葉酸 | 1 | μg"
+    },
+    {
+     "key": "vitamin_c",
+     "value": 0,
+     "unit": "mg/100 g",
+     "quote": "ビタミンC | 0 | mg"
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "rejected": [
+  {
+   "what": "Amino acids of the boiled fungus (Table 02)",
+   "why": "All printed in brackets, which marks estimates, not measurements"
+  }
+ ]
+}

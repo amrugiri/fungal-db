@@ -1,0 +1,35 @@
+{
+ "source": {
+  "id": "wu-2026-sparassis",
+  "kind": "journal",
+  "authors": "Wu Z, Kong Z, Wang B, Lin Y, Huang J, Le Z, Zhang L, Liu X, Zhang D",
+  "year": 2026,
+  "title": "Defining the Fermentation Endpoint of Lactiplantibacillus plantarum-Fermented Sparassis latifolia Superfine Powder by an Integrated Multi-Analytical and Metabolomic Approach",
+  "venue": "Fermentation 12(11): 533",
+  "doi": "10.3390/fermentation12110533",
+  "url": "https://www.mdpi.com/2311-5637/12/11/533",
+  "access": "full_text",
+  "read_at": "https://www.mdpi.com/2311-5637/12/11/533",
+  "funding": "Fujian Province public research institutes fund (2024R1006003); powder given by Fujian Tianyi Edible Fungi Co., Ltd."
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "wu-2026-sparassis/octenone",
+   "field": "aroma_compound",
+   "value": "1-Octen-3-one, a mushroom smell, was the strongest aroma compound in the powder before and during fermentation",
+   "record": {
+    "material": "fine powder of the mushroom, unfermented and fermented with lactic acid bacteria",
+    "method": "GC×GC-TOFMS, with odour activity worked out from published smell thresholds in water"
+   },
+   "quote": "1-Octen-3-one emerged as the most dominant aroma contributor throughout the fermentation process […] confirming that the characteristic mushroom note serves as the signature aroma of SLSP […] 1-Octen-3-one | 0.01 | 1459.75 ± 222.49 b | 1420.77 ± 200.99 b | 1622.85 ± 149.15 b | 1883.86 ± 185.65 a | 1303.3 ± 106.03 bc | 1026.55 ± 108.04 c | mushroom, green",
+   "locator": "Table 1 and the text on it"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Electronic tongue results",
+   "why": "Shown only as a radar chart; no people tasted the powder"
+  }
+ ]
+}

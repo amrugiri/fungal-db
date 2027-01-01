@@ -1,0 +1,42 @@
+{
+ "source": {
+  "id": "hirao-2022",
+  "kind": "journal",
+  "authors": "Hirao AS, Kumata A, Takagi T, Sasaki Y, Shigihara T, Kimura E, Kaneko S",
+  "year": 2022,
+  "title": "Japanese “nameko” mushrooms (Pholiota microspora) produced via sawdust-based cultivation exhibit severe genetic bottleneck associated with a single founder",
+  "venue": "Mycoscience 63(3): 79–87",
+  "doi": "10.47371/mycosci.2022.03.002",
+  "url": "https://doi.org/10.47371/mycosci.2022.03.002",
+  "access": "full_text",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10012341/",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "hirao-2022/f27",
+   "field": "strain",
+   "value": "F27, collected in Fukushima about 60 years before the 2022 paper; the putative founder of Japan's sawdust-grown nameko, though the authors say the strain as tested is not likely to be the original one",
+   "record": {
+    "collection": "not stated",
+    "number": "F27",
+    "used_for": "genetic study of cultivated and wild nameko"
+   },
+   "quote": "Strain F27, collected approximately 60 years ago from Fukushima, Japan (Nakamoto et al., 1967), is the putative founder strain of P. microspora cultivars for sawdust cultivation in Japan … strain F27 is not likely to be the original founder",
+   "locator": "Section 4.1, second paragraph"
+  },
+  {
+   "id": "hirao-2022/sawdust",
+   "field": "production",
+   "value": "In Japan 99% of nameko is grown on sawdust",
+   "record": {
+    "form": "fruiting bodies",
+    "process": "sawdust-based cultivation"
+   },
+   "quote": "Pholiota microspora (“nameko” in Japanese) is one of the most common edible mushrooms, especially in Japan, where sawdust-based cultivation is the most dominant method accounting for 99% of the production.",
+   "locator": "Abstract"
+  }
+ ],
+ "rejected": []
+}

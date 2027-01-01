@@ -1,0 +1,327 @@
+{
+ "source": {
+  "id": "meng-2019-nameko",
+  "kind": "journal",
+  "authors": "Meng L, Fu Y, Li D, Sun X, Chen Y, Li X, Xu S, Li X, Li C, Song B, Li Y",
+  "year": 2019,
+  "title": "Effects of corn stalk cultivation substrate on the growth of the slippery mushroom (Pholiota microspora)",
+  "venue": "RSC Advances 9: 5347–5353",
+  "doi": "10.1039/c8ra10627d",
+  "url": "https://doi.org/10.1039/c8ra10627d",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9060681/fullTextXML",
+  "funding": "Chinese public research programmes, among them the Special Fund for Agro-scientific Research in the Public Interest (201503137) and the National Key Research and Development Program of China"
+ },
+ "sets": [
+  {
+   "id": "meng-2019-nameko/sawdust-dry",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 4 (protein, fat) and Table 6 (minerals), column CK; drying in section 2.4.1",
+   "record": {
+    "strain_or_product": "strain CCMJ2806 grown on poplar sawdust without corn stalks (formula CK)",
+    "protein_method": "Kjeldahl",
+    "nitrogen_factor": "not stated"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 21.04,
+     "unit": "%",
+     "sd": 0.23,
+     "quote": "Crude protein% | 21.04 ± 0.23a | 19.95 ± 0.25b | 19.93 ± 0.16b | 21.19 ± 0.14a | 19.22 ± 0.47c"
+    },
+    {
+     "key": "fat",
+     "value": 1.15,
+     "unit": "%",
+     "sd": 0.08,
+     "quote": "Fat% | 1.15 ± 0.0 8a | 0.93 ± 0.16bc | 0.82 ± 0.03cd | 1.00 ± 0.02ab | 0.71 ± 0.04d"
+    },
+    {
+     "key": "calcium",
+     "value": 820.33,
+     "unit": "mg/kg",
+     "sd": 1.53,
+     "quote": "Major element | Calcium/mg kg−1 | 820.33 ± 1.53c | 1250.31 ± 3.05a | 579.08 ± 7.42e | 780.65 ± 1.54d | 870.52 ± 3.36b"
+    },
+    {
+     "key": "sodium",
+     "value": 140.33,
+     "unit": "mg/kg",
+     "sd": 2.52,
+     "quote": "Sodium/mg kg−1 | 140.33 ± 2.52d | 1 4 1.00 ± 3.12d | 160.34 ± 1.53c | 213.01 ± 4.07b | 231.33 ± 11.06a"
+    },
+    {
+     "key": "magnesium",
+     "value": 1220.12,
+     "unit": "mg/kg",
+     "sd": 1.78,
+     "quote": "Magnesium/mg kg−1 | 1220.12 ± 1.78b | 1351.77 ± 4.59a | 980.13 ± 4.25c | 1369.89 ± 3.18a | 1240.55 ± 5.76b"
+    },
+    {
+     "key": "iron",
+     "value": 130.29,
+     "unit": "mg/kg",
+     "sd": 1.21,
+     "quote": "Iron/mg kg−1 | 130.29 ± 1.21c | 182.10 ± 4.34a | 133.71 ± 0.28c | 171.69 ± 5.72ab | 170.33 ± 3.57b"
+    },
+    {
+     "key": "zinc",
+     "value": 51.44,
+     "unit": "mg/kg",
+     "sd": 1.34,
+     "quote": "Zinc/mg kg−1 | 51.44 ± 1.34c | 55.78 ± 2.82a | 53.09 ± 3.66ab | 49.37 ± 1.24c | 55.24 ± 3.11a"
+    }
+   ]
+  },
+  {
+   "id": "meng-2019-nameko/sawdust-fresh",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "fresh_weight",
+   "locator": "Table 4, moisture row, column CK",
+   "record": {
+    "strain_or_product": "strain CCMJ2806 grown on poplar sawdust without corn stalks (formula CK)",
+    "protein_method": "not applicable",
+    "nitrogen_factor": "not applicable"
+   },
+   "rows": [
+    {
+     "key": "moisture",
+     "value": 92.06,
+     "unit": "%",
+     "sd": 0.08,
+     "quote": "Moisture% | 92.06 ± 0.08b | 9 2.52 ± 0.28c | 93.25 ± 0.23a | 89.79 ± 0.31d | 87.58 ± 0.34e"
+    }
+   ]
+  },
+  {
+   "id": "meng-2019-nameko/sawdust-amino-acids",
+   "kind": "amino_acids",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 5, column CK; method in section 2.4.2",
+   "record": {
+    "strain_or_product": "strain CCMJ2806 grown on poplar sawdust without corn stalks (formula CK)",
+    "hydrolysis_method": "not stated"
+   },
+   "rows": [
+    {
+     "key": "aspartic_acid",
+     "value": 0.75,
+     "unit": "%",
+     "sd": 0.11,
+     "quote": "Asp | 0.75 ± 0.11c | 0.89 ± 0.02a | 0.80 ± 0.09b | 0.69 ± 0.01d | 0.70 ± 0.04d"
+    },
+    {
+     "key": "threonine",
+     "value": 0.17,
+     "unit": "%",
+     "sd": 0.01,
+     "quote": "Thrb | 0.17 ± 0.01c | 0.27 ± 0.02a | 0.21 ± 0.02b | 0.17 ± 0.01c | 0.13 ± 0.01d"
+    },
+    {
+     "key": "serine",
+     "value": 0.05,
+     "unit": "%",
+     "sd": 0.01,
+     "quote": "Ser | 0.05 ± 0.01c | 0.13 ± 0.03b | 0.10 ± 0.01b | 0.30 ± 0.01a | 0.04 ± 0.01c"
+    },
+    {
+     "key": "glutamic_acid",
+     "value": 1.84,
+     "unit": "%",
+     "sd": 0.15,
+     "quote": "Glu | 1.84 ± 0.15ab | 1.93 ± 0.07a | 1.75 ± 0.05b | 1.25 ± 0.07d | 1.67 ± 0.27bc"
+    },
+    {
+     "key": "glycine",
+     "value": 0.42,
+     "unit": "%",
+     "sd": 0.02,
+     "quote": "Gly | 0.42 ± 0.02b | 0.51 ± 0.04a | 0.46 ± 0.01ab | 0.43 ± 0.01b | 0.40 ± 0.01bc"
+    },
+    {
+     "key": "alanine",
+     "value": 0.39,
+     "unit": "%",
+     "sd": 0.01,
+     "quote": "Ala | 0.39 ± 0.01c | 0.50 ± 0.01a | 0.42 ± 0.01b | 0.31 ± 0.01d | 0.34 ± 0.01cd"
+    },
+    {
+     "key": "valine",
+     "value": 0.779,
+     "unit": "%",
+     "sd": 0.04,
+     "quote": "Valb | 0.779 ± 0.04a | 0.81 ± 0.02a | 0.75 ± 0.03ab | 0.7 ± 0.03ab | 0.73 ± 0.05b"
+    },
+    {
+     "key": "methionine",
+     "value": 1.57,
+     "unit": "%",
+     "sd": 0.1,
+     "quote": "Metb | 1.57 ± 0.10b | 1.60 ± 0.17b | 1.76 ± 0.16a | 1.29 ± 0.11c | 1.41 ± 0.18bc"
+    },
+    {
+     "key": "isoleucine",
+     "value": 0.57,
+     "unit": "%",
+     "sd": 0.02,
+     "quote": "Ileb | 0.57 ± 0.02ab | 0.59 ± 0.03a | 0.53 ± 0.02b | 0.579 ± 0.02ab | 0.53 ± 0.02b"
+    },
+    {
+     "key": "leucine",
+     "value": 1.25,
+     "unit": "%",
+     "sd": 0.12,
+     "quote": "Leub | 1.25 ± 0.12a | 1.18 ± 0.21ab | 1.24 ± 0.14a | 1.249 ± 0.08a | 1.17 ± 0.31ab"
+    },
+    {
+     "key": "tyrosine",
+     "value": 0.33,
+     "unit": "%",
+     "sd": 0.01,
+     "quote": "Tyr | 0.33 ± 0.01ab | 0.37 ± 0.02a | 0.32 ± 0.01ab | 0.31 ± 0.01b | 0.29 ± 0.01b"
+    },
+    {
+     "key": "phenylalanine",
+     "value": 0.72,
+     "unit": "%",
+     "sd": 0.03,
+     "quote": "Pheb | 0.72 ± 0.03b | 0.83 ± 0.03a | 0.68 ± 0.03c | 0.70 ± 0.02b | 0.69 ± 0.02bc"
+    },
+    {
+     "key": "lysine",
+     "value": 0.83,
+     "unit": "%",
+     "sd": 0.04,
+     "quote": "Lysb | 0.83 ± 0.04a | 0.81 ± 0.3b | 0.85 ± 0.03a | 0.84 ± 0.05a | 0.78 ± 0.16bc"
+    },
+    {
+     "key": "histidine",
+     "value": 0.35,
+     "unit": "%",
+     "sd": 0.02,
+     "quote": "His | 0.35 ± 0.02a | 0.37 ± 0.02a | 0.36 ± 0.01a | 0.34 ± 0.01ab | 0.31 ± 0.01b"
+    },
+    {
+     "key": "arginine",
+     "value": 0.99,
+     "unit": "%",
+     "sd": 0.04,
+     "quote": "Arg | 0.99 ± 0.04a | 0.86 ± 0.03b | 0.97 ± 0.08a | 0.94 ± 0.04a | 0.93 ± 0.11ab"
+    },
+    {
+     "key": "proline",
+     "value": 0.73,
+     "unit": "%",
+     "sd": 0.01,
+     "quote": "Pro | 0.73 ± 0.01bc | 1.65 ± 0.09a | 0.79 ± 0.02b | 0.82 ± 0.02b | 0.64 ± 0.04c"
+    },
+    {
+     "key": "total_essential",
+     "value": 5.88,
+     "unit": "%",
+     "sd": 0.08,
+     "quote": "Total essential amino acids | 5.88 ± 0.08b | 6.09 ± 0.06a | 6.02 ± 0.03a | 5.58 ± 0.09b | 5.45 ± 0.04bc"
+    },
+    {
+     "key": "total",
+     "value": 11.72,
+     "unit": "%",
+     "sd": 0.14,
+     "quote": "Total amino acids | 11.72 ± 0.14b | 13.29 ± 0.26a | 11.98 ± 0.25b | 10.97 ± 0.23c | 10.76 ± 0.17c"
+    }
+   ]
+  },
+  {
+   "id": "meng-2019-nameko/sawdust-size",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 3, column CK",
+   "record": {
+    "strain_or_product": "strain CCMJ2806 grown on poplar sawdust without corn stalks (formula CK)",
+    "conditions": "picked before the caps opened",
+    "method": "vernier calliper"
+   },
+   "rows": [
+    {
+     "key": "cap_diameter",
+     "value": 25.32,
+     "unit": "mm",
+     "sd": 2.97,
+     "quote": "PD (mm) | 25.32 ± 2.97c | 30.37 ± 3.72b | 24.63 ± 3.21c | 29.92 ± 2.01b | 36.97 ± 2.61a"
+    },
+    {
+     "key": "cap_thickness",
+     "value": 15.17,
+     "unit": "mm",
+     "sd": 1.43,
+     "quote": "PT (mm) | 15.17 ± 1.43b | 14.71 ± 1.55c | 13.26 ± 1.64d | 14.73 ± 1.32c | 16.08 ± 1.35a"
+    },
+    {
+     "key": "stem_length",
+     "value": 33.59,
+     "unit": "mm",
+     "sd": 0.93,
+     "quote": "SL (mm) | 33.59 ± 0.93c | 41.45 ± 2.66b | 30.25 ± 2.72cd | 29.33 ± 1.61d | 49.19 ± 2.43a"
+    },
+    {
+     "key": "stem_diameter",
+     "value": 8.07,
+     "unit": "mm",
+     "sd": 1.39,
+     "quote": "SDM (mm) | 8.07 ± 1.39bc | 9.5 ± 1.76a | 6.96 ± 0.9d | 8.53 ± 1.23b | 7.44 ± 1.06c"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "meng-2019-nameko/strain",
+   "field": "strain",
+   "value": "CCMJ2806",
+   "record": {
+    "collection": "Engineering Research Center of the Chinese Ministry of Education for Edible and Medicinal Fungi, Jilin Agricultural University",
+    "number": "CCMJ2806",
+    "used_for": "growing trial on sawdust and corn stalks"
+   },
+   "quote": "The P. microspora strain (strain number: CCMJ2806) was obtained from the Engineering Research Center of the Chinese Ministry of Education for Edible and Medicinal Fungi, Jilin Agricultural University.",
+   "locator": "Section 2.1"
+  },
+  {
+   "id": "meng-2019-nameko/mucus",
+   "field": "texture_note",
+   "value": "The more corn stalks in the growing mix, the less slime on the mushrooms",
+   "record": {
+    "material": "fruiting_body",
+    "how_judged": "method not stated; shown as plus signs in Table 3"
+   },
+   "quote": "The amount of P. microspora mucus decreased as the proportion of corn stalks in the substrate increased",
+   "locator": "Section 3.3, text above Table 3"
+  },
+  {
+   "id": "meng-2019-nameko/metals",
+   "field": "safety_note",
+   "value": "Mushrooms grown on sawdust held 1.12 mg/kg arsenic, 0.31 mg/kg cadmium and 0.92 mg/kg lead; the authors say all amounts met China's standards",
+   "record": {
+    "material": "fruiting_body, dried"
+   },
+   "quote": "Harmful element | Arsenic/mg kg−1 | 1.12 ± 0.08c | 0.83 ± 0.04d | 1.41 ± 0.06a | 0.52 ± 0.05e | 1.25 ± 0.08b … Cadmium/mg kg−1 | 0.31 ± 0.02c | 0.52 ± 0.05a | 0.38 ± 0.03b | 0.41 ± 0.03b | 0.42 ± 0.03b … Lead/mg kg−1 | 0.92 ± 0.01d | 2.39 ± 0.03b | 1.49 ± 0.01c | 2.59 ± 0.08b | 3.64 ± 0.41a … All amounts of harmful elements met China's food safety standards for edible fungi",
+   "locator": "Table 6, column CK, and the text below it"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Total sugar 30.50%",
+   "why": "Measured as all sugars together by a colour method, so it is neither free sugars nor carbohydrate"
+  },
+  {
+   "what": "Columns T1 to T4",
+   "why": "Corn stalk trials; the sawdust control is the usual way to grow it"
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+  "reader": "verifier (second reader)",
+  "read_at": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13117257",
+  "sets": {
+    "chen-2026-tremella/cottonseed-size": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "TYH-SD1 (Fuyin Yellow Fungus), CCTCC NO: M 2023494",
+        "conditions": "cottonseed hulls (MZK); 20–25 °C, 80–90% relative humidity, 43 d; substrate moisture 55–60%",
+        "method": "determined as described previously [13]; n = 3 for each group"
+      },
+      "rows": {
+        "cap_diameter": {
+          "value": 114.99,
+          "unit": "mm",
+          "sd": 13.09,
+          "quote": "MZK | 91.33 ± 4.10 c | 24.78 ± 1.33 c | 84.43 ± 3.55 c | 47.01 ± 5.63 a | 114.99 ± 13.09 ab | 0.17 ± 0.02 b | 40.29 ± 1.41 c"
+        },
+        "cap_thickness": {
+          "value": 0.17,
+          "unit": "mm",
+          "sd": 0.02,
+          "quote": "MZK | 91.33 ± 4.10 c | 24.78 ± 1.33 c | 84.43 ± 3.55 c | 47.01 ± 5.63 a | 114.99 ± 13.09 ab | 0.17 ± 0.02 b | 40.29 ± 1.41 c"
+        }
+      }
+    },
+    "chen-2026-tremella/sawdust-size": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "TYH-SD1 (Fuyin Yellow Fungus), CCTCC NO: M 2023494",
+        "conditions": "Machilus pauhoi sawdust (BNM); 20–25 °C, 80–90% relative humidity, 43 d; substrate moisture 55–60%",
+        "method": "determined as described previously [13]; n = 3 for each group"
+      },
+      "rows": {
+        "cap_diameter": {
+          "value": 121.5,
+          "unit": "mm",
+          "sd": 11.58,
+          "quote": "BNM | 123.33 ± 15.72 a | 27.72 ± 4.58 c | 115.57 ± 15.79 a | 47.31 ± 7.19 a | 121.50 ± 11.58 a | 0.18 ± 0.02 ab | 54.41 ± 7.08 a"
+        },
+        "cap_thickness": {
+          "value": 0.18,
+          "unit": "mm",
+          "sd": 0.02,
+          "quote": "BNM | 123.33 ± 15.72 a | 27.72 ± 4.58 c | 115.57 ± 15.79 a | 47.31 ± 7.19 a | 121.50 ± 11.58 a | 0.18 ± 0.02 ab | 54.41 ± 7.08 a"
+        }
+      }
+    }
+  },
+  "facts": {
+    "chen-2026-tremella/strain": {
+      "found": true,
+      "value": "TYH-SD1 (Fuyin Yellow Fungus), a monosporic hybrid of Tr21 and TWW01-AX, deposited as CCTCC NO: M 2023494",
+      "record": {
+        "collection": "China Center for Type Culture Collection (CCTCC)",
+        "number": "M 2023494",
+        "used_for": "grown to fruiting bodies on five substrates"
+      },
+      "quote": "“Fuyin Yellow Fungus” (No. TYH-SD1) is a novel T. fuciformis strain developed in our laboratory through monosporic hybridization, with parental strains Tr21 and TWW01-AX. Its non-major crop variety identification code is Min. ID 2022007, and it has been deposited in the China Center for Type Culture Collection (CCTCC) under the accession number CCTCC NO: M 2023494.",
+      "agrees": true
+    }
+  }
+}

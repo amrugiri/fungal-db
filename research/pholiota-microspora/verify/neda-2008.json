@@ -1,0 +1,75 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.jstage.jst.go.jp/article/mycosci/49/1/49_MYC49088/_pdf",
+  "sets": {
+    "neda-2008/fruiting-body": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "not_applicable",
+        "strain_or_product": "species description; type of Agaricus microsporus (K(M)130654) and six Japanese specimens (TFM) examined",
+        "conditions": "on the trunk of deciduous trees, especially Fagus, in autumn",
+        "method": "not stated"
+      },
+      "rows": {
+        "cap_diameter": {
+          "min": 25,
+          "max": 100,
+          "unit": "mm",
+          "quote": "Pileus 25–100 mm broad"
+        },
+        "stem_length": {
+          "min": 25,
+          "max": 80,
+          "unit": "mm",
+          "quote": "Stipe 25–80 mm long, 3–15 mm thick"
+        },
+        "stem_diameter": {
+          "min": 3,
+          "max": 15,
+          "unit": "mm",
+          "quote": "Stipe 25–80 mm long, 3–15 mm thick"
+        },
+        "spore_length": {
+          "min": 4,
+          "max": 6,
+          "unit": "μm",
+          "quote": "ellipsoidal, oblong or subovate, obtuse, not truncate at the ends, smooth, 4–6 × 2.5–4 μm"
+        },
+        "spore_width": {
+          "min": 2.5,
+          "max": 4,
+          "unit": "μm",
+          "quote": "ellipsoidal, oblong or subovate, obtuse, not truncate at the ends, smooth, 4–6 × 2.5–4 μm"
+        }
+      }
+    }
+  },
+  "facts": {
+    "neda-2008/name": {
+      "found": true,
+      "value": "Pholiota microspora (Berk.) Sacc., 1887, is the correct name for the present nameko",
+      "quote": "Pholiota micorospora has priority over P. nameko; hence, the name should be adopted as the correct name for the present “nameko” (Art. 11.4., ICBN Vienna Code).",
+      "agrees": true
+    },
+    "neda-2008/synonym": {
+      "found": true,
+      "value": "Pholiota nameko (T. Ito) S. Ito & S. Imai is a synonym of P. microspora",
+      "quote": "The author concludes P. nameko is a synonym of P. microspora.",
+      "agrees": true
+    },
+    "neda-2008/common-name": {
+      "found": true,
+      "value": "Japanese name Nameko, also Namesugitake",
+      "quote": "Japanese name: “Nameko” (“Namesugitake”).",
+      "agrees": true
+    },
+    "neda-2008/cap": {
+      "found": true,
+      "value": "Cap bay-brown at the center, paler on the margin, smooth, glabrous, very glutinous",
+      "quote": "surface bay-brown at the center, paler on the margin, then becoming paler with age, smooth, glabrous, very glutinous",
+      "agrees": true
+    }
+  }
+}

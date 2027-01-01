@@ -54,13 +54,15 @@ export const labels = (s: Species) => sets(s, "composition", (x) => x.rows.lengt
 /* One panel or instrument study is one chart: same source, same scale, same attributes. */
 export type Study = { id: string; source: string; keys: string[]; min: number; max: number; sets: MSet[] };
 export function studies(s: Species, kind: "sensory_panel" | "texture"): Study[] {
-  const by = new Map<string, Study>();
-  for (const x of s.sets.filter((q) => q.kind === kind)) {
-    const min = Number(x.record.scale_min), max = Number(x.record.scale_max), id = `${x.source}|${min}|${max}|${x.rows.map((r) => r.unit).join()}`;
-    const st = by.get(id) ?? { id, source: x.source, keys: [], min, max, sets: [] };
-    st.sets.push(x); for (const r of x.rows) if (!st.keys.includes(r.key)) st.keys.push(r.key); by.set(id, st);
+  const all: Study[] = [], units = (x: MSet) => [...new Set(x.rows.map((r) => r.unit))].sort().join();
+  // The fullest samples go first, so one scored on only some of the attributes joins its own control instead of starting a second chart.
+  for (const x of s.sets.filter((q) => q.kind === kind).sort((a, b) => b.rows.length - a.rows.length)) {
+    const min = Number(x.record.scale_min), max = Number(x.record.scale_max), same = (a: number, b: number) => Object.is(a, b);
+    const st = all.find((q) => q.source === x.source && same(q.min, min) && same(q.max, max) && units(q.sets[0]!) === units(x) && x.rows.filter((r) => q.keys.includes(r.key)).length * 3 >= q.keys.length) ?? { id: x.id, source: x.source, keys: [], min, max, sets: [] };
+    if (!st.sets.length) all.push(st); st.sets.push(x); for (const r of x.rows) if (!st.keys.includes(r.key)) st.keys.push(r.key);
   }
-  return [...by.values()].sort((a, b) => b.keys.length * b.sets.length - a.keys.length * a.sets.length);
+  for (const st of all) st.sets.sort((a, b) => s.sets.indexOf(a) - s.sets.indexOf(b)); // back to the paper's own order
+  return all.sort((a, b) => b.keys.length * b.sets.length - a.keys.length * a.sets.length);
 }
 
 export const ESSENTIAL = ["histidine", "isoleucine", "leucine", "lysine", "methionine", "cysteine", "methionine_cysteine", "phenylalanine", "tyrosine", "phenylalanine_tyrosine", "threonine", "tryptophan", "valine"];

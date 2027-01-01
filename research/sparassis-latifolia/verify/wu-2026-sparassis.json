@@ -1,0 +1,17 @@
+{
+ "reader": "verifier (blind second reading)",
+ "read_at": "https://www.mdpi.com/2311-5637/12/11/533",
+ "sets": {},
+ "facts": {
+  "wu-2026-sparassis/octenone": {
+   "found": true,
+   "value": "1-Octen-3-one (mushroom, green), the most dominant aroma contributor at every stage, rOAV 1459.75 unfermented and 1026.55 to 1883.86 during fermentation",
+   "record": {
+    "material": "S. latifolia superfine powder, unfermented (just after inoculation) and fermented with Lp. plantarum",
+    "method": "GC×GC-TOFMS; rOAV from published odour thresholds in water"
+   },
+   "quote": "1-Octen-3-one emerged as the most dominant aroma contributor throughout the fermentation process […] confirming that the characteristic mushroom note serves as the signature aroma of SLSP […] 1-Octen-3-one | 0.01 | 1459.75 ± 222.49 b | 1420.77 ± 200.99 b | 1622.85 ± 149.15 b | 1883.86 ± 185.65 a | 1303.3 ± 106.03 bc | 1026.55 ± 108.04 c | mushroom, green",
+   "agrees": true
+  }
+ }
+}

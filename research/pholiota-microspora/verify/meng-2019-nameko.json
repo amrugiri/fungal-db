@@ -1,0 +1,257 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9060681/fullTextXML",
+  "sets": {
+    "meng-2019-nameko/sawdust-dry": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "dry_weight",
+        "strain_or_product": "strain CCMJ2806, substrate CK (76% poplar sawdust, no corn stalks)",
+        "protein_method": "Kjeldahl (Kjeltec 8000, Foss)",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "protein": {
+          "value": 21.04,
+          "unit": "%",
+          "sd": 0.23,
+          "quote": "Crude protein% | 21.04 ± 0.23a"
+        },
+        "fat": {
+          "value": 1.15,
+          "unit": "%",
+          "sd": 0.08,
+          "quote": "Fat% | 1.15 ± 0.0 8a"
+        },
+        "calcium": {
+          "value": 820.33,
+          "unit": "mg/kg",
+          "sd": 1.53,
+          "quote": "Major element | Calcium/mg kg−1 | 820.33 ± 1.53c"
+        },
+        "sodium": {
+          "value": 140.33,
+          "unit": "mg/kg",
+          "sd": 2.52,
+          "quote": "Sodium/mg kg−1 | 140.33 ± 2.52d"
+        },
+        "magnesium": {
+          "value": 1220.12,
+          "unit": "mg/kg",
+          "sd": 1.78,
+          "quote": "Magnesium/mg kg−1 | 1220.12 ± 1.78b"
+        },
+        "iron": {
+          "value": 130.29,
+          "unit": "mg/kg",
+          "sd": 1.21,
+          "quote": "Iron/mg kg−1 | 130.29 ± 1.21c"
+        },
+        "zinc": {
+          "value": 51.44,
+          "unit": "mg/kg",
+          "sd": 1.34,
+          "quote": "Zinc/mg kg−1 | 51.44 ± 1.34c"
+        }
+      }
+    },
+    "meng-2019-nameko/sawdust-fresh": {
+      "material": "fruiting_body",
+      "basis": "fresh_weight",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "fresh_weight",
+        "strain_or_product": "strain CCMJ2806, substrate CK (76% poplar sawdust, no corn stalks)",
+        "protein_method": "Kjeldahl (Kjeltec 8000, Foss)",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "moisture": {
+          "value": 92.06,
+          "unit": "%",
+          "sd": 0.08,
+          "quote": "Moisture% | 92.06 ± 0.08b"
+        }
+      }
+    },
+    "meng-2019-nameko/sawdust-amino-acids": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "dry_weight",
+        "strain_or_product": "strain CCMJ2806, substrate CK (76% poplar sawdust, no corn stalks)",
+        "hydrolysis_method": "not stated; dried powder on a Hitachi L8900 amino acid analyser"
+      },
+      "rows": {
+        "aspartic_acid": {
+          "value": 0.75,
+          "unit": "%",
+          "sd": 0.11,
+          "quote": "Asp | 0.75 ± 0.11c"
+        },
+        "threonine": {
+          "value": 0.17,
+          "unit": "%",
+          "sd": 0.01,
+          "quote": "Thrb | 0.17 ± 0.01c"
+        },
+        "serine": {
+          "value": 0.05,
+          "unit": "%",
+          "sd": 0.01,
+          "quote": "Ser | 0.05 ± 0.01c"
+        },
+        "glutamic_acid": {
+          "value": 1.84,
+          "unit": "%",
+          "sd": 0.15,
+          "quote": "Glu | 1.84 ± 0.15ab"
+        },
+        "glycine": {
+          "value": 0.42,
+          "unit": "%",
+          "sd": 0.02,
+          "quote": "Gly | 0.42 ± 0.02b"
+        },
+        "alanine": {
+          "value": 0.39,
+          "unit": "%",
+          "sd": 0.01,
+          "quote": "Ala | 0.39 ± 0.01c"
+        },
+        "valine": {
+          "value": 0.779,
+          "unit": "%",
+          "sd": 0.04,
+          "quote": "Valb | 0.779 ± 0.04a"
+        },
+        "methionine": {
+          "value": 1.57,
+          "unit": "%",
+          "sd": 0.1,
+          "quote": "Metb | 1.57 ± 0.10b"
+        },
+        "isoleucine": {
+          "value": 0.57,
+          "unit": "%",
+          "sd": 0.02,
+          "quote": "Ileb | 0.57 ± 0.02ab"
+        },
+        "leucine": {
+          "value": 1.25,
+          "unit": "%",
+          "sd": 0.12,
+          "quote": "Leub | 1.25 ± 0.12a"
+        },
+        "tyrosine": {
+          "value": 0.33,
+          "unit": "%",
+          "sd": 0.01,
+          "quote": "Tyr | 0.33 ± 0.01ab"
+        },
+        "phenylalanine": {
+          "value": 0.72,
+          "unit": "%",
+          "sd": 0.03,
+          "quote": "Pheb | 0.72 ± 0.03b"
+        },
+        "lysine": {
+          "value": 0.83,
+          "unit": "%",
+          "sd": 0.04,
+          "quote": "Lysb | 0.83 ± 0.04a"
+        },
+        "histidine": {
+          "value": 0.35,
+          "unit": "%",
+          "sd": 0.02,
+          "quote": "His | 0.35 ± 0.02a"
+        },
+        "arginine": {
+          "value": 0.99,
+          "unit": "%",
+          "sd": 0.04,
+          "quote": "Arg | 0.99 ± 0.04a"
+        },
+        "proline": {
+          "value": 0.73,
+          "unit": "%",
+          "sd": 0.01,
+          "quote": "Pro | 0.73 ± 0.01bc"
+        },
+        "total_essential": {
+          "value": 5.88,
+          "unit": "%",
+          "sd": 0.08,
+          "quote": "Total essential amino acids | 5.88 ± 0.08b"
+        },
+        "total": {
+          "value": 11.72,
+          "unit": "%",
+          "sd": 0.14,
+          "quote": "Total amino acids | 11.72 ± 0.14b"
+        }
+      }
+    },
+    "meng-2019-nameko/sawdust-size": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "not_applicable",
+        "strain_or_product": "strain CCMJ2806, substrate CK (76% poplar sawdust, no corn stalks)",
+        "conditions": "fruiting at 14–18 °C, humidity 93–96%, CO2 < 2000 ppm, light 50–500 lx/12 h; harvested before the pilei had unfolded",
+        "method": "vernier calliper on fresh fruiting bodies"
+      },
+      "rows": {
+        "cap_diameter": {
+          "value": 25.32,
+          "unit": "mm",
+          "sd": 2.97,
+          "quote": "PD (mm) | 25.32 ± 2.97c"
+        },
+        "cap_thickness": {
+          "value": 15.17,
+          "unit": "mm",
+          "sd": 1.43,
+          "quote": "PT (mm) | 15.17 ± 1.43b"
+        },
+        "stem_length": {
+          "value": 33.59,
+          "unit": "mm",
+          "sd": 0.93,
+          "quote": "SL (mm) | 33.59 ± 0.93c"
+        },
+        "stem_diameter": {
+          "value": 8.07,
+          "unit": "mm",
+          "sd": 1.39,
+          "quote": "SDM (mm) | 8.07 ± 1.39bc"
+        }
+      }
+    }
+  },
+  "facts": {
+    "meng-2019-nameko/strain": {
+      "found": true,
+      "value": "Strain CCMJ2806, from the Engineering Research Center of the Chinese Ministry of Education for Edible and Medicinal Fungi, Jilin Agricultural University",
+      "quote": "The P. microspora strain (strain number: CCMJ2806) was obtained from the Engineering Research Center of the Chinese Ministry of Education for Edible and Medicinal Fungi, Jilin Agricultural University.",
+      "agrees": true
+    },
+    "meng-2019-nameko/mucus": {
+      "found": true,
+      "value": "Mucus decreased as the share of corn stalks rose; Table 3 prints +++ for CK, ++ for T1 and T2, + for T3 and T4",
+      "quote": "The amount of P. microspora mucus decreased as the proportion of corn stalks in the substrate increased, with a gradual decrease of the C/N ratio and a decrease in carbon content.",
+      "agrees": true
+    },
+    "meng-2019-nameko/metals": {
+      "found": true,
+      "value": "Column CK: arsenic 1.12 ± 0.08, cadmium 0.31 ± 0.02, mercury 0.03 ± 0.01, lead 0.92 ± 0.01 mg/kg; all said to meet China's food safety standards for edible fungi",
+      "quote": "Arsenic/mg kg −1 | 1.12 ± 0.08c … Cadmium/mg kg −1 | 0.31 ± 0.02c … Lead/mg kg −1 | 0.92 ± 0.01d … All amounts of harmful elements met China's food safety standards for edible fungi.",
+      "agrees": true
+    }
+  }
+}

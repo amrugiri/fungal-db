@@ -1,0 +1,795 @@
+{
+ "source": {
+  "id": "ma-2016-sparassis",
+  "kind": "journal",
+  "authors": "Ma L, Lin Y, Ying Z, Jiang X",
+  "year": 2016,
+  "title": "广叶绣球菌菌丝体与子实体蛋白质营养价值评价 (Nutritional value of proteins from mycelia and fruit bodies of Sparassis latifolia)",
+  "venue": "Food Science (食品科学) 37(5): 214-218",
+  "doi": "10.7506/spkx1002-6630-201605038",
+  "url": "https://www.spkx.net.cn/fileup/HTML/201605038.shtml",
+  "access": "full_text",
+  "read_at": "https://www.spkx.net.cn/fileup/HTML/201605038.shtml",
+  "funding": "Fujian provincial government and Fujian Academy of Agricultural Sciences grants"
+ },
+ "sets": [
+  {
+   "id": "ma-2016-sparassis/fruiting-protein",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Section 2.1, fruiting body",
+   "record": {
+    "strain_or_product": "cultivated fruiting bodies, cultivar Minxiu No. 1 (闽绣1号)",
+    "protein_method": "GB/T 5009.5-2010, automatic Kjeldahl analyser",
+    "nitrogen_factor": "not stated"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 13.4,
+     "unit": "%",
+     "quote": "研究结果表明，子实体中蛋白质含量为13.4%，与草栽或段木栽培灵芝相差不大[30]。而菌丝体蛋白质含量由于培养基配方不同稍有差异，分别为：26.8%（玉米粉配方）、30.4%（面粉配方）、30.6%（糯米粉配方）。"
+    }
+   ]
+  },
+  {
+   "id": "ma-2016-sparassis/fruiting-amino",
+   "kind": "amino_acids",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 1, fruiting body",
+   "record": {
+    "strain_or_product": "cultivated fruiting bodies, cultivar Minxiu No. 1 (闽绣1号)",
+    "hydrolysis_method": "GB/T 5009.124-2003, Hitachi L-8800 analyser; tryptophan not measured"
+   },
+   "rows": [
+    {
+     "key": "isoleucine",
+     "value": 0.39,
+     "unit": "%",
+     "quote": "异亮氨酸　0.39　0.93　0.96　0.97"
+    },
+    {
+     "key": "leucine",
+     "value": 0.73,
+     "unit": "%",
+     "quote": "亮氨酸　0.73　1.86　1.79　1.83"
+    },
+    {
+     "key": "methionine",
+     "value": 1.61,
+     "unit": "%",
+     "quote": "蛋氨酸　1.61　0.54　0.34　0.51"
+    },
+    {
+     "key": "cysteine",
+     "value": 0.07,
+     "unit": "%",
+     "quote": "胱氨酸　0.07　0.32　0.12　0.18"
+    },
+    {
+     "key": "phenylalanine",
+     "value": 0.46,
+     "unit": "%",
+     "quote": "苯丙氨酸　0.46　1.03　1.07　1.06"
+    },
+    {
+     "key": "tyrosine",
+     "value": 0.27,
+     "unit": "%",
+     "quote": "酪氨酸　0.27　0.84　0.63　0.77"
+    },
+    {
+     "key": "threonine",
+     "value": 0.52,
+     "unit": "%",
+     "quote": "苏氨酸　0.52　1.16　1.09　1.17"
+    },
+    {
+     "key": "valine",
+     "value": 0.58,
+     "unit": "%",
+     "quote": "缬氨酸 　0.58　1.38　1.33　1.36"
+    },
+    {
+     "key": "lysine",
+     "value": 0.46,
+     "unit": "%",
+     "quote": "赖氨酸　0.46　1.44　1.54　1.59"
+    },
+    {
+     "key": "total_essential",
+     "value": 5.09,
+     "unit": "%",
+     "quote": "必需氨基酸总量　5.09　9.50　8.87　9.44"
+    },
+    {
+     "key": "serine",
+     "value": 0.56,
+     "unit": "%",
+     "quote": "丝氨酸　0.56　1.25　1.34　1.32"
+    },
+    {
+     "key": "glutamic_acid",
+     "value": 1.42,
+     "unit": "%",
+     "quote": "谷氨酸　1.42　3.38　4.26　3.42"
+    },
+    {
+     "key": "glycine",
+     "value": 0.5,
+     "unit": "%",
+     "quote": "甘氨酸　0.5 0　1.26　1.32　1.30"
+    },
+    {
+     "key": "alanine",
+     "value": 0.67,
+     "unit": "%",
+     "quote": "丙氨酸　0.67　1.51　1.48　1.54"
+    },
+    {
+     "key": "aspartic_acid",
+     "value": 1.06,
+     "unit": "%",
+     "quote": "天冬氨酸　1.06　2.10　2.09　2.20"
+    },
+    {
+     "key": "histidine",
+     "value": 0.18,
+     "unit": "%",
+     "quote": "组氨酸　0.18　0.56　0.61　0.58"
+    },
+    {
+     "key": "arginine",
+     "value": 0.52,
+     "unit": "%",
+     "quote": "精氨酸　0.52　1.56　1.76　2.08"
+    },
+    {
+     "key": "proline",
+     "value": 0.47,
+     "unit": "%",
+     "quote": "脯氨酸　0.47　1.28　1.45　1.25"
+    },
+    {
+     "key": "total",
+     "value": 10.47,
+     "unit": "%",
+     "quote": "氨基酸总量　10.47　22.40　23.18　23.13"
+    }
+   ]
+  },
+  {
+   "id": "ma-2016-sparassis/fruiting-quality",
+   "kind": "protein_quality",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Tables 3 and 4, fruiting body",
+   "record": {
+    "strain_or_product": "cultivated fruiting bodies, cultivar Minxiu No. 1 (闽绣1号)",
+    "reference_pattern": "FAO/WHO pattern for the amino acid score; the index and the biological value were calculated by the method of Bano et al.",
+    "age_group": "not stated",
+    "digestibility_method": "none, digestibility was not measured",
+    "subjects": "none, calculated from amino acids",
+    "funding": "Fujian provincial government and Fujian Academy of Agricultural Sciences grants"
+   },
+   "rows": [
+    {
+     "key": "amino_acid_score",
+     "value": 79.88,
+     "unit": "score",
+     "quote": "评分　57.70　73.72　46.86　66.05　79.88　103.79　56.70　85.23"
+    },
+    {
+     "key": "essential_amino_acid_index",
+     "value": 89.54,
+     "unit": "index, calculated",
+     "quote": "子实体　89.54　85.90　12.00"
+    },
+    {
+     "key": "biological_value",
+     "value": 85.9,
+     "unit": "index, calculated",
+     "quote": "子实体　89.54　85.90　12.00"
+    }
+   ]
+  },
+  {
+   "id": "ma-2016-sparassis/mycelium-corn-protein",
+   "kind": "composition",
+   "material": "mycelium",
+   "basis": "dry_weight",
+   "locator": "Section 2.1, mycelium, corn flour medium",
+   "record": {
+    "strain_or_product": "Minxiu No. 1 mycelium, liquid culture with corn flour",
+    "protein_method": "GB/T 5009.5-2010, automatic Kjeldahl analyser",
+    "nitrogen_factor": "not stated"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 26.8,
+     "unit": "%",
+     "quote": "研究结果表明，子实体中蛋白质含量为13.4%，与草栽或段木栽培灵芝相差不大[30]。而菌丝体蛋白质含量由于培养基配方不同稍有差异，分别为：26.8%（玉米粉配方）、30.4%（面粉配方）、30.6%（糯米粉配方）。"
+    }
+   ]
+  },
+  {
+   "id": "ma-2016-sparassis/mycelium-corn-amino",
+   "kind": "amino_acids",
+   "material": "mycelium",
+   "basis": "dry_weight",
+   "locator": "Table 1, mycelium, corn flour medium",
+   "record": {
+    "strain_or_product": "Minxiu No. 1 mycelium, liquid culture with corn flour",
+    "hydrolysis_method": "GB/T 5009.124-2003, Hitachi L-8800 analyser; tryptophan not measured"
+   },
+   "rows": [
+    {
+     "key": "isoleucine",
+     "value": 0.93,
+     "unit": "%",
+     "quote": "异亮氨酸　0.39　0.93　0.96　0.97"
+    },
+    {
+     "key": "leucine",
+     "value": 1.86,
+     "unit": "%",
+     "quote": "亮氨酸　0.73　1.86　1.79　1.83"
+    },
+    {
+     "key": "methionine",
+     "value": 0.54,
+     "unit": "%",
+     "quote": "蛋氨酸　1.61　0.54　0.34　0.51"
+    },
+    {
+     "key": "cysteine",
+     "value": 0.32,
+     "unit": "%",
+     "quote": "胱氨酸　0.07　0.32　0.12　0.18"
+    },
+    {
+     "key": "phenylalanine",
+     "value": 1.03,
+     "unit": "%",
+     "quote": "苯丙氨酸　0.46　1.03　1.07　1.06"
+    },
+    {
+     "key": "tyrosine",
+     "value": 0.84,
+     "unit": "%",
+     "quote": "酪氨酸　0.27　0.84　0.63　0.77"
+    },
+    {
+     "key": "threonine",
+     "value": 1.16,
+     "unit": "%",
+     "quote": "苏氨酸　0.52　1.16　1.09　1.17"
+    },
+    {
+     "key": "valine",
+     "value": 1.38,
+     "unit": "%",
+     "quote": "缬氨酸 　0.58　1.38　1.33　1.36"
+    },
+    {
+     "key": "lysine",
+     "value": 1.44,
+     "unit": "%",
+     "quote": "赖氨酸　0.46　1.44　1.54　1.59"
+    },
+    {
+     "key": "total_essential",
+     "value": 9.5,
+     "unit": "%",
+     "quote": "必需氨基酸总量　5.09　9.50　8.87　9.44"
+    },
+    {
+     "key": "serine",
+     "value": 1.25,
+     "unit": "%",
+     "quote": "丝氨酸　0.56　1.25　1.34　1.32"
+    },
+    {
+     "key": "glutamic_acid",
+     "value": 3.38,
+     "unit": "%",
+     "quote": "谷氨酸　1.42　3.38　4.26　3.42"
+    },
+    {
+     "key": "glycine",
+     "value": 1.26,
+     "unit": "%",
+     "quote": "甘氨酸　0.5 0　1.26　1.32　1.30"
+    },
+    {
+     "key": "alanine",
+     "value": 1.51,
+     "unit": "%",
+     "quote": "丙氨酸　0.67　1.51　1.48　1.54"
+    },
+    {
+     "key": "aspartic_acid",
+     "value": 2.1,
+     "unit": "%",
+     "quote": "天冬氨酸　1.06　2.10　2.09　2.20"
+    },
+    {
+     "key": "histidine",
+     "value": 0.56,
+     "unit": "%",
+     "quote": "组氨酸　0.18　0.56　0.61　0.58"
+    },
+    {
+     "key": "arginine",
+     "value": 1.56,
+     "unit": "%",
+     "quote": "精氨酸　0.52　1.56　1.76　2.08"
+    },
+    {
+     "key": "proline",
+     "value": 1.28,
+     "unit": "%",
+     "quote": "脯氨酸　0.47　1.28　1.45　1.25"
+    },
+    {
+     "key": "total",
+     "value": 22.4,
+     "unit": "%",
+     "quote": "氨基酸总量　10.47　22.40　23.18　23.13"
+    }
+   ]
+  },
+  {
+   "id": "ma-2016-sparassis/mycelium-corn-quality",
+   "kind": "protein_quality",
+   "material": "mycelium",
+   "basis": "not_applicable",
+   "locator": "Tables 3 and 4, mycelium, corn flour medium",
+   "record": {
+    "strain_or_product": "Minxiu No. 1 mycelium, liquid culture with corn flour",
+    "reference_pattern": "FAO/WHO pattern for the amino acid score; the index and the biological value were calculated by the method of Bano et al.",
+    "age_group": "not stated",
+    "digestibility_method": "none, digestibility was not measured",
+    "subjects": "none, calculated from amino acids",
+    "funding": "Fujian provincial government and Fujian Academy of Agricultural Sciences grants"
+   },
+   "rows": [
+    {
+     "key": "amino_acid_score",
+     "value": 103.79,
+     "unit": "score",
+     "quote": "评分　57.70　73.72　46.86　66.05　79.88　103.79　56.70　85.23"
+    },
+    {
+     "key": "essential_amino_acid_index",
+     "value": 84.11,
+     "unit": "index, calculated",
+     "quote": "玉米粉配方　84.11　79.98　22.54"
+    },
+    {
+     "key": "biological_value",
+     "value": 79.98,
+     "unit": "index, calculated",
+     "quote": "玉米粉配方　84.11　79.98　22.54"
+    }
+   ]
+  },
+  {
+   "id": "ma-2016-sparassis/mycelium-wheat-protein",
+   "kind": "composition",
+   "material": "mycelium",
+   "basis": "dry_weight",
+   "locator": "Section 2.1, mycelium, wheat flour medium",
+   "record": {
+    "strain_or_product": "Minxiu No. 1 mycelium, liquid culture with wheat flour",
+    "protein_method": "GB/T 5009.5-2010, automatic Kjeldahl analyser",
+    "nitrogen_factor": "not stated"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 30.4,
+     "unit": "%",
+     "quote": "研究结果表明，子实体中蛋白质含量为13.4%，与草栽或段木栽培灵芝相差不大[30]。而菌丝体蛋白质含量由于培养基配方不同稍有差异，分别为：26.8%（玉米粉配方）、30.4%（面粉配方）、30.6%（糯米粉配方）。"
+    }
+   ]
+  },
+  {
+   "id": "ma-2016-sparassis/mycelium-wheat-amino",
+   "kind": "amino_acids",
+   "material": "mycelium",
+   "basis": "dry_weight",
+   "locator": "Table 1, mycelium, wheat flour medium",
+   "record": {
+    "strain_or_product": "Minxiu No. 1 mycelium, liquid culture with wheat flour",
+    "hydrolysis_method": "GB/T 5009.124-2003, Hitachi L-8800 analyser; tryptophan not measured"
+   },
+   "rows": [
+    {
+     "key": "isoleucine",
+     "value": 0.96,
+     "unit": "%",
+     "quote": "异亮氨酸　0.39　0.93　0.96　0.97"
+    },
+    {
+     "key": "leucine",
+     "value": 1.79,
+     "unit": "%",
+     "quote": "亮氨酸　0.73　1.86　1.79　1.83"
+    },
+    {
+     "key": "methionine",
+     "value": 0.34,
+     "unit": "%",
+     "quote": "蛋氨酸　1.61　0.54　0.34　0.51"
+    },
+    {
+     "key": "cysteine",
+     "value": 0.12,
+     "unit": "%",
+     "quote": "胱氨酸　0.07　0.32　0.12　0.18"
+    },
+    {
+     "key": "phenylalanine",
+     "value": 1.07,
+     "unit": "%",
+     "quote": "苯丙氨酸　0.46　1.03　1.07　1.06"
+    },
+    {
+     "key": "tyrosine",
+     "value": 0.63,
+     "unit": "%",
+     "quote": "酪氨酸　0.27　0.84　0.63　0.77"
+    },
+    {
+     "key": "threonine",
+     "value": 1.09,
+     "unit": "%",
+     "quote": "苏氨酸　0.52　1.16　1.09　1.17"
+    },
+    {
+     "key": "valine",
+     "value": 1.33,
+     "unit": "%",
+     "quote": "缬氨酸 　0.58　1.38　1.33　1.36"
+    },
+    {
+     "key": "lysine",
+     "value": 1.54,
+     "unit": "%",
+     "quote": "赖氨酸　0.46　1.44　1.54　1.59"
+    },
+    {
+     "key": "total_essential",
+     "value": 8.87,
+     "unit": "%",
+     "quote": "必需氨基酸总量　5.09　9.50　8.87　9.44"
+    },
+    {
+     "key": "serine",
+     "value": 1.34,
+     "unit": "%",
+     "quote": "丝氨酸　0.56　1.25　1.34　1.32"
+    },
+    {
+     "key": "glutamic_acid",
+     "value": 4.26,
+     "unit": "%",
+     "quote": "谷氨酸　1.42　3.38　4.26　3.42"
+    },
+    {
+     "key": "glycine",
+     "value": 1.32,
+     "unit": "%",
+     "quote": "甘氨酸　0.5 0　1.26　1.32　1.30"
+    },
+    {
+     "key": "alanine",
+     "value": 1.48,
+     "unit": "%",
+     "quote": "丙氨酸　0.67　1.51　1.48　1.54"
+    },
+    {
+     "key": "aspartic_acid",
+     "value": 2.09,
+     "unit": "%",
+     "quote": "天冬氨酸　1.06　2.10　2.09　2.20"
+    },
+    {
+     "key": "histidine",
+     "value": 0.61,
+     "unit": "%",
+     "quote": "组氨酸　0.18　0.56　0.61　0.58"
+    },
+    {
+     "key": "arginine",
+     "value": 1.76,
+     "unit": "%",
+     "quote": "精氨酸　0.52　1.56　1.76　2.08"
+    },
+    {
+     "key": "proline",
+     "value": 1.45,
+     "unit": "%",
+     "quote": "脯氨酸　0.47　1.28　1.45　1.25"
+    },
+    {
+     "key": "total",
+     "value": 23.18,
+     "unit": "%",
+     "quote": "氨基酸总量　10.47　22.40　23.18　23.13"
+    }
+   ]
+  },
+  {
+   "id": "ma-2016-sparassis/mycelium-wheat-quality",
+   "kind": "protein_quality",
+   "material": "mycelium",
+   "basis": "not_applicable",
+   "locator": "Tables 3 and 4, mycelium, wheat flour medium",
+   "record": {
+    "strain_or_product": "Minxiu No. 1 mycelium, liquid culture with wheat flour",
+    "reference_pattern": "FAO/WHO pattern for the amino acid score; the index and the biological value were calculated by the method of Bano et al.",
+    "age_group": "not stated",
+    "digestibility_method": "none, digestibility was not measured",
+    "subjects": "none, calculated from amino acids",
+    "funding": "Fujian provincial government and Fujian Academy of Agricultural Sciences grants"
+   },
+   "rows": [
+    {
+     "key": "amino_acid_score",
+     "value": 56.7,
+     "unit": "score",
+     "quote": "评分　57.70　73.72　46.86　66.05　79.88　103.79　56.70　85.23"
+    },
+    {
+     "key": "essential_amino_acid_index",
+     "value": 72.92,
+     "unit": "index, calculated",
+     "quote": "面粉配方　72.92　67.78　22.17"
+    },
+    {
+     "key": "biological_value",
+     "value": 67.78,
+     "unit": "index, calculated",
+     "quote": "面粉配方　72.92　67.78　22.17"
+    }
+   ]
+  },
+  {
+   "id": "ma-2016-sparassis/mycelium-rice-protein",
+   "kind": "composition",
+   "material": "mycelium",
+   "basis": "dry_weight",
+   "locator": "Section 2.1, mycelium, glutinous rice flour medium",
+   "record": {
+    "strain_or_product": "Minxiu No. 1 mycelium, liquid culture with glutinous rice flour",
+    "protein_method": "GB/T 5009.5-2010, automatic Kjeldahl analyser",
+    "nitrogen_factor": "not stated"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 30.6,
+     "unit": "%",
+     "quote": "研究结果表明，子实体中蛋白质含量为13.4%，与草栽或段木栽培灵芝相差不大[30]。而菌丝体蛋白质含量由于培养基配方不同稍有差异，分别为：26.8%（玉米粉配方）、30.4%（面粉配方）、30.6%（糯米粉配方）。"
+    }
+   ]
+  },
+  {
+   "id": "ma-2016-sparassis/mycelium-rice-amino",
+   "kind": "amino_acids",
+   "material": "mycelium",
+   "basis": "dry_weight",
+   "locator": "Table 1, mycelium, glutinous rice flour medium",
+   "record": {
+    "strain_or_product": "Minxiu No. 1 mycelium, liquid culture with glutinous rice flour",
+    "hydrolysis_method": "GB/T 5009.124-2003, Hitachi L-8800 analyser; tryptophan not measured"
+   },
+   "rows": [
+    {
+     "key": "isoleucine",
+     "value": 0.97,
+     "unit": "%",
+     "quote": "异亮氨酸　0.39　0.93　0.96　0.97"
+    },
+    {
+     "key": "leucine",
+     "value": 1.83,
+     "unit": "%",
+     "quote": "亮氨酸　0.73　1.86　1.79　1.83"
+    },
+    {
+     "key": "methionine",
+     "value": 0.51,
+     "unit": "%",
+     "quote": "蛋氨酸　1.61　0.54　0.34　0.51"
+    },
+    {
+     "key": "cysteine",
+     "value": 0.18,
+     "unit": "%",
+     "quote": "胱氨酸　0.07　0.32　0.12　0.18"
+    },
+    {
+     "key": "phenylalanine",
+     "value": 1.06,
+     "unit": "%",
+     "quote": "苯丙氨酸　0.46　1.03　1.07　1.06"
+    },
+    {
+     "key": "tyrosine",
+     "value": 0.77,
+     "unit": "%",
+     "quote": "酪氨酸　0.27　0.84　0.63　0.77"
+    },
+    {
+     "key": "threonine",
+     "value": 1.17,
+     "unit": "%",
+     "quote": "苏氨酸　0.52　1.16　1.09　1.17"
+    },
+    {
+     "key": "valine",
+     "value": 1.36,
+     "unit": "%",
+     "quote": "缬氨酸 　0.58　1.38　1.33　1.36"
+    },
+    {
+     "key": "lysine",
+     "value": 1.59,
+     "unit": "%",
+     "quote": "赖氨酸　0.46　1.44　1.54　1.59"
+    },
+    {
+     "key": "total_essential",
+     "value": 9.44,
+     "unit": "%",
+     "quote": "必需氨基酸总量　5.09　9.50　8.87　9.44"
+    },
+    {
+     "key": "serine",
+     "value": 1.32,
+     "unit": "%",
+     "quote": "丝氨酸　0.56　1.25　1.34　1.32"
+    },
+    {
+     "key": "glutamic_acid",
+     "value": 3.42,
+     "unit": "%",
+     "quote": "谷氨酸　1.42　3.38　4.26　3.42"
+    },
+    {
+     "key": "glycine",
+     "value": 1.3,
+     "unit": "%",
+     "quote": "甘氨酸　0.5 0　1.26　1.32　1.30"
+    },
+    {
+     "key": "alanine",
+     "value": 1.54,
+     "unit": "%",
+     "quote": "丙氨酸　0.67　1.51　1.48　1.54"
+    },
+    {
+     "key": "aspartic_acid",
+     "value": 2.2,
+     "unit": "%",
+     "quote": "天冬氨酸　1.06　2.10　2.09　2.20"
+    },
+    {
+     "key": "histidine",
+     "value": 0.58,
+     "unit": "%",
+     "quote": "组氨酸　0.18　0.56　0.61　0.58"
+    },
+    {
+     "key": "arginine",
+     "value": 2.08,
+     "unit": "%",
+     "quote": "精氨酸　0.52　1.56　1.76　2.08"
+    },
+    {
+     "key": "proline",
+     "value": 1.25,
+     "unit": "%",
+     "quote": "脯氨酸　0.47　1.28　1.45　1.25"
+    },
+    {
+     "key": "total",
+     "value": 23.13,
+     "unit": "%",
+     "quote": "氨基酸总量　10.47　22.40　23.18　23.13"
+    }
+   ]
+  },
+  {
+   "id": "ma-2016-sparassis/mycelium-rice-quality",
+   "kind": "protein_quality",
+   "material": "mycelium",
+   "basis": "not_applicable",
+   "locator": "Tables 3 and 4, mycelium, glutinous rice flour medium",
+   "record": {
+    "strain_or_product": "Minxiu No. 1 mycelium, liquid culture with glutinous rice flour",
+    "reference_pattern": "FAO/WHO pattern for the amino acid score; the index and the biological value were calculated by the method of Bano et al.",
+    "age_group": "not stated",
+    "digestibility_method": "none, digestibility was not measured",
+    "subjects": "none, calculated from amino acids",
+    "funding": "Fujian provincial government and Fujian Academy of Agricultural Sciences grants"
+   },
+   "rows": [
+    {
+     "key": "amino_acid_score",
+     "value": 85.23,
+     "unit": "score",
+     "quote": "评分　57.70　73.72　46.86　66.05　79.88　103.79　56.70　85.23"
+    },
+    {
+     "key": "essential_amino_acid_index",
+     "value": 80.03,
+     "unit": "index, calculated",
+     "quote": "糯米粉配方　80.03　75.54　24.49"
+    },
+    {
+     "key": "biological_value",
+     "value": 75.54,
+     "unit": "index, calculated",
+     "quote": "糯米粉配方　80.03　75.54　24.49"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "ma-2016-sparassis/limiting-fruiting",
+   "field": "limiting_amino_acid",
+   "value": "Lysine and isoleucine",
+   "record": {
+    "reference_pattern": "FAO/WHO pattern",
+    "material": "fruiting_body"
+   },
+   "quote": "子实体的限制氨基酸为赖氨酸和异亮氨酸，而蛋氨酸＋胱氨酸的相对过剩。 […] 赖氨酸　70.18　117.71　134.83　130.80　79.88　116.88　120.79　124.99",
+   "locator": "Section 2.4 and Table 3"
+  },
+  {
+   "id": "ma-2016-sparassis/limiting-mycelium",
+   "field": "limiting_amino_acid",
+   "value": "Isoleucine in mycelium grown with corn flour; methionine and cystine in mycelium grown with wheat or glutinous rice flour",
+   "record": {
+    "reference_pattern": "FAO/WHO pattern",
+    "material": "mycelium"
+   },
+   "quote": "玉米粉配方菌丝体第一限制氨基酸为异亮氨酸，面粉、糯米粉配方第一限制氨基酸为含硫氨基酸（蛋氨酸＋胱氨酸）",
+   "locator": "Abstract; scores in Table 3"
+  },
+  {
+   "id": "ma-2016-sparassis/minxiu-1",
+   "field": "strain",
+   "value": "Minxiu No. 1 (闽绣1号), supplied by the Institute of Edible Fungi, Fujian Academy of Agricultural Sciences",
+   "record": {
+    "collection": "none named",
+    "number": "闽认菌2013005",
+    "used_for": "The fruiting bodies and mycelium tested in this study"
+   },
+   "quote": "绣球菌子实体（闽绣1号（闽认菌2013005））由福建省农业科学院食用菌研究所提供，与培养的菌丝体为同一品种。",
+   "locator": "Section 1.1"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Table 2, essential amino acids as % of the protein",
+   "why": "Worked out by the authors from Table 1 as a share of the amino acids measured, not of the protein, so it is not new data"
+  },
+  {
+   "what": "Chemical score (57.70), amino acid ratio score and closeness to egg protein",
+   "why": "No field for them, and they rest on the same amino acids"
+  },
+  {
+   "what": "Nutritional index",
+   "why": "No field for it"
+  }
+ ]
+}

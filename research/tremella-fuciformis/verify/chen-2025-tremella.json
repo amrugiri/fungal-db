@@ -1,0 +1,324 @@
+{
+  "reader": "verifier (second reader)",
+  "read_at": "https://www.mdpi.com/2311-7524/11/3/273",
+  "sets": {
+    "chen-2025-tremella/tyh-sd1-composition": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "TYH-SD1 (Fuyin Yellow Fungus), yellow variety",
+        "protein_method": "crude protein, GB 5009.5-2016",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "ash": {
+          "value": 6.3,
+          "unit": "g/100 g",
+          "sd": 0.18,
+          "quote": "TYH-SD1 | 6.3 ± 0.18 | 8.88 ± 0.26 | 1.6 ± 0.05 | 1.3 ± 0.01 | 12.9 ± 0.39 | 7.16 ± 0.21 | 0.1 ± 0.003"
+        },
+        "protein": {
+          "value": 8.88,
+          "unit": "g/100 g",
+          "sd": 0.26,
+          "quote": "TYH-SD1 | 6.3 ± 0.18 | 8.88 ± 0.26 | 1.6 ± 0.05 | 1.3 ± 0.01 | 12.9 ± 0.39 | 7.16 ± 0.21 | 0.1 ± 0.003"
+        },
+        "fat": {
+          "value": 1.6,
+          "unit": "g/100 g",
+          "sd": 0.05,
+          "quote": "TYH-SD1 | 6.3 ± 0.18 | 8.88 ± 0.26 | 1.6 ± 0.05 | 1.3 ± 0.01 | 12.9 ± 0.39 | 7.16 ± 0.21 | 0.1 ± 0.003"
+        },
+        "riboflavin": {
+          "value": 0.1,
+          "unit": "mg/100 g",
+          "sd": 0.003,
+          "quote": "TYH-SD1 | 6.3 ± 0.18 | 8.88 ± 0.26 | 1.6 ± 0.05 | 1.3 ± 0.01 | 12.9 ± 0.39 | 7.16 ± 0.21 | 0.1 ± 0.003"
+        }
+      }
+    },
+    "chen-2025-tremella/twh-sd2-composition": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "TWH-SD2 (Fuyin Snow Fungus), white variety",
+        "protein_method": "crude protein, GB 5009.5-2016",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "ash": {
+          "value": 6.9,
+          "unit": "g/100 g",
+          "sd": 0.2,
+          "quote": "TWH-SD2 | 6.9 ± 0.20 | 8.5 ± 0.25 | 1.6 ± 0.04 | 1.5 ± 0.01 | 19.7 ± 0.60 | 46.1 ± 1.38 | 0.08 ± 0.002"
+        },
+        "protein": {
+          "value": 8.5,
+          "unit": "g/100 g",
+          "sd": 0.25,
+          "quote": "TWH-SD2 | 6.9 ± 0.20 | 8.5 ± 0.25 | 1.6 ± 0.04 | 1.5 ± 0.01 | 19.7 ± 0.60 | 46.1 ± 1.38 | 0.08 ± 0.002"
+        },
+        "fat": {
+          "value": 1.6,
+          "unit": "g/100 g",
+          "sd": 0.04,
+          "quote": "TWH-SD2 | 6.9 ± 0.20 | 8.5 ± 0.25 | 1.6 ± 0.04 | 1.5 ± 0.01 | 19.7 ± 0.60 | 46.1 ± 1.38 | 0.08 ± 0.002"
+        },
+        "riboflavin": {
+          "value": 0.08,
+          "unit": "mg/100 g",
+          "sd": 0.002,
+          "quote": "TWH-SD2 | 6.9 ± 0.20 | 8.5 ± 0.25 | 1.6 ± 0.04 | 1.5 ± 0.01 | 19.7 ± 0.60 | 46.1 ± 1.38 | 0.08 ± 0.002"
+        }
+      }
+    },
+    "chen-2025-tremella/tr21-composition": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Tr21, yellow control variety",
+        "protein_method": "crude protein, GB 5009.5-2016",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "ash": {
+          "value": 6.9,
+          "unit": "g/100 g",
+          "sd": 0.2,
+          "quote": "Tr21 | 6.9 ± 0.20 | 8.77 ± 0.26 | 1.6 ± 0.05 | 1.7 ± 0.01 | 14.2 ± 0.43 | 10.6 ± 0.32 | 0.15 ± 0.004"
+        },
+        "protein": {
+          "value": 8.77,
+          "unit": "g/100 g",
+          "sd": 0.26,
+          "quote": "Tr21 | 6.9 ± 0.20 | 8.77 ± 0.26 | 1.6 ± 0.05 | 1.7 ± 0.01 | 14.2 ± 0.43 | 10.6 ± 0.32 | 0.15 ± 0.004"
+        },
+        "fat": {
+          "value": 1.6,
+          "unit": "g/100 g",
+          "sd": 0.05,
+          "quote": "Tr21 | 6.9 ± 0.20 | 8.77 ± 0.26 | 1.6 ± 0.05 | 1.7 ± 0.01 | 14.2 ± 0.43 | 10.6 ± 0.32 | 0.15 ± 0.004"
+        },
+        "riboflavin": {
+          "value": 0.15,
+          "unit": "mg/100 g",
+          "sd": 0.004,
+          "quote": "Tr21 | 6.9 ± 0.20 | 8.77 ± 0.26 | 1.6 ± 0.05 | 1.7 ± 0.01 | 14.2 ± 0.43 | 10.6 ± 0.32 | 0.15 ± 0.004"
+        }
+      }
+    },
+    "chen-2025-tremella/tr01-composition": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Tr01, white control variety",
+        "protein_method": "crude protein, GB 5009.5-2016",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "ash": {
+          "value": 7.1,
+          "unit": "g/100 g",
+          "sd": 0.21,
+          "quote": "Tr01 | 7.1 ± 0.21 | 8.96 ± 0.27 | 1.6 ± 0.04 | 1.6 ± 0.01 | 21.2 ± 0.64 | 21.6 ± 0.65 | 0.1 ± 0.003"
+        },
+        "protein": {
+          "value": 8.96,
+          "unit": "g/100 g",
+          "sd": 0.27,
+          "quote": "Tr01 | 7.1 ± 0.21 | 8.96 ± 0.27 | 1.6 ± 0.04 | 1.6 ± 0.01 | 21.2 ± 0.64 | 21.6 ± 0.65 | 0.1 ± 0.003"
+        },
+        "fat": {
+          "value": 1.6,
+          "unit": "g/100 g",
+          "sd": 0.04,
+          "quote": "Tr01 | 7.1 ± 0.21 | 8.96 ± 0.27 | 1.6 ± 0.04 | 1.6 ± 0.01 | 21.2 ± 0.64 | 21.6 ± 0.65 | 0.1 ± 0.003"
+        },
+        "riboflavin": {
+          "value": 0.1,
+          "unit": "mg/100 g",
+          "sd": 0.003,
+          "quote": "Tr01 | 7.1 ± 0.21 | 8.96 ± 0.27 | 1.6 ± 0.04 | 1.6 ± 0.01 | 21.2 ± 0.64 | 21.6 ± 0.65 | 0.1 ± 0.003"
+        }
+      }
+    },
+    "chen-2025-tremella/tyh-sd1-texture": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "15 g of ear slices from fresh fruiting bodies",
+        "instrument": "Rapid TA+ texture meter, Tengba Instrument Technology Co., Ltd. (Shanghai)",
+        "test_settings": "P/36 cylindrical probe, full mass structure test mode, downward compression, target distance 30 mm, 3 s between two compressions, test speed 1 mm/s, trigger force 10 gf",
+        "comparison_samples": "TWH-SD2, Tr21, Tr01"
+      },
+      "rows": {
+        "hardness": {
+          "value": 198.2,
+          "unit": "gf",
+          "sd": 15.32,
+          "quote": "TYH-SD1 | 198.20 ± 15.32 b | 0.83 ± 0.02 a | 143.28 ± 1.22 a | 0.87 ± 0.01 a | 0.45"
+        },
+        "springiness": {
+          "value": 0.83,
+          "unit": "",
+          "sd": 0.02,
+          "quote": "TYH-SD1 | 198.20 ± 15.32 b | 0.83 ± 0.02 a | 143.28 ± 1.22 a | 0.87 ± 0.01 a | 0.45"
+        },
+        "chewiness": {
+          "value": 143.28,
+          "unit": "gf",
+          "sd": 1.22,
+          "quote": "TYH-SD1 | 198.20 ± 15.32 b | 0.83 ± 0.02 a | 143.28 ± 1.22 a | 0.87 ± 0.01 a | 0.45"
+        },
+        "cohesiveness": {
+          "value": 0.87,
+          "unit": "",
+          "sd": 0.01,
+          "quote": "TYH-SD1 | 198.20 ± 15.32 b | 0.83 ± 0.02 a | 143.28 ± 1.22 a | 0.87 ± 0.01 a | 0.45"
+        },
+        "resilience": {
+          "value": 0.45,
+          "unit": "",
+          "quote": "TYH-SD1 | 198.20 ± 15.32 b | 0.83 ± 0.02 a | 143.28 ± 1.22 a | 0.87 ± 0.01 a | 0.45"
+        }
+      }
+    },
+    "chen-2025-tremella/twh-sd2-texture": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "15 g of ear slices from fresh fruiting bodies",
+        "instrument": "Rapid TA+ texture meter, Tengba Instrument Technology Co., Ltd. (Shanghai)",
+        "test_settings": "P/36 cylindrical probe, full mass structure test mode, downward compression, target distance 30 mm, 3 s between two compressions, test speed 1 mm/s, trigger force 10 gf",
+        "comparison_samples": "TYH-SD1, Tr21, Tr01"
+      },
+      "rows": {
+        "hardness": {
+          "value": 125.1,
+          "unit": "gf",
+          "sd": 15.42,
+          "quote": "TWH-SD2 | 125.10 ± 15.42 d | 0.77 ± 0.01 b | 77.13 ± 0.13 c | 0.80 ± 0.02 b | 0.31"
+        },
+        "springiness": {
+          "value": 0.77,
+          "unit": "",
+          "sd": 0.01,
+          "quote": "TWH-SD2 | 125.10 ± 15.42 d | 0.77 ± 0.01 b | 77.13 ± 0.13 c | 0.80 ± 0.02 b | 0.31"
+        },
+        "chewiness": {
+          "value": 77.13,
+          "unit": "gf",
+          "sd": 0.13,
+          "quote": "TWH-SD2 | 125.10 ± 15.42 d | 0.77 ± 0.01 b | 77.13 ± 0.13 c | 0.80 ± 0.02 b | 0.31"
+        },
+        "cohesiveness": {
+          "value": 0.8,
+          "unit": "",
+          "sd": 0.02,
+          "quote": "TWH-SD2 | 125.10 ± 15.42 d | 0.77 ± 0.01 b | 77.13 ± 0.13 c | 0.80 ± 0.02 b | 0.31"
+        },
+        "resilience": {
+          "value": 0.31,
+          "unit": "",
+          "quote": "TWH-SD2 | 125.10 ± 15.42 d | 0.77 ± 0.01 b | 77.13 ± 0.13 c | 0.80 ± 0.02 b | 0.31"
+        }
+      }
+    },
+    "chen-2025-tremella/tr21-texture": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "15 g of ear slices from fresh fruiting bodies",
+        "instrument": "Rapid TA+ texture meter, Tengba Instrument Technology Co., Ltd. (Shanghai)",
+        "test_settings": "P/36 cylindrical probe, full mass structure test mode, downward compression, target distance 30 mm, 3 s between two compressions, test speed 1 mm/s, trigger force 10 gf",
+        "comparison_samples": "TYH-SD1, TWH-SD2, Tr01"
+      },
+      "rows": {
+        "hardness": {
+          "value": 240.1,
+          "unit": "gf",
+          "sd": 18.34,
+          "quote": "Tr21 | 240.10 ± 18.34 a | 0.69 ± 0.01 c | 129.41 ± 0.22 b | 0.78 ± 0.01 b | 0.33"
+        },
+        "springiness": {
+          "value": 0.69,
+          "unit": "",
+          "sd": 0.01,
+          "quote": "Tr21 | 240.10 ± 18.34 a | 0.69 ± 0.01 c | 129.41 ± 0.22 b | 0.78 ± 0.01 b | 0.33"
+        },
+        "chewiness": {
+          "value": 129.41,
+          "unit": "gf",
+          "sd": 0.22,
+          "quote": "Tr21 | 240.10 ± 18.34 a | 0.69 ± 0.01 c | 129.41 ± 0.22 b | 0.78 ± 0.01 b | 0.33"
+        },
+        "cohesiveness": {
+          "value": 0.78,
+          "unit": "",
+          "sd": 0.01,
+          "quote": "Tr21 | 240.10 ± 18.34 a | 0.69 ± 0.01 c | 129.41 ± 0.22 b | 0.78 ± 0.01 b | 0.33"
+        },
+        "resilience": {
+          "value": 0.33,
+          "unit": "",
+          "quote": "Tr21 | 240.10 ± 18.34 a | 0.69 ± 0.01 c | 129.41 ± 0.22 b | 0.78 ± 0.01 b | 0.33"
+        }
+      }
+    },
+    "chen-2025-tremella/tr01-texture": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "15 g of ear slices from fresh fruiting bodies",
+        "instrument": "Rapid TA+ texture meter, Tengba Instrument Technology Co., Ltd. (Shanghai)",
+        "test_settings": "P/36 cylindrical probe, full mass structure test mode, downward compression, target distance 30 mm, 3 s between two compressions, test speed 1 mm/s, trigger force 10 gf",
+        "comparison_samples": "TYH-SD1, TWH-SD2, Tr21"
+      },
+      "rows": {
+        "hardness": {
+          "value": 163.0,
+          "unit": "gf",
+          "sd": 14.57,
+          "quote": "Tr01 | 163.00 ± 14.57 c | 0.64 ± 0.01 d | 76.89 ± 0.08 d | 0.74 ± 0.01 c | 0.29"
+        },
+        "springiness": {
+          "value": 0.64,
+          "unit": "",
+          "sd": 0.01,
+          "quote": "Tr01 | 163.00 ± 14.57 c | 0.64 ± 0.01 d | 76.89 ± 0.08 d | 0.74 ± 0.01 c | 0.29"
+        },
+        "chewiness": {
+          "value": 76.89,
+          "unit": "gf",
+          "sd": 0.08,
+          "quote": "Tr01 | 163.00 ± 14.57 c | 0.64 ± 0.01 d | 76.89 ± 0.08 d | 0.74 ± 0.01 c | 0.29"
+        },
+        "cohesiveness": {
+          "value": 0.74,
+          "unit": "",
+          "sd": 0.01,
+          "quote": "Tr01 | 163.00 ± 14.57 c | 0.64 ± 0.01 d | 76.89 ± 0.08 d | 0.74 ± 0.01 c | 0.29"
+        },
+        "resilience": {
+          "value": 0.29,
+          "unit": "",
+          "quote": "Tr01 | 163.00 ± 14.57 c | 0.64 ± 0.01 d | 76.89 ± 0.08 d | 0.74 ± 0.01 c | 0.29"
+        }
+      }
+    }
+  },
+  "facts": {
+    "chen-2025-tremella/aldehydes": {
+      "found": true,
+      "value": "Aldehydes are important volatile flavour substances: 27.68% (TYH-SD1), 23.97% (Tr21), 22.36% (TWH-SD2) and 24.12% (Tr01) relative content; n-hexanal, nonanal and n-pentanal were the largest among the aldehydes in TYH-SD1 and TWH-SD2. Fresh ear slices, HS-SPME-GC-MS, peak area normalisation",
+      "quote": "Aldehydes are important volatile flavor substances in T. fuciformis, and the relative contents of aldehydes in TYH-SD1, Tr21, TWH-SD2, and Tr01 were 27.68%, 23.97%, 22.36%, and 24.12%, respectively (Figure 4). The relative contents of n-hexanal, nonanal, and n-pentanal were the largest among the aldehydes in TYH-SD1 and TWH-SD2",
+      "agrees": true
+    },
+    "chen-2025-tremella/alcohols": {
+      "found": true,
+      "value": "Alcohols were the largest proportion of volatiles in TWH-SD2, dominated by ethanol, 1-octen-3-ol and 1-pentanol, with a mushroom aroma and lipid odour. Fresh ear slices, HS-SPME-GC-MS",
+      "quote": "TWH-SD2 contained the largest proportion of alcohols, dominated by ethanol, 1-octen-3-ol and 1-pentanol, which exhibited a lower sensory threshold, more influenced by the formation of alternative flavors in TWH-SD2, with a pronounced aroma and mushroom aroma and lipid odor [36].",
+      "agrees": true
+    }
+  }
+}

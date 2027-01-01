@@ -1,0 +1,252 @@
+{
+ "source": {
+  "id": "zheng-2023-tremella",
+  "kind": "journal",
+  "authors": "Zheng Z, Wu L, Li Y, Deng W, Chen S, Song H",
+  "year": 2023,
+  "title": "Effects of Different Blanching Methods on the Quality of Tremella fuciformis and Its Moisture Migration Characteristics",
+  "venue": "Foods 12(8):1669",
+  "doi": "10.3390/foods12081669",
+  "url": "https://doi.org/10.3390/foods12081669",
+  "access": "full_text",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10137464/",
+  "funding": "Fujian provincial department of science and technology (2022R1032005, 2022R1032008, 2022C0028, 2023R1032007, 2023R1032008); Fujian Academy of Agricultural Sciences (YC20210007, CXTD2021018-2); 5511 collaborative innovation project of Fujian province and the Chinese Academy of Agricultural Sciences (XTCXGC2021014); Fujian province modern edible fungus industry technology system construction project (Mincaizhi [2019] No. 897)"
+ },
+ "sets": [
+  {
+   "id": "zheng-2023-tremella/boiled-1min",
+   "kind": "sensory_panel",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 2, column BWB, 1 min; panel in section 2.7",
+   "record": {
+    "preparation": "fresh fruiting body in 3 cm pieces, blanched in boiling water for 1 min",
+    "panel_size": "10",
+    "panel_type": "trained panelists, five male and five female",
+    "scale_min": "1",
+    "scale_max": "20",
+    "scale_words": "1 = very undesirable, 20 = very desirable",
+    "comparison_samples": "other blanching methods and times"
+   },
+   "rows": [
+    {
+     "key": "color",
+     "value": 15.8,
+     "unit": "",
+     "quote": "Color | 1 min | 15.80 ± 0.42 | a | a | 15.40 ± 0.70 | ab | bc | 14.90 ± 0.57 | b | a",
+     "sd": 0.42
+    },
+    {
+     "key": "texture",
+     "value": 15.6,
+     "unit": "",
+     "quote": "Texture | 1 min | 15.60 ± 0.84 | b | a | 16.60 ± 0.84 | a | c | 16.60 ± 0.97 | a | a",
+     "sd": 0.84
+    },
+    {
+     "key": "aroma",
+     "value": 16.2,
+     "unit": "",
+     "quote": "Aroma | 1 min | 16.20 ± 0.63 | a | a | 16.00 ± 0.82 | a | b | 16.70 ± 0.48 | a | a",
+     "sd": 0.63
+    },
+    {
+     "key": "appearance",
+     "value": 16.1,
+     "unit": "",
+     "quote": "Appearance | 1 min | 16.10 ± 0.99 | b | a | 16.20 ± 1.03 | b | b | 17.30 ± 0.48 | a | a",
+     "sd": 0.99
+    },
+    {
+     "key": "flavor",
+     "value": 16.1,
+     "unit": "",
+     "quote": "Flavor | 1 min | 16.10 ± 0.88 | a | a | 16.50 ± 0.97 | a | ab | 16.70 ± 0.67 | a | a",
+     "sd": 0.88
+    }
+   ]
+  },
+  {
+   "id": "zheng-2023-tremella/boiled-3min",
+   "kind": "sensory_panel",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 2, column BWB, 3 min; panel in section 2.7",
+   "record": {
+    "preparation": "fresh fruiting body in 3 cm pieces, blanched in boiling water for 3 min",
+    "panel_size": "10",
+    "panel_type": "trained panelists, five male and five female",
+    "scale_min": "1",
+    "scale_max": "20",
+    "scale_words": "1 = very undesirable, 20 = very desirable",
+    "comparison_samples": "other blanching methods and times"
+   },
+   "rows": [
+    {
+     "key": "color",
+     "value": 15.3,
+     "unit": "",
+     "quote": "3 min | 15.30 ± 0.67 | a | a | 15.20 ± 0.42 | a | c | 14.80 ± 0.79 | a | a",
+     "sd": 0.67
+    },
+    {
+     "key": "texture",
+     "value": 13.6,
+     "unit": "",
+     "quote": "3 min | 13.60 ± 0.84 | b | b | 15.90 ± 0.74 | a | c | 13.20 ± 0.63 | b | d",
+     "sd": 0.84
+    },
+    {
+     "key": "aroma",
+     "value": 14.3,
+     "unit": "",
+     "quote": "3 min | 14.30 ± 0.67 | b | b | 16.50 ± 0.53 | a | b | 16.80 ± 0.42 | a | a",
+     "sd": 0.67
+    },
+    {
+     "key": "appearance",
+     "value": 13.5,
+     "unit": "",
+     "quote": "3 min | 13.50 ± 0.71 | b | b | 16.00 ± 0.67 | a | b | 15.90 ± 0.74 | a | a",
+     "sd": 0.71
+    },
+    {
+     "key": "flavor",
+     "value": 13.0,
+     "unit": "",
+     "quote": "3 min | 13.00 ± 0.47 | b | b | 15.70 ± 0.48 | a | c | 13.40 ± 0.84 | b | c",
+     "sd": 0.47
+    }
+   ]
+  },
+  {
+   "id": "zheng-2023-tremella/ultrasound-2min",
+   "kind": "sensory_panel",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 2, column ULTB, 2 min; panel in section 2.7",
+   "record": {
+    "preparation": "fresh fruiting body in 3 cm pieces, blanched at 70 °C for 2 min in an ultrasonic cleaner (40 kHz, 300 W)",
+    "panel_size": "10",
+    "panel_type": "trained panelists, five male and five female",
+    "scale_min": "1",
+    "scale_max": "20",
+    "scale_words": "1 = very undesirable, 20 = very desirable",
+    "comparison_samples": "other blanching methods and times"
+   },
+   "rows": [
+    {
+     "key": "color",
+     "value": 16.7,
+     "unit": "",
+     "quote": "2 min | 15.50 ± 0.71 | b | a | 16.70 ± 0.82 | a | a | 15.00 ± 0.47 | b | a",
+     "sd": 0.82
+    },
+    {
+     "key": "texture",
+     "value": 17.8,
+     "unit": "",
+     "quote": "2 min | 14.20 ± 0.79 | c | b | 17.80 ± 0.79 | a | a | 15.40 ± 0.70 | b | b",
+     "sd": 0.79
+    },
+    {
+     "key": "aroma",
+     "value": 17.9,
+     "unit": "",
+     "quote": "2 min | 15.00 ± 0.94 | c | b | 17.90 ± 0.74 | a | a | 17.00 ± 0.67 | b | a",
+     "sd": 0.74
+    },
+    {
+     "key": "appearance",
+     "value": 17.5,
+     "unit": "",
+     "quote": "2 min | 14.10 ± 0.74 | c | b | 17.50 ± 0.97 | a | a | 16.20 ± 0.92 | b | a",
+     "sd": 0.97
+    },
+    {
+     "key": "flavor",
+     "value": 17.1,
+     "unit": "",
+     "quote": "2 min | 13.80 ± 1.03 | c | b | 17.10 ± 0.57 | a | a | 15.40 ± 0.84 | b | b",
+     "sd": 0.57
+    }
+   ]
+  },
+  {
+   "id": "zheng-2023-tremella/steam-1min",
+   "kind": "sensory_panel",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 2, column HTS, 1 min; panel in section 2.7",
+   "record": {
+    "preparation": "fresh fruiting body in 3 cm pieces, steamed for 1 min",
+    "panel_size": "10",
+    "panel_type": "trained panelists, five male and five female",
+    "scale_min": "1",
+    "scale_max": "20",
+    "scale_words": "1 = very undesirable, 20 = very desirable",
+    "comparison_samples": "other blanching methods and times"
+   },
+   "rows": [
+    {
+     "key": "color",
+     "value": 14.9,
+     "unit": "",
+     "quote": "Color | 1 min | 15.80 ± 0.42 | a | a | 15.40 ± 0.70 | ab | bc | 14.90 ± 0.57 | b | a",
+     "sd": 0.57
+    },
+    {
+     "key": "texture",
+     "value": 16.6,
+     "unit": "",
+     "quote": "Texture | 1 min | 15.60 ± 0.84 | b | a | 16.60 ± 0.84 | a | c | 16.60 ± 0.97 | a | a",
+     "sd": 0.97
+    },
+    {
+     "key": "aroma",
+     "value": 16.7,
+     "unit": "",
+     "quote": "Aroma | 1 min | 16.20 ± 0.63 | a | a | 16.00 ± 0.82 | a | b | 16.70 ± 0.48 | a | a",
+     "sd": 0.48
+    },
+    {
+     "key": "appearance",
+     "value": 17.3,
+     "unit": "",
+     "quote": "Appearance | 1 min | 16.10 ± 0.99 | b | a | 16.20 ± 1.03 | b | b | 17.30 ± 0.48 | a | a",
+     "sd": 0.48
+    },
+    {
+     "key": "flavor",
+     "value": 16.7,
+     "unit": "",
+     "quote": "Flavor | 1 min | 16.10 ± 0.88 | a | a | 16.50 ± 0.97 | a | ab | 16.70 ± 0.67 | a | a",
+     "sd": 0.67
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "zheng-2023-tremella/boiling-softens",
+   "field": "texture_note",
+   "value": "Firmness and the other texture readings fell quickly the longer it was held in boiling water",
+   "record": {
+    "material": "fresh fruiting body in pieces, blanched in boiling water, then homogenized",
+    "how_judged": "instrument (TA.XT texture analyzer, P/36R probe)"
+   },
+   "quote": "The textural properties of the BWB group decreased rapidly with increasing time.",
+   "locator": "Section 3.2"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Instrument texture",
+   "why": "Shown only in a figure"
+  },
+  {
+   "what": "Polysaccharide content",
+   "why": "No key"
+  }
+ ]
+}

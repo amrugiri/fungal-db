@@ -1,0 +1,38 @@
+{
+ "reader": "verifier (blind second reading)",
+ "read_at": "https://www.mdpi.com/2311-7524/12/10/1270",
+ "sets": {},
+ "facts": {
+  "yang-2026-sparassis/species-in-china": {
+   "found": true,
+   "value": "The majority of Sparassis strains commercially cultivated and marketed in China are classified as S. latifolia (section 3.1); S. crispa is naturally distributed across temperate zones of Europe, North America and parts of Central Asia (introduction). The introduction goes further and calls S. latifolia the sole commercial cauliflower mushroom in China",
+   "record": {
+    "form": "mushroom",
+    "process": "commercial cultivation"
+   },
+   "quote": "As a result, the majority of Sparassis strains that are commercially cultivated and marketed in China today are classified as S. latifolia. […] Two economically important species are distinguished: Sparassis crispa (S. crispa), naturally distributed across temperate zones of Europe, North America and parts of Central Asia, and Sparassis latifolia (S. latifolia), the core cultivated species endemic to East Asia and the sole commercial cauliflower mushroom in China",
+   "agrees": true
+  },
+  "yang-2026-sparassis/growing": {
+   "found": true,
+   "value": "Pine and Chinese fir sawdust as traditional main substrate; 20–25 days in darkness at 23–25 °C, primordia within 25–35 days, harvest 25–30 days later",
+   "record": {
+    "form": "fruiting body",
+    "process": "cultivation in culture and fruiting rooms on coniferous sawdust"
+   },
+   "quote": "Coniferous sawdust (pine and Chinese fir sawdust) is the traditional main substrate for S. latifolia cultivation, matching its natural nutritional preference. […] After inoculation, the culture room is kept at 23–25 °C in darkness for 20–25 days. Then the culture containers are transferred to the fruiting room for low-temperature stimulation to induce primordia formation within 25–35 days. During fruiting, temperature, humidity, light and ventilation are strictly controlled, and harvesting is conducted 25–30 days later when branches are fully expanded.",
+   "agrees": true
+  },
+  "yang-2026-sparassis/minxiu-1": {
+   "found": true,
+   "value": "Minxiu No.1 (also called SP-C), the first officially recognized and most widely cultivated cultivar of S. latifolia in China",
+   "record": {
+    "collection": "not stated",
+    "number": "Minxiu No.1 (SP-C)",
+    "used_for": "commercial cultivation in China"
+   },
+   "quote": "More importantly, Minxiu No.1 (also called SP-C), the first officially recognized and most widely cultivated cultivar of S. latifolia in China, belongs to this species.",
+   "agrees": true
+  }
+ }
+}

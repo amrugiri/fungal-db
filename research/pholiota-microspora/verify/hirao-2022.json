@@ -1,0 +1,19 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10012341/fullTextXML",
+  "sets": {},
+  "facts": {
+    "hirao-2022/f27": {
+      "found": true,
+      "value": "F27, collected about 60 years ago in Fukushima, is the putative founder strain of sawdust cultivars in Japan; all 14 loci in it are fixed, so it is not likely to be the original founder, and the authors speculate that the original F27 changed through inbreeding and/or dedikaryotization",
+      "quote": "Strain F27, collected approximately 60 years ago from Fukushima, Japan (Nakamoto et al., 1967), is the putative founder strain of P. microspora cultivars for sawdust cultivation in Japan … Thus, strain F27 is not likely to be the original founder because the founder should have five heterozygous loci",
+      "agrees": true
+    },
+    "hirao-2022/sawdust": {
+      "found": true,
+      "value": "Sawdust-based cultivation accounts for 99% of nameko production in Japan",
+      "quote": "especially in Japan, where sawdust-based cultivation is the most dominant method accounting for 99% of the production.",
+      "agrees": true
+    }
+  }
+}

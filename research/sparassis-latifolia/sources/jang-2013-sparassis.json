@@ -1,0 +1,454 @@
+{
+ "source": {
+  "id": "jang-2013-sparassis",
+  "kind": "journal",
+  "authors": "Jang WH, Yoo YB, Kim BH, Bae SH",
+  "year": 2013,
+  "title": "Quality Characteristics of Yellow Layer Cake Added with Sparassis crispa Powder",
+  "venue": "Journal of the Korean Society of Food Science and Nutrition 42(12): 1988-1993",
+  "doi": "10.3746/jkfn.2013.42.12.1988",
+  "url": "https://doi.org/10.3746/jkfn.2013.42.12.1988",
+  "access": "full_text",
+  "read_at": "https://koreascience.or.kr/article/JAKO201302334341079.pdf",
+  "funding": "Rural Development Administration, Korea (PJ9070212011)"
+ },
+ "sets": [
+  {
+   "id": "jang-2013-sparassis/cake-0",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 5, control",
+   "record": {
+    "preparation": "yellow layer cake without mushroom (control)",
+    "instrument": "TA-XT Express texture analyser, 16 mm cylinder probe",
+    "test_settings": "2.0 mm/s before the test, 5.0 mm/s during and after; 2 cm cubes",
+    "comparison_samples": "cake with 0, 1, 2, 4 and 8% powder"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 2979.9,
+     "unit": "g/cm2",
+     "sd": 345.4,
+     "quote": "Hardness (g/cm2) | 2,979.9±345.4a1) | 2,853.4±403.6ab | 2,756.7±479.0b | 2,444.9±431.0bc | 2,362.2±479.6c"
+    },
+    {
+     "key": "gumminess",
+     "value": 1407.2,
+     "unit": "g",
+     "sd": 147.5,
+     "quote": "Gumminess (g) | 1,407.2±147.5a | 1,340.1±159.1bc | 1,269.4±210.8bc | 1,149.4±187.2c | 1,110.2±196.1c"
+    },
+    {
+     "key": "chewiness",
+     "value": 510.5,
+     "unit": "g",
+     "sd": 40.3,
+     "quote": "Chewiness (g) | 510.5±40.3a | 488.5±44.8b | 462.0±49.9b | 432.9±40.1c | 421.4±55.4c"
+    }
+   ]
+  },
+  {
+   "id": "jang-2013-sparassis/cake-1",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 5, 1%",
+   "record": {
+    "preparation": "yellow layer cake with 1% of the flour replaced by cauliflower mushroom powder (printed as Sparassis crispa; the paper does not say how the species was checked)",
+    "instrument": "TA-XT Express texture analyser, 16 mm cylinder probe",
+    "test_settings": "2.0 mm/s before the test, 5.0 mm/s during and after; 2 cm cubes",
+    "comparison_samples": "cake with 0, 1, 2, 4 and 8% powder"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 2853.4,
+     "unit": "g/cm2",
+     "sd": 403.6,
+     "quote": "Hardness (g/cm2) | 2,979.9±345.4a1) | 2,853.4±403.6ab | 2,756.7±479.0b | 2,444.9±431.0bc | 2,362.2±479.6c"
+    },
+    {
+     "key": "gumminess",
+     "value": 1340.1,
+     "unit": "g",
+     "sd": 159.1,
+     "quote": "Gumminess (g) | 1,407.2±147.5a | 1,340.1±159.1bc | 1,269.4±210.8bc | 1,149.4±187.2c | 1,110.2±196.1c"
+    },
+    {
+     "key": "chewiness",
+     "value": 488.5,
+     "unit": "g",
+     "sd": 44.8,
+     "quote": "Chewiness (g) | 510.5±40.3a | 488.5±44.8b | 462.0±49.9b | 432.9±40.1c | 421.4±55.4c"
+    }
+   ]
+  },
+  {
+   "id": "jang-2013-sparassis/cake-2",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 5, 2%",
+   "record": {
+    "preparation": "yellow layer cake with 2% of the flour replaced by cauliflower mushroom powder (printed as Sparassis crispa; the paper does not say how the species was checked)",
+    "instrument": "TA-XT Express texture analyser, 16 mm cylinder probe",
+    "test_settings": "2.0 mm/s before the test, 5.0 mm/s during and after; 2 cm cubes",
+    "comparison_samples": "cake with 0, 1, 2, 4 and 8% powder"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 2756.7,
+     "unit": "g/cm2",
+     "sd": 479.0,
+     "quote": "Hardness (g/cm2) | 2,979.9±345.4a1) | 2,853.4±403.6ab | 2,756.7±479.0b | 2,444.9±431.0bc | 2,362.2±479.6c"
+    },
+    {
+     "key": "gumminess",
+     "value": 1269.4,
+     "unit": "g",
+     "sd": 210.8,
+     "quote": "Gumminess (g) | 1,407.2±147.5a | 1,340.1±159.1bc | 1,269.4±210.8bc | 1,149.4±187.2c | 1,110.2±196.1c"
+    },
+    {
+     "key": "chewiness",
+     "value": 462.0,
+     "unit": "g",
+     "sd": 49.9,
+     "quote": "Chewiness (g) | 510.5±40.3a | 488.5±44.8b | 462.0±49.9b | 432.9±40.1c | 421.4±55.4c"
+    }
+   ]
+  },
+  {
+   "id": "jang-2013-sparassis/cake-4",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 5, 4%",
+   "record": {
+    "preparation": "yellow layer cake with 4% of the flour replaced by cauliflower mushroom powder (printed as Sparassis crispa; the paper does not say how the species was checked)",
+    "instrument": "TA-XT Express texture analyser, 16 mm cylinder probe",
+    "test_settings": "2.0 mm/s before the test, 5.0 mm/s during and after; 2 cm cubes",
+    "comparison_samples": "cake with 0, 1, 2, 4 and 8% powder"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 2444.9,
+     "unit": "g/cm2",
+     "sd": 431.0,
+     "quote": "Hardness (g/cm2) | 2,979.9±345.4a1) | 2,853.4±403.6ab | 2,756.7±479.0b | 2,444.9±431.0bc | 2,362.2±479.6c"
+    },
+    {
+     "key": "gumminess",
+     "value": 1149.4,
+     "unit": "g",
+     "sd": 187.2,
+     "quote": "Gumminess (g) | 1,407.2±147.5a | 1,340.1±159.1bc | 1,269.4±210.8bc | 1,149.4±187.2c | 1,110.2±196.1c"
+    },
+    {
+     "key": "chewiness",
+     "value": 432.9,
+     "unit": "g",
+     "sd": 40.1,
+     "quote": "Chewiness (g) | 510.5±40.3a | 488.5±44.8b | 462.0±49.9b | 432.9±40.1c | 421.4±55.4c"
+    }
+   ]
+  },
+  {
+   "id": "jang-2013-sparassis/cake-8",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 5, 8%",
+   "record": {
+    "preparation": "yellow layer cake with 8% of the flour replaced by cauliflower mushroom powder (printed as Sparassis crispa; the paper does not say how the species was checked)",
+    "instrument": "TA-XT Express texture analyser, 16 mm cylinder probe",
+    "test_settings": "2.0 mm/s before the test, 5.0 mm/s during and after; 2 cm cubes",
+    "comparison_samples": "cake with 0, 1, 2, 4 and 8% powder"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 2362.2,
+     "unit": "g/cm2",
+     "sd": 479.6,
+     "quote": "Hardness (g/cm2) | 2,979.9±345.4a1) | 2,853.4±403.6ab | 2,756.7±479.0b | 2,444.9±431.0bc | 2,362.2±479.6c"
+    },
+    {
+     "key": "gumminess",
+     "value": 1110.2,
+     "unit": "g",
+     "sd": 196.1,
+     "quote": "Gumminess (g) | 1,407.2±147.5a | 1,340.1±159.1bc | 1,269.4±210.8bc | 1,149.4±187.2c | 1,110.2±196.1c"
+    },
+    {
+     "key": "chewiness",
+     "value": 421.4,
+     "unit": "g",
+     "sd": 55.4,
+     "quote": "Chewiness (g) | 510.5±40.3a | 488.5±44.8b | 462.0±49.9b | 432.9±40.1c | 421.4±55.4c"
+    }
+   ]
+  },
+  {
+   "id": "jang-2013-sparassis/panel-0",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Page 1992, text on the taste panel, control",
+   "record": {
+    "preparation": "yellow layer cake without mushroom (control), one day after baking",
+    "panel_size": "20",
+    "panel_type": "bakery staff trained for the test",
+    "scale_min": "not stated",
+    "scale_max": "not stated",
+    "scale_words": "9-point scale; the numbers and words at the ends are not stated",
+    "comparison_samples": "cake with 0, 1, 2, 4 and 8% powder"
+   },
+   "rows": [
+    {
+     "key": "crust_colour",
+     "value": 6.4,
+     "unit": "score",
+     "quote": "껍질색상은 꽃송이버섯 분말을 1%와 2% 첨가한 케이크에서 각각 7.0과 7.2로 나타나 대조군(6.4)보다 높게 평가되었으나 4% 첨가군(5.7)과 8% 첨가군(5.0)은 대조군보다 낮은 점수를 받았다."
+    },
+    {
+     "key": "crumb_colour",
+     "value": 6.3,
+     "unit": "score",
+     "quote": "내부색상의 경우에도 1% 첨가군(6.9)과 2% 첨가군(7.1)은 대조군(6.3)에 비해 높은 점수를 받았으나"
+    },
+    {
+     "key": "flavour",
+     "value": 6.0,
+     "unit": "score",
+     "quote": "꽃송이버섯 분말을 2% 첨가한 케이크(풍미 6.6, 맛 7.2)가 가장 좋은 평가를 받았고 1% 첨가군(풍미 6.4, 맛 6.6)도 대조군(풍미 6.0, 맛 6.3)보다 높은 점수를 받았으나"
+    },
+    {
+     "key": "taste",
+     "value": 6.3,
+     "unit": "score",
+     "quote": "꽃송이버섯 분말을 2% 첨가한 케이크(풍미 6.6, 맛 7.2)가 가장 좋은 평가를 받았고 1% 첨가군(풍미 6.4, 맛 6.6)도 대조군(풍미 6.0, 맛 6.3)보다 높은 점수를 받았으나"
+    },
+    {
+     "key": "texture",
+     "value": 6.0,
+     "unit": "score",
+     "quote": "꽃송이버섯 분말을 8% 첨가한 케이크(6.0)를 제외하고는 모두 대조군(6.0)보다 좋은 평가를 받았으며 특히 1%와 2% 첨가군이 6.8로 가장 높은 점수를 받았다."
+    },
+    {
+     "key": "overall_acceptability",
+     "value": 6.6,
+     "unit": "score",
+     "quote": "꽃송이버섯 분말을 2% 첨가한 케이크(6.9)가 가장 좋은 평가를 받았으며 1% 첨가군(6.8) 역시 대조군(6.6)보다 높은 점수를 받았다. 그러나 4% 첨가군(6.1)과 8% 첨가군(5.8)은 대조군에 비해 전체적인 기호도가 떨어졌다."
+    }
+   ]
+  },
+  {
+   "id": "jang-2013-sparassis/panel-1",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Page 1992, text on the taste panel, 1%",
+   "record": {
+    "preparation": "yellow layer cake with 1% of the flour replaced by cauliflower mushroom powder (printed as Sparassis crispa; the paper does not say how the species was checked), one day after baking",
+    "panel_size": "20",
+    "panel_type": "bakery staff trained for the test",
+    "scale_min": "not stated",
+    "scale_max": "not stated",
+    "scale_words": "9-point scale; the numbers and words at the ends are not stated",
+    "comparison_samples": "cake with 0, 1, 2, 4 and 8% powder"
+   },
+   "rows": [
+    {
+     "key": "crust_colour",
+     "value": 7.0,
+     "unit": "score",
+     "quote": "껍질색상은 꽃송이버섯 분말을 1%와 2% 첨가한 케이크에서 각각 7.0과 7.2로 나타나 대조군(6.4)보다 높게 평가되었으나 4% 첨가군(5.7)과 8% 첨가군(5.0)은 대조군보다 낮은 점수를 받았다."
+    },
+    {
+     "key": "crumb_colour",
+     "value": 6.9,
+     "unit": "score",
+     "quote": "내부색상의 경우에도 1% 첨가군(6.9)과 2% 첨가군(7.1)은 대조군(6.3)에 비해 높은 점수를 받았으나"
+    },
+    {
+     "key": "flavour",
+     "value": 6.4,
+     "unit": "score",
+     "quote": "꽃송이버섯 분말을 2% 첨가한 케이크(풍미 6.6, 맛 7.2)가 가장 좋은 평가를 받았고 1% 첨가군(풍미 6.4, 맛 6.6)도 대조군(풍미 6.0, 맛 6.3)보다 높은 점수를 받았으나"
+    },
+    {
+     "key": "taste",
+     "value": 6.6,
+     "unit": "score",
+     "quote": "꽃송이버섯 분말을 2% 첨가한 케이크(풍미 6.6, 맛 7.2)가 가장 좋은 평가를 받았고 1% 첨가군(풍미 6.4, 맛 6.6)도 대조군(풍미 6.0, 맛 6.3)보다 높은 점수를 받았으나"
+    },
+    {
+     "key": "texture",
+     "value": 6.8,
+     "unit": "score",
+     "quote": "꽃송이버섯 분말을 8% 첨가한 케이크(6.0)를 제외하고는 모두 대조군(6.0)보다 좋은 평가를 받았으며 특히 1%와 2% 첨가군이 6.8로 가장 높은 점수를 받았다."
+    },
+    {
+     "key": "overall_acceptability",
+     "value": 6.8,
+     "unit": "score",
+     "quote": "꽃송이버섯 분말을 2% 첨가한 케이크(6.9)가 가장 좋은 평가를 받았으며 1% 첨가군(6.8) 역시 대조군(6.6)보다 높은 점수를 받았다. 그러나 4% 첨가군(6.1)과 8% 첨가군(5.8)은 대조군에 비해 전체적인 기호도가 떨어졌다."
+    }
+   ]
+  },
+  {
+   "id": "jang-2013-sparassis/panel-2",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Page 1992, text on the taste panel, 2%",
+   "record": {
+    "preparation": "yellow layer cake with 2% of the flour replaced by cauliflower mushroom powder (printed as Sparassis crispa; the paper does not say how the species was checked), one day after baking",
+    "panel_size": "20",
+    "panel_type": "bakery staff trained for the test",
+    "scale_min": "not stated",
+    "scale_max": "not stated",
+    "scale_words": "9-point scale; the numbers and words at the ends are not stated",
+    "comparison_samples": "cake with 0, 1, 2, 4 and 8% powder"
+   },
+   "rows": [
+    {
+     "key": "crust_colour",
+     "value": 7.2,
+     "unit": "score",
+     "quote": "껍질색상은 꽃송이버섯 분말을 1%와 2% 첨가한 케이크에서 각각 7.0과 7.2로 나타나 대조군(6.4)보다 높게 평가되었으나 4% 첨가군(5.7)과 8% 첨가군(5.0)은 대조군보다 낮은 점수를 받았다."
+    },
+    {
+     "key": "crumb_colour",
+     "value": 7.1,
+     "unit": "score",
+     "quote": "내부색상의 경우에도 1% 첨가군(6.9)과 2% 첨가군(7.1)은 대조군(6.3)에 비해 높은 점수를 받았으나"
+    },
+    {
+     "key": "flavour",
+     "value": 6.6,
+     "unit": "score",
+     "quote": "꽃송이버섯 분말을 2% 첨가한 케이크(풍미 6.6, 맛 7.2)가 가장 좋은 평가를 받았고 1% 첨가군(풍미 6.4, 맛 6.6)도 대조군(풍미 6.0, 맛 6.3)보다 높은 점수를 받았으나"
+    },
+    {
+     "key": "taste",
+     "value": 7.2,
+     "unit": "score",
+     "quote": "꽃송이버섯 분말을 2% 첨가한 케이크(풍미 6.6, 맛 7.2)가 가장 좋은 평가를 받았고 1% 첨가군(풍미 6.4, 맛 6.6)도 대조군(풍미 6.0, 맛 6.3)보다 높은 점수를 받았으나"
+    },
+    {
+     "key": "texture",
+     "value": 6.8,
+     "unit": "score",
+     "quote": "꽃송이버섯 분말을 8% 첨가한 케이크(6.0)를 제외하고는 모두 대조군(6.0)보다 좋은 평가를 받았으며 특히 1%와 2% 첨가군이 6.8로 가장 높은 점수를 받았다."
+    },
+    {
+     "key": "overall_acceptability",
+     "value": 6.9,
+     "unit": "score",
+     "quote": "꽃송이버섯 분말을 2% 첨가한 케이크(6.9)가 가장 좋은 평가를 받았으며 1% 첨가군(6.8) 역시 대조군(6.6)보다 높은 점수를 받았다. 그러나 4% 첨가군(6.1)과 8% 첨가군(5.8)은 대조군에 비해 전체적인 기호도가 떨어졌다."
+    }
+   ]
+  },
+  {
+   "id": "jang-2013-sparassis/panel-4",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Page 1992, text on the taste panel, 4%",
+   "record": {
+    "preparation": "yellow layer cake with 4% of the flour replaced by cauliflower mushroom powder (printed as Sparassis crispa; the paper does not say how the species was checked), one day after baking",
+    "panel_size": "20",
+    "panel_type": "bakery staff trained for the test",
+    "scale_min": "not stated",
+    "scale_max": "not stated",
+    "scale_words": "9-point scale; the numbers and words at the ends are not stated",
+    "comparison_samples": "cake with 0, 1, 2, 4 and 8% powder"
+   },
+   "rows": [
+    {
+     "key": "crust_colour",
+     "value": 5.7,
+     "unit": "score",
+     "quote": "껍질색상은 꽃송이버섯 분말을 1%와 2% 첨가한 케이크에서 각각 7.0과 7.2로 나타나 대조군(6.4)보다 높게 평가되었으나 4% 첨가군(5.7)과 8% 첨가군(5.0)은 대조군보다 낮은 점수를 받았다."
+    },
+    {
+     "key": "overall_acceptability",
+     "value": 6.1,
+     "unit": "score",
+     "quote": "꽃송이버섯 분말을 2% 첨가한 케이크(6.9)가 가장 좋은 평가를 받았으며 1% 첨가군(6.8) 역시 대조군(6.6)보다 높은 점수를 받았다. 그러나 4% 첨가군(6.1)과 8% 첨가군(5.8)은 대조군에 비해 전체적인 기호도가 떨어졌다."
+    }
+   ]
+  },
+  {
+   "id": "jang-2013-sparassis/panel-8",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Page 1992, text on the taste panel, 8%",
+   "record": {
+    "preparation": "yellow layer cake with 8% of the flour replaced by cauliflower mushroom powder (printed as Sparassis crispa; the paper does not say how the species was checked), one day after baking",
+    "panel_size": "20",
+    "panel_type": "bakery staff trained for the test",
+    "scale_min": "not stated",
+    "scale_max": "not stated",
+    "scale_words": "9-point scale; the numbers and words at the ends are not stated",
+    "comparison_samples": "cake with 0, 1, 2, 4 and 8% powder"
+   },
+   "rows": [
+    {
+     "key": "crust_colour",
+     "value": 5.0,
+     "unit": "score",
+     "quote": "껍질색상은 꽃송이버섯 분말을 1%와 2% 첨가한 케이크에서 각각 7.0과 7.2로 나타나 대조군(6.4)보다 높게 평가되었으나 4% 첨가군(5.7)과 8% 첨가군(5.0)은 대조군보다 낮은 점수를 받았다."
+    },
+    {
+     "key": "texture",
+     "value": 6.0,
+     "unit": "score",
+     "quote": "꽃송이버섯 분말을 8% 첨가한 케이크(6.0)를 제외하고는 모두 대조군(6.0)보다 좋은 평가를 받았으며 특히 1%와 2% 첨가군이 6.8로 가장 높은 점수를 받았다."
+    },
+    {
+     "key": "overall_acceptability",
+     "value": 5.8,
+     "unit": "score",
+     "quote": "꽃송이버섯 분말을 2% 첨가한 케이크(6.9)가 가장 좋은 평가를 받았으며 1% 첨가군(6.8) 역시 대조군(6.6)보다 높은 점수를 받았다. 그러나 4% 첨가군(6.1)과 8% 첨가군(5.8)은 대조군에 비해 전체적인 기호도가 떨어졌다."
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "jang-2013-sparassis/cake",
+   "field": "analogue_study",
+   "value": "Yellow layer cake was baked with 1 to 8% of its flour replaced by cauliflower mushroom powder",
+   "record": {
+    "product_type": "yellow layer cake",
+    "form_used": "hot-air dried powder of fruiting bodies",
+    "inclusion_level": "1 to 8% of the flour weight",
+    "main_result": "Hardness fell from 2,979.9 g/cm2 with no mushroom to 2,362.2 g/cm2 at 8%. The panel's overall score was 6.6 with no mushroom, 6.9 at 2% and 5.8 at 8%."
+   },
+   "quote": "Hardness (g/cm2) | 2,979.9±345.4a1) | 2,853.4±403.6ab | 2,756.7±479.0b | 2,444.9±431.0bc | 2,362.2±479.6c […] 꽃송이버섯 분말을 2% 첨가한 케이크(6.9)가 가장 좋은 평가를 받았으며 1% 첨가군(6.8) 역시 대조군(6.6)보다 높은 점수를 받았다. 그러나 4% 첨가군(6.1)과 8% 첨가군(5.8)은 대조군에 비해 전체적인 기호도가 떨어졌다.",
+   "locator": "Tables 1 and 5, and page 1992"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Springiness and cohesiveness",
+   "why": "Printed as 0.4% and 0.5% in every cake; the unit looks wrong, and the samples did not differ"
+  },
+  {
+   "what": "Panel scores for 4% and 8% cake that appear only in Figure 2",
+   "why": "They can only be read off a graph"
+  },
+  {
+   "what": "Fibre of the powder, 64.4 g/100 g",
+   "why": "Repeated from an earlier paper by the same group (Lim et al. 2012)"
+  }
+ ]
+}

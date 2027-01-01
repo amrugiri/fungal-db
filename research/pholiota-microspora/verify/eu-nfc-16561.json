@@ -1,0 +1,19 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://ec.europa.eu/food/food-feed-portal/backend/api/policy-items/POL-NF-16561",
+  "sets": {},
+  "facts": {
+    "eu-nfc-16561/fruiting-body": {
+      "found": true,
+      "value": "Fruiting body: NOT_NOVEL_IN_FOOD; entry created 2026-06-12",
+      "quote": "NFCItemPart: fruiting body … NFCStatusCode: NOT_NOVEL_IN_FOOD",
+      "agrees": true
+    },
+    "eu-nfc-16561/mycelium": {
+      "found": true,
+      "value": "Mycelium: NOT_YET_AUTHORISED_NOVEL_FOOD; entry created 2026-06-12",
+      "quote": "NFCItemPart: mycelium … NFCStatusCode: NOT_YET_AUTHORISED_NOVEL_FOOD",
+      "agrees": true
+    }
+  }
+}
