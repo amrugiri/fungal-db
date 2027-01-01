@@ -1,0 +1,523 @@
+{
+  "reader": "verifier, third reading (blind)",
+  "read_at": "https://edepot.wur.nl/711510",
+  "sets": {
+    "zwinkels-2026/mycelium-protein": {
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Volvariella volvacea CBS 312.84 (Straw mushroom)",
+        "protein_method": "DUMAS method, FlashSmart N/PROTEIN Element analyser, AOAC (2006)",
+        "nitrogen_factor": "4.4"
+      },
+      "rows": {
+        "protein": {
+          "value": 26.0,
+          "unit": "g/100 g DW",
+          "quote": "Fig. 3, axis \"Crude protein (g/100 g DW)\", V. volvacea, Mycelium: 26.0"
+        }
+      }
+    },
+    "zwinkels-2026/mycelium-amino-acids-dry": {
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Volvariella volvacea CBS 312.84 (Straw mushroom)",
+        "hydrolysis_method": "ISO 13903 and ISO 13904: phenylalanine and tyrosine with acid hydrolysis, tryptophan with alkaline hydrolysis, all other amino acids by oxidation before hydrolysis of the protein"
+      },
+      "rows": {
+        "alanine": {
+          "value": 22.0,
+          "unit": "mg/g DW",
+          "sd": 0.68,
+          "quote": "Alanine | V. volvacea Myc mean 22 | sd 0,68"
+        },
+        "arginine": {
+          "value": 18.63,
+          "unit": "mg/g DW",
+          "sd": 0.57,
+          "quote": "Arginine | V. volvacea Myc mean 18,63 | sd 0,57"
+        },
+        "aspartic_acid": {
+          "value": 27.18,
+          "unit": "mg/g DW",
+          "sd": 0.73,
+          "quote": "Aspartic acid | V. volvacea Myc mean 27,18 | sd 0,73"
+        },
+        "cysteine": {
+          "value": 2.4,
+          "unit": "mg/g DW",
+          "sd": 0.15,
+          "quote": "Cysteine | V. volvacea Myc mean 2,4 | sd 0,15"
+        },
+        "glutamic_acid": {
+          "value": 33.47,
+          "unit": "mg/g DW",
+          "sd": 2.76,
+          "quote": "Glutamic acid | V. volvacea Myc mean 33,47 | sd 2,76"
+        },
+        "glycine": {
+          "value": 13.98,
+          "unit": "mg/g DW",
+          "sd": 0.34,
+          "quote": "Glycine | V. volvacea Myc mean 13,98 | sd 0,34"
+        },
+        "histidine": {
+          "value": 6.86,
+          "unit": "mg/g DW",
+          "sd": 0.12,
+          "quote": "Histidine | V. volvacea Myc mean 6,86 | sd 0,12"
+        },
+        "isoleucine": {
+          "value": 14.07,
+          "unit": "mg/g DW",
+          "sd": 0.07,
+          "quote": "Isoleucine | V. volvacea Myc mean 14,07 | sd 0,07"
+        },
+        "leucine": {
+          "value": 22.18,
+          "unit": "mg/g DW",
+          "sd": 0.47,
+          "quote": "Leucine | V. volvacea Myc mean 22,18 | sd 0,47"
+        },
+        "lysine": {
+          "value": 18.97,
+          "unit": "mg/g DW",
+          "sd": 0.44,
+          "quote": "Lysine | V. volvacea Myc mean 18,97 | sd 0,44"
+        },
+        "methionine": {
+          "value": 3.98,
+          "unit": "mg/g DW",
+          "sd": 0.03,
+          "quote": "Methionine | V. volvacea Myc mean 3,98 | sd 0,03"
+        },
+        "phenylalanine": {
+          "value": 11.87,
+          "unit": "mg/g DW",
+          "sd": 0.39,
+          "quote": "Phenylalanine | V. volvacea Myc mean 11,87 | sd 0,39"
+        },
+        "proline": {
+          "value": 13.66,
+          "unit": "mg/g DW",
+          "sd": 0.16,
+          "quote": "Proline | V. volvacea Myc mean 13,66 | sd 0,16"
+        },
+        "serine": {
+          "value": 14.24,
+          "unit": "mg/g DW",
+          "sd": 0.23,
+          "quote": "Serine | V. volvacea Myc mean 14,24 | sd 0,23"
+        },
+        "threonine": {
+          "value": 15.46,
+          "unit": "mg/g DW",
+          "sd": 0.58,
+          "quote": "Threonine | V. volvacea Myc mean 15,46 | sd 0,58"
+        },
+        "tryptophan": {
+          "value": 2.97,
+          "unit": "mg/g DW",
+          "sd": 0.03,
+          "quote": "Tryptophan | V. volvacea Myc mean 2,97 | sd 0,03"
+        },
+        "tyrosine": {
+          "value": 6.85,
+          "unit": "mg/g DW",
+          "sd": 0.41,
+          "quote": "Tyrosine | V. volvacea Myc mean 6,85 | sd 0,41"
+        },
+        "valine": {
+          "value": 16.44,
+          "unit": "mg/g DW",
+          "sd": 0.26,
+          "quote": "Valine | V. volvacea Myc mean 16,44 | sd 0,26"
+        },
+        "total_essential": {
+          "value": 112.79,
+          "unit": "mg/g DW",
+          "sd": 0.34,
+          "quote": "IAA | V. volvacea Myc mean 112,79 | sd 0,34"
+        }
+      }
+    },
+    "zwinkels-2026/mycelium-amino-acids-protein": {
+      "material": "mycelium",
+      "basis": "per_g_protein",
+      "record": {
+        "strain_or_product": "Volvariella volvacea CBS 312.84 (Straw mushroom)",
+        "hydrolysis_method": "ISO 13903 and ISO 13904: phenylalanine and tyrosine with acid hydrolysis, tryptophan with alkaline hydrolysis, all other amino acids by oxidation before hydrolysis of the protein"
+      },
+      "rows": {
+        "phenylalanine_tyrosine": {
+          "value": 72.1,
+          "unit": "mg/g crude protein",
+          "sd": 4.5,
+          "quote": "V. volvacea | Mycelium | Aromatic amino acids: mean 72,1 | sd 4,5"
+        },
+        "histidine": {
+          "value": 26.4,
+          "unit": "mg/g crude protein",
+          "sd": 0.3,
+          "quote": "V. volvacea | Mycelium | Histidine: mean 26,4 | sd 0,3"
+        },
+        "isoleucine": {
+          "value": 54.1,
+          "unit": "mg/g crude protein",
+          "sd": 1.3,
+          "quote": "V. volvacea | Mycelium | Isoleucine: mean 54,1 | sd 1,3"
+        },
+        "leucine": {
+          "value": 85.4,
+          "unit": "mg/g crude protein",
+          "sd": 1.3,
+          "quote": "V. volvacea | Mycelium | Leucine: mean 85,4 | sd 1,3"
+        },
+        "lysine": {
+          "value": 73.0,
+          "unit": "mg/g crude protein",
+          "sd": 0.6,
+          "quote": "V. volvacea | Mycelium | Lysine: mean 73,0 | sd 0,6"
+        },
+        "methionine_cysteine": {
+          "value": 24.5,
+          "unit": "mg/g crude protein",
+          "sd": 0.5,
+          "quote": "V. volvacea | Mycelium | Sulphur amino acids: mean 24,5 | sd 0,5"
+        },
+        "threonine": {
+          "value": 59.5,
+          "unit": "mg/g crude protein",
+          "sd": 3.4,
+          "quote": "V. volvacea | Mycelium | Threonine: mean 59,5 | sd 3,4"
+        },
+        "tryptophan": {
+          "value": 11.4,
+          "unit": "mg/g crude protein",
+          "sd": 0.2,
+          "quote": "V. volvacea | Mycelium | Tryptophan: mean 11,4 | sd 0,2"
+        },
+        "valine": {
+          "value": 63.3,
+          "unit": "mg/g crude protein",
+          "sd": 2.3,
+          "quote": "V. volvacea | Mycelium | Valine: mean 63,3 | sd 2,3"
+        }
+      }
+    },
+    "zwinkels-2026/mycelium-pdcaas": {
+      "material": "mycelium",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "Volvariella volvacea CBS 312.84 (Straw mushroom)",
+        "reference_pattern": "Dietary reference intake of a pre-school child (0.5-3 y), FAO (2013); PDCAAS in accordance with FAO/WHO (1991), not truncated to 1.0",
+        "age_group": "Pre-school child (0.5-3 y)",
+        "digestibility_method": "In vitro protein digestibility (IVPD), Megazyme testkit K-PDCAAS with some adaptions: pepsin, then trypsin/chymotrypsin, ninhydrin colorimetric determination at 570 nm",
+        "subjects": "none (in vitro)",
+        "funding": "Good Food Institute, Alternative protein research grant, contract number 22-FM-NL-FCA-1-310"
+      },
+      "rows": {
+        "pdcaas": {
+          "value": 0.82,
+          "unit": "",
+          "quote": "Fig. 4, axis \"PDCAAS\", V. volvacea, Mycelium: 0.82"
+        }
+      }
+    },
+    "zwinkels-2026/mycelium-digestibility": {
+      "material": "mycelium",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "Volvariella volvacea CBS 312.84 (Straw mushroom)",
+        "reference_pattern": "not stated",
+        "age_group": "not stated",
+        "digestibility_method": "In vitro protein digestibility (IVPD), Megazyme testkit K-PDCAAS with some adaptions: pepsin, then trypsin/chymotrypsin, ninhydrin colorimetric determination at 570 nm",
+        "subjects": "none (in vitro)",
+        "funding": "Good Food Institute, Alternative protein research grant, contract number 22-FM-NL-FCA-1-310"
+      },
+      "rows": {
+        "digestibility": {
+          "value": 90.2,
+          "unit": "%",
+          "quote": "Supplementary fig. 5, axis \"Protein digestibility (%)\", V. volvacea, Myc: 90.2"
+        }
+      }
+    },
+    "zwinkels-2026/fruiting-body-protein": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Paddy straw mushrooms (dried whole, V. volvacea), obtained from SpiceJungle (Rockford, Michigan)",
+        "protein_method": "DUMAS method, FlashSmart N/PROTEIN Element analyser, AOAC (2006)",
+        "nitrogen_factor": "4.4"
+      },
+      "rows": {
+        "protein": {
+          "value": 23.1,
+          "unit": "g/100 g DW",
+          "quote": "Fig. 3, axis \"Crude protein (g/100 g DW)\", V. volvacea, Fruiting body: 23.1"
+        }
+      }
+    },
+    "zwinkels-2026/fruiting-body-amino-acids-dry": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Paddy straw mushrooms (dried whole, V. volvacea), obtained from SpiceJungle (Rockford, Michigan)",
+        "hydrolysis_method": "ISO 13903 and ISO 13904: phenylalanine and tyrosine with acid hydrolysis, tryptophan with alkaline hydrolysis, all other amino acids by oxidation before hydrolysis of the protein"
+      },
+      "rows": {
+        "alanine": {
+          "value": 16.61,
+          "unit": "mg/g DW",
+          "sd": 0.21,
+          "quote": "Alanine | V. volvacea FB mean 16,61 | sd 0,21"
+        },
+        "arginine": {
+          "value": 13.4,
+          "unit": "mg/g DW",
+          "sd": 0.32,
+          "quote": "Arginine | V. volvacea FB mean 13,4 | sd 0,32"
+        },
+        "aspartic_acid": {
+          "value": 25.46,
+          "unit": "mg/g DW",
+          "sd": 0.55,
+          "quote": "Aspartic acid | V. volvacea FB mean 25,46 | sd 0,55"
+        },
+        "cysteine": {
+          "value": 2.3,
+          "unit": "mg/g DW",
+          "sd": 0.04,
+          "quote": "Cysteine | V. volvacea FB mean 2,3 | sd 0,04"
+        },
+        "glutamic_acid": {
+          "value": 43.54,
+          "unit": "mg/g DW",
+          "sd": 1.11,
+          "quote": "Glutamic acid | V. volvacea FB mean 43,54 | sd 1,11"
+        },
+        "glycine": {
+          "value": 11.79,
+          "unit": "mg/g DW",
+          "sd": 0.17,
+          "quote": "Glycine | V. volvacea FB mean 11,79 | sd 0,17"
+        },
+        "histidine": {
+          "value": 5.53,
+          "unit": "mg/g DW",
+          "sd": 0.05,
+          "quote": "Histidine | V. volvacea FB mean 5,53 | sd 0,05"
+        },
+        "isoleucine": {
+          "value": 11.93,
+          "unit": "mg/g DW",
+          "sd": 0.25,
+          "quote": "Isoleucine | V. volvacea FB mean 11,93 | sd 0,25"
+        },
+        "leucine": {
+          "value": 19.17,
+          "unit": "mg/g DW",
+          "sd": 0.41,
+          "quote": "Leucine | V. volvacea FB mean 19,17 | sd 0,41"
+        },
+        "lysine": {
+          "value": 16.61,
+          "unit": "mg/g DW",
+          "sd": 0.3,
+          "quote": "Lysine | V. volvacea FB mean 16,61 | sd 0,3"
+        },
+        "methionine": {
+          "value": 2.95,
+          "unit": "mg/g DW",
+          "sd": 0.04,
+          "quote": "Methionine | V. volvacea FB mean 2,95 | sd 0,04"
+        },
+        "phenylalanine": {
+          "value": 10.86,
+          "unit": "mg/g DW",
+          "sd": 0.84,
+          "quote": "Phenylalanine | V. volvacea FB mean 10,86 | sd 0,84"
+        },
+        "proline": {
+          "value": 10.93,
+          "unit": "mg/g DW",
+          "sd": 0.12,
+          "quote": "Proline | V. volvacea FB mean 10,93 | sd 0,12"
+        },
+        "serine": {
+          "value": 14.05,
+          "unit": "mg/g DW",
+          "sd": 0.25,
+          "quote": "Serine | V. volvacea FB mean 14,05 | sd 0,25"
+        },
+        "threonine": {
+          "value": 13.44,
+          "unit": "mg/g DW",
+          "sd": 0.17,
+          "quote": "Threonine | V. volvacea FB mean 13,44 | sd 0,17"
+        },
+        "tryptophan": {
+          "value": 2.73,
+          "unit": "mg/g DW",
+          "sd": 0.06,
+          "quote": "Tryptophan | V. volvacea FB mean 2,73 | sd 0,06"
+        },
+        "tyrosine": {
+          "value": 4.28,
+          "unit": "mg/g DW",
+          "sd": 0.42,
+          "quote": "Tyrosine | V. volvacea FB mean 4,28 | sd 0,42"
+        },
+        "valine": {
+          "value": 14.08,
+          "unit": "mg/g DW",
+          "sd": 0.28,
+          "quote": "Valine | V. volvacea FB mean 14,08 | sd 0,28"
+        },
+        "total_essential": {
+          "value": 97.3,
+          "unit": "mg/g DW",
+          "sd": 1.92,
+          "quote": "IAA | V. volvacea FB mean 97,3 | sd 1,92"
+        }
+      }
+    },
+    "zwinkels-2026/fruiting-body-amino-acids-protein": {
+      "material": "fruiting_body",
+      "basis": "per_g_protein",
+      "record": {
+        "strain_or_product": "Paddy straw mushrooms (dried whole, V. volvacea), obtained from SpiceJungle (Rockford, Michigan)",
+        "hydrolysis_method": "ISO 13903 and ISO 13904: phenylalanine and tyrosine with acid hydrolysis, tryptophan with alkaline hydrolysis, all other amino acids by oxidation before hydrolysis of the protein"
+      },
+      "rows": {
+        "phenylalanine_tyrosine": {
+          "value": 65.4,
+          "unit": "mg/g crude protein",
+          "sd": 4.8,
+          "quote": "V. volvacea | Fruiting body | Aromatic amino acids: mean 65,4 | sd 4,8"
+        },
+        "histidine": {
+          "value": 23.9,
+          "unit": "mg/g crude protein",
+          "sd": 1.1,
+          "quote": "V. volvacea | Fruiting body | Histidine: mean 23,9 | sd 1,1"
+        },
+        "isoleucine": {
+          "value": 51.6,
+          "unit": "mg/g crude protein",
+          "sd": 3.0,
+          "quote": "V. volvacea | Fruiting body | Isoleucine: mean 51,6 | sd 3,0"
+        },
+        "leucine": {
+          "value": 82.9,
+          "unit": "mg/g crude protein",
+          "sd": 4.6,
+          "quote": "V. volvacea | Fruiting body | Leucine: mean 82,9 | sd 4,6"
+        },
+        "lysine": {
+          "value": 71.9,
+          "unit": "mg/g crude protein",
+          "sd": 3.5,
+          "quote": "V. volvacea | Fruiting body | Lysine: mean 71,9 | sd 3,5"
+        },
+        "methionine_cysteine": {
+          "value": 22.7,
+          "unit": "mg/g crude protein",
+          "sd": 1.2,
+          "quote": "V. volvacea | Fruiting body | Sulphur amino acids: mean 22,7 | sd 1,2"
+        },
+        "threonine": {
+          "value": 58.1,
+          "unit": "mg/g crude protein",
+          "sd": 2.6,
+          "quote": "V. volvacea | Fruiting body | Threonine: mean 58,1 | sd 2,6"
+        },
+        "tryptophan": {
+          "value": 11.8,
+          "unit": "mg/g crude protein",
+          "sd": 0.7,
+          "quote": "V. volvacea | Fruiting body | Tryptophan: mean 11,8 | sd 0,7"
+        },
+        "valine": {
+          "value": 60.9,
+          "unit": "mg/g crude protein",
+          "sd": 3.3,
+          "quote": "V. volvacea | Fruiting body | Valine: mean 60,9 | sd 3,3"
+        }
+      }
+    },
+    "zwinkels-2026/fruiting-body-pdcaas": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "Paddy straw mushrooms (dried whole, V. volvacea), obtained from SpiceJungle (Rockford, Michigan)",
+        "reference_pattern": "Dietary reference intake of a pre-school child (0.5-3 y), FAO (2013); PDCAAS in accordance with FAO/WHO (1991), not truncated to 1.0",
+        "age_group": "Pre-school child (0.5-3 y)",
+        "digestibility_method": "In vitro protein digestibility (IVPD), Megazyme testkit K-PDCAAS with some adaptions: pepsin, then trypsin/chymotrypsin, ninhydrin colorimetric determination at 570 nm",
+        "subjects": "none (in vitro)",
+        "funding": "Good Food Institute, Alternative protein research grant, contract number 22-FM-NL-FCA-1-310"
+      },
+      "rows": {
+        "pdcaas": {
+          "value": 0.65,
+          "unit": "",
+          "quote": "Fig. 4, axis \"PDCAAS\", V. volvacea, Fruiting body: 0.65"
+        }
+      }
+    },
+    "zwinkels-2026/fruiting-body-digestibility": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "Paddy straw mushrooms (dried whole, V. volvacea), obtained from SpiceJungle (Rockford, Michigan)",
+        "reference_pattern": "not stated",
+        "age_group": "not stated",
+        "digestibility_method": "In vitro protein digestibility (IVPD), Megazyme testkit K-PDCAAS with some adaptions: pepsin, then trypsin/chymotrypsin, ninhydrin colorimetric determination at 570 nm",
+        "subjects": "none (in vitro)",
+        "funding": "Good Food Institute, Alternative protein research grant, contract number 22-FM-NL-FCA-1-310"
+      },
+      "rows": {
+        "digestibility": {
+          "value": 77.6,
+          "unit": "%",
+          "quote": "Supplementary fig. 5, axis \"Protein digestibility (%)\", V. volvacea, FB: 77.6"
+        }
+      }
+    }
+  },
+  "facts": {
+    "zwinkels-2026/mycelium-limiting": {
+      "found": true,
+      "value": "Sulphur amino acids (SAA: cysteine and methionine)",
+      "record": {
+        "reference_pattern": "Pre-school child (0.5-3 y), FAO (2013)",
+        "material": "mycelium"
+      },
+      "quote": "Six basidiomycetous mycelia contained complete amino acid profiles, except V. volvacea and S. rugosoannulata mycelia, which were deficient in SAA and tryptophan, respectively. / Fig. 4: V. volvacea Mycelium bar in the colour keyed \"Sulphur amino acids\". / Lowest amino acid is the limiting amino acid when PDCAAS < 1.0 (dotted line).",
+      "agrees": true
+    },
+    "zwinkels-2026/fruiting-body-limiting": {
+      "found": true,
+      "value": "Sulphur amino acids (SAA: cysteine and methionine)",
+      "record": {
+        "reference_pattern": "Pre-school child (0.5-3 y), FAO (2013)",
+        "material": "fruiting_body"
+      },
+      "quote": "Fig. 4: V. volvacea Fruiting body bar (0.65) in the colour keyed \"Sulphur amino acids\" under \"Lowest amino acid\". / Lowest amino acid is the limiting amino acid when PDCAAS < 1.0 (dotted line).",
+      "agrees": true
+    },
+    "zwinkels-2026/strain": {
+      "found": true,
+      "value": "CBS 312.84",
+      "record": {
+        "collection": "Westerdijk Fungal Biodiversity Institute (CBS)",
+        "number": "CBS 312.84",
+        "used_for": "Mycelium grown in liquid culture (malt extract broth) in this study"
+      },
+      "quote": "Volvariella volvacea CBS 312.84 (Straw mushroom) ... were obtained from the public culture collection of Westerdijk Fungal Biodiversity Institute (Utrecht, The Netherlands).",
+      "agrees": true
+    }
+  }
+}

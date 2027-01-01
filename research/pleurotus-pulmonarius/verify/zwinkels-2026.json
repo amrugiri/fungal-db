@@ -1,0 +1,271 @@
+{
+  "reader": "verifier, third reading (blind)",
+  "read_at": "https://edepot.wur.nl/711510",
+  "sets": {
+    "zwinkels-2026/mycelium-protein": {
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Pleurotus pulmonarius (M2345), mother culture from Mycelia BVBA (Deinze, Belgium)",
+        "protein_method": "DUMAS method, FlashSmart N/PROTEIN Element analyser, AOAC (2006)",
+        "nitrogen_factor": "4.4"
+      },
+      "rows": {
+        "protein": {
+          "value": 25.8,
+          "unit": "g/100 g DW",
+          "quote": "Fig. 3, axis \"Crude protein (g/100 g DW)\", P. pulmonarius, Mycelium: 25.8"
+        }
+      }
+    },
+    "zwinkels-2026/mycelium-amino-acids-dry": {
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Pleurotus pulmonarius (M2345), mother culture from Mycelia BVBA (Deinze, Belgium)",
+        "hydrolysis_method": "ISO 13903 and ISO 13904: phenylalanine and tyrosine with acid hydrolysis, tryptophan with alkaline hydrolysis, all other amino acids by oxidation before hydrolysis of the protein"
+      },
+      "rows": {
+        "alanine": {
+          "value": 18.37,
+          "unit": "mg/g DW",
+          "sd": 0.66,
+          "quote": "Alanine | P. pulmonarius Myc mean 18,37 | sd 0,66"
+        },
+        "arginine": {
+          "value": 22.93,
+          "unit": "mg/g DW",
+          "sd": 1.11,
+          "quote": "Arginine | P. pulmonarius Myc mean 22,93 | sd 1,11"
+        },
+        "aspartic_acid": {
+          "value": 24.77,
+          "unit": "mg/g DW",
+          "sd": 0.81,
+          "quote": "Aspartic acid | P. pulmonarius Myc mean 24,77 | sd 0,81"
+        },
+        "cysteine": {
+          "value": 3.08,
+          "unit": "mg/g DW",
+          "sd": 0.09,
+          "quote": "Cysteine | P. pulmonarius Myc mean 3,08 | sd 0,09"
+        },
+        "glutamic_acid": {
+          "value": 42.01,
+          "unit": "mg/g DW",
+          "sd": 3.25,
+          "quote": "Glutamic acid | P. pulmonarius Myc mean 42,01 | sd 3,25"
+        },
+        "glycine": {
+          "value": 13.17,
+          "unit": "mg/g DW",
+          "sd": 0.39,
+          "quote": "Glycine | P. pulmonarius Myc mean 13,17 | sd 0,39"
+        },
+        "histidine": {
+          "value": 7.03,
+          "unit": "mg/g DW",
+          "sd": 0.29,
+          "quote": "Histidine | P. pulmonarius Myc mean 7,03 | sd 0,29"
+        },
+        "isoleucine": {
+          "value": 11.56,
+          "unit": "mg/g DW",
+          "sd": 0.49,
+          "quote": "Isoleucine | P. pulmonarius Myc mean 11,56 | sd 0,49"
+        },
+        "leucine": {
+          "value": 18.97,
+          "unit": "mg/g DW",
+          "sd": 0.68,
+          "quote": "Leucine | P. pulmonarius Myc mean 18,97 | sd 0,68"
+        },
+        "lysine": {
+          "value": 18.22,
+          "unit": "mg/g DW",
+          "sd": 0.72,
+          "quote": "Lysine | P. pulmonarius Myc mean 18,22 | sd 0,72"
+        },
+        "methionine": {
+          "value": 4.2,
+          "unit": "mg/g DW",
+          "sd": 0.16,
+          "quote": "Methionine | P. pulmonarius Myc mean 4,2 | sd 0,16"
+        },
+        "phenylalanine": {
+          "value": 11.01,
+          "unit": "mg/g DW",
+          "sd": 0.73,
+          "quote": "Phenylalanine | P. pulmonarius Myc mean 11,01 | sd 0,73"
+        },
+        "proline": {
+          "value": 11.55,
+          "unit": "mg/g DW",
+          "sd": 0.24,
+          "quote": "Proline | P. pulmonarius Myc mean 11,55 | sd 0,24"
+        },
+        "serine": {
+          "value": 14.38,
+          "unit": "mg/g DW",
+          "sd": 0.51,
+          "quote": "Serine | P. pulmonarius Myc mean 14,38 | sd 0,51"
+        },
+        "threonine": {
+          "value": 13.57,
+          "unit": "mg/g DW",
+          "sd": 0.71,
+          "quote": "Threonine | P. pulmonarius Myc mean 13,57 | sd 0,71"
+        },
+        "tryptophan": {
+          "value": 2.42,
+          "unit": "mg/g DW",
+          "sd": 0.08,
+          "quote": "Tryptophan | P. pulmonarius Myc mean 2,42 | sd 0,08"
+        },
+        "tyrosine": {
+          "value": 5.82,
+          "unit": "mg/g DW",
+          "sd": 0.4,
+          "quote": "Tyrosine | P. pulmonarius Myc mean 5,82 | sd 0,4"
+        },
+        "valine": {
+          "value": 13.92,
+          "unit": "mg/g DW",
+          "sd": 0.46,
+          "quote": "Valine | P. pulmonarius Myc mean 13,92 | sd 0,46"
+        },
+        "total_essential": {
+          "value": 100.9,
+          "unit": "mg/g DW",
+          "sd": 4.16,
+          "quote": "IAA | P. pulmonarius Myc mean 100,9 | sd 4,16"
+        }
+      }
+    },
+    "zwinkels-2026/mycelium-amino-acids-protein": {
+      "material": "mycelium",
+      "basis": "per_g_protein",
+      "record": {
+        "strain_or_product": "Pleurotus pulmonarius (M2345), mother culture from Mycelia BVBA (Deinze, Belgium)",
+        "hydrolysis_method": "ISO 13903 and ISO 13904: phenylalanine and tyrosine with acid hydrolysis, tryptophan with alkaline hydrolysis, all other amino acids by oxidation before hydrolysis of the protein"
+      },
+      "rows": {
+        "phenylalanine_tyrosine": {
+          "value": 65.2,
+          "unit": "mg/g crude protein",
+          "sd": 3.3,
+          "quote": "P. pulmonarius | Mycelium | Aromatic amino acids: mean 65,2 | sd 3,3"
+        },
+        "histidine": {
+          "value": 27.2,
+          "unit": "mg/g crude protein",
+          "sd": 0.7,
+          "quote": "P. pulmonarius | Mycelium | Histidine: mean 27,2 | sd 0,7"
+        },
+        "isoleucine": {
+          "value": 44.8,
+          "unit": "mg/g crude protein",
+          "sd": 1.6,
+          "quote": "P. pulmonarius | Mycelium | Isoleucine: mean 44,8 | sd 1,6"
+        },
+        "leucine": {
+          "value": 73.6,
+          "unit": "mg/g crude protein",
+          "sd": 2.2,
+          "quote": "P. pulmonarius | Mycelium | Leucine: mean 73,6 | sd 2,2"
+        },
+        "lysine": {
+          "value": 70.6,
+          "unit": "mg/g crude protein",
+          "sd": 1.9,
+          "quote": "P. pulmonarius | Mycelium | Lysine: mean 70,6 | sd 1,9"
+        },
+        "methionine_cysteine": {
+          "value": 28.2,
+          "unit": "mg/g crude protein",
+          "sd": 0.8,
+          "quote": "P. pulmonarius | Mycelium | Sulphur amino acids: mean 28,2 | sd 0,8"
+        },
+        "threonine": {
+          "value": 52.6,
+          "unit": "mg/g crude protein",
+          "sd": 2.2,
+          "quote": "P. pulmonarius | Mycelium | Threonine: mean 52,6 | sd 2,2"
+        },
+        "tryptophan": {
+          "value": 9.4,
+          "unit": "mg/g crude protein",
+          "sd": 0.2,
+          "quote": "P. pulmonarius | Mycelium | Tryptophan: mean 9,4 | sd 0,2"
+        },
+        "valine": {
+          "value": 54.0,
+          "unit": "mg/g crude protein",
+          "sd": 1.4,
+          "quote": "P. pulmonarius | Mycelium | Valine: mean 54,0 | sd 1,4"
+        }
+      }
+    },
+    "zwinkels-2026/mycelium-pdcaas": {
+      "material": "mycelium",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "Pleurotus pulmonarius (M2345), mother culture from Mycelia BVBA (Deinze, Belgium)",
+        "reference_pattern": "Dietary reference intake of a pre-school child (0.5-3 y), FAO (2013); PDCAAS in accordance with FAO/WHO (1991), not truncated to 1.0",
+        "age_group": "Pre-school child (0.5-3 y)",
+        "digestibility_method": "In vitro protein digestibility (IVPD), Megazyme testkit K-PDCAAS with some adaptions: pepsin, then trypsin/chymotrypsin, ninhydrin colorimetric determination at 570 nm",
+        "subjects": "none (in vitro)",
+        "funding": "Good Food Institute, Alternative protein research grant, contract number 22-FM-NL-FCA-1-310"
+      },
+      "rows": {
+        "pdcaas": {
+          "value": 0.98,
+          "unit": "",
+          "quote": "Fig. 4, axis \"PDCAAS\", P. pulmonarius, Mycelium: 0.98"
+        }
+      }
+    },
+    "zwinkels-2026/mycelium-digestibility": {
+      "material": "mycelium",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "Pleurotus pulmonarius (M2345), mother culture from Mycelia BVBA (Deinze, Belgium)",
+        "reference_pattern": "not stated",
+        "age_group": "not stated",
+        "digestibility_method": "In vitro protein digestibility (IVPD), Megazyme testkit K-PDCAAS with some adaptions: pepsin, then trypsin/chymotrypsin, ninhydrin colorimetric determination at 570 nm",
+        "subjects": "none (in vitro)",
+        "funding": "Good Food Institute, Alternative protein research grant, contract number 22-FM-NL-FCA-1-310"
+      },
+      "rows": {
+        "digestibility": {
+          "value": 94.0,
+          "unit": "%",
+          "quote": "Supplementary fig. 5, axis \"Protein digestibility (%)\", P. pulmonarius, Myc: 94.0"
+        }
+      }
+    }
+  },
+  "facts": {
+    "zwinkels-2026/mycelium-limiting": {
+      "found": true,
+      "value": "No limiting amino acid: the mycelium has a complete amino acid profile; sulphur amino acids are the lowest in the score (PDCAAS 0.98)",
+      "record": {
+        "reference_pattern": "Pre-school child (0.5-3 y), FAO (2013)",
+        "material": "mycelium"
+      },
+      "quote": "Six basidiomycetous mycelia contained complete amino acid profiles, except V. volvacea and S. rugosoannulata mycelia, which were deficient in SAA and tryptophan, respectively. / Fig. 4: P. pulmonarius Mycelium bar in the colour keyed \"Sulphur amino acids\" under \"Lowest amino acid\". / Lowest amino acid is the limiting amino acid when PDCAAS < 1.0 (dotted line).",
+      "agrees": true
+    },
+    "zwinkels-2026/strain": {
+      "found": true,
+      "value": "M2345",
+      "record": {
+        "collection": "Mycelia BVBA (Deinze, Belgium)",
+        "number": "M2345",
+        "used_for": "Mycelium grown in liquid culture (malt extract broth) in this study"
+      },
+      "quote": "Pleurotus pulmonarius (M2345) (incorrectly portrayed by the supplier as Pleurotus sajor-caju) was obtained as mother culture on a petri dish from Mycelia BVBA (Deinze, Belgium).",
+      "agrees": true
+    }
+  }
+}

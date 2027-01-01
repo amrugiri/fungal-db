@@ -6,7 +6,7 @@ const HUES: Record<string, number> = {
   "auricularia-heimuer": 40, "trichoderma-reesei": 165, "cyclocybe-aegerita": 68, "coprinus-comatus": 235, "macrocybe-indica": 125, "grifola-frondosa": 58, "aspergillus-sojae": 130, "hypsizygus-tessulatus": 78, "pholiota-nameko": 62, "pholiota-microspora": 62,
   "stropharia-rugosoannulata": 14, "laetiporus-sulphureus": 46, "sparassis-crispa": 92, "sparassis-latifolia": 92, "tremella-fuciformis": 260, "cantharellus-cibarius": 84, "calvatia-gigantea": 245, "tricholoma-matsutake": 32, "tuber-borchii": 26, "ustilago-maydis": 285, "ganoderma-lucidum": 22, "aspergillus-niger": 268,
 };
-/* Greens and blues look harsher than warm colours at the same strength, so they are softened. */
-export const soft = (h: number) => (h > 140 && h < 300 ? 0.045 : 0.075);
+/* Greens, blues and purples look harsher than warm colours at the same strength, so they are softened. */
+export const soft = (h: number) => (h > 140 && h < 345 ? 0.045 : 0.075);
 /* A species without a picked colour gets a steady one from its name. */
 export const hue = (slug: string) => HUES[slug] ?? [...slug].reduce((n, c) => (n * 31 + c.charCodeAt(0)) % 360, 7);

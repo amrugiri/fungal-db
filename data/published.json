@@ -11984,6 +11984,20 @@
     "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13914641/fullTextXML",
     "funding": "National Natural Science Foundation of China (32272377 and 32202123); Zhejiang Provincial “San Nong Jiu Fang” Science and Technology Collaboration Program (2026SNJF022)",
     "retraction": "none"
+   },
+   {
+    "id": "zwinkels-2026",
+    "kind": "journal",
+    "authors": "Zwinkels J, van de Koolwijk P, van der Wielen N, van Mastrigt O, Smid EJ",
+    "year": 2026,
+    "title": "Mycelium of mushroom-producing fungi as high-quality protein source",
+    "venue": "Future Foods 13, 100965",
+    "doi": "10.1016/j.fufo.2026.100965",
+    "url": "https://doi.org/10.1016/j.fufo.2026.100965",
+    "access": "full_text",
+    "read_at": "https://edepot.wur.nl/711510",
+    "funding": "Good Food Institute, Alternative protein research grant 22-FM-NL-FCA-1-310",
+    "retraction": "none"
    }
   ],
   "sets": [
@@ -12807,6 +12821,538 @@
      }
     ],
     "source": "zheng-2027"
+   },
+   {
+    "id": "zwinkels-2026/mycelium-protein",
+    "kind": "composition",
+    "material": "mycelium",
+    "basis": "dry_weight",
+    "locator": "Fig. 3, p. 6 (number printed on the C. comatus bar, Mycelium); factor in section 2.4.2. Read the picture of the page: the number is not in the text layer",
+    "record": {
+     "strain_or_product": "CBS 150.39, shake-flask liquid culture in malt extract broth, freeze-dried",
+     "protein_method": "Dumas combustion (AOAC 2006)",
+     "nitrogen_factor": "4.4",
+     "caution": "Lab-grown mycelium, not the mushroom, and protein is nitrogen times 4.4, so it cannot be compared directly with values that use 6.25."
+    },
+    "rows": [
+     {
+      "key": "protein",
+      "value": 22,
+      "unit": "g/100 g DW",
+      "quote": "Fig. 3, Crude protein (g/100 g DW), C. comatus, Mycelium: 22.0"
+     }
+    ],
+    "source": "zwinkels-2026"
+   },
+   {
+    "id": "zwinkels-2026/mycelium-amino-acids-dry",
+    "kind": "amino_acids",
+    "material": "mycelium",
+    "basis": "dry_weight",
+    "locator": "supplementary file https://ars.els-cdn.com/content/image/1-s2.0-S2666833526000675-mmc1.docx, Supplementary table 2, column C. comatus (Myc, mean and sd), mg/g DW; total_essential is the row IAA",
+    "record": {
+     "strain_or_product": "CBS 150.39, shake-flask liquid culture in malt extract broth, freeze-dried",
+     "hydrolysis_method": "ISO 13903 and ISO 13904: phenylalanine and tyrosine by acid hydrolysis; tryptophan by alkaline hydrolysis; all other amino acids by oxidation before hydrolysis",
+     "caution": "Mycelium grown in liquid in a lab, not the mushroom that people eat."
+    },
+    "rows": [
+     {
+      "key": "alanine",
+      "value": 15.77,
+      "unit": "mg/g DW",
+      "sd": 0.33,
+      "quote": "Alanine: C. comatus Myc mean 15,77 sd 0,33"
+     },
+     {
+      "key": "arginine",
+      "value": 12.47,
+      "unit": "mg/g DW",
+      "sd": 0.75,
+      "quote": "Arginine: C. comatus Myc mean 12,47 sd 0,75"
+     },
+     {
+      "key": "aspartic_acid",
+      "value": 21.99,
+      "unit": "mg/g DW",
+      "sd": 0.48,
+      "quote": "Aspartic acid: C. comatus Myc mean 21,99 sd 0,48"
+     },
+     {
+      "key": "cysteine",
+      "value": 3.15,
+      "unit": "mg/g DW",
+      "sd": 0.06,
+      "quote": "Cysteine: C. comatus Myc mean 3,15 sd 0,06"
+     },
+     {
+      "key": "glutamic_acid",
+      "value": 33.78,
+      "unit": "mg/g DW",
+      "sd": 0.83,
+      "quote": "Glutamic acid: C. comatus Myc mean 33,78 sd 0,83"
+     },
+     {
+      "key": "glycine",
+      "value": 12.05,
+      "unit": "mg/g DW",
+      "sd": 0.21,
+      "quote": "Glycine: C. comatus Myc mean 12,05 sd 0,21"
+     },
+     {
+      "key": "histidine",
+      "value": 5.52,
+      "unit": "mg/g DW",
+      "sd": 0.16,
+      "quote": "Histidine: C. comatus Myc mean 5,52 sd 0,16"
+     },
+     {
+      "key": "isoleucine",
+      "value": 9.74,
+      "unit": "mg/g DW",
+      "sd": 0.35,
+      "quote": "Isoleucine: C. comatus Myc mean 9,74 sd 0,35"
+     },
+     {
+      "key": "leucine",
+      "value": 14.65,
+      "unit": "mg/g DW",
+      "sd": 0.5,
+      "quote": "Leucine: C. comatus Myc mean 14,65 sd 0,5"
+     },
+     {
+      "key": "lysine",
+      "value": 14.54,
+      "unit": "mg/g DW",
+      "sd": 0.28,
+      "quote": "Lysine: C. comatus Myc mean 14,54 sd 0,28"
+     },
+     {
+      "key": "methionine",
+      "value": 3.59,
+      "unit": "mg/g DW",
+      "sd": 0.09,
+      "quote": "Methionine: C. comatus Myc mean 3,59 sd 0,09"
+     },
+     {
+      "key": "phenylalanine",
+      "value": 7.92,
+      "unit": "mg/g DW",
+      "sd": 0.33,
+      "quote": "Phenylalanine: C. comatus Myc mean 7,92 sd 0,33"
+     },
+     {
+      "key": "proline",
+      "value": 9.59,
+      "unit": "mg/g DW",
+      "sd": 0.13,
+      "quote": "Proline: C. comatus Myc mean 9,59 sd 0,13"
+     },
+     {
+      "key": "serine",
+      "value": 11.21,
+      "unit": "mg/g DW",
+      "sd": 0.35,
+      "quote": "Serine: C. comatus Myc mean 11,21 sd 0,35"
+     },
+     {
+      "key": "threonine",
+      "value": 11.46,
+      "unit": "mg/g DW",
+      "sd": 0.36,
+      "quote": "Threonine: C. comatus Myc mean 11,46 sd 0,36"
+     },
+     {
+      "key": "tryptophan",
+      "value": 2.02,
+      "unit": "mg/g DW",
+      "sd": 0.05,
+      "quote": "Tryptophan: C. comatus Myc mean 2,02 sd 0,05"
+     },
+     {
+      "key": "tyrosine",
+      "value": 4.78,
+      "unit": "mg/g DW",
+      "sd": 0.19,
+      "quote": "Tyrosine: C. comatus Myc mean 4,78 sd 0,19"
+     },
+     {
+      "key": "valine",
+      "value": 13.45,
+      "unit": "mg/g DW",
+      "sd": 0.47,
+      "quote": "Valine: C. comatus Myc mean 13,45 sd 0,47"
+     },
+     {
+      "key": "total_essential",
+      "value": 82.87,
+      "unit": "mg/g DW",
+      "sd": 1.59,
+      "quote": "IAAa: C. comatus Myc mean 82,87 sd 1,59"
+     }
+    ],
+    "source": "zwinkels-2026"
+   },
+   {
+    "id": "zwinkels-2026/mycelium-amino-acids-protein",
+    "kind": "amino_acids",
+    "material": "mycelium",
+    "basis": "per_g_protein",
+    "locator": "supplementary file https://ars.els-cdn.com/content/image/1-s2.0-S2666833526000675-mmc1.docx, Supplementary table 3, row C. comatus Mycelium, mg/g crude protein; phenylalanine_tyrosine is the column Aromatic amino acids, methionine_cysteine is Sulphur amino acids",
+    "record": {
+     "strain_or_product": "CBS 150.39, shake-flask liquid culture in malt extract broth, freeze-dried",
+     "hydrolysis_method": "ISO 13903 and ISO 13904: phenylalanine and tyrosine by acid hydrolysis; tryptophan by alkaline hydrolysis; all other amino acids by oxidation before hydrolysis",
+     "note": "crude protein is nitrogen times 4.4",
+     "caution": "Mycelium grown in liquid in a lab, not the mushroom that people eat."
+    },
+    "rows": [
+     {
+      "key": "phenylalanine_tyrosine",
+      "value": 57.8,
+      "unit": "mg/g crude protein",
+      "sd": 3.2,
+      "quote": "Aromatic amino acids: C. comatus Mycelium mean 57,8 sd 3,2"
+     },
+     {
+      "key": "histidine",
+      "value": 25.1,
+      "unit": "mg/g crude protein",
+      "sd": 0.3,
+      "quote": "Histidine: C. comatus Mycelium mean 25,1 sd 0,3"
+     },
+     {
+      "key": "isoleucine",
+      "value": 44.3,
+      "unit": "mg/g crude protein",
+      "sd": 0.9,
+      "quote": "Isoleucine: C. comatus Mycelium mean 44,3 sd 0,9"
+     },
+     {
+      "key": "leucine",
+      "value": 66.7,
+      "unit": "mg/g crude protein",
+      "sd": 1.5,
+      "quote": "Leucine: C. comatus Mycelium mean 66,7 sd 1,5"
+     },
+     {
+      "key": "lysine",
+      "value": 66.2,
+      "unit": "mg/g crude protein",
+      "sd": 2.3,
+      "quote": "Lysine: C. comatus Mycelium mean 66,2 sd 2,3"
+     },
+     {
+      "key": "methionine_cysteine",
+      "value": 30.7,
+      "unit": "mg/g crude protein",
+      "sd": 0.9,
+      "quote": "Sulphur amino acids: C. comatus Mycelium mean 30,7 sd 0,9"
+     },
+     {
+      "key": "threonine",
+      "value": 52.2,
+      "unit": "mg/g crude protein",
+      "sd": 1.1,
+      "quote": "Threonine: C. comatus Mycelium mean 52,2 sd 1,1"
+     },
+     {
+      "key": "tryptophan",
+      "value": 9.2,
+      "unit": "mg/g crude protein",
+      "sd": 0.2,
+      "quote": "Tryptophan: C. comatus Mycelium mean 9,2 sd 0,2"
+     },
+     {
+      "key": "valine",
+      "value": 61.2,
+      "unit": "mg/g crude protein",
+      "sd": 1.2,
+      "quote": "Valine: C. comatus Mycelium mean 61,2 sd 1,2"
+     }
+    ],
+    "source": "zwinkels-2026"
+   },
+   {
+    "id": "zwinkels-2026/mycelium-pdcaas",
+    "kind": "protein_quality",
+    "material": "mycelium",
+    "basis": "not_applicable",
+    "locator": "Fig. 4, p. 6 (number printed on the C. comatus bar, Mycelium); methods in sections 2.4.3 and 2.4.5. Read the picture of the page: the number is not in the text layer",
+    "record": {
+     "strain_or_product": "CBS 150.39, shake-flask liquid culture in malt extract broth, freeze-dried",
+     "reference_pattern": "FAO 2013, pre-school child (0.5-3 y)",
+     "age_group": "child, 0.5-3 years",
+     "digestibility_method": "in vitro, Megazyme K-PDCAAS kit (pepsin, then trypsin and chymotrypsin); not truncated at 1.0",
+     "subjects": "none (in vitro, biological triplicates)",
+     "funding": "Good Food Institute",
+     "caution": "This score comes from a test-tube digestion of lab-grown mycelium, not from people or animals; it is under 1.0 because only 92.3% of the protein was digested, not because an amino acid runs short, and the authors say the child pattern used is not the right basis for regulatory protein quality claims."
+    },
+    "rows": [
+     {
+      "key": "pdcaas",
+      "value": 0.93,
+      "unit": "",
+      "quote": "Fig. 4. Protein digestibility corrected amino acid score (PDCAAS) of mycelium and fruiting body of basidiomycetes and Rhizopus; bar C. comatus, Mycelium: 0.93"
+     }
+    ],
+    "source": "zwinkels-2026"
+   },
+   {
+    "id": "zwinkels-2026/mycelium-digestibility",
+    "kind": "protein_quality",
+    "material": "mycelium",
+    "basis": "not_applicable",
+    "locator": "supplementary file https://ars.els-cdn.com/content/image/1-s2.0-S2666833526000675-mmc1.docx, Supplementary fig. 5 (word/media/image6.png in the file), number printed on the C. comatus bar, Myc; method in section 2.4.3 of the paper",
+    "record": {
+     "strain_or_product": "CBS 150.39, shake-flask liquid culture in malt extract broth, freeze-dried",
+     "reference_pattern": "none: this is digestibility, not a score",
+     "age_group": "not stated",
+     "digestibility_method": "in vitro, Megazyme K-PDCAAS kit (pepsin, then trypsin and chymotrypsin)",
+     "subjects": "none (in vitro, biological triplicates)",
+     "funding": "Good Food Institute",
+     "caution": "Measured in test tubes on lab-grown mycelium, not in people or animals, and not on the mushroom."
+    },
+    "rows": [
+     {
+      "key": "digestibility",
+      "value": 92.3,
+      "unit": "%",
+      "quote": "Supplementary fig. 5, Protein digestibility (%); bar C. comatus, Myc: 92.3"
+     }
+    ],
+    "source": "zwinkels-2026"
+   },
+   {
+    "id": "zwinkels-2026/fruiting-body-protein",
+    "kind": "composition",
+    "material": "fruiting_body",
+    "basis": "dry_weight",
+    "locator": "Fig. 3, p. 6 (number printed on the C. comatus bar, Fruiting body); factor in section 2.4.2. Read the picture of the page: the number is not in the text layer",
+    "record": {
+     "strain_or_product": "dried powder of shaggy mane mushrooms bought from Naturaplaza.nl, Oldenzaal, the Netherlands, three batches, freeze-dried; strain not stated",
+     "protein_method": "Dumas combustion (AOAC 2006)",
+     "nitrogen_factor": "4.4",
+     "caution": "Counted as nitrogen times 4.4, but the authors' own data for this mushroom give 3.1, without three amino acids they did not measure, so this may overstate true protein."
+    },
+    "rows": [
+     {
+      "key": "protein",
+      "value": 17.7,
+      "unit": "g/100 g DW",
+      "quote": "Fig. 3, Crude protein (g/100 g DW), C. comatus, Fruiting body: 17.7"
+     }
+    ],
+    "source": "zwinkels-2026"
+   },
+   {
+    "id": "zwinkels-2026/fruiting-body-amino-acids-dry",
+    "kind": "amino_acids",
+    "material": "fruiting_body",
+    "basis": "dry_weight",
+    "locator": "supplementary file https://ars.els-cdn.com/content/image/1-s2.0-S2666833526000675-mmc1.docx, Supplementary table 2, column C. comatus (FB, mean and sd), mg/g DW",
+    "record": {
+     "strain_or_product": "dried powder of shaggy mane mushrooms bought from Naturaplaza.nl, Oldenzaal, the Netherlands, three batches, freeze-dried; strain not stated",
+     "hydrolysis_method": "ISO 13903 and ISO 13904: phenylalanine and tyrosine by acid hydrolysis; tryptophan by alkaline hydrolysis; all other amino acids by oxidation before hydrolysis",
+     "note": "Cysteine, methionine and tryptophan were not determined (N.D.)",
+     "caution": "Sulphur amino acids and tryptophan were not measured, so this profile is incomplete and cannot show which amino acid runs short."
+    },
+    "rows": [
+     {
+      "key": "alanine",
+      "value": 9.68,
+      "unit": "mg/g DW",
+      "sd": 0.39,
+      "quote": "Alanine: C. comatus FB mean 9,68 sd 0,39"
+     },
+     {
+      "key": "arginine",
+      "value": 9.81,
+      "unit": "mg/g DW",
+      "sd": 0.18,
+      "quote": "Arginine: C. comatus FB mean 9,81 sd 0,18"
+     },
+     {
+      "key": "aspartic_acid",
+      "value": 14.21,
+      "unit": "mg/g DW",
+      "sd": 0.53,
+      "quote": "Aspartic acid: C. comatus FB mean 14,21 sd 0,53"
+     },
+     {
+      "key": "glutamic_acid",
+      "value": 17.05,
+      "unit": "mg/g DW",
+      "sd": 0.6,
+      "quote": "Glutamic acid: C. comatus FB mean 17,05 sd 0,6"
+     },
+     {
+      "key": "glycine",
+      "value": 6.87,
+      "unit": "mg/g DW",
+      "sd": 0.71,
+      "quote": "Glycine: C. comatus FB mean 6,87 sd 0,71"
+     },
+     {
+      "key": "histidine",
+      "value": 3.4,
+      "unit": "mg/g DW",
+      "sd": 0.11,
+      "quote": "Histidine: C. comatus FB mean 3,4 sd 0,11"
+     },
+     {
+      "key": "isoleucine",
+      "value": 6.37,
+      "unit": "mg/g DW",
+      "sd": 0.19,
+      "quote": "Isoleucine: C. comatus FB mean 6,37 sd 0,19"
+     },
+     {
+      "key": "leucine",
+      "value": 9.35,
+      "unit": "mg/g DW",
+      "sd": 0.27,
+      "quote": "Leucine: C. comatus FB mean 9,35 sd 0,27"
+     },
+     {
+      "key": "lysine",
+      "value": 7.55,
+      "unit": "mg/g DW",
+      "sd": 0.29,
+      "quote": "Lysine: C. comatus FB mean 7,55 sd 0,29"
+     },
+     {
+      "key": "phenylalanine",
+      "value": 5.78,
+      "unit": "mg/g DW",
+      "sd": 0.19,
+      "quote": "Phenylalanine: C. comatus FB mean 5,78 sd 0,19"
+     },
+     {
+      "key": "proline",
+      "value": 5.8,
+      "unit": "mg/g DW",
+      "sd": 0.17,
+      "quote": "Proline: C. comatus FB mean 5,8 sd 0,17"
+     },
+     {
+      "key": "serine",
+      "value": 7.82,
+      "unit": "mg/g DW",
+      "sd": 1.29,
+      "quote": "Serine: C. comatus FB mean 7,82 sd 1,29"
+     },
+     {
+      "key": "threonine",
+      "value": 7.34,
+      "unit": "mg/g DW",
+      "sd": 0.54,
+      "quote": "Threonine: C. comatus FB mean 7,34 sd 0,54"
+     },
+     {
+      "key": "tyrosine",
+      "value": 2.57,
+      "unit": "mg/g DW",
+      "sd": 0.1,
+      "quote": "Tyrosine: C. comatus FB mean 2,57 sd 0,1"
+     },
+     {
+      "key": "valine",
+      "value": 7.89,
+      "unit": "mg/g DW",
+      "sd": 0.25,
+      "quote": "Valine: C. comatus FB mean 7,89 sd 0,25"
+     }
+    ],
+    "source": "zwinkels-2026"
+   },
+   {
+    "id": "zwinkels-2026/fruiting-body-amino-acids-protein",
+    "kind": "amino_acids",
+    "material": "fruiting_body",
+    "basis": "per_g_protein",
+    "locator": "supplementary file https://ars.els-cdn.com/content/image/1-s2.0-S2666833526000675-mmc1.docx, Supplementary table 3, row C. comatus Fruiting body, mg/g crude protein; phenylalanine_tyrosine is the column Aromatic amino acids",
+    "record": {
+     "strain_or_product": "dried powder of shaggy mane mushrooms bought from Naturaplaza.nl, Oldenzaal, the Netherlands, three batches, freeze-dried; strain not stated",
+     "hydrolysis_method": "ISO 13903 and ISO 13904: phenylalanine and tyrosine by acid hydrolysis; tryptophan by alkaline hydrolysis; all other amino acids by oxidation before hydrolysis",
+     "note": "crude protein is nitrogen times 4.4. Cysteine, methionine and tryptophan were not determined (N.D.)",
+     "caution": "Sulphur amino acids and tryptophan were not measured, so this profile cannot show which amino acid runs short, and a nitrogen factor below the 4.4 used would raise every value here."
+    },
+    "rows": [
+     {
+      "key": "phenylalanine_tyrosine",
+      "value": 47.9,
+      "unit": "mg/g crude protein",
+      "sd": 5.6,
+      "quote": "Aromatic amino acids: C. comatus Fruiting body mean 47,9 sd 5,6"
+     },
+     {
+      "key": "histidine",
+      "value": 19.5,
+      "unit": "mg/g crude protein",
+      "sd": 2.8,
+      "quote": "Histidine: C. comatus Fruiting body mean 19,5 sd 2,8"
+     },
+     {
+      "key": "isoleucine",
+      "value": 36.5,
+      "unit": "mg/g crude protein",
+      "sd": 4.4,
+      "quote": "Isoleucine: C. comatus Fruiting body mean 36,5 sd 4,4"
+     },
+     {
+      "key": "leucine",
+      "value": 53.6,
+      "unit": "mg/g crude protein",
+      "sd": 6.6,
+      "quote": "Leucine: C. comatus Fruiting body mean 53,6 sd 6,6"
+     },
+     {
+      "key": "lysine",
+      "value": 43.2,
+      "unit": "mg/g crude protein",
+      "sd": 4.9,
+      "quote": "Lysine: C. comatus Fruiting body mean 43,2 sd 4,9"
+     },
+     {
+      "key": "threonine",
+      "value": 41.9,
+      "unit": "mg/g crude protein",
+      "sd": 3.3,
+      "quote": "Threonine: C. comatus Fruiting body mean 41,9 sd 3,3"
+     },
+     {
+      "key": "valine",
+      "value": 45.2,
+      "unit": "mg/g crude protein",
+      "sd": 5.5,
+      "quote": "Valine: C. comatus Fruiting body mean 45,2 sd 5,5"
+     }
+    ],
+    "source": "zwinkels-2026"
+   },
+   {
+    "id": "zwinkels-2026/fruiting-body-digestibility",
+    "kind": "protein_quality",
+    "material": "fruiting_body",
+    "basis": "not_applicable",
+    "locator": "supplementary file https://ars.els-cdn.com/content/image/1-s2.0-S2666833526000675-mmc1.docx, Supplementary fig. 5 (word/media/image6.png in the file), number printed on the C. comatus bar, FB; method in section 2.4.3 of the paper",
+    "record": {
+     "strain_or_product": "dried powder of shaggy mane mushrooms bought from Naturaplaza.nl, Oldenzaal, the Netherlands, three batches, freeze-dried; strain not stated",
+     "reference_pattern": "none: this is digestibility, not a score",
+     "age_group": "not stated",
+     "digestibility_method": "in vitro, Megazyme K-PDCAAS kit (pepsin, then trypsin and chymotrypsin)",
+     "subjects": "none (in vitro, biological triplicates)",
+     "funding": "Good Food Institute",
+     "caution": "Measured in test tubes, not in people or animals."
+    },
+    "rows": [
+     {
+      "key": "digestibility",
+      "value": 87,
+      "unit": "%",
+      "quote": "Supplementary fig. 5, Protein digestibility (%); bar C. comatus, FB: 87.0"
+     }
+    ],
+    "source": "zwinkels-2026"
    }
   ],
   "facts": [
@@ -13134,6 +13680,32 @@
     "quote": "Octanal, the second most abundant volatile, imparts a citrus-like aroma and, with an OAV of 227.14, was identified as a principal flavor contributor",
     "locator": "Section 3.3",
     "source": "zheng-2027"
+   },
+   {
+    "id": "zwinkels-2026/mycelium-limiting",
+    "field": "limiting_amino_acid",
+    "value": "No limiting amino acid for a child aged 0.5 to 3 years; leucine gave the lowest score.",
+    "record": {
+     "reference_pattern": "FAO 2013, child 0.5-3 years",
+     "material": "mycelium, CBS 150.39",
+     "caution": "For lab-grown mycelium, not the mushroom, and leucine only just meets the child pattern (66.7 mg per gram of protein against 66), so the PDCAAS falls below 1.0 once incomplete digestion is counted."
+    },
+    "quote": "Six basidiomycetous mycelia contained complete amino acid profiles, except V. volvacea and S. rugosoannulata mycelia, which were deficient in SAA and tryptophan, respectively.",
+    "locator": "Discussion, p. 8; lowest amino acid from the colour of the C. comatus Mycelium bar and the key in Fig. 4, p. 6",
+    "source": "zwinkels-2026"
+   },
+   {
+    "id": "zwinkels-2026/strain",
+    "field": "strain",
+    "value": "CBS 150.39",
+    "record": {
+     "collection": "Westerdijk Fungal Biodiversity Institute (CBS)",
+     "number": "CBS 150.39",
+     "used_for": "mycelium grown in liquid culture for a study of protein quality and umami"
+    },
+    "quote": "Coprinus comatus CBS 150.39 (Shaggy mane) [...] were obtained from the public culture collection of Westerdijk Fungal Biodiversity Institute (Utrecht, The Netherlands).",
+    "locator": "Section 2.1, p. 2",
+    "source": "zwinkels-2026"
    }
   ],
   "images": [
@@ -32320,6 +32892,20 @@
     "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11637878/fullTextXML",
     "funding": "Agricultural Collaborative Innovation and Extension Alliance Project of Shaanxi Province; Ankang City science and technology programme; Qinghai Provincial Natural Science Youth Fund",
     "retraction": "none"
+   },
+   {
+    "id": "zwinkels-2026",
+    "kind": "journal",
+    "authors": "Zwinkels J, van de Koolwijk P, van der Wielen N, van Mastrigt O, Smid EJ",
+    "year": 2026,
+    "title": "Mycelium of mushroom-producing fungi as high-quality protein source",
+    "venue": "Future Foods 13, 100965",
+    "doi": "10.1016/j.fufo.2026.100965",
+    "url": "https://doi.org/10.1016/j.fufo.2026.100965",
+    "access": "full_text",
+    "read_at": "https://edepot.wur.nl/711510",
+    "funding": "Good Food Institute, Alternative protein research grant 22-FM-NL-FCA-1-310",
+    "retraction": "none"
    }
   ],
   "sets": [
@@ -35272,6 +35858,472 @@
      }
     ],
     "source": "zhang-2024-prunings"
+   },
+   {
+    "id": "zwinkels-2026/mycelium-protein",
+    "kind": "composition",
+    "material": "mycelium",
+    "basis": "dry_weight",
+    "locator": "Fig. 3, p. 6 (number printed on the L. edodes bar, Mycelium); factor in section 2.4.2. Read the picture of the page: the number is not in the text layer",
+    "record": {
+     "strain_or_product": "CBS 134.85, shake-flask liquid culture in malt extract broth, freeze-dried",
+     "protein_method": "Dumas combustion (AOAC 2006)",
+     "nitrogen_factor": "4.4",
+     "caution": "Lab-grown mycelium, not the mushroom, and protein is nitrogen times 4.4, so it cannot be compared directly with values that use 6.25."
+    },
+    "rows": [
+     {
+      "key": "protein",
+      "value": 30.2,
+      "unit": "g/100 g DW",
+      "quote": "Fig. 3, Crude protein (g/100 g DW), L. edodes, Mycelium: 30.2"
+     }
+    ],
+    "source": "zwinkels-2026"
+   },
+   {
+    "id": "zwinkels-2026/mycelium-amino-acids-dry",
+    "kind": "amino_acids",
+    "material": "mycelium",
+    "basis": "dry_weight",
+    "locator": "supplementary file https://ars.els-cdn.com/content/image/1-s2.0-S2666833526000675-mmc1.docx, Supplementary table 2, column L. edodes (Myc, mean and sd), mg/g DW",
+    "record": {
+     "strain_or_product": "CBS 134.85, shake-flask liquid culture in malt extract broth, freeze-dried",
+     "hydrolysis_method": "ISO 13903 and ISO 13904: phenylalanine and tyrosine by acid hydrolysis; tryptophan by alkaline hydrolysis; all other amino acids by oxidation before hydrolysis",
+     "note": "Cysteine, methionine and tryptophan were not determined (N.D.)",
+     "caution": "Lab-grown mycelium, not the mushroom; sulphur amino acids and tryptophan were not measured, so this profile is incomplete and cannot show which amino acid runs short."
+    },
+    "rows": [
+     {
+      "key": "alanine",
+      "value": 20.49,
+      "unit": "mg/g DW",
+      "sd": 2.62,
+      "quote": "Alanine: L. edodes Myc mean 20,49 sd 2,62"
+     },
+     {
+      "key": "arginine",
+      "value": 31.79,
+      "unit": "mg/g DW",
+      "sd": 1.91,
+      "quote": "Arginine: L. edodes Myc mean 31,79 sd 1,91"
+     },
+     {
+      "key": "aspartic_acid",
+      "value": 30.52,
+      "unit": "mg/g DW",
+      "sd": 2.75,
+      "quote": "Aspartic acid: L. edodes Myc mean 30,52 sd 2,75"
+     },
+     {
+      "key": "glutamic_acid",
+      "value": 41.79,
+      "unit": "mg/g DW",
+      "sd": 1.71,
+      "quote": "Glutamic acid: L. edodes Myc mean 41,79 sd 1,71"
+     },
+     {
+      "key": "glycine",
+      "value": 16.05,
+      "unit": "mg/g DW",
+      "sd": 2.55,
+      "quote": "Glycine: L. edodes Myc mean 16,05 sd 2,55"
+     },
+     {
+      "key": "histidine",
+      "value": 8.26,
+      "unit": "mg/g DW",
+      "sd": 0.7,
+      "quote": "Histidine: L. edodes Myc mean 8,26 sd 0,7"
+     },
+     {
+      "key": "isoleucine",
+      "value": 15.37,
+      "unit": "mg/g DW",
+      "sd": 1.54,
+      "quote": "Isoleucine: L. edodes Myc mean 15,37 sd 1,54"
+     },
+     {
+      "key": "leucine",
+      "value": 23.78,
+      "unit": "mg/g DW",
+      "sd": 2.51,
+      "quote": "Leucine: L. edodes Myc mean 23,78 sd 2,51"
+     },
+     {
+      "key": "lysine",
+      "value": 26.03,
+      "unit": "mg/g DW",
+      "sd": 1.19,
+      "quote": "Lysine: L. edodes Myc mean 26,03 sd 1,19"
+     },
+     {
+      "key": "phenylalanine",
+      "value": 14.38,
+      "unit": "mg/g DW",
+      "sd": 1.22,
+      "quote": "Phenylalanine: L. edodes Myc mean 14,38 sd 1,22"
+     },
+     {
+      "key": "proline",
+      "value": 13.92,
+      "unit": "mg/g DW",
+      "sd": 1.93,
+      "quote": "Proline: L. edodes Myc mean 13,92 sd 1,93"
+     },
+     {
+      "key": "serine",
+      "value": 15.71,
+      "unit": "mg/g DW",
+      "sd": 1.36,
+      "quote": "Serine: L. edodes Myc mean 15,71 sd 1,36"
+     },
+     {
+      "key": "threonine",
+      "value": 15.37,
+      "unit": "mg/g DW",
+      "sd": 1.13,
+      "quote": "Threonine: L. edodes Myc mean 15,37 sd 1,13"
+     },
+     {
+      "key": "tyrosine",
+      "value": 7.37,
+      "unit": "mg/g DW",
+      "sd": 0.76,
+      "quote": "Tyrosine: L. edodes Myc mean 7,37 sd 0,76"
+     },
+     {
+      "key": "valine",
+      "value": 17.34,
+      "unit": "mg/g DW",
+      "sd": 2.02,
+      "quote": "Valine: L. edodes Myc mean 17,34 sd 2,02"
+     }
+    ],
+    "source": "zwinkels-2026"
+   },
+   {
+    "id": "zwinkels-2026/mycelium-amino-acids-protein",
+    "kind": "amino_acids",
+    "material": "mycelium",
+    "basis": "per_g_protein",
+    "locator": "supplementary file https://ars.els-cdn.com/content/image/1-s2.0-S2666833526000675-mmc1.docx, Supplementary table 3, row L. edodes Mycelium, mg/g crude protein; phenylalanine_tyrosine is the column Aromatic amino acids",
+    "record": {
+     "strain_or_product": "CBS 134.85, shake-flask liquid culture in malt extract broth, freeze-dried",
+     "hydrolysis_method": "ISO 13903 and ISO 13904: phenylalanine and tyrosine by acid hydrolysis; tryptophan by alkaline hydrolysis; all other amino acids by oxidation before hydrolysis",
+     "note": "crude protein is nitrogen times 4.4. Cysteine, methionine and tryptophan were not determined (N.D.)",
+     "caution": "Lab-grown mycelium, not the mushroom; sulphur amino acids and tryptophan were not measured, so this profile is incomplete and cannot show which amino acid runs short."
+    },
+    "rows": [
+     {
+      "key": "phenylalanine_tyrosine",
+      "value": 72,
+      "unit": "mg/g crude protein",
+      "sd": 4.3,
+      "quote": "Aromatic amino acids: L. edodes Mycelium mean 72,0 sd 4,3"
+     },
+     {
+      "key": "histidine",
+      "value": 27.3,
+      "unit": "mg/g crude protein",
+      "sd": 1.9,
+      "quote": "Histidine: L. edodes Mycelium mean 27,3 sd 1,9"
+     },
+     {
+      "key": "isoleucine",
+      "value": 50.8,
+      "unit": "mg/g crude protein",
+      "sd": 4.2,
+      "quote": "Isoleucine: L. edodes Mycelium mean 50,8 sd 4,2"
+     },
+     {
+      "key": "leucine",
+      "value": 78.6,
+      "unit": "mg/g crude protein",
+      "sd": 6.8,
+      "quote": "Leucine: L. edodes Mycelium mean 78,6 sd 6,8"
+     },
+     {
+      "key": "lysine",
+      "value": 86.2,
+      "unit": "mg/g crude protein",
+      "sd": 1,
+      "quote": "Lysine: L. edodes Mycelium mean 86,2 sd 1,0"
+     },
+     {
+      "key": "threonine",
+      "value": 50.8,
+      "unit": "mg/g crude protein",
+      "sd": 2.5,
+      "quote": "Threonine: L. edodes Mycelium mean 50,8 sd 2,5"
+     },
+     {
+      "key": "valine",
+      "value": 57.4,
+      "unit": "mg/g crude protein",
+      "sd": 5.7,
+      "quote": "Valine: L. edodes Mycelium mean 57,4 sd 5,7"
+     }
+    ],
+    "source": "zwinkels-2026"
+   },
+   {
+    "id": "zwinkels-2026/mycelium-digestibility",
+    "kind": "protein_quality",
+    "material": "mycelium",
+    "basis": "not_applicable",
+    "locator": "supplementary file https://ars.els-cdn.com/content/image/1-s2.0-S2666833526000675-mmc1.docx, Supplementary fig. 5 (word/media/image6.png in the file), number printed on the L. edodes bar, Myc; method in section 2.4.3 of the paper",
+    "record": {
+     "strain_or_product": "CBS 134.85, shake-flask liquid culture in malt extract broth, freeze-dried",
+     "reference_pattern": "none: this is digestibility, not a score",
+     "age_group": "not stated",
+     "digestibility_method": "in vitro, Megazyme K-PDCAAS kit (pepsin, then trypsin and chymotrypsin)",
+     "subjects": "none (in vitro, biological triplicates)",
+     "funding": "Good Food Institute",
+     "caution": "Measured in test tubes on lab-grown mycelium, not in people or animals, and not on the mushroom."
+    },
+    "rows": [
+     {
+      "key": "digestibility",
+      "value": 97.3,
+      "unit": "%",
+      "quote": "Supplementary fig. 5, Protein digestibility (%); bar L. edodes, Myc: 97.3"
+     }
+    ],
+    "source": "zwinkels-2026"
+   },
+   {
+    "id": "zwinkels-2026/fruiting-body-protein",
+    "kind": "composition",
+    "material": "fruiting_body",
+    "basis": "dry_weight",
+    "locator": "Fig. 3, p. 6 (number printed on the L. edodes bar, Fruiting body); factor in section 2.4.2. Read the picture of the page: the number is not in the text layer",
+    "record": {
+     "strain_or_product": "dried whole shiitake bought from Amazing Oriental, Hoofddorp, the Netherlands, three batches, freeze-dried; strain not stated",
+     "protein_method": "Dumas combustion (AOAC 2006)",
+     "nitrogen_factor": "4.4",
+     "caution": "Protein is nitrogen times 4.4, so it cannot be compared directly with values that use 6.25."
+    },
+    "rows": [
+     {
+      "key": "protein",
+      "value": 21.7,
+      "unit": "g/100 g DW",
+      "quote": "Fig. 3, Crude protein (g/100 g DW), L. edodes, Fruiting body: 21.7"
+     }
+    ],
+    "source": "zwinkels-2026"
+   },
+   {
+    "id": "zwinkels-2026/fruiting-body-amino-acids-dry",
+    "kind": "amino_acids",
+    "material": "fruiting_body",
+    "basis": "dry_weight",
+    "locator": "supplementary file https://ars.els-cdn.com/content/image/1-s2.0-S2666833526000675-mmc1.docx, Supplementary table 2, column L. edodes (FB, mean and sd), mg/g DW",
+    "record": {
+     "strain_or_product": "dried whole shiitake bought from Amazing Oriental, Hoofddorp, the Netherlands, three batches, freeze-dried; strain not stated",
+     "hydrolysis_method": "ISO 13903 and ISO 13904: phenylalanine and tyrosine by acid hydrolysis; tryptophan by alkaline hydrolysis; all other amino acids by oxidation before hydrolysis",
+     "note": "Cysteine, methionine and tryptophan were not determined (N.D.)",
+     "caution": "Sulphur amino acids and tryptophan were not measured, so this profile is incomplete and cannot show which amino acid runs short."
+    },
+    "rows": [
+     {
+      "key": "alanine",
+      "value": 12.3,
+      "unit": "mg/g DW",
+      "sd": 1.65,
+      "quote": "Alanine: L. edodes FB mean 12,3 sd 1,65"
+     },
+     {
+      "key": "arginine",
+      "value": 12.7,
+      "unit": "mg/g DW",
+      "sd": 2.63,
+      "quote": "Arginine: L. edodes FB mean 12,7 sd 2,63"
+     },
+     {
+      "key": "aspartic_acid",
+      "value": 22.01,
+      "unit": "mg/g DW",
+      "sd": 3.32,
+      "quote": "Aspartic acid: L. edodes FB mean 22,01 sd 3,32"
+     },
+     {
+      "key": "glutamic_acid",
+      "value": 42.21,
+      "unit": "mg/g DW",
+      "sd": 17.57,
+      "quote": "Glutamic acid: L. edodes FB mean 42,21 sd 17,57"
+     },
+     {
+      "key": "glycine",
+      "value": 10.68,
+      "unit": "mg/g DW",
+      "sd": 1.96,
+      "quote": "Glycine: L. edodes FB mean 10,68 sd 1,96"
+     },
+     {
+      "key": "histidine",
+      "value": 5.33,
+      "unit": "mg/g DW",
+      "sd": 0.9,
+      "quote": "Histidine: L. edodes FB mean 5,33 sd 0,9"
+     },
+     {
+      "key": "isoleucine",
+      "value": 10.01,
+      "unit": "mg/g DW",
+      "sd": 1.49,
+      "quote": "Isoleucine: L. edodes FB mean 10,01 sd 1,49"
+     },
+     {
+      "key": "leucine",
+      "value": 15.41,
+      "unit": "mg/g DW",
+      "sd": 2.34,
+      "quote": "Leucine: L. edodes FB mean 15,41 sd 2,34"
+     },
+     {
+      "key": "lysine",
+      "value": 14.14,
+      "unit": "mg/g DW",
+      "sd": 3.44,
+      "quote": "Lysine: L. edodes FB mean 14,14 sd 3,44"
+     },
+     {
+      "key": "phenylalanine",
+      "value": 9.67,
+      "unit": "mg/g DW",
+      "sd": 1.5,
+      "quote": "Phenylalanine: L. edodes FB mean 9,67 sd 1,5"
+     },
+     {
+      "key": "proline",
+      "value": 8.4,
+      "unit": "mg/g DW",
+      "sd": 1.26,
+      "quote": "Proline: L. edodes FB mean 8,4 sd 1,26"
+     },
+     {
+      "key": "serine",
+      "value": 10.56,
+      "unit": "mg/g DW",
+      "sd": 1.51,
+      "quote": "Serine: L. edodes FB mean 10,56 sd 1,51"
+     },
+     {
+      "key": "threonine",
+      "value": 10.52,
+      "unit": "mg/g DW",
+      "sd": 1.86,
+      "quote": "Threonine: L. edodes FB mean 10,52 sd 1,86"
+     },
+     {
+      "key": "tyrosine",
+      "value": 2.62,
+      "unit": "mg/g DW",
+      "sd": 0.68,
+      "quote": "Tyrosine: L. edodes FB mean 2,62 sd 0,68"
+     },
+     {
+      "key": "valine",
+      "value": 11.63,
+      "unit": "mg/g DW",
+      "sd": 1.83,
+      "quote": "Valine: L. edodes FB mean 11,63 sd 1,83"
+     }
+    ],
+    "source": "zwinkels-2026"
+   },
+   {
+    "id": "zwinkels-2026/fruiting-body-amino-acids-protein",
+    "kind": "amino_acids",
+    "material": "fruiting_body",
+    "basis": "per_g_protein",
+    "locator": "supplementary file https://ars.els-cdn.com/content/image/1-s2.0-S2666833526000675-mmc1.docx, Supplementary table 3, row L. edodes Fruiting body, mg/g crude protein; phenylalanine_tyrosine is the column Aromatic amino acids",
+    "record": {
+     "strain_or_product": "dried whole shiitake bought from Amazing Oriental, Hoofddorp, the Netherlands, three batches, freeze-dried; strain not stated",
+     "hydrolysis_method": "ISO 13903 and ISO 13904: phenylalanine and tyrosine by acid hydrolysis; tryptophan by alkaline hydrolysis; all other amino acids by oxidation before hydrolysis",
+     "note": "crude protein is nitrogen times 4.4. Cysteine, methionine and tryptophan were not determined (N.D.)",
+     "caution": "Sulphur amino acids and tryptophan were not measured, so this profile is incomplete and cannot show which amino acid runs short."
+    },
+    "rows": [
+     {
+      "key": "phenylalanine_tyrosine",
+      "value": 56.7,
+      "unit": "mg/g crude protein",
+      "sd": 6.1,
+      "quote": "Aromatic amino acids: L. edodes Fruiting body mean 56,7 sd 6,1"
+     },
+     {
+      "key": "histidine",
+      "value": 24.6,
+      "unit": "mg/g crude protein",
+      "sd": 4.9,
+      "quote": "Histidine: L. edodes Fruiting body mean 24,6 sd 4,9"
+     },
+     {
+      "key": "isoleucine",
+      "value": 46.2,
+      "unit": "mg/g crude protein",
+      "sd": 8.2,
+      "quote": "Isoleucine: L. edodes Fruiting body mean 46,2 sd 8,2"
+     },
+     {
+      "key": "leucine",
+      "value": 71.2,
+      "unit": "mg/g crude protein",
+      "sd": 12.8,
+      "quote": "Leucine: L. edodes Fruiting body mean 71,2 sd 12,8"
+     },
+     {
+      "key": "lysine",
+      "value": 65.4,
+      "unit": "mg/g crude protein",
+      "sd": 17.8,
+      "quote": "Lysine: L. edodes Fruiting body mean 65,4 sd 17,8"
+     },
+     {
+      "key": "threonine",
+      "value": 48.6,
+      "unit": "mg/g crude protein",
+      "sd": 10,
+      "quote": "Threonine: L. edodes Fruiting body mean 48,6 sd 10,0"
+     },
+     {
+      "key": "valine",
+      "value": 53.7,
+      "unit": "mg/g crude protein",
+      "sd": 10,
+      "quote": "Valine: L. edodes Fruiting body mean 53,7 sd 10,0"
+     }
+    ],
+    "source": "zwinkels-2026"
+   },
+   {
+    "id": "zwinkels-2026/fruiting-body-digestibility",
+    "kind": "protein_quality",
+    "material": "fruiting_body",
+    "basis": "not_applicable",
+    "locator": "supplementary file https://ars.els-cdn.com/content/image/1-s2.0-S2666833526000675-mmc1.docx, Supplementary fig. 5 (word/media/image6.png in the file), number printed on the L. edodes bar, FB; method in section 2.4.3 of the paper",
+    "record": {
+     "strain_or_product": "dried whole shiitake bought from Amazing Oriental, Hoofddorp, the Netherlands, three batches, freeze-dried; strain not stated",
+     "reference_pattern": "none: this is digestibility, not a score",
+     "age_group": "not stated",
+     "digestibility_method": "in vitro, Megazyme K-PDCAAS kit (pepsin, then trypsin and chymotrypsin)",
+     "subjects": "none (in vitro, biological triplicates)",
+     "funding": "Good Food Institute",
+     "caution": "Measured in test tubes, not in people or animals; another paper found only 52.16% in rats fed boiled and dried shiitake."
+    },
+    "rows": [
+     {
+      "key": "digestibility",
+      "value": 88.2,
+      "unit": "%",
+      "quote": "Supplementary fig. 5, Protein digestibility (%); bar L. edodes, FB: 88.2"
+     }
+    ],
+    "source": "zwinkels-2026"
    }
   ],
   "facts": [
@@ -35742,6 +36794,19 @@
     "quote": "According to the AAS, Met-Cys was the primary limiting amino acid across all treatments, ranging from 66.1 to 75.7%, while lysine was the second most limiting amino acid, ranging from 77.6 to 84%.",
     "locator": "Results, text on Table 9",
     "source": "zhang-2024-prunings"
+   },
+   {
+    "id": "zwinkels-2026/strain",
+    "field": "strain",
+    "value": "CBS 134.85",
+    "record": {
+     "collection": "Westerdijk Fungal Biodiversity Institute (CBS)",
+     "number": "CBS 134.85",
+     "used_for": "mycelium grown in liquid culture for a study of protein quality and umami"
+    },
+    "quote": "Lentinula edodes CBS 134.85 (Shiitake) [...] were obtained from the public culture collection of Westerdijk Fungal Biodiversity Institute (Utrecht, The Netherlands).",
+    "locator": "Section 2.1, p. 2",
+    "source": "zwinkels-2026"
    }
   ],
   "images": [
@@ -53633,6 +54698,20 @@
     "access": "full_text",
     "funding": "Zhejiang Provincial Department of Agriculture and Rural Affairs, Edible Fungi Industry Technology Project; one author is the legal representative of the mushroom company Hangzhou Guanxin Agricultural Science and Technology",
     "retraction": "none"
+   },
+   {
+    "id": "zwinkels-2026",
+    "kind": "journal",
+    "authors": "Zwinkels J, van de Koolwijk P, van der Wielen N, van Mastrigt O, Smid EJ",
+    "year": 2026,
+    "title": "Mycelium of mushroom-producing fungi as high-quality protein source",
+    "venue": "Future Foods 13, 100965",
+    "doi": "10.1016/j.fufo.2026.100965",
+    "url": "https://doi.org/10.1016/j.fufo.2026.100965",
+    "access": "full_text",
+    "read_at": "https://edepot.wur.nl/711510",
+    "funding": "Good Food Institute, Alternative protein research grant 22-FM-NL-FCA-1-310",
+    "retraction": "none"
    }
   ],
   "sets": [
@@ -55811,6 +56890,305 @@
      }
     ],
     "source": "yu-2026"
+   },
+   {
+    "id": "zwinkels-2026/mycelium-protein",
+    "kind": "composition",
+    "material": "mycelium",
+    "basis": "dry_weight",
+    "locator": "Fig. 3, p. 6 (number printed on the P. pulmonarius bar, Mycelium); factor in section 2.4.2. Read the picture of the page: the number is not in the text layer",
+    "record": {
+     "strain_or_product": "M2345 from Mycelia BVBA, sold as Pleurotus sajor-caju and identified as P. pulmonarius by whole genome sequencing, shake-flask liquid culture in malt extract broth, freeze-dried",
+     "protein_method": "Dumas combustion (AOAC 2006)",
+     "nitrogen_factor": "4.4",
+     "caution": "Lab-grown mycelium, not the mushroom, and protein is nitrogen times 4.4, so it cannot be compared directly with values that use 6.25."
+    },
+    "rows": [
+     {
+      "key": "protein",
+      "value": 25.8,
+      "unit": "g/100 g DW",
+      "quote": "Fig. 3, Crude protein (g/100 g DW), P. pulmonarius, Mycelium: 25.8"
+     }
+    ],
+    "source": "zwinkels-2026"
+   },
+   {
+    "id": "zwinkels-2026/mycelium-amino-acids-dry",
+    "kind": "amino_acids",
+    "material": "mycelium",
+    "basis": "dry_weight",
+    "locator": "supplementary file https://ars.els-cdn.com/content/image/1-s2.0-S2666833526000675-mmc1.docx, Supplementary table 2, column P. pulmonarius (Myc, mean and sd), mg/g DW; total_essential is the row IAA",
+    "record": {
+     "strain_or_product": "M2345 from Mycelia BVBA, sold as Pleurotus sajor-caju and identified as P. pulmonarius by whole genome sequencing, shake-flask liquid culture in malt extract broth, freeze-dried",
+     "hydrolysis_method": "ISO 13903 and ISO 13904: phenylalanine and tyrosine by acid hydrolysis; tryptophan by alkaline hydrolysis; all other amino acids by oxidation before hydrolysis",
+     "caution": "Mycelium grown in liquid in a lab, not the mushroom that people eat."
+    },
+    "rows": [
+     {
+      "key": "alanine",
+      "value": 18.37,
+      "unit": "mg/g DW",
+      "sd": 0.66,
+      "quote": "Alanine: P. pulmonarius Myc mean 18,37 sd 0,66"
+     },
+     {
+      "key": "arginine",
+      "value": 22.93,
+      "unit": "mg/g DW",
+      "sd": 1.11,
+      "quote": "Arginine: P. pulmonarius Myc mean 22,93 sd 1,11"
+     },
+     {
+      "key": "aspartic_acid",
+      "value": 24.77,
+      "unit": "mg/g DW",
+      "sd": 0.81,
+      "quote": "Aspartic acid: P. pulmonarius Myc mean 24,77 sd 0,81"
+     },
+     {
+      "key": "cysteine",
+      "value": 3.08,
+      "unit": "mg/g DW",
+      "sd": 0.09,
+      "quote": "Cysteine: P. pulmonarius Myc mean 3,08 sd 0,09"
+     },
+     {
+      "key": "glutamic_acid",
+      "value": 42.01,
+      "unit": "mg/g DW",
+      "sd": 3.25,
+      "quote": "Glutamic acid: P. pulmonarius Myc mean 42,01 sd 3,25"
+     },
+     {
+      "key": "glycine",
+      "value": 13.17,
+      "unit": "mg/g DW",
+      "sd": 0.39,
+      "quote": "Glycine: P. pulmonarius Myc mean 13,17 sd 0,39"
+     },
+     {
+      "key": "histidine",
+      "value": 7.03,
+      "unit": "mg/g DW",
+      "sd": 0.29,
+      "quote": "Histidine: P. pulmonarius Myc mean 7,03 sd 0,29"
+     },
+     {
+      "key": "isoleucine",
+      "value": 11.56,
+      "unit": "mg/g DW",
+      "sd": 0.49,
+      "quote": "Isoleucine: P. pulmonarius Myc mean 11,56 sd 0,49"
+     },
+     {
+      "key": "leucine",
+      "value": 18.97,
+      "unit": "mg/g DW",
+      "sd": 0.68,
+      "quote": "Leucine: P. pulmonarius Myc mean 18,97 sd 0,68"
+     },
+     {
+      "key": "lysine",
+      "value": 18.22,
+      "unit": "mg/g DW",
+      "sd": 0.72,
+      "quote": "Lysine: P. pulmonarius Myc mean 18,22 sd 0,72"
+     },
+     {
+      "key": "methionine",
+      "value": 4.2,
+      "unit": "mg/g DW",
+      "sd": 0.16,
+      "quote": "Methionine: P. pulmonarius Myc mean 4,2 sd 0,16"
+     },
+     {
+      "key": "phenylalanine",
+      "value": 11.01,
+      "unit": "mg/g DW",
+      "sd": 0.73,
+      "quote": "Phenylalanine: P. pulmonarius Myc mean 11,01 sd 0,73"
+     },
+     {
+      "key": "proline",
+      "value": 11.55,
+      "unit": "mg/g DW",
+      "sd": 0.24,
+      "quote": "Proline: P. pulmonarius Myc mean 11,55 sd 0,24"
+     },
+     {
+      "key": "serine",
+      "value": 14.38,
+      "unit": "mg/g DW",
+      "sd": 0.51,
+      "quote": "Serine: P. pulmonarius Myc mean 14,38 sd 0,51"
+     },
+     {
+      "key": "threonine",
+      "value": 13.57,
+      "unit": "mg/g DW",
+      "sd": 0.71,
+      "quote": "Threonine: P. pulmonarius Myc mean 13,57 sd 0,71"
+     },
+     {
+      "key": "tryptophan",
+      "value": 2.42,
+      "unit": "mg/g DW",
+      "sd": 0.08,
+      "quote": "Tryptophan: P. pulmonarius Myc mean 2,42 sd 0,08"
+     },
+     {
+      "key": "tyrosine",
+      "value": 5.82,
+      "unit": "mg/g DW",
+      "sd": 0.4,
+      "quote": "Tyrosine: P. pulmonarius Myc mean 5,82 sd 0,4"
+     },
+     {
+      "key": "valine",
+      "value": 13.92,
+      "unit": "mg/g DW",
+      "sd": 0.46,
+      "quote": "Valine: P. pulmonarius Myc mean 13,92 sd 0,46"
+     },
+     {
+      "key": "total_essential",
+      "value": 100.9,
+      "unit": "mg/g DW",
+      "sd": 4.16,
+      "quote": "IAAa: P. pulmonarius Myc mean 100,9 sd 4,16"
+     }
+    ],
+    "source": "zwinkels-2026"
+   },
+   {
+    "id": "zwinkels-2026/mycelium-amino-acids-protein",
+    "kind": "amino_acids",
+    "material": "mycelium",
+    "basis": "per_g_protein",
+    "locator": "supplementary file https://ars.els-cdn.com/content/image/1-s2.0-S2666833526000675-mmc1.docx, Supplementary table 3, row P. pulmonarius Mycelium, mg/g crude protein; phenylalanine_tyrosine is the column Aromatic amino acids, methionine_cysteine is Sulphur amino acids",
+    "record": {
+     "strain_or_product": "M2345 from Mycelia BVBA, sold as Pleurotus sajor-caju and identified as P. pulmonarius by whole genome sequencing, shake-flask liquid culture in malt extract broth, freeze-dried",
+     "hydrolysis_method": "ISO 13903 and ISO 13904: phenylalanine and tyrosine by acid hydrolysis; tryptophan by alkaline hydrolysis; all other amino acids by oxidation before hydrolysis",
+     "note": "crude protein is nitrogen times 4.4",
+     "caution": "Mycelium grown in liquid in a lab, not the mushroom that people eat."
+    },
+    "rows": [
+     {
+      "key": "phenylalanine_tyrosine",
+      "value": 65.2,
+      "unit": "mg/g crude protein",
+      "sd": 3.3,
+      "quote": "Aromatic amino acids: P. pulmonarius Mycelium mean 65,2 sd 3,3"
+     },
+     {
+      "key": "histidine",
+      "value": 27.2,
+      "unit": "mg/g crude protein",
+      "sd": 0.7,
+      "quote": "Histidine: P. pulmonarius Mycelium mean 27,2 sd 0,7"
+     },
+     {
+      "key": "isoleucine",
+      "value": 44.8,
+      "unit": "mg/g crude protein",
+      "sd": 1.6,
+      "quote": "Isoleucine: P. pulmonarius Mycelium mean 44,8 sd 1,6"
+     },
+     {
+      "key": "leucine",
+      "value": 73.6,
+      "unit": "mg/g crude protein",
+      "sd": 2.2,
+      "quote": "Leucine: P. pulmonarius Mycelium mean 73,6 sd 2,2"
+     },
+     {
+      "key": "lysine",
+      "value": 70.6,
+      "unit": "mg/g crude protein",
+      "sd": 1.9,
+      "quote": "Lysine: P. pulmonarius Mycelium mean 70,6 sd 1,9"
+     },
+     {
+      "key": "methionine_cysteine",
+      "value": 28.2,
+      "unit": "mg/g crude protein",
+      "sd": 0.8,
+      "quote": "Sulphur amino acids: P. pulmonarius Mycelium mean 28,2 sd 0,8"
+     },
+     {
+      "key": "threonine",
+      "value": 52.6,
+      "unit": "mg/g crude protein",
+      "sd": 2.2,
+      "quote": "Threonine: P. pulmonarius Mycelium mean 52,6 sd 2,2"
+     },
+     {
+      "key": "tryptophan",
+      "value": 9.4,
+      "unit": "mg/g crude protein",
+      "sd": 0.2,
+      "quote": "Tryptophan: P. pulmonarius Mycelium mean 9,4 sd 0,2"
+     },
+     {
+      "key": "valine",
+      "value": 54,
+      "unit": "mg/g crude protein",
+      "sd": 1.4,
+      "quote": "Valine: P. pulmonarius Mycelium mean 54,0 sd 1,4"
+     }
+    ],
+    "source": "zwinkels-2026"
+   },
+   {
+    "id": "zwinkels-2026/mycelium-pdcaas",
+    "kind": "protein_quality",
+    "material": "mycelium",
+    "basis": "not_applicable",
+    "locator": "Fig. 4, p. 6 (number printed on the P. pulmonarius bar, Mycelium); methods in sections 2.4.3 and 2.4.5. Read the picture of the page: the number is not in the text layer",
+    "record": {
+     "strain_or_product": "M2345 from Mycelia BVBA, sold as Pleurotus sajor-caju and identified as P. pulmonarius by whole genome sequencing, shake-flask liquid culture in malt extract broth, freeze-dried",
+     "reference_pattern": "FAO 2013, pre-school child (0.5-3 y)",
+     "age_group": "child, 0.5-3 years",
+     "digestibility_method": "in vitro, Megazyme K-PDCAAS kit (pepsin, then trypsin and chymotrypsin); not truncated at 1.0",
+     "subjects": "none (in vitro, biological triplicates)",
+     "funding": "Good Food Institute",
+     "caution": "This score comes from a test-tube digestion of lab-grown mycelium, not from people or animals; it is just under 1.0 because 94.0% of the protein was digested, not because an amino acid runs short, and the authors say the child pattern used is not the right basis for regulatory protein quality claims."
+    },
+    "rows": [
+     {
+      "key": "pdcaas",
+      "value": 0.98,
+      "unit": "",
+      "quote": "Fig. 4. Protein digestibility corrected amino acid score (PDCAAS) of mycelium and fruiting body of basidiomycetes and Rhizopus; bar P. pulmonarius, Mycelium: 0.98"
+     }
+    ],
+    "source": "zwinkels-2026"
+   },
+   {
+    "id": "zwinkels-2026/mycelium-digestibility",
+    "kind": "protein_quality",
+    "material": "mycelium",
+    "basis": "not_applicable",
+    "locator": "supplementary file https://ars.els-cdn.com/content/image/1-s2.0-S2666833526000675-mmc1.docx, Supplementary fig. 5 (word/media/image6.png in the file), number printed on the P. pulmonarius bar, Myc; method in section 2.4.3 of the paper",
+    "record": {
+     "strain_or_product": "M2345 from Mycelia BVBA, sold as Pleurotus sajor-caju and identified as P. pulmonarius by whole genome sequencing, shake-flask liquid culture in malt extract broth, freeze-dried",
+     "reference_pattern": "none: this is digestibility, not a score",
+     "age_group": "not stated",
+     "digestibility_method": "in vitro, Megazyme K-PDCAAS kit (pepsin, then trypsin and chymotrypsin)",
+     "subjects": "none (in vitro, biological triplicates)",
+     "funding": "Good Food Institute",
+     "caution": "Measured in test tubes on lab-grown mycelium, not in people or animals, and not on the mushroom."
+    },
+    "rows": [
+     {
+      "key": "digestibility",
+      "value": 94,
+      "unit": "%",
+      "quote": "Supplementary fig. 5, Protein digestibility (%); bar P. pulmonarius, Myc: 94.0"
+     }
+    ],
+    "source": "zwinkels-2026"
    }
   ],
   "facts": [
@@ -56237,6 +57615,32 @@
     "quote": "Fruiting bodies are ready for harvest when mature, characterized by a deep-gray cap (3–5 cm in diameter) and a pure-white stem (3–6 cm long, 1–2 cm in diameter).",
     "locator": "Section 2, Materials and Methods",
     "source": "yu-2026"
+   },
+   {
+    "id": "zwinkels-2026/mycelium-limiting",
+    "field": "limiting_amino_acid",
+    "value": "No limiting amino acid for a child aged 0.5 to 3 years; sulphur amino acids (methionine and cysteine) gave the lowest score.",
+    "record": {
+     "reference_pattern": "FAO 2013, child 0.5-3 years",
+     "material": "mycelium, M2345",
+     "caution": "For lab-grown mycelium, not the mushroom, and sulphur amino acids only just meet the child pattern (28.2 mg per gram of protein against 27), so the PDCAAS falls just below 1.0 once incomplete digestion is counted."
+    },
+    "quote": "Six basidiomycetous mycelia contained complete amino acid profiles, except V. volvacea and S. rugosoannulata mycelia, which were deficient in SAA and tryptophan, respectively.",
+    "locator": "Discussion, p. 8; lowest amino acid from the colour of the P. pulmonarius bar and the key in Fig. 4, p. 6",
+    "source": "zwinkels-2026"
+   },
+   {
+    "id": "zwinkels-2026/strain",
+    "field": "strain",
+    "value": "M2345, sold by Mycelia BVBA as \"Pleurotus sajor-caju\"; the authors identified it as P. pulmonarius by genome sequencing",
+    "record": {
+     "collection": "Mycelia BVBA, Deinze, Belgium (commercial supplier)",
+     "number": "M2345",
+     "used_for": "mycelium grown in liquid culture for a study of protein quality and umami"
+    },
+    "quote": "Pleurotus pulmonarius (M2345) (incorrectly portrayed by the supplier as Pleurotus sajor-caju) was obtained as mother culture on a petri dish from Mycelia BVBA (Deinze, Belgium). The species was identified through whole genome sequencing using NanoPore.",
+    "locator": "Section 2.1, p. 2",
+    "source": "zwinkels-2026"
    }
   ],
   "images": [
@@ -66355,6 +67759,20 @@
     "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6610757/fullTextXML",
     "funding": "Shanghai Agricultural Commission Program (2014-7-1-5 and 2015-5-6); Shanghai Rising-Star Program (16QB1400300); Natural Science Foundation of Shanghai (18ZR1416800); National Natural Science Foundation of China (31301828)",
     "retraction": "none"
+   },
+   {
+    "id": "zwinkels-2026",
+    "kind": "journal",
+    "authors": "Zwinkels J, van de Koolwijk P, van der Wielen N, van Mastrigt O, Smid EJ",
+    "year": 2026,
+    "title": "Mycelium of mushroom-producing fungi as high-quality protein source",
+    "venue": "Future Foods 13, 100965",
+    "doi": "10.1016/j.fufo.2026.100965",
+    "url": "https://doi.org/10.1016/j.fufo.2026.100965",
+    "access": "full_text",
+    "read_at": "https://edepot.wur.nl/711510",
+    "funding": "Good Food Institute, Alternative protein research grant 22-FM-NL-FCA-1-310",
+    "retraction": "none"
    }
   ],
   "sets": [
@@ -66864,6 +68282,602 @@
      }
     ],
     "source": "usda-168582"
+   },
+   {
+    "id": "zwinkels-2026/mycelium-protein",
+    "kind": "composition",
+    "material": "mycelium",
+    "basis": "dry_weight",
+    "locator": "Fig. 3, p. 6 (number printed on the V. volvacea bar, Mycelium); factor in section 2.4.2. Read the picture of the page: the number is not in the text layer",
+    "record": {
+     "strain_or_product": "CBS 312.84, shake-flask liquid culture in malt extract broth, freeze-dried",
+     "protein_method": "Dumas combustion (AOAC 2006)",
+     "nitrogen_factor": "4.4",
+     "caution": "Lab-grown mycelium, not the mushroom, and protein is nitrogen times 4.4, so it cannot be compared directly with values that use 6.25."
+    },
+    "rows": [
+     {
+      "key": "protein",
+      "value": 26,
+      "unit": "g/100 g DW",
+      "quote": "Fig. 3, Crude protein (g/100 g DW), V. volvacea, Mycelium: 26.0"
+     }
+    ],
+    "source": "zwinkels-2026"
+   },
+   {
+    "id": "zwinkels-2026/mycelium-amino-acids-dry",
+    "kind": "amino_acids",
+    "material": "mycelium",
+    "basis": "dry_weight",
+    "locator": "supplementary file https://ars.els-cdn.com/content/image/1-s2.0-S2666833526000675-mmc1.docx, Supplementary table 2, column V. volvacea (Myc, mean and sd), mg/g DW; total_essential is the row IAA",
+    "record": {
+     "strain_or_product": "CBS 312.84, shake-flask liquid culture in malt extract broth, freeze-dried",
+     "hydrolysis_method": "ISO 13903 and ISO 13904: phenylalanine and tyrosine by acid hydrolysis; tryptophan by alkaline hydrolysis; all other amino acids by oxidation before hydrolysis",
+     "caution": "Mycelium grown in liquid in a lab, not the mushroom that people eat."
+    },
+    "rows": [
+     {
+      "key": "alanine",
+      "value": 22,
+      "unit": "mg/g DW",
+      "sd": 0.68,
+      "quote": "Alanine: V. volvacea Myc mean 22 sd 0,68"
+     },
+     {
+      "key": "arginine",
+      "value": 18.63,
+      "unit": "mg/g DW",
+      "sd": 0.57,
+      "quote": "Arginine: V. volvacea Myc mean 18,63 sd 0,57"
+     },
+     {
+      "key": "aspartic_acid",
+      "value": 27.18,
+      "unit": "mg/g DW",
+      "sd": 0.73,
+      "quote": "Aspartic acid: V. volvacea Myc mean 27,18 sd 0,73"
+     },
+     {
+      "key": "cysteine",
+      "value": 2.4,
+      "unit": "mg/g DW",
+      "sd": 0.15,
+      "quote": "Cysteine: V. volvacea Myc mean 2,4 sd 0,15"
+     },
+     {
+      "key": "glutamic_acid",
+      "value": 33.47,
+      "unit": "mg/g DW",
+      "sd": 2.76,
+      "quote": "Glutamic acid: V. volvacea Myc mean 33,47 sd 2,76"
+     },
+     {
+      "key": "glycine",
+      "value": 13.98,
+      "unit": "mg/g DW",
+      "sd": 0.34,
+      "quote": "Glycine: V. volvacea Myc mean 13,98 sd 0,34"
+     },
+     {
+      "key": "histidine",
+      "value": 6.86,
+      "unit": "mg/g DW",
+      "sd": 0.12,
+      "quote": "Histidine: V. volvacea Myc mean 6,86 sd 0,12"
+     },
+     {
+      "key": "isoleucine",
+      "value": 14.07,
+      "unit": "mg/g DW",
+      "sd": 0.07,
+      "quote": "Isoleucine: V. volvacea Myc mean 14,07 sd 0,07"
+     },
+     {
+      "key": "leucine",
+      "value": 22.18,
+      "unit": "mg/g DW",
+      "sd": 0.47,
+      "quote": "Leucine: V. volvacea Myc mean 22,18 sd 0,47"
+     },
+     {
+      "key": "lysine",
+      "value": 18.97,
+      "unit": "mg/g DW",
+      "sd": 0.44,
+      "quote": "Lysine: V. volvacea Myc mean 18,97 sd 0,44"
+     },
+     {
+      "key": "methionine",
+      "value": 3.98,
+      "unit": "mg/g DW",
+      "sd": 0.03,
+      "quote": "Methionine: V. volvacea Myc mean 3,98 sd 0,03"
+     },
+     {
+      "key": "phenylalanine",
+      "value": 11.87,
+      "unit": "mg/g DW",
+      "sd": 0.39,
+      "quote": "Phenylalanine: V. volvacea Myc mean 11,87 sd 0,39"
+     },
+     {
+      "key": "proline",
+      "value": 13.66,
+      "unit": "mg/g DW",
+      "sd": 0.16,
+      "quote": "Proline: V. volvacea Myc mean 13,66 sd 0,16"
+     },
+     {
+      "key": "serine",
+      "value": 14.24,
+      "unit": "mg/g DW",
+      "sd": 0.23,
+      "quote": "Serine: V. volvacea Myc mean 14,24 sd 0,23"
+     },
+     {
+      "key": "threonine",
+      "value": 15.46,
+      "unit": "mg/g DW",
+      "sd": 0.58,
+      "quote": "Threonine: V. volvacea Myc mean 15,46 sd 0,58"
+     },
+     {
+      "key": "tryptophan",
+      "value": 2.97,
+      "unit": "mg/g DW",
+      "sd": 0.03,
+      "quote": "Tryptophan: V. volvacea Myc mean 2,97 sd 0,03"
+     },
+     {
+      "key": "tyrosine",
+      "value": 6.85,
+      "unit": "mg/g DW",
+      "sd": 0.41,
+      "quote": "Tyrosine: V. volvacea Myc mean 6,85 sd 0,41"
+     },
+     {
+      "key": "valine",
+      "value": 16.44,
+      "unit": "mg/g DW",
+      "sd": 0.26,
+      "quote": "Valine: V. volvacea Myc mean 16,44 sd 0,26"
+     },
+     {
+      "key": "total_essential",
+      "value": 112.79,
+      "unit": "mg/g DW",
+      "sd": 0.34,
+      "quote": "IAAa: V. volvacea Myc mean 112,79 sd 0,34"
+     }
+    ],
+    "source": "zwinkels-2026"
+   },
+   {
+    "id": "zwinkels-2026/mycelium-amino-acids-protein",
+    "kind": "amino_acids",
+    "material": "mycelium",
+    "basis": "per_g_protein",
+    "locator": "supplementary file https://ars.els-cdn.com/content/image/1-s2.0-S2666833526000675-mmc1.docx, Supplementary table 3, row V. volvacea Mycelium, mg/g crude protein; phenylalanine_tyrosine is the column Aromatic amino acids, methionine_cysteine is Sulphur amino acids",
+    "record": {
+     "strain_or_product": "CBS 312.84, shake-flask liquid culture in malt extract broth, freeze-dried",
+     "hydrolysis_method": "ISO 13903 and ISO 13904: phenylalanine and tyrosine by acid hydrolysis; tryptophan by alkaline hydrolysis; all other amino acids by oxidation before hydrolysis",
+     "note": "crude protein is nitrogen times 4.4",
+     "caution": "Mycelium grown in liquid in a lab, not the mushroom that people eat."
+    },
+    "rows": [
+     {
+      "key": "phenylalanine_tyrosine",
+      "value": 72.1,
+      "unit": "mg/g crude protein",
+      "sd": 4.5,
+      "quote": "Aromatic amino acids: V. volvacea Mycelium mean 72,1 sd 4,5"
+     },
+     {
+      "key": "histidine",
+      "value": 26.4,
+      "unit": "mg/g crude protein",
+      "sd": 0.3,
+      "quote": "Histidine: V. volvacea Mycelium mean 26,4 sd 0,3"
+     },
+     {
+      "key": "isoleucine",
+      "value": 54.1,
+      "unit": "mg/g crude protein",
+      "sd": 1.3,
+      "quote": "Isoleucine: V. volvacea Mycelium mean 54,1 sd 1,3"
+     },
+     {
+      "key": "leucine",
+      "value": 85.4,
+      "unit": "mg/g crude protein",
+      "sd": 1.3,
+      "quote": "Leucine: V. volvacea Mycelium mean 85,4 sd 1,3"
+     },
+     {
+      "key": "lysine",
+      "value": 73,
+      "unit": "mg/g crude protein",
+      "sd": 0.6,
+      "quote": "Lysine: V. volvacea Mycelium mean 73,0 sd 0,6"
+     },
+     {
+      "key": "methionine_cysteine",
+      "value": 24.5,
+      "unit": "mg/g crude protein",
+      "sd": 0.5,
+      "quote": "Sulphur amino acids: V. volvacea Mycelium mean 24,5 sd 0,5"
+     },
+     {
+      "key": "threonine",
+      "value": 59.5,
+      "unit": "mg/g crude protein",
+      "sd": 3.4,
+      "quote": "Threonine: V. volvacea Mycelium mean 59,5 sd 3,4"
+     },
+     {
+      "key": "tryptophan",
+      "value": 11.4,
+      "unit": "mg/g crude protein",
+      "sd": 0.2,
+      "quote": "Tryptophan: V. volvacea Mycelium mean 11,4 sd 0,2"
+     },
+     {
+      "key": "valine",
+      "value": 63.3,
+      "unit": "mg/g crude protein",
+      "sd": 2.3,
+      "quote": "Valine: V. volvacea Mycelium mean 63,3 sd 2,3"
+     }
+    ],
+    "source": "zwinkels-2026"
+   },
+   {
+    "id": "zwinkels-2026/mycelium-pdcaas",
+    "kind": "protein_quality",
+    "material": "mycelium",
+    "basis": "not_applicable",
+    "locator": "Fig. 4, p. 6 (number printed on the V. volvacea bar, Mycelium); methods in sections 2.4.3 and 2.4.5. Read the picture of the page: the number is not in the text layer",
+    "record": {
+     "strain_or_product": "CBS 312.84, shake-flask liquid culture in malt extract broth, freeze-dried",
+     "reference_pattern": "FAO 2013, pre-school child (0.5-3 y)",
+     "age_group": "child, 0.5-3 years",
+     "digestibility_method": "in vitro, Megazyme K-PDCAAS kit (pepsin, then trypsin and chymotrypsin); not truncated at 1.0",
+     "subjects": "none (in vitro, biological triplicates)",
+     "funding": "Good Food Institute",
+     "caution": "This score comes from a test-tube digestion of lab-grown mycelium, not from people or animals, and the authors say the child pattern used is not the right basis for regulatory protein quality claims."
+    },
+    "rows": [
+     {
+      "key": "pdcaas",
+      "value": 0.82,
+      "unit": "",
+      "quote": "Fig. 4. Protein digestibility corrected amino acid score (PDCAAS) of mycelium and fruiting body of basidiomycetes and Rhizopus; bar V. volvacea, Mycelium: 0.82"
+     }
+    ],
+    "source": "zwinkels-2026"
+   },
+   {
+    "id": "zwinkels-2026/mycelium-digestibility",
+    "kind": "protein_quality",
+    "material": "mycelium",
+    "basis": "not_applicable",
+    "locator": "supplementary file https://ars.els-cdn.com/content/image/1-s2.0-S2666833526000675-mmc1.docx, Supplementary fig. 5 (word/media/image6.png in the file), number printed on the V. volvacea bar, Myc; method in section 2.4.3 of the paper",
+    "record": {
+     "strain_or_product": "CBS 312.84, shake-flask liquid culture in malt extract broth, freeze-dried",
+     "reference_pattern": "none: this is digestibility, not a score",
+     "age_group": "not stated",
+     "digestibility_method": "in vitro, Megazyme K-PDCAAS kit (pepsin, then trypsin and chymotrypsin)",
+     "subjects": "none (in vitro, biological triplicates)",
+     "funding": "Good Food Institute",
+     "caution": "Measured in test tubes on lab-grown mycelium, not in people or animals, and not on the mushroom."
+    },
+    "rows": [
+     {
+      "key": "digestibility",
+      "value": 90.2,
+      "unit": "%",
+      "quote": "Supplementary fig. 5, Protein digestibility (%); bar V. volvacea, Myc: 90.2"
+     }
+    ],
+    "source": "zwinkels-2026"
+   },
+   {
+    "id": "zwinkels-2026/fruiting-body-protein",
+    "kind": "composition",
+    "material": "fruiting_body",
+    "basis": "dry_weight",
+    "locator": "Fig. 3, p. 6 (number printed on the V. volvacea bar, Fruiting body); factor in section 2.4.2. Read the picture of the page: the number is not in the text layer",
+    "record": {
+     "strain_or_product": "dried whole paddy straw mushrooms from SpiceJungle, Rockford, Michigan, three batches, freeze-dried; strain not stated",
+     "protein_method": "Dumas combustion (AOAC 2006)",
+     "nitrogen_factor": "4.4",
+     "caution": "Protein is nitrogen times 4.4, so it cannot be compared directly with values that use 6.25."
+    },
+    "rows": [
+     {
+      "key": "protein",
+      "value": 23.1,
+      "unit": "g/100 g DW",
+      "quote": "Fig. 3, Crude protein (g/100 g DW), V. volvacea, Fruiting body: 23.1"
+     }
+    ],
+    "source": "zwinkels-2026"
+   },
+   {
+    "id": "zwinkels-2026/fruiting-body-amino-acids-dry",
+    "kind": "amino_acids",
+    "material": "fruiting_body",
+    "basis": "dry_weight",
+    "locator": "supplementary file https://ars.els-cdn.com/content/image/1-s2.0-S2666833526000675-mmc1.docx, Supplementary table 2, column V. volvacea (FB, mean and sd), mg/g DW; total_essential is the row IAA",
+    "record": {
+     "strain_or_product": "dried whole paddy straw mushrooms from SpiceJungle, Rockford, Michigan, three batches, freeze-dried; strain not stated",
+     "hydrolysis_method": "ISO 13903 and ISO 13904: phenylalanine and tyrosine by acid hydrolysis; tryptophan by alkaline hydrolysis; all other amino acids by oxidation before hydrolysis"
+    },
+    "rows": [
+     {
+      "key": "alanine",
+      "value": 16.61,
+      "unit": "mg/g DW",
+      "sd": 0.21,
+      "quote": "Alanine: V. volvacea FB mean 16,61 sd 0,21"
+     },
+     {
+      "key": "arginine",
+      "value": 13.4,
+      "unit": "mg/g DW",
+      "sd": 0.32,
+      "quote": "Arginine: V. volvacea FB mean 13,4 sd 0,32"
+     },
+     {
+      "key": "aspartic_acid",
+      "value": 25.46,
+      "unit": "mg/g DW",
+      "sd": 0.55,
+      "quote": "Aspartic acid: V. volvacea FB mean 25,46 sd 0,55"
+     },
+     {
+      "key": "cysteine",
+      "value": 2.3,
+      "unit": "mg/g DW",
+      "sd": 0.04,
+      "quote": "Cysteine: V. volvacea FB mean 2,3 sd 0,04"
+     },
+     {
+      "key": "glutamic_acid",
+      "value": 43.54,
+      "unit": "mg/g DW",
+      "sd": 1.11,
+      "quote": "Glutamic acid: V. volvacea FB mean 43,54 sd 1,11"
+     },
+     {
+      "key": "glycine",
+      "value": 11.79,
+      "unit": "mg/g DW",
+      "sd": 0.17,
+      "quote": "Glycine: V. volvacea FB mean 11,79 sd 0,17"
+     },
+     {
+      "key": "histidine",
+      "value": 5.53,
+      "unit": "mg/g DW",
+      "sd": 0.05,
+      "quote": "Histidine: V. volvacea FB mean 5,53 sd 0,05"
+     },
+     {
+      "key": "isoleucine",
+      "value": 11.93,
+      "unit": "mg/g DW",
+      "sd": 0.25,
+      "quote": "Isoleucine: V. volvacea FB mean 11,93 sd 0,25"
+     },
+     {
+      "key": "leucine",
+      "value": 19.17,
+      "unit": "mg/g DW",
+      "sd": 0.41,
+      "quote": "Leucine: V. volvacea FB mean 19,17 sd 0,41"
+     },
+     {
+      "key": "lysine",
+      "value": 16.61,
+      "unit": "mg/g DW",
+      "sd": 0.3,
+      "quote": "Lysine: V. volvacea FB mean 16,61 sd 0,3"
+     },
+     {
+      "key": "methionine",
+      "value": 2.95,
+      "unit": "mg/g DW",
+      "sd": 0.04,
+      "quote": "Methionine: V. volvacea FB mean 2,95 sd 0,04"
+     },
+     {
+      "key": "phenylalanine",
+      "value": 10.86,
+      "unit": "mg/g DW",
+      "sd": 0.84,
+      "quote": "Phenylalanine: V. volvacea FB mean 10,86 sd 0,84"
+     },
+     {
+      "key": "proline",
+      "value": 10.93,
+      "unit": "mg/g DW",
+      "sd": 0.12,
+      "quote": "Proline: V. volvacea FB mean 10,93 sd 0,12"
+     },
+     {
+      "key": "serine",
+      "value": 14.05,
+      "unit": "mg/g DW",
+      "sd": 0.25,
+      "quote": "Serine: V. volvacea FB mean 14,05 sd 0,25"
+     },
+     {
+      "key": "threonine",
+      "value": 13.44,
+      "unit": "mg/g DW",
+      "sd": 0.17,
+      "quote": "Threonine: V. volvacea FB mean 13,44 sd 0,17"
+     },
+     {
+      "key": "tryptophan",
+      "value": 2.73,
+      "unit": "mg/g DW",
+      "sd": 0.06,
+      "quote": "Tryptophan: V. volvacea FB mean 2,73 sd 0,06"
+     },
+     {
+      "key": "tyrosine",
+      "value": 4.28,
+      "unit": "mg/g DW",
+      "sd": 0.42,
+      "quote": "Tyrosine: V. volvacea FB mean 4,28 sd 0,42"
+     },
+     {
+      "key": "valine",
+      "value": 14.08,
+      "unit": "mg/g DW",
+      "sd": 0.28,
+      "quote": "Valine: V. volvacea FB mean 14,08 sd 0,28"
+     },
+     {
+      "key": "total_essential",
+      "value": 97.3,
+      "unit": "mg/g DW",
+      "sd": 1.92,
+      "quote": "IAAa: V. volvacea FB mean 97,3 sd 1,92"
+     }
+    ],
+    "source": "zwinkels-2026"
+   },
+   {
+    "id": "zwinkels-2026/fruiting-body-amino-acids-protein",
+    "kind": "amino_acids",
+    "material": "fruiting_body",
+    "basis": "per_g_protein",
+    "locator": "supplementary file https://ars.els-cdn.com/content/image/1-s2.0-S2666833526000675-mmc1.docx, Supplementary table 3, row V. volvacea Fruiting body, mg/g crude protein; phenylalanine_tyrosine is the column Aromatic amino acids, methionine_cysteine is Sulphur amino acids",
+    "record": {
+     "strain_or_product": "dried whole paddy straw mushrooms from SpiceJungle, Rockford, Michigan, three batches, freeze-dried; strain not stated",
+     "hydrolysis_method": "ISO 13903 and ISO 13904: phenylalanine and tyrosine by acid hydrolysis; tryptophan by alkaline hydrolysis; all other amino acids by oxidation before hydrolysis",
+     "note": "crude protein is nitrogen times 4.4"
+    },
+    "rows": [
+     {
+      "key": "phenylalanine_tyrosine",
+      "value": 65.4,
+      "unit": "mg/g crude protein",
+      "sd": 4.8,
+      "quote": "Aromatic amino acids: V. volvacea Fruiting body mean 65,4 sd 4,8"
+     },
+     {
+      "key": "histidine",
+      "value": 23.9,
+      "unit": "mg/g crude protein",
+      "sd": 1.1,
+      "quote": "Histidine: V. volvacea Fruiting body mean 23,9 sd 1,1"
+     },
+     {
+      "key": "isoleucine",
+      "value": 51.6,
+      "unit": "mg/g crude protein",
+      "sd": 3,
+      "quote": "Isoleucine: V. volvacea Fruiting body mean 51,6 sd 3,0"
+     },
+     {
+      "key": "leucine",
+      "value": 82.9,
+      "unit": "mg/g crude protein",
+      "sd": 4.6,
+      "quote": "Leucine: V. volvacea Fruiting body mean 82,9 sd 4,6"
+     },
+     {
+      "key": "lysine",
+      "value": 71.9,
+      "unit": "mg/g crude protein",
+      "sd": 3.5,
+      "quote": "Lysine: V. volvacea Fruiting body mean 71,9 sd 3,5"
+     },
+     {
+      "key": "methionine_cysteine",
+      "value": 22.7,
+      "unit": "mg/g crude protein",
+      "sd": 1.2,
+      "quote": "Sulphur amino acids: V. volvacea Fruiting body mean 22,7 sd 1,2"
+     },
+     {
+      "key": "threonine",
+      "value": 58.1,
+      "unit": "mg/g crude protein",
+      "sd": 2.6,
+      "quote": "Threonine: V. volvacea Fruiting body mean 58,1 sd 2,6"
+     },
+     {
+      "key": "tryptophan",
+      "value": 11.8,
+      "unit": "mg/g crude protein",
+      "sd": 0.7,
+      "quote": "Tryptophan: V. volvacea Fruiting body mean 11,8 sd 0,7"
+     },
+     {
+      "key": "valine",
+      "value": 60.9,
+      "unit": "mg/g crude protein",
+      "sd": 3.3,
+      "quote": "Valine: V. volvacea Fruiting body mean 60,9 sd 3,3"
+     }
+    ],
+    "source": "zwinkels-2026"
+   },
+   {
+    "id": "zwinkels-2026/fruiting-body-pdcaas",
+    "kind": "protein_quality",
+    "material": "fruiting_body",
+    "basis": "not_applicable",
+    "locator": "Fig. 4, p. 6 (number printed on the V. volvacea bar, Fruiting body); methods in sections 2.4.3 and 2.4.5. Read the picture of the page: the number is not in the text layer",
+    "record": {
+     "strain_or_product": "dried whole paddy straw mushrooms from SpiceJungle, Rockford, Michigan, three batches, freeze-dried; strain not stated",
+     "reference_pattern": "FAO 2013, pre-school child (0.5-3 y)",
+     "age_group": "child, 0.5-3 years",
+     "digestibility_method": "in vitro, Megazyme K-PDCAAS kit (pepsin, then trypsin and chymotrypsin); not truncated at 1.0",
+     "subjects": "none (in vitro, biological triplicates)",
+     "funding": "Good Food Institute",
+     "caution": "This score comes from a test-tube digestion, not from people or animals, and the authors say the child pattern used is not the right basis for regulatory protein quality claims."
+    },
+    "rows": [
+     {
+      "key": "pdcaas",
+      "value": 0.65,
+      "unit": "",
+      "quote": "Fig. 4. Protein digestibility corrected amino acid score (PDCAAS) of mycelium and fruiting body of basidiomycetes and Rhizopus; bar V. volvacea, Fruiting body: 0.65"
+     }
+    ],
+    "source": "zwinkels-2026"
+   },
+   {
+    "id": "zwinkels-2026/fruiting-body-digestibility",
+    "kind": "protein_quality",
+    "material": "fruiting_body",
+    "basis": "not_applicable",
+    "locator": "supplementary file https://ars.els-cdn.com/content/image/1-s2.0-S2666833526000675-mmc1.docx, Supplementary fig. 5 (word/media/image6.png in the file), number printed on the V. volvacea bar, FB; method in section 2.4.3 of the paper",
+    "record": {
+     "strain_or_product": "dried whole paddy straw mushrooms from SpiceJungle, Rockford, Michigan, three batches, freeze-dried; strain not stated",
+     "reference_pattern": "none: this is digestibility, not a score",
+     "age_group": "not stated",
+     "digestibility_method": "in vitro, Megazyme K-PDCAAS kit (pepsin, then trypsin and chymotrypsin)",
+     "subjects": "none (in vitro, biological triplicates)",
+     "funding": "Good Food Institute",
+     "caution": "Measured in test tubes, not in people or animals."
+    },
+    "rows": [
+     {
+      "key": "digestibility",
+      "value": 77.6,
+      "unit": "%",
+      "quote": "Supplementary fig. 5, Protein digestibility (%); bar V. volvacea, FB: 77.6"
+     }
+    ],
+    "source": "zwinkels-2026"
    }
   ],
   "facts": [
@@ -67076,6 +69090,45 @@
     "quote": "overall scores of hardness, flavor, color, and wetness of V. volvacea fruiting bodies exhibited decreasing trends with prolonged storage time at a low temperature of 4°C. [...] the weight loss rate of the fruiting bodies of V. volvacea increased with prolonged storage at 4°C [...] which indicates that the fruiting bodies shrank after water loss and collapsed in the middle",
     "locator": "Methods, storage of fruiting bodies; Results, Figures 6 and 7",
     "source": "zhao-2019-volvariella"
+   },
+   {
+    "id": "zwinkels-2026/mycelium-limiting",
+    "field": "limiting_amino_acid",
+    "value": "Sulphur amino acids (methionine and cysteine)",
+    "record": {
+     "reference_pattern": "FAO 2013, child 0.5-3 years",
+     "material": "mycelium, CBS 312.84",
+     "caution": "For lab-grown mycelium, not the mushroom: 24.5 mg of sulphur amino acids per gram of protein against 27 in the child pattern, which the authors say is not the right basis for regulatory protein quality claims."
+    },
+    "quote": "Six basidiomycetous mycelia contained complete amino acid profiles, except V. volvacea and S. rugosoannulata mycelia, which were deficient in SAA and tryptophan, respectively.",
+    "locator": "Discussion, p. 8; also Fig. 4, p. 6",
+    "source": "zwinkels-2026"
+   },
+   {
+    "id": "zwinkels-2026/fruiting-body-limiting",
+    "field": "limiting_amino_acid",
+    "value": "Sulphur amino acids (methionine and cysteine)",
+    "record": {
+     "reference_pattern": "FAO 2013, child 0.5-3 years",
+     "material": "fruiting body, bought dried",
+     "caution": "The mushroom has 22.7 mg of sulphur amino acids per gram of protein against 27 in the child pattern, which the authors say is not the right basis for regulatory protein quality claims."
+    },
+    "quote": "Lowest amino acid is the limiting amino acid when PDCAAS < 1.0 (dotted line). [...] bar V. volvacea, Fruiting body: 0.65, coloured as Sulphur amino acids in the key",
+    "locator": "Fig. 4, p. 6, bar colour and key; Supplementary table 3",
+    "source": "zwinkels-2026"
+   },
+   {
+    "id": "zwinkels-2026/strain",
+    "field": "strain",
+    "value": "CBS 312.84",
+    "record": {
+     "collection": "Westerdijk Fungal Biodiversity Institute (CBS)",
+     "number": "CBS 312.84",
+     "used_for": "mycelium grown in liquid culture for a study of protein quality and umami"
+    },
+    "quote": "Volvariella volvacea CBS 312.84 (Straw mushroom) [...] were obtained from the public culture collection of Westerdijk Fungal Biodiversity Institute (Utrecht, The Netherlands).",
+    "locator": "Section 2.1, p. 2",
+    "source": "zwinkels-2026"
    }
   ],
   "images": [

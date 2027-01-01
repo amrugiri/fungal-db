@@ -1,0 +1,602 @@
+{
+ "source": {
+  "id": "zwinkels-2026",
+  "kind": "journal",
+  "authors": "Zwinkels J, van de Koolwijk P, van der Wielen N, van Mastrigt O, Smid EJ",
+  "year": 2026,
+  "title": "Mycelium of mushroom-producing fungi as high-quality protein source",
+  "venue": "Future Foods 13, 100965",
+  "doi": "10.1016/j.fufo.2026.100965",
+  "url": "https://doi.org/10.1016/j.fufo.2026.100965",
+  "access": "full_text",
+  "read_at": "https://edepot.wur.nl/711510",
+  "funding": "Good Food Institute, Alternative protein research grant 22-FM-NL-FCA-1-310"
+ },
+ "sets": [
+  {
+   "id": "zwinkels-2026/mycelium-protein",
+   "kind": "composition",
+   "material": "mycelium",
+   "basis": "dry_weight",
+   "locator": "Fig. 3, p. 6 (number printed on the C. comatus bar, Mycelium); factor in section 2.4.2. Read the picture of the page: the number is not in the text layer",
+   "record": {
+    "strain_or_product": "CBS 150.39, shake-flask liquid culture in malt extract broth, freeze-dried",
+    "protein_method": "Dumas combustion (AOAC 2006)",
+    "nitrogen_factor": "4.4"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 22.0,
+     "unit": "g/100 g DW",
+     "quote": "Fig. 3, Crude protein (g/100 g DW), C. comatus, Mycelium: 22.0"
+    }
+   ]
+  },
+  {
+   "id": "zwinkels-2026/mycelium-amino-acids-dry",
+   "kind": "amino_acids",
+   "material": "mycelium",
+   "basis": "dry_weight",
+   "locator": "supplementary file https://ars.els-cdn.com/content/image/1-s2.0-S2666833526000675-mmc1.docx, Supplementary table 2, column C. comatus (Myc, mean and sd), mg/g DW; total_essential is the row IAA",
+   "record": {
+    "strain_or_product": "CBS 150.39, shake-flask liquid culture in malt extract broth, freeze-dried",
+    "hydrolysis_method": "ISO 13903 and ISO 13904: phenylalanine and tyrosine by acid hydrolysis; tryptophan by alkaline hydrolysis; all other amino acids by oxidation before hydrolysis"
+   },
+   "rows": [
+    {
+     "key": "alanine",
+     "value": 15.77,
+     "unit": "mg/g DW",
+     "sd": 0.33,
+     "quote": "Alanine: C. comatus Myc mean 15,77 sd 0,33"
+    },
+    {
+     "key": "arginine",
+     "value": 12.47,
+     "unit": "mg/g DW",
+     "sd": 0.75,
+     "quote": "Arginine: C. comatus Myc mean 12,47 sd 0,75"
+    },
+    {
+     "key": "aspartic_acid",
+     "value": 21.99,
+     "unit": "mg/g DW",
+     "sd": 0.48,
+     "quote": "Aspartic acid: C. comatus Myc mean 21,99 sd 0,48"
+    },
+    {
+     "key": "cysteine",
+     "value": 3.15,
+     "unit": "mg/g DW",
+     "sd": 0.06,
+     "quote": "Cysteine: C. comatus Myc mean 3,15 sd 0,06"
+    },
+    {
+     "key": "glutamic_acid",
+     "value": 33.78,
+     "unit": "mg/g DW",
+     "sd": 0.83,
+     "quote": "Glutamic acid: C. comatus Myc mean 33,78 sd 0,83"
+    },
+    {
+     "key": "glycine",
+     "value": 12.05,
+     "unit": "mg/g DW",
+     "sd": 0.21,
+     "quote": "Glycine: C. comatus Myc mean 12,05 sd 0,21"
+    },
+    {
+     "key": "histidine",
+     "value": 5.52,
+     "unit": "mg/g DW",
+     "sd": 0.16,
+     "quote": "Histidine: C. comatus Myc mean 5,52 sd 0,16"
+    },
+    {
+     "key": "isoleucine",
+     "value": 9.74,
+     "unit": "mg/g DW",
+     "sd": 0.35,
+     "quote": "Isoleucine: C. comatus Myc mean 9,74 sd 0,35"
+    },
+    {
+     "key": "leucine",
+     "value": 14.65,
+     "unit": "mg/g DW",
+     "sd": 0.5,
+     "quote": "Leucine: C. comatus Myc mean 14,65 sd 0,5"
+    },
+    {
+     "key": "lysine",
+     "value": 14.54,
+     "unit": "mg/g DW",
+     "sd": 0.28,
+     "quote": "Lysine: C. comatus Myc mean 14,54 sd 0,28"
+    },
+    {
+     "key": "methionine",
+     "value": 3.59,
+     "unit": "mg/g DW",
+     "sd": 0.09,
+     "quote": "Methionine: C. comatus Myc mean 3,59 sd 0,09"
+    },
+    {
+     "key": "phenylalanine",
+     "value": 7.92,
+     "unit": "mg/g DW",
+     "sd": 0.33,
+     "quote": "Phenylalanine: C. comatus Myc mean 7,92 sd 0,33"
+    },
+    {
+     "key": "proline",
+     "value": 9.59,
+     "unit": "mg/g DW",
+     "sd": 0.13,
+     "quote": "Proline: C. comatus Myc mean 9,59 sd 0,13"
+    },
+    {
+     "key": "serine",
+     "value": 11.21,
+     "unit": "mg/g DW",
+     "sd": 0.35,
+     "quote": "Serine: C. comatus Myc mean 11,21 sd 0,35"
+    },
+    {
+     "key": "threonine",
+     "value": 11.46,
+     "unit": "mg/g DW",
+     "sd": 0.36,
+     "quote": "Threonine: C. comatus Myc mean 11,46 sd 0,36"
+    },
+    {
+     "key": "tryptophan",
+     "value": 2.02,
+     "unit": "mg/g DW",
+     "sd": 0.05,
+     "quote": "Tryptophan: C. comatus Myc mean 2,02 sd 0,05"
+    },
+    {
+     "key": "tyrosine",
+     "value": 4.78,
+     "unit": "mg/g DW",
+     "sd": 0.19,
+     "quote": "Tyrosine: C. comatus Myc mean 4,78 sd 0,19"
+    },
+    {
+     "key": "valine",
+     "value": 13.45,
+     "unit": "mg/g DW",
+     "sd": 0.47,
+     "quote": "Valine: C. comatus Myc mean 13,45 sd 0,47"
+    },
+    {
+     "key": "total_essential",
+     "value": 82.87,
+     "unit": "mg/g DW",
+     "sd": 1.59,
+     "quote": "IAAa: C. comatus Myc mean 82,87 sd 1,59"
+    }
+   ]
+  },
+  {
+   "id": "zwinkels-2026/mycelium-amino-acids-protein",
+   "kind": "amino_acids",
+   "material": "mycelium",
+   "basis": "per_g_protein",
+   "locator": "supplementary file https://ars.els-cdn.com/content/image/1-s2.0-S2666833526000675-mmc1.docx, Supplementary table 3, row C. comatus Mycelium, mg/g crude protein; phenylalanine_tyrosine is the column Aromatic amino acids, methionine_cysteine is Sulphur amino acids",
+   "record": {
+    "strain_or_product": "CBS 150.39, shake-flask liquid culture in malt extract broth, freeze-dried",
+    "hydrolysis_method": "ISO 13903 and ISO 13904: phenylalanine and tyrosine by acid hydrolysis; tryptophan by alkaline hydrolysis; all other amino acids by oxidation before hydrolysis",
+    "note": "crude protein is nitrogen times 4.4"
+   },
+   "rows": [
+    {
+     "key": "phenylalanine_tyrosine",
+     "value": 57.8,
+     "unit": "mg/g crude protein",
+     "sd": 3.2,
+     "quote": "Aromatic amino acids: C. comatus Mycelium mean 57,8 sd 3,2"
+    },
+    {
+     "key": "histidine",
+     "value": 25.1,
+     "unit": "mg/g crude protein",
+     "sd": 0.3,
+     "quote": "Histidine: C. comatus Mycelium mean 25,1 sd 0,3"
+    },
+    {
+     "key": "isoleucine",
+     "value": 44.3,
+     "unit": "mg/g crude protein",
+     "sd": 0.9,
+     "quote": "Isoleucine: C. comatus Mycelium mean 44,3 sd 0,9"
+    },
+    {
+     "key": "leucine",
+     "value": 66.7,
+     "unit": "mg/g crude protein",
+     "sd": 1.5,
+     "quote": "Leucine: C. comatus Mycelium mean 66,7 sd 1,5"
+    },
+    {
+     "key": "lysine",
+     "value": 66.2,
+     "unit": "mg/g crude protein",
+     "sd": 2.3,
+     "quote": "Lysine: C. comatus Mycelium mean 66,2 sd 2,3"
+    },
+    {
+     "key": "methionine_cysteine",
+     "value": 30.7,
+     "unit": "mg/g crude protein",
+     "sd": 0.9,
+     "quote": "Sulphur amino acids: C. comatus Mycelium mean 30,7 sd 0,9"
+    },
+    {
+     "key": "threonine",
+     "value": 52.2,
+     "unit": "mg/g crude protein",
+     "sd": 1.1,
+     "quote": "Threonine: C. comatus Mycelium mean 52,2 sd 1,1"
+    },
+    {
+     "key": "tryptophan",
+     "value": 9.2,
+     "unit": "mg/g crude protein",
+     "sd": 0.2,
+     "quote": "Tryptophan: C. comatus Mycelium mean 9,2 sd 0,2"
+    },
+    {
+     "key": "valine",
+     "value": 61.2,
+     "unit": "mg/g crude protein",
+     "sd": 1.2,
+     "quote": "Valine: C. comatus Mycelium mean 61,2 sd 1,2"
+    }
+   ]
+  },
+  {
+   "id": "zwinkels-2026/mycelium-pdcaas",
+   "kind": "protein_quality",
+   "material": "mycelium",
+   "basis": "not_applicable",
+   "locator": "Fig. 4, p. 6 (number printed on the C. comatus bar, Mycelium); methods in sections 2.4.3 and 2.4.5. Read the picture of the page: the number is not in the text layer",
+   "record": {
+    "strain_or_product": "CBS 150.39, shake-flask liquid culture in malt extract broth, freeze-dried",
+    "reference_pattern": "FAO 2013, pre-school child (0.5-3 y)",
+    "age_group": "child, 0.5-3 years",
+    "digestibility_method": "in vitro, Megazyme K-PDCAAS kit (pepsin, then trypsin and chymotrypsin); not truncated at 1.0",
+    "subjects": "none (in vitro, biological triplicates)",
+    "funding": "Good Food Institute"
+   },
+   "rows": [
+    {
+     "key": "pdcaas",
+     "value": 0.93,
+     "unit": "",
+     "quote": "Fig. 4. Protein digestibility corrected amino acid score (PDCAAS) of mycelium and fruiting body of basidiomycetes and Rhizopus; bar C. comatus, Mycelium: 0.93"
+    }
+   ]
+  },
+  {
+   "id": "zwinkels-2026/mycelium-digestibility",
+   "kind": "protein_quality",
+   "material": "mycelium",
+   "basis": "not_applicable",
+   "locator": "supplementary file https://ars.els-cdn.com/content/image/1-s2.0-S2666833526000675-mmc1.docx, Supplementary fig. 5 (word/media/image6.png in the file), number printed on the C. comatus bar, Myc; method in section 2.4.3 of the paper",
+   "record": {
+    "strain_or_product": "CBS 150.39, shake-flask liquid culture in malt extract broth, freeze-dried",
+    "reference_pattern": "none: this is digestibility, not a score",
+    "age_group": "not stated",
+    "digestibility_method": "in vitro, Megazyme K-PDCAAS kit (pepsin, then trypsin and chymotrypsin)",
+    "subjects": "none (in vitro, biological triplicates)",
+    "funding": "Good Food Institute"
+   },
+   "rows": [
+    {
+     "key": "digestibility",
+     "value": 92.3,
+     "unit": "%",
+     "quote": "Supplementary fig. 5, Protein digestibility (%); bar C. comatus, Myc: 92.3"
+    }
+   ]
+  },
+  {
+   "id": "zwinkels-2026/fruiting-body-protein",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Fig. 3, p. 6 (number printed on the C. comatus bar, Fruiting body); factor in section 2.4.2. Read the picture of the page: the number is not in the text layer",
+   "record": {
+    "strain_or_product": "dried powder of shaggy mane mushrooms bought from Naturaplaza.nl, Oldenzaal, the Netherlands, three batches, freeze-dried; strain not stated",
+    "protein_method": "Dumas combustion (AOAC 2006)",
+    "nitrogen_factor": "4.4"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 17.7,
+     "unit": "g/100 g DW",
+     "quote": "Fig. 3, Crude protein (g/100 g DW), C. comatus, Fruiting body: 17.7"
+    }
+   ]
+  },
+  {
+   "id": "zwinkels-2026/fruiting-body-amino-acids-dry",
+   "kind": "amino_acids",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "supplementary file https://ars.els-cdn.com/content/image/1-s2.0-S2666833526000675-mmc1.docx, Supplementary table 2, column C. comatus (FB, mean and sd), mg/g DW",
+   "record": {
+    "strain_or_product": "dried powder of shaggy mane mushrooms bought from Naturaplaza.nl, Oldenzaal, the Netherlands, three batches, freeze-dried; strain not stated",
+    "hydrolysis_method": "ISO 13903 and ISO 13904: phenylalanine and tyrosine by acid hydrolysis; tryptophan by alkaline hydrolysis; all other amino acids by oxidation before hydrolysis",
+    "note": "Cysteine, methionine and tryptophan were not determined (N.D.)"
+   },
+   "rows": [
+    {
+     "key": "alanine",
+     "value": 9.68,
+     "unit": "mg/g DW",
+     "sd": 0.39,
+     "quote": "Alanine: C. comatus FB mean 9,68 sd 0,39"
+    },
+    {
+     "key": "arginine",
+     "value": 9.81,
+     "unit": "mg/g DW",
+     "sd": 0.18,
+     "quote": "Arginine: C. comatus FB mean 9,81 sd 0,18"
+    },
+    {
+     "key": "aspartic_acid",
+     "value": 14.21,
+     "unit": "mg/g DW",
+     "sd": 0.53,
+     "quote": "Aspartic acid: C. comatus FB mean 14,21 sd 0,53"
+    },
+    {
+     "key": "glutamic_acid",
+     "value": 17.05,
+     "unit": "mg/g DW",
+     "sd": 0.6,
+     "quote": "Glutamic acid: C. comatus FB mean 17,05 sd 0,6"
+    },
+    {
+     "key": "glycine",
+     "value": 6.87,
+     "unit": "mg/g DW",
+     "sd": 0.71,
+     "quote": "Glycine: C. comatus FB mean 6,87 sd 0,71"
+    },
+    {
+     "key": "histidine",
+     "value": 3.4,
+     "unit": "mg/g DW",
+     "sd": 0.11,
+     "quote": "Histidine: C. comatus FB mean 3,4 sd 0,11"
+    },
+    {
+     "key": "isoleucine",
+     "value": 6.37,
+     "unit": "mg/g DW",
+     "sd": 0.19,
+     "quote": "Isoleucine: C. comatus FB mean 6,37 sd 0,19"
+    },
+    {
+     "key": "leucine",
+     "value": 9.35,
+     "unit": "mg/g DW",
+     "sd": 0.27,
+     "quote": "Leucine: C. comatus FB mean 9,35 sd 0,27"
+    },
+    {
+     "key": "lysine",
+     "value": 7.55,
+     "unit": "mg/g DW",
+     "sd": 0.29,
+     "quote": "Lysine: C. comatus FB mean 7,55 sd 0,29"
+    },
+    {
+     "key": "phenylalanine",
+     "value": 5.78,
+     "unit": "mg/g DW",
+     "sd": 0.19,
+     "quote": "Phenylalanine: C. comatus FB mean 5,78 sd 0,19"
+    },
+    {
+     "key": "proline",
+     "value": 5.8,
+     "unit": "mg/g DW",
+     "sd": 0.17,
+     "quote": "Proline: C. comatus FB mean 5,8 sd 0,17"
+    },
+    {
+     "key": "serine",
+     "value": 7.82,
+     "unit": "mg/g DW",
+     "sd": 1.29,
+     "quote": "Serine: C. comatus FB mean 7,82 sd 1,29"
+    },
+    {
+     "key": "threonine",
+     "value": 7.34,
+     "unit": "mg/g DW",
+     "sd": 0.54,
+     "quote": "Threonine: C. comatus FB mean 7,34 sd 0,54"
+    },
+    {
+     "key": "tyrosine",
+     "value": 2.57,
+     "unit": "mg/g DW",
+     "sd": 0.1,
+     "quote": "Tyrosine: C. comatus FB mean 2,57 sd 0,1"
+    },
+    {
+     "key": "valine",
+     "value": 7.89,
+     "unit": "mg/g DW",
+     "sd": 0.25,
+     "quote": "Valine: C. comatus FB mean 7,89 sd 0,25"
+    }
+   ]
+  },
+  {
+   "id": "zwinkels-2026/fruiting-body-amino-acids-protein",
+   "kind": "amino_acids",
+   "material": "fruiting_body",
+   "basis": "per_g_protein",
+   "locator": "supplementary file https://ars.els-cdn.com/content/image/1-s2.0-S2666833526000675-mmc1.docx, Supplementary table 3, row C. comatus Fruiting body, mg/g crude protein; phenylalanine_tyrosine is the column Aromatic amino acids",
+   "record": {
+    "strain_or_product": "dried powder of shaggy mane mushrooms bought from Naturaplaza.nl, Oldenzaal, the Netherlands, three batches, freeze-dried; strain not stated",
+    "hydrolysis_method": "ISO 13903 and ISO 13904: phenylalanine and tyrosine by acid hydrolysis; tryptophan by alkaline hydrolysis; all other amino acids by oxidation before hydrolysis",
+    "note": "crude protein is nitrogen times 4.4. Cysteine, methionine and tryptophan were not determined (N.D.)"
+   },
+   "rows": [
+    {
+     "key": "phenylalanine_tyrosine",
+     "value": 47.9,
+     "unit": "mg/g crude protein",
+     "sd": 5.6,
+     "quote": "Aromatic amino acids: C. comatus Fruiting body mean 47,9 sd 5,6"
+    },
+    {
+     "key": "histidine",
+     "value": 19.5,
+     "unit": "mg/g crude protein",
+     "sd": 2.8,
+     "quote": "Histidine: C. comatus Fruiting body mean 19,5 sd 2,8"
+    },
+    {
+     "key": "isoleucine",
+     "value": 36.5,
+     "unit": "mg/g crude protein",
+     "sd": 4.4,
+     "quote": "Isoleucine: C. comatus Fruiting body mean 36,5 sd 4,4"
+    },
+    {
+     "key": "leucine",
+     "value": 53.6,
+     "unit": "mg/g crude protein",
+     "sd": 6.6,
+     "quote": "Leucine: C. comatus Fruiting body mean 53,6 sd 6,6"
+    },
+    {
+     "key": "lysine",
+     "value": 43.2,
+     "unit": "mg/g crude protein",
+     "sd": 4.9,
+     "quote": "Lysine: C. comatus Fruiting body mean 43,2 sd 4,9"
+    },
+    {
+     "key": "threonine",
+     "value": 41.9,
+     "unit": "mg/g crude protein",
+     "sd": 3.3,
+     "quote": "Threonine: C. comatus Fruiting body mean 41,9 sd 3,3"
+    },
+    {
+     "key": "valine",
+     "value": 45.2,
+     "unit": "mg/g crude protein",
+     "sd": 5.5,
+     "quote": "Valine: C. comatus Fruiting body mean 45,2 sd 5,5"
+    }
+   ]
+  },
+  {
+   "id": "zwinkels-2026/fruiting-body-pdcaas",
+   "kind": "protein_quality",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Fig. 4, p. 6 (number printed on the C. comatus bar, Fruiting body); methods in sections 2.4.3 and 2.4.5. Read the picture of the page: the number is not in the text layer",
+   "record": {
+    "strain_or_product": "dried powder of shaggy mane mushrooms bought from Naturaplaza.nl, Oldenzaal, the Netherlands, three batches, freeze-dried; strain not stated",
+    "reference_pattern": "FAO 2013, pre-school child (0.5-3 y)",
+    "age_group": "child, 0.5-3 years",
+    "digestibility_method": "in vitro, Megazyme K-PDCAAS kit (pepsin, then trypsin and chymotrypsin); not truncated at 1.0",
+    "subjects": "none (in vitro, biological triplicates)",
+    "funding": "Good Food Institute",
+    "note": "Sulphur amino acids and tryptophan were not measured, so they are not in the score, and the authors say it may be too high"
+   },
+   "rows": [
+    {
+     "key": "pdcaas",
+     "value": 0.66,
+     "unit": "",
+     "quote": "Fig. 4. Protein digestibility corrected amino acid score (PDCAAS) of mycelium and fruiting body of basidiomycetes and Rhizopus; bar C. comatus, Fruiting body: 0.66"
+    }
+   ]
+  },
+  {
+   "id": "zwinkels-2026/fruiting-body-digestibility",
+   "kind": "protein_quality",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "supplementary file https://ars.els-cdn.com/content/image/1-s2.0-S2666833526000675-mmc1.docx, Supplementary fig. 5 (word/media/image6.png in the file), number printed on the C. comatus bar, FB; method in section 2.4.3 of the paper",
+   "record": {
+    "strain_or_product": "dried powder of shaggy mane mushrooms bought from Naturaplaza.nl, Oldenzaal, the Netherlands, three batches, freeze-dried; strain not stated",
+    "reference_pattern": "none: this is digestibility, not a score",
+    "age_group": "not stated",
+    "digestibility_method": "in vitro, Megazyme K-PDCAAS kit (pepsin, then trypsin and chymotrypsin)",
+    "subjects": "none (in vitro, biological triplicates)",
+    "funding": "Good Food Institute"
+   },
+   "rows": [
+    {
+     "key": "digestibility",
+     "value": 87.0,
+     "unit": "%",
+     "quote": "Supplementary fig. 5, Protein digestibility (%); bar C. comatus, FB: 87.0"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "zwinkels-2026/mycelium-limiting",
+   "field": "limiting_amino_acid",
+   "value": "No limiting amino acid for a child aged 0.5 to 3 years; leucine gave the lowest score.",
+   "record": {
+    "reference_pattern": "FAO 2013, child 0.5-3 years",
+    "material": "mycelium, CBS 150.39"
+   },
+   "quote": "Six basidiomycetous mycelia contained complete amino acid profiles, except V. volvacea and S. rugosoannulata mycelia, which were deficient in SAA and tryptophan, respectively.",
+   "locator": "Discussion, p. 8; lowest amino acid from the colour of the C. comatus Mycelium bar and the key in Fig. 4, p. 6"
+  },
+  {
+   "id": "zwinkels-2026/strain",
+   "field": "strain",
+   "value": "CBS 150.39",
+   "record": {
+    "collection": "Westerdijk Fungal Biodiversity Institute (CBS)",
+    "number": "CBS 150.39",
+    "used_for": "mycelium grown in liquid culture for a study of protein quality and umami"
+   },
+   "quote": "Coprinus comatus CBS 150.39 (Shaggy mane) [...] were obtained from the public culture collection of Westerdijk Fungal Biodiversity Institute (Utrecht, The Netherlands).",
+   "locator": "Section 2.1, p. 2"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Equivalent umami concentration of this species",
+   "why": "Given only as a bar without a number (Fig. 1). The text prints the ends of the range without naming this species."
+  },
+  {
+   "what": "Utilizable protein",
+   "why": "Calculated from PDCAAS and crude protein, and there is no field for it."
+  },
+  {
+   "what": "Nitrogen-to-protein factors 4.2 (mycelium) and 3.1 (fruiting body, without cysteine, methionine and tryptophan), Supplementary table 4",
+   "why": "No field for them. The protein values use 4.4."
+  },
+  {
+   "what": "Total indispensable amino acids (IAA), fruiting body, Supplementary table 2",
+   "why": "The sum leaves out methionine and tryptophan, which were not measured, so it is not comparable with a full total."
+  },
+  {
+   "what": "Lysine as the limiting amino acid of the fruiting body (Fig. 4)",
+   "why": "Sulphur amino acids and tryptophan were not measured, so the true limiting amino acid is unknown."
+  }
+ ]
+}

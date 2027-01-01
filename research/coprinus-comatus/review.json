@@ -1,5 +1,7 @@
 {
- "rejected": {},
+ "rejected": {
+  "zwinkels-2026/fruiting-body-pdcaas": "Not a full PDCAAS: the score must rest on the lowest essential amino acid, but sulphur amino acids and tryptophan were not measured in this sample, and the authors say such scores may be too high."
+ },
  "cautions": {
   "lin-2026-coprinus/byproduct": {
    "note": "Measured on a grower's by-products, a batch the paper does not describe; with the fibre it also reports, the parts add up to about 110 g per 100 g, so treat these figures as approximate."
@@ -97,6 +99,36 @@
   },
   "dsm-3342/strain": {
    "note": "The catalogue does not say whether the strain is suitable for food."
+  },
+  "zwinkels-2026/mycelium-protein": {
+   "note": "Lab-grown mycelium, not the mushroom, and protein is nitrogen times 4.4, so it cannot be compared directly with values that use 6.25."
+  },
+  "zwinkels-2026/mycelium-amino-acids-dry": {
+   "note": "Mycelium grown in liquid in a lab, not the mushroom that people eat."
+  },
+  "zwinkels-2026/mycelium-amino-acids-protein": {
+   "note": "Mycelium grown in liquid in a lab, not the mushroom that people eat."
+  },
+  "zwinkels-2026/mycelium-pdcaas": {
+   "note": "This score comes from a test-tube digestion of lab-grown mycelium, not from people or animals; it is under 1.0 because only 92.3% of the protein was digested, not because an amino acid runs short, and the authors say the child pattern used is not the right basis for regulatory protein quality claims."
+  },
+  "zwinkels-2026/mycelium-digestibility": {
+   "note": "Measured in test tubes on lab-grown mycelium, not in people or animals, and not on the mushroom."
+  },
+  "zwinkels-2026/mycelium-limiting": {
+   "note": "For lab-grown mycelium, not the mushroom, and leucine only just meets the child pattern (66.7 mg per gram of protein against 66), so the PDCAAS falls below 1.0 once incomplete digestion is counted."
+  },
+  "zwinkels-2026/fruiting-body-protein": {
+   "note": "Counted as nitrogen times 4.4, but the authors' own data for this mushroom give 3.1, without three amino acids they did not measure, so this may overstate true protein."
+  },
+  "zwinkels-2026/fruiting-body-amino-acids-dry": {
+   "note": "Sulphur amino acids and tryptophan were not measured, so this profile is incomplete and cannot show which amino acid runs short."
+  },
+  "zwinkels-2026/fruiting-body-amino-acids-protein": {
+   "note": "Sulphur amino acids and tryptophan were not measured, so this profile cannot show which amino acid runs short, and a nitrogen factor below the 4.4 used would raise every value here."
+  },
+  "zwinkels-2026/fruiting-body-digestibility": {
+   "note": "Measured in test tubes, not in people or animals."
   }
  },
  "notes": [
@@ -122,6 +154,13 @@
   "winterboer-1983/cap, settled by the species lead: the review read 13 to 15 cm as the height of the whole mushroom. The sentence runs over a page break: p. 140 ends 'Die pileus van' (the cap of) and p. 141 goes on ''n volwasse basidiokarp is voor outolise 13-15 cm hoog en 4-5 cm in deursnee'. So both sizes are the cap's, and they fit a stem of up to 24 cm. The quote now shows the start of the sentence.",
   "dsm-3342/strain: the first wording said 'before June 1985' where the catalogue says 'before 12.06.1985', so the second reader marked it false. The wording was corrected to 12 June 1985 and a fresh reader checked it again.",
   "SIZES: campi-2016 is one wild specimen with a 50 mm stem; winterboer-1983 (draft) describes laboratory-grown mushrooms with a stem of up to 24 cm. Size varies widely with age and growing conditions.",
-  "LADDER: composition has proof (stilinovic-2020, lin-2026-coprinus). Tested has proof (lin-2026-coprinus at 10 to 40% of the dry mix; yuan-2021 at 15%), both mostly soy, with no taste result on file. Approved rests only on the Swiss list. On sale is limited: one seasoning powder."
+  "LADDER: composition has proof (stilinovic-2020, lin-2026-coprinus). Tested has proof (lin-2026-coprinus at 10 to 40% of the dry mix; yuan-2021 at 15%), both mostly soy, with no taste result on file. Approved rests only on the Swiss list. On sale is limited: one seasoning powder.",
+  "zwinkels-2026, UNITS: the numbers never differed between readers. The first reader shortened the units to g/100 g and mg/g; the second and third copied \"g/100 g DW\", \"mg/g DW\" and \"mg/g crude protein\" as printed. Settled two to one: the draft was corrected to the printed units and the third reading replaced the second in verify/.",
+  "zwinkels-2026, SCORES: the printed scores follow from the paper's own numbers. Mycelium: leucine 66.7 / 66 x 92.3% = 0.93. Fruiting body: lysine 43.2 / 57 x 87.0% = 0.66. The bars in Fig. 3, Fig. 4 and supplementary fig. 5 were looked at again and match. The colour names in the caption of Fig. 4 do not match the picture; the key in the picture does, and the arithmetic agrees with the key. The paper does not cut scores off at 1.0, which changes nothing here because both are lower.",
+  "zwinkels-2026/fruiting-body-pdcaas, REJECTED although copied correctly: cysteine, methionine and tryptophan are N.D. in supplementary tables 2 and 3, so 0.66 is the lowest of an incomplete list. In the two fruiting bodies of this paper where sulphur amino acids were measured (S. rugosoannulata and V. volvacea) they gave the lowest score, so the gap is not a formality. This is the same ground on which the draft leaves out the L. edodes scores. Against rejecting: lysine is already short, so 0.66 still works as an upper limit at the 4.4 factor. But the species list shows a bare number, and the site would lead with this one; Compare and the species page do print cautions. After the rejection the species leads with the mycelium score, 0.93, which is complete but higher and for another material. It could return if the missing amino acids are published.",
+  "zwinkels-2026, FACTOR: the paper uses 4.4 for everything. Supplementary table 4 gives 4.2 ± 0.1 for the mycelium and 3.1 ± 0.3 for the fruiting body, the second without cysteine, methionine and tryptophan, so the true figure would be somewhat higher. A lower factor lowers protein and raises amino acids per gram of protein and the PDCAAS. It pulls against the missing amino acids, so the error in 0.66 has no known size. Nothing was recalculated for readers.",
+  "zwinkels-2026, MYCELIUM AND LIMITING: the text calls the mycelium profile complete, and every group in supplementary table 3 meets the child pattern, leucine by the smallest margin. Fig. 4 says the lowest amino acid is limiting when the PDCAAS is under 1.0, which would make leucine limiting. The fact follows the text and the table and names leucine as the lowest.",
+  "DISAGREEMENT, protein of the dried mushroom: 17.7 (zwinkels-2026, factor 4.4), 23.07 (stilinovic-2020, 6.25) and 23.58 g/100 g (lin-2026-coprinus, factor not stated). The factor alone can explain the gap to stilinovic-2020. All stay.",
+  "UPDATE to the AMINO ACIDS note above: zwinkels-2026 now gives full amino acids, a test-tube PDCAAS and digestibility for the mycelium, and a partial profile and digestibility for the mushroom. The mushroom itself still has no verified PDCAAS, DIAAS or limiting amino acid."
  ]
 }

@@ -1,0 +1,345 @@
+{
+ "source": {
+  "id": "zwinkels-2026",
+  "kind": "journal",
+  "authors": "Zwinkels J, van de Koolwijk P, van der Wielen N, van Mastrigt O, Smid EJ",
+  "year": 2026,
+  "title": "Mycelium of mushroom-producing fungi as high-quality protein source",
+  "venue": "Future Foods 13, 100965",
+  "doi": "10.1016/j.fufo.2026.100965",
+  "url": "https://doi.org/10.1016/j.fufo.2026.100965",
+  "access": "full_text",
+  "read_at": "https://edepot.wur.nl/711510",
+  "funding": "Good Food Institute, Alternative protein research grant 22-FM-NL-FCA-1-310"
+ },
+ "sets": [
+  {
+   "id": "zwinkels-2026/mycelium-protein",
+   "kind": "composition",
+   "material": "mycelium",
+   "basis": "dry_weight",
+   "locator": "Fig. 3, p. 6 (number printed on the P. pulmonarius bar, Mycelium); factor in section 2.4.2. Read the picture of the page: the number is not in the text layer",
+   "record": {
+    "strain_or_product": "M2345 from Mycelia BVBA, sold as Pleurotus sajor-caju and identified as P. pulmonarius by whole genome sequencing, shake-flask liquid culture in malt extract broth, freeze-dried",
+    "protein_method": "Dumas combustion (AOAC 2006)",
+    "nitrogen_factor": "4.4"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 25.8,
+     "unit": "g/100 g DW",
+     "quote": "Fig. 3, Crude protein (g/100 g DW), P. pulmonarius, Mycelium: 25.8"
+    }
+   ]
+  },
+  {
+   "id": "zwinkels-2026/mycelium-amino-acids-dry",
+   "kind": "amino_acids",
+   "material": "mycelium",
+   "basis": "dry_weight",
+   "locator": "supplementary file https://ars.els-cdn.com/content/image/1-s2.0-S2666833526000675-mmc1.docx, Supplementary table 2, column P. pulmonarius (Myc, mean and sd), mg/g DW; total_essential is the row IAA",
+   "record": {
+    "strain_or_product": "M2345 from Mycelia BVBA, sold as Pleurotus sajor-caju and identified as P. pulmonarius by whole genome sequencing, shake-flask liquid culture in malt extract broth, freeze-dried",
+    "hydrolysis_method": "ISO 13903 and ISO 13904: phenylalanine and tyrosine by acid hydrolysis; tryptophan by alkaline hydrolysis; all other amino acids by oxidation before hydrolysis"
+   },
+   "rows": [
+    {
+     "key": "alanine",
+     "value": 18.37,
+     "unit": "mg/g DW",
+     "sd": 0.66,
+     "quote": "Alanine: P. pulmonarius Myc mean 18,37 sd 0,66"
+    },
+    {
+     "key": "arginine",
+     "value": 22.93,
+     "unit": "mg/g DW",
+     "sd": 1.11,
+     "quote": "Arginine: P. pulmonarius Myc mean 22,93 sd 1,11"
+    },
+    {
+     "key": "aspartic_acid",
+     "value": 24.77,
+     "unit": "mg/g DW",
+     "sd": 0.81,
+     "quote": "Aspartic acid: P. pulmonarius Myc mean 24,77 sd 0,81"
+    },
+    {
+     "key": "cysteine",
+     "value": 3.08,
+     "unit": "mg/g DW",
+     "sd": 0.09,
+     "quote": "Cysteine: P. pulmonarius Myc mean 3,08 sd 0,09"
+    },
+    {
+     "key": "glutamic_acid",
+     "value": 42.01,
+     "unit": "mg/g DW",
+     "sd": 3.25,
+     "quote": "Glutamic acid: P. pulmonarius Myc mean 42,01 sd 3,25"
+    },
+    {
+     "key": "glycine",
+     "value": 13.17,
+     "unit": "mg/g DW",
+     "sd": 0.39,
+     "quote": "Glycine: P. pulmonarius Myc mean 13,17 sd 0,39"
+    },
+    {
+     "key": "histidine",
+     "value": 7.03,
+     "unit": "mg/g DW",
+     "sd": 0.29,
+     "quote": "Histidine: P. pulmonarius Myc mean 7,03 sd 0,29"
+    },
+    {
+     "key": "isoleucine",
+     "value": 11.56,
+     "unit": "mg/g DW",
+     "sd": 0.49,
+     "quote": "Isoleucine: P. pulmonarius Myc mean 11,56 sd 0,49"
+    },
+    {
+     "key": "leucine",
+     "value": 18.97,
+     "unit": "mg/g DW",
+     "sd": 0.68,
+     "quote": "Leucine: P. pulmonarius Myc mean 18,97 sd 0,68"
+    },
+    {
+     "key": "lysine",
+     "value": 18.22,
+     "unit": "mg/g DW",
+     "sd": 0.72,
+     "quote": "Lysine: P. pulmonarius Myc mean 18,22 sd 0,72"
+    },
+    {
+     "key": "methionine",
+     "value": 4.2,
+     "unit": "mg/g DW",
+     "sd": 0.16,
+     "quote": "Methionine: P. pulmonarius Myc mean 4,2 sd 0,16"
+    },
+    {
+     "key": "phenylalanine",
+     "value": 11.01,
+     "unit": "mg/g DW",
+     "sd": 0.73,
+     "quote": "Phenylalanine: P. pulmonarius Myc mean 11,01 sd 0,73"
+    },
+    {
+     "key": "proline",
+     "value": 11.55,
+     "unit": "mg/g DW",
+     "sd": 0.24,
+     "quote": "Proline: P. pulmonarius Myc mean 11,55 sd 0,24"
+    },
+    {
+     "key": "serine",
+     "value": 14.38,
+     "unit": "mg/g DW",
+     "sd": 0.51,
+     "quote": "Serine: P. pulmonarius Myc mean 14,38 sd 0,51"
+    },
+    {
+     "key": "threonine",
+     "value": 13.57,
+     "unit": "mg/g DW",
+     "sd": 0.71,
+     "quote": "Threonine: P. pulmonarius Myc mean 13,57 sd 0,71"
+    },
+    {
+     "key": "tryptophan",
+     "value": 2.42,
+     "unit": "mg/g DW",
+     "sd": 0.08,
+     "quote": "Tryptophan: P. pulmonarius Myc mean 2,42 sd 0,08"
+    },
+    {
+     "key": "tyrosine",
+     "value": 5.82,
+     "unit": "mg/g DW",
+     "sd": 0.4,
+     "quote": "Tyrosine: P. pulmonarius Myc mean 5,82 sd 0,4"
+    },
+    {
+     "key": "valine",
+     "value": 13.92,
+     "unit": "mg/g DW",
+     "sd": 0.46,
+     "quote": "Valine: P. pulmonarius Myc mean 13,92 sd 0,46"
+    },
+    {
+     "key": "total_essential",
+     "value": 100.9,
+     "unit": "mg/g DW",
+     "sd": 4.16,
+     "quote": "IAAa: P. pulmonarius Myc mean 100,9 sd 4,16"
+    }
+   ]
+  },
+  {
+   "id": "zwinkels-2026/mycelium-amino-acids-protein",
+   "kind": "amino_acids",
+   "material": "mycelium",
+   "basis": "per_g_protein",
+   "locator": "supplementary file https://ars.els-cdn.com/content/image/1-s2.0-S2666833526000675-mmc1.docx, Supplementary table 3, row P. pulmonarius Mycelium, mg/g crude protein; phenylalanine_tyrosine is the column Aromatic amino acids, methionine_cysteine is Sulphur amino acids",
+   "record": {
+    "strain_or_product": "M2345 from Mycelia BVBA, sold as Pleurotus sajor-caju and identified as P. pulmonarius by whole genome sequencing, shake-flask liquid culture in malt extract broth, freeze-dried",
+    "hydrolysis_method": "ISO 13903 and ISO 13904: phenylalanine and tyrosine by acid hydrolysis; tryptophan by alkaline hydrolysis; all other amino acids by oxidation before hydrolysis",
+    "note": "crude protein is nitrogen times 4.4"
+   },
+   "rows": [
+    {
+     "key": "phenylalanine_tyrosine",
+     "value": 65.2,
+     "unit": "mg/g crude protein",
+     "sd": 3.3,
+     "quote": "Aromatic amino acids: P. pulmonarius Mycelium mean 65,2 sd 3,3"
+    },
+    {
+     "key": "histidine",
+     "value": 27.2,
+     "unit": "mg/g crude protein",
+     "sd": 0.7,
+     "quote": "Histidine: P. pulmonarius Mycelium mean 27,2 sd 0,7"
+    },
+    {
+     "key": "isoleucine",
+     "value": 44.8,
+     "unit": "mg/g crude protein",
+     "sd": 1.6,
+     "quote": "Isoleucine: P. pulmonarius Mycelium mean 44,8 sd 1,6"
+    },
+    {
+     "key": "leucine",
+     "value": 73.6,
+     "unit": "mg/g crude protein",
+     "sd": 2.2,
+     "quote": "Leucine: P. pulmonarius Mycelium mean 73,6 sd 2,2"
+    },
+    {
+     "key": "lysine",
+     "value": 70.6,
+     "unit": "mg/g crude protein",
+     "sd": 1.9,
+     "quote": "Lysine: P. pulmonarius Mycelium mean 70,6 sd 1,9"
+    },
+    {
+     "key": "methionine_cysteine",
+     "value": 28.2,
+     "unit": "mg/g crude protein",
+     "sd": 0.8,
+     "quote": "Sulphur amino acids: P. pulmonarius Mycelium mean 28,2 sd 0,8"
+    },
+    {
+     "key": "threonine",
+     "value": 52.6,
+     "unit": "mg/g crude protein",
+     "sd": 2.2,
+     "quote": "Threonine: P. pulmonarius Mycelium mean 52,6 sd 2,2"
+    },
+    {
+     "key": "tryptophan",
+     "value": 9.4,
+     "unit": "mg/g crude protein",
+     "sd": 0.2,
+     "quote": "Tryptophan: P. pulmonarius Mycelium mean 9,4 sd 0,2"
+    },
+    {
+     "key": "valine",
+     "value": 54.0,
+     "unit": "mg/g crude protein",
+     "sd": 1.4,
+     "quote": "Valine: P. pulmonarius Mycelium mean 54,0 sd 1,4"
+    }
+   ]
+  },
+  {
+   "id": "zwinkels-2026/mycelium-pdcaas",
+   "kind": "protein_quality",
+   "material": "mycelium",
+   "basis": "not_applicable",
+   "locator": "Fig. 4, p. 6 (number printed on the P. pulmonarius bar, Mycelium); methods in sections 2.4.3 and 2.4.5. Read the picture of the page: the number is not in the text layer",
+   "record": {
+    "strain_or_product": "M2345 from Mycelia BVBA, sold as Pleurotus sajor-caju and identified as P. pulmonarius by whole genome sequencing, shake-flask liquid culture in malt extract broth, freeze-dried",
+    "reference_pattern": "FAO 2013, pre-school child (0.5-3 y)",
+    "age_group": "child, 0.5-3 years",
+    "digestibility_method": "in vitro, Megazyme K-PDCAAS kit (pepsin, then trypsin and chymotrypsin); not truncated at 1.0",
+    "subjects": "none (in vitro, biological triplicates)",
+    "funding": "Good Food Institute"
+   },
+   "rows": [
+    {
+     "key": "pdcaas",
+     "value": 0.98,
+     "unit": "",
+     "quote": "Fig. 4. Protein digestibility corrected amino acid score (PDCAAS) of mycelium and fruiting body of basidiomycetes and Rhizopus; bar P. pulmonarius, Mycelium: 0.98"
+    }
+   ]
+  },
+  {
+   "id": "zwinkels-2026/mycelium-digestibility",
+   "kind": "protein_quality",
+   "material": "mycelium",
+   "basis": "not_applicable",
+   "locator": "supplementary file https://ars.els-cdn.com/content/image/1-s2.0-S2666833526000675-mmc1.docx, Supplementary fig. 5 (word/media/image6.png in the file), number printed on the P. pulmonarius bar, Myc; method in section 2.4.3 of the paper",
+   "record": {
+    "strain_or_product": "M2345 from Mycelia BVBA, sold as Pleurotus sajor-caju and identified as P. pulmonarius by whole genome sequencing, shake-flask liquid culture in malt extract broth, freeze-dried",
+    "reference_pattern": "none: this is digestibility, not a score",
+    "age_group": "not stated",
+    "digestibility_method": "in vitro, Megazyme K-PDCAAS kit (pepsin, then trypsin and chymotrypsin)",
+    "subjects": "none (in vitro, biological triplicates)",
+    "funding": "Good Food Institute"
+   },
+   "rows": [
+    {
+     "key": "digestibility",
+     "value": 94.0,
+     "unit": "%",
+     "quote": "Supplementary fig. 5, Protein digestibility (%); bar P. pulmonarius, Myc: 94.0"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "zwinkels-2026/mycelium-limiting",
+   "field": "limiting_amino_acid",
+   "value": "No limiting amino acid for a child aged 0.5 to 3 years; sulphur amino acids (methionine and cysteine) gave the lowest score.",
+   "record": {
+    "reference_pattern": "FAO 2013, child 0.5-3 years",
+    "material": "mycelium, M2345"
+   },
+   "quote": "Six basidiomycetous mycelia contained complete amino acid profiles, except V. volvacea and S. rugosoannulata mycelia, which were deficient in SAA and tryptophan, respectively.",
+   "locator": "Discussion, p. 8; lowest amino acid from the colour of the P. pulmonarius bar and the key in Fig. 4, p. 6"
+  },
+  {
+   "id": "zwinkels-2026/strain",
+   "field": "strain",
+   "value": "M2345, sold by Mycelia BVBA as \"Pleurotus sajor-caju\"; the authors identified it as P. pulmonarius by genome sequencing",
+   "record": {
+    "collection": "Mycelia BVBA, Deinze, Belgium (commercial supplier)",
+    "number": "M2345",
+    "used_for": "mycelium grown in liquid culture for a study of protein quality and umami"
+   },
+   "quote": "Pleurotus pulmonarius (M2345) (incorrectly portrayed by the supplier as Pleurotus sajor-caju) was obtained as mother culture on a petri dish from Mycelia BVBA (Deinze, Belgium). The species was identified through whole genome sequencing using NanoPore.",
+   "locator": "Section 2.1, p. 2"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Equivalent umami concentration of this species",
+   "why": "Given only as a bar without a number (Fig. 1). The text prints the ends of the range without naming this species."
+  },
+  {
+   "what": "Utilizable protein",
+   "why": "Calculated from PDCAAS and crude protein, and there is no field for it."
+  },
+  {
+   "what": "Nitrogen-to-protein factors 4.4 (mycelium), Supplementary table 4",
+   "why": "No field for them. The protein values use 4.4."
+  }
+ ]
+}

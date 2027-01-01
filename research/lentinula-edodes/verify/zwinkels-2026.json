@@ -1,0 +1,393 @@
+{
+  "reader": "verifier, third reading (blind)",
+  "read_at": "https://edepot.wur.nl/711510",
+  "sets": {
+    "zwinkels-2026/mycelium-protein": {
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Lentinula edodes CBS 134.85 (Shiitake)",
+        "protein_method": "DUMAS method, FlashSmart N/PROTEIN Element analyser, AOAC (2006)",
+        "nitrogen_factor": "4.4"
+      },
+      "rows": {
+        "protein": {
+          "value": 30.2,
+          "unit": "g/100 g DW",
+          "quote": "Fig. 3, axis \"Crude protein (g/100 g DW)\", L. edodes, Mycelium: 30.2"
+        }
+      }
+    },
+    "zwinkels-2026/mycelium-amino-acids-dry": {
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Lentinula edodes CBS 134.85 (Shiitake)",
+        "hydrolysis_method": "ISO 13903 and ISO 13904: phenylalanine and tyrosine with acid hydrolysis, tryptophan with alkaline hydrolysis, all other amino acids by oxidation before hydrolysis of the protein"
+      },
+      "rows": {
+        "alanine": {
+          "value": 20.49,
+          "unit": "mg/g DW",
+          "sd": 2.62,
+          "quote": "Alanine | L. edodes Myc mean 20,49 | sd 2,62"
+        },
+        "arginine": {
+          "value": 31.79,
+          "unit": "mg/g DW",
+          "sd": 1.91,
+          "quote": "Arginine | L. edodes Myc mean 31,79 | sd 1,91"
+        },
+        "aspartic_acid": {
+          "value": 30.52,
+          "unit": "mg/g DW",
+          "sd": 2.75,
+          "quote": "Aspartic acid | L. edodes Myc mean 30,52 | sd 2,75"
+        },
+        "glutamic_acid": {
+          "value": 41.79,
+          "unit": "mg/g DW",
+          "sd": 1.71,
+          "quote": "Glutamic acid | L. edodes Myc mean 41,79 | sd 1,71"
+        },
+        "glycine": {
+          "value": 16.05,
+          "unit": "mg/g DW",
+          "sd": 2.55,
+          "quote": "Glycine | L. edodes Myc mean 16,05 | sd 2,55"
+        },
+        "histidine": {
+          "value": 8.26,
+          "unit": "mg/g DW",
+          "sd": 0.7,
+          "quote": "Histidine | L. edodes Myc mean 8,26 | sd 0,7"
+        },
+        "isoleucine": {
+          "value": 15.37,
+          "unit": "mg/g DW",
+          "sd": 1.54,
+          "quote": "Isoleucine | L. edodes Myc mean 15,37 | sd 1,54"
+        },
+        "leucine": {
+          "value": 23.78,
+          "unit": "mg/g DW",
+          "sd": 2.51,
+          "quote": "Leucine | L. edodes Myc mean 23,78 | sd 2,51"
+        },
+        "lysine": {
+          "value": 26.03,
+          "unit": "mg/g DW",
+          "sd": 1.19,
+          "quote": "Lysine | L. edodes Myc mean 26,03 | sd 1,19"
+        },
+        "phenylalanine": {
+          "value": 14.38,
+          "unit": "mg/g DW",
+          "sd": 1.22,
+          "quote": "Phenylalanine | L. edodes Myc mean 14,38 | sd 1,22"
+        },
+        "proline": {
+          "value": 13.92,
+          "unit": "mg/g DW",
+          "sd": 1.93,
+          "quote": "Proline | L. edodes Myc mean 13,92 | sd 1,93"
+        },
+        "serine": {
+          "value": 15.71,
+          "unit": "mg/g DW",
+          "sd": 1.36,
+          "quote": "Serine | L. edodes Myc mean 15,71 | sd 1,36"
+        },
+        "threonine": {
+          "value": 15.37,
+          "unit": "mg/g DW",
+          "sd": 1.13,
+          "quote": "Threonine | L. edodes Myc mean 15,37 | sd 1,13"
+        },
+        "tyrosine": {
+          "value": 7.37,
+          "unit": "mg/g DW",
+          "sd": 0.76,
+          "quote": "Tyrosine | L. edodes Myc mean 7,37 | sd 0,76"
+        },
+        "valine": {
+          "value": 17.34,
+          "unit": "mg/g DW",
+          "sd": 2.02,
+          "quote": "Valine | L. edodes Myc mean 17,34 | sd 2,02"
+        }
+      }
+    },
+    "zwinkels-2026/mycelium-amino-acids-protein": {
+      "material": "mycelium",
+      "basis": "per_g_protein",
+      "record": {
+        "strain_or_product": "Lentinula edodes CBS 134.85 (Shiitake)",
+        "hydrolysis_method": "ISO 13903 and ISO 13904: phenylalanine and tyrosine with acid hydrolysis, tryptophan with alkaline hydrolysis, all other amino acids by oxidation before hydrolysis of the protein"
+      },
+      "rows": {
+        "phenylalanine_tyrosine": {
+          "value": 72.0,
+          "unit": "mg/g crude protein",
+          "sd": 4.3,
+          "quote": "L. edodes | Mycelium | Aromatic amino acids: mean 72,0 | sd 4,3"
+        },
+        "histidine": {
+          "value": 27.3,
+          "unit": "mg/g crude protein",
+          "sd": 1.9,
+          "quote": "L. edodes | Mycelium | Histidine: mean 27,3 | sd 1,9"
+        },
+        "isoleucine": {
+          "value": 50.8,
+          "unit": "mg/g crude protein",
+          "sd": 4.2,
+          "quote": "L. edodes | Mycelium | Isoleucine: mean 50,8 | sd 4,2"
+        },
+        "leucine": {
+          "value": 78.6,
+          "unit": "mg/g crude protein",
+          "sd": 6.8,
+          "quote": "L. edodes | Mycelium | Leucine: mean 78,6 | sd 6,8"
+        },
+        "lysine": {
+          "value": 86.2,
+          "unit": "mg/g crude protein",
+          "sd": 1.0,
+          "quote": "L. edodes | Mycelium | Lysine: mean 86,2 | sd 1,0"
+        },
+        "threonine": {
+          "value": 50.8,
+          "unit": "mg/g crude protein",
+          "sd": 2.5,
+          "quote": "L. edodes | Mycelium | Threonine: mean 50,8 | sd 2,5"
+        },
+        "valine": {
+          "value": 57.4,
+          "unit": "mg/g crude protein",
+          "sd": 5.7,
+          "quote": "L. edodes | Mycelium | Valine: mean 57,4 | sd 5,7"
+        }
+      }
+    },
+    "zwinkels-2026/mycelium-digestibility": {
+      "material": "mycelium",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "Lentinula edodes CBS 134.85 (Shiitake)",
+        "reference_pattern": "not stated",
+        "age_group": "not stated",
+        "digestibility_method": "In vitro protein digestibility (IVPD), Megazyme testkit K-PDCAAS with some adaptions: pepsin, then trypsin/chymotrypsin, ninhydrin colorimetric determination at 570 nm",
+        "subjects": "none (in vitro)",
+        "funding": "Good Food Institute, Alternative protein research grant, contract number 22-FM-NL-FCA-1-310"
+      },
+      "rows": {
+        "digestibility": {
+          "value": 97.3,
+          "unit": "%",
+          "quote": "Supplementary fig. 5, axis \"Protein digestibility (%)\", L. edodes, Myc: 97.3"
+        }
+      }
+    },
+    "zwinkels-2026/fruiting-body-protein": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Shiitake mushrooms (dried whole, L. edodes), purchased from Amazing Oriental (Hoofddorp, The Netherlands)",
+        "protein_method": "DUMAS method, FlashSmart N/PROTEIN Element analyser, AOAC (2006)",
+        "nitrogen_factor": "4.4"
+      },
+      "rows": {
+        "protein": {
+          "value": 21.7,
+          "unit": "g/100 g DW",
+          "quote": "Fig. 3, axis \"Crude protein (g/100 g DW)\", L. edodes, Fruiting body: 21.7"
+        }
+      }
+    },
+    "zwinkels-2026/fruiting-body-amino-acids-dry": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Shiitake mushrooms (dried whole, L. edodes), purchased from Amazing Oriental (Hoofddorp, The Netherlands)",
+        "hydrolysis_method": "ISO 13903 and ISO 13904: phenylalanine and tyrosine with acid hydrolysis, tryptophan with alkaline hydrolysis, all other amino acids by oxidation before hydrolysis of the protein"
+      },
+      "rows": {
+        "alanine": {
+          "value": 12.3,
+          "unit": "mg/g DW",
+          "sd": 1.65,
+          "quote": "Alanine | L. edodes FB mean 12,3 | sd 1,65"
+        },
+        "arginine": {
+          "value": 12.7,
+          "unit": "mg/g DW",
+          "sd": 2.63,
+          "quote": "Arginine | L. edodes FB mean 12,7 | sd 2,63"
+        },
+        "aspartic_acid": {
+          "value": 22.01,
+          "unit": "mg/g DW",
+          "sd": 3.32,
+          "quote": "Aspartic acid | L. edodes FB mean 22,01 | sd 3,32"
+        },
+        "glutamic_acid": {
+          "value": 42.21,
+          "unit": "mg/g DW",
+          "sd": 17.57,
+          "quote": "Glutamic acid | L. edodes FB mean 42,21 | sd 17,57"
+        },
+        "glycine": {
+          "value": 10.68,
+          "unit": "mg/g DW",
+          "sd": 1.96,
+          "quote": "Glycine | L. edodes FB mean 10,68 | sd 1,96"
+        },
+        "histidine": {
+          "value": 5.33,
+          "unit": "mg/g DW",
+          "sd": 0.9,
+          "quote": "Histidine | L. edodes FB mean 5,33 | sd 0,9"
+        },
+        "isoleucine": {
+          "value": 10.01,
+          "unit": "mg/g DW",
+          "sd": 1.49,
+          "quote": "Isoleucine | L. edodes FB mean 10,01 | sd 1,49"
+        },
+        "leucine": {
+          "value": 15.41,
+          "unit": "mg/g DW",
+          "sd": 2.34,
+          "quote": "Leucine | L. edodes FB mean 15,41 | sd 2,34"
+        },
+        "lysine": {
+          "value": 14.14,
+          "unit": "mg/g DW",
+          "sd": 3.44,
+          "quote": "Lysine | L. edodes FB mean 14,14 | sd 3,44"
+        },
+        "phenylalanine": {
+          "value": 9.67,
+          "unit": "mg/g DW",
+          "sd": 1.5,
+          "quote": "Phenylalanine | L. edodes FB mean 9,67 | sd 1,5"
+        },
+        "proline": {
+          "value": 8.4,
+          "unit": "mg/g DW",
+          "sd": 1.26,
+          "quote": "Proline | L. edodes FB mean 8,4 | sd 1,26"
+        },
+        "serine": {
+          "value": 10.56,
+          "unit": "mg/g DW",
+          "sd": 1.51,
+          "quote": "Serine | L. edodes FB mean 10,56 | sd 1,51"
+        },
+        "threonine": {
+          "value": 10.52,
+          "unit": "mg/g DW",
+          "sd": 1.86,
+          "quote": "Threonine | L. edodes FB mean 10,52 | sd 1,86"
+        },
+        "tyrosine": {
+          "value": 2.62,
+          "unit": "mg/g DW",
+          "sd": 0.68,
+          "quote": "Tyrosine | L. edodes FB mean 2,62 | sd 0,68"
+        },
+        "valine": {
+          "value": 11.63,
+          "unit": "mg/g DW",
+          "sd": 1.83,
+          "quote": "Valine | L. edodes FB mean 11,63 | sd 1,83"
+        }
+      }
+    },
+    "zwinkels-2026/fruiting-body-amino-acids-protein": {
+      "material": "fruiting_body",
+      "basis": "per_g_protein",
+      "record": {
+        "strain_or_product": "Shiitake mushrooms (dried whole, L. edodes), purchased from Amazing Oriental (Hoofddorp, The Netherlands)",
+        "hydrolysis_method": "ISO 13903 and ISO 13904: phenylalanine and tyrosine with acid hydrolysis, tryptophan with alkaline hydrolysis, all other amino acids by oxidation before hydrolysis of the protein"
+      },
+      "rows": {
+        "phenylalanine_tyrosine": {
+          "value": 56.7,
+          "unit": "mg/g crude protein",
+          "sd": 6.1,
+          "quote": "L. edodes | Fruiting body | Aromatic amino acids: mean 56,7 | sd 6,1"
+        },
+        "histidine": {
+          "value": 24.6,
+          "unit": "mg/g crude protein",
+          "sd": 4.9,
+          "quote": "L. edodes | Fruiting body | Histidine: mean 24,6 | sd 4,9"
+        },
+        "isoleucine": {
+          "value": 46.2,
+          "unit": "mg/g crude protein",
+          "sd": 8.2,
+          "quote": "L. edodes | Fruiting body | Isoleucine: mean 46,2 | sd 8,2"
+        },
+        "leucine": {
+          "value": 71.2,
+          "unit": "mg/g crude protein",
+          "sd": 12.8,
+          "quote": "L. edodes | Fruiting body | Leucine: mean 71,2 | sd 12,8"
+        },
+        "lysine": {
+          "value": 65.4,
+          "unit": "mg/g crude protein",
+          "sd": 17.8,
+          "quote": "L. edodes | Fruiting body | Lysine: mean 65,4 | sd 17,8"
+        },
+        "threonine": {
+          "value": 48.6,
+          "unit": "mg/g crude protein",
+          "sd": 10.0,
+          "quote": "L. edodes | Fruiting body | Threonine: mean 48,6 | sd 10,0"
+        },
+        "valine": {
+          "value": 53.7,
+          "unit": "mg/g crude protein",
+          "sd": 10.0,
+          "quote": "L. edodes | Fruiting body | Valine: mean 53,7 | sd 10,0"
+        }
+      }
+    },
+    "zwinkels-2026/fruiting-body-digestibility": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "Shiitake mushrooms (dried whole, L. edodes), purchased from Amazing Oriental (Hoofddorp, The Netherlands)",
+        "reference_pattern": "not stated",
+        "age_group": "not stated",
+        "digestibility_method": "In vitro protein digestibility (IVPD), Megazyme testkit K-PDCAAS with some adaptions: pepsin, then trypsin/chymotrypsin, ninhydrin colorimetric determination at 570 nm",
+        "subjects": "none (in vitro)",
+        "funding": "Good Food Institute, Alternative protein research grant, contract number 22-FM-NL-FCA-1-310"
+      },
+      "rows": {
+        "digestibility": {
+          "value": 88.2,
+          "unit": "%",
+          "quote": "Supplementary fig. 5, axis \"Protein digestibility (%)\", L. edodes, FB: 88.2"
+        }
+      }
+    }
+  },
+  "facts": {
+    "zwinkels-2026/strain": {
+      "found": true,
+      "value": "CBS 134.85",
+      "record": {
+        "collection": "Westerdijk Fungal Biodiversity Institute (CBS)",
+        "number": "CBS 134.85",
+        "used_for": "Mycelium grown in liquid culture (malt extract broth) in this study"
+      },
+      "quote": "Lentinula edodes CBS 134.85 (Shiitake) ... were obtained from the public culture collection of Westerdijk Fungal Biodiversity Institute (Utrecht, The Netherlands).",
+      "agrees": true
+    }
+  }
+}

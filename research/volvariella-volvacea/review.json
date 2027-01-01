@@ -92,6 +92,36 @@
     },
     "chen-2019-volvariella/shelf-life": {
       "note": "One batch of egg-stage mushrooms from one farm, kept in thin plastic bags, so other batches or packaging may last a shorter or longer time."
+    },
+    "zwinkels-2026/mycelium-protein": {
+      "note": "Lab-grown mycelium, not the mushroom, and protein is nitrogen times 4.4, so it cannot be compared directly with values that use 6.25."
+    },
+    "zwinkels-2026/mycelium-amino-acids-dry": {
+      "note": "Mycelium grown in liquid in a lab, not the mushroom that people eat."
+    },
+    "zwinkels-2026/mycelium-amino-acids-protein": {
+      "note": "Mycelium grown in liquid in a lab, not the mushroom that people eat."
+    },
+    "zwinkels-2026/mycelium-pdcaas": {
+      "note": "This score comes from a test-tube digestion of lab-grown mycelium, not from people or animals, and the authors say the child pattern used is not the right basis for regulatory protein quality claims."
+    },
+    "zwinkels-2026/mycelium-digestibility": {
+      "note": "Measured in test tubes on lab-grown mycelium, not in people or animals, and not on the mushroom."
+    },
+    "zwinkels-2026/mycelium-limiting": {
+      "note": "For lab-grown mycelium, not the mushroom: 24.5 mg of sulphur amino acids per gram of protein against 27 in the child pattern, which the authors say is not the right basis for regulatory protein quality claims."
+    },
+    "zwinkels-2026/fruiting-body-protein": {
+      "note": "Protein is nitrogen times 4.4, so it cannot be compared directly with values that use 6.25."
+    },
+    "zwinkels-2026/fruiting-body-pdcaas": {
+      "note": "This score comes from a test-tube digestion, not from people or animals, and the authors say the child pattern used is not the right basis for regulatory protein quality claims."
+    },
+    "zwinkels-2026/fruiting-body-digestibility": {
+      "note": "Measured in test tubes, not in people or animals."
+    },
+    "zwinkels-2026/fruiting-body-limiting": {
+      "note": "The mushroom has 22.7 mg of sulphur amino acids per gram of protein against 27 in the child pattern, which the authors say is not the right basis for regulatory protein quality claims."
     }
   },
   "notes": [
@@ -121,6 +151,12 @@
     "BASIS, samakradhamrongthai-2024: rejected under bases_note, like the amino-sample sets in neurospora-crassa ('g/100g sample' with a moisture figure but no basis in words). The rows reach 100.06 with 91.31% water, so fresh weight is very likely, but the paper never says it, for this table or for the mushrooms as analysed. The set could return if the authors confirm it. For us only: its protein, 3.40 g/100 g, is close to the 3.83 of canned usda-168582. Straw mushroom was bought by name from a wholesaler, with no species test described.",
     "STORAGE: the sources agree that the mushroom keeps badly. chen-2019-volvariella: untreated at 15 °C, unpleasant smell after 3 days and no edible value after 4; its introduction gives 2 to 3 days as usual at 15 °C. zhao-2019-volvariella: decline over 48 hours at 4 °C. adetuwo-2026 Table 2: 10 to 13 hours open at 26 °C, a descriptive observation, not filed. Conditions differ, so the times must not be ranked. The reworded zhao-2019-volvariella/cold is no stronger than its quote, and its caution still holds.",
     "NOT READ: Qin and others 2025, 'Sustainable nutrient enhancement of edible mushrooms via boiling and gastrointestinal simulation' (doi 10.1039/d5fb00346f, open access), covers protein digestibility and amino acids and includes V. volvacea. The publisher's page refused automated reading, so nothing was taken from it. A person should open it, as it may fill the protein quality gap.",
-    "SCOPE: 20 source files, above the 7 to 12 in the brief. tapnio-2026, nasir-2019, samakradhamrongthai-2024 and adetuwo-2026 are kept only so that nobody collects their rejected tables again; eguchi-2015 waits for a person."
+    "SCOPE: 20 source files, above the 7 to 12 in the brief. tapnio-2026, nasir-2019, samakradhamrongthai-2024 and adetuwo-2026 are kept only so that nobody collects their rejected tables again; eguchi-2015 waits for a person.",
+    "zwinkels-2026, UNITS: the numbers never differed between readers. The first reader shortened the units to g/100 g and mg/g; the second and third copied \"g/100 g DW\", \"mg/g DW\" and \"mg/g crude protein\" as printed. Settled two to one: the draft was corrected to the printed units and the third reading replaced the second in verify/.",
+    "zwinkels-2026, THE PAPER DISAGREES WITH ITSELF: the Discussion gives 0.93 to 1.20 as the PDCAAS of all basidiomycete mycelia, but the V. volvacea mycelium bar in Fig. 4 prints 0.82. The bar is right by the paper's own numbers: sulphur amino acids 24.5 / 27 x 90.2% = 0.82. The Discussion also calls this mycelium deficient in sulphur amino acids. 0.82 stays.",
+    "zwinkels-2026, SCORES: the fruiting body also checks out: sulphur amino acids 22.7 / 27 x 77.6% = 0.65. In both materials sulphur amino acids are the only group below the child pattern in supplementary table 3. The bars in Fig. 3, Fig. 4 and supplementary fig. 5 were looked at again and match. The colour names in the caption of Fig. 4 do not match the picture; the key in the picture does, and the arithmetic agrees with the key. The paper does not cut scores off at 1.0, which changes nothing here because both are lower.",
+    "zwinkels-2026, FACTOR: the paper uses 4.4; supplementary table 4 gives 4.5 ± 0.2 for the mycelium and 4.6 ± 0.2 for the fruiting body, close enough that no caution is needed.",
+    "UPDATE to the RESULT note above: zwinkels-2026 now gives the first verified dry-weight protein for this species, 23.1 g/100 g for the mushroom and 26.0 for the mycelium, and its first PDCAAS, digestibility and limiting amino acid.",
+    "DISAGREEMENT, protein of the dried mushroom: 23.1 in zwinkels-2026 (factor 4.4) against 23.8 to 29.7 in tapnio-2026 (3.99), 26.33 to 27.67 in nasir-2019 (not stated), 11.10 to 11.32 in adetuwo-2026 (6.25) and 32.9 to 38.9 in eguchi-2015 (not stated). Those four are rejected or draft, so readers see no conflict. The amino acids in eguchi-2015 look free, not total, and must not be compared with this profile."
   ]
 }

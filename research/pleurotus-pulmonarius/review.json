@@ -185,6 +185,24 @@
     },
     "yu-2026/cap-texture": {
       "note": "This light treatment made caps 80% harder than continuous white light did, so do not take these as typical; no spread or test settings are given."
+    },
+    "zwinkels-2026/mycelium-protein": {
+      "note": "Lab-grown mycelium, not the mushroom, and protein is nitrogen times 4.4, so it cannot be compared directly with values that use 6.25."
+    },
+    "zwinkels-2026/mycelium-amino-acids-dry": {
+      "note": "Mycelium grown in liquid in a lab, not the mushroom that people eat."
+    },
+    "zwinkels-2026/mycelium-amino-acids-protein": {
+      "note": "Mycelium grown in liquid in a lab, not the mushroom that people eat."
+    },
+    "zwinkels-2026/mycelium-pdcaas": {
+      "note": "This score comes from a test-tube digestion of lab-grown mycelium, not from people or animals; it is just under 1.0 because 94.0% of the protein was digested, not because an amino acid runs short, and the authors say the child pattern used is not the right basis for regulatory protein quality claims."
+    },
+    "zwinkels-2026/mycelium-digestibility": {
+      "note": "Measured in test tubes on lab-grown mycelium, not in people or animals, and not on the mushroom."
+    },
+    "zwinkels-2026/mycelium-limiting": {
+      "note": "For lab-grown mycelium, not the mushroom, and sulphur amino acids only just meet the child pattern (28.2 mg per gram of protein against 27), so the PDCAAS falls just below 1.0 once incomplete digestion is counted."
     }
   },
   "notes": [
@@ -211,6 +229,13 @@
     "RESOLUTION: a third blind reading settled the units of cuptapun-2010 (amino acids: two of three copied the printed 'mg/gm of protein', so the draft was changed), grn-1220-notice, wanrosli-2014, mazumder-2023 and yahya-2020. The numbers were never in dispute. The third reading replaced the second in verify/.",
     "OPEN at the time of this review: eu-de-pulmonarius-2025/mycelium-novel, husain-2020/nugget, jiang-2025/colour, mendham-2026/dried and oruk-2021/commercial-sample show as mismatch or edited because their wording was cut back after the second reading. A fresh reader reads every fact again after this review.",
     "ACCESS: this review opened the originals, except that the regulations.gov and mendhammushrooms.com pages refused the download; for those two it read copies saved by earlier readers the same day. The ATCC and GBIF pages were not reopened. Shnyreva 2012 was read as an abstract.",
-    "LADDER: composition has proof (jiang-2025, huang-2024, kalinowska-2026 under the current name). Tested has proof, best from the meat-free mince of mazumder-2023, but every tested food was made with mushroom printed as P. sajor-caju; none used the mycelium. Approved has no proof: the FDA review ended without a clearance and the EU calls the mycelium a novel food. On sale is half met: mendham-2026 is a dried mushroom, not a protein food. Strain listings prove no step."
+    "LADDER: composition has proof (jiang-2025, huang-2024, kalinowska-2026 under the current name). Tested has proof, best from the meat-free mince of mazumder-2023, but every tested food was made with mushroom printed as P. sajor-caju; none used the mycelium. Approved has no proof: the FDA review ended without a clearance and the EU calls the mycelium a novel food. On sale is half met: mendham-2026 is a dried mushroom, not a protein food. Strain listings prove no step.",
+    "zwinkels-2026, UNITS: the numbers never differed between readers. The first reader shortened the units to g/100 g and mg/g; the second and third copied \"g/100 g DW\", \"mg/g DW\" and \"mg/g crude protein\" as printed. Settled two to one: the draft was corrected to the printed units and the third reading replaced the second in verify/.",
+    "zwinkels-2026, SCORE: it follows from the paper's own numbers: sulphur amino acids 28.2 / 27 x 94.0% = 0.98. The bars in Fig. 3, Fig. 4 and supplementary fig. 5 were looked at again and match. The colour names in the caption of Fig. 4 do not match the picture; the key in the picture does, and the arithmetic agrees with the key. The paper does not cut scores off at 1.0, which changes nothing here. Supplementary table 4 gives a nitrogen factor of 4.4 ± 0.1 for this mycelium, the same as the one used.",
+    "zwinkels-2026, LIMITING: the text calls the profile complete, and every group in supplementary table 3 meets the child pattern. Fig. 4 says the lowest amino acid is limiting when the PDCAAS is under 1.0, which would make sulphur amino acids limiting. The fact follows the text and the table and names them as the lowest.",
+    "zwinkels-2026, NAMING: the culture was sold as Pleurotus sajor-caju and the authors identified it as P. pulmonarius by whole genome sequencing. This supports the naming rule above and oruk-2021, but does not answer the crossing tests of Shnyreva et al. 2012.",
+    "UPDATE to the NO VERIFIED PDCAAS OR DIAAS note above: zwinkels-2026 now gives a PDCAAS of 0.98, for lab-grown mycelium only. The mushroom still has no verified PDCAAS, and the species has no DIAAS.",
+    "DISAGREEMENT, mycelium protein: 25.8 g/100 g (zwinkels-2026, factor 4.4) against 30.66% (grn-1220-notice, factor not stated, mean of eight batches from the maker). Strain, process and possibly factor differ. Both stay. The maker's PDCAAS of 1.0 stays rejected; the closeness to 0.98 does not repair its missing pattern.",
+    "DIFFERENT MATERIALS, sulphur amino acids: the mycelium holds 4.20 mg/g methionine and 3.08 mg/g cysteine (zwinkels-2026). In the mushroom huang-2024 found 0.21 to 0.29 g/100 g methionine and jiang-2025 detected none. The mycelium result does not settle that disagreement."
   ]
 }

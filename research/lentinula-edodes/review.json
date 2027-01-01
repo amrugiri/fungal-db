@@ -50,7 +50,14 @@
     "LADDER, on sale: proof from fable-riblet-2026 (72% mushroom, sold through distributors) and fable-faq-2026 (made from shiitake stems). Both are made from the mushroom; no shiitake mycelium food on sale is on file.",
     "REMOVED, pans-2026 (Pan's Original Mushroom Jerky): the first reader and the reviewer opened the page and saw a price and a cart button, but the citation checker and the last reader were refused (HTTP 429) every time. It can come back once both can open it.",
     "CORRECTIONS after review: the reviewer's wording changes for hisham-2025, oh-2025, chun-2020-patties, chun-2020-lexicon, fda-grn-848, nette-2026, zhang-2024-prunings, yu-2023 and reis-2012 were applied. No measured value changed.",
-    "CORRECTIONS from the readers: looney-2021 spore shape is now a comparison; the guo-2023 sulphur share (32.2 and 42.9%) was dropped because the paper's own figure shows it for the cap flesh only; clark-2022, hisham-2025 and looney-2021 funding was corrected; the five-year limit in eu-2023 and the product types of the Fable pages were reworded."
+    "CORRECTIONS from the readers: looney-2021 spore shape is now a comparison; the guo-2023 sulphur share (32.2 and 42.9%) was dropped because the paper's own figure shows it for the cap flesh only; clark-2022, hisham-2025 and looney-2021 funding was corrected; the five-year limit in eu-2023 and the product types of the Fable pages were reworded.",
+    "zwinkels-2026, UNITS: the numbers never differed between readers. The first reader shortened the units to g/100 g and mg/g; the second and third copied \"g/100 g DW\", \"mg/g DW\" and \"mg/g crude protein\" as printed. Settled two to one: the draft was corrected to the printed units and the third reading replaced the second in verify/.",
+    "zwinkels-2026, PDCAAS LEFT OUT, agreed: Fig. 4 prints 1.16 (mycelium) and 0.95 (fruiting body), both resting on leucine (78.6 / 66 x 97.3% and 71.2 / 66 x 88.2%). Sulphur amino acids and tryptophan were not measured and the authors say the scores may be too high. yu-2023 (mycelium) and zhang-2024-prunings (mushroom) both find methionine + cysteine first limiting, against an older and stricter pattern (35 mg/g, not 27), and cuptapun-2010 names tryptophan. So the amino acids most likely to set the score are the ones missing. The paper does not cut scores off at 1.0, so 1.16 would also look better than a usual PDCAAS can. The scores could return if the missing amino acids are published.",
+    "zwinkels-2026, FACTOR: the paper uses 4.4; supplementary table 4 gives 4.4 ± 0.3 for the mycelium and 4.1 ± 1.0 for the fruiting body, both without cysteine, methionine and tryptophan, so the true figures would be somewhat higher. The wide spread for the fruiting body fits its wide amino acid spreads (lysine 65.4 ± 17.8 mg/g crude protein).",
+    "DISAGREEMENT, digestibility of the mushroom: 88.2% in test tubes (zwinkels-2026) against 63.69% in test tubes and 52.16% in rats (cuptapun-2010, boiled and dried). The test-tube methods differ, and so do the samples. All stay; the rat value is the only one from a living animal.",
+    "DISAGREEMENT, protein of the dried mushroom: 21.7 g/100 g (zwinkels-2026, factor 4.4) against 18.15 and 15.55% (tabata-2006, 4.53) and 18.5% in caps and 15.5% in stems (mau-2021, 4.38). The factors are nearly equal, so they do not explain it; strain, growing material and sample differ. All stay.",
+    "DISAGREEMENT, amino acids per gram of protein: in the mushroom zwinkels-2026 has lysine 65.4, leucine 71.2 and valine 53.7 mg/g, cuptapun-2010 has 41, 53 and 48. In the mycelium lysine agrees (86.2 against 88.2 in yu-2023), but leucine (78.6 against 59.6) and isoleucine (50.8 against 28.88) do not. yu-2023 counts per gram of total amino acids, not crude protein, so the two are not on one scale.",
+    "UPDATE to the PROTEIN QUALITY note above: still no PDCAAS or DIAAS for shiitake passes. zwinkels-2026 adds two test-tube digestibilities and two incomplete amino acid profiles."
   ],
   "cautions": {
     "eu-2017/mycelial-extract": {
@@ -126,6 +133,30 @@
     },
     "mau-2021/blanched-stem-nucleotides": {
       "note": "The umami score is worked out from chemistry. Not tasted."
+    },
+    "zwinkels-2026/mycelium-protein": {
+      "note": "Lab-grown mycelium, not the mushroom, and protein is nitrogen times 4.4, so it cannot be compared directly with values that use 6.25."
+    },
+    "zwinkels-2026/mycelium-amino-acids-dry": {
+      "note": "Lab-grown mycelium, not the mushroom; sulphur amino acids and tryptophan were not measured, so this profile is incomplete and cannot show which amino acid runs short."
+    },
+    "zwinkels-2026/mycelium-amino-acids-protein": {
+      "note": "Lab-grown mycelium, not the mushroom; sulphur amino acids and tryptophan were not measured, so this profile is incomplete and cannot show which amino acid runs short."
+    },
+    "zwinkels-2026/mycelium-digestibility": {
+      "note": "Measured in test tubes on lab-grown mycelium, not in people or animals, and not on the mushroom."
+    },
+    "zwinkels-2026/fruiting-body-protein": {
+      "note": "Protein is nitrogen times 4.4, so it cannot be compared directly with values that use 6.25."
+    },
+    "zwinkels-2026/fruiting-body-amino-acids-dry": {
+      "note": "Sulphur amino acids and tryptophan were not measured, so this profile is incomplete and cannot show which amino acid runs short."
+    },
+    "zwinkels-2026/fruiting-body-amino-acids-protein": {
+      "note": "Sulphur amino acids and tryptophan were not measured, so this profile is incomplete and cannot show which amino acid runs short."
+    },
+    "zwinkels-2026/fruiting-body-digestibility": {
+      "note": "Measured in test tubes, not in people or animals; another paper found only 52.16% in rats fed boiled and dried shiitake."
     }
   }
 }
