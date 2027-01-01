@@ -1,0 +1,105 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://bibliotecadigital.unipb.pt/server/api/core/bitstreams/4fbd0591-6e8b-421b-863b-052b3e82fa92/content",
+  "sets": {
+    "petrovic-2014/wild": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Wild fruiting bodies from trees of Salix alba, Jojkićev branch of the Danube River, near Pančevo, Northern Serbia, May 2011; voucher Ls-610-2011; lyophilized and milled",
+        "protein_method": "macro-Kjeldahl",
+        "nitrogen_factor": "4.38"
+      },
+      "rows": {
+        "fat": {
+          "value": 2.35,
+          "unit": "g per 100 g dw",
+          "sd": 0.5,
+          "quote": "Fat 2.35 ± 0.50 g per 100 g dw"
+        },
+        "protein": {
+          "value": 15.97,
+          "unit": "g per 100 g dw",
+          "sd": 0.13,
+          "quote": "Proteins 15.97 ± 0.13 g per 100 g dw"
+        },
+        "ash": {
+          "value": 9.03,
+          "unit": "g per 100 g dw",
+          "sd": 0.82,
+          "quote": "Ash 9.03 ± 0.82 g per 100 g dw"
+        },
+        "carbohydrate": {
+          "value": 72.64,
+          "unit": "g per 100 g dw",
+          "sd": 0.88,
+          "quote": "Carbohydrates 72.64 ± 0.88 g per 100 g dw"
+        },
+        "sugars": {
+          "value": 8,
+          "unit": "g per 100 g dw",
+          "sd": 0.17,
+          "quote": "Total sugars 8.00 ± 0.17"
+        },
+        "energy": {
+          "value": 375.62,
+          "unit": "kcal per 100 g dw",
+          "sd": 0.54,
+          "quote": "Energy 375.62 ± 0.54 kcal per 100 g dw"
+        }
+      }
+    },
+    "petrovic-2014/sugars-acids": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "method": "Free sugars: HPLC with refraction index detector, internal standard (raffinose); organic acids: UFLC with photodiode array detector"
+      },
+      "rows": {
+        "fructose": {
+          "value": 0.46,
+          "unit": "g per 100 g dw",
+          "sd": 0.02,
+          "quote": "Fructose 0.46 ± 0.02"
+        },
+        "mannitol": {
+          "value": 3.54,
+          "unit": "g per 100 g dw",
+          "sd": 0.06,
+          "quote": "Mannitol 3.54 ± 0.06"
+        },
+        "trehalose": {
+          "value": 4,
+          "unit": "g per 100 g dw",
+          "sd": 0.12,
+          "quote": "Trehalose 4.00 ± 0.12"
+        },
+        "oxalic_acid": {
+          "value": 2.66,
+          "unit": "g per 100 g per dry weight",
+          "sd": 0.03,
+          "quote": "Oxalic acid 2.66 ± 0.03"
+        },
+        "quinic_acid": {
+          "value": 0.16,
+          "unit": "g per 100 g per dry weight",
+          "sd": 0.01,
+          "quote": "Quinic acid 0.16 ± 0.01"
+        },
+        "citric_acid": {
+          "value": 1.24,
+          "unit": "g per 100 g per dry weight",
+          "sd": 0.06,
+          "quote": "Citric acid 1.24 ± 0.06"
+        },
+        "fumaric_acid": {
+          "value": 0.25,
+          "unit": "g per 100 g per dry weight",
+          "sd": 0,
+          "quote": "Fumaric acid 0.25 ± 0.00"
+        }
+      }
+    }
+  },
+  "facts": {}
+}

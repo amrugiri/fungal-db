@@ -1,0 +1,18 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13403543/fullTextXML",
+  "sets": {},
+  "facts": {
+    "kubala-2026/labels": {
+      "found": true,
+      "value": "Of four retail dried morel products, cultures grown from A, B and D were M. sextelata by ITS sequencing and C was M. eximia. A was sold as M. conica, B as M. conica and/or esculenta, and D gave no species",
+      "record": {
+        "company": "Anglamark supermarket (Albertslund, Denmark); BonneBouffe.co.uk (Ashford, UK); Vigorous mountains/Zhejiang Baixing Food Company (Lishui City, China)",
+        "product_type": "Dried morel mushrooms",
+        "date_read": "not stated"
+      },
+      "quote": "Isolates from samples A, B, and D matched Morchella sextelata, while isolates from sample C matched Morchella eximia. […] A | Anglamark supermarket (Albertslund, Denmark) | Morchella conica | Bosnia and Herzegovina […] B | BonneBouffe.co.uk (Ashford, UK) | Morchella conica and/or esculenta | France […] D | Vigorous mountains/Zhejiang Baixing Food Company (Lishui City, China) | Not provided | China",
+      "agrees": true
+    }
+  }
+}

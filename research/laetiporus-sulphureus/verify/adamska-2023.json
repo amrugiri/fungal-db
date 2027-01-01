@@ -1,0 +1,25 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10093887/fullTextXML",
+  "sets": {},
+  "facts": {
+    "adamska-2023/reactions": {
+      "found": true,
+      "value": "Mild indigestion may occasionally follow eating the fruiting bodies. Other reactions are reported very rarely: allergy, hives, dizziness, intestinal cramps, muscle spasms, vomiting, weakness or anaphylactic shock. Material: fruiting bodies.",
+      "quote": "Occasionally, mild indigestion may occur after ingestion of L. sulphureus fruiting bodies [2,119,120,121], while other reactions have been reported very rarely: allergy, hives, dizziness, intestinal cramps, muscle spasms, vomiting, weakness or anaphylactic shock [119].",
+      "agrees": true
+    },
+    "adamska-2023/cooking": {
+      "found": true,
+      "value": "Poisoning symptoms have been associated with eating the mushroom raw or undercooked. The review cites advice to pre-scald or cook it briefly (2 min) and then heat it properly, and the need for long cooking, which helps digestion. Material: raw or undercooked mushroom.",
+      "quote": "However, the symptoms of poisoning have been associated with the consumption of raw or undercooked mushroom [2]. Hence, Szczepkowski [63] recommended pre-scalding or short (2 min) cooking of these mushrooms, and then proper thermal processing, and Mortimer et al. [7] drew attention to the need for long thermal treatment (cooking), which greatly facilitates their digestion.",
+      "agrees": true
+    },
+    "adamska-2023/conifers": {
+      "found": true,
+      "value": "Only fruiting bodies growing on deciduous trees should be collected; collection from conifers such as yew should be avoided, because the literature says those fruiting bodies may contain toxins present in the trees. Material: fruiting bodies.",
+      "quote": "The origin of the fruiting bodies is very important: only those that grow on deciduous trees should be collected, and collection from conifers, such as yew (Taxus), should be avoided. In the literature, one can find information that fruiting bodies of L. sulphureus collected from conifers may contain toxins present in these trees (Evans 1996 after [2,122,123]).",
+      "agrees": true
+    }
+  }
+}

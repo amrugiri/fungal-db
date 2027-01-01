@@ -1,0 +1,67 @@
+{
+ "source": {
+  "id": "perez-lopez-2012",
+  "kind": "journal",
+  "authors": "Pérez-López A, Villaseñor-Perea CA, Espinosa Solares T, Ortega-Herrera C, Reyes-Vigil M",
+  "year": 2012,
+  "title": "Caracterización física, geométrica y mecánica de huitlacoche (Ustilago maydis (D.C.) Corda)",
+  "venue": "Ingeniería Agrícola y Biosistemas 4(1): 41-45",
+  "doi": "10.5154/r.inagbi.2012.02.12003",
+  "url": "https://doi.org/10.5154/r.inagbi.2012.02.12003",
+  "access": "full_text",
+  "read_at": "https://revistas.chapingo.mx/inagbi/revista/articulos/r.inagbi.2012.02.12003.pdf",
+  "funding": "CONACYT; Universidad Autónoma Chapingo"
+ },
+ "sets": [
+  {
+   "id": "perez-lopez-2012/skin",
+   "kind": "texture",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "p. 43, force to pierce the skin of the gall (text and Cuadro 1)",
+   "record": {
+    "preparation": "Fresh galls on the cob, from a commercial field in Tehuacán, Puebla, bought 14 h after harvest",
+    "instrument": "Chatillon MT150L hand texture meter, cone probe",
+    "test_settings": "cone 0.7 cm at the base, 55° angle, pushed in 2 mm; three places on the surface; n = 135",
+    "comparison_samples": "none measured"
+   },
+   "rows": [
+    {
+     "key": "firmness",
+     "value": 1.4,
+     "unit": "N",
+     "sd": 0.3,
+     "quote": "La fuerza promedio necesaria para penetrar el peridio que cubre la agalla del huitlacoche es de 1.4 ± 0.3 N"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "perez-lopez-2012/cob-weight",
+   "field": "morphology",
+   "value": "A maize cob covered in huitlacoche weighed 259.7 g on average",
+   "record": {
+    "structure": "cob covered in galls"
+   },
+   "quote": "El peso promedio de las mazorcas estudiadas fue de 259.7 g (C.V. = 32.5 %).",
+   "locator": "Resultados, p. 43"
+  },
+  {
+   "id": "perez-lopez-2012/cob-length",
+   "field": "morphology",
+   "value": "A cob covered in huitlacoche was 126.4 mm long on average",
+   "record": {
+    "structure": "cob covered in galls"
+   },
+   "quote": "Longitud de mazorca (l), mm 135 126.4 26.5",
+   "locator": "Cuadro 1, p. 43"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Peridium lightness L*",
+   "why": "The text prints 40.4 and the table 4.4."
+  }
+ ]
+}

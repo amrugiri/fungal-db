@@ -1,0 +1,54 @@
+{
+ "source": {
+  "id": "adamska-2023",
+  "kind": "review",
+  "authors": "Adamska I",
+  "year": 2023,
+  "title": "The Possibility of Using Sulphur Shelf Fungus (Laetiporus sulphureus) in the Food Industry and in Medicine—A Review",
+  "venue": "Foods 12(7):1539",
+  "doi": "10.3390/foods12071539",
+  "url": "https://doi.org/10.3390/foods12071539",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10093887/fullTextXML",
+  "funding": "This research received no external funding."
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "adamska-2023/reactions",
+   "field": "safety_note",
+   "value": "Mild indigestion can follow eating it; allergy, hives, dizziness, cramps, vomiting and anaphylactic shock have been reported very rarely",
+   "record": {
+    "material": "fruiting_body"
+   },
+   "quote": "Occasionally, mild indigestion may occur after ingestion of L. sulphureus fruiting bodies [2,119,120,121], while other reactions have been reported very rarely: allergy, hives, dizziness, intestinal cramps, muscle spasms, vomiting, weakness or anaphylactic shock [119].",
+   "locator": "Section on safety, paragraph beginning \"Occasionally, mild indigestion\""
+  },
+  {
+   "id": "adamska-2023/cooking",
+   "field": "safety_note",
+   "value": "Poisoning symptoms have been linked to eating it raw or undercooked",
+   "record": {
+    "material": "fruiting_body, raw or undercooked"
+   },
+   "quote": "However, the symptoms of poisoning have been associated with the consumption of raw or undercooked mushroom [2].",
+   "locator": "Section on safety, paragraph beginning \"Occasionally, mild indigestion\""
+  },
+  {
+   "id": "adamska-2023/conifers",
+   "field": "safety_note",
+   "value": "The review advises against picking it from conifers such as yew, because it may hold toxins from the tree",
+   "record": {
+    "material": "fruiting_body"
+   },
+   "quote": "only those that grow on deciduous trees should be collected, and collection from conifers, such as yew (Taxus), should be avoided. In the literature, one can find information that fruiting bodies of L. sulphureus collected from conifers may contain toxins present in these trees",
+   "locator": "Section on safety, paragraph beginning \"Occasionally, mild indigestion\""
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Protein, digestible protein (86.1%) and mineral ranges",
+   "why": "They repeat other papers' measurements; the originals could not be opened."
+  }
+ ]
+}

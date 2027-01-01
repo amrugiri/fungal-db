@@ -1,0 +1,44 @@
+{
+  "reader": "verifier (blind second reading)",
+  "read_at": "https://revistas.chapingo.mx/inagbi/revista/articulos/r.inagbi.2012.02.12003.pdf",
+  "sets": {
+    "perez-lopez-2012/skin": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Fresh maize cobs fully covered with huitlacoche galls, bought at the Central de Abasto, Mexico City, harvested 14 h before purchase; the peridium of the gall pierced",
+        "instrument": "Chatillon MT150L manual texture meter with a conical tip, 0.7 cm at the base, 55° angle",
+        "test_settings": "penetration to 2 mm at three places on the surface, mean reported; n = 135",
+        "comparison_samples": "none measured; literature values for mango, mamey sapote and Mexican plum are cited"
+      },
+      "rows": {
+        "firmness": {
+          "value": 1.4,
+          "unit": "N",
+          "sd": 0.3,
+          "quote": "La fuerza promedio necesaria para penetrar el peridio que cubre la agalla del huitlacoche es de 1.4 ± 0.3 N (Tabla 1). Cuadro 1: Firmeza del peridio, N | 135 | 1.4 | C.V. 21.4"
+        }
+      }
+    }
+  },
+  "facts": {
+    "perez-lopez-2012/cob-weight": {
+      "found": true,
+      "value": "Mean weight of a cob with huitlacoche 259.7 g (C.V. 32.5 %, n = 45)",
+      "quote": "El peso promedio de las mazorcas estudiadas fue de 259.7 g (C.V. = 32.5 %).",
+      "record": {
+        "structure": "maize cob covered with huitlacoche galls"
+      },
+      "agrees": true
+    },
+    "perez-lopez-2012/cob-length": {
+      "found": true,
+      "value": "Mean length of a cob with huitlacoche 126.4 mm (C.V. 26.5 %, n = 135)",
+      "quote": "Longitud de mazorca (l), mm 135 126.4 26.5",
+      "record": {
+        "structure": "maize cob covered with huitlacoche galls"
+      },
+      "agrees": true
+    }
+  }
+}

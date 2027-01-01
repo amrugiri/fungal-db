@@ -1,0 +1,25 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://api.gbif.org/v1/species/9072021",
+  "sets": {},
+  "facts": {
+    "gbif-laetiporus-2027/name": {
+      "found": true,
+      "value": "Laetiporus sulphureus (Bull.) Murrill, status ACCEPTED; authority (Bull.) Murrill",
+      "quote": "\"scientificName\":\"Laetiporus sulphureus (Bull.) Murrill\" ... \"taxonomicStatus\":\"ACCEPTED\"",
+      "agrees": true
+    },
+    "gbif-laetiporus-2027/lineage": {
+      "found": true,
+      "value": "Fungi, Basidiomycota, Agaricomycetes, Polyporales, Laetiporaceae, Laetiporus; the record's rank is species",
+      "quote": "\"kingdom\":\"Fungi\",\"phylum\":\"Basidiomycota\",\"order\":\"Polyporales\",\"family\":\"Laetiporaceae\",\"genus\":\"Laetiporus\" ... \"class\":\"Agaricomycetes\"",
+      "agrees": true
+    },
+    "gbif-laetiporus-2027/basionym": {
+      "found": true,
+      "value": "Boletus sulphureus Bull.",
+      "quote": "\"basionym\":\"Boletus sulphureus Bull.\"",
+      "agrees": true
+    }
+  }
+}

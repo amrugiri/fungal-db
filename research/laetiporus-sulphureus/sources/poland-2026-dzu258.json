@@ -1,0 +1,47 @@
+{
+ "source": {
+  "id": "poland-2026-dzu258",
+  "kind": "regulatory",
+  "authors": "Minister Zdrowia (Minister of Health, Poland)",
+  "year": 2026,
+  "title": "Obwieszczenie Ministra Zdrowia z dnia 13 lutego 2026 r. w sprawie ogłoszenia jednolitego tekstu rozporządzenia Ministra Zdrowia w sprawie grzybów dopuszczonych do obrotu lub produkcji przetworów grzybowych, środków spożywczych zawierających grzyby oraz uprawnień klasyfikatora grzybów i grzyboznawcy",
+  "venue": "Dziennik Ustaw 2026, poz. 258",
+  "doi": null,
+  "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/258",
+  "access": "full_text",
+  "read_at": "https://api.sejm.gov.pl/eli/acts/DU/2026/258/text.pdf",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "poland-2026-dzu258/listed",
+   "field": "approval",
+   "value": "On the Polish list of mushrooms allowed for sale and for making mushroom products and foods with mushrooms",
+   "record": {
+    "jurisdiction": "Poland",
+    "identifier": "Dz.U. 2026 poz. 258, Annex 1, no. 72",
+    "date": "2026-03-03 (consolidated text published)",
+    "outcome_words": "Wykaz grzybów dopuszczonych do obrotu lub produkcji przetworów grzybowych oraz środków spożywczych zawierających grzyby",
+    "strain_or_product": "Laetiporus sulphureus (Bull.) Murrill, the mushroom"
+   },
+   "quote": "Wykaz grzybów dopuszczonych do obrotu lub produkcji przetworów grzybowych oraz środków spożywczych zawierających grzyby określa załącznik nr 1 do rozporządzenia. [...] 72) żółciak siarkowy – Laetiporus sulphureus (Bull.) Murrill.",
+   "locator": "§ 2(1), page 2, and Annex 1, no. 72, page 7"
+  },
+  {
+   "id": "poland-2026-dzu258/wild-sale",
+   "field": "regulatory_note",
+   "value": "In Poland, wild mushrooms may be offered to consumers only in shops or at markets, and only with a certificate",
+   "record": {
+    "jurisdiction": "Poland",
+    "identifier": "Dz.U. 2026 poz. 258, § 4(1)",
+    "date": "2026-03-03 (consolidated text published)",
+    "outcome_words": "wyłącznie w placówkach handlowych lub na targowiskach; pod warunkiem uzyskania atestu na grzyby świeże lub atestu na grzyby suszone",
+    "strain_or_product": "mushrooms that grow wild, fresh or dried; no species is named here"
+   },
+   "quote": "mogą być oferowane konsumentowi finalnemu: 1) wyłącznie w placówkach handlowych lub na targowiskach; 2) pod warunkiem uzyskania atestu na grzyby świeże lub atestu na grzyby suszone.",
+   "locator": "§ 4(1), page 2"
+  }
+ ],
+ "rejected": []
+}

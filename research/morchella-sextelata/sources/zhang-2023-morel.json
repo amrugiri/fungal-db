@@ -1,0 +1,41 @@
+{
+ "source": {
+  "id": "zhang-2023-morel",
+  "kind": "journal",
+  "authors": "Zhang Y, Li X, Zhao Z, E H, Fan T, Dong H, He X, Zhao X, Tang L, Zhou C",
+  "year": 2023,
+  "title": "Comprehensive investigation on non-volatile and volatile flavor compounds in the Morchella sextelata and Morchella importuna by UPLC-MS/MS and GC × GC-TOF-MS",
+  "venue": "Food Chemistry: X",
+  "doi": "10.1016/j.fochx.2023.100961",
+  "url": "https://doi.org/10.1016/j.fochx.2023.100961",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10740039/fullTextXML",
+  "funding": "National Key Research and Development Program of China (2022YFF0606800)"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "zhang-2023-morel/octenol",
+   "field": "aroma_compound",
+   "value": "1-Octen-3-ol, the typical mushroom smell: 914.9 μg/kg in freeze-dried M. sextelata, against 2478.3 μg/kg in M. importuna",
+   "record": {
+    "material": "Freeze-dried mushroom powder",
+    "method": "GC × GC-TOF-MS"
+   },
+   "quote": "5 | alcohols | 1-octen-3-ol | 1430 | 1430 | 2478.3 ± 306.5 | 914.9 ± 113.2 | mushroom earthy green oily fungal raw chicken | 1d | 2478.3 ± 306.5 | 914.9 ± 113.2",
+   "locator": "Table 1, row 5"
+  },
+  {
+   "id": "zhang-2023-morel/milder",
+   "field": "flavour",
+   "value": "Judged by its compounds, M. sextelata has a weaker mushroom flavour and is less sweet than M. importuna, the other main farmed morel",
+   "record": {
+    "material": "Freeze-dried mushroom powder",
+    "how_judged": "Worked out from measured compounds"
+   },
+   "quote": "The results indicated that M. importuna had a sweeter flavor than M. sextelata. The former posed more prominent mushroom flavor than the latter based on the correlation analysis of the metabolites.",
+   "locator": "Abstract"
+  }
+ ],
+ "rejected": []
+}

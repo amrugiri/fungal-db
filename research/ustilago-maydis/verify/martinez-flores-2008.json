@@ -1,0 +1,68 @@
+{
+  "reader": "verifier (blind second reading)",
+  "read_at": "https://revistas.chapingo.mx/horticultura/revista/articulos/rchshXIV298.pdf",
+  "sets": {
+    "martinez-flores-2008/essential-share": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "Huitlacoche galls bought at the Central de Abasto de Iztapalapa, Mexico City, from spontaneously infected maize, cut from the cob, frozen in liquid nitrogen and freeze-dried",
+        "hydrolysis_method": "not stated (amino acids by ion exchange chromatography)"
+      },
+      "rows": {
+        "lysine": {
+          "value": 27.2,
+          "unit": "% of total essential amino acids",
+          "quote": "Los aminoácidos esenciales presentes en mayor cantidad fueron la lisina, fenilalanina y leucina con 27.2, 20.6 y 15.5 % del total de los aminoácidos esenciales, respectivamente."
+        },
+        "phenylalanine": {
+          "value": 20.6,
+          "unit": "% of total essential amino acids",
+          "quote": "Los aminoácidos esenciales presentes en mayor cantidad fueron la lisina, fenilalanina y leucina con 27.2, 20.6 y 15.5 % del total de los aminoácidos esenciales, respectivamente."
+        },
+        "leucine": {
+          "value": 15.5,
+          "unit": "% of total essential amino acids",
+          "quote": "Los aminoácidos esenciales presentes en mayor cantidad fueron la lisina, fenilalanina y leucina con 27.2, 20.6 y 15.5 % del total de los aminoácidos esenciales, respectivamente."
+        }
+      }
+    },
+    "martinez-flores-2008/total-share": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "Huitlacoche galls bought at the Central de Abasto de Iztapalapa, Mexico City, from spontaneously infected maize, cut from the cob, frozen in liquid nitrogen and freeze-dried",
+        "hydrolysis_method": "not stated (amino acids by ion exchange chromatography)"
+      },
+      "rows": {
+        "total_essential": {
+          "value": 37.8,
+          "unit": "% of total amino acids",
+          "quote": "el huitlacoche contiene 18 aminoácidos; destacando la presencia de todos los esenciales que representaron el 37.8 % del total"
+        }
+      }
+    }
+  },
+  "facts": {
+    "martinez-flores-2008/cold-storage": {
+      "found": true,
+      "value": "After 11 days of cold storage, weight loss was greatest in cut galls at 10 °C (78.9%) and least in huitlacoche left on the cob at 3 °C (13.1%)",
+      "quote": "la mayor pérdida de peso ocurrió con 10 °C en el huitlacoche desgranado (78.9 %) y la menor con 3 °C con el huitlacoche entero (13.1 %).",
+      "record": {
+        "form": "fresh galls, whole on the cob or cut off",
+        "process": "storage for 11 days at room temperature, 3 and 10 °C"
+      },
+      "agrees": true
+    },
+    "martinez-flores-2008/shelf-life": {
+      "found": true,
+      "value": "Highly perishable; eaten fresh almost at once after harvest because of its short useful life of two or three days",
+      "quote": "se consume fresco y en forma casi inmediata a su recolección o cosecha, debido a su corta vida útil (dos o tres días)",
+      "record": {
+        "form": "fresh huitlacoche",
+        "process": "eaten fresh almost immediately after harvest"
+      },
+      "agrees": true
+    }
+  }
+}

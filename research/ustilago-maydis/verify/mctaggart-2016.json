@@ -1,0 +1,24 @@
+{
+  "reader": "verifier (blind second reading)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5159601/fullTextXML",
+  "sets": {},
+  "facts": {
+    "mctaggart-2016/mycosarcoma": {
+      "found": true,
+      "value": "Mycosarcoma maydis; the authors suggest the scientific community adopts Brefeld's combination in Mycosarcoma",
+      "quote": "We suggest the scientific community adopts the taxonomy proposed by Brefeld (1912) and summarized here, to ensure classification reflects evolution.",
+      "agrees": true
+    },
+    "mctaggart-2016/neotype": {
+      "found": true,
+      "value": "DSM 14603, designated here as the neotype of the species; a strain with a published genome sequence",
+      "quote": "A specimen of Ustilago maydis that has had its genome sequenced is designated as a neotype for this species. … (DSM 14603 — neotype designated here, MBT374099)",
+      "record": {
+        "collection": "DSM",
+        "number": "14603",
+        "used_for": "neotype (name-bearing type) of the species; strain with a published genome sequence"
+      },
+      "agrees": true
+    }
+  }
+}

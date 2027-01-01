@@ -1,0 +1,17 @@
+{
+  "id": "gbif-laetiporus-2027",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "https://api.gbif.org/v1/species/9072021 resolves (HTTP 200): Laetiporus sulphureus (Bull.) Murrill, rank SPECIES, status ACCEPTED, family Laetiporaceae, published in (1920) Mycologia 12(1): 11. Dataset: GBIF Backbone Taxonomy, dataset record modified 2026-12-25.",
+    "The record's year 2027 is the access year. The backbone was last crawled for this name on 2023-08-22, so the name record is not from 2027.",
+    "Taxonomy database, not peer reviewed."
+  ]
+}

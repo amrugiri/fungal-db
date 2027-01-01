@@ -1,0 +1,322 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11803174/fullTextXML",
+  "sets": {
+    "liao-2025-morel/fresh-texture": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "fresh, stored at 3–5 °C",
+        "instrument": "texture analyzer (Surface Measurement Systems Ltd., UK), round 36-mm-diameter SMS P/75R probe",
+        "test_settings": "compression and upward velocity 5 mm/s, compression interval 5 s, deformation 50 %, three tests",
+        "comparison_samples": "fresh, hot-air dried, hot-air combined microwave vacuum dried, vacuum freeze dried and naturally dried M. sextelata"
+      },
+      "rows": {
+        "hardness": {
+          "value": 1483.7,
+          "unit": "g",
+          "sd": 34.51,
+          "quote": "Hardness/g | FS: 1483.7 ± 34.51"
+        },
+        "chewiness": {
+          "value": 716.5,
+          "unit": "g",
+          "sd": 41.37,
+          "quote": "Chewiness/g | FS: 716.5 ± 41.37"
+        },
+        "springiness": {
+          "value": 0.917,
+          "unit": "mm",
+          "sd": 0.06,
+          "quote": "Springiness/mm | FS: 0.917 ± 0.06"
+        }
+      }
+    },
+    "liao-2025-morel/fresh-taste": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "method": "sugars by ion chromatography; organic acids by UPLC with high-resolution mass spectrometry; free amino acids extracted in 0.1 mol/L HCl (Biochrom analyser); 5′-nucleotides by HPLC at 254 nm; EUC calculated after Yamaguchi et al., 1971"
+      },
+      "rows": {
+        "aspartic_acid": {
+          "value": 1.29,
+          "unit": "mg/g",
+          "sd": 0.34,
+          "quote": "Aspartic acid | FS: 1.29 ± 0.34"
+        },
+        "glutamic_acid": {
+          "value": 3.9,
+          "unit": "mg/g",
+          "sd": 0.38,
+          "quote": "Glutamic acid | FS: 3.90 ± 0.38"
+        },
+        "alanine": {
+          "value": 5.93,
+          "unit": "mg/g",
+          "sd": 1.85,
+          "quote": "Alanine | FS: 5.93 ± 1.85"
+        },
+        "total_free_amino_acids": {
+          "value": 55.7,
+          "unit": "mg/g",
+          "sd": 8.78,
+          "quote": "Free amino acids, Total | FS: 55.70 ± 8.78"
+        },
+        "gmp": {
+          "value": 3.96,
+          "unit": "mg/g",
+          "sd": 0.14,
+          "quote": "5’-GMP | FS: 3.96 ± 0.14"
+        },
+        "imp": {
+          "value": 1.01,
+          "unit": "mg/g",
+          "sd": 0.09,
+          "quote": "5’-IMP | FS: 1.01 ± 0.09"
+        },
+        "amp": {
+          "value": 0.07,
+          "unit": "mg/g",
+          "sd": 0.01,
+          "quote": "5’-AMP | FS: 0.07 ± 0.01"
+        },
+        "trehalose": {
+          "value": 345.99,
+          "unit": "mg/g",
+          "sd": 21.6,
+          "quote": "Trehalose | FS: 345.99 ± 21.6"
+        },
+        "malic_acid": {
+          "value": 1.53,
+          "unit": "mg/g",
+          "sd": 0.05,
+          "quote": "Malic acid | FS: 1.53 ± 0.05"
+        },
+        "citric_acid": {
+          "value": 1.3,
+          "unit": "mg/g",
+          "sd": 0.02,
+          "quote": "Citric acid | FS: 1.3 ± 0.02"
+        },
+        "equivalent_umami_concentration": {
+          "value": 496.51,
+          "unit": "g MSG/100 g",
+          "sd": 32.47,
+          "quote": "EUC (g MSG/100 g) | FS: 496.51 ± 32.47"
+        }
+      }
+    },
+    "liao-2025-morel/hot-air-dried-texture": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "hot-air dried at 55 °C for ∼6 h, moisture below 12 %",
+        "instrument": "texture analyzer (Surface Measurement Systems Ltd., UK), round 36-mm-diameter SMS P/75R probe",
+        "test_settings": "compression and upward velocity 5 mm/s, compression interval 5 s, deformation 50 %, three tests",
+        "comparison_samples": "fresh, hot-air dried, hot-air combined microwave vacuum dried, vacuum freeze dried and naturally dried M. sextelata"
+      },
+      "rows": {
+        "hardness": {
+          "value": 2584.6,
+          "unit": "g",
+          "sd": 248.92,
+          "quote": "Hardness/g | HAD: 2584.6 ± 248.92"
+        },
+        "chewiness": {
+          "value": 837.1,
+          "unit": "g",
+          "sd": 127.42,
+          "quote": "Chewiness/g | HAD: 837.1 ± 127.42"
+        },
+        "springiness": {
+          "value": 0.779,
+          "unit": "mm",
+          "sd": 0.02,
+          "quote": "Springiness/mm | HAD: 0.779 ± 0.02"
+        }
+      }
+    },
+    "liao-2025-morel/hot-air-dried-taste": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "method": "sugars by ion chromatography; organic acids by UPLC with high-resolution mass spectrometry; free amino acids extracted in 0.1 mol/L HCl (Biochrom analyser); 5′-nucleotides by HPLC at 254 nm; EUC calculated after Yamaguchi et al., 1971"
+      },
+      "rows": {
+        "aspartic_acid": {
+          "value": 3.82,
+          "unit": "mg/g",
+          "sd": 0.59,
+          "quote": "Aspartic acid | HAD: 3.82 ± 0.59"
+        },
+        "glutamic_acid": {
+          "value": 8.58,
+          "unit": "mg/g",
+          "sd": 0.81,
+          "quote": "Glutamic acid | HAD: 8.58 ± 0.81"
+        },
+        "alanine": {
+          "value": 4.25,
+          "unit": "mg/g",
+          "sd": 1.36,
+          "quote": "Alanine | HAD: 4.25 ± 1.36"
+        },
+        "total_free_amino_acids": {
+          "value": 53.61,
+          "unit": "mg/g",
+          "sd": 8.35,
+          "quote": "Free amino acids, Total | HAD: 53.61 ± 8.35"
+        },
+        "gmp": {
+          "value": 2.98,
+          "unit": "mg/g",
+          "sd": 0.08,
+          "quote": "5’-GMP | HAD: 2.98 ± 0.08"
+        },
+        "imp": {
+          "value": 1.34,
+          "unit": "mg/g",
+          "sd": 0.13,
+          "quote": "5’-IMP | HAD: 1.34 ± 0.13"
+        },
+        "amp": {
+          "value": 0.45,
+          "unit": "mg/g",
+          "sd": 0.04,
+          "quote": "5’-AMP | HAD: 0.45 ± 0.04"
+        },
+        "trehalose": {
+          "value": 223.44,
+          "unit": "mg/g",
+          "sd": 17.6,
+          "quote": "Trehalose | HAD: 223.44 ± 17.6"
+        },
+        "malic_acid": {
+          "value": 17.49,
+          "unit": "mg/g",
+          "sd": 0.44,
+          "quote": "Malic acid | HAD: 17.49 ± 0.44"
+        },
+        "citric_acid": {
+          "value": 9.05,
+          "unit": "mg/g",
+          "sd": 0.21,
+          "quote": "Citric acid | HAD: 9.05 ± 0.21"
+        },
+        "equivalent_umami_concentration": {
+          "value": 894.33,
+          "unit": "g MSG/100 g",
+          "sd": 64.25,
+          "quote": "EUC (g MSG/100 g) | HAD: 894.33 ± 64.25"
+        }
+      }
+    },
+    "liao-2025-morel/freeze-dried-texture": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "vacuum freeze dried (−20 °C for 8 h, then −30 °C for 2 h, 10 Pa), moisture below 12 %",
+        "instrument": "texture analyzer (Surface Measurement Systems Ltd., UK), round 36-mm-diameter SMS P/75R probe",
+        "test_settings": "compression and upward velocity 5 mm/s, compression interval 5 s, deformation 50 %, three tests",
+        "comparison_samples": "fresh, hot-air dried, hot-air combined microwave vacuum dried, vacuum freeze dried and naturally dried M. sextelata"
+      },
+      "rows": {
+        "hardness": {
+          "value": 1659.4,
+          "unit": "g",
+          "sd": 96.47,
+          "quote": "Hardness/g | VFD: 1659.4 ± 96.47"
+        },
+        "chewiness": {
+          "value": 744.8,
+          "unit": "g",
+          "sd": 52.3,
+          "quote": "Chewiness/g | VFD: 744.8 ± 52.30"
+        },
+        "springiness": {
+          "value": 0.885,
+          "unit": "mm",
+          "sd": 0.13,
+          "quote": "Springiness/mm | VFD: 0.885 ± 0.13"
+        }
+      }
+    },
+    "liao-2025-morel/freeze-dried-taste": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "method": "sugars by ion chromatography; organic acids by UPLC with high-resolution mass spectrometry; free amino acids extracted in 0.1 mol/L HCl (Biochrom analyser); 5′-nucleotides by HPLC at 254 nm; EUC calculated after Yamaguchi et al., 1971"
+      },
+      "rows": {
+        "aspartic_acid": {
+          "value": 5.25,
+          "unit": "mg/g",
+          "sd": 0.63,
+          "quote": "Aspartic acid | VFD: 5.25 ± 0.63"
+        },
+        "glutamic_acid": {
+          "value": 9.91,
+          "unit": "mg/g",
+          "sd": 0.73,
+          "quote": "Glutamic acid | VFD: 9.91 ± 0.73"
+        },
+        "alanine": {
+          "value": 4.87,
+          "unit": "mg/g",
+          "sd": 1.75,
+          "quote": "Alanine | VFD: 4.87 ± 1.75"
+        },
+        "total_free_amino_acids": {
+          "value": 57.62,
+          "unit": "mg/g",
+          "sd": 9.48,
+          "quote": "Free amino acids, Total | VFD: 57.62 ± 9.48"
+        },
+        "gmp": {
+          "value": 2.37,
+          "unit": "mg/g",
+          "sd": 0.05,
+          "quote": "5’-GMP | VFD: 2.37 ± 0.05"
+        },
+        "imp": {
+          "value": 4.08,
+          "unit": "mg/g",
+          "sd": 0.32,
+          "quote": "5’-IMP | VFD: 4.08 ± 0.32"
+        },
+        "amp": {
+          "value": 0.37,
+          "unit": "mg/g",
+          "sd": 0.05,
+          "quote": "5’-AMP | VFD: 0.37 ± 0.05"
+        },
+        "trehalose": {
+          "value": 340.79,
+          "unit": "mg/g",
+          "sd": 22.4,
+          "quote": "Trehalose | VFD: 340.79 ± 22.4"
+        },
+        "malic_acid": {
+          "value": 14.92,
+          "unit": "mg/g",
+          "sd": 0.39,
+          "quote": "Malic acid | VFD: 14.92 ± 0.39"
+        },
+        "citric_acid": {
+          "value": 7.11,
+          "unit": "mg/g",
+          "sd": 0.18,
+          "quote": "Citric acid | VFD: 7.11 ± 0.18"
+        },
+        "equivalent_umami_concentration": {
+          "value": 1198.39,
+          "unit": "g MSG/100 g",
+          "sd": 93.47,
+          "quote": "EUC (g MSG/100 g) | VFD: 1198.39 ± 93.47"
+        }
+      }
+    }
+  },
+  "facts": {}
+}

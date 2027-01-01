@@ -1,0 +1,18 @@
+{
+  "id": "mycoboutique-morels",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": false
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Page opened at the recorded URL. Title 'Dried Cultivated Morels'; Description says 'Origin : China International name : Morchella sextelata'. Price 17.00$, sizes 30 g, 100 g, 1 kg.",
+    "The page gives a species name only: no strain, batch, date or analysis. It matches the record's fact as a product, not as a specific strain.",
+    "Year 2027 in the record is the read date; the page shows no date. Marked year false for that reason only.",
+    "Seller's product page, not peer-reviewed."
+  ]
+}

@@ -1,0 +1,53 @@
+{
+ "source": {
+  "id": "suastegui-cruz-2024",
+  "kind": "journal",
+  "authors": "Suastegui-Cruz S, Martínez-Carrera D, Sánchez M, Bonilla M, Castillo I, Morales A, Fernández N, Petlacalco B, Martínez W",
+  "year": 2024,
+  "title": "Integration of the Controlled Production of Huitlacoche (Ustilago maydis + Zea mays) in the Traditional Milpa System from Guerrero, Mexico",
+  "venue": "Sustainability 16(23): 10666",
+  "doi": "10.3390/su162310666",
+  "url": "https://doi.org/10.3390/su162310666",
+  "access": "full_text",
+  "read_at": "https://www.mdpi.com/2071-1050/16/23/10666",
+  "funding": "CONAHCYT, project FORDECYT-273647"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "suastegui-cruz-2024/yield",
+   "field": "production",
+   "value": "Grown on maize in a traditional field in Guerrero, Mexico: 147.42 g of galls per plant, an estimated 7.45 t/ha",
+   "record": {
+    "form": "fresh galls on maize cobs",
+    "process": "field-grown maize inoculated on the young cobs"
+   },
+   "quote": "obtaining gross yields of 147.42 g/plant and an estimated productivity of 7.45 t/ha.",
+   "locator": "Discussion"
+  },
+  {
+   "id": "suastegui-cruz-2024/timing",
+   "field": "production",
+   "value": "Galls appeared 20 days after the young cobs were inoculated",
+   "record": {
+    "form": "fresh galls on maize cobs",
+    "process": "field-grown maize inoculated on the young cobs"
+   },
+   "quote": "The characteristic galls induced by Ustilago maydis appeared 20 days after inoculation",
+   "locator": "Results, first paragraph on galls"
+  },
+  {
+   "id": "suastegui-cruz-2024/strains",
+   "field": "strain",
+   "value": "CP-436 and CP-437, the two compatible strains used together to grow huitlacoche on maize",
+   "record": {
+    "collection": "P-ICTI-1 Platform for Genetic Resources, Centre of Biotechnology for Medicinal, Functional and Edible Mushrooms (CB-HCFM), Mexico",
+    "number": "CP-436 and CP-437",
+    "used_for": "growing huitlacoche on maize"
+   },
+   "quote": "corresponding to compatible strains CP-436 and CP-437, deposited at the P-ICTI-1 Platform for Genetic Resources from the Centre of Biotechnology for Medicinal, Functional and Edible Mushrooms (CB-HCFM)",
+   "locator": "Section 2.1, inoculation"
+  }
+ ],
+ "rejected": []
+}

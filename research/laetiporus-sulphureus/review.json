@@ -1,0 +1,89 @@
+{
+  "rejected": {
+    "novakovic-2025/amino#cysteine": "The paper lists cysteine as the most abundant amino acid, about 14% of the total, which is not believable: the acid hydrolysis it describes normally destroys much of the cysteine, and it mentions no step to protect it.",
+    "novakovic-2025/minerals#iron": "The printed 0.09 mg/kg is more than a thousand times below the 129 mg/kg in another paper on this page and far below the 28 to 362 mg/kg that paper lists from earlier studies, so the unit or the number is probably a mistake."
+  },
+  "cautions": {
+    "petrovic-2014/wild": {
+      "note": "One wild sample from Serbia; carbohydrate is what was left over after the other parts were measured, so it includes fibre, and the energy figure counts that fibre as if it were fully digested."
+    },
+    "novakovic-2025/amino": {
+      "note": "Do not work out a protein score from this list: tryptophan is not reported, the paper's cysteine figure was too high to believe and is left out, and it is one wild sample from Serbia."
+    },
+    "novakovic-2025/minerals": {
+      "note": "One wild sample from Serbia; its calcium is more than seven times that of mushrooms from a city park in Poland, so test your own supply."
+    },
+    "novakovic-2025/sausage": {
+      "note": "A meat sausage with a trace of mushroom extract as a preservative, not a mushroom protein food, and the paper's text and table disagree on whether the drop in fat oxidation is significant.",
+      "ladder": false
+    },
+    "mleczek-2021/minerals": {
+      "note": "Nine wild mushrooms from one city park in Poland; a wild sample from Serbia had more than seven times as much calcium, so test your own supply."
+    },
+    "mleczek-2021/metals": {
+      "note": "Nine wild mushrooms from one city park, and the paper does not compare the amounts with a food limit, so this does not show whether mushrooms from elsewhere are within the rules."
+    },
+    "appleton-1988/case": {
+      "note": "One child in 1987; a sister saw her eat the mushroom, the paper does not say how it was identified, and North America has several closely related species."
+    },
+    "adamska-2023/reactions": {
+      "note": "A review repeating earlier publications; it gives no number of cases and does not say how the mushrooms had been cooked."
+    },
+    "adamska-2023/cooking": {
+      "note": "A review repeating one earlier publication; it gives no number of cases and no tested cooking time or temperature that makes the mushroom safe."
+    },
+    "adamska-2023/conifers": {
+      "note": "A review repeating earlier publications; it names no toxin and gives no measurements."
+    },
+    "poland-2026-dzu258/listed": {
+      "note": "This is a general list for the mushroom, not a safety assessment or a permit for a product; the same regulation does not name this species among those that may be sold dried or as powder, and it does not mention mycelium."
+    },
+    "pleszczynska-2013/yield": {
+      "note": "The mushrooms broke off under their own weight, so the authors could not work out the yield that is really possible."
+    },
+    "bergmann-2022/biomass": {
+      "note": "Grown in laboratory flasks to make a colour, not food; the paper did not measure protein or taste."
+    },
+    "dsm-11211/strain": {
+      "note": "The catalogue does not say whether the strain is suitable for food; a 2022 paper used it to make a colour."
+    },
+    "song-2017-laetiporus/clades": {
+      "note": "The nutrition papers on this page do not say which of these groups their mushrooms belong to."
+    },
+    "park-2026-laetiporus/korea": {
+      "note": "Older food studies from Korea that use the name L. sulphureus may therefore describe another species."
+    },
+    "wright-2022-laetiporus/spores": {
+      "note": "The authors took these sizes from an earlier publication and did not measure them."
+    },
+    "wright-2022-laetiporus/pores": {
+      "note": "Some North American mushrooms under this name have a white underside instead."
+    }
+  },
+  "notes": [
+    "MATERIAL, novakovic-2025: settled as the whole dried mushroom. The heading of section 3.1 and the abstract speak of the extract, but section 2.6 hydrolyses 'the mushroom samples', section 2.8 ashes 'the samples' by a method for mushroom matrices, and the protein profile uses lyophilized powder. Only the phenolics are said to be measured in the ethanolic extract. Potassium (21.5 mg/g) and zinc (58.3 mg/kg) also match the whole mushrooms of mleczek-2021 (20,700 and 57.9 mg/kg). The paper never states the material in the table titles, so this is a judgement.",
+    "novakovic-2025/amino, cysteine: rejected alone. It is 26.8 of 185.5 mg/g. The methods give only 'acid hydrolysis', with no oxidation or other protection of cysteine, and one fluorescence setting (340/450 nm). That hydrolysis destroys cysteine is general chemistry, not a statement in the paper. The paper calls its results consistent with Agafonova et al.; that paper was not opened here.",
+    "novakovic-2025/amino, fit with protein: the 17 amino acids add up to 185.5 mg/g, more than the stated protein of 14.5% (Kjeldahl, 4.38; basis not printed). Reviewer's arithmetic, not for display: after removing the water added in hydrolysis they come to about 159 mg/g, still above 145; without cysteine about 136, which fits if the 14.5% is of dry weight. So the other 16 stay. Proline was read at the same fluorescence setting, which is unusual for it; there is no second source to test it against.",
+    "novakovic-2025/minerals, iron: rejected alone. mleczek-2021 found 129 mg/kg here, 17.8 to 353 across its 21 species, and lists 28 to 362 from earlier papers on L. sulphureus. A figure of 0.09 mg/g would fit, so a unit slip is likely, but the value must not be corrected by us. Table 2 of adamska-2023 repeats some very low iron figures (0.49 to 8.69 mg/kg) from other papers, whose calcium and potassium are also very low; these look like unit or basis problems and do not rescue the value.",
+    "DISAGREEMENT, calcium: 0.62 mg/g (novakovic-2025) against 82.7 mg/kg (mleczek-2021). The higher one is believable: mleczek-2021 lists 726 to 804 mg/kg from earlier papers, so its own result is the low one. Tree, place and age may differ. Both stay. Magnesium (0.84 mg/g against 547 mg/kg) differs less; potassium and zinc agree.",
+    "novakovic-2025/sausage: 0.05 mg/kg is what the paper prints, several times, and it contrasts this with 500 to 2000 mg/kg for plant extracts. It says the dose was based on the MIC for S. aureus, but that is 0.31 mg/mL, thousands of times higher, so the unit may be wrong. Table 7 gives day 30 control 'b' and treated 'ab'; a shared letter means no significant difference, while the text says p < 0.05. Table 8 and its text disagree in the same way on day 1 bacteria. The flavour scores are only bars in Figure 2. The recipe also contains 2.2% textured soy protein and nitrite curing salt.",
+    "NAME, who checked the species: petrovic-2014 (a named mycologist, voucher Ls-610-2011) and novakovic-2025 (an experienced mycologist, voucher 12-00663), both without DNA. pleszczynska-2013 and bergmann-2022 by ITS sequencing. wright-2022 by the collector, with a whole genome from a specimen on oak in Bristol. mleczek-2021 does not say how. appleton-1988 says only 'was identified as L. sulphureus'; one author gives the Vancouver Mycological Society as affiliation. All the nutrition data are from Serbia and Poland, inside the range song-2017 gives for L. sulphureus.",
+    "NAME, groups in Europe: song-2017 places two of its three groups in Europe (Clade C and Clade E1), both with yellow pores. Clade E2, with white pores, is North American. Europe also has L. montanus on conifers, so some reports of L. sulphureus from conifers may concern that species; song-2017 also records Clade C on conifers including Taxus.",
+    "NAME, appleton-1988: British Columbia, August 1987. song-2017 lists L. conifericola, L. huroniensis, L. cincinnatus and L. gilbertsonii as separate North American species, so the mushroom may not be L. sulphureus. The fact stays because the paper prints this name and it is a safety warning; the caution says the identification is open.",
+    "appleton-1988, what it supports: one child. A piece of about 10 x 8 x 1 cm was missing from the mushroom; the vomit was not analysed; tests of the mushroom and urine for known hallucinogens were negative. The authors blame her age, the amount and eating it raw, as 'most likely'. The fact says no more than that.",
+    "adamska-2023: a review, and none of the three facts is its own finding. They are worded as reports ('have been reported', 'have been linked', 'the review advises'), which fits. It also passes on advice to scald or boil for 2 minutes and then cook properly, and elsewhere to cook for long; neither is a tested process. Its medical claims are out of scope and not recorded.",
+    "mleczek-2021/minerals, READINGS: all three readers copied the same seven numbers. The second saved the unit with a stray ^ that came from its own text converter. The third blind reading matched the paper's caption and replaced the second in verify/.",
+    "mleczek-2021: nine fruit bodies from Robinia pseudoacacia (2 in 2014, 5 in 2015, 2 in 2017), pooled by year, n = 3. The paper states an uncertainty of 20% for the whole procedure. No food limit is compared, so none is given here. For cadmium it lists 0.06 to 3.21 mg/kg and for lead 0.48 to 24.4 mg/kg from earlier papers on this species.",
+    "petrovic-2014/wild: fat, protein, ash and carbohydrate add up to 99.99, and the methods say carbohydrate is by difference and energy is 4 x (protein + carbohydrate) + 9 x fat. The paper calls the mushroom rich in protein; 15.97% with factor 4.38 does not stand out among mushrooms. adamska-2023 gives 8.6 to 21.0% across papers, without factors.",
+    "petrovic-2014/sugars-acids: no caution needed. Oxalic acid at 2.66 g per 100 g dry is high enough that a product developer may want to check it in their own material.",
+    "poland-2026-dzu258: Annex 1, no. 72, has no condition on origin, unlike many neighbours. Annex 2 lists permitted products. Blanched, frozen, stewed, pickled and sterilised mushrooms and liquid mushroom extract or concentrate may use any species in Annex 1, so it would be wrong to say that extracts are not covered; the ethanol extract of novakovic-2025 is a different thing. Dried mushrooms and powder (A.5, B.10), mushrooms in brine (A.4) and fermented mushrooms (B.4) are limited to numbered species, and 72 is not among them. B.7 allows 'other mushroom products' from any listed species, so a lawyer should settle powder. Mycelium is not mentioned. The text records no safety assessment.",
+    "poland-2026-dzu258, date: the rule is from 17 May 2011 and 2026 is the consolidated text. adamska-2023 says this species was added only in November 2022.",
+    "gbif-laetiporus-2027, SYNONYMS: its list includes Laetiporus cincinnatus and L. versisporus. song-2017 treats both as separate species, and park-2026 treats L. versisporus as separate. Do not add GBIF's synonym list to the page; only the original name Boletus sulphureus is recorded, and that is not in dispute. The family also differs: Laetiporaceae in GBIF and wright-2022, Fomitopsidaceae in song-2017 and mleczek-2021.",
+    "pleszczynska-2013/yield: biological efficiency is fresh weight of mushrooms over dry weight of substrate, as the fact says. Fruiting needed at least 30% bran and grain in the mix. The paper calls it the first report of mature fruiting bodies under controlled conditions; later work was not searched here.",
+    "bergmann-2022: 10.1 g/L is the best of four strains in 500 mL flasks holding 250 mL at day 20. In a 7 L reactor the same strain reached 7.7 g/L. Two purchases of another strain number, DSMZ 2785, grew very differently (9.9 and 4.7 g/L), so strain upkeep matters.",
+    "wright-2022-laetiporus: spore sizes are cited to Ryvarden & Melo, 2017. The size of the bracket and the pores stand in the same paragraph without their own citation and are general description, not measurements of the Bristol specimen.",
+    "REWORDED after the first blind reading, because the second reader did not accept the wording or the record: park-2026-laetiporus/korea, pleszczynska-2013/yield, song-2017-laetiporus/clades and wright-2022-laetiporus/bracket. Smaller changes, for precision: wright-2022-laetiporus/hyphae, poland-2026-dzu258/wild-sale and novakovic-2025/sausage. The evidence review checked the new wording against the papers, and a fresh reader read all facts and set records again at the end.",
+    "LADDER: composition has proof (petrovic-2014, novakovic-2025, mleczek-2021). Tested is limited: the only food is a meat sausage with a trace of extract. Approved has proof for the mushroom itself, from a national list, treated like italy-1995-dpr376 in cyclocybe-aegerita. On sale has no source.",
+    "LAST READING 2027-01-01: a fresh reader checked every fact, set record, number and caution against the sources; all facts agree. Afterwards the lead corrected one author initial (Woo JM) and added one funding statement, both outside the verified items, and two calcium cautions now say \"more than seven times\". The same reader checked these changes."
+  ]
+}

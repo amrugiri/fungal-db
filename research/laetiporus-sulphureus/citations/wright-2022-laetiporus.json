@@ -1,0 +1,18 @@
+{
+  "id": "wright-2022-laetiporus",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": true,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Crossref (10.12688/wellcomeopenres.17750.1): title, first author Wright and year 2022 (2022-03-09) match; Wellcome Open Res 7:83, version 1. Crossref shows no update-to, no updated-by, and no results for filter=updates:<doi>: no retraction, correction or concern recorded.",
+    "Review status: the article page (wellcomeopenresearch.org/articles/7-83) returned no content to my fetch, so I did not read it. Crossref links two peer review reports (10.21956/wellcomeopenres.19645.r68115, dated 2023-10-09, and .r69210, dated 2023-11-15), both titled \"[version 1; peer review: 2 approved]\". So the article passed open peer review with 2 approved, after posting. peer_reviewed is true on that Crossref evidence. The reports are dated well after the 2022 posting.",
+    "The record's authors field reads \"Wright R, Woof K, Douglas B, Gaya E, and others\". Crossref lists 10 authors; the first four match in that order and six have no names in Crossref (probably consortium members). No source file change is needed, but the record is not a complete author list.",
+    "Genome note (data note) type article; peer_reviewed does not imply it carries composition data."
+  ]
+}

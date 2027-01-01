@@ -1,0 +1,53 @@
+{
+ "source": {
+  "id": "pleszczynska-2013",
+  "kind": "journal",
+  "authors": "Pleszczyńska M, Wiater A, Siwulski M, Szczodrak J",
+  "year": 2013,
+  "title": "Successful large-scale production of fruiting bodies of Laetiporus sulphureus (Bull.: Fr.) Murrill on an artificial substrate",
+  "venue": "World Journal of Microbiology and Biotechnology 29(4):753-758",
+  "doi": "10.1007/s11274-012-1230-z",
+  "url": "https://doi.org/10.1007/s11274-012-1230-z",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3599174/fullTextXML",
+  "funding": "Polish funds for science 2008-2012, development project KB/46/13110/IT1-B/U/08"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "pleszczynska-2013/yield",
+   "field": "production",
+   "value": "Grown in bags of enriched sawdust, mature mushrooms weighed 200 to 300 g; in the mixes where every bag fruited, the fresh crop was 15 to 21% of the dry weight of the growing material, and there was only one harvest",
+   "record": {
+    "form": "fruiting bodies, strains LAE 01 and LAE 12",
+    "process": "bags of oak and mixed sawdust with bran and grain, fruiting started with cold water or cold"
+   },
+   "quote": "In the harvest, fruiting bodies reached a weight of 200–300 g [...] only one flush was obtained due to the infection at the carpophore fracture site. The BE calculated for the combinations for which fruiting bodies appeared on all the substrates, ranged from 15 to 21 %.",
+   "locator": "Results and discussion; BE is defined under Cultivation experiment"
+  },
+  {
+   "id": "pleszczynska-2013/fruiting",
+   "field": "production",
+   "value": "Only two of twelve wild strains from Poland formed mushrooms",
+   "record": {
+    "form": "fruiting bodies",
+    "process": "bags of enriched sawdust under controlled conditions"
+   },
+   "quote": "Out of the 12 isolates, the formation of fruiting bodies was observed in two strains, i. e. LAE 01 and LAE 12.",
+   "locator": "Results and discussion"
+  },
+  {
+   "id": "pleszczynska-2013/lae-01",
+   "field": "strain",
+   "value": "LAE 01, a wild strain from Poland that formed mushrooms in bags of sawdust",
+   "record": {
+    "collection": "Collection of Edible and Medicinal Mushrooms, Department of Vegetable Crops, Poznań University of Life Sciences",
+    "number": "LAE 01",
+    "used_for": "growing mushrooms on sawdust"
+   },
+   "quote": "Mycelia of different L. sulphureus strains were collected from different species of deciduous trees occurring naturally in some regions of Poland. [...] Pure cultures were deposited at the Collection of Edible and Medicinal Mushrooms of the Department of Vegetable Crops of Poznań University of Life Sciences. [...] the formation of fruiting bodies was observed in two strains, i. e. LAE 01 and LAE 12.",
+   "locator": "Strains; Results and discussion"
+  }
+ ],
+ "rejected": []
+}

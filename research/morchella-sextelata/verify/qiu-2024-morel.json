@@ -1,0 +1,169 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10796790/fullTextXML",
+  "sets": {
+    "qiu-2024-morel/cap-moisture": {
+      "material": "cap",
+      "basis": "fresh_weight",
+      "record": {
+        "strain_or_product": "M. sextelata strain CCMJ5600, pileus of mature fruiting bodies, grown in an artificial climate chamber",
+        "protein_method": "not stated",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "moisture": {
+          "value": 88.96,
+          "unit": "%",
+          "sd": 0.29,
+          "quote": "Moisture (%) | 88.96 ± 0.29a | 83.79 ± 1.82b"
+        }
+      }
+    },
+    "qiu-2024-morel/stem-moisture": {
+      "material": "stem",
+      "basis": "fresh_weight",
+      "record": {
+        "strain_or_product": "M. sextelata strain CCMJ5600, stipe of mature fruiting bodies, grown in an artificial climate chamber",
+        "protein_method": "not stated",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "moisture": {
+          "value": 83.79,
+          "unit": "%",
+          "sd": 1.82,
+          "quote": "Moisture (%) | 88.96 ± 0.29a | 83.79 ± 1.82b"
+        }
+      }
+    },
+    "qiu-2024-morel/cap-minerals": {
+      "material": "cap",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "M. sextelata strain CCMJ5600, pileus of mature fruiting bodies, grown in an artificial climate chamber",
+        "protein_method": "not stated",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "zinc": {
+          "value": 91.46,
+          "unit": "mg/kg",
+          "sd": 3.4,
+          "quote": "Zn | Pileus: 91.46 ± 3.4"
+        },
+        "iron": {
+          "value": 200,
+          "unit": "mg/kg",
+          "sd": 3.5,
+          "quote": "Fe | Pileus: 200 ± 3.5"
+        },
+        "magnesium": {
+          "value": 540,
+          "unit": "mg/kg",
+          "sd": 12,
+          "quote": "Mg | Pileus: 540 ± 12"
+        },
+        "sodium": {
+          "value": 360,
+          "unit": "mg/kg",
+          "sd": 8,
+          "quote": "Na | Pileus: 360 ± 8"
+        },
+        "calcium": {
+          "value": 450,
+          "unit": "mg/kg",
+          "sd": 11,
+          "quote": "Ca | Pileus: 450 ± 11"
+        },
+        "potassium": {
+          "value": 16380,
+          "unit": "mg/kg",
+          "sd": 67,
+          "quote": "K | Pileus: 16,380 ± 67"
+        },
+        "phosphorus": {
+          "value": 1880,
+          "unit": "mg/kg",
+          "sd": 22,
+          "quote": "P | Pileus: 1880 ± 22"
+        }
+      }
+    },
+    "qiu-2024-morel/stem-minerals": {
+      "material": "stem",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "M. sextelata strain CCMJ5600, stipe of mature fruiting bodies, grown in an artificial climate chamber",
+        "protein_method": "not stated",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "zinc": {
+          "value": 93.94,
+          "unit": "mg/kg",
+          "sd": 2.5,
+          "quote": "Zn | Stipe: 93.94 ± 2.5"
+        },
+        "iron": {
+          "value": 150,
+          "unit": "mg/kg",
+          "sd": 2.6,
+          "quote": "Fe | Stipe: 150 ± 2.6"
+        },
+        "magnesium": {
+          "value": 430,
+          "unit": "mg/kg",
+          "sd": 19,
+          "quote": "Mg | Stipe: 430 ± 19"
+        },
+        "sodium": {
+          "value": 150,
+          "unit": "mg/kg",
+          "sd": 10,
+          "quote": "Na | Stipe: 150 ± 10"
+        },
+        "calcium": {
+          "value": 270,
+          "unit": "mg/kg",
+          "sd": 15,
+          "quote": "Ca | Stipe: 270 ± 15"
+        },
+        "potassium": {
+          "value": 9050,
+          "unit": "mg/kg",
+          "sd": 43,
+          "quote": "K | Stipe: 9,050 ± 43"
+        },
+        "phosphorus": {
+          "value": 1430,
+          "unit": "mg/kg",
+          "sd": 16,
+          "quote": "P | Stipe: 1,430 ± 16"
+        }
+      }
+    }
+  },
+  "facts": {
+    "qiu-2024-morel/strain": {
+      "found": true,
+      "value": "M. sextelata strain CCMJ5600, obtained from a university culture collection and grown for the study's comparison of pileus and stipe",
+      "record": {
+        "collection": "Culture Collection Center of Mycology of Jilin Agriculture University",
+        "number": "CCMJ5600",
+        "used_for": "Comparing nutritional and biological properties of pileus and stipe"
+      },
+      "quote": "The M. sextelata strain (CCMJ5600) was obtained from the Culture Collection Center of Mycology of Jilin Agriculture University.",
+      "agrees": true
+    },
+    "qiu-2024-morel/stems-wasted": {
+      "found": true,
+      "value": "Stipe parts cut off to meet quality grades are often sold at a very low price or discarded",
+      "record": {
+        "form": "Cut stipes of cultivated M. sextelata",
+        "process": "Cutting stipes to the lengths set by quality standards"
+      },
+      "quote": "The cutted stipe parts are often sold at a very low price or discarded, resulting in great waste and loss.",
+      "agrees": true
+    }
+  }
+}

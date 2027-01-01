@@ -1,0 +1,113 @@
+{
+ "rejected": {
+  "qiu-2024-morel/cap-minerals": "The table gives minerals and vitamins under one unit, mg/kg, and that unit cannot be right for the vitamins (about 1 g of vitamin B1 per kg). The mineral figures also do not fit the rest of the paper: they add up to about 2% of the cap, while ash is printed as 14.25%, and the abstract says stems hold more of various minerals while the table mostly shows the opposite. The table does not say whether the amounts are dry or fresh.",
+  "qiu-2024-morel/stem-minerals": "The table gives minerals and vitamins under one unit, mg/kg, and that unit cannot be right for the vitamins (about 1 g of vitamin B1 per kg). The mineral figures also do not fit the rest of the paper: they add up to about 1.2% of the stem, while ash is printed as 16.33%, and the abstract says stems hold more of various minerals while the table mostly shows the opposite. The table does not say whether the amounts are dry or fresh.",
+  "yue-2026-morel/cap-amino-acids#cysteine": "The acid used in this test destroys most cysteine, and the paper describes no step to protect it, so 0.11 mg/g shows what survived the test and not what the mushroom holds.",
+  "yue-2026-morel/stem-amino-acids#cysteine": "The acid used in this test destroys most cysteine, and the paper describes no step to protect it, so 0.12 mg/g shows what survived the test and not what the mushroom holds.",
+  "liao-2025-morel/fresh-texture#chewiness": "The paper's text and table disagree on chewiness: the text says freeze-dried morels were the chewiest and hot air with microwave gave the least chewy, while the table shows hot air with microwave as the chewiest by far. We cannot tell which is right.",
+  "liao-2025-morel/hot-air-dried-texture#chewiness": "The paper's text and table disagree on chewiness: the text says freeze-dried morels were the chewiest, followed by hot-air dried, while the table puts hot-air dried above freeze-dried. We cannot tell which is right.",
+  "liao-2025-morel/freeze-dried-texture#chewiness": "The paper's text and table disagree on chewiness: the text says freeze-dried morels were the chewiest, while the table puts them below both hot-air methods. We cannot tell which is right."
+ },
+ "notes": [
+  "SPECIES: the page speaks for M. sextelata only. Species checked by DNA in the source: zhang-2023-morel (99.71% ITS match), liu-2022-morel, demorest-2024, kubala-2026. Named strain or strain collection: yue-2026-morel, qiu-2024-morel, li-2025-morel. Name only: jin-2026-morel (market), liao-2025-morel (farm in Xinjiang), mycoboutique-morels. Two facts mention other species on purpose and say so: zhang-2023-morel compares with M. importuna, and li-2025-morel/stem-vs-cap covers three farmed species. tesfai-2025/false-morels is about another genus.",
+  "QIU 2024, what stays: moisture only. It is a simple weighing of fresh caps and stems, uses its own formula, has its own unit, and fits the paper's text and other morels (about 90%). Nothing that is wrong in the dry-weight columns touches it.",
+  "QIU 2024, mineral basis: the methods say freeze-dried powder was used for everything except moisture, so the material is known, but 'dry weight basis' is printed only for the proximate composition and the fatty acids. This alone might have been enough to keep the set. The shared unit and the conflict with ash and abstract are the main reasons for rejecting it. The text also says iron and zinc were higher in the cap, while the table prints zinc 91.46 in the cap and 93.94 in the stem.",
+  "YUE 2026, arithmetic: our own check, not for publication. Recalculating from the printed protein, amino acids and FAO pattern gives the printed results: methionine + cysteine 93.1 (cap) and 68.8 (stem) against 93.35 and 68.81, and an index of 131.6 and 96.1 against 131.80 and 96.07. The protein basis is nitrogen x 6.25.",
+  "YUE 2026, amino acid score kept: almost no cysteine survived, so the methionine + cysteine score is nearly methionine alone. In nameko we rejected a score for that reason. Here histidine limits the error: by our recalculation it scores about 94 in the cap and 74 in the stem, so even with full cysteine the lowest score could rise only from 93.35 to about 94 and from 68.81 to about 74. The caution says so in words. The score is recorded as an amino acid score, with its pattern and with no digestibility, and not as a PDCAAS.",
+  "YUE 2026, index: an index above 100 in the cap does not mean complete protein. It is an average without a ceiling, and tryptophan (about 271) and phenylalanine + tyrosine (about 198) lift it while three others stay below 100.",
+  "YUE 2026, limiting amino acids: the sentence is the paper's own and is fair for histidine and valine. Methionine + cysteine may be low only because of the method. In the cap the three scores lie within about 3 points of each other, with a spread of 5, so no single one can be called the most limiting. By our recalculation the ordinary stem is also below the target for lysine (85), isoleucine (87) and leucine (92); the paper's sentence does not say so. Supplementary Table S2 should show this. We could not download the supplement during this review, so this was not read from it.",
+  "YUE 2026, sums: the amino acids add up to 87% of protein in the cap and 68% in the stem. The cap figure is high for a mushroom at nitrogen x 6.25, but possible. Tryptophan comes from a colour kit, and is twice as high in the cap as in the stem.",
+  "JIN 2026: factor 6.25 is printed in equation 2, and 'Dry Weight Basis' in the heading of section 2.2. The mushrooms were dried at 25 °C to constant weight, so a little water may remain. The protein and fibre methods describe only the stem powder and call it lyophilized, while section 2.1 says oven-dried; the cap is assumed to have had the same treatment. One batch, three repeat measurements, so the spread says nothing about other batches.",
+  "JIN 2026, fat: 8.59% in the cap. Jin itself cites 4.04% for M. importuna and 3.80 to 6.06% for four other morels; Qiu cites 2 to 6% for morels and measured 1.23% in M. sextelata caps, in a table we do not trust. The value is high but not impossible, so it stays with a caution.",
+  "LIAO 2025, umami: our own check reproduces the calculated umami figures with the usual formula (about 494, 895 and 1207 against 496.51, 894.33 and 1198.39). The rise on drying comes from more free glutamic and aspartic acid, and in freeze-dried morels also more IMP.",
+  "LIAO 2025, basis: each method says 'mg/g DW', so the fresh column is also per gram of dry matter. The text says total sugar rose on drying except in natural drying, but the table shows no rise over fresh, so the text is loose. The trehalose values are consistent in the table. Trehalose at 345.99 mg/g is about a third of the dry mushroom, which is high.",
+  "LIAO 2025, texture: nothing says the dried morels were soaked before testing; they held less than 12% water. The probe is described both as 36 mm wide and as P/75R, which is normally 75 mm. Springiness is printed in mm but looks like a ratio. The author name given for the species is wrong in the paper. Hardness in the text matches the table and stays.",
+  "LI 2025: springiness, cohesiveness and resilience are ratios, so the missing unit does no harm. Leaving out hardness, gumminess and chewiness was right. The means are for 99 strains of M. sextelata, five mushrooms per strain.",
+  "ZHANG 2023: amounts are estimated from one internal standard, so the gap between the two species is firmer than the absolute numbers. The flavour comparison rests on compounds. The paper mentions a sensory score once but describes no panel.",
+  "SAFETY: together the notes are fair and not overstated. The link rests on a case-control study with a dose-response pattern (51 ill, three in hospital, two dead). Samples were negative for the toxins, metals, pesticides and germs tested, and morel toxins could not be tested for directly. The two people who died had long-term illnesses that may have made fluid loss harder to survive; this is left out of the caution so that it does not read as reassurance. Six other restaurants that had the same importer's morels and cooked them reported no illness. Poor storage or hygiene at the restaurant could not be ruled out as a contributing factor.",
+  "SAFETY, gap for food makers: none of these sources gives a cooking time or temperature shown to be safe, a toxin to test for, or evidence that drying alone makes morels safe. tesfai-2025 says the FDA Food Code sets no minimum cooking temperature for mushrooms.",
+  "DISAGREEMENT, protein of the cap: 303.13 g/kg (yue-2026-morel) and 31.88% (jin-2026-morel), both nitrogen x 6.25. These agree well. Qiu's 42.87% was left out.",
+  "DISAGREEMENT, protein of the stem: Yue finds stems close to caps (295.04 against 303.13 g/kg); Jin finds stems clearly lower, but only in a graph.",
+  "DISAGREEMENT, nucleotides: GMP is 2.37 to 3.96 mg/g in liao-2025-morel; Qiu prints 1326 to 1514 mg/100 g, several times more, and was left out.",
+  "DISAGREEMENT, texture: springiness is 0.917 mm for fresh mushrooms in liao-2025-morel and 0.52 (cap) and 0.68 (stem) in li-2025-morel. Different pieces, speed and probe, so they must not share an axis.",
+  "LADDER: composition has proof (yue-2026-morel, jin-2026-morel). Tested has no proof: no study here made a food. Approved has no proof: the FDA page is a safety warning. On sale is limited: both records are plain dried morels. mycoboutique-morels is a shop and not the maker, which is enough to show that the mushroom can be bought but not that a protein food exists.",
+  "KUBALA 2026: kept although the script may show a mismatch on product_type, which was reworded after the second reading. A fresh reader will settle it. The DNA came from cultures grown from spores in each packet, three per product, all 100% matches.",
+  "GAPS: no PDCAAS or DIAAS, no digestibility, no trustworthy cysteine, no full nutrition table on one basis, no trustworthy minerals or vitamins, no protein value for the whole mushroom or for mycelium, no tasting panel with scores, no published test of a food made with it, no approval."
+ ],
+ "cautions": {
+  "yue-2026-morel/cap-protein": {
+   "note": "Protein was counted as nitrogen × 6.25, which tends to read high for mushrooms."
+  },
+  "yue-2026-morel/stem-protein": {
+   "note": "Protein was counted as nitrogen × 6.25, which tends to read high for mushrooms."
+  },
+  "yue-2026-morel/cap-amino-acids": {
+   "note": "Cysteine is left out because the acid used in this test destroys most of it."
+  },
+  "yue-2026-morel/stem-amino-acids": {
+   "note": "Cysteine is left out because the acid used in this test destroys most of it."
+  },
+  "yue-2026-morel/cap-protein-quality": {
+   "note": "Not a PDCAAS, because digestibility was not measured, and an index above 100 does not mean that every amino acid meets the target."
+  },
+  "yue-2026-morel/stem-protein-quality": {
+   "note": "Not a PDCAAS, because digestibility was not measured, and the score may read a little low because the test destroys cysteine."
+  },
+  "yue-2026-morel/limiting": {
+   "note": "The test destroys most cysteine, so methionine + cysteine may not really be short."
+  },
+  "jin-2026-morel/cap": {
+   "note": "One batch from a market with no DNA test reported, and its fat is higher than other morel studies report."
+  },
+  "jin-2026-morel/stem": {
+   "note": "This is crude fibre, a method that misses much of a mushroom's fibre."
+  },
+  "liao-2025-morel/hot-air-dried-texture": {
+   "note": "The paper does not mention soaking these dried morels before the test, so this may not show how they feel when cooked."
+  },
+  "liao-2025-morel/freeze-dried-texture": {
+   "note": "The paper does not mention soaking these dried morels before the test, so this may not show how they feel when cooked."
+  },
+  "liao-2025-morel/fresh-taste": {
+   "note": "Nobody tasted these mushrooms: the compounds were measured per gram of dry matter, and the umami figure is calculated from them."
+  },
+  "liao-2025-morel/hot-air-dried-taste": {
+   "note": "Nobody tasted these mushrooms: the compounds were measured by instrument, and the umami figure is calculated from them."
+  },
+  "liao-2025-morel/freeze-dried-taste": {
+   "note": "Nobody tasted these mushrooms: the compounds were measured by instrument, and the umami figure is calculated from them."
+  },
+  "li-2025-morel/cap": {
+   "note": "An average of 99 strains that differed widely: springiness alone ran from 0.15 to 0.90."
+  },
+  "li-2025-morel/stem": {
+   "note": "An average of 99 strains that differed widely: springiness alone ran from 0.42 to 0.87."
+  },
+  "zhang-2023-morel/octenol": {
+   "note": "Estimated by instrument, not by people smelling the mushrooms."
+  },
+  "zhang-2023-morel/milder": {
+   "note": "Worked out from measured compounds, not from a tasting."
+  },
+  "demorest-2024/outbreak": {
+   "note": "The link comes from comparing what ill and well diners ate; laboratory tests did not find the cause."
+  },
+  "demorest-2024/species": {
+   "note": "This names the mushroom that was served; it does not show what in it made people ill."
+  },
+  "demorest-2024/cook": {
+   "note": "Cooking lowers the risk, but FDA says it does not guarantee safety."
+  },
+  "tesfai-2025/false-morels": {
+   "note": "This is about a different fungus; the mushrooms tested in the Montana outbreak were true morels."
+  },
+  "kubala-2026/labels": {
+   "note": "Plain dried mushrooms for cooking, not a protein food or a meat substitute.",
+   "ladder": false
+  },
+  "mycoboutique-morels/dried": {
+   "note": "A dried mushroom for cooking, not a protein food or a meat substitute; the species name is the shop's own statement.",
+   "ladder": false
+  }
+ }
+}

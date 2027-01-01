@@ -1,0 +1,61 @@
+{
+  "reader": "verifier (blind second reading)",
+  "read_at": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=taxonomy&id=5270&retmode=xml",
+  "sets": {},
+  "facts": {
+    "ncbi-taxonomy-5270/synonym": {
+      "found": true,
+      "value": "NCBI uses Mycosarcoma maydis as the scientific name and lists Ustilago maydis and Uredo maydis as synonyms",
+      "quote": "<ScientificName>Mycosarcoma maydis</ScientificName> … <Synonym>Ustilago maydis</Synonym>",
+      "agrees": true
+    },
+    "ncbi-taxonomy-5270/common": {
+      "found": true,
+      "value": "huitlacoche",
+      "quote": "<CommonName>huitlacoche</CommonName>",
+      "agrees": true
+    },
+    "ncbi-taxonomy-5270/common-english": {
+      "found": true,
+      "value": "corn smut",
+      "quote": "<GenbankCommonName>corn smut</GenbankCommonName>",
+      "agrees": true
+    },
+    "ncbi-taxonomy-5270/kingdom": {
+      "found": true,
+      "value": "Fungi",
+      "quote": "<ScientificName>Fungi</ScientificName> <Rank>kingdom</Rank>",
+      "record": {
+        "rank": "kingdom"
+      },
+      "agrees": true
+    },
+    "ncbi-taxonomy-5270/phylum": {
+      "found": true,
+      "value": "Basidiomycota",
+      "quote": "<ScientificName>Basidiomycota</ScientificName> <Rank>phylum</Rank>",
+      "record": {
+        "rank": "phylum"
+      },
+      "agrees": true
+    },
+    "ncbi-taxonomy-5270/class": {
+      "found": true,
+      "value": "Ustilaginomycetes",
+      "quote": "<ScientificName>Ustilaginomycetes</ScientificName> <Rank>class</Rank>",
+      "record": {
+        "rank": "class"
+      },
+      "agrees": true
+    },
+    "ncbi-taxonomy-5270/order": {
+      "found": true,
+      "value": "Ustilaginales",
+      "quote": "<ScientificName>Ustilaginales</ScientificName> <Rank>order</Rank>",
+      "record": {
+        "rank": "order"
+      },
+      "agrees": true
+    }
+  }
+}

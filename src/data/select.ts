@@ -4,7 +4,7 @@ import type { Fact, MSet, Row, Source, Species } from "./types";
 const words = (s: string) => s.replace(/_/g, " ");
 const NAMES: Record<string, string> = { fibre: "Dietary fibre", saturated_fat: "Saturated fat", beta_glucan: "Beta-glucan", vitamin_b12: "Vitamin B12", vitamin_d2: "Vitamin D2", rna: "RNA", pdcaas: "PDCAAS", diaas: "DIAAS", methionine_cysteine: "Methionine + cysteine", phenylalanine_tyrosine: "Phenylalanine + tyrosine" };
 export const label = (k: string) => NAMES[k] ?? words(k).replace(/^./, (c) => c.toUpperCase());
-export const MATERIAL: Record<string, string> = { fruiting_body: "whole mushroom", cap: "cap", stem: "stem", mycelium: "mycelium", biomass_ingredient: "ingredient", protein_isolate: "protein isolate", test_product: "test product", commercial_product: "product on sale" };
+export const MATERIAL: Record<string, string> = { fruiting_body: "whole mushroom", cap: "cap", stem: "stem", mycelium: "mycelium", biomass_ingredient: "ingredient", protein_isolate: "protein isolate", test_product: "test product", commercial_product: "product on sale", gall: "gall, part maize" };
 export const BASIS: Record<string, string> = { dry_weight: "dry weight", fresh_weight: "fresh weight", as_sold: "as sold", per_100g_protein: "per 100 g protein", per_g_protein: "per g protein", not_applicable: "" };
 
 const num = (n: number) => String(n);
@@ -13,7 +13,7 @@ export const source = (s: Species, id: string) => s.sources.find((x) => x.id ===
 /* Some papers print PDCAAS out of 100 and most out of 1. Say which, so 36 never sits beside 0.76 as if it were larger. */
 export const unitOf = (r: Row) => (/^(none|not stated|n\/a|-|score|ratio)?$/i.test(r.unit) ? (["pdcaas", "diaas"].includes(r.key) && (r.value ?? 0) > 2 ? "of 100" : "") : plain(r.unit));
 /* One spelling for one unit. The basis is printed beside every value, so "dw", "DM" and "d.m." after the unit go. */
-export const plain = (u: string) => u.replace(/\s+(dry mass|dw sample|dw|DW|DM|dm|d\.m\.|d\.w\.|f\.w\.|of dry (matter|powder|mass|weight))$/, "").replace(/^%,?\s?\(?w\/w\)?$/, "%").replace(/^(\S+)\/100g$/, "$1/100 g").replace(/^(\S+)·100 g[–−-]1$/, "$1/100 g").replace(/ 100 g(−1|-1)$/, "/100 g").replace(/µ/g, "μ").replace(/proteína/, "protein").replace(/^% (total AA|of total AA)$/, "% of total amino acids").replace(/^(\S+?)[·\s]?(g|kg)[−-]1( FW)?$/, "$1/$2");
+export const plain = (u: string) => u.replace(/ per (dry weight|dw)$/, "").replace(/ per 100 g\b/, "/100 g").replace(/\s+(dry mass|dw sample|dw|DW|DM|dm|d\.m\.|d\.w\.|f\.w\.|of dry (matter|powder|mass|weight))$/, "").replace(/^%,?\s?\(?w\/w\)?$/, "%").replace(/^(\S+)\/100g$/, "$1/100 g").replace(/^(\S+)·100 g[–−-]1$/, "$1/100 g").replace(/ 100 g(−1|-1)$/, "/100 g").replace(/µ/g, "μ").replace(/proteína/, "protein").replace(/^% (total AA|of total AA)$/, "% of total amino acids").replace(/^(\S+?)[·\s]?(g|kg)[−-]1( FW)?$/, "$1/$2");
 /* How a protein-quality score was reached. A lab digestion is not a feeding trial, so it is never left unsaid. */
 export const how = (x: MSet) => { const m = String(x.record.digestibility_method ?? ""); return /in vitro/i.test(m) ? "in vitro" : !m || /not stated/i.test(m) ? "method not stated" : /\brats?\b/i.test(m) ? "measured in rats" : /human|ileostom|volunteer/i.test(m) ? "measured in people" : ""; };
 /* Regulator filings are allowed, but they are not peer review, so the page says which numbers rest on one. */
@@ -25,7 +25,7 @@ export const facts = (s: Species, f: string): Fact[] => s.facts.filter((x) => x.
 
 /* What was measured, in the source's words, cut at the first aside. */
 export const sample = (x: MSet) => { const t = String(x.record.preparation ?? x.record.strain_or_product ?? MATERIAL[x.material]); return (t.split(/[;(]/)[0] ?? t).trim().replace(/,$/, ""); };
-const RAW = ["fruiting_body", "mycelium", "biomass_ingredient", "cap", "commercial_product"];
+const RAW = ["fruiting_body", "gall", "mycelium", "biomass_ingredient", "cap", "commercial_product"];
 const rank = (x: MSet) => (RAW.includes(x.material) ? RAW.indexOf(x.material) : 9);
 
 /* Peer-reviewed first; raw material before products; then the fullest table. */

@@ -1,0 +1,167 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12388278/fullTextXML",
+  "sets": {
+    "novakovic-2025/amino": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Wild fruiting bodies collected in the autumn season from Sikola, eastern Serbia; voucher specimen No. 12-00663; freeze-dried and ground",
+        "hydrolysis_method": "acid hydrolysis (conditions not stated), then HPLC with fluorescence detector"
+      },
+      "rows": {
+        "valine": {
+          "value": 9.8,
+          "unit": "mg/g d.w.",
+          "sd": 0.22,
+          "quote": "Valine (Val) | 9.80 ± 0.22"
+        },
+        "methionine": {
+          "value": 1.5,
+          "unit": "mg/g d.w.",
+          "sd": 0.1,
+          "quote": "Methionine (Met) | 1.50 ± 0.10"
+        },
+        "phenylalanine": {
+          "value": 5.4,
+          "unit": "mg/g d.w.",
+          "sd": 0.07,
+          "quote": "Phenylalanine (Phe) | 5.40 ± 0.07"
+        },
+        "isoleucine": {
+          "value": 5.9,
+          "unit": "mg/g d.w.",
+          "sd": 0.11,
+          "quote": "Isoleucine (Ile) | 5.90 ± 0.11"
+        },
+        "leucine": {
+          "value": 12.4,
+          "unit": "mg/g d.w.",
+          "sd": 0.31,
+          "quote": "Leucine (Leu) | 12.4 ± 0.31"
+        },
+        "lysine": {
+          "value": 7.6,
+          "unit": "mg/g d.w.",
+          "sd": 0.13,
+          "quote": "Lysine (Lys) | 7.60 ± 0.13"
+        },
+        "threonine": {
+          "value": 8.5,
+          "unit": "mg/g d.w.",
+          "sd": 0.17,
+          "quote": "Threonine (Thr) | 8.50 ± 0.17"
+        },
+        "histidine": {
+          "value": 2.9,
+          "unit": "mg/g d.w.",
+          "sd": 0.05,
+          "quote": "Histidine (His) | 2.90 ± 0.05"
+        },
+        "aspartic_acid": {
+          "value": 16.1,
+          "unit": "mg/g d.w.",
+          "sd": 0.22,
+          "quote": "Aspartic acid (Asp) | 16.1 ± 0.22"
+        },
+        "glutamic_acid": {
+          "value": 26.2,
+          "unit": "mg/g d.w.",
+          "sd": 0.06,
+          "quote": "Glutamic acid (Glu) | 26.2 ± 0.06"
+        },
+        "serine": {
+          "value": 9.3,
+          "unit": "mg/g d.w.",
+          "sd": 0.27,
+          "quote": "Serine (Ser) | 9.30 ± 0.27"
+        },
+        "glycine": {
+          "value": 8,
+          "unit": "mg/g d.w.",
+          "sd": 0.12,
+          "quote": "Glycine (Gly) | 8.00 ± 0.12"
+        },
+        "proline": {
+          "value": 4.4,
+          "unit": "mg/g d.w.",
+          "sd": 0.09,
+          "quote": "Proline (Pro) | 4.40 ± 0.09"
+        },
+        "arginine": {
+          "value": 23.3,
+          "unit": "mg/g d.w.",
+          "sd": 0.16,
+          "quote": "Arginine (Arg) | 23.3 ± 0.16"
+        },
+        "alanine": {
+          "value": 14.4,
+          "unit": "mg/g d.w.",
+          "sd": 0.15,
+          "quote": "Alanine (Ala) | 14.4 ± 0.15"
+        },
+        "tyrosine": {
+          "value": 3,
+          "unit": "mg/g d.w.",
+          "sd": 0.07,
+          "quote": "Tyrosine (Tyr) | 3.00 ± 0.07"
+        },
+        "cysteine": {
+          "value": 26.8,
+          "unit": "mg/g d.w.",
+          "sd": 0.2,
+          "quote": "Cysteine (Cys) | 26.8 ± 0.20"
+        }
+      }
+    },
+    "novakovic-2025/minerals": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Wild fruiting bodies collected in the autumn season from Sikola, eastern Serbia; voucher specimen No. 12-00663; freeze-dried and ground",
+        "protein_method": "macro-Kjeldahl",
+        "nitrogen_factor": "4.38"
+      },
+      "rows": {
+        "potassium": {
+          "value": 21.5,
+          "unit": "mg/g d.w.",
+          "sd": 0.3,
+          "quote": "K | 21.5± 0.30"
+        },
+        "magnesium": {
+          "value": 0.84,
+          "unit": "mg/g d.w.",
+          "sd": 0.02,
+          "quote": "Mg | 0.84 ± 0.02"
+        },
+        "calcium": {
+          "value": 0.62,
+          "unit": "mg/g d.w.",
+          "sd": 0.01,
+          "quote": "Ca | 0.62 ± 0.01"
+        },
+        "zinc": {
+          "value": 58.3,
+          "unit": "mg/kg d.w.",
+          "sd": 0.5,
+          "quote": "Zn | 58.3 ± 0.50"
+        },
+        "iron": {
+          "value": 0.09,
+          "unit": "mg/kg d.w.",
+          "sd": 0.01,
+          "quote": "Fe | 0.09 ± 0.01"
+        }
+      }
+    }
+  },
+  "facts": {
+    "novakovic-2025/sausage": {
+      "found": true,
+      "value": "Cooked chicken and pork sausage with 0.05 mg/kg of a dried ethanol extract of the fruiting bodies. On day 30 TBARS was 0.26 against 0.36 mg MDA/kg in the control; a trained panel of seven scored the flavour significantly lower than the control. Product type: cooked sausage. Form used: ethanolic extract. Inclusion: 0.05 mg/kg.",
+      "quote": "Sausages formulated with 0.05 mg/kg LsEtOH received significantly lower flavor acceptability scores compared to the control group (p < 0.05), likely attributable to the extract’s inherent taste and aroma.",
+      "agrees": true
+    }
+  }
+}

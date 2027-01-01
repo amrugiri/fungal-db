@@ -1,0 +1,25 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3599174/fullTextXML",
+  "sets": {},
+  "facts": {
+    "pleszczynska-2013/yield": {
+      "found": true,
+      "value": "Biological efficiency was 15 to 21 %, calculated for the combinations where fruiting bodies appeared on all substrates: fresh weight harvested over dry substrate. One flush only; the authors say the attainable value could not be determined. Form: fruiting bodies. Process: bags of supplemented sawdust.",
+      "quote": "The BE calculated for the combinations for which fruiting bodies appeared on all the substrates, ranged from 15 to 21 %.",
+      "agrees": true
+    },
+    "pleszczynska-2013/fruiting": {
+      "found": true,
+      "value": "Two of 12 strains, LAE 01 and LAE 12, fruited on sterilised, supplemented sawdust, after cold water injection or 24 h at 2–4 °C, and only with at least 30 % organic supplement. Mature fruiting bodies weighed 200–300 g. Form: fruiting bodies.",
+      "quote": "Out of the 12 isolates, the formation of fruiting bodies was observed in two strains, i. e. LAE 01 and LAE 12.",
+      "agrees": true
+    },
+    "pleszczynska-2013/lae-01": {
+      "found": true,
+      "value": "LAE 01, a wild Polish isolate from a deciduous tree, one of two strains that fruited. Collection: Collection of Edible and Medicinal Mushrooms, Department of Vegetable Crops, Poznań University of Life Sciences. Number: LAE 01. Used for: fruiting body production on sawdust.",
+      "quote": "Pure cultures were deposited at the Collection of Edible and Medicinal Mushrooms of the Department of Vegetable Crops of Poznań University of Life Sciences.",
+      "agrees": true
+    }
+  }
+}

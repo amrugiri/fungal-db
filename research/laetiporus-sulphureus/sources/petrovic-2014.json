@@ -1,0 +1,142 @@
+{
+ "source": {
+  "id": "petrovic-2014",
+  "kind": "journal",
+  "authors": "Petrović J, Stojković D, Reis FS, Barros L, Glamočlija J, Ćirić A, Ferreira ICFR, Soković M",
+  "year": 2014,
+  "title": "Study on chemical, bioactive and food preserving properties of Laetiporus sulphureus (Bull.: Fr.) Murr.",
+  "venue": "Food & Function 5(7):1441-1451",
+  "doi": "10.1039/c4fo00113c",
+  "url": "https://doi.org/10.1039/c4fo00113c",
+  "access": "full_text",
+  "read_at": "https://bibliotecadigital.unipb.pt/server/api/core/bitstreams/4fbd0591-6e8b-421b-863b-052b3e82fa92/content",
+  "funding": "Foundation for Science and Technology (FCT, Portugal) and COMPETE/QREN/EU; CIMO; Serbian Ministry of Education and Science"
+ },
+ "sets": [
+  {
+   "id": "petrovic-2014/wild",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 1, nutritional parameters and total sugars (PDF page 6)",
+   "record": {
+    "strain_or_product": "Laetiporus sulphureus, wild, from Salix alba near Pančevo, northern Serbia, May 2011, voucher Ls-610-2011",
+    "protein_method": "macro-Kjeldahl (AOAC)",
+    "nitrogen_factor": "4.38"
+   },
+   "rows": [
+    {
+     "key": "fat",
+     "value": 2.35,
+     "unit": "g per 100 g dw",
+     "sd": 0.5,
+     "quote": "Fat 2.35 ± 0.50 g per 100 g dw"
+    },
+    {
+     "key": "protein",
+     "value": 15.97,
+     "unit": "g per 100 g dw",
+     "sd": 0.13,
+     "quote": "Proteins 15.97 ± 0.13 g per 100 g dw"
+    },
+    {
+     "key": "ash",
+     "value": 9.03,
+     "unit": "g per 100 g dw",
+     "sd": 0.82,
+     "quote": "Ash 9.03 ± 0.82 g per 100 g dw"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 72.64,
+     "unit": "g per 100 g dw",
+     "sd": 0.88,
+     "quote": "Carbohydrates 72.64 ± 0.88 g per 100 g dw"
+    },
+    {
+     "key": "energy",
+     "value": 375.62,
+     "unit": "kcal per 100 g dw",
+     "sd": 0.54,
+     "quote": "Energy 375.62 ± 0.54 kcal per 100 g dw"
+    },
+    {
+     "key": "sugars",
+     "value": 8.0,
+     "unit": "g per 100 g dw",
+     "sd": 0.17,
+     "quote": "Free sugars Amount (g per 100 g dw) [...] Total sugars 8.00 ± 0.17"
+    }
+   ]
+  },
+  {
+   "id": "petrovic-2014/sugars-acids",
+   "kind": "taste_compounds",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 1, free sugars, and Table 2, organic acids (PDF page 6)",
+   "record": {
+    "strain_or_product": "Laetiporus sulphureus, wild, from Salix alba near Pančevo, northern Serbia, May 2011, voucher Ls-610-2011",
+    "method": "sugars by HPLC with refraction index detector; organic acids by ultra-fast liquid chromatography with photodiode array detector"
+   },
+   "rows": [
+    {
+     "key": "fructose",
+     "value": 0.46,
+     "unit": "g per 100 g dw",
+     "sd": 0.02,
+     "quote": "Fructose 0.46 ± 0.02"
+    },
+    {
+     "key": "mannitol",
+     "value": 3.54,
+     "unit": "g per 100 g dw",
+     "sd": 0.06,
+     "quote": "Mannitol 3.54 ± 0.06"
+    },
+    {
+     "key": "trehalose",
+     "value": 4.0,
+     "unit": "g per 100 g dw",
+     "sd": 0.12,
+     "quote": "Trehalose 4.00 ± 0.12"
+    },
+    {
+     "key": "oxalic_acid",
+     "value": 2.66,
+     "unit": "g per 100 g per dry weight",
+     "sd": 0.03,
+     "quote": "Oxalic acid 2.66 ± 0.03"
+    },
+    {
+     "key": "quinic_acid",
+     "value": 0.16,
+     "unit": "g per 100 g per dry weight",
+     "sd": 0.01,
+     "quote": "Quinic acid 0.16 ± 0.01"
+    },
+    {
+     "key": "citric_acid",
+     "value": 1.24,
+     "unit": "g per 100 g per dry weight",
+     "sd": 0.06,
+     "quote": "Citric acid 1.24 ± 0.06"
+    },
+    {
+     "key": "fumaric_acid",
+     "value": 0.25,
+     "unit": "g per 100 g per dry weight",
+     "sd": 0.0,
+     "quote": "Fumaric acid 0.25 ± 0.00"
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "rejected": [
+  {
+   "what": "Methanolic extract tested in chicken pâté against Aspergillus flavus",
+   "why": "The extract was put in wells to stop a mould; nobody ate the pâté and the mushroom is not a food ingredient in it."
+  }
+ ]
+}

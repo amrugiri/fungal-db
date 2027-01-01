@@ -1,0 +1,19 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://api.sejm.gov.pl/eli/acts/DU/2026/258/text.pdf",
+  "sets": {},
+  "facts": {
+    "poland-2026-dzu258/listed": {
+      "found": true,
+      "value": "Laetiporus sulphureus is no. 72 in Annex 1, the list of fungi allowed for trade or for making mushroom products and foods containing fungi; no cultivation or origin limit is printed for it. Poland; Dz.U. 2026 poz. 258; announcement dated 13 February 2026, published 3 March 2026; regulation of 17 May 2011.",
+      "quote": "72) żółciak siarkowy – Laetiporus sulphureus (Bull.) Murrill.",
+      "agrees": true
+    },
+    "poland-2026-dzu258/wild-sale": {
+      "found": true,
+      "value": "Fresh wild mushrooms, and dried mushrooms made from wild ones, may be offered to the final consumer only in shops or at markets and only with a certificate for fresh or dried mushrooms. A general rule for wild fungi, not only this species. Poland; Dz.U. 2026 poz. 258; 13 February 2026.",
+      "quote": "Grzyby świeże, rosnące w warunkach naturalnych, oraz grzyby suszone pozyskiwane z grzybów rosnących w warunkach naturalnych, mogą być oferowane konsumentowi finalnemu: 1) wyłącznie w placówkach handlowych lub na targowiskach; 2) pod warunkiem uzyskania atestu na grzyby świeże lub atestu na grzyby suszone.",
+      "agrees": true
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5397748/fullTextXML",
+  "sets": {},
+  "facts": {
+    "song-2017-laetiporus/name": {
+      "found": true,
+      "value": "Laetiporus sulphureus (Bull.) Murrill, the type of the genus Laetiporus Murrill; authority (Bull.) Murrill",
+      "quote": "Laetiporus Murrill (Fomitopsidaceae, Polyporales) is a cosmopolitan genus, typified by L. sulphureus (Bull.) Murrill [9].",
+      "agrees": true
+    },
+    "song-2017-laetiporus/clades": {
+      "found": true,
+      "value": "In the combined dataset L. sulphureus was divided into three well-supported clades: C and E1 with yellow pore surfaces and E2 with a white pore surface. Rank: clades within the species.",
+      "quote": "In the combined dataset topology (Fig. 1), L. sulphureus was divided into three different well-supported clades: Clade C (86% MP, 87% ML, 0.99 BPP) and Clade E1 (97% MP, 58% ML, 1.00 BPP) with yellow pore surfaces and Clade E2 (98% MP, 99% ML, 1.00 BPP) with a white pore surface.",
+      "agrees": true
+    }
+  }
+}

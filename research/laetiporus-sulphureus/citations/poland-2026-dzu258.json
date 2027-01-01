@@ -1,0 +1,18 @@
+{
+  "id": "poland-2026-dzu258",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "https://api.sejm.gov.pl/eli/acts/DU/2026/258 (HTTP 200): address WDU20260000258, Dz.U. 2026 poz. 258, type Obwieszczenie, announced 2026-02-13, promulgated 2026-03-03, issuer Min. Zdrowia. The title matches the record word for word.",
+    "IN FORCE: status \"obowiązujący\", inForce \"IN_FORCE\", metadata changeDate 2026-10-26. No repeal is shown. This is the consolidated text (tekst jednolity) of the regulation of 17 May 2011 and it refers to DU/2011/672. The body of the notice is therefore the consolidated text; the rule itself dates from 2011.",
+    "/text.pdf (HTTP 200, 16 pages, Dziennik Ustaw, Poz. 258, 3 March 2026) opened. I had no PDF reader, so I pulled the text out of the file with a small script and it is rough. It shows the heading Obwieszczenie Ministra Zdrowia z dnia 13 lutego 2026 r. and, in the annex WYKAZ GRZYBÓW DOPUSZCZONYCH DO OBROTU LUB PRODUKCJI PRZETWORÓW GRZYBOWYCH, item 72 Laetiporus sulphureus (Bull.) Murrill. The conditions attached to that item (for example a cultivation or territory qualifier on neighbouring items) could not be read reliably from my extraction; the verifier should read item 72 in the PDF.",
+    "Legal act, not peer reviewed. Year 2026 matches; first_author is the issuing body (Minister Zdrowia)."
+  ]
+}

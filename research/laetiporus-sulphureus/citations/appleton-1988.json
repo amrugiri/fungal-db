@@ -1,0 +1,17 @@
+{
+  "id": "appleton-1988",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": true,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "No DOI in Crossref. Confirmed through PubMed (PMID 3383041) and Europe PMC: title, authors Appleton RE, Jan JE, Kroeger PD, CMAJ 139(1):48-9, 1 Jul 1988, PMC1267987 all match the record.",
+    "PubMed lists it as Case Reports / Journal Article in CMAJ (MEDLINE-indexed, status MEDLINE). No comment, erratum or retraction link in the PubMed record. I could not read CMAJ's 1988 review policy, so peer_reviewed rests on it being a MEDLINE-indexed journal article.",
+    "The record's doi is null, which agrees with PubMed and Europe PMC (none assigned)."
+  ]
+}

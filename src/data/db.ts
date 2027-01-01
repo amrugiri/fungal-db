@@ -30,7 +30,9 @@ export const allSpecies = cache(async (): Promise<Species[]> => {
   const pics = pictures as Record<string, Img["pic"]>;
   return rows.map(({ measurement_sets, facts, images, ...s }) => {
     const id = (x: string) => x.slice(s.slug.length + 1); // ids are stored as "<slug>:<id>"
-    const sets = measurement_sets.map(({ measurements, ...x }) => ({ ...x, id: id(x.id), rows: measurements.sort((a, b) => a.position - b.position) })), own = facts.map((f) => ({ ...f, id: id(f.id) }));
+    // Huitlacoche is a gall that fungus and maize make together, so it is never called a whole mushroom.
+    const part = (m: string) => (s.slug === "ustilago-maydis" && m === "fruiting_body" ? "gall" : m);
+    const sets = measurement_sets.map(({ measurements, ...x }) => ({ ...x, material: part(x.material), id: id(x.id), rows: measurements.sort((a, b) => a.position - b.position) })), own = facts.map((f) => ({ ...f, id: id(f.id) }));
     const used = new Set([...sets, ...own].map((x) => x.source));
     return { ...s, images: images.map((i) => ({ ...i, pic: pics[i.file] })), sets, facts: own, sources: sources.filter((q) => used.has(q.id)) };
   });

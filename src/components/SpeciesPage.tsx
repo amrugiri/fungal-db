@@ -33,14 +33,15 @@ function Glance({ s }: { s: Species }) {
   const N = ({ t, h, say }: { t: string; h?: Hit; say: (h: Hit) => string }) => <div><dt>{t}</dt><dd>{h ? <><Num s={s} x={h.set} r={h.row} cited className="g-n" /><p>{say(h)}</p></> : <span className="g-0">No data</span>}</dd></div>;
   const W = ({ t, v, f, note, no = "None found" }: { t: string; v: string | null; f?: Fact; note?: string; no?: string }) => <div><dt>{t}</dt><dd>{v ? <><span className="g-w">{v}{f ? <>{"\u00A0"}<Ref s={s} f={f} /></> : null}</span>{note ? <p>{note}</p> : null}</> : <span className="g-0">{no}</span>}</dd></div>;
   const say = (k: "pdcaas" | "diaas", all: Hit[]) => (h: Hit) => [MATERIAL[h.set.material], how(h.set), spread(h, all)].filter(Boolean).join(", ").replace(/^./, (c) => c.toUpperCase());
-  const l = leading(s), sold = facts(s, "product")[0], ok = facts(s, "approval"), all = (k: string) => sets(s, "protein_quality").flatMap((set) => set.rows.filter((r) => r.key === k).map((row) => ({ set, row })));
+  const clause = (f: Fact) => tidy(f.value).split(/[:,;]|(?<=[a-z]{2})\.\s/)[0]!, goods = facts(s, "product"), sold = goods.find((f) => clause(f).length < 80) ?? goods[0], short = sold && clause(sold).length < 80 ? clause(sold) : undefined;
+  const l = leading(s), ok = facts(s, "approval"), all = (k: string) => sets(s, "protein_quality").flatMap((set) => set.rows.filter((r) => r.key === k).map((row) => ({ set, row })));
   return <dl className="glance" aria-label="Key facts">
     <N t="Protein" h={best.protein(s)} say={(h) => up([`${BASIS[h.set.basis]}, ${MATERIAL[h.set.material]}`, range(h, protein(s))].filter(Boolean).join(". "))} />
     <N t="PDCAAS" h={best.pdcaas(s)} say={say("pdcaas", all("pdcaas"))} />
     <N t="DIAAS" h={best.diaas(s)} say={say("diaas", all("diaas"))} />
     <W t="Limiting amino acid" no="No data" v={l?.name ?? null} f={l?.fact} note={l ? up(MATERIAL[l.fact.record?.material ?? ""] ?? l.fact.record?.material ?? "") : undefined} />
     <W t="Cleared as a protein food" v={s.ladder.approved === true ? cleared(s) : s.ladder.approved ? limited(s, "approved") : null} f={ok[0]} note={s.ladder.approved === true ? decision(ok[0]!) : undefined} />
-    <W t="On sale" v={s.ladder.on_sale === true ? "Yes" : s.ladder.on_sale ? limited(s, "on_sale") : null} f={sold} note={sold ? tidy(sold.value).split(/[:,;]|(?<=[a-z]{2})\.\s/)[0] : undefined} />
+    <W t="On sale" v={s.ladder.on_sale === true ? "Yes" : s.ladder.on_sale ? limited(s, "on_sale") : null} f={sold} note={short} />
   </dl>;
 }
 

@@ -1,0 +1,44 @@
+{
+ "source": {
+  "id": "zhang-2023-morel-stages",
+  "kind": "journal",
+  "authors": "Zhang C, Shi X, Zhang J, Zhang Y, Liu W, Wang W",
+  "year": 2023,
+  "title": "Integration of Metabolomes and Transcriptomes Provides Insights into Morphogenesis and Maturation in Morchella sextelata",
+  "venue": "Journal of Fungi",
+  "doi": "10.3390/jof9121143",
+  "url": "https://doi.org/10.3390/jof9121143",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10744280/fullTextXML",
+  "funding": "National Key Research and Development Program of China (2021YFD1600404); Postdoctoral Directional Training Foundation of Yunnan Province"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "zhang-2023-morel-stages/mature",
+   "field": "morphology",
+   "value": "A mature mushroom is over 10 cm in size, with a dark brown or black honeycomb cap and a white stem",
+   "record": {
+    "structure": "Whole mature mushroom"
+   },
+   "quote": "MFB: over 10 cm in size, unique honeycomb-like dark brown or black pileus, white stipe, with ascospore formation.",
+   "locator": "Section 2.1"
+  },
+  {
+   "id": "zhang-2023-morel-stages/young",
+   "field": "morphology",
+   "value": "A young mushroom is 5–6 cm in size, with a light yellow or light brown cap and a white stem",
+   "record": {
+    "structure": "Whole young mushroom"
+   },
+   "quote": "YFB: 5–6 cm in size, surface with unfolded ridges, light yellow or light brown pileus, white stipe and rapid growth",
+   "locator": "Section 2.1"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Spore, cap and stem sizes in the original description, Kuo et al. 2012, 10.3852/11-375",
+   "why": "Both open copies sit behind a check for automated readers, so we did not read the paper."
+  }
+ ]
+}

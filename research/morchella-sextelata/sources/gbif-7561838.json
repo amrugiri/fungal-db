@@ -1,0 +1,39 @@
+{
+ "source": {
+  "id": "gbif-7561838",
+  "kind": "taxonomy_db",
+  "authors": "GBIF Secretariat",
+  "year": 2027,
+  "title": "Morchella sextelata M.Kuo, GBIF Backbone Taxonomy",
+  "venue": "GBIF, read 2027-01-01",
+  "doi": null,
+  "url": "https://www.gbif.org/species/7561838",
+  "access": "full_text",
+  "read_at": "https://api.gbif.org/v1/species/7561838",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "gbif-7561838/name",
+   "field": "accepted_name",
+   "value": "Morchella sextelata M.Kuo",
+   "record": {
+    "authority": "M.Kuo"
+   },
+   "quote": "\"scientificName\":\"Morchella sextelata M.Kuo\" […] \"taxonomicStatus\":\"ACCEPTED\"",
+   "locator": "Record 7561838"
+  },
+  {
+   "id": "gbif-7561838/lineage",
+   "field": "lineage",
+   "value": "Fungi, Ascomycota, Pezizomycetes, Pezizales, Morchellaceae, Morchella",
+   "record": {
+    "rank": "species"
+   },
+   "quote": "\"kingdom\":\"Fungi\",\"phylum\":\"Ascomycota\",\"order\":\"Pezizales\",\"family\":\"Morchellaceae\",\"genus\":\"Morchella\" […] \"class\":\"Pezizomycetes\"",
+   "locator": "Record 7561838"
+  }
+ ],
+ "rejected": []
+}

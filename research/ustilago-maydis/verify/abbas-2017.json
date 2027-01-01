@@ -1,0 +1,25 @@
+{
+  "reader": "verifier (blind second reading)",
+  "read_at": "https://zenodo.org/records/14377498/files/fulltext.pdf",
+  "sets": {},
+  "facts": {
+    "abbas-2017/canned": {
+      "found": true,
+      "value": "28 commercial samples in cans and jars, bought in Minnesota grocery stores in 2012; fumonisin detected in 12. The paper names Fusarium species as the producers of fumonisin. The methods section counts 14 commercial samples in 2012, each can divided into two subsamples",
+      "quote": "In 2012, 28 CSG commercial products were purchased from grocery stores in Minnesota and fumonisn was detected in 12 products (0.10 to 0.38 μg g-1).",
+      "record": {
+        "material": "commercial_product (canned or jarred smut galls)"
+      },
+      "agrees": true
+    },
+    "abbas-2017/field": {
+      "found": true,
+      "value": "108 field gall samples collected in 2012, each the galls of one maize ear; fumonisin detected in 63%, up to 150.73 μg/g",
+      "quote": "A total of 108 CSG field samples ranging from stages R2 to R5 were collected in 2012 from corn fields and analyzed for aflatoxin and fumonisin. … fumonisin was detected in 63% of CGS samples R2 or older (up to 150.73 μg g-1) (Table 1). … Each sample represents galls from a separate ear",
+      "record": {
+        "material": "fruiting_body (galls from the field)"
+      },
+      "agrees": true
+    }
+  }
+}

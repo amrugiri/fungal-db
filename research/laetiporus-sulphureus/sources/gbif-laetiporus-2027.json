@@ -1,0 +1,47 @@
+{
+ "source": {
+  "id": "gbif-laetiporus-2027",
+  "kind": "taxonomy_db",
+  "authors": "GBIF Secretariat",
+  "year": 2027,
+  "title": "Laetiporus sulphureus (Bull.) Murrill, GBIF Backbone Taxonomy",
+  "venue": "GBIF",
+  "doi": null,
+  "url": "https://www.gbif.org/species/9072021",
+  "access": "full_text",
+  "read_at": "https://api.gbif.org/v1/species/9072021",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "gbif-laetiporus-2027/name",
+   "field": "accepted_name",
+   "value": "Laetiporus sulphureus (Bull.) Murrill",
+   "record": {
+    "authority": "(Bull.) Murrill"
+   },
+   "quote": "\"scientificName\":\"Laetiporus sulphureus (Bull.) Murrill\" [...] \"taxonomicStatus\":\"ACCEPTED\"",
+   "locator": "record 9072021, scientificName and taxonomicStatus"
+  },
+  {
+   "id": "gbif-laetiporus-2027/lineage",
+   "field": "lineage",
+   "value": "Fungi, Basidiomycota, Agaricomycetes, Polyporales, Laetiporaceae, Laetiporus",
+   "record": {
+    "rank": "species"
+   },
+   "quote": "\"kingdom\":\"Fungi\",\"phylum\":\"Basidiomycota\",\"order\":\"Polyporales\",\"family\":\"Laetiporaceae\",\"genus\":\"Laetiporus\" [...] \"class\":\"Agaricomycetes\"",
+   "locator": "record 9072021, kingdom to genus, and class"
+  },
+  {
+   "id": "gbif-laetiporus-2027/basionym",
+   "field": "synonym",
+   "value": "Boletus sulphureus Bull.",
+   "record": {},
+   "quote": "\"basionym\":\"Boletus sulphureus Bull.\"",
+   "locator": "record 9072021, basionym"
+  }
+ ],
+ "rejected": []
+}

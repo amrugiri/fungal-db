@@ -1,0 +1,49 @@
+{
+ "source": {
+  "id": "demorest-2024",
+  "kind": "journal",
+  "authors": "Demorest H, Hinnenkamp R, Cook-Shimanek M, Troeschel AN, Yeh M, Hallett TPC, Kuai D, Daniel J, Winquist A",
+  "year": 2024,
+  "title": "Outbreak Linked to Morel Mushroom Exposure — Montana, 2023",
+  "venue": "MMWR. Morbidity and Mortality Weekly Report",
+  "doi": "10.15585/mmwr.mm7310a1",
+  "url": "https://doi.org/10.15585/mmwr.mm7310a1",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10948192/fullTextXML",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "demorest-2024/outbreak",
+   "field": "safety_note",
+   "value": "In 2023, 51 people fell ill and two died after eating at a restaurant in Montana, USA. Raw or undercooked morels were the likely source",
+   "record": {
+    "material": "Raw or partly cooked farmed morels"
+   },
+   "quote": "During March–April 2023, a total of 51 persons reported gastrointestinal illness after dining at a Montana restaurant; two patients died. […] The findings from this investigation suggest that uncooked or undercooked morel mushrooms were the likely source of the outbreak.",
+   "locator": "Summary and Discussion"
+  },
+  {
+   "id": "demorest-2024/species",
+   "field": "safety_note",
+   "value": "DNA testing showed that the morels in the Montana outbreak were M. sextelata",
+   "record": {
+    "material": "Mushroom left over from the restaurant"
+   },
+   "quote": "DNA sequencing identified the mushroom specimen as Morchella sextelata, a species of true morel.",
+   "locator": "Footnotes, food specimens"
+  },
+  {
+   "id": "demorest-2024/cook",
+   "field": "safety_note",
+   "value": "Morels should be cooked thoroughly before eating, because cooking is likely to lower their toxins",
+   "record": {
+    "material": "Morels"
+   },
+   "quote": "Morels should be cooked thoroughly before consumption because cooking is likely to reduce toxin levels present in the mushrooms (1).",
+   "locator": "Discussion"
+  }
+ ],
+ "rejected": []
+}

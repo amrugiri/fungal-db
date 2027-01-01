@@ -1,0 +1,223 @@
+{
+ "source": {
+  "id": "novakovic-2025",
+  "kind": "journal",
+  "authors": "Novaković A, Karaman M, Šojić B, Ikonić P, Peulić T, Tomić J, Šipovac M",
+  "year": 2025,
+  "title": "From Forest to Fork: Antioxidant and Antimicrobial Potential of Laetiporus sulphureus (Bull.) Murrill in Cooked Sausages",
+  "venue": "Microorganisms 13(8):1832",
+  "doi": "10.3390/microorganisms13081832",
+  "url": "https://doi.org/10.3390/microorganisms13081832",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12388278/fullTextXML",
+  "funding": "Ministry of Scientific and Technological Development and Higher Education of the Republic of Srpska; Ministry of Science, Technological Development and Innovation of the Republic of Serbia"
+ },
+ "sets": [
+  {
+   "id": "novakovic-2025/amino",
+   "kind": "amino_acids",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 1",
+   "record": {
+    "strain_or_product": "Laetiporus sulphureus, wild, Sikola, eastern Serbia, autumn, voucher 12-00663",
+    "hydrolysis_method": "acid hydrolysis, conditions not stated; HPLC with fluorescence detector"
+   },
+   "rows": [
+    {
+     "key": "valine",
+     "value": 9.8,
+     "unit": "mg/g d.w.",
+     "sd": 0.22,
+     "quote": "Valine (Val) | 9.80 ± 0.22"
+    },
+    {
+     "key": "methionine",
+     "value": 1.5,
+     "unit": "mg/g d.w.",
+     "sd": 0.1,
+     "quote": "Methionine (Met) | 1.50 ± 0.10"
+    },
+    {
+     "key": "phenylalanine",
+     "value": 5.4,
+     "unit": "mg/g d.w.",
+     "sd": 0.07,
+     "quote": "Phenylalanine (Phe) | 5.40 ± 0.07"
+    },
+    {
+     "key": "isoleucine",
+     "value": 5.9,
+     "unit": "mg/g d.w.",
+     "sd": 0.11,
+     "quote": "Isoleucine (Ile) | 5.90 ± 0.11"
+    },
+    {
+     "key": "leucine",
+     "value": 12.4,
+     "unit": "mg/g d.w.",
+     "sd": 0.31,
+     "quote": "Leucine (Leu) | 12.4 ± 0.31"
+    },
+    {
+     "key": "lysine",
+     "value": 7.6,
+     "unit": "mg/g d.w.",
+     "sd": 0.13,
+     "quote": "Lysine (Lys) | 7.60 ± 0.13"
+    },
+    {
+     "key": "threonine",
+     "value": 8.5,
+     "unit": "mg/g d.w.",
+     "sd": 0.17,
+     "quote": "Threonine (Thr) | 8.50 ± 0.17"
+    },
+    {
+     "key": "histidine",
+     "value": 2.9,
+     "unit": "mg/g d.w.",
+     "sd": 0.05,
+     "quote": "Histidine (His) | 2.90 ± 0.05"
+    },
+    {
+     "key": "aspartic_acid",
+     "value": 16.1,
+     "unit": "mg/g d.w.",
+     "sd": 0.22,
+     "quote": "Aspartic acid (Asp) | 16.1 ± 0.22"
+    },
+    {
+     "key": "glutamic_acid",
+     "value": 26.2,
+     "unit": "mg/g d.w.",
+     "sd": 0.06,
+     "quote": "Glutamic acid (Glu) | 26.2 ± 0.06"
+    },
+    {
+     "key": "serine",
+     "value": 9.3,
+     "unit": "mg/g d.w.",
+     "sd": 0.27,
+     "quote": "Serine (Ser) | 9.30 ± 0.27"
+    },
+    {
+     "key": "glycine",
+     "value": 8.0,
+     "unit": "mg/g d.w.",
+     "sd": 0.12,
+     "quote": "Glycine (Gly) | 8.00 ± 0.12"
+    },
+    {
+     "key": "proline",
+     "value": 4.4,
+     "unit": "mg/g d.w.",
+     "sd": 0.09,
+     "quote": "Proline (Pro) | 4.40 ± 0.09"
+    },
+    {
+     "key": "arginine",
+     "value": 23.3,
+     "unit": "mg/g d.w.",
+     "sd": 0.16,
+     "quote": "Arginine (Arg) | 23.3 ± 0.16"
+    },
+    {
+     "key": "alanine",
+     "value": 14.4,
+     "unit": "mg/g d.w.",
+     "sd": 0.15,
+     "quote": "Alanine (Ala) | 14.4 ± 0.15"
+    },
+    {
+     "key": "tyrosine",
+     "value": 3.0,
+     "unit": "mg/g d.w.",
+     "sd": 0.07,
+     "quote": "Tyrosine (Tyr) | 3.00 ± 0.07"
+    },
+    {
+     "key": "cysteine",
+     "value": 26.8,
+     "unit": "mg/g d.w.",
+     "sd": 0.2,
+     "quote": "Cysteine (Cys) | 26.8 ± 0.20"
+    }
+   ]
+  },
+  {
+   "id": "novakovic-2025/minerals",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 3",
+   "record": {
+    "strain_or_product": "Laetiporus sulphureus, wild, Sikola, eastern Serbia, autumn, voucher 12-00663",
+    "protein_method": "not part of this table",
+    "nitrogen_factor": "not part of this table"
+   },
+   "rows": [
+    {
+     "key": "potassium",
+     "value": 21.5,
+     "unit": "mg/g d.w.",
+     "sd": 0.3,
+     "quote": "K | 21.5± 0.30"
+    },
+    {
+     "key": "magnesium",
+     "value": 0.84,
+     "unit": "mg/g d.w.",
+     "sd": 0.02,
+     "quote": "Mg | 0.84 ± 0.02"
+    },
+    {
+     "key": "calcium",
+     "value": 0.62,
+     "unit": "mg/g d.w.",
+     "sd": 0.01,
+     "quote": "Ca | 0.62 ± 0.01"
+    },
+    {
+     "key": "zinc",
+     "value": 58.3,
+     "unit": "mg/kg d.w.",
+     "sd": 0.5,
+     "quote": "Zn | 58.3 ± 0.50"
+    },
+    {
+     "key": "iron",
+     "value": 0.09,
+     "unit": "mg/kg d.w.",
+     "sd": 0.01,
+     "quote": "Fe | 0.09 ± 0.01"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "novakovic-2025/sausage",
+   "field": "analogue_study",
+   "value": "Cooked sausages of chicken and pork with an alcohol extract of the mushroom added as a preservative",
+   "record": {
+    "product_type": "cooked sausage",
+    "form_used": "ethanol extract of freeze-dried fruiting bodies",
+    "inclusion_level": "0.05 mg/kg",
+    "main_result": "After 30 days the fat oxidation value (TBARS) was 0.26 mg MDA/kg, against 0.36 in the control; a trained panel of seven scored the flavour significantly lower than the control"
+   },
+   "quote": "The treatment batch was supplemented with L. sulphureus ethanolic extract (LsEtOH) at a final concentration of 0.05 mg/kg [...] sausages supplemented with LsEtOH showed significantly lower TBARS levels (0.26 ± 0.02 mg MDA/kg) compared to the control group (0.36 ± 0.02 mg MDA/kg) by day 30 [...] Sausages formulated with 0.05 mg/kg LsEtOH received significantly lower flavor acceptability scores compared to the control group (p < 0.05)",
+   "locator": "Sections 2.13 and 3 (Lipid Oxidation; Sensory Evaluation)"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Protein 14.5%",
+   "why": "The text does not print whether this is of dry or fresh weight."
+  },
+  {
+   "what": "Sensory scores of the sausages",
+   "why": "Shown only as bars in Figure 2; no numbers are printed."
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "source": {
+  "id": "ncbi-taxonomy-5270",
+  "kind": "taxonomy_db",
+  "authors": "NCBI Taxonomy",
+  "year": 2027,
+  "title": "Mycosarcoma maydis (taxon 5270)",
+  "venue": "US National Library of Medicine, read 2027-01-01",
+  "doi": null,
+  "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=5270",
+  "access": "full_text",
+  "read_at": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=taxonomy&id=5270&retmode=xml",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "ncbi-taxonomy-5270/synonym",
+   "field": "synonym",
+   "value": "Mycosarcoma maydis, the name NCBI uses for the fungus; it lists Ustilago maydis as a synonym",
+   "record": {},
+   "quote": "<ScientificName>Mycosarcoma maydis</ScientificName> … <Synonym>Ustilago maydis</Synonym>",
+   "locator": "ScientificName and OtherNames"
+  },
+  {
+   "id": "ncbi-taxonomy-5270/common",
+   "field": "common_name",
+   "value": "huitlacoche",
+   "record": {},
+   "quote": "<CommonName>huitlacoche</CommonName>",
+   "locator": "OtherNames, CommonName"
+  },
+  {
+   "id": "ncbi-taxonomy-5270/common-english",
+   "field": "common_name",
+   "value": "corn smut",
+   "record": {},
+   "quote": "<GenbankCommonName>corn smut</GenbankCommonName>",
+   "locator": "OtherNames, GenbankCommonName"
+  },
+  {
+   "id": "ncbi-taxonomy-5270/kingdom",
+   "field": "lineage",
+   "value": "Fungi",
+   "record": {
+    "rank": "kingdom"
+   },
+   "quote": "<ScientificName>Fungi</ScientificName> <Rank>kingdom</Rank>",
+   "locator": "LineageEx, rank \"kingdom\""
+  },
+  {
+   "id": "ncbi-taxonomy-5270/phylum",
+   "field": "lineage",
+   "value": "Basidiomycota",
+   "record": {
+    "rank": "phylum"
+   },
+   "quote": "<ScientificName>Basidiomycota</ScientificName> <Rank>phylum</Rank>",
+   "locator": "LineageEx, rank \"phylum\""
+  },
+  {
+   "id": "ncbi-taxonomy-5270/class",
+   "field": "lineage",
+   "value": "Ustilaginomycetes",
+   "record": {
+    "rank": "class"
+   },
+   "quote": "<ScientificName>Ustilaginomycetes</ScientificName> <Rank>class</Rank>",
+   "locator": "LineageEx, rank \"class\""
+  },
+  {
+   "id": "ncbi-taxonomy-5270/order",
+   "field": "lineage",
+   "value": "Ustilaginales",
+   "record": {
+    "rank": "order"
+   },
+   "quote": "<ScientificName>Ustilaginales</ScientificName> <Rank>order</Rank>",
+   "locator": "LineageEx, rank \"order\""
+  }
+ ],
+ "rejected": []
+}

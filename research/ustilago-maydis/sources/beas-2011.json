@@ -1,0 +1,206 @@
+{
+ "source": {
+  "id": "beas-2011",
+  "kind": "journal",
+  "authors": "Beas F R, Loarca P G, Guzmán M SH, Rodriguez MG, Vasco M NL, Guevara L F",
+  "year": 2011,
+  "title": "Potencial nutracéutico de componentes bioactivos presentes en huitlacoche de la zona centro de México",
+  "venue": "Revista Mexicana de Ciencias Farmacéuticas 42(2): 36-44",
+  "doi": null,
+  "url": "https://www.scielo.org.mx/scielo.php?script=sci_arttext&pid=S1870-01952011000200006",
+  "access": "full_text",
+  "read_at": "https://www.scielo.org.mx/pdf/rmcf/v42n2/v42n2a6.pdf",
+  "funding": "CONACyT; Universidad Autónoma de Aguascalientes; PROMEP; INIFAP; Universidad Autónoma de Querétaro"
+ },
+ "sets": [
+  {
+   "id": "beas-2011/market",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Análisis proximal, p. 39, mean of collected samples; basis in the abstract",
+   "record": {
+    "strain_or_product": "Galls collected at markets in five towns of central Mexico; maize variety and days since infection not stated",
+    "protein_method": "official AOAC method, not named",
+    "nitrogen_factor": "not stated"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 12.4,
+     "unit": "%",
+     "quote": "presentando un promedio de 12.4% de proteína en muestras colectadas"
+    }
+   ]
+  },
+  {
+   "id": "beas-2011/pipitillo",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Análisis proximal, p. 39, variety Pipitillo; basis in the abstract",
+   "record": {
+    "strain_or_product": "Galls grown by inoculating the Mexican landrace maize Pipitillo; inoculated in July, harvested in September",
+    "protein_method": "official AOAC method, not named",
+    "nitrogen_factor": "not stated"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 12.6,
+     "unit": "%",
+     "quote": "11.8% y 12.6% en Pipitillo"
+    }
+   ]
+  },
+  {
+   "id": "beas-2011/negro",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Análisis proximal, p. 39, variety Negro; basis in the abstract",
+   "record": {
+    "strain_or_product": "Galls grown by inoculating the Mexican landrace maize Negro; inoculated in July, harvested in September",
+    "protein_method": "official AOAC method, not named",
+    "nitrogen_factor": "not stated"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 11.8,
+     "unit": "%",
+     "quote": "en las variedades Negro y Amarillo presentaron 11.8%"
+    }
+   ]
+  },
+  {
+   "id": "beas-2011/fibre-all",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Abstract (Resumen), total dietary fibre",
+   "record": {
+    "strain_or_product": "All samples: market galls and galls grown on three landrace maizes",
+    "protein_method": "not applicable: fibre only",
+    "nitrogen_factor": "not applicable"
+   },
+   "rows": [
+    {
+     "key": "fibre",
+     "min": 54,
+     "max": 65,
+     "unit": "%",
+     "quote": "Se encontraron cantidades considerables de proteína [11.5-14.2% base seca (bs)] y de 54 a 65% bs de fibra dietaria total (método oficial enzimático-gravimétrico)."
+    }
+   ]
+  },
+  {
+   "id": "beas-2011/moisture-all",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "fresh_weight",
+   "locator": "p. 40, moisture range",
+   "record": {
+    "strain_or_product": "All samples: market galls and galls grown on three landrace maizes",
+    "protein_method": "not applicable: moisture only",
+    "nitrogen_factor": "not applicable"
+   },
+   "rows": [
+    {
+     "key": "moisture",
+     "min": 80,
+     "max": 86,
+     "unit": "%",
+     "quote": "El huitlacoche presentó un rango de humedad de 80 a 86%"
+    }
+   ]
+  },
+  {
+   "id": "beas-2011/sugars-negro",
+   "kind": "taste_compounds",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 1, row NEG",
+   "record": {
+    "method": "HPLC of an 80% ethanol extract",
+    "strain_or_product": "Galls grown by inoculating the Mexican landrace maize Negro; inoculated in July, harvested in September"
+   },
+   "rows": [
+    {
+     "key": "glucose",
+     "value": 1066,
+     "unit": "mg/100 g",
+     "sd": 1.9,
+     "quote": "NEG 8.4±0.4 b 1066±1.9 a 553±0.3 a 248±1.8 a"
+    },
+    {
+     "key": "fructose",
+     "value": 553,
+     "unit": "mg/100 g",
+     "sd": 0.3,
+     "quote": "NEG 8.4±0.4 b 1066±1.9 a 553±0.3 a 248±1.8 a"
+    },
+    {
+     "key": "sucrose",
+     "value": 248,
+     "unit": "mg/100 g",
+     "sd": 1.8,
+     "quote": "NEG 8.4±0.4 b 1066±1.9 a 553±0.3 a 248±1.8 a"
+    }
+   ]
+  },
+  {
+   "id": "beas-2011/sugars-pipitillo",
+   "kind": "taste_compounds",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 1, row PIP",
+   "record": {
+    "method": "HPLC of an 80% ethanol extract",
+    "strain_or_product": "Galls grown by inoculating the Mexican landrace maize Pipitillo; inoculated in July, harvested in September"
+   },
+   "rows": [
+    {
+     "key": "glucose",
+     "value": 741,
+     "unit": "mg/100 g",
+     "sd": 6.4,
+     "quote": "PIP 5.1±0.2 d 741±6.4 a 448±0.4 a 246±0.5 a"
+    },
+    {
+     "key": "fructose",
+     "value": 448,
+     "unit": "mg/100 g",
+     "sd": 0.4,
+     "quote": "PIP 5.1±0.2 d 741±6.4 a 448±0.4 a 246±0.5 a"
+    },
+    {
+     "key": "sucrose",
+     "value": 246,
+     "unit": "mg/100 g",
+     "sd": 0.5,
+     "quote": "PIP 5.1±0.2 d 741±6.4 a 448±0.4 a 246±0.5 a"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "beas-2011/sweet",
+   "field": "flavour",
+   "value": "The authors describe huitlacoche as characteristically sweet compared with button and oyster mushrooms, and link this to its sugars",
+   "record": {
+    "material": "fruiting_body",
+    "how_judged": "authors' remark, no tasting panel"
+   },
+   "quote": "explica el característico sabor dulce que presenta el huitlacoche con respecto a otros hongos comestibles como Agaricus bisporus y setas (Pleurotus ostreatus)",
+   "locator": "p. 40"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Fat and ash, p. 39-40",
+   "why": "The basis is printed for protein and fibre but not for fat or ash."
+  }
+ ]
+}

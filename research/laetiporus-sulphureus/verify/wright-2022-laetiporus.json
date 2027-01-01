@@ -1,0 +1,55 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10652036/fullTextXML",
+  "sets": {
+    "wright-2022-laetiporus/spores": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "not stated (species description, citing Ryvarden & Melo, 2017)",
+        "conditions": "not stated",
+        "method": "not stated"
+      },
+      "rows": {
+        "spore_length": {
+          "min": 5,
+          "max": 8,
+          "unit": "μm",
+          "quote": "Spores are ellipsoid to ovoid, smooth, hyaline, measuring 5–8 × 4–5 μm ( Ryvarden & Melo, 2017)."
+        },
+        "spore_width": {
+          "min": 4,
+          "max": 5,
+          "unit": "μm",
+          "quote": "Spores are ellipsoid to ovoid, smooth, hyaline, measuring 5–8 × 4–5 μm ( Ryvarden & Melo, 2017)."
+        }
+      }
+    }
+  },
+  "facts": {
+    "wright-2022-laetiporus/common": {
+      "found": true,
+      "value": "chicken of the woods",
+      "quote": "Laetiporus sulphureus (chicken of the woods) is a poroid fungus",
+      "agrees": true
+    },
+    "wright-2022-laetiporus/bracket": {
+      "found": true,
+      "value": "Large, fleshy, orange to citric yellow, annual bracket-like sporocarps with an undulating margin, up to 40 cm in size, single or in large imbricate clusters. Structure: fruiting body.",
+      "quote": "produces large, fleshy, orange to citric yellow, annual bracket-like sporocarps, with an undulating margin, which can grow up to 40 cm in size.",
+      "agrees": true
+    },
+    "wright-2022-laetiporus/pores": {
+      "found": true,
+      "value": "Smooth, vivid yellow pore layer on the underside with 3–4 pores per millimetre. Structure: pore layer.",
+      "quote": "A smooth, vivid yellow pore layer with 3–4 pores per millimetre can be observed in the underside.",
+      "agrees": true
+    },
+    "wright-2022-laetiporus/hyphae": {
+      "found": true,
+      "value": "Sporocarps have a dimitic hyphal structure and the generative hyphae lack clamps; in culture the hyphae are clamped. Structure: hyphae of the fruiting body.",
+      "quote": "They have a dimitic hyphal structure and the generative hyphae lack clamps.",
+      "agrees": true
+    }
+  }
+}

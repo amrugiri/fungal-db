@@ -1,0 +1,119 @@
+{
+ "source": {
+  "id": "aydogdu-2017",
+  "kind": "journal",
+  "authors": "Aydoğdu M, Gölükçü M",
+  "year": 2017,
+  "title": "Nutritional value of huitlacoche, maize mushroom caused by Ustilago maydis",
+  "venue": "Food Science and Technology (Campinas) 37(4): 531-535",
+  "doi": "10.1590/1678-457x.19416",
+  "url": "https://doi.org/10.1590/1678-457X.19416",
+  "access": "full_text",
+  "read_at": "https://www.scielo.br/j/cta/a/q8m4XtpcWVp9yBWSdtSM9MP/?lang=en",
+  "funding": null
+ },
+ "sets": [
+  {
+   "id": "aydogdu-2017/dry",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 2; basis in Results and Discussion",
+   "record": {
+    "strain_or_product": "Galls from field maize, dent variety Side, Antalya, Turkey; natural infection, picked 18 days after galls appeared",
+    "protein_method": "Kjeldahl",
+    "nitrogen_factor": "6.25"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 12.0,
+     "unit": "%",
+     "sd": 0.1,
+     "quote": "Crude protein | 12.0 ± 0.1 |"
+    },
+    {
+     "key": "fat",
+     "value": 1.8,
+     "unit": "%",
+     "sd": 0.02,
+     "quote": "Total fat | 1.80 ± 0.02 |"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 45.0,
+     "unit": "%",
+     "sd": 0.26,
+     "quote": "Carbohydrate | 45.0 ± 0.26 |"
+    }
+   ]
+  },
+  {
+   "id": "aydogdu-2017/fresh",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "fresh_weight",
+   "locator": "Table 2, moisture row",
+   "record": {
+    "strain_or_product": "Galls from field maize, dent variety Side, Antalya, Turkey; natural infection, picked 18 days after galls appeared",
+    "protein_method": "not applicable: moisture only",
+    "nitrogen_factor": "not applicable"
+   },
+   "rows": [
+    {
+     "key": "moisture",
+     "value": 90.0,
+     "unit": "%",
+     "sd": 0.18,
+     "quote": "Moisture | 90.0 ± 0.18 |"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "aydogdu-2017/gall",
+   "field": "morphology",
+   "value": "The food is a gall: the fungus mixed with enlarged cells of the maize cob",
+   "record": {
+    "structure": "gall"
+   },
+   "quote": "The galls (huitlacoche) on maize cobs were observed as semi-fleshy, consisting of the smut fungus intermixed with enlarged cells of the cobs of the plant.",
+   "locator": "Results, first paragraph"
+  },
+  {
+   "id": "aydogdu-2017/gall-colour",
+   "field": "morphology",
+   "value": "Galls were mostly whitish outside and black inside, from the spores",
+   "record": {
+    "structure": "gall"
+   },
+   "quote": "External part of the galls were mostly whitish in colour and lightly soft and delicate structure while internal parts were black due to teliospores of the fungus.",
+   "locator": "Results, first paragraph"
+  },
+  {
+   "id": "aydogdu-2017/gall-size",
+   "field": "morphology",
+   "value": "Galls measured 1.2 to 14.1 cm across",
+   "record": {
+    "structure": "gall"
+   },
+   "quote": "Size of the galls ranged from 1.2 cm to 14.1 cm diameter",
+   "locator": "Results, first paragraph"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Table 3, minerals in mg/kg",
+   "why": "The paper does not print whether the values are for dry or fresh galls."
+  },
+  {
+   "what": "Table 2, crude cellulose 11.0%",
+   "why": "Crude cellulose is not the same measure as dietary fibre, and the data dictionary has no field for it."
+  },
+  {
+   "what": "Amino acids in the Discussion",
+   "why": "Repeated from other papers."
+  }
+ ]
+}

@@ -1,0 +1,236 @@
+{
+ "source": {
+  "id": "qiu-2024-morel",
+  "kind": "journal",
+  "authors": "Qiu Z, Ren S, Zhao J, Cui L, Li H, Jiang B, Zhang M, Shu L, Li T",
+  "year": 2024,
+  "title": "Comparative analysis of the nutritional and biological properties between the pileus and stipe of Morchella sextelata",
+  "venue": "Frontiers in Nutrition",
+  "doi": "10.3389/fnut.2023.1326461",
+  "url": "https://doi.org/10.3389/fnut.2023.1326461",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10796790/fullTextXML",
+  "funding": "National Natural Science Foundation of China (32302632); China Postdoctoral Science Foundation (2023MD734195)"
+ },
+ "sets": [
+  {
+   "id": "qiu-2024-morel/cap-moisture",
+   "kind": "composition",
+   "material": "cap",
+   "basis": "fresh_weight",
+   "locator": "Table 1, Pileus",
+   "record": {
+    "strain_or_product": "Strain CCMJ5600, grown in a climate chamber",
+    "protein_method": "not applicable",
+    "nitrogen_factor": "not applicable"
+   },
+   "rows": [
+    {
+     "key": "moisture",
+     "value": 88.96,
+     "unit": "%",
+     "sd": 0.29,
+     "quote": "Moisture (%) | 88.96 ± 0.29a | 83.79 ± 1.82b"
+    }
+   ]
+  },
+  {
+   "id": "qiu-2024-morel/stem-moisture",
+   "kind": "composition",
+   "material": "stem",
+   "basis": "fresh_weight",
+   "locator": "Table 1, Stipe",
+   "record": {
+    "strain_or_product": "Strain CCMJ5600, grown in a climate chamber",
+    "protein_method": "not applicable",
+    "nitrogen_factor": "not applicable"
+   },
+   "rows": [
+    {
+     "key": "moisture",
+     "value": 83.79,
+     "unit": "%",
+     "sd": 1.82,
+     "quote": "Moisture (%) | 88.96 ± 0.29a | 83.79 ± 1.82b"
+    }
+   ]
+  },
+  {
+   "id": "qiu-2024-morel/cap-minerals",
+   "kind": "composition",
+   "material": "cap",
+   "basis": "dry_weight",
+   "locator": "Table 2, Pileus; measured on freeze-dried powder",
+   "record": {
+    "strain_or_product": "Strain CCMJ5600, grown in a climate chamber",
+    "protein_method": "not applicable",
+    "nitrogen_factor": "not applicable"
+   },
+   "rows": [
+    {
+     "key": "zinc",
+     "value": 91.46,
+     "unit": "mg/kg",
+     "sd": 3.4,
+     "quote": "Mineral elements | Zn | 91.46 ± 3.4 | 93.94 ± 2.5"
+    },
+    {
+     "key": "iron",
+     "value": 200.0,
+     "unit": "mg/kg",
+     "sd": 3.5,
+     "quote": "Fe | 200 ± 3.5a | 150 ± 2.6b"
+    },
+    {
+     "key": "magnesium",
+     "value": 540.0,
+     "unit": "mg/kg",
+     "sd": 12.0,
+     "quote": "Mg | 540 ± 12a | 430 ± 19b"
+    },
+    {
+     "key": "sodium",
+     "value": 360.0,
+     "unit": "mg/kg",
+     "sd": 8.0,
+     "quote": "Na | 360 ± 8a | 150 ± 10b"
+    },
+    {
+     "key": "calcium",
+     "value": 450.0,
+     "unit": "mg/kg",
+     "sd": 11.0,
+     "quote": "Ca | 450 ± 11a | 270 ± 15b"
+    },
+    {
+     "key": "potassium",
+     "value": 16380.0,
+     "unit": "mg/kg",
+     "sd": 67.0,
+     "quote": "K | 16,380 ± 67a | 9,050 ± 43b"
+    },
+    {
+     "key": "phosphorus",
+     "value": 1880.0,
+     "unit": "mg/kg",
+     "sd": 22.0,
+     "quote": "P | 1880 ± 22a | 1,430 ± 16b"
+    }
+   ]
+  },
+  {
+   "id": "qiu-2024-morel/stem-minerals",
+   "kind": "composition",
+   "material": "stem",
+   "basis": "dry_weight",
+   "locator": "Table 2, Stipe; measured on freeze-dried powder",
+   "record": {
+    "strain_or_product": "Strain CCMJ5600, grown in a climate chamber",
+    "protein_method": "not applicable",
+    "nitrogen_factor": "not applicable"
+   },
+   "rows": [
+    {
+     "key": "zinc",
+     "value": 93.94,
+     "unit": "mg/kg",
+     "sd": 2.5,
+     "quote": "Mineral elements | Zn | 91.46 ± 3.4 | 93.94 ± 2.5"
+    },
+    {
+     "key": "iron",
+     "value": 150.0,
+     "unit": "mg/kg",
+     "sd": 2.6,
+     "quote": "Fe | 200 ± 3.5a | 150 ± 2.6b"
+    },
+    {
+     "key": "magnesium",
+     "value": 430.0,
+     "unit": "mg/kg",
+     "sd": 19.0,
+     "quote": "Mg | 540 ± 12a | 430 ± 19b"
+    },
+    {
+     "key": "sodium",
+     "value": 150.0,
+     "unit": "mg/kg",
+     "sd": 10.0,
+     "quote": "Na | 360 ± 8a | 150 ± 10b"
+    },
+    {
+     "key": "calcium",
+     "value": 270.0,
+     "unit": "mg/kg",
+     "sd": 15.0,
+     "quote": "Ca | 450 ± 11a | 270 ± 15b"
+    },
+    {
+     "key": "potassium",
+     "value": 9050.0,
+     "unit": "mg/kg",
+     "sd": 43.0,
+     "quote": "K | 16,380 ± 67a | 9,050 ± 43b"
+    },
+    {
+     "key": "phosphorus",
+     "value": 1430.0,
+     "unit": "mg/kg",
+     "sd": 16.0,
+     "quote": "P | 1880 ± 22a | 1,430 ± 16b"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "qiu-2024-morel/strain",
+   "field": "strain",
+   "value": "CCMJ5600, grown for this nutrition study",
+   "record": {
+    "collection": "Culture Collection Center of Mycology, Jilin Agriculture University",
+    "number": "CCMJ5600",
+    "used_for": "Nutrition of caps and stems"
+   },
+   "quote": "The M. sextelata strain (CCMJ5600) was obtained from the Culture Collection Center of Mycology of Jilin Agriculture University.",
+   "locator": "Strain, culture conditions and sample preparation"
+  },
+  {
+   "id": "qiu-2024-morel/stems-wasted",
+   "field": "production",
+   "value": "Stems cut off during grading are often sold very cheaply or thrown away",
+   "record": {
+    "form": "Stems of the farmed mushroom",
+    "process": "Trimming to meet quality grades"
+   },
+   "quote": "The cutted stipe parts are often sold at a very low price or discarded, resulting in great waste and loss.",
+   "locator": "Introduction"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Protein, carbohydrate, fibre, fat, ash and energy of the dried powder, Table 1",
+   "why": "Protein (42.87%), carbohydrate (73.10%) and ash (14.25%) of the cap add up to far more than 100%, and total fibre is given as 0.19%. We cannot tell which figures are wrong."
+  },
+  {
+   "what": "Vitamins, Table 2",
+   "why": "Vitamin B1 is printed as about 1 g per kg, which is far outside what foods hold; the units cannot be trusted."
+  },
+  {
+   "what": "Amino acids, Table 3",
+   "why": "The method says free amino acids, but the amounts (about 172 mg/g) are those of whole protein. It is unclear what was measured."
+  },
+  {
+   "what": "Nucleotides, Table 3",
+   "why": "The basis is not printed in the table, and GMP is several times higher than in Liao 2025."
+  },
+  {
+   "what": "Protein and fat of the whole mushroom in Huang 2024, 10.3390/microorganisms12122406",
+   "why": "Crude protein is 360.56 mg/g, but neither the paper nor its supplement says whether that is dry or fresh weight."
+  },
+  {
+   "what": "Soluble protein in Gong 2026, 10.1016/j.fochx.2026.103674",
+   "why": "Measured by dye in a hot-water extract, so it is not the protein content of the mushroom."
+  }
+ ]
+}

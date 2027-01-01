@@ -1,0 +1,461 @@
+{
+ "source": {
+  "id": "yue-2026-morel",
+  "kind": "journal",
+  "authors": "Yue Y, Wang Q, Zhang Y, Xiao T, Hao H, Tong Z, Li W, Huang J, Zhang J, Chen H",
+  "year": 2026,
+  "title": "Preharvest soybean meal supplementation alters tissue-specific protein and amino acid composition in Morchella sextelata: integrated transcriptomic and proteomic analysis",
+  "venue": "Frontiers in Nutrition",
+  "doi": "10.3389/fnut.2026.1979592",
+  "url": "https://doi.org/10.3389/fnut.2026.1979592",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13724355/fullTextXML",
+  "funding": "Agriculture Research System of Shanghai (202609); Zhupao Program of Shanghai Academy of Agricultural Sciences"
+ },
+ "sets": [
+  {
+   "id": "yue-2026-morel/cap-protein",
+   "kind": "composition",
+   "material": "cap",
+   "basis": "dry_weight",
+   "locator": "Supplementary Table S1, CKC column",
+   "record": {
+    "strain_or_product": "Strain Shen Yang No. 4, farmed in Shanghai with the usual nutrient bags (5% soybean meal)",
+    "protein_method": "Kjeldahl nitrogen",
+    "nitrogen_factor": "6.25"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 303.13,
+     "unit": "g/kg",
+     "sd": 15.57,
+     "quote": "Protein (g/kg DW) | 303.13 ± 15.57 e | 331.30 ± 0.86 c | 325.53 ± 19.95cd | 365.99 ± 11.41ab | 384.39 ± 6.05 a | 355.03 ± 3.80 b | 295.04 ± 3.89 e | 310.67 ± 13.28 cde | 300.69 ± 14.79 e | 309.06 ± 6.32 de | 354.52 ± 8.59 b | 328.24 ± 15.07cd"
+    }
+   ]
+  },
+  {
+   "id": "yue-2026-morel/cap-amino-acids",
+   "kind": "amino_acids",
+   "material": "cap",
+   "basis": "dry_weight",
+   "locator": "Supplementary Table S1, CKC column",
+   "record": {
+    "strain_or_product": "Strain Shen Yang No. 4, farmed in Shanghai with the usual nutrient bags (5% soybean meal)",
+    "hydrolysis_method": "Acid hydrolysis, 6 mol/L HCl with 0.1% phenol, 100 °C, 20 h; tryptophan by a separate alkaline hydrolysis"
+   },
+   "rows": [
+    {
+     "key": "aspartic_acid",
+     "value": 31.09,
+     "unit": "mg/g",
+     "sd": 0.45,
+     "quote": "Asp (mg/g DW) | 31.09 ± 0.45 e | 32.09 ± 0.76 d | 30.17 ± 0.29 f | 32.85 ± 0.40 c | 35.57 ± 0.42 a | 34.33 ± 0.45 b | 25.24 ± 0.37 i | 27.82 ± 0.46 h | 28.54 ± 0.11 g | 31.69 ± 0.50 de | 33.22 ± 0.30 c | 31.23 ± 0.26 e"
+    },
+    {
+     "key": "glutamic_acid",
+     "value": 32.69,
+     "unit": "mg/g",
+     "sd": 0.27,
+     "quote": "Glu (mg/g DW) | 32.69 ± 0.27 h | 34.26 ± 0.81 ef | 34.29 ± 0.24 ef | 33.23 ± 0.09 gh | 35.44 ± 0.48 cd | 36.18 ± 0.65 bc | 28.33 ± 0.40 i | 35.00 ± 0.99 de | 33.96 ± 0.30 fg | 35.26 ± 0.51 cd | 36.96 ± 0.38 ab | 37.67 ± 0.53 a"
+    },
+    {
+     "key": "serine",
+     "value": 14.04,
+     "unit": "mg/g",
+     "sd": 0.34,
+     "quote": "Ser (mg/g DW) | 14.04 ± 0.34 e | 14.92 ± 0.18 cd | 15.20 ± 0.24 c | 14.81 ± 0.24 d | 17.24 ± 0.26 a | 15.96 ± 0.17 b | 11.64 ± 0.07 g | 13.02 ± 0.09 f | 14.03 ± 0.16 e | 14.07 ± 0.22 e | 14.92 ± 0.12 cd | 15.61 ± 0.23 b"
+    },
+    {
+     "key": "glycine",
+     "value": 17.93,
+     "unit": "mg/g",
+     "sd": 0.27,
+     "quote": "Gly (mg/g DW) | 17.93 ± 0.27 f | 18.66 ± 0.47 de | 17.62 ± 0.39 f | 19.52 ± 0.39 c | 23.17 ± 0.57 a | 21.68 ± 0.32 b | 12.57 ± 0.13 i | 15.00 ± 0.25 h | 15.75 ± 0.31 g | 18.13 ± 0.10 ef | 18.75 ± 0.30 d | 18.96 ± 0.27 cd"
+    },
+    {
+     "key": "histidine",
+     "value": 4.54,
+     "unit": "mg/g",
+     "sd": 0.04,
+     "quote": "His (mg/g DW) | 4.54 ± 0.04 fg | 5.05 ± 0.06 b | 4.38 ± 0.05 hi | 4.44 ± 0.06 gh | 5.18 ± 0.01 a | 4.77 ± 0.07 cd | 3.48 ± 0.05 j | 4.35 ± 0.08 hi | 4.63 ± 0.05 ef | 4.32 ± 0.07 i | 4.84 ± 0.07 c | 4.71 ± 0.07 de"
+    },
+    {
+     "key": "arginine",
+     "value": 14.82,
+     "unit": "mg/g",
+     "sd": 0.19,
+     "quote": "Arg (mg/g DW) | 14.82 ± 0.19 de | 14.97 ± 0.14 cd | 14.61 ± 0.25 e | 15.19 ± 0.14 bc | 15.35 ± 0.18 b | 16.38 ± 0.09 a | 9.32 ± 0.12 j | 10.60 ± 0.12 h | 11.63 ± 0.14 g | 10.27 ± 0.02 i | 11.68 ± 0.20 g | 12.79 ± 0.15 f"
+    },
+    {
+     "key": "threonine",
+     "value": 13.29,
+     "unit": "mg/g",
+     "sd": 0.23,
+     "quote": "Thr (mg/g DW) | 13.29 ± 0.23 e | 14.13 ± 0.20 c | 13.54 ± 0.11 de | 13.35 ± 0.16 e | 15.75 ± 0.27 a | 14.42 ± 0.20 bc | 10.63 ± 0.09 h | 11.83 ± 0.19 g | 12.73 ± 0.22 f | 12.82 ± 0.13 f | 13.68 ± 0.18 d | 14.66 ± 0.12 b"
+    },
+    {
+     "key": "alanine",
+     "value": 19.92,
+     "unit": "mg/g",
+     "sd": 0.22,
+     "quote": "Ala (mg/g DW) | 19.92 ± 0.22 e | 20.43 ± 0.48 de | 19.90 ± 0.25 e | 21.14 ± 0.25 c | 23.28 ± 0.23 a | 22.74 ± 0.36 ab | 16.59 ± 0.20 f | 20.43 ± 0.32 de | 20.57 ± 0.48 d | 21.47 ± 0.39 c | 22.63 ± 0.09 b | 23.16 ± 0.34 ab"
+    },
+    {
+     "key": "proline",
+     "value": 19.69,
+     "unit": "mg/g",
+     "sd": 0.17,
+     "quote": "Pro (mg/g DW) | 19.69 ± 0.17 e | 20.40 ± 0.28 d | 18.94 ± 0.24 f | 21.25 ± 0.19 c | 26.55 ± 0.29 a | 24.72 ± 0.31 b | 12.35 ± 0.14 i | 14.86 ± 0.18 h | 16.21 ± 0.15 g | 18.78 ± 0.21 f | 19.95 ± 0.14 e | 18.83 ± 0.21 f"
+    },
+    {
+     "key": "tyrosine",
+     "value": 10.63,
+     "unit": "mg/g",
+     "sd": 0.07,
+     "quote": "Tyr (mg/g DW) | 10.63 ± 0.07 f | 11.85 ± 0.17 c | 10.99 ± 0.08 e | 10.60 ± 0.02 f | 12.85 ± 0.12 a | 12.21 ± 0.12 b | 8.01 ± 0.06 i | 9.24 ± 0.10 h | 10.11 ± 0.13 g | 10.78 ± 0.11 f | 11.88 ± 0.14 c | 11.48 ± 0.22 d"
+    },
+    {
+     "key": "valine",
+     "value": 11.59,
+     "unit": "mg/g",
+     "sd": 0.19,
+     "quote": "Val (mg/g DW) | 11.59 ± 0.19 ef | 12.06 ± 0.09 d | 11.73 ± 0.15 e | 11.51 ± 0.17 ef | 13.13 ± 0.21 a | 12.85 ± 0.10 b | 8.95 ± 0.07 i | 10.34 ± 0.06 h | 11.13 ± 0.05 g | 11.34 ± 0.25 fg | 12.10 ± 0.19 d | 12.58 ± 0.09 c"
+    },
+    {
+     "key": "methionine",
+     "value": 6.38,
+     "unit": "mg/g",
+     "sd": 0.05,
+     "quote": "Met (mg/g DW) | 6.38 ± 0.05 d | 6.60 ± 0.15 c | 6.31 ± 0.07 d | 6.40 ± 0.08 cd | 7.54 ± 0.10 a | 6.99 ± 0.09 b | 4.55 ± 0.05 h | 5.27 ± 0.03 g | 5.63 ± 0.06 f | 6.14 ± 0.08 e | 6.62 ± 0.14 bc | 6.13 ± 0.07 e"
+    },
+    {
+     "key": "cysteine",
+     "value": 0.11,
+     "unit": "mg/g",
+     "sd": 0.0,
+     "quote": "Cys (mg/g DW) | 0.11 ± 0.00 h | 0.14 ± 0.00 e | 0.12 ± 0.00 g | 0.19 ± 0.00 d | 0.23 ± 0.01 a | 0.20 ± 0.00 c | 0.12 ± 0.00 g | 0.12 ± 0.00 g | 0.13 ± 0.00 f | 0.21 ± 0.00 c | 0.22 ± 0.00 b | 0.13 ± 0.00 f"
+    },
+    {
+     "key": "isoleucine",
+     "value": 10.59,
+     "unit": "mg/g",
+     "sd": 0.1,
+     "quote": "Ile (mg/g DW) | 10.59 ± 0.10 e | 11.12 ± 0.15 d | 10.63 ± 0.15 e | 10.33 ± 0.11 f | 12.14 ± 0.07 a | 11.84 ± 0.09 b | 7.72 ± 0.16 i | 9.04 ± 0.19 h | 9.96 ± 0.05 g | 9.92 ± 0.09 g | 10.77 ± 0.07 e | 11.37 ± 0.13 c"
+    },
+    {
+     "key": "leucine",
+     "value": 22.83,
+     "unit": "mg/g",
+     "sd": 0.66,
+     "quote": "Leu (mg/g DW) | 22.83 ± 0.66 d | 23.75 ± 0.33 c | 22.32 ± 0.33 d | 23.92 ± 0.35 c | 27.61 ± 0.42 a | 26.22 ± 0.41 b | 16.49 ± 0.25 g | 18.70 ± 0.10 f | 20.44 ± 0.34 e | 22.32 ± 0.47 d | 23.82 ± 0.34 c | 23.61 ± 0.28 c"
+    },
+    {
+     "key": "phenylalanine",
+     "value": 13.91,
+     "unit": "mg/g",
+     "sd": 0.12,
+     "quote": "Phe (mg/g DW) | 13.91 ± 0.12 d | 14.64 ± 0.28 c | 13.98 ± 0.14 d | 14.75 ± 0.21 c | 17.20 ± 0.14 a | 16.25 ± 0.05 b | 9.72 ± 0.08 g | 11.20 ± 0.17 f | 12.29 ± 0.18 e | 13.67 ± 0.16 d | 14.81 ± 0.30 c | 14.57 ± 0.24 c"
+    },
+    {
+     "key": "lysine",
+     "value": 15.33,
+     "unit": "mg/g",
+     "sd": 0.23,
+     "quote": "Lys (mg/g DW) | 15.33 ± 0.23 d | 15.49 ± 0.38 cd | 15.15 ± 0.10 de | 15.54 ± 0.18 cd | 16.26 ± 0.22 b | 16.88 ± 0.27 a | 12.03 ± 0.10 f | 14.84 ± 0.13 e | 15.21 ± 0.12 de | 15.84 ± 0.13 c | 17.21 ± 0.27 a | 17.21 ± 0.32 a"
+    },
+    {
+     "key": "tryptophan",
+     "value": 5.42,
+     "unit": "mg/g",
+     "sd": 0.13,
+     "quote": "Trp (mg/g DW) | 5.42 ± 0.13 a | 5.74 ± 0.12 a | 5.57 ± 0.35 a | 5.37 ± 0.31 a | 5.31 ± 0.39 a | 5.53 ± 0.36 a | 2.47 ± 0.14 e | 3.27 ± 0.13 c | 3.84 ± 0.20 b | 3.06 ± 0.23 cd | 2.68 ± 0.19 de | 3.33 ± 0.20 c"
+    },
+    {
+     "key": "total",
+     "value": 264.8,
+     "unit": "mg/g",
+     "sd": 1.34,
+     "quote": "TAA (mg/g DW) | 264.80 ± 1.34 e | 276.32 ± 1.51 c | 265.46 ± 0.28 e | 274.39 ± 0.47 d | 309.81 ± 0.38 a | 300.15 ± 1.86 b | 200.20 ± 0.56 i | 234.92 ± 1.03 h | 246.77 ± 0.97 g | 260.07 ± 0.43 f | 276.74 ± 0.56 c | 278.06 ± 1.19 c"
+    },
+    {
+     "key": "total_essential",
+     "value": 103.88,
+     "unit": "mg/g",
+     "sd": 0.35,
+     "quote": "EAA (mg/g DW) | 103.88 ± 0.35 f | 108.59 ± 0.86 c | 103.62 ± 0.40 f | 105.61 ± 0.06 e | 120.12 ± 0.61 a | 115.74 ± 0.09 b | 76.02 ± 0.43 j | 88.84 ± 0.30 i | 95.84 ± 0.28 h | 99.41 ± 0.74 g | 106.53 ± 0.41 d | 108.18 ± 0.55 c"
+    }
+   ]
+  },
+  {
+   "id": "yue-2026-morel/cap-protein-quality",
+   "kind": "protein_quality",
+   "material": "cap",
+   "basis": "not_applicable",
+   "locator": "Supplementary Table S2, cap CK column: the lowest of the nine amino acid scores; and Table S1, CKC column, FAO-based EAAI",
+   "record": {
+    "strain_or_product": "Strain Shen Yang No. 4, farmed in Shanghai with the usual nutrient bags (5% soybean meal)",
+    "reference_pattern": "FAO 2013 pattern",
+    "age_group": "3 years and older",
+    "digestibility_method": "none; digestibility was not measured",
+    "subjects": "none; calculated from amino acid contents",
+    "funding": "Agriculture Research System of Shanghai (202609); Zhupao Program of Shanghai Academy of Agricultural Sciences"
+   },
+   "rows": [
+    {
+     "key": "amino_acid_score",
+     "value": 93.35,
+     "unit": "",
+     "sd": 5.07,
+     "quote": "Met+Cys | 23.00 | 93.35 ± 5.07 | 88.42 ± 1.85 | 86.12 ± 5.82 | 78.34 ± 1.59 | 87.89 ± 1.31 | 88.18 ± 1.76 | 68.81 ± 1.27 | 75.49 ± 3.74 | 83.44 ± 4.85 | 89.26 ± 0.70 | 83.90 ± 3.04 | 83.03 ± 4.82"
+    },
+    {
+     "key": "essential_amino_acid_index",
+     "value": 131.8,
+     "unit": "",
+     "sd": 6.5,
+     "quote": "FAO-based EAAI | 131.80 ± 6.50 a | 126.98 ± 0.81 ab | 122.86 ± 8.06 bc | 109.64 ± 3.36 d | 118.23 ± 2.54 c | 123.48 ± 1.85 bc | 96.07 ± 0.84 e | 108.37 ± 4.60 d | 121.54 ± 5.69 bc | 118.60 ± 2.89 c | 109.39 ± 3.11 d | 121.31 ± 4.81 bc"
+    }
+   ]
+  },
+  {
+   "id": "yue-2026-morel/stem-protein",
+   "kind": "composition",
+   "material": "stem",
+   "basis": "dry_weight",
+   "locator": "Supplementary Table S1, CKS column",
+   "record": {
+    "strain_or_product": "Strain Shen Yang No. 4, farmed in Shanghai with the usual nutrient bags (5% soybean meal)",
+    "protein_method": "Kjeldahl nitrogen",
+    "nitrogen_factor": "6.25"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 295.04,
+     "unit": "g/kg",
+     "sd": 3.89,
+     "quote": "Protein (g/kg DW) | 303.13 ± 15.57 e | 331.30 ± 0.86 c | 325.53 ± 19.95cd | 365.99 ± 11.41ab | 384.39 ± 6.05 a | 355.03 ± 3.80 b | 295.04 ± 3.89 e | 310.67 ± 13.28 cde | 300.69 ± 14.79 e | 309.06 ± 6.32 de | 354.52 ± 8.59 b | 328.24 ± 15.07cd"
+    }
+   ]
+  },
+  {
+   "id": "yue-2026-morel/stem-amino-acids",
+   "kind": "amino_acids",
+   "material": "stem",
+   "basis": "dry_weight",
+   "locator": "Supplementary Table S1, CKS column",
+   "record": {
+    "strain_or_product": "Strain Shen Yang No. 4, farmed in Shanghai with the usual nutrient bags (5% soybean meal)",
+    "hydrolysis_method": "Acid hydrolysis, 6 mol/L HCl with 0.1% phenol, 100 °C, 20 h; tryptophan by a separate alkaline hydrolysis"
+   },
+   "rows": [
+    {
+     "key": "aspartic_acid",
+     "value": 25.24,
+     "unit": "mg/g",
+     "sd": 0.37,
+     "quote": "Asp (mg/g DW) | 31.09 ± 0.45 e | 32.09 ± 0.76 d | 30.17 ± 0.29 f | 32.85 ± 0.40 c | 35.57 ± 0.42 a | 34.33 ± 0.45 b | 25.24 ± 0.37 i | 27.82 ± 0.46 h | 28.54 ± 0.11 g | 31.69 ± 0.50 de | 33.22 ± 0.30 c | 31.23 ± 0.26 e"
+    },
+    {
+     "key": "glutamic_acid",
+     "value": 28.33,
+     "unit": "mg/g",
+     "sd": 0.4,
+     "quote": "Glu (mg/g DW) | 32.69 ± 0.27 h | 34.26 ± 0.81 ef | 34.29 ± 0.24 ef | 33.23 ± 0.09 gh | 35.44 ± 0.48 cd | 36.18 ± 0.65 bc | 28.33 ± 0.40 i | 35.00 ± 0.99 de | 33.96 ± 0.30 fg | 35.26 ± 0.51 cd | 36.96 ± 0.38 ab | 37.67 ± 0.53 a"
+    },
+    {
+     "key": "serine",
+     "value": 11.64,
+     "unit": "mg/g",
+     "sd": 0.07,
+     "quote": "Ser (mg/g DW) | 14.04 ± 0.34 e | 14.92 ± 0.18 cd | 15.20 ± 0.24 c | 14.81 ± 0.24 d | 17.24 ± 0.26 a | 15.96 ± 0.17 b | 11.64 ± 0.07 g | 13.02 ± 0.09 f | 14.03 ± 0.16 e | 14.07 ± 0.22 e | 14.92 ± 0.12 cd | 15.61 ± 0.23 b"
+    },
+    {
+     "key": "glycine",
+     "value": 12.57,
+     "unit": "mg/g",
+     "sd": 0.13,
+     "quote": "Gly (mg/g DW) | 17.93 ± 0.27 f | 18.66 ± 0.47 de | 17.62 ± 0.39 f | 19.52 ± 0.39 c | 23.17 ± 0.57 a | 21.68 ± 0.32 b | 12.57 ± 0.13 i | 15.00 ± 0.25 h | 15.75 ± 0.31 g | 18.13 ± 0.10 ef | 18.75 ± 0.30 d | 18.96 ± 0.27 cd"
+    },
+    {
+     "key": "histidine",
+     "value": 3.48,
+     "unit": "mg/g",
+     "sd": 0.05,
+     "quote": "His (mg/g DW) | 4.54 ± 0.04 fg | 5.05 ± 0.06 b | 4.38 ± 0.05 hi | 4.44 ± 0.06 gh | 5.18 ± 0.01 a | 4.77 ± 0.07 cd | 3.48 ± 0.05 j | 4.35 ± 0.08 hi | 4.63 ± 0.05 ef | 4.32 ± 0.07 i | 4.84 ± 0.07 c | 4.71 ± 0.07 de"
+    },
+    {
+     "key": "arginine",
+     "value": 9.32,
+     "unit": "mg/g",
+     "sd": 0.12,
+     "quote": "Arg (mg/g DW) | 14.82 ± 0.19 de | 14.97 ± 0.14 cd | 14.61 ± 0.25 e | 15.19 ± 0.14 bc | 15.35 ± 0.18 b | 16.38 ± 0.09 a | 9.32 ± 0.12 j | 10.60 ± 0.12 h | 11.63 ± 0.14 g | 10.27 ± 0.02 i | 11.68 ± 0.20 g | 12.79 ± 0.15 f"
+    },
+    {
+     "key": "threonine",
+     "value": 10.63,
+     "unit": "mg/g",
+     "sd": 0.09,
+     "quote": "Thr (mg/g DW) | 13.29 ± 0.23 e | 14.13 ± 0.20 c | 13.54 ± 0.11 de | 13.35 ± 0.16 e | 15.75 ± 0.27 a | 14.42 ± 0.20 bc | 10.63 ± 0.09 h | 11.83 ± 0.19 g | 12.73 ± 0.22 f | 12.82 ± 0.13 f | 13.68 ± 0.18 d | 14.66 ± 0.12 b"
+    },
+    {
+     "key": "alanine",
+     "value": 16.59,
+     "unit": "mg/g",
+     "sd": 0.2,
+     "quote": "Ala (mg/g DW) | 19.92 ± 0.22 e | 20.43 ± 0.48 de | 19.90 ± 0.25 e | 21.14 ± 0.25 c | 23.28 ± 0.23 a | 22.74 ± 0.36 ab | 16.59 ± 0.20 f | 20.43 ± 0.32 de | 20.57 ± 0.48 d | 21.47 ± 0.39 c | 22.63 ± 0.09 b | 23.16 ± 0.34 ab"
+    },
+    {
+     "key": "proline",
+     "value": 12.35,
+     "unit": "mg/g",
+     "sd": 0.14,
+     "quote": "Pro (mg/g DW) | 19.69 ± 0.17 e | 20.40 ± 0.28 d | 18.94 ± 0.24 f | 21.25 ± 0.19 c | 26.55 ± 0.29 a | 24.72 ± 0.31 b | 12.35 ± 0.14 i | 14.86 ± 0.18 h | 16.21 ± 0.15 g | 18.78 ± 0.21 f | 19.95 ± 0.14 e | 18.83 ± 0.21 f"
+    },
+    {
+     "key": "tyrosine",
+     "value": 8.01,
+     "unit": "mg/g",
+     "sd": 0.06,
+     "quote": "Tyr (mg/g DW) | 10.63 ± 0.07 f | 11.85 ± 0.17 c | 10.99 ± 0.08 e | 10.60 ± 0.02 f | 12.85 ± 0.12 a | 12.21 ± 0.12 b | 8.01 ± 0.06 i | 9.24 ± 0.10 h | 10.11 ± 0.13 g | 10.78 ± 0.11 f | 11.88 ± 0.14 c | 11.48 ± 0.22 d"
+    },
+    {
+     "key": "valine",
+     "value": 8.95,
+     "unit": "mg/g",
+     "sd": 0.07,
+     "quote": "Val (mg/g DW) | 11.59 ± 0.19 ef | 12.06 ± 0.09 d | 11.73 ± 0.15 e | 11.51 ± 0.17 ef | 13.13 ± 0.21 a | 12.85 ± 0.10 b | 8.95 ± 0.07 i | 10.34 ± 0.06 h | 11.13 ± 0.05 g | 11.34 ± 0.25 fg | 12.10 ± 0.19 d | 12.58 ± 0.09 c"
+    },
+    {
+     "key": "methionine",
+     "value": 4.55,
+     "unit": "mg/g",
+     "sd": 0.05,
+     "quote": "Met (mg/g DW) | 6.38 ± 0.05 d | 6.60 ± 0.15 c | 6.31 ± 0.07 d | 6.40 ± 0.08 cd | 7.54 ± 0.10 a | 6.99 ± 0.09 b | 4.55 ± 0.05 h | 5.27 ± 0.03 g | 5.63 ± 0.06 f | 6.14 ± 0.08 e | 6.62 ± 0.14 bc | 6.13 ± 0.07 e"
+    },
+    {
+     "key": "cysteine",
+     "value": 0.12,
+     "unit": "mg/g",
+     "sd": 0.0,
+     "quote": "Cys (mg/g DW) | 0.11 ± 0.00 h | 0.14 ± 0.00 e | 0.12 ± 0.00 g | 0.19 ± 0.00 d | 0.23 ± 0.01 a | 0.20 ± 0.00 c | 0.12 ± 0.00 g | 0.12 ± 0.00 g | 0.13 ± 0.00 f | 0.21 ± 0.00 c | 0.22 ± 0.00 b | 0.13 ± 0.00 f"
+    },
+    {
+     "key": "isoleucine",
+     "value": 7.72,
+     "unit": "mg/g",
+     "sd": 0.16,
+     "quote": "Ile (mg/g DW) | 10.59 ± 0.10 e | 11.12 ± 0.15 d | 10.63 ± 0.15 e | 10.33 ± 0.11 f | 12.14 ± 0.07 a | 11.84 ± 0.09 b | 7.72 ± 0.16 i | 9.04 ± 0.19 h | 9.96 ± 0.05 g | 9.92 ± 0.09 g | 10.77 ± 0.07 e | 11.37 ± 0.13 c"
+    },
+    {
+     "key": "leucine",
+     "value": 16.49,
+     "unit": "mg/g",
+     "sd": 0.25,
+     "quote": "Leu (mg/g DW) | 22.83 ± 0.66 d | 23.75 ± 0.33 c | 22.32 ± 0.33 d | 23.92 ± 0.35 c | 27.61 ± 0.42 a | 26.22 ± 0.41 b | 16.49 ± 0.25 g | 18.70 ± 0.10 f | 20.44 ± 0.34 e | 22.32 ± 0.47 d | 23.82 ± 0.34 c | 23.61 ± 0.28 c"
+    },
+    {
+     "key": "phenylalanine",
+     "value": 9.72,
+     "unit": "mg/g",
+     "sd": 0.08,
+     "quote": "Phe (mg/g DW) | 13.91 ± 0.12 d | 14.64 ± 0.28 c | 13.98 ± 0.14 d | 14.75 ± 0.21 c | 17.20 ± 0.14 a | 16.25 ± 0.05 b | 9.72 ± 0.08 g | 11.20 ± 0.17 f | 12.29 ± 0.18 e | 13.67 ± 0.16 d | 14.81 ± 0.30 c | 14.57 ± 0.24 c"
+    },
+    {
+     "key": "lysine",
+     "value": 12.03,
+     "unit": "mg/g",
+     "sd": 0.1,
+     "quote": "Lys (mg/g DW) | 15.33 ± 0.23 d | 15.49 ± 0.38 cd | 15.15 ± 0.10 de | 15.54 ± 0.18 cd | 16.26 ± 0.22 b | 16.88 ± 0.27 a | 12.03 ± 0.10 f | 14.84 ± 0.13 e | 15.21 ± 0.12 de | 15.84 ± 0.13 c | 17.21 ± 0.27 a | 17.21 ± 0.32 a"
+    },
+    {
+     "key": "tryptophan",
+     "value": 2.47,
+     "unit": "mg/g",
+     "sd": 0.14,
+     "quote": "Trp (mg/g DW) | 5.42 ± 0.13 a | 5.74 ± 0.12 a | 5.57 ± 0.35 a | 5.37 ± 0.31 a | 5.31 ± 0.39 a | 5.53 ± 0.36 a | 2.47 ± 0.14 e | 3.27 ± 0.13 c | 3.84 ± 0.20 b | 3.06 ± 0.23 cd | 2.68 ± 0.19 de | 3.33 ± 0.20 c"
+    },
+    {
+     "key": "total",
+     "value": 200.2,
+     "unit": "mg/g",
+     "sd": 0.56,
+     "quote": "TAA (mg/g DW) | 264.80 ± 1.34 e | 276.32 ± 1.51 c | 265.46 ± 0.28 e | 274.39 ± 0.47 d | 309.81 ± 0.38 a | 300.15 ± 1.86 b | 200.20 ± 0.56 i | 234.92 ± 1.03 h | 246.77 ± 0.97 g | 260.07 ± 0.43 f | 276.74 ± 0.56 c | 278.06 ± 1.19 c"
+    },
+    {
+     "key": "total_essential",
+     "value": 76.02,
+     "unit": "mg/g",
+     "sd": 0.43,
+     "quote": "EAA (mg/g DW) | 103.88 ± 0.35 f | 108.59 ± 0.86 c | 103.62 ± 0.40 f | 105.61 ± 0.06 e | 120.12 ± 0.61 a | 115.74 ± 0.09 b | 76.02 ± 0.43 j | 88.84 ± 0.30 i | 95.84 ± 0.28 h | 99.41 ± 0.74 g | 106.53 ± 0.41 d | 108.18 ± 0.55 c"
+    }
+   ]
+  },
+  {
+   "id": "yue-2026-morel/stem-protein-quality",
+   "kind": "protein_quality",
+   "material": "stem",
+   "basis": "not_applicable",
+   "locator": "Supplementary Table S2, stem CK column: the lowest of the nine amino acid scores; and Table S1, CKS column, FAO-based EAAI",
+   "record": {
+    "strain_or_product": "Strain Shen Yang No. 4, farmed in Shanghai with the usual nutrient bags (5% soybean meal)",
+    "reference_pattern": "FAO 2013 pattern",
+    "age_group": "3 years and older",
+    "digestibility_method": "none; digestibility was not measured",
+    "subjects": "none; calculated from amino acid contents",
+    "funding": "Agriculture Research System of Shanghai (202609); Zhupao Program of Shanghai Academy of Agricultural Sciences"
+   },
+   "rows": [
+    {
+     "key": "amino_acid_score",
+     "value": 68.81,
+     "unit": "",
+     "sd": 1.27,
+     "quote": "Met+Cys | 23.00 | 93.35 ± 5.07 | 88.42 ± 1.85 | 86.12 ± 5.82 | 78.34 ± 1.59 | 87.89 ± 1.31 | 88.18 ± 1.76 | 68.81 ± 1.27 | 75.49 ± 3.74 | 83.44 ± 4.85 | 89.26 ± 0.70 | 83.90 ± 3.04 | 83.03 ± 4.82"
+    },
+    {
+     "key": "essential_amino_acid_index",
+     "value": 96.07,
+     "unit": "",
+     "sd": 0.84,
+     "quote": "FAO-based EAAI | 131.80 ± 6.50 a | 126.98 ± 0.81 ab | 122.86 ± 8.06 bc | 109.64 ± 3.36 d | 118.23 ± 2.54 c | 123.48 ± 1.85 bc | 96.07 ± 0.84 e | 108.37 ± 4.60 d | 121.54 ± 5.69 bc | 118.60 ± 2.89 c | 109.39 ± 3.11 d | 121.31 ± 4.81 bc"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "yue-2026-morel/limiting",
+   "field": "limiting_amino_acid",
+   "value": "Histidine, methionine + cysteine, and valine stayed below the reference in every cap and stem sample",
+   "record": {
+    "reference_pattern": "FAO 2013, people aged 3 years and older",
+    "material": "Cap and stem, measured separately"
+   },
+   "quote": "Phe + Tyr, Thr, and Trp scores exceeded 100 in all samples, whereas His, Met+Cys, and Val remained below 100 in both tissues.",
+   "locator": "Results, first section"
+  },
+  {
+   "id": "yue-2026-morel/soybean-feed",
+   "field": "production",
+   "value": "Adding soybean meal to the nutrient bags raised protein in the caps from 303.13 to 384.39 g per kg dry weight, at 8% extra soybean meal",
+   "record": {
+    "form": "Farmed mushroom, caps",
+    "process": "Nutrient bags placed on the soil with 8% extra soybean meal"
+   },
+   "quote": "In the cap, protein content increased from 303.13 g kg−1 DW in CKC to 384.39 g kg−1 DW at 8% (26.8%) and declined to 355.03 g kg−1 DW at 10%.",
+   "locator": "Results, first section"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Columns for 1, 2, 4, 8 and 10% extra soybean meal",
+   "why": "Left out to keep the page short; the protein effect is recorded as a fact."
+  },
+  {
+   "what": "Food papers on Morchella esculenta, M. importuna and M. conica, including M. esculenta mycelium (10.3390/foods11101385)",
+   "why": "Other species. This page is for M. sextelata only."
+  }
+ ]
+}

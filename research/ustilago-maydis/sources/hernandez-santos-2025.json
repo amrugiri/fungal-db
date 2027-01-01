@@ -1,0 +1,159 @@
+{
+ "source": {
+  "id": "hernandez-santos-2025",
+  "kind": "journal",
+  "authors": "Hernández-Santos B, Rodríguez-Miranda J, Juárez-Barrientos JM, Torruco-Uco JG, Ramírez-Rivera EJ, Herman-Lara E, Gómez-Aldapa CA, González-García A",
+  "year": 2025,
+  "title": "Physicochemical and Techno-Functional Properties of Extruded Corn Starch Snacks Enriched with Huitlacoche (Ustilago maydis): Effects of Extrusion Parameters and Process Optimization",
+  "venue": "Processes 13(9): 2898",
+  "doi": "10.3390/pr13092898",
+  "url": "https://doi.org/10.3390/pr13092898",
+  "access": "full_text",
+  "read_at": "https://www.mdpi.com/2227-9717/13/9/2898",
+  "funding": "This research received no external funding"
+ },
+ "sets": [
+  {
+   "id": "hernandez-santos-2025/powder",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Section 2.1, raw materials",
+   "record": {
+    "strain_or_product": "Dried, ground galls from a market in Tuxtepec, Oaxaca, Mexico, which held 26.81 g/100 g moisture when bought; maize variety and days since infection not stated",
+    "protein_method": "official AOAC method, not named",
+    "nitrogen_factor": "not stated"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 9.7,
+     "unit": "g/100 g",
+     "sd": 0.66,
+     "quote": "9.70 ± 0.66 g/100 g (db) of protein"
+    },
+    {
+     "key": "fat",
+     "value": 4.36,
+     "unit": "g/100 g",
+     "sd": 0.74,
+     "quote": "4.36 ± 0.74 g/100 g (db) of lipids"
+    },
+    {
+     "key": "ash",
+     "value": 5.72,
+     "unit": "g/100 g",
+     "sd": 0.06,
+     "quote": "5.72 ± 0.06 g/100 g of ash (dry basis, db)"
+    },
+    {
+     "key": "fibre",
+     "value": 13.56,
+     "unit": "g/100 g",
+     "sd": 0.55,
+     "quote": "13.56 ± 0.55 g/100 g (db) of fiber"
+    }
+   ]
+  },
+  {
+   "id": "hernandez-santos-2025/snack-120c-10",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 2, column Tex, row 120 °C, 17 g/100 g moisture, 10 g/100 g huitlacoche",
+   "record": {
+    "preparation": "Extruded snack of dried huitlacoche powder and corn starch: 10 g/100 g huitlacoche, extruded at 120 °C with 17 g/100 g feed moisture",
+    "instrument": "TA-XT2 Plus texture analyser, Warner-Bratzler blade",
+    "test_settings": "test speed 5.0 mm/s, distance 30 mm, trigger force 5 g, 15 measurements per sample",
+    "comparison_samples": "other huitlacoche shares and extrusion conditions; no snack without huitlacoche"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 16.6,
+     "unit": "N",
+     "quote": "120 | 17 | 10 | 438.83 | 460.09 | 2.20 | 0.60 | 16.60 |"
+    }
+   ]
+  },
+  {
+   "id": "hernandez-santos-2025/snack-120c-60",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 2, column Tex, row 120 °C, 17 g/100 g moisture, 60 g/100 g huitlacoche",
+   "record": {
+    "preparation": "Extruded snack of dried huitlacoche powder and corn starch: 60 g/100 g huitlacoche, extruded at 120 °C with 17 g/100 g feed moisture",
+    "instrument": "TA-XT2 Plus texture analyser, Warner-Bratzler blade",
+    "test_settings": "test speed 5.0 mm/s, distance 30 mm, trigger force 5 g, 15 measurements per sample",
+    "comparison_samples": "other huitlacoche shares and extrusion conditions; no snack without huitlacoche"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 53.68,
+     "unit": "N",
+     "quote": "120 | 17 | 60 | 199.91 | 338.69 | 1.20 | 1.13 | 53.68 |"
+    }
+   ]
+  },
+  {
+   "id": "hernandez-santos-2025/snack-170c-10",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 2, column Tex, row 170 °C, 17 g/100 g moisture, 10 g/100 g huitlacoche",
+   "record": {
+    "preparation": "Extruded snack of dried huitlacoche powder and corn starch: 10 g/100 g huitlacoche, extruded at 170 °C with 17 g/100 g feed moisture",
+    "instrument": "TA-XT2 Plus texture analyser, Warner-Bratzler blade",
+    "test_settings": "test speed 5.0 mm/s, distance 30 mm, trigger force 5 g, 15 measurements per sample",
+    "comparison_samples": "other huitlacoche shares and extrusion conditions; no snack without huitlacoche"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 12.76,
+     "unit": "N",
+     "quote": "170 | 17 | 10 | 361.01 | 373.72 | 2.22 | 0.31 | 12.76 |"
+    }
+   ]
+  },
+  {
+   "id": "hernandez-santos-2025/snack-170c-60",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 2, column Tex, row 170 °C, 17 g/100 g moisture, 60 g/100 g huitlacoche",
+   "record": {
+    "preparation": "Extruded snack of dried huitlacoche powder and corn starch: 60 g/100 g huitlacoche, extruded at 170 °C with 17 g/100 g feed moisture",
+    "instrument": "TA-XT2 Plus texture analyser, Warner-Bratzler blade",
+    "test_settings": "test speed 5.0 mm/s, distance 30 mm, trigger force 5 g, 15 measurements per sample",
+    "comparison_samples": "other huitlacoche shares and extrusion conditions; no snack without huitlacoche"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 19.05,
+     "unit": "N",
+     "quote": "170 | 17 | 60 | 188.76 | 361.95 | 1.17 | 0.68 | 19.05 |"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "hernandez-santos-2025/snack",
+   "field": "analogue_study",
+   "value": "Extruded snack of corn starch and dried huitlacoche powder",
+   "record": {
+    "product_type": "extruded snack",
+    "form_used": "dried, ground galls",
+    "inclusion_level": "10 to 60 g/100 g",
+    "main_result": "The authors favour up to 20 g/100 g huitlacoche for high expansion and a crunchy texture; the paper reports no tasting"
+   },
+   "quote": "Moderate levels of huitlacoche (up to 20 g/100 g), combined with optimal extrusion conditions (150.38 °C and 15.80 g/100 g FMC), produced snacks with high expansion, low BD, crunchy texture … Future research should evaluate sensory acceptability",
+   "locator": "Conclusions"
+  }
+ ],
+ "rejected": []
+}

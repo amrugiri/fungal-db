@@ -1,0 +1,60 @@
+{
+  "reader": "third reader (blind)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7835311/fullTextXML",
+  "sets": {
+    "mleczek-2021/minerals": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Wild Laetiporus sulphureus (Bull.) Murrill fruit bodies, found on Robinia pseudoacacia L., city park in Poznań, Poland; collected 2014 (2 fruit bodies), 2015 (5) and 2017 (2)",
+        "protein_method": "not stated",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "calcium": {
+          "value": 82.7,
+          "unit": "mg kg−1 DM",
+          "quote": "L. sulphureus | Ca 82.7 efg"
+        },
+        "potassium": {
+          "value": 20700,
+          "unit": "mg kg−1 DM",
+          "quote": "L. sulphureus | K 20,700 b–f"
+        },
+        "magnesium": {
+          "value": 547,
+          "unit": "mg kg−1 DM",
+          "quote": "L. sulphureus | Mg 547 def"
+        },
+        "sodium": {
+          "value": 99.4,
+          "unit": "mg kg−1 DM",
+          "quote": "L. sulphureus | Na 99.4 e–h"
+        },
+        "phosphorus": {
+          "value": 3780,
+          "unit": "mg kg−1 DM",
+          "quote": "L. sulphureus | P 3780 efg"
+        },
+        "iron": {
+          "value": 129,
+          "unit": "mg kg−1 DM",
+          "quote": "L. sulphureus | Fe 129 c–f"
+        },
+        "zinc": {
+          "value": 57.9,
+          "unit": "mg kg−1 DM",
+          "quote": "L. sulphureus | Zn 57.9 cde"
+        }
+      }
+    }
+  },
+  "facts": {
+    "mleczek-2021/metals": {
+      "found": true,
+      "value": "Fruiting bodies from a city park in Poznań, on Robinia pseudoacacia, had mean cadmium 0.615 and lead 1.32 mg/kg dry matter. The table gives no safety verdict. Material: fruiting bodies.",
+      "quote": "Content of elements (mg kg−1 DM) in mushroom fruit bodies; L. sulphureus: Cd 0.615def; Pb 1.32cde",
+      "agrees": true
+    }
+  }
+}

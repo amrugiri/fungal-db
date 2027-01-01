@@ -1,0 +1,18 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9225556/fullTextXML",
+  "sets": {},
+  "facts": {
+    "liu-2022-morel/strain": {
+      "found": true,
+      "value": "M. sextelata strain deposited as CGMCC No. 3.20953; it was cultivated in Luquan District, Shijiazhuang, Hebei, China, and gave the fruiting body from which spores were taken",
+      "record": {
+        "collection": "China General Microbiological Culture Collection Center (CGMCC)",
+        "number": "3.20953",
+        "used_for": "Study of mating-type genes in fruiting body development"
+      },
+      "quote": "The M. sextelata strain was deposited in the China General Microbiological Culture Collection Center (CGMCC No. 3.20953). The ascospores were collected from a fruiting body by cultivation of strain CGMCC No. 3.20953 in the Luquan District, Shijiazhuang City, Hebei Province, China.",
+      "agrees": true
+    }
+  }
+}

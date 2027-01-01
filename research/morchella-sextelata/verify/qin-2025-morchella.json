@@ -1,0 +1,16 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12365677/fullTextXML",
+  "sets": {},
+  "facts": {
+    "qin-2025-morchella/black-morels": {
+      "found": true,
+      "value": "M. sextelata is placed in the Elata clade (black morels); M. esculenta is in the Esculenta clade (yellow morels)",
+      "record": {
+        "rank": "clade within the genus Morchella"
+      },
+      "quote": "These ascocarps belong to 12 species from the Esculenta clade (A-F, H-S, V-X, yellow morels) and three from the Elata clade (G, T-U, black morels). […] E. M.esculenta. […] T. M.sextelata.",
+      "agrees": true
+    }
+  }
+}

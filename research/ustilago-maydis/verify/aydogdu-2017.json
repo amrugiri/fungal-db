@@ -1,0 +1,81 @@
+{
+  "reader": "verifier (blind second reading)",
+  "read_at": "https://www.scielo.br/j/cta/a/q8m4XtpcWVp9yBWSdtSM9MP/?lang=en",
+  "sets": {
+    "aydogdu-2017/dry": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Galls from naturally infected cobs of dent maize (Zea mays var. indentata) cv Side, Aksu district, Antalya, Turkey, 2015, picked 18 days after the galls appeared",
+        "protein_method": "Kjeldahl",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": {
+        "protein": {
+          "value": 12.0,
+          "unit": "%",
+          "sd": 0.1,
+          "quote": "Crude protein 12.0 ± 0.1 (Table 2, Ratio of the components (%)); \"average protein content of the samples was 12% (dry basis)\""
+        },
+        "fat": {
+          "value": 1.8,
+          "unit": "%",
+          "sd": 0.02,
+          "quote": "Total fat 1.80 ± 0.02 (Table 2); text: \"Total fat content was 1.85% (dry basis)\" and \"very low crude fat (1.8%) (dry basis)\""
+        },
+        "carbohydrate": {
+          "value": 45.0,
+          "unit": "%",
+          "sd": 0.26,
+          "quote": "Carbohydrate 45.0 ± 0.26 (Table 2); \"carbonhydrate content was 45% (dry basis)\""
+        }
+      }
+    },
+    "aydogdu-2017/fresh": {
+      "material": "fruiting_body",
+      "basis": "fresh_weight",
+      "record": {
+        "strain_or_product": "Galls from naturally infected cobs of dent maize (Zea mays var. indentata) cv Side, Aksu district, Antalya, Turkey, 2015, picked 18 days after the galls appeared",
+        "protein_method": "Kjeldahl",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": {
+        "moisture": {
+          "value": 90.0,
+          "unit": "%",
+          "sd": 0.18,
+          "quote": "Moisture 90.0 ± 0.18 (Table 2); \"moisture percentage of the huitlacoche samples was 90%\""
+        }
+      }
+    }
+  },
+  "facts": {
+    "aydogdu-2017/gall": {
+      "found": true,
+      "value": "The galls on maize cobs are semi-fleshy and consist of the smut fungus intermixed with enlarged cells of the cob",
+      "quote": "The galls (huitlacoche) on maize cobs were observed as semi-fleshy, consisting of the smut fungus intermixed with enlarged cells of the cobs of the plant.",
+      "record": {
+        "structure": "gall"
+      },
+      "agrees": true
+    },
+    "aydogdu-2017/gall-colour": {
+      "found": true,
+      "value": "Outside mostly whitish, inside black because of the teliospores of the fungus",
+      "quote": "External part of the galls were mostly whitish in colour and lightly soft and delicate structure while internal parts were black due to teliospores of the fungus.",
+      "record": {
+        "structure": "gall, outside and inside"
+      },
+      "agrees": true
+    },
+    "aydogdu-2017/gall-size": {
+      "found": true,
+      "value": "1.2 cm to 14.1 cm in diameter",
+      "quote": "Size of the galls ranged from 1.2 cm to 14.1 cm diameter",
+      "record": {
+        "structure": "gall"
+      },
+      "agrees": true
+    }
+  }
+}

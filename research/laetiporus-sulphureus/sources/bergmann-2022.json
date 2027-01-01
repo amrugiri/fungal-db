@@ -1,0 +1,35 @@
+{
+ "source": {
+  "id": "bergmann-2022",
+  "kind": "journal",
+  "authors": "Bergmann P, Frank C, Reinhardt O, Takenberg M, Werner A, Berger RG, Ersoy F, Zschätzsch M",
+  "year": 2022,
+  "title": "Pilot-Scale Production of the Natural Colorant Laetiporic Acid, Its Stability and Potential Applications",
+  "venue": "Fermentation 8(12):684",
+  "doi": "10.3390/fermentation8120684",
+  "url": "https://doi.org/10.3390/fermentation8120684",
+  "access": "full_text",
+  "read_at": "https://www.mdpi.com/2311-5637/8/12/684",
+  "funding": "German Federal Ministry of Education and Research (BMBF); Open Access Fund of Leibniz Universität Hannover"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "bergmann-2022/biomass",
+   "field": "production",
+   "value": "In shaken flasks, strain DSMZ 11211 grew to 10.1 g of dry mycelium per litre by day 20",
+   "record": {
+    "form": "mycelium",
+    "process": "submerged culture, 250 mL in shake flasks, 24 °C"
+   },
+   "quote": "Strain B was found to produce both the highest amount of dry matter and pigment, with 10.1 g L −1 biomass (day 20)",
+   "locator": "Section 3.1; the strains are named in the Methods"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Hard candy and jelly gum coloured with an extract of the mycelium",
+   "why": "A colour test, not a protein food, and no tasting was done."
+  }
+ ]
+}

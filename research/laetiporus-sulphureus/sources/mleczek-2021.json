@@ -1,0 +1,86 @@
+{
+ "source": {
+  "id": "mleczek-2021",
+  "kind": "journal",
+  "authors": "Mleczek M, Gąsecka M, Budka A, Siwulski M, Mleczek P, Magdziak Z, Budzyńska S, Niedzielski P",
+  "year": 2021,
+  "title": "Mineral composition of elements in wood-growing mushroom species collected from of two regions of Poland",
+  "venue": "Environmental Science and Pollution Research 28(4):4430-4442",
+  "doi": "10.1007/s11356-020-10788-y",
+  "url": "https://doi.org/10.1007/s11356-020-10788-y",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7835311/fullTextXML",
+  "funding": "Ministry of Science and Higher Education (Poland), Regional Initiative of Excellence 2019-2022"
+ },
+ "sets": [
+  {
+   "id": "mleczek-2021/minerals",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 4, parts a, b and e, row L. sulphureus",
+   "record": {
+    "strain_or_product": "Laetiporus sulphureus, wild, from Robinia pseudoacacia in a city park in Poznań, Poland, 2014, 2015 and 2017",
+    "protein_method": "not measured",
+    "nitrogen_factor": "not stated"
+   },
+   "rows": [
+    {
+     "key": "calcium",
+     "value": 82.7,
+     "unit": "mg kg−1 DM",
+     "quote": "L. sulphureus | 82.7efg | 20,700b–f | 547def | 99.4e–h | 3780efg"
+    },
+    {
+     "key": "potassium",
+     "value": 20700,
+     "unit": "mg kg−1 DM",
+     "quote": "L. sulphureus | 82.7efg | 20,700b–f | 547def | 99.4e–h | 3780efg"
+    },
+    {
+     "key": "magnesium",
+     "value": 547,
+     "unit": "mg kg−1 DM",
+     "quote": "L. sulphureus | 82.7efg | 20,700b–f | 547def | 99.4e–h | 3780efg"
+    },
+    {
+     "key": "sodium",
+     "value": 99.4,
+     "unit": "mg kg−1 DM",
+     "quote": "L. sulphureus | 82.7efg | 20,700b–f | 547def | 99.4e–h | 3780efg"
+    },
+    {
+     "key": "phosphorus",
+     "value": 3780,
+     "unit": "mg kg−1 DM",
+     "quote": "L. sulphureus | 82.7efg | 20,700b–f | 547def | 99.4e–h | 3780efg"
+    },
+    {
+     "key": "iron",
+     "value": 129,
+     "unit": "mg kg−1 DM",
+     "quote": "L. sulphureus | 0.422g–k | 0.615def | 0.232bc | bDL | bDL | 3.35d | bDL | 0.226a | 0.070ab | 129c–f"
+    },
+    {
+     "key": "zinc",
+     "value": 57.9,
+     "unit": "mg kg−1 DM",
+     "quote": "L. sulphureus | 0.019c | 2.76c–g | 0.291c–f | 1.18b | 0.047b | 0.194fg | 0.110bc | 0.043cd | 0.013b | 57.9cde"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "mleczek-2021/metals",
+   "field": "safety_note",
+   "value": "Mushrooms from a city park in Poznań, Poland, held 0.615 mg of cadmium and 1.32 mg of lead per kg of dry matter",
+   "record": {
+    "material": "fruiting_body"
+   },
+   "quote": "fruit bodies were collected from a city park in Poznań [...] L. sulphureus | 0.422g–k | 0.615def [...] L. sulphureus | 0.036d | 1.32cde",
+   "locator": "Materials and methods; Table 4, part b (Cd) and part d (Pb)"
+  }
+ ],
+ "rejected": []
+}

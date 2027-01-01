@@ -1,0 +1,78 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11719484/fullTextXML",
+  "sets": {
+    "li-2025-morel/cap": {
+      "material": "cap",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "fresh pileus, cut into 1 cm square pieces, measured on the day of harvest; 99 cultivated M. sextelata strains",
+        "instrument": "texture analyzer TA.XT Plus C (Stable Microsystems), P75 (75 mm diameter) column probe",
+        "test_settings": "TPA; pre-test, test and post-test speed 1 mm/s, deformation 50%, trigger force 5 g",
+        "comparison_samples": "M. importuna (61 strains) and M. eximia (54 strains)"
+      },
+      "rows": {
+        "springiness": {
+          "value": 0.52,
+          "unit": "",
+          "sd": 0.16,
+          "quote": "Springiness | M. sextelata | 0.15 | 0.90 | 0.75 | 0.52 | 0.52 | 0.16 | 30.77"
+        },
+        "cohesiveness": {
+          "value": 0.3,
+          "unit": "",
+          "sd": 0.11,
+          "quote": "Cohesiveness | M. sextelata | 0.07 | 0.69 | 0.62 | 0.29 | 0.30 | 0.11 | 36.67"
+        },
+        "resilience": {
+          "value": 0.08,
+          "unit": "",
+          "sd": 0.04,
+          "quote": "Resilience | M. sextelata | 0.02 | 0.22 | 0.20 | 0.07 | 0.08 | 0.04 | 50.00"
+        }
+      }
+    },
+    "li-2025-morel/stem": {
+      "material": "stem",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "fresh stipe, cut into 1 cm square pieces, measured on the day of harvest; 99 cultivated M. sextelata strains",
+        "instrument": "texture analyzer TA.XT Plus C (Stable Microsystems), P75 (75 mm diameter) column probe",
+        "test_settings": "TPA; pre-test, test and post-test speed 1 mm/s, deformation 50%, trigger force 5 g",
+        "comparison_samples": "M. importuna (61 strains) and M. eximia (54 strains)"
+      },
+      "rows": {
+        "springiness": {
+          "value": 0.68,
+          "unit": "",
+          "sd": 0.08,
+          "quote": "Springiness | M. sextelata | 0.42 | 0.87 | 0.45 | 0.68 | 0.68 | 0.08 | 11.76"
+        },
+        "cohesiveness": {
+          "value": 0.62,
+          "unit": "",
+          "sd": 0.08,
+          "quote": "Cohesiveness | M. sextelata | 0.39 | 0.86 | 0.47 | 0.62 | 0.62 | 0.08 | 12.90"
+        },
+        "resilience": {
+          "value": 0.45,
+          "unit": "",
+          "sd": 0.07,
+          "quote": "Resilience | M. sextelata | 0.24 | 0.68 | 0.44 | 0.45 | 0.45 | 0.07 | 15.56"
+        }
+      }
+    }
+  },
+  "facts": {
+    "li-2025-morel/stem-vs-cap": {
+      "found": true,
+      "value": "Across 214 cultivated strains of M. importuna, M. sextelata and M. eximia, all six texture parameters were higher in the stipe than in the pileus",
+      "record": {
+        "material": "Pilei and stipes, measured on the day of harvest",
+        "how_judged": "Texture profile analysis on a texture analyzer"
+      },
+      "quote": "The texture quality parameters of the stipe were all higher than those of the pileus.",
+      "agrees": true
+    }
+  }
+}

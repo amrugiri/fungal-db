@@ -1,0 +1,39 @@
+{
+ "source": {
+  "id": "song-2017-laetiporus",
+  "kind": "journal",
+  "authors": "Song J, Cui BK",
+  "year": 2017,
+  "title": "Phylogeny, divergence time and historical biogeography of Laetiporus (Basidiomycota, Polyporales)",
+  "venue": "BMC Evolutionary Biology 17:102",
+  "doi": "10.1186/s12862-017-0948-5",
+  "url": "https://doi.org/10.1186/s12862-017-0948-5",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5397748/fullTextXML",
+  "funding": "National Natural Science Foundation of China; Fundamental Research Funds for the Central Universities"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "song-2017-laetiporus/name",
+   "field": "accepted_name",
+   "value": "Laetiporus sulphureus (Bull.) Murrill",
+   "record": {
+    "authority": "(Bull.) Murrill"
+   },
+   "quote": "Laetiporus Murrill (Fomitopsidaceae, Polyporales) is a cosmopolitan genus, typified by L. sulphureus (Bull.) Murrill [9].",
+   "locator": "Background"
+  },
+  {
+   "id": "song-2017-laetiporus/clades",
+   "field": "lineage",
+   "value": "Mushrooms under this name fall into three genetic groups, two with a yellow pore surface and one with a white one",
+   "record": {
+    "rank": "clades within one species name"
+   },
+   "quote": "L. sulphureus was divided into three different well-supported clades: Clade C (86% MP, 87% ML, 0.99 BPP) and Clade E1 (97% MP, 58% ML, 1.00 BPP) with yellow pore surfaces and Clade E2 (98% MP, 99% ML, 1.00 BPP) with a white pore surface.",
+   "locator": "Results, phylogenetic analyses"
+  }
+ ],
+ "rejected": []
+}

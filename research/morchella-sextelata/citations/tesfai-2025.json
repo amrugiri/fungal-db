@@ -1,0 +1,18 @@
+{
+  "id": "tesfai-2025",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": true,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "No DOI exists for it: the PMC page and PubMed show none. Crossref was not needed; PubMed 41574286 (PMC12820934, NIHMS2137026) matches title, first author Tesfai A, pubdate 2025 May 1, Food Prot Trends 45(3):222-227.",
+    "It is an NIH author manuscript (PMC release 2026-01-22), marked 'published in final edited form as' the journal citation. PubMed type is plain 'Journal Article'. Neither page states received or accepted dates or says 'peer review'.",
+    "peer_reviewed set true on journal-level evidence only: the IAFP page says Food Protection Trends issues contain 'refereed articles on applied research, applications of current technology and general interest subjects'. Nothing on the article itself confirms it was refereed. Authors are FDA, CDC and Montana health staff; the paper is an outbreak lessons-learned account.",
+    "No retraction or correction on the PMC page or in PubMed (no CommentsCorrections, no 'retract' in the XML). No funding statement on the page."
+  ]
+}

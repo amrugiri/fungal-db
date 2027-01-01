@@ -1,0 +1,17 @@
+{
+  "id": "gbif-7561838",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": false
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "GBIF API https://api.gbif.org/v1/species/7561838 returns scientificName 'Morchella sextelata M.Kuo', rank SPECIES, taxonomicStatus ACCEPTED, Fungi, Ascomycota, Morchellaceae, in GBIF Backbone Taxonomy (dataset d7dddbf4-2cf0-4f39-9b2a-bb099caae36c, modified 2026-12-25); no issues listed.",
+    "The record's year 2027 is the date it was read; the database gives no publication year. Marked year false for that reason only.",
+    "Database entry, not peer-reviewed."
+  ]
+}

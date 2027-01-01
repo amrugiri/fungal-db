@@ -1,0 +1,34 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10948192/fullTextXML",
+  "sets": {},
+  "facts": {
+    "demorest-2024/outbreak": {
+      "found": true,
+      "value": "51 persons reported gastrointestinal illness after dining at a Montana restaurant in March–April 2023, and two patients died; the investigation suggests uncooked or undercooked morels were the likely source",
+      "record": {
+        "material": "Cultivated morels imported fresh from China, served uncooked or partially cooked"
+      },
+      "quote": "During March–April 2023, a total of 51 persons reported gastrointestinal illness after dining at a Montana restaurant; two patients died. […] The findings from this investigation suggest that uncooked or undercooked morel mushrooms were the likely source of the outbreak.",
+      "agrees": true
+    },
+    "demorest-2024/species": {
+      "found": true,
+      "value": "DNA sequencing identified the mushroom specimen collected from the outbreak restaurant as Morchella sextelata, a true morel",
+      "record": {
+        "material": "Morel pieces remaining from the original packaging, collected at the restaurant"
+      },
+      "quote": "DNA sequencing identified the mushroom specimen as Morchella sextelata, a species of true morel.",
+      "agrees": true
+    },
+    "demorest-2024/cook": {
+      "found": true,
+      "value": "Morels should be cooked thoroughly before consumption because cooking is likely to reduce toxin levels",
+      "record": {
+        "material": "Morel mushrooms in general"
+      },
+      "quote": "Morels should be cooked thoroughly before consumption because cooking is likely to reduce toxin levels present in the mushrooms (1).",
+      "agrees": true
+    }
+  }
+}

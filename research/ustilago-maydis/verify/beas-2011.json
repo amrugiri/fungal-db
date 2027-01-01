@@ -1,0 +1,154 @@
+{
+  "reader": "verifier (blind second reading)",
+  "read_at": "https://www.scielo.org.mx/pdf/rmcf/v42n2/v42n2a6.pdf",
+  "sets": {
+    "beas-2011/market": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Galls collected in municipal markets of five localities of central Mexico (Aguascalientes, Encarnación de Díaz, Irapuato, Salamanca, Puebla), frozen, freeze-dried and milled",
+        "protein_method": "AOAC official methods (crude protein)",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "protein": {
+          "value": 12.4,
+          "unit": "%",
+          "quote": "presentando un promedio de 12.4% de proteína en muestras colectadas (el contenido de proteína más bajo fue de Jalisco con 9.6% y el más alto Aguascalientes con 14.2%)"
+        }
+      }
+    },
+    "beas-2011/pipitillo": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Galls produced by inoculation of the native maize variety Pipitillo, frozen, freeze-dried and milled",
+        "protein_method": "AOAC official methods (crude protein)",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "protein": {
+          "value": 12.6,
+          "unit": "%",
+          "quote": "en las variedades Negro y Amarillo presentaron 11.8% y 12.6% en Pipitillo"
+        }
+      }
+    },
+    "beas-2011/negro": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Galls produced by inoculation of the native maize variety Negro, frozen, freeze-dried and milled",
+        "protein_method": "AOAC official methods (crude protein)",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "protein": {
+          "value": 11.8,
+          "unit": "%",
+          "quote": "en las variedades Negro y Amarillo presentaron 11.8% y 12.6% en Pipitillo"
+        }
+      }
+    },
+    "beas-2011/fibre-all": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Huitlacoche samples of the study (collected in markets and produced by inoculation), freeze-dried and milled",
+        "protein_method": "AOAC official methods (crude protein)",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "fibre": {
+          "min": 54,
+          "max": 65,
+          "unit": "%",
+          "quote": "de 54 a 65% bs de fibra dietaria total (método oficial enzimático-gravimétrico)"
+        }
+      }
+    },
+    "beas-2011/moisture-all": {
+      "material": "fruiting_body",
+      "basis": "fresh_weight",
+      "record": {
+        "strain_or_product": "Huitlacoche samples of the study",
+        "protein_method": "AOAC official methods (crude protein)",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "moisture": {
+          "min": 80,
+          "max": 86,
+          "unit": "%",
+          "quote": "El huitlacoche presentó un rango de humedad de 80 a 86%"
+        }
+      }
+    },
+    "beas-2011/sugars-negro": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "method": "HPLC (Zorbax NH2 column, acetonitrile-water 65:35) of 80% ethanol extracts of freeze-dried huitlacoche, compared with standards"
+      },
+      "rows": {
+        "glucose": {
+          "value": 1066,
+          "unit": "mg/100 g",
+          "sd": 1.9,
+          "quote": "NEG, Glucosa 1066±1.9 a"
+        },
+        "fructose": {
+          "value": 553,
+          "unit": "mg/100 g",
+          "sd": 0.3,
+          "quote": "NEG, Fructosa 553±0.3 a"
+        },
+        "sucrose": {
+          "value": 248,
+          "unit": "mg/100 g",
+          "sd": 1.8,
+          "quote": "NEG, Sacarosa 248±1.8 a"
+        }
+      }
+    },
+    "beas-2011/sugars-pipitillo": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "method": "HPLC (Zorbax NH2 column, acetonitrile-water 65:35) of 80% ethanol extracts of freeze-dried huitlacoche, compared with standards"
+      },
+      "rows": {
+        "glucose": {
+          "value": 741,
+          "unit": "mg/100 g",
+          "sd": 6.4,
+          "quote": "PIP, Glucosa 741±6.4 a"
+        },
+        "fructose": {
+          "value": 448,
+          "unit": "mg/100 g",
+          "sd": 0.4,
+          "quote": "PIP, Fructosa 448±0.4 a"
+        },
+        "sucrose": {
+          "value": 246,
+          "unit": "mg/100 g",
+          "sd": 0.5,
+          "quote": "PIP, Sacarosa 246±0.5 a"
+        }
+      }
+    }
+  },
+  "facts": {
+    "beas-2011/sweet": {
+      "found": true,
+      "value": "Huitlacoche has a characteristic sweet taste compared with other edible mushrooms such as Agaricus bisporus and Pleurotus ostreatus; the authors explain it by more glucose than fructose / the accumulation of carbohydrates at the infected area",
+      "quote": "explica el característico sabor dulce que presenta el huitlacoche con respecto a otros hongos comestibles como Agaricus bisporus y setas (Pleurotus ostreatus)",
+      "record": {
+        "material": "fruiting_body (huitlacoche galls)",
+        "how_judged": "authors' statement, drawn from sugar analysis; no tasting panel"
+      },
+      "agrees": true
+    }
+  }
+}

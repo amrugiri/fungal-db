@@ -1,0 +1,41 @@
+{
+ "source": {
+  "id": "amador-rodriguez-2015",
+  "kind": "journal",
+  "authors": "Amador-Rodríguez KY, Martínez-Bustos F, Pérez-Cabrera LE, Posadas-Del-Río FA, Chávez-Vela NA, Sandoval-Cardoso ML, Guevara-Lara F",
+  "year": 2015,
+  "title": "Effect of huitlacoche (Ustilago maydis DC Corda) paste addition on functional, chemical and textural properties of tortilla chips",
+  "venue": "Food Science and Technology (Campinas) 35(3): 452-459",
+  "doi": "10.1590/1678-457x.6697",
+  "url": "https://doi.org/10.1590/1678-457X.6697",
+  "access": "full_text",
+  "read_at": "https://www.scielo.br/j/cta/a/8VbY6KdP66vNxgfv45B8vmj/?lang=en",
+  "funding": "CONACyT; Universidad Autónoma de Aguascalientes; PROMEP"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "amador-rodriguez-2015/chips",
+   "field": "analogue_study",
+   "value": "Baked blue-corn tortilla chips with cooked huitlacoche paste",
+   "record": {
+    "product_type": "tortilla chips",
+    "form_used": "paste of stir-fried galls",
+    "inclusion_level": "3, 6 and 9% by dry weight",
+    "main_result": "Total dietary fibre rose; the authors report no significant change in protein"
+   },
+   "quote": "Protein content of tortilla chips did not change significantly with the addition of huitlacoche (P<0.05) … Total dietary fiber and crude fiber were incremented by the HP addition (P<0.05)",
+   "locator": "Section 3.3"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Table 2, composition of the chips",
+   "why": "The table does not print whether the percentages are on dry or as-is weight."
+  },
+  {
+   "what": "Breaking force",
+   "why": "Given only as a range for each corn flour that includes the chips without huitlacoche."
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "source": {
+  "id": "park-2026-laetiporus",
+  "kind": "journal",
+  "authors": "Park MJ, Nam AH, Jeong YJ, Woo JM, Jang Y, Park Y, Ka KH, Lee KT",
+  "year": 2026,
+  "title": "Phylogenetic Analysis and Nutritional Evaluation of Laetiporus Species in Korea",
+  "venue": "Mycobiology 54(1):112-119",
+  "doi": "10.1080/12298093.2025.2607864",
+  "url": "https://doi.org/10.1080/12298093.2025.2607864",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12784636/fullTextXML",
+  "funding": "National Institute of Forest Science (Korea), grant FE0100-2023-04"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "park-2026-laetiporus/korea",
+   "field": "lineage",
+   "value": "In Korea, the main wild species are L. versisporus and L. cremeiporus, not L. sulphureus as once recorded",
+   "record": {
+    "rank": "species"
+   },
+   "quote": "confirmed that L. versisporus and L. cremeiporus are the predominant native species in Korea, rather than L. sulphureus as previously documented.",
+   "locator": "Abstract"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Protein, free amino acids and glucans of cultured mycelium",
+   "why": "Measured on L. versisporus and L. cremeiporus, not on L. sulphureus."
+  }
+ ]
+}

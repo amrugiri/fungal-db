@@ -1,0 +1,39 @@
+{
+ "source": {
+  "id": "index-fungorum-169566",
+  "kind": "taxonomy_db",
+  "authors": "Index Fungorum",
+  "year": 2026,
+  "title": "Ustilago maydis (DC.) Corda, record 169566",
+  "venue": "Index Fungorum, Royal Botanic Gardens, Kew; read 2027-01-01",
+  "doi": null,
+  "url": "https://www.indexfungorum.org/names/NamesRecord.asp?RecordID=169566",
+  "access": "full_text",
+  "read_at": "https://www.indexfungorum.org/ixfwebservice/fungus.asmx/NameByKey?NameKey=169566",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "index-fungorum-169566/name",
+   "field": "accepted_name",
+   "value": "Ustilago maydis (DC.) Corda",
+   "record": {
+    "authority": "(DC.) Corda, 1842"
+   },
+   "quote": "<AUTHORS>(DC.) Corda</AUTHORS> … <YEAR_x0020_OF_x0020_PUBLICATION>1842</YEAR_x0020_OF_x0020_PUBLICATION> … <CURRENT_x0020_NAME>Ustilago maydis</CURRENT_x0020_NAME>",
+   "locator": "CURRENT NAME and AUTHORS fields"
+  },
+  {
+   "id": "index-fungorum-169566/family",
+   "field": "lineage",
+   "value": "Ustilaginaceae",
+   "record": {
+    "rank": "family"
+   },
+   "quote": "<Family_x0020_name>Ustilaginaceae</Family_x0020_name>",
+   "locator": "Family name field"
+  }
+ ],
+ "rejected": []
+}

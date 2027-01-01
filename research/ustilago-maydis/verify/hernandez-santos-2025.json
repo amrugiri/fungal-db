@@ -1,0 +1,123 @@
+{
+  "reader": "verifier (blind second reading)",
+  "read_at": "https://www.mdpi.com/2227-9717/13/9/2898",
+  "sets": {
+    "hernandez-santos-2025/powder": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Huitlacoche galls from the local market in San Juan Bautista Tuxtepec, Oaxaca, Mexico, dried at 60 °C for 12 h, ground and sieved to 0.25 mm",
+        "protein_method": "AOAC official methods",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "protein": {
+          "value": 9.7,
+          "unit": "g/100 g",
+          "sd": 0.66,
+          "quote": "The dehydrated huitlacoche contained 5.72 ± 0.06 g/100 g of ash (dry basis, db), 9.70 ± 0.66 g/100 g (db) of protein, 4.36 ± 0.74 g/100 g (db) of lipids, and 13.56 ± 0.55 g/100 g (db) of fiber, as determined following the AOAC [21] official methods."
+        },
+        "fat": {
+          "value": 4.36,
+          "unit": "g/100 g",
+          "sd": 0.74,
+          "quote": "The dehydrated huitlacoche contained 5.72 ± 0.06 g/100 g of ash (dry basis, db), 9.70 ± 0.66 g/100 g (db) of protein, 4.36 ± 0.74 g/100 g (db) of lipids, and 13.56 ± 0.55 g/100 g (db) of fiber, as determined following the AOAC [21] official methods."
+        },
+        "ash": {
+          "value": 5.72,
+          "unit": "g/100 g",
+          "sd": 0.06,
+          "quote": "The dehydrated huitlacoche contained 5.72 ± 0.06 g/100 g of ash (dry basis, db), 9.70 ± 0.66 g/100 g (db) of protein, 4.36 ± 0.74 g/100 g (db) of lipids, and 13.56 ± 0.55 g/100 g (db) of fiber, as determined following the AOAC [21] official methods."
+        },
+        "fibre": {
+          "value": 13.56,
+          "unit": "g/100 g",
+          "sd": 0.55,
+          "quote": "The dehydrated huitlacoche contained 5.72 ± 0.06 g/100 g of ash (dry basis, db), 9.70 ± 0.66 g/100 g (db) of protein, 4.36 ± 0.74 g/100 g (db) of lipids, and 13.56 ± 0.55 g/100 g (db) of fiber, as determined following the AOAC [21] official methods."
+        }
+      }
+    },
+    "hernandez-santos-2025/snack-120c-10": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Extruded corn starch snack with huitlacoche powder, 10 g/100 g huitlacoche, feed moisture 17 g/100 g, extruded at 120 °C (single screw, 3 mm die); conditioned at 25 °C for 24 h",
+        "instrument": "TA-XT2 Plus texture analyzer, 50 kg load cell, Warner-Bratzler cutting blade (HDP/BS)",
+        "test_settings": "pre-test 1.0 mm/s, test 5.0 mm/s, post-test 10.0 mm/s, distance 30 mm, trigger force 5 g; fifteen determinations per sample",
+        "comparison_samples": "the other extrusion runs of the design (10, 35 and 60 g/100 g huitlacoche); no snack without huitlacoche"
+      },
+      "rows": {
+        "hardness": {
+          "value": 16.6,
+          "unit": "N",
+          "quote": "120 | 17 | 10 | … Tex (N) 16.60"
+        }
+      }
+    },
+    "hernandez-santos-2025/snack-120c-60": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Extruded corn starch snack with huitlacoche powder, 60 g/100 g huitlacoche, feed moisture 17 g/100 g, extruded at 120 °C (single screw, 3 mm die); conditioned at 25 °C for 24 h",
+        "instrument": "TA-XT2 Plus texture analyzer, 50 kg load cell, Warner-Bratzler cutting blade (HDP/BS)",
+        "test_settings": "pre-test 1.0 mm/s, test 5.0 mm/s, post-test 10.0 mm/s, distance 30 mm, trigger force 5 g; fifteen determinations per sample",
+        "comparison_samples": "the other extrusion runs of the design (10, 35 and 60 g/100 g huitlacoche); no snack without huitlacoche"
+      },
+      "rows": {
+        "hardness": {
+          "value": 53.68,
+          "unit": "N",
+          "quote": "120 | 17 | 60 | … Tex (N) 53.68"
+        }
+      }
+    },
+    "hernandez-santos-2025/snack-170c-10": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Extruded corn starch snack with huitlacoche powder, 10 g/100 g huitlacoche, feed moisture 17 g/100 g, extruded at 170 °C (single screw, 3 mm die); conditioned at 25 °C for 24 h",
+        "instrument": "TA-XT2 Plus texture analyzer, 50 kg load cell, Warner-Bratzler cutting blade (HDP/BS)",
+        "test_settings": "pre-test 1.0 mm/s, test 5.0 mm/s, post-test 10.0 mm/s, distance 30 mm, trigger force 5 g; fifteen determinations per sample",
+        "comparison_samples": "the other extrusion runs of the design (10, 35 and 60 g/100 g huitlacoche); no snack without huitlacoche"
+      },
+      "rows": {
+        "hardness": {
+          "value": 12.76,
+          "unit": "N",
+          "quote": "170 | 17 | 10 | … Tex (N) 12.76"
+        }
+      }
+    },
+    "hernandez-santos-2025/snack-170c-60": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Extruded corn starch snack with huitlacoche powder, 60 g/100 g huitlacoche, feed moisture 17 g/100 g, extruded at 170 °C (single screw, 3 mm die); conditioned at 25 °C for 24 h",
+        "instrument": "TA-XT2 Plus texture analyzer, 50 kg load cell, Warner-Bratzler cutting blade (HDP/BS)",
+        "test_settings": "pre-test 1.0 mm/s, test 5.0 mm/s, post-test 10.0 mm/s, distance 30 mm, trigger force 5 g; fifteen determinations per sample",
+        "comparison_samples": "the other extrusion runs of the design (10, 35 and 60 g/100 g huitlacoche); no snack without huitlacoche"
+      },
+      "rows": {
+        "hardness": {
+          "value": 19.05,
+          "unit": "N",
+          "quote": "170 | 17 | 60 | … Tex (N) 19.05"
+        }
+      }
+    }
+  },
+  "facts": {
+    "hernandez-santos-2025/snack": {
+      "found": true,
+      "value": "Extruded snack of corn starch and dried, ground huitlacoche galls, tested at 10 to 60 g/100 g; up to 20 g/100 g with the best extrusion conditions gave high expansion and a crunchy texture. No tasting is reported; the authors leave sensory acceptability to future research",
+      "quote": "Moderate levels of huitlacoche (up to 20 g/100 g), combined with optimal extrusion conditions (150.38 °C and 15.80 g/100 g FMC), produced snacks with high expansion, low BD, crunchy texture … Future research should evaluate sensory acceptability",
+      "record": {
+        "product_type": "extruded corn starch snack",
+        "form_used": "dried, ground huitlacoche galls (powder)",
+        "inclusion_level": "10 to 60 g/100 g tested; up to 20 g/100 g recommended",
+        "main_result": "high expansion, low bulk density, crunchy texture at up to 20 g/100 g"
+      },
+      "agrees": true
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+ "source": {
+  "id": "mctaggart-2016",
+  "kind": "journal",
+  "authors": "McTaggart AR, Shivas RG, Boekhout T, Oberwinkler F, Vánky K, Pennycook SR, Begerow D",
+  "year": 2016,
+  "title": "Mycosarcoma (Ustilaginaceae), a resurrected generic name for corn smut (Ustilago maydis) and its close relatives with hypertrophied, tubular sori",
+  "venue": "IMA Fungus 7(2): 309-315",
+  "doi": "10.5598/imafungus.2016.07.02.10",
+  "url": "https://doi.org/10.5598/imafungus.2016.07.02.10",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5159601/fullTextXML",
+  "funding": "Australian Government's Plant Biosecurity Cooperative Research Centre; Deutsche Forschungsgemeinschaft; Qatar National Research Fund"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "mctaggart-2016/mycosarcoma",
+   "field": "synonym",
+   "value": "Mycosarcoma maydis (DC.) Bref., the name these authors ask scientists to adopt in place of Ustilago maydis",
+   "record": {},
+   "quote": "We suggest the scientific community adopts the taxonomy proposed by Brefeld (1912) and summarized here, to ensure classification reflects evolution.",
+   "locator": "Discussion, last paragraph"
+  },
+  {
+   "id": "mctaggart-2016/neotype",
+   "field": "strain",
+   "value": "DSM 14603, chosen as the neotype (the reference strain for the name); its genome has been sequenced",
+   "record": {
+    "collection": "DSMZ",
+    "number": "DSM 14603",
+    "used_for": "reference strain for the species name"
+   },
+   "quote": "A specimen of Ustilago maydis that has had its genome sequenced is designated as a neotype for this species. … (DSM 14603 — neotype designated here, MBT374099)",
+   "locator": "Abstract; Taxonomy, Mycosarcoma maydis"
+  }
+ ],
+ "rejected": []
+}

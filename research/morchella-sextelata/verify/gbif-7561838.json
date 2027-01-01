@@ -1,0 +1,25 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://api.gbif.org/v1/species/7561838",
+  "sets": {},
+  "facts": {
+    "gbif-7561838/name": {
+      "found": true,
+      "value": "Morchella sextelata M.Kuo, taxonomic status accepted",
+      "record": {
+        "authority": "M.Kuo"
+      },
+      "quote": "\"scientificName\":\"Morchella sextelata M.Kuo\" […] \"taxonomicStatus\":\"ACCEPTED\"",
+      "agrees": true
+    },
+    "gbif-7561838/lineage": {
+      "found": true,
+      "value": "Kingdom Fungi, phylum Ascomycota, class Pezizomycetes, order Pezizales, family Morchellaceae, genus Morchella",
+      "record": {
+        "rank": "species"
+      },
+      "quote": "\"kingdom\":\"Fungi\",\"phylum\":\"Ascomycota\",\"order\":\"Pezizales\",\"family\":\"Morchellaceae\",\"genus\":\"Morchella\" […] \"class\":\"Pezizomycetes\"",
+      "agrees": true
+    }
+  }
+}

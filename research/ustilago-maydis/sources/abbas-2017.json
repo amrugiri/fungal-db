@@ -1,0 +1,39 @@
+{
+ "source": {
+  "id": "abbas-2017",
+  "kind": "journal",
+  "authors": "Abbas HK, Shier WT, Plasencia J, Weaver MA, Bellaloui N, Kotowicz JK, Butler AM, Accinelli C, de la Torre-Hernandez ME, Zablotowicz RM",
+  "year": 2017,
+  "title": "Mycotoxin contamination in corn smut (Ustilago maydis) galls in the field and in the commercial food products",
+  "venue": "Food Control 71: 57-63",
+  "doi": "10.1016/j.foodcont.2016.06.006",
+  "url": "https://doi.org/10.1016/j.foodcont.2016.06.006",
+  "access": "full_text",
+  "read_at": "https://zenodo.org/records/14377498/files/fulltext.pdf",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "abbas-2017/canned",
+   "field": "safety_note",
+   "value": "The study tested 28 samples from cans and jars of huitlacoche bought in Minnesota in 2012. Twelve contained fumonisin, a toxin made by Fusarium moulds",
+   "record": {
+    "material": "commercial_product"
+   },
+   "quote": "In 2012, 28 CSG commercial products were purchased from grocery stores in Minnesota and fumonisn was detected in 12 products (0.10 to 0.38 μg g-1).",
+   "locator": "Results and Discussion; Table 2"
+  },
+  {
+   "id": "abbas-2017/field",
+   "field": "safety_note",
+   "value": "The study tested 108 field samples collected in 2012, each the galls from one maize ear. Fumonisin was found in 63% of them, at up to 150.73 μg/g",
+   "record": {
+    "material": "fruiting_body"
+   },
+   "quote": "A total of 108 CSG field samples ranging from stages R2 to R5 were collected in 2012 from corn fields and analyzed for aflatoxin and fumonisin. … fumonisin was detected in 63% of CGS samples R2 or older (up to 150.73 μg g-1) (Table 1). … Each sample represents galls from a separate ear",
+   "locator": "Results and Discussion; Table 1"
+  }
+ ],
+ "rejected": []
+}

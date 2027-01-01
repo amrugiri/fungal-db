@@ -1,0 +1,97 @@
+{
+ "source": {
+  "id": "martinez-flores-2008",
+  "kind": "journal",
+  "authors": "Martínez-Flores A, Corrales-García JJ, Espinosa-Solares T, García-Gatica PG, Villanueva-Verduzco C",
+  "year": 2008,
+  "title": "Cambios postcosecha del hongo comestible huitlacoche (Ustilago maydis (D.C.) Corda)",
+  "venue": "Revista Chapingo Serie Horticultura 14(3): 339-346",
+  "doi": "10.5154/r.rchsh.2007.09.043",
+  "url": "https://doi.org/10.5154/r.rchsh.2007.09.043",
+  "access": "full_text",
+  "read_at": "https://revistas.chapingo.mx/horticultura/revista/articulos/rchshXIV298.pdf",
+  "funding": "CONACYT; Universidad Autónoma Chapingo"
+ },
+ "sets": [
+  {
+   "id": "martinez-flores-2008/essential-share",
+   "kind": "amino_acids",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Cambio en aminoácidos, p. 343, shares of the essential amino acids",
+   "record": {
+    "strain_or_product": "Galls from naturally infected maize, Mexico City wholesale market, freeze-dried for analysis; maize variety, days since infection and whether these shares are for fresh or stored galls not stated",
+    "hydrolysis_method": "hydrolysis not stated; ion exchange chromatography"
+   },
+   "rows": [
+    {
+     "key": "lysine",
+     "value": 27.2,
+     "unit": "% of total essential amino acids",
+     "quote": "fueron la lisina, fe- nilalanina y leucina con 27.2, 20.6 y 15.5 % del total de los aminoácidos esenciales, respectivamente."
+    },
+    {
+     "key": "phenylalanine",
+     "value": 20.6,
+     "unit": "% of total essential amino acids",
+     "quote": "fueron la lisina, fe- nilalanina y leucina con 27.2, 20.6 y 15.5 % del total de los aminoácidos esenciales, respectivamente."
+    },
+    {
+     "key": "leucine",
+     "value": 15.5,
+     "unit": "% of total essential amino acids",
+     "quote": "fueron la lisina, fe- nilalanina y leucina con 27.2, 20.6 y 15.5 % del total de los aminoácidos esenciales, respectivamente."
+    }
+   ]
+  },
+  {
+   "id": "martinez-flores-2008/total-share",
+   "kind": "amino_acids",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Cambio en aminoácidos, p. 343, essential share of all amino acids",
+   "record": {
+    "strain_or_product": "Galls from naturally infected maize, Mexico City wholesale market, freeze-dried for analysis; maize variety, days since infection and whether these shares are for fresh or stored galls not stated",
+    "hydrolysis_method": "hydrolysis not stated; ion exchange chromatography"
+   },
+   "rows": [
+    {
+     "key": "total_essential",
+     "value": 37.8,
+     "unit": "% of total amino acids",
+     "quote": "destacando la presencia de todos los esen- ciales que representaron el 37.8 % del total."
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "martinez-flores-2008/cold-storage",
+   "field": "production",
+   "value": "Whole cobs kept at 3 °C lost 13.1% of their weight in 11 days; loose galls kept at 10 °C lost 78.9%",
+   "record": {
+    "form": "fresh galls, on the cob or loose",
+    "process": "cold storage for 11 days"
+   },
+   "quote": "la mayor pérdida de peso ocurrió con 10 °C en el huitlacoche desgranado (78.9 %) y la menor con 3 °C con el huitlacoche entero (13.1 %).",
+   "locator": "p. 343, Pérdidas de peso"
+  },
+  {
+   "id": "martinez-flores-2008/shelf-life",
+   "field": "production",
+   "value": "Fresh huitlacoche keeps for only two or three days, so it is usually eaten soon after harvest",
+   "record": {
+    "form": "fresh galls",
+    "process": "not stated"
+   },
+   "quote": "se consume fresco y en forma casi inmediata a su recolección o cosecha, debido a su corta vida útil (dos o tres días)",
+   "locator": "Introducción, p. 340"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Figure 5, 18 amino acids in g/100 g protein",
+   "why": "Printed only as a bar chart; values are never read off a graph."
+  }
+ ]
+}

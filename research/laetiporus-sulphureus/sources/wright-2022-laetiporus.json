@@ -1,0 +1,86 @@
+{
+ "source": {
+  "id": "wright-2022-laetiporus",
+  "kind": "journal",
+  "authors": "Wright R, Woof K, Douglas B, Gaya E, and others",
+  "year": 2022,
+  "title": "The genome sequence of the chicken of the woods fungus, Laetiporus sulphureus (Bull.) Murrill, 1920",
+  "venue": "Wellcome Open Research 7:83",
+  "doi": "10.12688/wellcomeopenres.17750.1",
+  "url": "https://doi.org/10.12688/wellcomeopenres.17750.1",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10652036/fullTextXML",
+  "funding": "Wellcome, through core funding to the Wellcome Sanger Institute and the Darwin Tree of Life Discretionary Award"
+ },
+ "sets": [
+  {
+   "id": "wright-2022-laetiporus/spores",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Background, first paragraph",
+   "record": {
+    "strain_or_product": "Laetiporus sulphureus, species description",
+    "conditions": "not stated",
+    "method": "not stated; the authors cite Ryvarden & Melo, 2017"
+   },
+   "rows": [
+    {
+     "key": "spore_length",
+     "min": 5,
+     "max": 8,
+     "unit": "μm",
+     "quote": "Spores are ellipsoid to ovoid, smooth, hyaline, measuring 5–8 × 4–5 μm"
+    },
+    {
+     "key": "spore_width",
+     "min": 4,
+     "max": 5,
+     "unit": "μm",
+     "quote": "Spores are ellipsoid to ovoid, smooth, hyaline, measuring 5–8 × 4–5 μm"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "wright-2022-laetiporus/common",
+   "field": "common_name",
+   "value": "chicken of the woods",
+   "record": {},
+   "quote": "Laetiporus sulphureus (chicken of the woods) is a poroid fungus",
+   "locator": "Background, first paragraph"
+  },
+  {
+   "id": "wright-2022-laetiporus/bracket",
+   "field": "morphology",
+   "value": "Large, fleshy, orange to lemon-yellow brackets with a wavy edge, up to 40 cm in size, growing singly or in large overlapping clusters",
+   "record": {
+    "structure": "whole fruiting body"
+   },
+   "quote": "a poroid fungus that produces large, fleshy, orange to citric yellow, annual bracket-like sporocarps, with an undulating margin, which can grow up to 40 cm in size. [...] Sporocarps can occur individually or in large imbricate clusters.",
+   "locator": "Background, first paragraph"
+  },
+  {
+   "id": "wright-2022-laetiporus/pores",
+   "field": "morphology",
+   "value": "The underside is a smooth, vivid yellow layer of pores, 3 to 4 per millimetre",
+   "record": {
+    "structure": "pores"
+   },
+   "quote": "A smooth, vivid yellow pore layer with 3–4 pores per millimetre can be observed in the underside.",
+   "locator": "Background, first paragraph"
+  },
+  {
+   "id": "wright-2022-laetiporus/hyphae",
+   "field": "morphology",
+   "value": "The fruiting body is built from two kinds of hyphae (dimitic), and its generative hyphae have no clamps",
+   "record": {
+    "structure": "hyphae"
+   },
+   "quote": "They have a dimitic hyphal structure and the generative hyphae lack clamps.",
+   "locator": "Background, first paragraph"
+  }
+ ],
+ "rejected": []
+}

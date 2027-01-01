@@ -1,0 +1,38 @@
+{
+  "reader": "verifier (blind second reading)",
+  "read_at": "https://www.mdpi.com/2071-1050/16/23/10666",
+  "sets": {},
+  "facts": {
+    "suastegui-cruz-2024/yield": {
+      "found": true,
+      "value": "Gross yield of 147.42 g per plant and an estimated productivity of 7.45 t/ha, from inoculated maize in a milpa plot in Guerrero, Mexico",
+      "quote": "obtaining gross yields of 147.42 g/plant and an estimated productivity of 7.45 t/ha.",
+      "record": {
+        "form": "fresh huitlacoche galls on maize ears",
+        "process": "controlled production by inoculating young maize ears with sporidia, in a traditional milpa (maize, beans, squash)"
+      },
+      "agrees": true
+    },
+    "suastegui-cruz-2024/timing": {
+      "found": true,
+      "value": "Galls appeared 20 days after the young maize ears were inoculated",
+      "quote": "The characteristic galls induced by Ustilago maydis appeared 20 days after inoculation",
+      "record": {
+        "form": "galls on maize ears",
+        "process": "inoculation of young maize ears"
+      },
+      "agrees": true
+    },
+    "suastegui-cruz-2024/strains": {
+      "found": true,
+      "value": "The inoculum put into the young maize ears held sporidia of two compatible strains, CP-436 and CP-437, deposited at the P-ICTI-1 Platform for Genetic Resources of the CB-HCFM (Puebla, Mexico)",
+      "quote": "corresponding to compatible strains CP-436 and CP-437, deposited at the P-ICTI-1 Platform for Genetic Resources from the Centre of Biotechnology for Medicinal, Functional and Edible Mushrooms (CB-HCFM)",
+      "record": {
+        "collection": "P-ICTI-1 Platform for Genetic Resources, CB-HCFM, Mexico",
+        "number": "CP-436 and CP-437",
+        "used_for": "inoculating young maize ears to produce huitlacoche"
+      },
+      "agrees": true
+    }
+  }
+}

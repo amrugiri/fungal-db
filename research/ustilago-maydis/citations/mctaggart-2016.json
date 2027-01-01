@@ -1,0 +1,17 @@
+{
+  "id": "mctaggart-2016",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": true,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Crossref 10.5598/imafungus.2016.07.02.10 matches: title, all seven authors, IMA Fungus vol. 7 no. 2 pp. 309-315, online 2016-11-29, print issue 2016-12. Europe PMC (PMC5159601) shows \"Received 2016 Nov 16; Accepted 2016 Nov 18; Issue date 2016 Dec\".",
+    "Peer review: the journal's own review statement could not be retrieved (the Springer and BioMedCentral pages redirected to a login handshake or returned no review wording). The received-to-accepted interval is two days, which is short for a reviewed paper; this may be a re-submission after review, but the article does not say. peer_reviewed is set true on the strength of it being a research article in an established journal, with this caveat; a person should confirm.",
+    "Crossref shows no update-to or updated-by, and the updates filter for this DOI returns 0 results: no retraction, correction or concern."
+  ]
+}

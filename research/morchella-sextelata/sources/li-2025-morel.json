@@ -1,0 +1,112 @@
+{
+ "source": {
+  "id": "li-2025-morel",
+  "kind": "journal",
+  "authors": "Li J, Chen Y, Cao X, Tang J, Xie L, Liu L, Wan Y, Hu R",
+  "year": 2025,
+  "title": "Unveiling the Texture Secrets of Morchella Germplasm: Advanced Grading and Quality Assessment Through Texture Profile Analysis (TPA)",
+  "venue": "Foods",
+  "doi": "10.3390/foods14010087",
+  "url": "https://doi.org/10.3390/foods14010087",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11719484/fullTextXML",
+  "funding": "Sichuan Edible Fungi Innovation Team Project (SCCXTD-2024-7); Sichuan Provincial Science and Technology Plan Project (2021YFYZ0026); Sichuan Province Breeding Joint Research Project (2023YZ001); National Edible Fungi Industry Technology System (CARS-20)"
+ },
+ "sets": [
+  {
+   "id": "li-2025-morel/cap",
+   "kind": "texture",
+   "material": "cap",
+   "basis": "not_applicable",
+   "locator": "Table 2, M. sextelata rows, mean",
+   "record": {
+    "preparation": "Fresh, cut into 1 cm squares, measured on the day of harvest",
+    "instrument": "TA.XT Plus C texture analyser, 75 mm probe",
+    "test_settings": "1 mm/s, 50% compression, 5 g trigger force",
+    "comparison_samples": "61 strains of M. importuna and 54 of M. eximia"
+   },
+   "rows": [
+    {
+     "key": "springiness",
+     "value": 0.52,
+     "unit": "",
+     "sd": 0.16,
+     "quote": "M. sextelata | 0.15 | 0.90 | 0.75 | 0.52 | 0.52 | 0.16 | 30.77"
+    },
+    {
+     "key": "cohesiveness",
+     "value": 0.3,
+     "unit": "",
+     "sd": 0.11,
+     "quote": "M. sextelata | 0.07 | 0.69 | 0.62 | 0.29 | 0.30 | 0.11 | 36.67"
+    },
+    {
+     "key": "resilience",
+     "value": 0.08,
+     "unit": "",
+     "sd": 0.04,
+     "quote": "M. sextelata | 0.02 | 0.22 | 0.20 | 0.07 | 0.08 | 0.04 | 50.00"
+    }
+   ]
+  },
+  {
+   "id": "li-2025-morel/stem",
+   "kind": "texture",
+   "material": "stem",
+   "basis": "not_applicable",
+   "locator": "Table 3, M. sextelata rows, mean",
+   "record": {
+    "preparation": "Fresh, cut into 1 cm squares, measured on the day of harvest",
+    "instrument": "TA.XT Plus C texture analyser, 75 mm probe",
+    "test_settings": "1 mm/s, 50% compression, 5 g trigger force",
+    "comparison_samples": "61 strains of M. importuna and 54 of M. eximia"
+   },
+   "rows": [
+    {
+     "key": "springiness",
+     "value": 0.68,
+     "unit": "",
+     "sd": 0.08,
+     "quote": "M. sextelata | 0.42 | 0.87 | 0.45 | 0.68 | 0.68 | 0.08 | 11.76"
+    },
+    {
+     "key": "cohesiveness",
+     "value": 0.62,
+     "unit": "",
+     "sd": 0.08,
+     "quote": "M. sextelata | 0.39 | 0.86 | 0.47 | 0.62 | 0.62 | 0.08 | 12.90"
+    },
+    {
+     "key": "resilience",
+     "value": 0.45,
+     "unit": "",
+     "sd": 0.07,
+     "quote": "M. sextelata | 0.24 | 0.68 | 0.44 | 0.45 | 0.45 | 0.07 | 15.56"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "li-2025-morel/stem-vs-cap",
+   "field": "texture_note",
+   "value": "In farmed morels of three species, M. sextelata among them, stems measured higher than caps on every texture test",
+   "record": {
+    "material": "Fresh caps and stems",
+    "how_judged": "Texture analyser"
+   },
+   "quote": "The texture quality parameters of the stipe were all higher than those of the pileus.",
+   "locator": "Section 3.1"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Hardness, gumminess and chewiness",
+   "why": "The tables print no unit."
+  },
+  {
+   "what": "Tasting scores",
+   "why": "The paper gives only their correlation with the instrument, not the scores."
+  }
+ ]
+}

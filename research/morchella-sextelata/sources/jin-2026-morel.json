@@ -1,0 +1,70 @@
+{
+ "source": {
+  "id": "jin-2026-morel",
+  "kind": "journal",
+  "authors": "Jin J, Lao F, Kong F, Cao L, Feng L, Chen J, Wu J, Guo X",
+  "year": 2026,
+  "title": "Effects of Steam Explosion Combined with Ultrafine Grinding on the Physicochemical Properties, Antioxidant Capacity, and Volatile Profiles of Morchella sextelata Stipe Powders",
+  "venue": "Foods",
+  "doi": "10.3390/foods15203748",
+  "url": "https://doi.org/10.3390/foods15203748",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13704706/fullTextXML",
+  "funding": "Shandong Agricultural Industry Technology System (SDAIT-07-17); Higher Educational Youth Innovation Science and Technology Program of Shandong Province (2025KJH169)"
+ },
+ "sets": [
+  {
+   "id": "jin-2026-morel/cap",
+   "kind": "composition",
+   "material": "cap",
+   "basis": "dry_weight",
+   "locator": "Section 3.1, text; basis in the heading of section 2.2",
+   "record": {
+    "strain_or_product": "Bought at a market in Liaocheng, Shandong, China",
+    "protein_method": "Kjeldahl",
+    "nitrogen_factor": "6.25"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 31.88,
+     "unit": "%",
+     "quote": "Specifically, the pileus contained significantly higher levels of crude protein (31.88%) and crude fat (8.59%) than the stipe (p < 0.001)."
+    },
+    {
+     "key": "fat",
+     "value": 8.59,
+     "unit": "%",
+     "quote": "Specifically, the pileus contained significantly higher levels of crude protein (31.88%) and crude fat (8.59%) than the stipe (p < 0.001)."
+    }
+   ]
+  },
+  {
+   "id": "jin-2026-morel/stem",
+   "kind": "composition",
+   "material": "stem",
+   "basis": "dry_weight",
+   "locator": "Section 3.1, text; basis in the heading of section 2.2",
+   "record": {
+    "strain_or_product": "Bought at a market in Liaocheng, Shandong, China",
+    "protein_method": "not applicable",
+    "nitrogen_factor": "not applicable"
+   },
+   "rows": [
+    {
+     "key": "fibre",
+     "value": 6.85,
+     "unit": "%",
+     "quote": "In contrast, the stipe exhibited a significantly higher crude fiber content (6.85%, p < 0.05)."
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "rejected": [
+  {
+   "what": "Protein and fat of the stem, fibre of the cap",
+   "why": "Shown only in a graph."
+  }
+ ]
+}

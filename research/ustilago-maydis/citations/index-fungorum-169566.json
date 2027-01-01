@@ -1,0 +1,18 @@
+{
+  "id": "index-fungorum-169566",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Taxonomy database entry, not peer reviewed. Record 169566 (read via the web service NameByKey, https://www.indexfungorum.org/ixfwebservice/fungus.asmx/NameByKey?NameKey=169566) is the right record: Ustilago maydis (DC.) Corda, Icones Fungorum hucusque Cognitorum 5: 3 (1842), current name Ustilago maydis, Ustilaginaceae, Ustilaginales, status Legitimate, record last modified 2026-10-08.",
+    "year 2026 in the record matches the record's modification year, not a publication year; other database records in this folder use the read date (2027), so the two are not consistent. The name's own publication year is 1842.",
+    "Index Fungorum lists Ustilago maydis as the current name here; NCBI and DSMZ use Mycosarcoma maydis (see mctaggart-2016). That is a naming difference between databases, not a fault in this record.",
+    "Not a publication; no DOI."
+  ]
+}

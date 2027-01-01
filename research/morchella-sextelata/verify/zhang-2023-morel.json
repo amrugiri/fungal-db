@@ -1,0 +1,27 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10740039/fullTextXML",
+  "sets": {},
+  "facts": {
+    "zhang-2023-morel/octenol": {
+      "found": true,
+      "value": "1-octen-3-ol, known for its characteristic mushroom flavor: 914.9 ± 113.2 μg/kg in M. sextelata and 2478.3 ± 306.5 μg/kg in M. importuna",
+      "record": {
+        "material": "Freeze-dried, crushed morels",
+        "method": "Headspace SPME with GC × GC-TOF-MS"
+      },
+      "quote": "5 | alcohols | 1-octen-3-ol | 1430 | 1430 | 2478.3 ± 306.5 | 914.9 ± 113.2 | mushroom earthy green oily fungal raw chicken | 1d | 2478.3 ± 306.5 | 914.9 ± 113.2",
+      "agrees": true
+    },
+    "zhang-2023-morel/milder": {
+      "found": true,
+      "value": "From the analysis of metabolites, M. importuna had a sweeter and more prominent mushroom flavor than M. sextelata; the two are the main morel cultivars",
+      "record": {
+        "material": "Freeze-dried, crushed morels",
+        "how_judged": "Inferred from measured metabolites; no tasting panel is described"
+      },
+      "quote": "The results indicated that M. importuna had a sweeter flavor than M. sextelata. The former posed more prominent mushroom flavor than the latter based on the correlation analysis of the metabolites.",
+      "agrees": true
+    }
+  }
+}

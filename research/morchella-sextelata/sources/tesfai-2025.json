@@ -1,0 +1,39 @@
+{
+ "source": {
+  "id": "tesfai-2025",
+  "kind": "journal",
+  "authors": "Tesfai A, Hinnenkamp R, Weed B, Carpenter B, Klontz K, Gebru S, Williams L, Hughes S, Skinner G, Jackson T, Yeh M, Viazis S",
+  "year": 2025,
+  "title": "Understanding the Potential Risks of Consuming Raw Morel Mushrooms: Challenges and Lessons Learned from a Recent Outbreak Linked to Raw Morel Mushrooms",
+  "venue": "Food Protection Trends 45(3):222–227",
+  "doi": null,
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12820934/",
+  "access": "full_text",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12820934/",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "tesfai-2025/toxin-unknown",
+   "field": "safety_note",
+   "value": "Growing evidence suggests that morels can be toxic when eaten raw. The toxins are not fully understood",
+   "record": {
+    "material": "Morels"
+   },
+   "quote": "The toxins in morel mushrooms that may cause illness are not fully understood, but a growing body of evidence suggests that morel mushrooms can be toxic when eaten raw.",
+   "locator": "Preparation and consumption of morel mushrooms"
+  },
+  {
+   "id": "tesfai-2025/false-morels",
+   "field": "safety_note",
+   "value": "False morels (Gyromitra) look similar and can be mistaken for true morels. Some contain gyromitrin, a toxin that can kill",
+   "record": {
+    "material": "False morels, a different fungus"
+   },
+   "quote": "varieties of false morel mushrooms in the genus Gyromitra are similar in appearance and can be mistaken for a true morel. […] Gyromitrin is a toxin found in some varieties of false morels that has been linked to several cases of mushroom poisoning and can be fatal in even relatively small amounts",
+   "locator": "Outbreak hypotheses"
+  }
+ ],
+ "rejected": []
+}

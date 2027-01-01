@@ -1,0 +1,25 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10744280/fullTextXML",
+  "sets": {},
+  "facts": {
+    "zhang-2023-morel-stages/mature": {
+      "found": true,
+      "value": "Mature fruiting body: over 10 cm in size, honeycomb-like dark brown or black pileus, white stipe, with ascospores formed",
+      "record": {
+        "structure": "Mature fruiting body"
+      },
+      "quote": "MFB: over 10 cm in size, unique honeycomb-like dark brown or black pileus, white stipe, with ascospore formation.",
+      "agrees": true
+    },
+    "zhang-2023-morel-stages/young": {
+      "found": true,
+      "value": "Young fruiting body: 5–6 cm in size, unfolded ridges, light yellow or light brown pileus, white stipe",
+      "record": {
+        "structure": "Young fruiting body"
+      },
+      "quote": "YFB: 5–6 cm in size, surface with unfolded ridges, light yellow or light brown pileus, white stipe and rapid growth",
+      "agrees": true
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13704706/fullTextXML",
+  "sets": {
+    "jin-2026-morel/cap": {
+      "material": "cap",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "M. sextelata fruiting bodies purchased from a local agricultural product market in Liaocheng, Shandong, China, 20 March 2026; strain not stated",
+        "protein_method": "Kjeldahl (K9840 semi-automatic Kjeldahl analyzer)",
+        "nitrogen_factor": "6.25 (equation 2)"
+      },
+      "rows": {
+        "protein": {
+          "value": 31.88,
+          "unit": "%",
+          "quote": "the pileus contained significantly higher levels of crude protein (31.88%) and crude fat (8.59%) than the stipe (p < 0.001)"
+        },
+        "fat": {
+          "value": 8.59,
+          "unit": "%",
+          "quote": "the pileus contained significantly higher levels of crude protein (31.88%) and crude fat (8.59%) than the stipe (p < 0.001)"
+        }
+      }
+    },
+    "jin-2026-morel/stem": {
+      "material": "stem",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "M. sextelata fruiting bodies purchased from a local agricultural product market in Liaocheng, Shandong, China, 20 March 2026; strain not stated",
+        "protein_method": "Kjeldahl (K9840 semi-automatic Kjeldahl analyzer)",
+        "nitrogen_factor": "6.25 (equation 2)"
+      },
+      "rows": {
+        "fibre": {
+          "value": 6.85,
+          "unit": "%",
+          "quote": "the stipe exhibited a significantly higher crude fiber content (6.85%, p < 0.05)"
+        }
+      }
+    }
+  },
+  "facts": {}
+}
