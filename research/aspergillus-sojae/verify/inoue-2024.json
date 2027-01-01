@@ -1,0 +1,13 @@
+{
+  "reader": "verifier (blind second reading, Claude, 2027-01-01)",
+  "read_at": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11051755",
+  "sets": {},
+  "facts": {
+    "inoue-2024/common-name": {
+      "found": true,
+      "value": "soy sauce koji mold",
+      "quote": "In Japan, various fungi belonging to the genus Aspergillus have been used for traditional food fermentation, including Aspergillus luchuensis (black koji mold used for Awamori Shochu production) [33] and Aspergillus luchuensis mut. Kawachii (white koji mold for Honkaku Shochu production) [33] and Aspergillus sojae (soy sauce koji mold for Shoyu production) [15].",
+      "agrees": true
+    }
+  }
+}

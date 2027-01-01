@@ -1,0 +1,33 @@
+{
+  "reader": "verifier (blind second reading)",
+  "read_at": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1995-07-14;376",
+  "sets": {},
+  "facts": {
+    "italy-1995-dpr376/fresh": {
+      "found": true,
+      "value": "Italy permits the marketing of the fresh wild and cultivated mushroom species listed in Annex I (Art. 4(1)); the list includes \"Volvariella valvacea\". The epithet is misspelled in print.",
+      "record": {
+        "jurisdiction": "Italy",
+        "identifier": "Decreto del Presidente della Repubblica 14 luglio 1995, n. 376",
+        "date": "14 July 1995 (Gazzetta Ufficiale n. 212 of 11 September 1995; in force from 11 September 1995)",
+        "outcome_words": "È consentita la commercializzazione",
+        "strain_or_product": "Volvariella valvacea; no strain stated"
+      },
+      "quote": "1. È consentita la commercializzazione delle specie di funghi freschi spontanei e coltivati, elencate all'allegato I. [...] 46) Volvariella valvacea;",
+      "agrees": true
+    },
+    "italy-1995-dpr376/preserved": {
+      "found": true,
+      "value": "Italy allows mushrooms of the species listed in Annex II to be preserved in oil, in vinegar or in brine, frozen, deep-frozen or otherwise prepared (Art. 9(1)); the list includes \"Volvariella volvacea\".",
+      "record": {
+        "jurisdiction": "Italy",
+        "identifier": "Decreto del Presidente della Repubblica 14 luglio 1995, n. 376",
+        "date": "14 July 1995 (Gazzetta Ufficiale n. 212 of 11 September 1995; in force from 11 September 1995)",
+        "outcome_words": "possono essere conservati sott'olio, sott'aceto, in salamoia, congelati, surgelati o altrimenti preparati",
+        "strain_or_product": "Volvariella volvacea; no strain stated"
+      },
+      "quote": "1. I funghi delle specie elencate nell'allegato II possono essere conservati sott'olio, sott'aceto, in salamoia, congelati, surgelati o altrimenti preparati. [...] 35) Volvariella volvacea;",
+      "agrees": true
+    }
+  }
+}

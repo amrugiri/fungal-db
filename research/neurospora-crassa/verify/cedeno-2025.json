@@ -1,0 +1,13 @@
+{
+  "reader": "verifier",
+  "read_at": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12077041",
+  "sets": {},
+  "facts": {
+    "cedeno-2025/common-name": {
+      "found": true,
+      "value": "red bread mold",
+      "quote": "Neurospora crassa, commonly known as red bread mold, has been part of human dietary practices, particularly in Southeast Asia, where it is used to produce “oncom”, a fermented food like tempeh.",
+      "agrees": true
+    }
+  }
+}
