@@ -1,0 +1,46 @@
+{
+ "source": {
+  "id": "usami-2014",
+  "kind": "journal",
+  "authors": "Usami A, Nakaya S, Nakahashi H, Miyazawa M",
+  "year": 2014,
+  "title": "Chemical Composition and Aroma Evaluation of Volatile oils from Edible Mushrooms (Pleurotus salmoneostramineus and Pleurotus sajor-caju)",
+  "venue": "Journal of Oleo Science 63(12): 1323–1332",
+  "doi": "10.5650/jos.ess14147",
+  "url": "https://doi.org/10.5650/jos.ess14147",
+  "access": "full_text",
+  "read_at": "https://www.jstage.jst.go.jp/article/jos/63/12/63_ess14147/_pdf",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "usami-2014/octenol",
+   "field": "aroma_compound",
+   "value": "1-Octen-3-ol, a main aroma compound with a mushroom smell; the fungus is printed as Pleurotus salmoneostramineus",
+   "record": {
+    "material": "fruiting_body",
+    "method": "hydrodistillation and solvent-assisted flavour evaporation, then gas chromatography with sniffing by 10 trained panellists"
+   },
+   "quote": "indicate\nthat 1-octen-3-ol and 3-octanone are the main aroma-active components of PS oils. … The AEDA results revealed that 1-oc-\nten-3-o（l 15）, 3-octanon（e 16）, and 3-octano（l 17）produced\na mushroom odor",
+   "locator": "Abstract, last sentences; p. 1328, section 3.2"
+  },
+  {
+   "id": "usami-2014/octanone",
+   "field": "aroma_compound",
+   "value": "3-Octanone, a main aroma compound with a mushroom smell; the fungus is printed as Pleurotus salmoneostramineus",
+   "record": {
+    "material": "fruiting_body",
+    "method": "hydrodistillation and solvent-assisted flavour evaporation, then gas chromatography with sniffing by 10 trained panellists"
+   },
+   "quote": "indicate\nthat 1-octen-3-ol and 3-octanone are the main aroma-active components of PS oils. … The AEDA results revealed that 1-oc-\nten-3-o（l 15）, 3-octanon（e 16）, and 3-octano（l 17）produced\na mushroom odor",
+   "locator": "Abstract, last sentences; p. 1328, section 3.2"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Concentrations and odour activity values (Tables 1 and 3)",
+   "why": "measured in the distilled oil, not in the mushroom"
+  }
+ ]
+}

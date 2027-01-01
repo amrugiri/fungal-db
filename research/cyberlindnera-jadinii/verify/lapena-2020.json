@@ -1,0 +1,434 @@
+{
+  "reader": "verifier, final blind reading",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6998301/fullTextXML",
+  "sets": {
+    "lapena-2020/composition-spruce-chicken": {
+      "material": "biomass_ingredient",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Cyberlindnera jadinii LYCC 7549 (Lallemand Yeast Culture Collection), grown on CH + B (chicken by-products hydrolysate plus BALI spruce hydrolysate), washed and freeze-dried, after 24 h batch fermentation",
+        "protein_method": "Kjeldahl, total nitrogen x 6.25; non-protein nitrogen is included",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": {
+        "protein": {
+          "value": 57.6,
+          "unit": "%",
+          "sd": 0.2,
+          "quote": "Crude protein: 57.6 ± 0.2"
+        },
+        "fat": {
+          "value": 1.1,
+          "unit": "%",
+          "sd": 0.5,
+          "quote": "Crude lipid: 1.1 ± 0.5"
+        },
+        "carbohydrate": {
+          "value": 35.1,
+          "unit": "%",
+          "quote": "Est Total Carbohydrates: 35.1"
+        },
+        "ash": {
+          "value": 6.2,
+          "unit": "%",
+          "sd": 0.6,
+          "quote": "Ash: 6.2 ± 0.6"
+        }
+      }
+    },
+    "lapena-2020/minerals-spruce-chicken": {
+      "material": "biomass_ingredient",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Cyberlindnera jadinii LYCC 7549 (Lallemand Yeast Culture Collection), grown on CH + B (chicken by-products hydrolysate plus BALI spruce hydrolysate), freeze-dried, harvested after 24 h",
+        "protein_method": "not applicable",
+        "nitrogen_factor": "not applicable"
+      },
+      "rows": {
+        "sodium": {
+          "value": 3,
+          "unit": "g/kg",
+          "sd": 0.6,
+          "quote": "Na: 3.0 ± 0.6"
+        },
+        "magnesium": {
+          "value": 1,
+          "unit": "g/kg",
+          "sd": 0.2,
+          "quote": "Mg: 1.0 ± 0.2"
+        },
+        "phosphorus": {
+          "value": 13,
+          "unit": "g/kg",
+          "sd": 2.8,
+          "quote": "P: 13.0 ± 2.8"
+        },
+        "potassium": {
+          "value": 13.5,
+          "unit": "g/kg",
+          "sd": 3.5,
+          "quote": "K: 13.5 ± 3.5"
+        },
+        "calcium": {
+          "value": 0.6,
+          "unit": "g/kg",
+          "sd": 0.1,
+          "quote": "Ca: 0.6 ± 0.1"
+        },
+        "iron": {
+          "value": 255,
+          "unit": "mg/kg",
+          "sd": 7.1,
+          "quote": "Fe: 255 ± 7.1"
+        },
+        "zinc": {
+          "value": 165,
+          "unit": "mg/kg",
+          "sd": 21.2,
+          "quote": "Zn: 165 ± 21.2"
+        }
+      }
+    },
+    "lapena-2020/amino-acids-spruce-chicken": {
+      "material": "biomass_ingredient",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Cyberlindnera jadinii LYCC 7549 (Lallemand Yeast Culture Collection), grown on CH + B (chicken by-products hydrolysate plus BALI spruce hydrolysate), freeze-dried, sampled at 20 h",
+        "hydrolysis_method": "EC regulation No: 152/2009 (pp. 23–32); tryptophan by EC regulation No: 152/2009 (pp. 32–37). Hydrolysis conditions are not described in the article"
+      },
+      "rows": {
+        "methionine": {
+          "value": 6.2,
+          "unit": "g/kg",
+          "sd": 0.1,
+          "quote": "Met, M: 6.2 ± 0.1"
+        },
+        "threonine": {
+          "value": 26.3,
+          "unit": "g/kg",
+          "sd": 0.3,
+          "quote": "Thr, T: 26.3 ± 0.3"
+        },
+        "valine": {
+          "value": 29,
+          "unit": "g/kg",
+          "sd": 0.3,
+          "quote": "Val, V: 29.0 ± 0.3"
+        },
+        "isoleucine": {
+          "value": 24.6,
+          "unit": "g/kg",
+          "sd": 0.4,
+          "quote": "Ile, I: 24.6 ± 0.4"
+        },
+        "leucine": {
+          "value": 38.2,
+          "unit": "g/kg",
+          "sd": 0.6,
+          "quote": "Leu, L: 38.2 ± 0.6"
+        },
+        "histidine": {
+          "value": 11.5,
+          "unit": "g/kg",
+          "sd": 0.4,
+          "quote": "His, H: 11.5 ± 0.4"
+        },
+        "lysine": {
+          "value": 39.5,
+          "unit": "g/kg",
+          "sd": 0.5,
+          "quote": "Lys, K: 39.5 ± 0.5"
+        },
+        "arginine": {
+          "value": 28.5,
+          "unit": "g/kg",
+          "sd": 0,
+          "quote": "Arg, R: 28.5 ± 0.0"
+        },
+        "phenylalanine": {
+          "value": 21.5,
+          "unit": "g/kg",
+          "sd": 0.4,
+          "quote": "Phe, F: 21.5 ± 0.4"
+        },
+        "tryptophan": {
+          "value": 7.1,
+          "unit": "g/kg",
+          "sd": 0,
+          "quote": "Trp, W: 7.1 ± 0.0"
+        },
+        "aspartic_acid": {
+          "value": 46.7,
+          "unit": "g/kg",
+          "sd": 0.6,
+          "quote": "Asp, D: 46.7 ± 0.6"
+        },
+        "serine": {
+          "value": 24.5,
+          "unit": "g/kg",
+          "sd": 0.2,
+          "quote": "Ser, S: 24.5 ± 0.2"
+        },
+        "glutamic_acid": {
+          "value": 76.1,
+          "unit": "g/kg",
+          "sd": 1.8,
+          "quote": "Glu, E: 76.1 ± 1.8"
+        },
+        "proline": {
+          "value": 18.4,
+          "unit": "g/kg",
+          "sd": 0.6,
+          "quote": "Pro, P: 18.4 ± 0.6"
+        },
+        "glycine": {
+          "value": 23.4,
+          "unit": "g/kg",
+          "sd": 0.6,
+          "quote": "Gly, G: 23.4 ± 0.6"
+        },
+        "tyrosine": {
+          "value": 18.2,
+          "unit": "g/kg",
+          "sd": 1.2,
+          "quote": "Tyr, Y: 18.2 ± 1.2"
+        },
+        "cysteine": {
+          "value": 5.4,
+          "unit": "g/kg",
+          "sd": 0.2,
+          "quote": "Cys, C: 5.4 ± 0.2"
+        },
+        "alanine": {
+          "value": 29,
+          "unit": "g/kg",
+          "sd": 0.3,
+          "quote": "Ala, A: 29.0 ± 0.3"
+        },
+        "total": {
+          "value": 475.2,
+          "unit": "g/kg",
+          "quote": "SUM AA: 475.2"
+        }
+      }
+    },
+    "lapena-2020/composition-lab-medium": {
+      "material": "biomass_ingredient",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Cyberlindnera jadinii LYCC 7549 (Lallemand Yeast Culture Collection), grown on YP + G (yeast extract and meat peptone plus glucose), washed and freeze-dried, after 24 h batch fermentation",
+        "protein_method": "Kjeldahl, total nitrogen x 6.25; non-protein nitrogen is included",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": {
+        "protein": {
+          "value": 51.9,
+          "unit": "%",
+          "sd": 0.3,
+          "quote": "Crude protein: 51.9 ± 0.3"
+        },
+        "fat": {
+          "value": 0.5,
+          "unit": "%",
+          "sd": 0.2,
+          "quote": "Crude lipid: 0.5 ± 0.2"
+        },
+        "carbohydrate": {
+          "value": 42.3,
+          "unit": "%",
+          "quote": "Est Total Carbohydrates: 42.3"
+        },
+        "ash": {
+          "value": 5.3,
+          "unit": "%",
+          "sd": 0.3,
+          "quote": "Ash: 5.3 ± 0.3"
+        }
+      }
+    },
+    "lapena-2020/minerals-lab-medium": {
+      "material": "biomass_ingredient",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Cyberlindnera jadinii LYCC 7549 (Lallemand Yeast Culture Collection), grown on YP + G (yeast extract and meat peptone plus glucose), freeze-dried, harvested after 24 h",
+        "protein_method": "not applicable",
+        "nitrogen_factor": "not applicable"
+      },
+      "rows": {
+        "sodium": {
+          "value": 1.5,
+          "unit": "g/kg",
+          "sd": 0.1,
+          "quote": "Na: 1.5 ± 0.1"
+        },
+        "magnesium": {
+          "value": 0.8,
+          "unit": "g/kg",
+          "sd": 0,
+          "quote": "Mg: 0.8 ± 0.0"
+        },
+        "phosphorus": {
+          "value": 11.5,
+          "unit": "g/kg",
+          "sd": 0.7,
+          "quote": "P: 11.5 ± 0.7"
+        },
+        "potassium": {
+          "value": 17.5,
+          "unit": "g/kg",
+          "sd": 0.7,
+          "quote": "K: 17.5 ± 0.7"
+        },
+        "calcium": {
+          "value": 0.1,
+          "unit": "g/kg",
+          "sd": 0,
+          "quote": "Ca: 0.1 ± 0.0"
+        },
+        "iron": {
+          "value": 44,
+          "unit": "mg/kg",
+          "sd": 1.4,
+          "quote": "Fe: 44.0 ± 1.4"
+        },
+        "zinc": {
+          "value": 105,
+          "unit": "mg/kg",
+          "sd": 7.1,
+          "quote": "Zn: 105 ± 7.1"
+        }
+      }
+    },
+    "lapena-2020/amino-acids-lab-medium": {
+      "material": "biomass_ingredient",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Cyberlindnera jadinii LYCC 7549 (Lallemand Yeast Culture Collection), grown on YP + G (yeast extract and meat peptone plus glucose), freeze-dried, sampled at 20 h",
+        "hydrolysis_method": "EC regulation No: 152/2009 (pp. 23–32); tryptophan by EC regulation No: 152/2009 (pp. 32–37). Hydrolysis conditions are not described in the article"
+      },
+      "rows": {
+        "methionine": {
+          "value": 5.1,
+          "unit": "g/kg",
+          "sd": 0.2,
+          "quote": "Met, M: 5.1 ± 0.2"
+        },
+        "threonine": {
+          "value": 24.5,
+          "unit": "g/kg",
+          "sd": 0.8,
+          "quote": "Thr, T: 24.5 ± 0.8"
+        },
+        "valine": {
+          "value": 25,
+          "unit": "g/kg",
+          "sd": 0,
+          "quote": "Val, V: 25.0 ± 0.0"
+        },
+        "isoleucine": {
+          "value": 21.5,
+          "unit": "g/kg",
+          "sd": 0.3,
+          "quote": "Ile, I: 21.5 ± 0.3"
+        },
+        "leucine": {
+          "value": 32.5,
+          "unit": "g/kg",
+          "sd": 0.8,
+          "quote": "Leu, L: 32.5 ± 0.8"
+        },
+        "histidine": {
+          "value": 9.2,
+          "unit": "g/kg",
+          "sd": 0,
+          "quote": "His, H: 9.2 ± 0"
+        },
+        "lysine": {
+          "value": 42.2,
+          "unit": "g/kg",
+          "sd": 1.8,
+          "quote": "Lys, K: 42.2 ± 1.8"
+        },
+        "arginine": {
+          "value": 31.9,
+          "unit": "g/kg",
+          "sd": 1.7,
+          "quote": "Arg, R: 31.9 ± 1.7"
+        },
+        "phenylalanine": {
+          "value": 18.1,
+          "unit": "g/kg",
+          "sd": 0.5,
+          "quote": "Phe, F: 18.1 ± 0.5"
+        },
+        "tryptophan": {
+          "value": 6.2,
+          "unit": "g/kg",
+          "sd": 0.1,
+          "quote": "Trp, W: 6.2 ± 0.1"
+        },
+        "aspartic_acid": {
+          "value": 44.3,
+          "unit": "g/kg",
+          "sd": 1.9,
+          "quote": "Asp, D: 44.3 ± 1.9"
+        },
+        "serine": {
+          "value": 23.7,
+          "unit": "g/kg",
+          "sd": 1.1,
+          "quote": "Ser, S: 23.7 ± 1.1"
+        },
+        "glutamic_acid": {
+          "value": 72.1,
+          "unit": "g/kg",
+          "sd": 0.8,
+          "quote": "Glu, E: 72.1 ± 0.8"
+        },
+        "proline": {
+          "value": 22,
+          "unit": "g/kg",
+          "sd": 1.7,
+          "quote": "Pro, P: 22.0 ± 1.7"
+        },
+        "glycine": {
+          "value": 30.2,
+          "unit": "g/kg",
+          "sd": 3.2,
+          "quote": "Gly, G: 30.2 ± 3.2"
+        },
+        "tyrosine": {
+          "value": 14.6,
+          "unit": "g/kg",
+          "sd": 0.8,
+          "quote": "Tyr, Y: 14.6 ± 0.8"
+        },
+        "cysteine": {
+          "value": 6.2,
+          "unit": "g/kg",
+          "sd": 1,
+          "quote": "Cys, C: 6.2 ± 1.0"
+        },
+        "alanine": {
+          "value": 28.5,
+          "unit": "g/kg",
+          "sd": 0.4,
+          "quote": "Ala, A: 28.5 ± 0.4"
+        },
+        "total": {
+          "value": 458.7,
+          "unit": "g/kg",
+          "quote": "SUM AA: 458.7"
+        }
+      }
+    }
+  },
+  "facts": {
+    "lapena-2020/nucleic-acids": {
+      "found": true,
+      "value": "Nucleic acids in the freeze-dried cells of C. jadinii after 24 h batch fermentation: 4.4 ± 0.1 % on YP + G and 4.9 ± 0.2 % on CH + B. Material: biomass_ingredient",
+      "quote": "Nucleic acids | 4.4 ± 0.1 | 4.9 ± 0.2",
+      "agrees": true
+    }
+  }
+}

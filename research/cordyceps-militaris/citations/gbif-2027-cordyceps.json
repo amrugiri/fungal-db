@@ -1,0 +1,17 @@
+{
+  "id": "gbif-2027-cordyceps",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "https://api.gbif.org/v1/species/7567077 returns key 7567077, scientificName 'Cordyceps militaris (L.) Fr.', rank SPECIES, taxonomicStatus ACCEPTED, family Cordycipitaceae, order Hypocreales, basionym Clavaria militaris L.",
+    "Year 2027 is the read date; GBIF record lastCrawled is 2023-08-22. The API reports issue ORIGINAL_NAME_DERIVED.",
+    "Taxonomy database, so peer_reviewed is false."
+  ]
+}

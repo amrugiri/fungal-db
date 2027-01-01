@@ -1,0 +1,17 @@
+{
+  "id": "gmoser-2020",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": true,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Crossref: title agrees word for word, first author Gmoser, 6 authors, Bioengineered 11(1), 582-598. Issue date in Crossref is 2020-01; online publication 2020-05-24. Source year 2020 agrees.",
+    "Crossref has no update-to or updated-by on this DOI, and works?filter=updates:<doi> returns 0 records. No retraction, correction or expression of concern found.",
+    "Peer review: the publisher page for Bioengineered (tandfonline.com) returned HTTP 403 and was not bypassed, so peer review is not confirmed from the journal's wording. Set true because Crossref types the record journal-article in an established journal."
+  ]
+}

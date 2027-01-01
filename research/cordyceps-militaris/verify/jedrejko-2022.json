@@ -1,0 +1,154 @@
+{
+  "reader": "second reader (blind), Claude; facts re-read by a fresh verifier, 2027-01-01",
+  "read_at": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=9598386&rettype=xml",
+  "sets": {
+    "jedrejko-2022/mycelium-minerals": {
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "record": {
+        "material": "mycelium",
+        "basis": "dry_weight",
+        "strain_or_product": "C. militaris mycelium from in vitro cultures, own cultivation; no strain number given",
+        "protein_method": "not stated",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "calcium": {
+          "value": 351,
+          "unit": "mg/100 g d.w",
+          "sd": 5,
+          "quote": "Mycelium from in vitro cultures … Ca 351 ± 5"
+        },
+        "iron": {
+          "value": 9.36,
+          "unit": "mg/100 g d.w",
+          "sd": 0.27,
+          "quote": "Mycelium from in vitro cultures … Fe 9.36 ± 0.27"
+        },
+        "potassium": {
+          "value": 1371,
+          "unit": "mg/100 g d.w",
+          "sd": 21,
+          "quote": "Mycelium from in vitro cultures … K 1371 ± 21"
+        },
+        "magnesium": {
+          "value": 332,
+          "unit": "mg/100 g d.w",
+          "sd": 10,
+          "quote": "Mycelium from in vitro cultures … Mg 332 ± 10"
+        },
+        "sodium": {
+          "value": 932,
+          "unit": "mg/100 g d.w",
+          "sd": 15,
+          "quote": "Mycelium from in vitro cultures … Na 932 ± 15"
+        },
+        "zinc": {
+          "value": 14.0,
+          "unit": "mg/100 g d.w",
+          "sd": 0.8,
+          "quote": "Mycelium from in vitro cultures … Zn 14.0 ± 0.8"
+        }
+      }
+    },
+    "jedrejko-2022/mycelium-ergosterol": {
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "record": {
+        "material": "mycelium",
+        "basis": "dry_weight",
+        "strain_or_product": "C. militaris mycelium from in vitro cultures, own cultivation; no strain number given",
+        "protein_method": "not stated",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "ergosterol": {
+          "value": 477,
+          "unit": "mg/100 g d.w.",
+          "sd": 1,
+          "quote": "Ergosterol … Mycelium from In Vitro Cultures 477 ± 1"
+        }
+      }
+    },
+    "jedrejko-2022/fruiting-body-minerals": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "dry_weight",
+        "strain_or_product": "C. militaris fruiting bodies, own cultivation on brown rice; no strain number given",
+        "protein_method": "not stated",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "calcium": {
+          "value": 312,
+          "unit": "mg/100 g d.w",
+          "sd": 8,
+          "quote": "Fruiting bodies(own cultivation) … Ca 312 ± 8"
+        },
+        "iron": {
+          "value": 7.54,
+          "unit": "mg/100 g d.w",
+          "sd": 0.51,
+          "quote": "Fruiting bodies(own cultivation) … Fe 7.54 ± 0.51"
+        },
+        "potassium": {
+          "value": 1306,
+          "unit": "mg/100 g d.w",
+          "sd": 33,
+          "quote": "Fruiting bodies(own cultivation) … K 1306 ± 33"
+        },
+        "magnesium": {
+          "value": 398,
+          "unit": "mg/100 g d.w",
+          "sd": 7,
+          "quote": "Fruiting bodies(own cultivation) … Mg 398 ± 7"
+        },
+        "sodium": {
+          "value": 1224,
+          "unit": "mg/100 g d.w",
+          "sd": 25,
+          "quote": "Fruiting bodies(own cultivation) … Na 1224 ± 25"
+        },
+        "zinc": {
+          "value": 10.8,
+          "unit": "mg/100 g d.w",
+          "sd": 0.6,
+          "quote": "Fruiting bodies(own cultivation) … Zn 10.8 ± 0.6"
+        }
+      }
+    },
+    "jedrejko-2022/fruiting-body-ergosterol": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "dry_weight",
+        "strain_or_product": "C. militaris fruiting bodies, own cultivation on brown rice; no strain number given",
+        "protein_method": "not stated",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "ergosterol": {
+          "value": 95.5,
+          "unit": "mg/100 g d.w.",
+          "sd": 0.4,
+          "quote": "Ergosterol … Fruiting Bodies (Own Cultivation) 95.5 ± 0.4"
+        }
+      }
+    }
+  },
+  "facts": {
+    "jedrejko-2022/bioreactor-yield": {
+      "found": true,
+      "value": "Mycelium grown on Oddoux medium in aerated bioreactors yielded on average 16–17 g dry weight per litre. Section 2.4: 10 L medium, mixed by air inflow, carbon dioxide removed, 25 ± 2 °C, 10 days in the bioreactor. Form: mycelium; process: submerged (liquid) culture.",
+      "quote": "The yield of mycelium from the in vitro cultures grown on the Oddoux medium in aerated bioreactors was on average 16–17 g d.w./L.",
+      "record": {
+        "form": "mycelium",
+        "process": "Shake flasks for 14 days, then a bioreactor with 10 L Oddoux medium mixed by air inflow, 25 ± 2 °C, 10 days; filtered, washed, frozen and lyophilised"
+      },
+      "agrees": true
+    }
+  }
+}

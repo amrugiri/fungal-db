@@ -1,0 +1,131 @@
+{
+ "source": {
+  "id": "tao-2014",
+  "kind": "journal",
+  "authors": "Tao Y, van Peer AF, Chen B, Chen Z, Zhu J, Deng Y, Jiang Y, Li S, Wu T, Xie B",
+  "year": 2014,
+  "title": "Gene Expression Profiling Reveals Large Regulatory Switches between Succeeding Stipe Stages in Volvariella volvacea",
+  "venue": "PLoS ONE 9(5): e97789",
+  "doi": "10.1371/journal.pone.0097789",
+  "url": "https://doi.org/10.1371/journal.pone.0097789",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4035324/fullTextXML",
+  "funding": "National Key Basic Research Program of China (2014CB138302); China Agriculture Research System (CARS24); Scientific Research Foundation of Graduate School of Fujian Agriculture and Forestry University (1122yb007)"
+ },
+ "sets": [
+  {
+   "id": "tao-2014/button",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Figure 1 legend, button stage",
+   "record": {
+    "strain_or_product": "strain H1521 (ACCC52633), button stage",
+    "conditions": "grown on rice straw compost",
+    "method": "approximate sizes in the figure legend, with a ruler in the picture"
+   },
+   "rows": [
+    {
+     "key": "stem_length",
+     "value": 0.2,
+     "unit": "cm",
+     "quote": "The button stage (BU) shows a closed pileus, a ∼0.2 cm long stipe and universal veil."
+    }
+   ]
+  },
+  {
+   "id": "tao-2014/egg",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Figure 1 legend, egg stage",
+   "record": {
+    "strain_or_product": "strain H1521 (ACCC52633), egg stage",
+    "conditions": "grown on rice straw compost",
+    "method": "approximate sizes in the figure legend, with a ruler in the picture"
+   },
+   "rows": [
+    {
+     "key": "stem_length",
+     "min": 0.5,
+     "max": 1,
+     "unit": "cm",
+     "quote": "The egg stage (EG) is larger, the universal veil still enveloping the ∼0.5–1 cm long stipe and pileus."
+    }
+   ]
+  },
+  {
+   "id": "tao-2014/elongation",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Figure 1 legend, elongation stage",
+   "record": {
+    "strain_or_product": "strain H1521 (ACCC52633), elongation stage",
+    "conditions": "grown on rice straw compost",
+    "method": "approximate sizes in the figure legend, with a ruler in the picture"
+   },
+   "rows": [
+    {
+     "key": "stem_length",
+     "min": 5,
+     "max": 7,
+     "unit": "cm",
+     "quote": "The elongation stage (EL) shows a still closed pileus and largely elongated stipe (∼5–7 cm), the ruptured veil will form the volva attached to the bottom of the stipe (better visible in MA stage)."
+    }
+   ]
+  },
+  {
+   "id": "tao-2014/mature",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Figure 1 legend, maturation stage",
+   "record": {
+    "strain_or_product": "strain H1521 (ACCC52633), maturation stage",
+    "conditions": "grown on rice straw compost",
+    "method": "approximate sizes in the figure legend, with a ruler in the picture"
+   },
+   "rows": [
+    {
+     "key": "stem_length",
+     "min": 5,
+     "max": 10,
+     "unit": "cm",
+     "quote": "The maturation stage (MA) ends with a completely unfolded pileus (picture shows pileus in process of being unfolded) and maximal stipe size of ∼5–10 cm in length and ∼0.5–1.5 cm in diameter."
+    },
+    {
+     "key": "stem_diameter",
+     "min": 0.5,
+     "max": 1.5,
+     "unit": "cm",
+     "quote": "The maturation stage (MA) ends with a completely unfolded pileus (picture shows pileus in process of being unfolded) and maximal stipe size of ∼5–10 cm in length and ∼0.5–1.5 cm in diameter."
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "tao-2014/veil",
+   "field": "morphology",
+   "value": "In the egg stage a veil still wraps the whole cap and stem. When the stem shoots up the veil tears and stays as a cup at its base.",
+   "record": {
+    "structure": "universal veil and volva"
+   },
+   "quote": "The egg stage (EG) is larger, the universal veil still enveloping the ∼0.5–1 cm long stipe and pileus. The elongation stage (EL) shows a still closed pileus and largely elongated stipe (∼5–7 cm), the ruptured veil will form the volva attached to the bottom of the stipe (better visible in MA stage).",
+   "locator": "Figure 1 legend"
+  },
+  {
+   "id": "tao-2014/egg-harvest",
+   "field": "production",
+   "value": "Growers usually pick it in the egg stage, when its taste, shelf life and value are better than later on.",
+   "record": {
+    "form": "fresh fruiting body, egg stage",
+    "process": "harvest"
+   },
+   "quote": "As a rule, V. volvacea is harvested in its egg stage, since taste, shelf life, nutritious and thus commodity value are considerably better in this than in later developmental stages",
+   "locator": "Introduction, first paragraph"
+  }
+ ],
+ "rejected": []
+}

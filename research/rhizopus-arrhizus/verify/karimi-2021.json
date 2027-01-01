@@ -1,0 +1,107 @@
+{
+  "reader": "second reader (blind), claude-opus-5-6; facts and records re-read 2027-01-01 by a fresh reader; re-read again 2027-01-01 after a wording fix",
+  "read_at": "https://www.mdpi.com/2311-5637/7/3/152/pdf?version=1629123813",
+  "sets": {
+    "karimi-2021/amino-acids": {
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Rhizopus oryzae CCUG 61147, grown 72 h in shake flasks on semi-synthetic medium (glucose and yeast extract)",
+        "hydrolysis_method": "SS-EN ISO13903:2005 method, accredited laboratory (Eurofins, Lidköping, Sweden); hydrolysis not described"
+      },
+      "rows": {
+        "arginine": {
+          "value": 18.1,
+          "unit": "g/kg",
+          "quote": "Table 1, Amino Acid (gKg−1 Dry Biomass), R. oryzae: Arginine 18.1"
+        },
+        "histidine": {
+          "value": 9,
+          "unit": "g/kg",
+          "quote": "Table 1, Amino Acid (gKg−1 Dry Biomass), R. oryzae: Histidine 9.0"
+        },
+        "isoleucine": {
+          "value": 16.3,
+          "unit": "g/kg",
+          "quote": "Table 1, Amino Acid (gKg−1 Dry Biomass), R. oryzae: Isoleucine 16.3"
+        },
+        "leucine": {
+          "value": 25.4,
+          "unit": "g/kg",
+          "quote": "Table 1, Amino Acid (gKg−1 Dry Biomass), R. oryzae: Leucine 25.4"
+        },
+        "lysine": {
+          "value": 25.3,
+          "unit": "g/kg",
+          "quote": "Table 1, Amino Acid (gKg−1 Dry Biomass), R. oryzae: Lysine 25.3"
+        },
+        "methionine": {
+          "value": 6.7,
+          "unit": "g/kg",
+          "quote": "Table 1, Amino Acid (gKg−1 Dry Biomass), R. oryzae: Methionine 6.7"
+        },
+        "phenylalanine": {
+          "value": 15.9,
+          "unit": "g/kg",
+          "quote": "Table 1, Amino Acid (gKg−1 Dry Biomass), R. oryzae: Phenylalanine 15.9"
+        },
+        "threonine": {
+          "value": 16.1,
+          "unit": "g/kg",
+          "quote": "Table 1, Amino Acid (gKg−1 Dry Biomass), R. oryzae: Threonine 16.1"
+        },
+        "valine": {
+          "value": 18.4,
+          "unit": "g/kg",
+          "quote": "Table 1, Amino Acid (gKg−1 Dry Biomass), R. oryzae: Valine 18.4"
+        },
+        "total_essential": {
+          "value": 151.2,
+          "unit": "g/kg",
+          "quote": "Table 1, Amino Acid (gKg−1 Dry Biomass), R. oryzae: Sum (indispensable amino acids) 151.2"
+        },
+        "alanine": {
+          "value": 23.6,
+          "unit": "g/kg",
+          "quote": "Table 1, Amino Acid (gKg−1 Dry Biomass), R. oryzae: Alanine 23.6"
+        },
+        "asparagine": {
+          "value": 33.3,
+          "unit": "g/kg",
+          "quote": "Table 1, Amino Acid (gKg−1 Dry Biomass), R. oryzae: Aspargine 33.3"
+        },
+        "cysteine": {
+          "value": 3.3,
+          "unit": "g/kg",
+          "quote": "Table 1, Amino Acid (gKg−1 Dry Biomass), R. oryzae: Cysteine 3.3"
+        },
+        "glutamine": {
+          "value": 41.6,
+          "unit": "g/kg",
+          "quote": "Table 1, Amino Acid (gKg−1 Dry Biomass), R. oryzae: Glutamine 41.6"
+        },
+        "glycine": {
+          "value": 15.1,
+          "unit": "g/kg",
+          "quote": "Table 1, Amino Acid (gKg−1 Dry Biomass), R. oryzae: Glycine 15.1"
+        },
+        "proline": {
+          "value": 9.75,
+          "unit": "g/kg",
+          "quote": "Table 1, Amino Acid (gKg−1 Dry Biomass), R. oryzae: Proline 9.75"
+        },
+        "serine": {
+          "value": 15.1,
+          "unit": "g/kg",
+          "quote": "Table 1, Amino Acid (gKg−1 Dry Biomass), R. oryzae: Serine 15.1"
+        },
+        "tyrosine": {
+          "value": 15.3,
+          "unit": "g/kg",
+          "quote": "Table 1, Amino Acid (gKg−1 Dry Biomass), R. oryzae: Tyrosine 15.3"
+        }
+      }
+    }
+  },
+  "facts": {}
+}

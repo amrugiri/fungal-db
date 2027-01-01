@@ -1,0 +1,75 @@
+{
+ "source": {
+  "id": "gmoser-2020",
+  "kind": "journal",
+  "authors": "Gmoser R, Fristedt R, Larsson K, Undeland I, Taherzadeh MJ, Lennartsson PR",
+  "year": 2020,
+  "title": "From stale bread and brewers spent grain to a new food source using edible filamentous fungi",
+  "venue": "Bioengineered 11(1), 582-598",
+  "doi": "10.1080/21655979.2020.1768694",
+  "url": "https://doi.org/10.1080/21655979.2020.1768694",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8291841/fullTextXML",
+  "funding": "Swedish Agency for Economic and Regional Growth [20201656]"
+ },
+ "sets": [
+  {
+   "id": "gmoser-2020/bread-patty-bite",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Results, section Texture analysis: range of peak force for the R. oryzae products; settings in the methods section Texture analysis",
+   "record": {
+    "preparation": "stale sourdough bread with 0-20% brewers' spent grain, fermented 6 days at 35 °C with R. oryzae CCUG 28958 (name as printed), then fried 5 min per side",
+    "instrument": "TVT 6700 texture analyser, Perten Instruments, knife blade probe",
+    "test_settings": "cut with a blade, peak force read as bite force",
+    "comparison_samples": "fried hamburger 50 N, Quorn burger 46 N, soybean burger 81 N"
+   },
+   "rows": [
+    {
+     "key": "shear_force",
+     "min": 42,
+     "max": 109,
+     "unit": "N",
+     "quote": "N. intermediaproduct with 0–20% addition of BSG resulted in a higher peak force compared to R. oryzae, ranging between 66–130 N and 42–109 N, respectively (Figure 1)."
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "gmoser-2020/study",
+   "field": "analogue_study",
+   "value": "Stale bread fermented with R. oryzae was fried like a burger and compared with a hamburger, a Quorn burger and a soybean burger",
+   "record": {
+    "product_type": "fried burger-like disc",
+    "form_used": "mould grown through the bread crumbs",
+    "inclusion_level": "not stated; the bread is the substrate",
+    "main_result": "On a curve fitted to bite force, bread with 2.1% spent grain would match a hamburger and bread with 11.8% a soybean burger; no tasting is reported"
+   },
+   "quote": "the most similar textural behavior to the soy burger was shown to be fungal products made from stale sourdough bread with 6.5% BSG cultivated by N. intermedia, or stale sourdough bread with 11.8% added BSG cultivated by R. oryzae. Furthermore, R. oryzae with 2.1% added BSG was shown to simulate the texture of a hamburger (Figure 1).",
+   "locator": "Results, section Texture analysis"
+  },
+  {
+   "id": "gmoser-2020/freezing",
+   "field": "texture_note",
+   "value": "Freezing before frying raised the bite force of the R. oryzae products by 15 ± 6 N on average",
+   "record": {
+    "material": "test_product (fermented stale bread)",
+    "how_judged": "instrument, knife blade"
+   },
+   "quote": "By freezing before frying, the maximum bite peak force increased by an average of 15 ± 6 N for all R. oryzae fungal product samples",
+   "locator": "Results, section Texture analysis"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Tables 1 to 3, composition and amino acids",
+   "why": "Measured on bread fermented with Neurospora intermedia, not with R. oryzae."
+  },
+  {
+   "what": "24.2% protein on spent grain alone",
+   "why": "Given in passing as data not shown."
+  }
+ ]
+}

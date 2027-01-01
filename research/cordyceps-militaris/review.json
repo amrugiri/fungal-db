@@ -1,0 +1,108 @@
+{
+ "rejected": {
+  "kim-2014-mycelium/composition": "The paper does not print dry or fresh weight. It gives percentages of a freeze-dried sample that still held 9.47% water, so \"dry weight\" was inferred. Held back until the authors confirm the basis.",
+  "kim-2014-mycelium/amino-acids": "In this paper the free amino acids are one third of the total amino acids, to three decimals, for 9 of the 17 in this sample and 16 of the 17 in both enoki samples. Two separate measurements would not do that, so neither table can be relied on. The paper also does not print dry or fresh weight.",
+  "kim-2014-mycelium/free-amino-acids": "In this paper the free amino acids are one third of the total amino acids, to three decimals, for 9 of the 17 in this sample and 16 of the 17 in both enoki samples. Two separate measurements would not do that, so neither table can be relied on. The paper also does not print dry or fresh weight.",
+  "kim-2014-mycelium/nucleotides": "The paper does not print dry or fresh weight. It gives percentages of a freeze-dried sample that still held 9.47% water, so \"dry weight\" was inferred. Held back until the authors confirm the basis.",
+  "park-2025-insect/brown-rice-composition": "The paper does not print dry or fresh weight, and its table counts the water in the dried powder (8.9%) as part of the total, so \"dry weight\" was inferred. Held back until the authors confirm the basis.",
+  "park-2025-insect/mealworm-composition": "The paper does not print dry or fresh weight, and its table counts the water in the dried powder (6.9%) as part of the total, so \"dry weight\" was inferred. Held back until the authors confirm the basis.",
+  "park-2025-insect/brown-rice-amino-acids": "The paper prints only \"%\" for these amino acids, not dry or fresh weight, and the dried powder still held 8.9% water, so \"dry weight\" was inferred. Held back until the authors confirm the basis.",
+  "park-2025-insect/mealworm-amino-acids": "The paper prints only \"%\" for these amino acids, not dry or fresh weight, and the dried powder still held 6.9% water, so \"dry weight\" was inferred. Held back until the authors confirm the basis.",
+  "zhang-2022-drying/hot-air-free-amino-acids": "The paper prints only \"mg/g\" of dried mushroom that still held up to 9.0% water. It never says the results are on dry weight, so that was inferred. Held back until the authors confirm the basis.",
+  "zhang-2022-drying/hot-air-nucleotides": "The paper prints only \"mg/g\" of dried mushroom that still held up to 9.0% water. It never says the results are on dry weight, so that was inferred. Held back until the authors confirm the basis.",
+  "zhang-2022-drying/freeze-dried-free-amino-acids": "The paper prints only \"mg/g\" of dried mushroom that still held 9.0% water. It never says the results are on dry weight, so that was inferred. Held back until the authors confirm the basis.",
+  "zhang-2022-drying/freeze-dried-nucleotides": "The paper prints only \"mg/g\" of dried mushroom that still held 9.0% water. It never says the results are on dry weight, so that was inferred. Held back until the authors confirm the basis.",
+  "kim-2014-mycelium/liquid-culture": "The tables in this paper cannot be relied on, so nothing from it is shown; jedrejko-2022 covers growing the mycelium in liquid."
+ },
+ "notes": [
+  "BASIS, the rule applied: data/fields.json (bases_note) says not to infer dry or fresh when the source does not print it. Other species were treated the same way: sets that kept dry_weight with 5 to 13% water in the sample (renthlei-2024, chutimanukul-2025, jiang-2025, yamanaka-2014) come from papers that print dry weight or dry; sets whose papers print no basis were rejected (wang-2026-sensory, you-2024, the amino-sample sets of grn-1117-notice). Kim 2014, Park 2025 and Zhang 2022 print none. The blind readers also filed dry_weight, but that is the same inference, not evidence that the paper prints it.",
+  "BASIS, what the papers do say: kim-2014-mycelium speaks of components in freeze-dried samples, and its rows with nitrogen-free extract reach 100 only with the 9.47% water counted in. park-2025-insect calculates carbohydrate as 100 minus moisture, protein, fat and ash. zhang-2022-drying prints 'wet basis' for the moisture only, and weighed 1.0 g and 0.5 g of dried powder. So all three most likely report the powder as it was, water included, and dry_weight would be the wrong label as well as an inferred one. If the owner agrees to an 'as analysed' basis, Park and Zhang could return under it after a new blind reading. Kim's two amino acid tables should not.",
+  "KIM 2014, amino acids: dividing Table 7 (free) by Table 6 (total) gives 0.333 for aspartic acid, serine, proline, alanine, cysteine, valine, tyrosine, histidine and arginine in C. militaris, and 0.335 for glycine; the other seven run from 0.225 to 0.438. In the F. velutipes fruit body and in its mycelium 16 of 17 are 0.333. That suggests one table was worked out from the other. This says nothing about how or why it happened; the authors could explain it.",
+  "KIM 2014, other doubts: total amino acids (18,965.40 mg%) come to slightly more than the crude protein (18.86%, nitrogen x 6.25), which leaves no room for the nitrogen in chitin and nucleotides. Cysteine (948.40 mg%) and methionine (1,251.32 mg%) are high for plain 6 N HCl hydrolysis, which usually destroys part of both; no protective oxidation step is described. The text on p. 198 gives totals of 18,429.88 and 5,845.24 mg%, while the tables and the abstract give 18,965 and the table 6,023.74; the table rows do add up to the table totals. The authors explain the fat by the silkworm used as medium, although the methods say liquid culture.",
+  "PARK 2025, if it returns: the nitrogen factor is not stated; n = 2; only lysine and leucine are printed as numbers. The fruiting bodies grown on whole mealworms (40.6% protein) were cut from the larvae, and the paper does not test for insect residue or allergens, so readers would need a caution about insect and crustacean allergy and about the insect feed. The paper prints 50 °C for growing the fruiting bodies, which looks like a misprint because it is also the drying temperature.",
+  "KOUR 2024: the basis is sound. Table 1 prints % DW, the samples were dried to constant weight, and ash, fat, fibre, protein and carbohydrate add up to 100.02 without water. Carbohydrate is by difference and excludes the crude fibre, so it cannot be compared with Park's, which includes fibre. The strain is DMRO116 in the methods and DMRO 1164 in the caption of Fig. 1. Ash was measured on a sample with the fat already removed. The first page of the PDF prints another paper's DOI.",
+  "DISAGREEMENT, protein of the fruiting body: 23.02% of dry weight with factor 4.38 (kour-2024) and 24.8% of undried powder with no factor stated (park-2025-insect, rejected). They look close but cannot be compared until Park's factor is known. Only Kour is shown.",
+  "DISAGREEMENT, fibre: 11.06% crude fibre (kour-2024) and 22.5% dietary fibre (park-2025-insect, rejected). Most of this is likely the method.",
+  "JEDREJKO 2022: every value is printed per 100 g d.w., so the basis stands. Sodium is high (932 and 1,224 mg/100 g); the growing medium before use held 1,568 mg/100 g. The fruiting bodies and mycelium were grown by the authors and deposited at the university, but no strain or identification method is given. Magnesium in their fruiting bodies (398 mg/100 g) is about four times the 110 mg/100 g that the authors quote from an earlier paper.",
+  "SPECIES: wang-2023-complex separates C. militaris from look-alike species by DNA and describes wild Vietnamese material, so its sizes belong to the species in the strict sense but not to farmed strains. Kour, Park, Zhang, Jedrejko, Kim and Barido report no DNA check. They name a culture collection, a farm or a supplier, and C. militaris is the species usually farmed, so they are kept under the name they print.",
+  "AUTHORITY: GBIF and wang-2023-complex write (L.) Fr.; the DSMZ and ATCC pages write Link. Only the author's name differs, not the species.",
+  "SMELL: the odour activity value of 1-octen-3-one is 871 in hot-air dried, 35,212 in freeze-dried and 295 in microwave and hot-air dried mushrooms; Table 4 marks it as not found after vacuum drying. The thresholds are for water. No panel took part. These two facts do not depend on the missing basis.",
+  "SAFETY, ustiloxins: the three facts are worded fairly. Detection is not proof of harm, and the amounts are only in the supplement. The same paper cites animal studies that disagree: some found no toxic effect of the mushroom or mycelium, one found weight loss and organ damage in mice. These are other papers' results and were not read.",
+  "SAFETY, kidneys: second-hand, and kept because the fact says only that cases were reported. The source behind it is a preprint (Tangkiatkumjai 2022, 10.21203/rs.3.rs-1420916/v1): 11 patients taking supplements, five of them with chronic kidney disease already; it rates the link as probable. wirasathien-2026 found corticosteroids in 4 of 65 cordyceps products with a quick test. Those were not shown to be the products the patients took, so the two halves of the fact must not be read as cause and effect.",
+  "SAFETY, Thai limit: second-hand and for supplements. The paper does not say what the 0.03% is a share of. kour-2024 measured 9.21 mg cordycepin per g of dry fruiting body, which is 0.92%; cordycepin itself stays out of scope, but a developer should ask the regulator before using a large share of this mushroom in a food.",
+  "APPROVAL, China: counts as a whole step once nhc-2014-10/new-food-ingredient passes its new reading. The notice covers the whole cultivated mushroom as a food ingredient, like the US rule for dried torula yeast, and is not limited to a supplement or extract. It was approved in 2009 (notice No. 3, not read by us) and changed in 2014; the 2014 annex prints no daily amount. In the EU both mycelium and fruiting body are an unauthorised novel food, which is a regulatory note and proves no step.",
+  "ON SALE: the citation check says the page showed the product as sold out. That text is in the page's template; the shop's own product data on 2027-01-01 lists all four sizes as available, so the product is kept. The shop's product type is 'Mushroom Supplement'.",
+  "LADDER: composition has proof (kour-2024, jedrejko-2022). Tested is limited: barido-2020 is chicken soup. Approved has proof in China only, after the new reading. On sale is limited: dried mushroom for tea.",
+  "LEFT OUT, checked: Hur 2008 (10.4489/myco.2008.36.4.233) heads Table 1 'free amino acids' but the methods hydrolyse with 6 N HCl; the sample was bought at a Seoul market and no identification is given. The text does print dry weight, so only the table's meaning and the sample are in doubt.",
+  "LEFT OUT, checked: Yang 2026 (10.1177/00368504261467525) prints 390.70 mg/g dry matter of amino acids in the fruiting body, against 26.45% protein. The 390.70 is for the group treated with sulfosalicylic acid; the group treated with water has 183.01 mg/g, which is below the protein. The paper calls both free amino acids, and neither is believable as free amino acids.",
+  "LEFT OUT, checked: Tang 2025 (10.3390/jof11050365) gives 56.23 g/100 g crude protein. It prints no dry or fresh basis and no nitrogen factor in the text we read.",
+  "CLOSED, worth getting: 10.1515/ijfe-2021-0322 made a meat-free patty from the fruiting body, and 10.1111/1750-3841.71569 made meat analogues from soy protein isolate with C. militaris mycelium. Only the abstracts were read, so neither can be recorded. The first could make the tested step whole. In the second, the abstract says the C. militaris version lost more on cooking than those made with two Pleurotus species.",
+  "GAPS: no PDCAAS, DIAAS, digestibility or limiting amino acid; no amino acid profile that holds; no protein value for the mycelium; no taste panel; no texture measurement of the mushroom itself; no nutrition set for the food as eaten.",
+  "KIM 2014, added by the species lead: in C. militaris the free amino acids that are not one third of the total miss it by almost exactly 100 or 200 mg% (threonine, glutamic acid, methionine, isoleucine, leucine, phenylalanine, lysine), and glycine by 2. So all 17 look worked out from the total. Do not bring back the composition or nucleotides of this paper on a new basis without asking the authors first.",
+  "JEDREJKO 2022, magnesium: Table 1 gives 332 (mycelium) and 398 (own fruiting bodies) mg/100 g, the text gives 341 and 423. The table is used."
+ ],
+ "cautions": {
+  "kour-2024/composition": {
+   "note": "Protein was counted as nitrogen × 4.38, which gives a lower figure than the common 6.25, and crude fibre is a method that misses much of a mushroom's fibre."
+  },
+  "jedrejko-2022/mycelium-minerals": {
+   "note": "Minerals depend on what the fungus is grown on, and the paper does not name the strain."
+  },
+  "jedrejko-2022/fruiting-body-minerals": {
+   "note": "Minerals depend on what the fungus is grown on, and the paper does not name the strain."
+  },
+  "barido-2020/chicken-soup": {
+   "note": "A chicken soup with at most 3% mushroom in the broth, not a protein food made from the mushroom.",
+   "ladder": false
+  },
+  "siyo-farm-2027/dried-mushroom": {
+   "note": "Plain dried mushroom that the shop lists as a mushroom supplement and suggests for tea, not a protein food.",
+   "ladder": false
+  },
+  "nhc-2014-10/new-food-ingredient": {
+   "note": "Covers the cultivated, dried mushroom in China only, not its mycelium or a protein extracted from it."
+  },
+  "zhang-2022-drying/octenone": {
+   "note": "Worked out from instrument measurements, not by people smelling it, and the compound was not found in the vacuum-dried mushrooms of the same study."
+  },
+  "zhang-2022-drying/freeze-dried-odour": {
+   "note": "Judged from instrument measurements; nobody smelled or tasted the mushrooms."
+  },
+  "liu-2024-ustiloxin/market-samples": {
+   "note": "This shows the toxins were present, not that eating the mushroom caused harm, and the paper gives no safe limit."
+  },
+  "liu-2024-ustiloxin/pupae-higher": {
+   "note": "Based on three strains; the mushrooms grown on wheat held the toxins too, only less."
+  },
+  "liu-2024-ustiloxin/toxicity-open": {
+   "note": "The other one, ustiloxin B, belongs to a group of toxins that the paper describes as harmful to plants and animals."
+  },
+  "wirasathien-2026/kidney-reports": {
+   "note": "The reports are 11 cases from a study that was not peer-reviewed; they concern supplements, not the mushroom eaten as food, and do not prove the cause."
+  },
+  "wirasathien-2026/thai-limit": {
+   "note": "This is for supplements, not for food, and comes from a research paper; we have not read the Thai list itself."
+  },
+  "gbif-2027-cordyceps/accepted-name": {
+   "note": "Several look-alike species are easily mistaken for this one, and the nutrition papers used here do not report a DNA check."
+  },
+  "wang-2023-complex/accepted-name": {
+   "note": "Several look-alike species are easily mistaken for this one, and the nutrition papers used here do not report a DNA check."
+  },
+  "wang-2023-complex/stroma": {
+   "note": "Measured on wild specimens from Vietnam that grew on insects, so mushrooms farmed on grain may differ in size."
+  },
+  "wang-2023-complex/fertile-part": {
+   "note": "Measured on wild specimens from Vietnam that grew on insects, so mushrooms farmed on grain may differ in size."
+  },
+  "wang-2023-complex/perithecia": {
+   "note": "Measured on wild specimens from Vietnam that grew on insects, so mushrooms farmed on grain may differ in size."
+  },
+  "wang-2023-complex/part-spore-size": {
+   "note": "Measured on wild specimens from Vietnam; these are the pieces a spore breaks into, not the whole spore."
+  },
+  "wang-2023-complex/microscopic-sizes": {
+   "note": "Measured on cultures from Vietnam grown on a laboratory plate, not in a food fermenter."
+  }
+ }
+}

@@ -1,0 +1,43 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9733508/fullTextXML",
+  "sets": {
+    "holt-2022/composition": {
+      "material": "biomass_ingredient",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Torula dried yeast (SylPro; Arbiom Inc., Durham, NC), wood-effluent grown",
+        "protein_method": "AOAC 990.03",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "ash": {
+          "value": 8.41,
+          "unit": "%",
+          "quote": "Ash, % | 8.09 | 5.67 | 8.06 | 8.41"
+        },
+        "protein": {
+          "value": 54.58,
+          "unit": "%",
+          "quote": "Crude protein, % | 70.66 | 50.45 | 47.74 | 54.58"
+        },
+        "fat": {
+          "value": 6.21,
+          "unit": "%",
+          "quote": "Acid-hydrolyzed fat, % | 15.02 | 4.71 | 2.44 | 6.21"
+        },
+        "fibre": {
+          "value": 18.42,
+          "unit": "%",
+          "quote": "Total dietary fiber, % | 6.49 | 15.30 | 17.71 | 18.42"
+        },
+        "energy": {
+          "value": 4846.7,
+          "unit": "kcal/kg",
+          "quote": "Gross energy, kcal/kg | 5852.92 | 4826.11 | 4720.30 | 4846.70"
+        }
+      }
+    }
+  },
+  "facts": {}
+}

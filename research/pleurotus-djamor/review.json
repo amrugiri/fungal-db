@@ -1,0 +1,188 @@
+{
+  "rejected": {
+    "phonemany-2025/composition": "Printed as dry weight, but the paper's own figures add up to exactly 100 only when 30.25% water is counted in, so they cannot be dry weight.",
+    "juhrich-2025/mycelium-oco#ash": "Neither the article nor its supplement says whether this was measured on dry or fresh mycelium.",
+    "juhrich-2025/mycelium-oco#beta_glucan": "Neither the article nor its supplement says whether this was measured on dry or fresh mycelium.",
+    "juhrich-2025/mycelium-oco#chitin": "Neither the article nor its supplement says whether this was measured on dry or fresh mycelium.",
+    "juhrich-2025/mycelium-bco#ash": "Neither the article nor its supplement says whether this was measured on dry or fresh mycelium.",
+    "juhrich-2025/mycelium-bco#beta_glucan": "Neither the article nor its supplement says whether this was measured on dry or fresh mycelium.",
+    "juhrich-2025/mycelium-bco#chitin": "Neither the article nor its supplement says whether this was measured on dry or fresh mycelium.",
+    "juhrich-2025/bv-bco": "The article and its supplement do not say how this score was worked out or which reference protein it is measured against.",
+    "juhrich-2025/bv-oco": "The article and its supplement do not say how this score was worked out or which reference protein it is measured against.",
+    "meyer-2023-shrimp/fibre-flush1#fibre": "The paper ties its beta-glucan figures to dry matter but never says whether the fibre figures are dry or fresh.",
+    "meyer-2023-shrimp/fibre-flush3#fibre": "The paper ties its beta-glucan figures to dry matter but never says whether the fibre figures are dry or fresh.",
+    "raman-2020/composition-basidiomata#protein": "Measured with a dye test that sees only dissolved protein, yet it is higher than every nitrogen-based figure, and the paper does not say how the protein was dissolved.",
+    "raman-2020/composition-mycelia#protein": "Measured with a dye test that sees only dissolved protein, yet it is higher than every nitrogen-based figure, and the paper does not say how the protein was dissolved.",
+    "raman-2020/composition-basidiomata#riboflavin": "The vitamin units in this table cannot be trusted: the same column and unit give an impossible amount of vitamin B12.",
+    "raman-2020/composition-mycelia#riboflavin": "The vitamin units in this table cannot be trusted: the same column and unit give an impossible amount of vitamin B12.",
+    "raman-2020/amino-acids-basidiomata": "The profile is not believable: methionine is printed as 7.65 for both mushroom and mycelium, several times what two other papers found, and the paper does not say how the protein was broken down.",
+    "raman-2020/amino-acids-mycelia": "The profile is not believable: methionine is printed as 7.65 for both mushroom and mycelium, several times what two other papers found, and the paper does not say how the protein was broken down."
+  },
+  "cautions": {
+    "gbif-2526599/name": {
+      "note": "A 2025 DNA study split mushrooms labelled P. djamor into five groups, and none of the food studies on this page checked the DNA of theirs."
+    },
+    "zeng-2025-djamor/name": {
+      "note": "A 2025 DNA study split mushrooms labelled P. djamor into five groups, and none of the food studies on this page checked the DNA of theirs."
+    },
+    "gbif-2526599/common-name": {
+      "note": "One paper on this page also uses this name for P. salmoneostramineus, and a 2025 DNA study found that similar pink mushrooms can be a different species."
+    },
+    "gbif-2526614/synonym": {
+      "note": "Not settled: a 2025 DNA study found samples with this name in more than one group, including the new species P. sinensis."
+    },
+    "zeng-2025-djamor/synonym-salmoneostramineus": {
+      "note": "Not settled: a 2025 DNA study found samples with this name in more than one group, including the new species P. sinensis."
+    },
+    "zeng-2025-djamor/synonym-flabellatus": {
+      "note": "The same study placed the samples with this name in a separate group, P. djamor var. fuscopruinosus."
+    },
+    "zeng-2025-djamor/synonym-roseus": {
+      "note": "The same study placed the one sample with this name in a separate group, P. djamor var. fuscopruinosus."
+    },
+    "zeng-2025-djamor/size": {
+      "note": "Wild mushrooms from Puerto Rico, so farmed ones may differ in size; the cap thickness is of dried flesh."
+    },
+    "zeng-2025-djamor/microscopic-size": {
+      "note": "Wild mushrooms from Puerto Rico; farmed ones may differ."
+    },
+    "atcc-62821/strain": {
+      "note": "Deposited as P. salmoneostramineus, a name a 2025 DNA study found on more than one species, so ask for proof of species."
+    },
+    "atcc-90788/strain": {
+      "note": "Grown from a single spore, so ask the supplier whether it can form mushrooms."
+    },
+    "guzmandecasa-2026/strain-ebum": {
+      "note": "This number is a herbarium specimen, not a culture you can order."
+    },
+    "usami-2014/octenol": {
+      "note": "The paper calls the fungus P. salmoneostramineus, an older name that can cover more than one species. Smelled in an oil distilled from the mushroom, not in the mushroom itself."
+    },
+    "usami-2014/octanone": {
+      "note": "The paper calls the fungus P. salmoneostramineus, an older name that can cover more than one species. Smelled in an oil distilled from the mushroom, not in the mushroom itself."
+    },
+    "bickelhaase-2024/amino-acids-mycelium": {
+      "note": "The paper calls the fungus P. salmoneostramineus, an older name that can cover more than one species. Mycelium grown in malt extract, not the mushroom."
+    },
+    "bickelhaase-2024/bv-mycelium": {
+      "note": "The paper calls the fungus P. salmoneostramineus, an older name that can cover more than one species. Calculated from amino acids, not tested by feeding; the table prints 74 and the text 75."
+    },
+    "bickelhaase-2024/limiting": {
+      "note": "The paper calls the fungus P. salmoneostramineus, an older name that can cover more than one species. The three are short by almost the same amount, so do not rely on their order; the reference dates from 1973."
+    },
+    "bickelhaase-2024/cocoa-husk": {
+      "note": "The paper calls the fungus P. salmoneostramineus, an older name that can cover more than one species. The result is still about half cocoa husk, not pure fungus."
+    },
+    "raman-2020/composition-basidiomata": {
+      "note": "Use with care: other figures in this paper contradict each other. It does not say how carbohydrate was measured or whether fibre is included."
+    },
+    "raman-2020/composition-mycelia": {
+      "note": "Use with care: other figures in this paper contradict each other. It does not say how carbohydrate was measured or whether fibre is included."
+    },
+    "juhrich-2025/mycelium-oco": {
+      "note": "Mycelium, not the mushroom; on black carrot liquid the same fungus had 21.6 g of protein. Worked out with a factor of 5.93, so not directly comparable with other papers."
+    },
+    "juhrich-2025/mycelium-bco": {
+      "note": "Mycelium, not the mushroom; on orange carrot liquid the same fungus had 31.0 g of protein. Worked out with a factor of 5.80, so not directly comparable with other papers."
+    },
+    "zawirska-wojtasiak-2009/protein-e1": {
+      "note": "One strain. Worked out with a factor of 4.38, so it reads lower than figures that use 6.25."
+    },
+    "zawirska-wojtasiak-2009/protein-e2": {
+      "note": "One strain. Worked out with a factor of 4.38, so it reads lower than figures that use 6.25."
+    },
+    "zawirska-wojtasiak-2009/meaty-note": {
+      "note": "A slight difference in smell only; the same study found no compound that explains it."
+    },
+    "meyer-2023-shrimp/fibre-flush1": {
+      "note": "First harvest from mushrooms grown from a kit; by the third harvest beta-glucan had risen to 33.35%."
+    },
+    "meyer-2023-shrimp/fibre-flush3": {
+      "note": "Third harvest from mushrooms grown from a kit; the first harvest had 19.37% beta-glucan."
+    },
+    "meyer-2023-shrimp/minerals-flush1": {
+      "note": "Grown from a kit; minerals changed a lot between harvests, so test your own supply."
+    },
+    "meyer-2023-shrimp/minerals-flush3": {
+      "note": "Grown from a kit; minerals changed a lot between harvests, so test your own supply."
+    },
+    "meyer-2023-shrimp/flush": {
+      "note": "Grown from a kit, and the straw was not renewed between harvests."
+    },
+    "meyer-2023-shrimp/cadmium": {
+      "note": "Grown from a kit, so test your own supply for cadmium."
+    },
+    "meyer-2023-shrimp/shrimp-alternative": {
+      "note": "Mostly water, starch and konjac with 10% mushroom powder; the paper does not say how much was pink oyster, and its methods name only lion's mane for the prototype.",
+      "ladder": false
+    },
+    "guzmandecasa-2026/cata-darkness": {
+      "note": "The paper does not explain these numbers. Each fits a whole number of people out of 27, so they look like the share who ticked the word, not how strong it was. The tasters were chosen for being sensitive to bitterness. Mushrooms grown in the dark came out misshapen."
+    },
+    "guzmandecasa-2026/cata-blue-light": {
+      "note": "The paper does not explain these numbers. Each fits a whole number of people out of 27, so they look like the share who ticked the word, not how strong it was. The tasters were chosen for being sensitive to bitterness."
+    },
+    "guzmandecasa-2026/flavour": {
+      "note": "Dried and soaked mushrooms, judged by tasters chosen for being sensitive to bitterness."
+    },
+    "guzmandecasa-2026/light": {
+      "note": "Compared with growing in total darkness, so do not expect this gain over ordinary light."
+    },
+    "bermudez-2023/patty": {
+      "note": "A beef patty with 5% mushroom powder, not a meat-free one.",
+      "ladder": false
+    },
+    "bermudez-2023/texture-control": {
+      "note": "Contains no mushroom: an all-beef patty, for comparison."
+    },
+    "bermudez-2023/sensory-control": {
+      "note": "Contains no mushroom: an all-beef patty, for comparison."
+    },
+    "bermudez-2023/texture-pd5": {
+      "note": "A beef patty with only 5% mushroom powder; it was softer than the all-beef patty."
+    },
+    "bermudez-2023/sensory-pd5": {
+      "note": "A beef patty with only 5% mushroom powder; the scores did not differ significantly from the all-beef patty."
+    },
+    "juhrich-2025/sausage": {
+      "note": "Equal weights of fresh mycelium and wheat gluten, so most of the protein comes from the gluten."
+    },
+    "juhrich-2025/taste": {
+      "note": "Half the mix was wheat gluten, and sausages made with chickpeas instead of mycelium were described the same way."
+    },
+    "juhrich-2025/patty": {
+      "note": "Mostly soy: at most 8 g of a 200 g recipe is mycelium.",
+      "ladder": false
+    },
+    "juhrich-2025/patty-mycelium": {
+      "note": "Mostly soy: only 8 g of a 200 g recipe is mycelium. Just 15 untrained tasters."
+    },
+    "juhrich-2025/patty-soy-control": {
+      "note": "Contains no mycelium: an all-soy patty, for comparison. Just 15 untrained tasters."
+    },
+    "juhrich-2025/softer": {
+      "note": "Mostly soy: at most 8 g of a 200 g recipe is mycelium, and no instrument measured the texture."
+    },
+    "halfmoon-pink-oyster/dried": {
+      "note": "A dried mushroom for cooking, not a protein food or a meat substitute.",
+      "ladder": false
+    }
+  },
+  "notes": [
+    "NAME: zeng-2025-djamor splits material labelled P. djamor into P. djamor proper (Sri Lanka, Americas), P. djamor var. fuscopruinosus (Thailand, Malaysia), P. sinensis (China) and two unnamed species (New Zealand, Africa). No food paper kept here tested DNA. Papers that print P. djamor are kept under that name, which the page uses in its wider, older sense.",
+    "NAME, by paper: bickelhaase-2024 and usami-2014 print P. salmoneostramineus; raman-2020 prints P. djamor var. roseus (India). Zeng's text puts salmoneostramineus sequences in three clades, but its Table 1 lists two (AY265845 in P. sinensis, EU424302 in var. fuscopruinosus). The one roseus sequence and both flabellatus sequences fall in var. fuscopruinosus. juhrich-2025 screened P. djamor and P. salmoneo-stramineus as separate fungi; its supplement gives the P. djamor source as the company Steintaler Edelpilze.",
+    "phonemany-2025: 25.00 + 15.99 + 19.10 + 7.59 + 2.07 + 30.25 = 100.00, and carbohydrate is defined as 100 minus the rest, moisture included. The DW label on protein and fat therefore contradicts the table. This was the only food value from DNA-tested material.",
+    "juhrich-2025, BASIS: Table 2 prints only g per 100 g. Protein is kept because the methods say it was measured in lyophilized mycelia and define dry matter as the lyophilized weight. Fat and sugars are kept because the supplement says dry, ground mycelium was weighed. Nothing says this for ash, glucans or chitin. This review read the supplement (jf5c11223_si_001.pdf, from Europe PMC); the source file does not cite it.",
+    "juhrich-2025, conflicts: the article gives factors of 5.93 and 5.80, the supplement 5.96 and 5.83. The Table 2 title calls both media black carrot. The sausage panel is 18 people but nine women and eight men. The abstract says mycelium outperformed vegetable proteins, but the sausages did not differ significantly from chickpea.",
+    "BIOLOGICAL VALUE: bickelhaase-2024 is calculated through the essential amino acid index against the FAO/WHO 1973 protein set at 100. juhrich-2025 names neither method nor reference, and compares its scores with casein, beef and milk. It can return if the authors state both. No PDCAAS, DIAAS or feeding study was found for this species.",
+    "bickelhaase-2024, limiting amino acids: the printed percentages divided by the pattern give 0.71 for cysteine + methionine, 0.70 for isoleucine and 0.69 for leucine, the reverse of the printed order. The g/100 g values give 0.68, 0.69 and 0.69, which fits it.",
+    "meyer-2023-shrimp, consistent with hericium-erinaceus: there the whole of Table 2 was left out for lion's mane. Here the text says beta-glucan contributed 19.37, 29.71 and 33.35% to the dry matter of pink oyster, so beta-glucan stays and fibre does not. The flush fact keeps protein only as a comparison, worded as freeze-dried mushroom.",
+    "meyer-2023-shrimp, ladder: hericium-erinaceus counts this study. Here it does not count, because the methods name only lion's mane for prototyping and texture analysis, and the pink oyster share is not given.",
+    "raman-2020: the plus-minus signs are missing from the printed tables, but the footnote says mean and standard deviation and the abstract prints 15.98 ± 0.01, so the second numbers are standard deviations. Amino acids: methionine 7.65 in both columns against about 1.0% (bickelhaase-2024) and 1.27% (meyer-2023-shrimp); isoleucine 1.39 against 2.8 and 4.7. The bases differ, but not enough to explain this. Methods say duplicate, the table says three replicates. Protein, carbohydrate, fat, ash and crude fibre of the fruiting body add up to 102.47. Zinc differs tenfold between text and table.",
+    "DISAGREEMENT, protein of the dried mushroom: 23.2 and 24.0 (zawirska-wojtasiak-2009, 4.38) against 31.51, 15.76 and 15.34 for three harvests (meyer-2023-shrimp, 4.4, freeze-dried). Harvest number matters as much as the paper.",
+    "guzmandecasa-2026: for every word in Table 3 the dark and blue-light P. djamor samples share a letter, so the panel did not separate them significantly.",
+    "zeng-2025-djamor: eight specimens are listed, but sequences are given for only four (Cui 16861, 16862, 16890, 16902).",
+    "bermudez-2023: cooking loss fell from 22.79% to 9.46% with 5% mushroom. This is in the text and is not yet recorded. Rancidity reached 2.42 mg MDA/kg against 0.60, close to the 2.5 limit the paper quotes.",
+    "LADDER: composition has proof. Tested rests on one study, the juhrich-2025 sausage, with equal weights of fresh mycelium and gluten; the patties hold 4% mycelium or 5% mushroom powder, and the shrimp does not state its share. Approved has no proof. On sale is limited: a dried mushroom only."
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "reader": "second reader (blind), Claude; facts re-read by a fresh verifier, 2027-01-01",
+  "read_at": "https://koreascience.or.kr/article/JAKO202529439652352.pdf",
+  "sets": {
+    "park-2025-insect/brown-rice-composition": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "dry_weight",
+        "strain_or_product": "Yedang 5-ho (KACC 19960, KACC 19961), grown on brown rice (CTR-f)",
+        "protein_method": "micro-Kjeldahl (AOAC)",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "moisture": {
+          "value": 8.9,
+          "unit": "%",
+          "sd": 0.2,
+          "quote": "Moisture … CTR-f 8.9 ± 0.2"
+        },
+        "protein": {
+          "value": 24.8,
+          "unit": "%",
+          "sd": 0.4,
+          "quote": "Crude protein … CTR-f 24.8 ± 0.4"
+        },
+        "fat": {
+          "value": 2.6,
+          "unit": "%",
+          "sd": 0.2,
+          "quote": "Crude fat … CTR-f 2.6 ± 0.2"
+        },
+        "ash": {
+          "value": 4.2,
+          "unit": "%",
+          "sd": 0.0,
+          "quote": "Crude ash … CTR-f 4.2 ± 0.0"
+        },
+        "fibre": {
+          "value": 22.5,
+          "unit": "%",
+          "sd": 1.2,
+          "quote": "Dietary fiber … CTR-f 22.5 ± 1.2"
+        },
+        "carbohydrate": {
+          "value": 59.6,
+          "unit": "%",
+          "sd": 0.1,
+          "quote": "Carbohydrate … CTR-f 59.6 ± 0.1"
+        }
+      }
+    },
+    "park-2025-insect/brown-rice-amino-acids": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "dry_weight",
+        "strain_or_product": "Yedang 5-ho (KACC 19960, KACC 19961), grown on brown rice (CTR-f)",
+        "hydrolysis_method": "4 N HCl, 110 °C, 24 h, under nitrogen; ninhydrin, amino acid analyser"
+      },
+      "rows": {
+        "lysine": {
+          "value": 0.43,
+          "unit": "%",
+          "sd": 0.01,
+          "quote": "lysine content increased from 0.43 ± 0.01% to 1.76 ± 0.03%, and leucine from 1.01 ± 0.01% to 2.12 ± 0.02% in WTM-f compared to those in CTR-f"
+        },
+        "leucine": {
+          "value": 1.01,
+          "unit": "%",
+          "sd": 0.01,
+          "quote": "lysine content increased from 0.43 ± 0.01% to 1.76 ± 0.03%, and leucine from 1.01 ± 0.01% to 2.12 ± 0.02% in WTM-f compared to those in CTR-f"
+        }
+      }
+    },
+    "park-2025-insect/mealworm-composition": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "dry_weight",
+        "strain_or_product": "Yedang 5-ho (KACC 19960, KACC 19961), grown on whole Tenebrio molitor larvae (WTM-f)",
+        "protein_method": "micro-Kjeldahl (AOAC)",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "moisture": {
+          "value": 6.9,
+          "unit": "%",
+          "sd": 0.5,
+          "quote": "Moisture … WTM-f 6.9 ± 0.5"
+        },
+        "protein": {
+          "value": 40.6,
+          "unit": "%",
+          "sd": 0.2,
+          "quote": "Crude protein … WTM-f 40.6 ± 0.2"
+        },
+        "fat": {
+          "value": 3.2,
+          "unit": "%",
+          "sd": 0.4,
+          "quote": "Crude fat … WTM-f 3.2 ± 0.4"
+        },
+        "ash": {
+          "value": 3.3,
+          "unit": "%",
+          "sd": 0.0,
+          "quote": "Crude ash … WTM-f 3.3 ± 0.0"
+        },
+        "fibre": {
+          "value": 22.6,
+          "unit": "%",
+          "sd": 1.5,
+          "quote": "Dietary fiber … WTM-f 22.6 ± 1.5"
+        },
+        "carbohydrate": {
+          "value": 46.0,
+          "unit": "%",
+          "sd": 1.2,
+          "quote": "Carbohydrate … WTM-f 46.0 ± 1.2"
+        }
+      }
+    },
+    "park-2025-insect/mealworm-amino-acids": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "dry_weight",
+        "strain_or_product": "Yedang 5-ho (KACC 19960, KACC 19961), grown on whole Tenebrio molitor larvae (WTM-f)",
+        "hydrolysis_method": "4 N HCl, 110 °C, 24 h, under nitrogen; ninhydrin, amino acid analyser"
+      },
+      "rows": {
+        "lysine": {
+          "value": 1.76,
+          "unit": "%",
+          "sd": 0.03,
+          "quote": "lysine content increased from 0.43 ± 0.01% to 1.76 ± 0.03%, and leucine from 1.01 ± 0.01% to 2.12 ± 0.02% in WTM-f compared to those in CTR-f"
+        },
+        "leucine": {
+          "value": 2.12,
+          "unit": "%",
+          "sd": 0.02,
+          "quote": "lysine content increased from 0.43 ± 0.01% to 1.76 ± 0.03%, and leucine from 1.01 ± 0.01% to 2.12 ± 0.02% in WTM-f compared to those in CTR-f"
+        }
+      }
+    }
+  },
+  "facts": {
+    "park-2025-insect/strain-yedang": {
+      "found": true,
+      "value": "Yedang 5-ho, given with two KACC numbers (KACC 19960, KACC 19961), obtained from the Korean Agricultural Culture Collection; used to inoculate the brown rice and mealworm media.",
+      "quote": "The C. militaris strain used for inoculation was Yedang 5-ho (KACC 19960, KACC 19961), obtained from the Korean Agricultural Culture Collection (KACC).",
+      "record": {
+        "collection": "Korean Agricultural Culture Collection (KACC)",
+        "number": "KACC 19960, KACC 19961",
+        "used_for": "Inoculating brown rice and mealworm media to grow the fruiting bodies and mycelia analysed in this study"
+      },
+      "agrees": true
+    }
+  }
+}

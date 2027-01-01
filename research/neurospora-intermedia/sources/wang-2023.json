@@ -1,0 +1,211 @@
+{
+  "source": {
+    "id": "wang-2023",
+    "kind": "journal",
+    "authors": "Wang R, Sar T, Mahboubi A, Fristedt R, Taherzadeh MJ, Undeland I",
+    "year": 2023,
+    "title": "In vitro protein digestibility of edible filamentous fungi compared to common food protein sources",
+    "venue": "Food Bioscience 54: 102862",
+    "doi": "10.1016/j.fbio.2023.102862",
+    "url": "https://doi.org/10.1016/j.fbio.2023.102862",
+    "access": "full_text",
+    "read_at": "https://research.chalmers.se/publication/536651/file/536651_Fulltext.pdf",
+    "funding": "FORMAS Swedish Research Council (2021-02458)"
+  },
+  "sets": [
+    {
+      "id": "wang-2023/total-amino-acids",
+      "kind": "amino_acids",
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "locator": "Table 1, column Neurospora intermedia, first row",
+      "record": {
+        "strain_or_product": "N. intermedia CBS 131.92, grown on glucose and yeast extract in a 4 L bubble column bioreactor, washed, freeze-dried",
+        "hydrolysis_method": "4 ml of 12 M HCl plus 4 ml of water, 110 °C, 24 h, LC/MS; tryptophan not measured; asparagine and glutamine counted with aspartic and glutamic acid"
+      },
+      "rows": [
+        {
+          "key": "total",
+          "value": 45.13,
+          "unit": "g/100 g dry mass",
+          "sd": 0.66,
+          "quote": "Total amino acid (g/100 g dry mass) | Neurospora intermedia 45.13 ± 0.66"
+        }
+      ]
+    },
+    {
+      "id": "wang-2023/amino-acid-profile",
+      "kind": "amino_acids",
+      "material": "mycelium",
+      "basis": "not_applicable",
+      "locator": "Table 1, column Neurospora intermedia, rows given as % of total AA",
+      "record": {
+        "strain_or_product": "N. intermedia CBS 131.92, grown on glucose and yeast extract in a 4 L bubble column bioreactor, washed, freeze-dried",
+        "hydrolysis_method": "4 ml of 12 M HCl plus 4 ml of water, 110 °C, 24 h, LC/MS; tryptophan not measured; asparagine and glutamine counted with aspartic and glutamic acid"
+      },
+      "rows": [
+        {
+          "key": "histidine",
+          "value": 3.29,
+          "unit": "% of total AA",
+          "sd": 0.01,
+          "quote": "Histidine | Neurospora intermedia 3.29 ± 0.01"
+        },
+        {
+          "key": "leucine",
+          "value": 7.23,
+          "unit": "% of total AA",
+          "sd": 0.12,
+          "quote": "Leucine | Neurospora intermedia 7.23 ± 0.12"
+        },
+        {
+          "key": "isoleucine",
+          "value": 4.96,
+          "unit": "% of total AA",
+          "sd": 0.16,
+          "quote": "Isoleucine | Neurospora intermedia 4.96 ± 0.16"
+        },
+        {
+          "key": "lysine",
+          "value": 9.77,
+          "unit": "% of total AA",
+          "sd": 0.01,
+          "quote": "Lysine | Neurospora intermedia 9.77 ± 0.01"
+        },
+        {
+          "key": "methionine",
+          "value": 1.75,
+          "unit": "% of total AA",
+          "sd": 0.27,
+          "quote": "Methionine | Neurospora intermedia 1.75 ± 0.27"
+        },
+        {
+          "key": "phenylalanine",
+          "value": 4.25,
+          "unit": "% of total AA",
+          "sd": 0.01,
+          "quote": "Phenylalanine | Neurospora intermedia 4.25 ± 0.01"
+        },
+        {
+          "key": "threonine",
+          "value": 5.19,
+          "unit": "% of total AA",
+          "sd": 0.18,
+          "quote": "Threonine | Neurospora intermedia 5.19 ± 0.18"
+        },
+        {
+          "key": "valine",
+          "value": 5.46,
+          "unit": "% of total AA",
+          "sd": 0.15,
+          "quote": "Valine | Neurospora intermedia 5.46 ± 0.15"
+        },
+        {
+          "key": "total_essential",
+          "value": 41.9,
+          "unit": "% of total AA",
+          "sd": 0.93,
+          "quote": "%EAA | Neurospora intermedia 41.90 ± 0.93"
+        },
+        {
+          "key": "glycine",
+          "value": 5.38,
+          "unit": "% of total AA",
+          "sd": 0.02,
+          "quote": "Glycine | Neurospora intermedia 5.38 ± 0.02"
+        },
+        {
+          "key": "alanine",
+          "value": 7.79,
+          "unit": "% of total AA",
+          "sd": 0.2,
+          "quote": "Alanine | Neurospora intermedia 7.79 ± 0.20"
+        },
+        {
+          "key": "arginine",
+          "value": 6.96,
+          "unit": "% of total AA",
+          "sd": 0.24,
+          "quote": "Arginine | Neurospora intermedia 6.96 ± 0.24"
+        },
+        {
+          "key": "cysteine",
+          "value": 0.5,
+          "unit": "% of total AA",
+          "sd": 0.35,
+          "quote": "Cysteine | Neurospora intermedia 0.5 ± 0.35"
+        },
+        {
+          "key": "glutamic_acid",
+          "value": 12.72,
+          "unit": "% of total AA",
+          "sd": 0.21,
+          "quote": "Glutamic acid | Neurospora intermedia 12.72 ± 0.21"
+        },
+        {
+          "key": "aspartic_acid",
+          "value": 9.89,
+          "unit": "% of total AA",
+          "sd": 0.06,
+          "quote": "Aspartic acid | Neurospora intermedia 9.89 ± 0.06"
+        },
+        {
+          "key": "proline",
+          "value": 4.4,
+          "unit": "% of total AA",
+          "sd": 0.13,
+          "quote": "Proline | Neurospora intermedia 4.4 ± 0.13"
+        },
+        {
+          "key": "serine",
+          "value": 4.96,
+          "unit": "% of total AA",
+          "sd": 0.11,
+          "quote": "Serine | Neurospora intermedia 4.96 ± 0.11"
+        },
+        {
+          "key": "tyrosine",
+          "value": 5.49,
+          "unit": "% of total AA",
+          "sd": 0.4,
+          "quote": "Tyrosine | Neurospora intermedia 5.49 ± 0.40"
+        }
+      ]
+    },
+    {
+      "id": "wang-2023/accessibility",
+      "kind": "protein_quality",
+      "material": "mycelium",
+      "basis": "not_applicable",
+      "locator": "Table 2, row Neurospora intermedia, column \"Accessible total amino acid (%)\"",
+      "record": {
+        "strain_or_product": "N. intermedia CBS 131.92, grown on glucose and yeast extract in a 4 L bubble column bioreactor, washed, freeze-dried",
+        "reference_pattern": "none: this is digestibility, not a score",
+        "age_group": "not stated",
+        "digestibility_method": "in vitro amino acid accessibility: INFOGEST static digestion with less pancreatin than the protocol recommends, then the share of total amino acids passing a 0.22 µm filter",
+        "subjects": "none (in vitro, n = 3)",
+        "funding": "FORMAS Swedish Research Council"
+      },
+      "rows": [
+        {
+          "key": "digestibility",
+          "value": 81.79,
+          "unit": "%",
+          "sd": 5.33,
+          "quote": "Neurospora intermedia | 42.58 ± 0.170 | 16.88 ± 0.06 | 40.36 ± 2.086 | 19.45 ± 0.699 | 81.79 ± 5.33b | 92.21 ± 3.87efgh"
+        }
+      ]
+    }
+  ],
+  "facts": [],
+  "rejected": [
+    {
+      "what": "Total degree of hydrolysis, 90% after intestinal digestion",
+      "why": "The authors say the high starting value may come from amines that are not protein. Accessibility is the clearer measure."
+    },
+    {
+      "what": "Accessibility of essential amino acids (92.21%) and of each one (Table 3)",
+      "why": "data/fields.json has one key for digestibility; the figure for all amino acids is recorded."
+    }
+  ]
+}

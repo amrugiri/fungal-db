@@ -1,0 +1,18 @@
+{
+  "id": "ncbi-taxonomy-5142",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Fetched the efetch XML for taxonomy id 5142 (HTTP 200). TaxId 5142, ScientificName \"Neurospora intermedia\", rank species, authority \"Neurospora intermedia F. L. Tai, 1935\". Lineage ranks kingdom Fungi, phylum Ascomycota, class Sordariomycetes, order Sordariales, family Sordariaceae, genus Neurospora all agree with the seven facts.",
+    "The record has no publication date. The source year 2027 is the date of reading, not a publication year.",
+    "Taxonomy database, not peer-reviewed. Crossref does not apply (no DOI).",
+    "The source file cites the browser URL (wwwtax.cgi) but read_at is the efetch URL; both are NCBI Taxonomy id 5142."
+  ]
+}

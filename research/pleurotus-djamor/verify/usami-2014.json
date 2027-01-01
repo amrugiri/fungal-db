@@ -1,0 +1,27 @@
+{
+  "reader": "verifier (blind second reading)",
+  "read_at": "https://www.jstage.jst.go.jp/article/jos/63/12/63_ess14147/_pdf",
+  "sets": {},
+  "facts": {
+    "usami-2014/octenol": {
+      "found": true,
+      "value": "1-octen-3-ol, a main aroma-active component with a mushroom odor (FD 7 in HD oil, 6 in SAFE oil)",
+      "record": {
+        "material": "volatile oils from fruiting bodies of Pleurotus salmoneostramineus (PS)",
+        "method": "hydrodistillation (HD) and SAFE; GC-MS, GC-olfactometry, AEDA and OAV"
+      },
+      "quote": "The results of the sniffing test, odor activity value (OAV) and flavor dilution (FD) factor indicate that 1-octen-3-ol and 3-octanone are the main aroma-active components of PS oils.",
+      "agrees": true
+    },
+    "usami-2014/octanone": {
+      "found": true,
+      "value": "3-octanone, a main aroma-active component with a mushroom odor (FD 6 in HD oil, 4 in SAFE oil)",
+      "record": {
+        "material": "volatile oils from fruiting bodies of Pleurotus salmoneostramineus (PS)",
+        "method": "hydrodistillation (HD) and SAFE; GC-MS, GC-olfactometry, AEDA and OAV"
+      },
+      "quote": "The results of the sniffing test, odor activity value (OAV) and flavor dilution (FD) factor indicate that 1-octen-3-ol and 3-octanone are the main aroma-active components of PS oils.",
+      "agrees": true
+    }
+  }
+}

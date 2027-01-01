@@ -1,0 +1,126 @@
+{
+  "rejected": {
+    "tapnio-2026/sj": "The paper never says whether these figures are for dry or fresh weight, and they add up to 100 only when the 10.7 to 16.9% water left in the powder is counted, so they are not dry-weight values.",
+    "tapnio-2026/tc": "The paper never says whether these figures are for dry or fresh weight, and they add up to 100 only when the 10.7 to 16.9% water left in the powder is counted, so they are not dry-weight values.",
+    "tapnio-2026/lu": "The paper never says whether these figures are for dry or fresh weight, and they add up to 100 only when the 10.7 to 16.9% water left in the powder is counted, so they are not dry-weight values.",
+    "tapnio-2026/vva": "The paper never says whether these figures are for dry or fresh weight, and they add up to 100 only when the 10.7 to 16.9% water left in the powder is counted, so they are not dry-weight values.",
+    "tapnio-2026/vvb": "The paper never says whether these figures are for dry or fresh weight, and they add up to 100 only when the 10.7 to 16.9% water left in the powder is counted, so they are not dry-weight values.",
+    "tapnio-2026/sp": "The paper never says whether these figures are for dry or fresh weight, and they add up to 100 only when the 10.7 to 16.9% water left in the powder is counted, so they are not dry-weight values.",
+    "nasir-2019/button": "The paper does not say whether these figures are for dry or fresh weight, and they add up to 100 only when the 8.65 to 10.30% water left in the powder is counted, so they are not dry-weight values.",
+    "nasir-2019/egg": "The paper does not say whether these figures are for dry or fresh weight, and they add up to 100 only when the 8.65 to 10.30% water left in the powder is counted, so they are not dry-weight values.",
+    "nasir-2019/elongation": "The paper does not say whether these figures are for dry or fresh weight, and they add up to 100 only when the 8.65 to 10.30% water left in the powder is counted, so they are not dry-weight values.",
+    "samakradhamrongthai-2024/straw": "The paper prints only \"g/100g\" and \"mg/kg\" and never says whether the figures are for fresh or dry weight, so \"fresh weight\" was inferred from the 91.31% water in the same table.",
+    "adetuwo-2026/range": "We cannot be sure this is V. volvacea: the DNA match is 98.5% on one marker, which the authors call supportive rather than definitive, and the paper describes white caps and a ring on the stem, which this genus does not have."
+  },
+  "cautions": {
+    "usda-168582/canned": {
+      "note": "Canned and drained, from only two analyses, so do not use these figures, sodium above all, for fresh or dried mushrooms; protein uses a factor of 6.25, which reads higher than the lower factors some mushroom papers use."
+    },
+    "makkiyah-2025/cracker-f1": {
+      "note": "A cracker, not the mushroom itself: 50 g of mushroom powder to 100 g of wheat flour, with margarine, cornstarch and skim milk, and the nitrogen factor is not stated."
+    },
+    "makkiyah-2025/cracker-f2": {
+      "note": "A cracker, not the mushroom itself: 100 g of mushroom powder to 100 g of wheat flour, with margarine, cornstarch and skim milk, and the nitrogen factor is not stated."
+    },
+    "makkiyah-2025/cracker-f3": {
+      "note": "A cracker, not the mushroom itself: 150 g of mushroom powder to 100 g of wheat flour, with margarine, cornstarch and skim milk, and the nitrogen factor is not stated. Its moisture is above the 5% limit the paper quotes for crackers."
+    },
+    "makkiyah-2025/crackers": {
+      "note": "A snack cracker with wheat flour, margarine and skim milk, not a protein food; no mushroom-free cracker is shown for comparison, and the study did not test whether people liked them.",
+      "ladder": false
+    },
+    "belotti-2027/jar": {
+      "note": "A mushroom preserved in olive oil, not a protein food or a meat substitute; the species name is the maker's own statement.",
+      "ladder": false
+    },
+    "nguyen-2026-volvariella/dried-20c": {
+      "note": "Measured on dried mushrooms, so a higher number means a harder dry piece, not a firmer or meatier bite once soaked or cooked; the test settings are not given, so compare only within this study."
+    },
+    "nguyen-2026-volvariella/dried-30c": {
+      "note": "Measured on dried mushrooms, so a higher number means a harder dry piece, not a firmer or meatier bite once soaked or cooked; the test settings are not given, so compare only within this study."
+    },
+    "nguyen-2026-volvariella/dried-40c": {
+      "note": "Measured on dried mushrooms, so a higher number means a harder dry piece, not a firmer or meatier bite once soaked or cooked; the test settings are not given, so compare only within this study."
+    },
+    "nguyen-2026-volvariella/dried-50c": {
+      "note": "Measured on dried mushrooms, so a higher number means a harder dry piece, not a firmer or meatier bite once soaked or cooked; the test settings are not given, so compare only within this study."
+    },
+    "kumla-2022/sizes": {
+      "note": "A range put together from this survey and older descriptions of mushrooms from Asia and East Africa, not measurements of one batch."
+    },
+    "tao-2014/button": {
+      "note": "Approximate size of one strain, taken from a picture caption."
+    },
+    "tao-2014/egg": {
+      "note": "Approximate size of one strain, taken from a picture caption."
+    },
+    "tao-2014/elongation": {
+      "note": "Approximate size of one strain, taken from a picture caption."
+    },
+    "tao-2014/mature": {
+      "note": "Approximate size of one strain, taken from a picture caption; the paper gives it as the largest size the stem reaches."
+    },
+    "tao-2014/egg-harvest": {
+      "note": "This is background in a genetics paper, which did not test taste, shelf life or nutrition itself."
+    },
+    "mohdjoha-2021/firmness": {
+      "note": "One farm trial, and the two stages were pressed at different places on the mushroom; the forces are printed only as a graph, so no numbers are shown here."
+    },
+    "mohdjoha-2021/glutamic": {
+      "note": "This is all the glutamic acid released by heating in acid, not only the free form that gives a savoury taste, and nobody tasted the mushrooms."
+    },
+    "zhao-2019-volvariella/cold": {
+      "note": "Two strains, kept only at 4 °C, so the study does not show which storage temperature is best."
+    },
+    "trim-1999/lookalike": {
+      "note": "This is a warning about picking wild look-alikes; the paddy straw mushroom itself did not cause the harm."
+    },
+    "nordic-2012/eggs": {
+      "note": "This is a warning about picking wild look-alikes in the Nordic countries; it calls the paddy straw mushroom itself edible."
+    },
+    "gbif-volvariella-2027/lineage": {
+      "note": "Sources differ on the family: GBIF uses Pluteaceae, while a 2026 paper uses the newer Volvariellaceae; the mushroom is the same."
+    },
+    "tarafder-2026/family": {
+      "note": "Sources differ on the family: GBIF uses Pluteaceae, while a 2026 paper uses the newer Volvariellaceae; the mushroom is the same."
+    },
+    "atcc-mya4968/strain": {
+      "note": "Sold for laboratory research only, not for food."
+    },
+    "dsm-6947/strain": {
+      "note": "The catalogue does not say whether the strain is suitable for food."
+    },
+    "chen-2019-volvariella/shelf-life": {
+      "note": "One batch of egg-stage mushrooms from one farm, kept in thin plastic bags, so other batches or packaging may last a shorter or longer time."
+    }
+  },
+  "notes": [
+    "BASIS, tapnio-2026: Table 5 is headed only 'Nutrient (%)'; the methods describe oven-dried powder and never print a dry-weight basis. Moisture + ash + protein + fat + carbohydrate gives 99.9, 100.0, 100.0, 100.0, 99.9 and 100.1. With fibre added the columns reach 110.4 to 119.7. So carbohydrate was worked out by difference with the water counted and with fibre still inside it, although the methods say fibre was subtracted. All six sets are rejected under the rule in data/fields.json (bases_note), the same way as phonemany-2025 in pleurotus-djamor. They could return if the authors state the basis.",
+    "BASIS, nasir-2019: Table 2 is headed 'Proximate content (%)'. The words 'dry basis' appear only for the moisture test, and phenolics and antioxidants are given per fresh weight. Moisture + ash + protein + fat + carbohydrate gives 100.00 in all three rows; with fibre, 101.39 to 102.54. So carbohydrate was by difference, includes fibre, and the powder's water is counted, which contradicts a dry-weight label. All three sets are rejected.",
+    "FIBRE: where the method is named (tapnio-2026 and nasir-2019) it is crude fibre, which misses much of a mushroom's cell wall. usda-168582 is total dietary fibre. They are not comparable. In usda-168582 carbohydrate is also by difference and includes the fibre. adetuwo-2026 is crude fibre too. samakradhamrongthai-2024 (rejected) heads its row crude fibre, but its methods describe an enzymatic dietary fibre test (AOAC 985.29).",
+    "RESULT: no dry-weight protein value is verified for this species. The page should say so. The only verified figures for the mushroom itself are for the canned product (usda-168582).",
+    "GROWTH STAGE, disagreement: in nasir-2019 protein falls as the mushroom opens (27.67 button, 26.67 egg, 26.33 elongation; only button and elongation differ significantly). In eguchi-2015 it rises (32.9, 33.1, 36.3, 38.9, stages I to IV; no significance test printed in the table). The direction is not settled. Both records name the stage. tapnio-2026 does not say which stage was analysed: it says picking is usually at the button stage or just after the veil breaks, and that mature ones were also harvested. nasir-2019 cites eguchi-2015 without remarking on the opposite trend. adetuwo-2026 picked at cap expansion, before spore release, and compared growing materials, not stages.",
+    "NITROGEN FACTORS: tapnio-2026 3.99; usda-168582 and adetuwo-2026 6.25; nasir-2019, makkiyah-2025, eguchi-2015 and samakradhamrongthai-2024 not stated. Protein figures from these sources must not be ranked against each other.",
+    "eguchi-2015, DRAFT, for a person to decide: whether Advances in Environmental Biology (AENSI) reviewed this 2015 special-issue paper. The journal's site claims peer review; the paper shows only received and accepted dates; the citation check did not find the journal in DOAJ or a DOI for the paper. This review did not change its status.",
+    "eguchi-2015, IF ACCEPTED: most of it would still not be usable as filed. (1) Table 2 prints g, mg and % with no basis. Moisture (dry) + protein + carbohydrate + lipid + ash gives 100.0 at every stage, so stage-1 to stage-4 describe freeze-dried powder with about 10% water, not dry weight, and should then be rejected. (2) Sugar + crude fibre equals carbohydrate at every stage, so 'sugar' looks like a remainder, not a sugar measurement. (3) The amino acids look free, not total: they add up to 4.6 to 6.1 g against 32.9 to 38.9 g of protein, and asparagine, glutamine and tryptophan survive, which acid hydrolysis would destroy. The paper does not say. They could only ever describe taste, never protein quality or a limiting amino acid, and Table 1 prints no basis either. (4) The fresh moisture rows (90.1 to 91.1%) are clearly labelled and would be usable. If a person accepts the journal, run the evidence review again before anything is published.",
+    "usda-168582/canned, MATERIAL: settled two to one for commercial_product (readings: commercial_product, fruiting_body, commercial_product; all numbers agreed). The third reading replaced the second in verify/. Each measured nutrient rests on two data points.",
+    "ARCHIVED COPIES: mohdjoha-2021 and nordic-2012 were read from archived copies of the publishers' open PDFs because the live servers were down. This review opened both archived copies and found the quoted passages. The citation checker could not open them; its files still say so.",
+    "makkiyah-2025: each column adds up to 100.00 with water, and carbohydrate is by difference, so '% w/w' is the baked cracker as made. The mushroom powder is a large share of the recipe (F3 has more powder than flour), but the food is a snack cracker, so it is limited on the ladder like bread and noodles elsewhere. The abstract mentions controls without mushrooms; Table 5 shows none for crackers. F3 moisture, 6.28%, is above the 5% limit quoted in the paper.",
+    "belotti-2027/jar: reworded as asked and read again by this review against the live page on 2027-01-01. The new wording holds: the page sells it as 'Moss mushrooms', names Volvariella volvacea at 70% with 30% olive oil, and showed the 314 ml jar in stock. The species is the maker's claim; the page also calls it a rare mushroom, which does not fit a widely farmed species. The status stays as the script gives it until a new blind reading.",
+    "makkiyah-2025/crackers: reworded as asked. The recipe, protein figures and order hold. One sentence is still a little stronger than its quote: the paper says no hedonic (liking) test was run, which is not the same as no tasting at all. Its conclusion does leave all organoleptic tests to later work. The caution now says only that liking was not tested. The status stays as the script gives it until a new blind reading.",
+    "nguyen-2026-volvariella: the pre-treatment used for Table 3 is not stated, there is no fresh or soaked sample, and the paper marks 20 °C and 30 °C as different although their spreads overlap (1734.74 ± 145.47 and 1841.45 ± 172.95).",
+    "mohdjoha-2021: the 77.96% and 73.19% in the text are not explained (percent of what), so they stay out of the facts. Amino acids were run in duplicate after 24 h in hot HCl, so glutamic acid includes what was glutamine. The paper reports no significant difference in amino acids overall. Firmness was tested on the button tip and on the centre of the opened cap.",
+    "SIZES: kumla-2022 Table 2 cites references 9 and 51 and 'This study' for the row. tao-2014 gives rounded sizes with a tilde, and a maximum for the mature stage. Kumla describes a close look-alike species, V. neovolvacea, so unidentified wild material may not be V. volvacea.",
+    "FAMILY: GBIF keeps Pluteaceae; tarafder-2026 follows Vizzini et al. 2024 in using Volvariellaceae for Volvariella in the strict sense. Both stay.",
+    "SAFETY: both notes are about Amanita species mistaken for this mushroom. nordic-2012 says on one page that the mushroom does not grow wild in the Nordic countries and on another that it is extremely rare there, brought in on compost.",
+    "LADDER: composition has proof from usda-168582 (canned). Tested is limited at best (crackers) and on sale is limited at best (jar in oil); each shows as no until its reworded fact has been re-read. samakradhamrongthai-2024 adds nothing to tested, because its soup left straw mushroom out. Approved has no proof.",
+    "BASIS, adetuwo-2026 (rejected for identity, see IDENTITY): it prints 'dry weight' but means oven-dried powder with 20.25 to 21.30% water, so it would need a caution even if the identity were settled.",
+    "DISAGREEMENT, protein of the dried powder: adetuwo-2026 11.10 to 11.32 (factor 6.25) against 23.8 to 29.7 in tapnio-2026 (3.99), 26.33 to 27.67 in nasir-2019 (not stated) and 32.9 to 38.9 in eguchi-2015 (not stated). The last three are rejected or draft. The factor does not explain it, since Adetuwo uses the higher factor and still reads lowest; leftover water explains only part. Strain, growing material and stage differ too. Fat is also out of line: 9.20 to 10.95 against 0.4 to 0.7 (tapnio-2026) and 4.32 to 5.82 (nasir-2019), although the paper calls its fat relatively low.",
+    "adetuwo-2026, the set: each range runs across three growing materials, so its ends do not belong to one sample and the rows must not be added up. Carbohydrate was measured by a colour reaction, not by difference. Single values with a spread are printed in the text only for the highest protein (11.32, sawdust), carbohydrate (36.52, cassava peels) and fibre (17.10, oil palm fibre). The authors did not screen for contaminants and make no claim of food safety.",
+    "IDENTITY, adetuwo-2026, rejected by the species lead against the reviewer's advice to keep it with a caution: ITS matches V. volvacea MG280840 at only 98.5%, the authors call this supportive rather than definitive, and Table 2 reports white caps and a ring (annulus), which Volvariella does not have. It would also have been the only dry-weight protein on the page, at less than half of what the other papers report. It can return if the sequence PX630179 is checked against the look-alike species.",
+    "BASIS, samakradhamrongthai-2024: rejected under bases_note, like the amino-sample sets in neurospora-crassa ('g/100g sample' with a moisture figure but no basis in words). The rows reach 100.06 with 91.31% water, so fresh weight is very likely, but the paper never says it, for this table or for the mushrooms as analysed. The set could return if the authors confirm it. For us only: its protein, 3.40 g/100 g, is close to the 3.83 of canned usda-168582. Straw mushroom was bought by name from a wholesaler, with no species test described.",
+    "STORAGE: the sources agree that the mushroom keeps badly. chen-2019-volvariella: untreated at 15 °C, unpleasant smell after 3 days and no edible value after 4; its introduction gives 2 to 3 days as usual at 15 °C. zhao-2019-volvariella: decline over 48 hours at 4 °C. adetuwo-2026 Table 2: 10 to 13 hours open at 26 °C, a descriptive observation, not filed. Conditions differ, so the times must not be ranked. The reworded zhao-2019-volvariella/cold is no stronger than its quote, and its caution still holds.",
+    "NOT READ: Qin and others 2025, 'Sustainable nutrient enhancement of edible mushrooms via boiling and gastrointestinal simulation' (doi 10.1039/d5fb00346f, open access), covers protein digestibility and amino acids and includes V. volvacea. The publisher's page refused automated reading, so nothing was taken from it. A person should open it, as it may fill the protein quality gap.",
+    "SCOPE: 20 source files, above the 7 to 12 in the brief. tapnio-2026, nasir-2019, samakradhamrongthai-2024 and adetuwo-2026 are kept only so that nobody collects their rejected tables again; eguchi-2015 waits for a person."
+  ]
+}

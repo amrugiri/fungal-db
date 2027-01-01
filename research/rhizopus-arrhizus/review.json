@@ -1,0 +1,125 @@
+{
+  "rejected": {},
+  "cautions": {
+    "asadollahzadeh-2018/dry": {
+      "note": "Grown on waste liquor from a pulp mill, so mould grown on food ingredients may differ. Nitrogen × 6.25 also counts nitrogen that is not protein."
+    },
+    "asadollahzadeh-2018/minerals": {
+      "note": "Grown on waste liquor from a pulp mill with added phosphate and ammonia, so mould grown on food ingredients may differ."
+    },
+    "asadollahzadeh-2018/amino-acids": {
+      "note": "Papers disagree widely: another found 25.3 g/kg lysine, 16.1 threonine and 9.0 histidine. The acid treatment used here normally destroys tryptophan, so that value is uncertain."
+    },
+    "asadollahzadeh-2018/production": {
+      "note": "The growth medium was waste liquor from a pulp mill, not a food ingredient."
+    },
+    "karimi-2021/amino-acids": {
+      "note": "Papers disagree widely: another found 13.15 g/kg lysine, 50.19 threonine and 35.96 histidine. This paper lists no aspartic or glutamic acid, so its asparagine and glutamine probably include them."
+    },
+    "souzafilho-2018/pea-dry": {
+      "note": "Grown on a pea by-product that is itself 18.19% protein, and the paper does not say how much pea was left in the harvest. Nitrogen × 6.25 also counts nitrogen that is not protein."
+    },
+    "souzafilho-2018/pea-enzyme-dry": {
+      "note": "Grown on a pea by-product that is itself 18.19% protein, and the paper does not say how much pea was left in the harvest. Nitrogen × 6.25 also counts nitrogen that is not protein."
+    },
+    "castaneda-2026/faba-tempeh": {
+      "note": "Mostly faba bean with the mould grown through it, not the mould itself. Protein is counted as nitrogen × 5.4, so do not compare it directly with values that use 6.25.",
+      "ladder": false
+    },
+    "castaneda-2026/faba-oat-tempeh": {
+      "note": "Mostly faba bean and oat with the mould grown through them, not the mould itself. Protein is counted as nitrogen × 5.4, so do not compare it directly with values that use 6.25.",
+      "ladder": false
+    },
+    "castaneda-2026/study": {
+      "note": "Mostly beans, not a food made mainly from the mould. Protein rose mainly because other dry matter was lost during fermentation.",
+      "ladder": false
+    },
+    "gmoser-2020/bread-patty-bite": {
+      "note": "Mostly stale bread with the mould grown through it, not the mould itself. The range covers bread with 0 to 20% brewers' spent grain."
+    },
+    "gmoser-2020/study": {
+      "note": "Mostly stale bread, not a food made mainly from the mould. The 2.1% and 11.8% matches were read from a fitted curve of bite force, and no tasting is reported.",
+      "ladder": false
+    },
+    "gmoser-2020/freezing": {
+      "note": "Describes fermented stale bread, not the mould itself."
+    },
+    "luo-2026/split-faba-48h": {
+      "note": "A cake of faba beans held together by the mould, not the mould itself. No meat or soybean sample was tested beside it."
+    },
+    "luo-2026/beany": {
+      "note": "Measured by instrument in a faba bean cake. No tasting panel is reported; in an informal smell check the authors found the tempeh less beany than raw beans."
+    },
+    "luo-2026/binding": {
+      "note": "Describes a cake of faba beans, not the mould itself."
+    },
+    "cantabrana-2015/legume-flavour": {
+      "note": "Mostly cooked peas and beans, not the mould itself. Only 4 or 5 tasters judged it."
+    },
+    "cantabrana-2015/legume-texture": {
+      "note": "Mostly cooked peas and beans, not the mould itself. Only 4 or 5 tasters judged it."
+    },
+    "cantabrana-2015/hazelnut-texture": {
+      "note": "Mostly cooked hazelnuts, not the mould itself. Only 4 or 5 tasters judged it."
+    },
+    "wikandari-2021/soy-tempeh-oryzae": {
+      "note": "Mostly soybean, not the mould itself. The test found no significant difference in aroma or texture between the tempehs."
+    },
+    "wikandari-2021/soy-tempeh-delemar": {
+      "note": "Mostly soybean, made with R. delemar, which some researchers treat as a separate species. The test found no significant difference in aroma or texture between the tempehs."
+    },
+    "wikandari-2021/soy-tempeh-control": {
+      "note": "Made with another species, R. microsporus, and shown only for comparison."
+    },
+    "wikandari-2021/sour": {
+      "note": "The difference in aroma was not significant, and the sour cause was not tested."
+    },
+    "wikandari-2021/isolate-rz-size": {
+      "note": "One isolate, named by its morphology alone. The paper does not say how many were measured."
+    },
+    "ccug-28958/strain": {
+      "note": "The collection gives its origin as the Netherlands, 1907, but a food study using this number says it came from tempeh."
+    },
+    "ccug-61147/strain": {
+      "note": "It was deposited as another genus, Rhizomucor, and the catalogue names only traditional typing as the way it was identified."
+    },
+    "gbif-rhizopus-arrhizus-2027/synonym-delemar": {
+      "note": "This name is disputed: some researchers treat R. delemar as a separate species."
+    },
+    "walther-2019/synonym-delemar": {
+      "note": "This name is disputed: some researchers treat R. delemar as a separate species."
+    },
+    "sjamsuridzal-2021/old-tempeh": {
+      "note": "This paper counts R. delemar as a separate species. Others treat it as a variety of R. arrhizus."
+    },
+    "walther-2019/infection": {
+      "note": "Mucormycosis mostly affects people with weakened immunity. This is about infection by the living mould, not a test of foods made with it."
+    },
+    "us-cfr-173-130/enzyme": {
+      "note": "Covers an enzyme used to make dextrose, not the mould as a food.",
+      "ladder": false
+    },
+    "pauls-organics-2027/product": {
+      "note": "Soybean tempeh: beans with the mould grown through them, not a food made mainly from the mould.",
+      "ladder": false
+    }
+  },
+  "notes": [
+    "DISAGREEMENT, amino acids: asadollahzadeh-2018 (CCUG 28958, pulp liquor) and karimi-2021 (CCUG 61147, glucose medium) give lysine 13.15 and 25.3, threonine 50.19 and 16.1, histidine 35.96 and 9.0 g/kg dry weight. The method is a likely cause, not only the strain: for A. oryzae CBS 819.72, used in both papers, the gap is the same way round (lysine 12.65 or 11.93 against 27.1, threonine 53.80 or 57.44 against 16.9). Medium also differs. Both stay; neither should support a claim about the limiting amino acid.",
+    "asadollahzadeh-2018, tryptophan: the paper describes only 6 M HCl for 24 h at 110 °C. Other papers say tryptophan is destroyed by acid hydrolysis and leave it out (10.3390/foods15203765, 10.3390/ijms272310884). The value is copied correctly and stays with a caution.",
+    "karimi-2021, asparagine and glutamine: the table has no aspartic or glutamic acid rows. Amides turn into the acids in acid hydrolysis (10.3389/fnut.2024.1443229 says so for its own method), so these rows are probably the sums. The names are kept as printed. The same source is used in research/neurospora-intermedia and needs the same caution there.",
+    "karimi-2021, basis: the amino acid columns are headed g/kg dry biomass, so dry weight is printed. The same table gives 93.6% dry matter, and the paper does not say whether the amino acids were corrected for it.",
+    "DISAGREEMENT, protein: 448.98 g/kg on pulp liquor (asadollahzadeh-2018), 50.03% and 54.79% on pea by-product (souzafilho-2018), all nitrogen × 6.25. Strain, medium and time differ. All stay.",
+    "souzafilho-2018: the biomass was collected on a sieve, washed and dried. The paper gives no measure of leftover pea solids. Its 0.09 g of protein per g of by-product is less than the protein in the by-product at the start (18.19%), so a high percentage is not a gain in total protein.",
+    "DISAGREEMENT, names: GBIF and walther-2019 place R. delemar inside R. arrhizus; sjamsuridzal-2021 follows a classification that keeps it separate. Papers keep the name they printed.",
+    "STRAIN CCUG 28958: the CCUG page, opened for this review, gives Netherlands, Went, 1907, and CBS 112.07. gmoser-2020 says its CCUG 28958 came from tempeh. No source opened here equates CCUG 28958 with R. delemar CBS 145940, so no caution says so. 10.1002/gch2.202300098 says only that CBS 145940 was isolated from tempeh.",
+    "STRAIN CCUG 61147: the CCUG page shows traditional typing, the earlier name Rhizomucor sp. and no sequence data. This is the strain in karimi-2021 and souzafilho-2018.",
+    "gmoser-2020: the spent grain levels tested were 0, 5, 10, 15 and 20%. The 2.1% and 11.8% figures come from the regression, so no product with those levels was made.",
+    "wikandari-2021: all six tempehs share the letter a for aroma and for texture, and the text says no differences were observed. R. oryzae tempeh scored significantly lower than the control for appearance and overall liking. The text calls the taste score of R. delemar significantly lower than all others, but the letters in Table 3 do not separate it from R. oryzae or RO1.",
+    "wikandari-2021 does not say whether samples were coded or how they were cooked. cantabrana-2015 does not say whether tasters knew what they ate.",
+    "castaneda-2026: 44.5 against 37.4 g/100 g is a real difference in the table's letters, but the authors put it mainly down to loss of carbohydrate and other dry matter.",
+    "castaneda-2026/study, gmoser-2020/study and walther-2019/acids were judged as now worded and each fits its quote; they stay a mismatch until the final reading.",
+    "LADDER: composition has proof from the mycelium sets in asadollahzadeh-2018, karimi-2021 and souzafilho-2018. Tested, approved and on sale are limited: bean tempeh and fermented bread, an enzyme, and soybean tempeh. None shows a protein food made mainly from this mould.",
+    "MISSING: PDCAAS, DIAAS, digestibility, a limiting amino acid against a human pattern, a full nutrition label, RNA content, and taste or texture of the mould itself."
+  ]
+}

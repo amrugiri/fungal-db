@@ -1,0 +1,537 @@
+{
+ "source": {
+  "id": "lapena-2020",
+  "kind": "journal",
+  "authors": "Lapeña D, Kosa G, Hansen LD, Mydland LT, Passoth V, Horn SJ, Eijsink VGH",
+  "year": 2020,
+  "title": "Production and characterization of yeasts grown on media composed of spruce-derived sugars and protein hydrolysates from chicken by-products",
+  "venue": "Microbial Cell Factories",
+  "doi": "10.1186/s12934-020-1287-6",
+  "url": "https://doi.org/10.1186/s12934-020-1287-6",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6998301/fullTextXML",
+  "funding": "Research Council of Norway, grants 237841 (Foods of Norway) and 270038 (NorBioLab)"
+ },
+ "sets": [
+  {
+   "id": "lapena-2020/composition-spruce-chicken",
+   "kind": "composition",
+   "material": "biomass_ingredient",
+   "basis": "dry_weight",
+   "locator": "Table 2, C. jadinii, CH + B",
+   "record": {
+    "strain_or_product": "C. jadinii LYCC 7549, grown on spruce sugars and hydrolysed chicken by-products (CH + B)",
+    "protein_method": "Kjeldahl",
+    "nitrogen_factor": "6.25"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 57.6,
+     "unit": "%",
+     "sd": 0.2,
+     "quote": "Crude proteina | 51.9 ± 0.3 | 57.6 ± 0.2 | 54.6 ± 1.9 | 50.2 ± 0.3 | 48.7 ± 0.5 | 51.0 ± 2.0 | 47.3 ± 0.1 | 54.2 ± 0.5"
+    },
+    {
+     "key": "fat",
+     "value": 1.1,
+     "unit": "%",
+     "sd": 0.5,
+     "quote": "Crude lipid | 0.5 ± 0.2 | 1.1 ± 0.5 | ND | 1.2 ± 0.0 | 0.2 ± 0.1 | 1.2 ± 0.4 | 0.4 ± 0.2 | 1.8 ± 0.1"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 35.1,
+     "unit": "%",
+     "quote": "Est Total Carbohydratesb | 42.3 | 35.1 | 41.2 | 43.5 | 45.6 | 42.3 | 48.2 | 37.7"
+    },
+    {
+     "key": "ash",
+     "value": 6.2,
+     "unit": "%",
+     "sd": 0.6,
+     "quote": "Ash | 5.3 ± 0.3 | 6.2 ± 0.6 | 4.2 ± 0.4 | 5.1 ± 0.1 | 5.5 ± 0.2 | 5.5 ± 0.5 | 4.1 ± 0.3 | 6.3 ± 0.0"
+    }
+   ]
+  },
+  {
+   "id": "lapena-2020/minerals-spruce-chicken",
+   "kind": "composition",
+   "material": "biomass_ingredient",
+   "basis": "dry_weight",
+   "locator": "Table 3, C. jadinii, CH + B",
+   "record": {
+    "strain_or_product": "C. jadinii LYCC 7549, grown on spruce sugars and hydrolysed chicken by-products (CH + B)",
+    "protein_method": "not applicable: minerals only",
+    "nitrogen_factor": "not applicable"
+   },
+   "rows": [
+    {
+     "key": "sodium",
+     "value": 3.0,
+     "unit": "g/kg",
+     "sd": 0.6,
+     "quote": "Na | 1.5 ± 0.1 | 3.0 ± 0.6 | 1.1 ± 0.2 | 1.7 ± 0.8 | 4.8 ± 0.5 | 8.8 ± 1.6 | 1.5 ± 0.4 | 1.5 ± 0.2"
+    },
+    {
+     "key": "magnesium",
+     "value": 1.0,
+     "unit": "g/kg",
+     "sd": 0.2,
+     "quote": "Mg | 0.8 ± 0.0 | 1.0 ± 0.2 | 0.5 ± 0.0 | 0.9 ± 0.0 | 0.6 ± 0.0 | 1.0 ± 0.0 | 0.7 ± 0.0 | 1.1 ± 0.0"
+    },
+    {
+     "key": "phosphorus",
+     "value": 13.0,
+     "unit": "g/kg",
+     "sd": 2.8,
+     "quote": "P | 11.5 ± 0.7 | 13.0 ± 2.8 | 7.5 ± 1.0 | 10.6 ± 0.5 | 8.2 ± 0.7 | 8.9 ± 0.6 | 6.0 ± 0.0 | 13.0 ± 0.0"
+    },
+    {
+     "key": "potassium",
+     "value": 13.5,
+     "unit": "g/kg",
+     "sd": 3.5,
+     "quote": "K | 17.5 ± 0.7 | 13.5 ± 3.5 | 11.5 ± 0.7 | 7.6 ± 3.3 | 18.0 ± 1.4 | 11.5 ± 0.7 | 15.5 ± 0.7 | 17.0 ± 0.0"
+    },
+    {
+     "key": "calcium",
+     "value": 0.6,
+     "unit": "g/kg",
+     "sd": 0.1,
+     "quote": "Ca | 0.1 ± 0.0 | 0.6 ± 0.1 | ND | 0.3 ± 0.0 | ND | 0.7 ± 0.0 | ND | 3.5 ± 0.4"
+    },
+    {
+     "key": "iron",
+     "value": 255.0,
+     "unit": "mg/kg",
+     "sd": 7.1,
+     "quote": "Fe | 44.0 ± 1.4 | 255 ± 7.1 | 34.5 ± 7.8 | 55.8 ± 2.6 | 38.5 ± 2.1 | 160.0 ± 14.1 | 53.5 ± 6.4 | 75.0 ± 5.7"
+    },
+    {
+     "key": "zinc",
+     "value": 165.0,
+     "unit": "mg/kg",
+     "sd": 21.2,
+     "quote": "Zn | 105 ± 7.1 | 165 ± 21.2 | 71 ± 8.5 | 146.7 ± 23.6 | 70.5 ± 2.1 | 105.0 ± 7.1 | 91 ± 1.4 | 150 ± 14.1"
+    }
+   ]
+  },
+  {
+   "id": "lapena-2020/amino-acids-spruce-chicken",
+   "kind": "amino_acids",
+   "material": "biomass_ingredient",
+   "basis": "dry_weight",
+   "locator": "Table 4, C. jadinii, CH + B",
+   "record": {
+    "strain_or_product": "C. jadinii LYCC 7549, grown on spruce sugars and hydrolysed chicken by-products (CH + B)",
+    "hydrolysis_method": "EC regulation 152/2009, amino acid analyser; tryptophan by HPLC"
+   },
+   "rows": [
+    {
+     "key": "methionine",
+     "value": 6.2,
+     "unit": "g/kg",
+     "sd": 0.1,
+     "quote": "Met, M | 5.1 ± 0.2* º | 6.2 ± 0.1* º | 3.9 ± 0.1* º | 4.6 ± 0.0* º | 5.1 ± 0.0* º | 5.6 ± 0.2* º | 6.0 ± 0.1* º | 7.0 ± 0.3* | 16.1º | 7.7*"
+    },
+    {
+     "key": "threonine",
+     "value": 26.3,
+     "unit": "g/kg",
+     "sd": 0.3,
+     "quote": "Thr, T | 24.5 ± 0.8 | 26.3 ± 0.3 | 21.8 ± 0.8 | 21.4 ± 0.1 | 21.3 ± 0.1 | 23.8 ± 3.0 | 21.5 ± 0.2 | 25.1 ± 0.9 | 25.4 | 20.2"
+    },
+    {
+     "key": "valine",
+     "value": 29.0,
+     "unit": "g/kg",
+     "sd": 0.3,
+     "quote": "Val, V | 25.0 ± 0.0 | 29.0 ± 0.3 | 22.9 ± 0.6* | 24.7 ± 0.3 | 20.5 ± 0.2* º | 21.3 ± 0.8* º | 25.2 ± 0.6 | 25.0 ± 0.4 | 26.4 | 24.1"
+    },
+    {
+     "key": "isoleucine",
+     "value": 24.6,
+     "unit": "g/kg",
+     "sd": 0.4,
+     "quote": "Ile, I | 21.5 ± 0.3 | 24.6 ± 0.4 | 20.6 ± 0.9* | 21.4 ± 0.0 | 16.1 ± 0.1* º | 17.1 ± 0.6* º | 19.3 ± 0.5* º | 23.1 ± 0.2 | 23.7 | 23.1"
+    },
+    {
+     "key": "leucine",
+     "value": 38.2,
+     "unit": "g/kg",
+     "sd": 0.6,
+     "quote": "Leu, L | 32.5 ± 0.8* º | 38.2 ± 0.6 | 31 ± 1.4* º | 32.7 ± 0.2* º | 33.1 ± 0.3* º | 33.9 ± 1.3* º | 29.1 ± 0.4* º | 35.3 ± 0.3* | 42 | 39"
+    },
+    {
+     "key": "histidine",
+     "value": 11.5,
+     "unit": "g/kg",
+     "sd": 0.4,
+     "quote": "His, H | 9.2 ± 0* º | 11.5 ± 0.4 | 9.2 ± 0.1* º | 13.6 ± 0.8 | 8.5 ± 0.3* º | 13.5 ± 0.3 | 8.8 ± 0.1* º | 10.2 ± 0.2* º | 11.8 | 13.5"
+    },
+    {
+     "key": "lysine",
+     "value": 39.5,
+     "unit": "g/kg",
+     "sd": 0.5,
+     "quote": "Lys, K | 42.2 ± 1.8º | 39.5 ± 0.5* º | 42.5 ± 0.4 | 43.1 ± 0 | 26.8 ± 0.9* º | 31.1 ± 0.7* | 32.4 ± 0.7* | 36.8 ± 0.1* º | 45.5º | 32.3*"
+    },
+    {
+     "key": "arginine",
+     "value": 28.5,
+     "unit": "g/kg",
+     "sd": 0.0,
+     "quote": "Arg, R | 31.9 ± 1.7 | 28.5 ± 0.0 | 34.6 ± 2.6 | 20.8 ± 0.2* º | 21.0 ± 0.3* º | 23.0 ± 0.9* º | 24.7 ± 0.4* º | 23.6 ± 3.6* º | 35.3 | 37.4"
+    },
+    {
+     "key": "phenylalanine",
+     "value": 21.5,
+     "unit": "g/kg",
+     "sd": 0.4,
+     "quote": "Phe, F | 18.1 ± 0.5*º | 21.5 ± 0.4º | 17.4 ± 0.8*º | 19.4 ± 0.5º | 14.0 ± 0.2*º | 17.3 ± 0.6*º | 16.6 ± 0.3*º | 18.9 ± 0*º | 22.0º | 26.5*"
+    },
+    {
+     "key": "tryptophan",
+     "value": 7.1,
+     "unit": "g/kg",
+     "sd": 0.0,
+     "quote": "Trp, W | 6.2 ± 0.1 | 7.1 ± 0.0º | 5.8 ± 0.3* | 5.8 ± 0.1* | 4.9 ± 0.0* | 6.3 ± 0.1* º | 5.2 ± 0.0* º | 6.1 ± 0.1* | 6.9 | 6.8"
+    },
+    {
+     "key": "aspartic_acid",
+     "value": 46.7,
+     "unit": "g/kg",
+     "sd": 0.6,
+     "quote": "Asp, D | 44.3 ± 1.9* | 46.7 ± 0.6* º | 48.4 ± 0.2 | 42.2 ± 0.7* º | 36.8 ± 0.5* º | 40 ± 4.9* º | 42.1 ± 0.9* º | 43.8 ± 1.2* º | 54.7 | 59.5"
+    },
+    {
+     "key": "serine",
+     "value": 24.5,
+     "unit": "g/kg",
+     "sd": 0.2,
+     "quote": "Ser, S | 23.7 ± 1.1 | 24.5 ± 0.2 | 26.7 ± 0.0 | 23.5 ± 0.0 | 22.6 ± 0.2º | 21.3 ± 1.1* º | 21.6 ± 0.1* º | 22.7 ± 0.0 | 25.3 | 25.8"
+    },
+    {
+     "key": "glutamic_acid",
+     "value": 76.1,
+     "unit": "g/kg",
+     "sd": 1.8,
+     "quote": "Glu, E | 72.1 ± 0.8 | 76.1 ± 1.8 | 68.6 ± 0.7º | 64.3 ± 0.9º | 69.1 ± 3.7º | 74.6 ± 10.0 | 73.5 ± 2.4 | 73.8 ± 3.1 | 83.9 | 92.1"
+    },
+    {
+     "key": "proline",
+     "value": 18.4,
+     "unit": "g/kg",
+     "sd": 0.6,
+     "quote": "Pro, P | 22.0 ± 1.7 | 18.4 ± 0.6 | 23 ± 0.4 | 17.1 ± 0.9 | 29.2 ± 0.6 | 22.7 ± 3.7 | 17.7 ± 0.2 | 19.8 ± 1.6 | 23.1 | 24.1"
+    },
+    {
+     "key": "glycine",
+     "value": 23.4,
+     "unit": "g/kg",
+     "sd": 0.6,
+     "quote": "Gly, G | 30.2 ± 3.2º | 23.4 ± 0.6* | 29.1 ± 1.0º | 20.3 ± 0.0* | 24.2 ± 0.7 | 19.1 ± 1.3* | 21.2 ± 0.6* | 21.3 ± 0.2* | 30.8º | 21.6*"
+    },
+    {
+     "key": "tyrosine",
+     "value": 18.2,
+     "unit": "g/kg",
+     "sd": 1.2,
+     "quote": "Tyr, Y | 14.6 ± 0.8 | 18.2 ± 1.2º | 15.0 ± 0.4 | 17.7 ± 0.6 | 10.9 ± 0.2* º | 12.9 ± 0.6 | 12.7 ± 0.2 | 15.5 ± 0.1 | 15.2 | 14.7"
+    },
+    {
+     "key": "cysteine",
+     "value": 5.4,
+     "unit": "g/kg",
+     "sd": 0.2,
+     "quote": "Cys, C | 6.2 ± 1.0 | 5.4 ± 0.2 | 3.3 ± 0.1* º | 4.0 ± 0.0º | 3.2 ± 0* º | 3.5 ± 0.2* º | 4.1 ± 0.0º | 4.3 ± 0.4º | 5.7 | 6.9"
+    },
+    {
+     "key": "alanine",
+     "value": 29.0,
+     "unit": "g/kg",
+     "sd": 0.3,
+     "quote": "Ala, A | 28.5 ± 0.4*º | 29.0 ± 0.3º | 25.3 ± 0.4* | 23.6 ± 0.3* | 25.2 ± 0.4* | 26.2 ± 1.8* | 25.6 ± 0.9* | 27.8 ± 0.2*º | 32.6º | 22.4*"
+    },
+    {
+     "key": "total",
+     "value": 475.2,
+     "unit": "g/kg",
+     "quote": "SUM AA | 458.7 | 475.2 | 450 | 421 | 393.6 | 414.1 | 408 | 440.9 | 526.4 | 497.8"
+    }
+   ]
+  },
+  {
+   "id": "lapena-2020/composition-lab-medium",
+   "kind": "composition",
+   "material": "biomass_ingredient",
+   "basis": "dry_weight",
+   "locator": "Table 2, C. jadinii, YP + G",
+   "record": {
+    "strain_or_product": "C. jadinii LYCC 7549, grown on a laboratory medium of yeast extract, peptone and glucose (YP + G)",
+    "protein_method": "Kjeldahl",
+    "nitrogen_factor": "6.25"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 51.9,
+     "unit": "%",
+     "sd": 0.3,
+     "quote": "Crude proteina | 51.9 ± 0.3 | 57.6 ± 0.2 | 54.6 ± 1.9 | 50.2 ± 0.3 | 48.7 ± 0.5 | 51.0 ± 2.0 | 47.3 ± 0.1 | 54.2 ± 0.5"
+    },
+    {
+     "key": "fat",
+     "value": 0.5,
+     "unit": "%",
+     "sd": 0.2,
+     "quote": "Crude lipid | 0.5 ± 0.2 | 1.1 ± 0.5 | ND | 1.2 ± 0.0 | 0.2 ± 0.1 | 1.2 ± 0.4 | 0.4 ± 0.2 | 1.8 ± 0.1"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 42.3,
+     "unit": "%",
+     "quote": "Est Total Carbohydratesb | 42.3 | 35.1 | 41.2 | 43.5 | 45.6 | 42.3 | 48.2 | 37.7"
+    },
+    {
+     "key": "ash",
+     "value": 5.3,
+     "unit": "%",
+     "sd": 0.3,
+     "quote": "Ash | 5.3 ± 0.3 | 6.2 ± 0.6 | 4.2 ± 0.4 | 5.1 ± 0.1 | 5.5 ± 0.2 | 5.5 ± 0.5 | 4.1 ± 0.3 | 6.3 ± 0.0"
+    }
+   ]
+  },
+  {
+   "id": "lapena-2020/minerals-lab-medium",
+   "kind": "composition",
+   "material": "biomass_ingredient",
+   "basis": "dry_weight",
+   "locator": "Table 3, C. jadinii, YP + G",
+   "record": {
+    "strain_or_product": "C. jadinii LYCC 7549, grown on a laboratory medium of yeast extract, peptone and glucose (YP + G)",
+    "protein_method": "not applicable: minerals only",
+    "nitrogen_factor": "not applicable"
+   },
+   "rows": [
+    {
+     "key": "sodium",
+     "value": 1.5,
+     "unit": "g/kg",
+     "sd": 0.1,
+     "quote": "Na | 1.5 ± 0.1 | 3.0 ± 0.6 | 1.1 ± 0.2 | 1.7 ± 0.8 | 4.8 ± 0.5 | 8.8 ± 1.6 | 1.5 ± 0.4 | 1.5 ± 0.2"
+    },
+    {
+     "key": "magnesium",
+     "value": 0.8,
+     "unit": "g/kg",
+     "sd": 0.0,
+     "quote": "Mg | 0.8 ± 0.0 | 1.0 ± 0.2 | 0.5 ± 0.0 | 0.9 ± 0.0 | 0.6 ± 0.0 | 1.0 ± 0.0 | 0.7 ± 0.0 | 1.1 ± 0.0"
+    },
+    {
+     "key": "phosphorus",
+     "value": 11.5,
+     "unit": "g/kg",
+     "sd": 0.7,
+     "quote": "P | 11.5 ± 0.7 | 13.0 ± 2.8 | 7.5 ± 1.0 | 10.6 ± 0.5 | 8.2 ± 0.7 | 8.9 ± 0.6 | 6.0 ± 0.0 | 13.0 ± 0.0"
+    },
+    {
+     "key": "potassium",
+     "value": 17.5,
+     "unit": "g/kg",
+     "sd": 0.7,
+     "quote": "K | 17.5 ± 0.7 | 13.5 ± 3.5 | 11.5 ± 0.7 | 7.6 ± 3.3 | 18.0 ± 1.4 | 11.5 ± 0.7 | 15.5 ± 0.7 | 17.0 ± 0.0"
+    },
+    {
+     "key": "calcium",
+     "value": 0.1,
+     "unit": "g/kg",
+     "sd": 0.0,
+     "quote": "Ca | 0.1 ± 0.0 | 0.6 ± 0.1 | ND | 0.3 ± 0.0 | ND | 0.7 ± 0.0 | ND | 3.5 ± 0.4"
+    },
+    {
+     "key": "iron",
+     "value": 44.0,
+     "unit": "mg/kg",
+     "sd": 1.4,
+     "quote": "Fe | 44.0 ± 1.4 | 255 ± 7.1 | 34.5 ± 7.8 | 55.8 ± 2.6 | 38.5 ± 2.1 | 160.0 ± 14.1 | 53.5 ± 6.4 | 75.0 ± 5.7"
+    },
+    {
+     "key": "zinc",
+     "value": 105.0,
+     "unit": "mg/kg",
+     "sd": 7.1,
+     "quote": "Zn | 105 ± 7.1 | 165 ± 21.2 | 71 ± 8.5 | 146.7 ± 23.6 | 70.5 ± 2.1 | 105.0 ± 7.1 | 91 ± 1.4 | 150 ± 14.1"
+    }
+   ]
+  },
+  {
+   "id": "lapena-2020/amino-acids-lab-medium",
+   "kind": "amino_acids",
+   "material": "biomass_ingredient",
+   "basis": "dry_weight",
+   "locator": "Table 4, C. jadinii, YP + G",
+   "record": {
+    "strain_or_product": "C. jadinii LYCC 7549, grown on a laboratory medium of yeast extract, peptone and glucose (YP + G)",
+    "hydrolysis_method": "EC regulation 152/2009, amino acid analyser; tryptophan by HPLC"
+   },
+   "rows": [
+    {
+     "key": "methionine",
+     "value": 5.1,
+     "unit": "g/kg",
+     "sd": 0.2,
+     "quote": "Met, M | 5.1 ± 0.2* º | 6.2 ± 0.1* º | 3.9 ± 0.1* º | 4.6 ± 0.0* º | 5.1 ± 0.0* º | 5.6 ± 0.2* º | 6.0 ± 0.1* º | 7.0 ± 0.3* | 16.1º | 7.7*"
+    },
+    {
+     "key": "threonine",
+     "value": 24.5,
+     "unit": "g/kg",
+     "sd": 0.8,
+     "quote": "Thr, T | 24.5 ± 0.8 | 26.3 ± 0.3 | 21.8 ± 0.8 | 21.4 ± 0.1 | 21.3 ± 0.1 | 23.8 ± 3.0 | 21.5 ± 0.2 | 25.1 ± 0.9 | 25.4 | 20.2"
+    },
+    {
+     "key": "valine",
+     "value": 25.0,
+     "unit": "g/kg",
+     "sd": 0.0,
+     "quote": "Val, V | 25.0 ± 0.0 | 29.0 ± 0.3 | 22.9 ± 0.6* | 24.7 ± 0.3 | 20.5 ± 0.2* º | 21.3 ± 0.8* º | 25.2 ± 0.6 | 25.0 ± 0.4 | 26.4 | 24.1"
+    },
+    {
+     "key": "isoleucine",
+     "value": 21.5,
+     "unit": "g/kg",
+     "sd": 0.3,
+     "quote": "Ile, I | 21.5 ± 0.3 | 24.6 ± 0.4 | 20.6 ± 0.9* | 21.4 ± 0.0 | 16.1 ± 0.1* º | 17.1 ± 0.6* º | 19.3 ± 0.5* º | 23.1 ± 0.2 | 23.7 | 23.1"
+    },
+    {
+     "key": "leucine",
+     "value": 32.5,
+     "unit": "g/kg",
+     "sd": 0.8,
+     "quote": "Leu, L | 32.5 ± 0.8* º | 38.2 ± 0.6 | 31 ± 1.4* º | 32.7 ± 0.2* º | 33.1 ± 0.3* º | 33.9 ± 1.3* º | 29.1 ± 0.4* º | 35.3 ± 0.3* | 42 | 39"
+    },
+    {
+     "key": "histidine",
+     "value": 9.2,
+     "unit": "g/kg",
+     "sd": 0.0,
+     "quote": "His, H | 9.2 ± 0* º | 11.5 ± 0.4 | 9.2 ± 0.1* º | 13.6 ± 0.8 | 8.5 ± 0.3* º | 13.5 ± 0.3 | 8.8 ± 0.1* º | 10.2 ± 0.2* º | 11.8 | 13.5"
+    },
+    {
+     "key": "lysine",
+     "value": 42.2,
+     "unit": "g/kg",
+     "sd": 1.8,
+     "quote": "Lys, K | 42.2 ± 1.8º | 39.5 ± 0.5* º | 42.5 ± 0.4 | 43.1 ± 0 | 26.8 ± 0.9* º | 31.1 ± 0.7* | 32.4 ± 0.7* | 36.8 ± 0.1* º | 45.5º | 32.3*"
+    },
+    {
+     "key": "arginine",
+     "value": 31.9,
+     "unit": "g/kg",
+     "sd": 1.7,
+     "quote": "Arg, R | 31.9 ± 1.7 | 28.5 ± 0.0 | 34.6 ± 2.6 | 20.8 ± 0.2* º | 21.0 ± 0.3* º | 23.0 ± 0.9* º | 24.7 ± 0.4* º | 23.6 ± 3.6* º | 35.3 | 37.4"
+    },
+    {
+     "key": "phenylalanine",
+     "value": 18.1,
+     "unit": "g/kg",
+     "sd": 0.5,
+     "quote": "Phe, F | 18.1 ± 0.5*º | 21.5 ± 0.4º | 17.4 ± 0.8*º | 19.4 ± 0.5º | 14.0 ± 0.2*º | 17.3 ± 0.6*º | 16.6 ± 0.3*º | 18.9 ± 0*º | 22.0º | 26.5*"
+    },
+    {
+     "key": "tryptophan",
+     "value": 6.2,
+     "unit": "g/kg",
+     "sd": 0.1,
+     "quote": "Trp, W | 6.2 ± 0.1 | 7.1 ± 0.0º | 5.8 ± 0.3* | 5.8 ± 0.1* | 4.9 ± 0.0* | 6.3 ± 0.1* º | 5.2 ± 0.0* º | 6.1 ± 0.1* | 6.9 | 6.8"
+    },
+    {
+     "key": "aspartic_acid",
+     "value": 44.3,
+     "unit": "g/kg",
+     "sd": 1.9,
+     "quote": "Asp, D | 44.3 ± 1.9* | 46.7 ± 0.6* º | 48.4 ± 0.2 | 42.2 ± 0.7* º | 36.8 ± 0.5* º | 40 ± 4.9* º | 42.1 ± 0.9* º | 43.8 ± 1.2* º | 54.7 | 59.5"
+    },
+    {
+     "key": "serine",
+     "value": 23.7,
+     "unit": "g/kg",
+     "sd": 1.1,
+     "quote": "Ser, S | 23.7 ± 1.1 | 24.5 ± 0.2 | 26.7 ± 0.0 | 23.5 ± 0.0 | 22.6 ± 0.2º | 21.3 ± 1.1* º | 21.6 ± 0.1* º | 22.7 ± 0.0 | 25.3 | 25.8"
+    },
+    {
+     "key": "glutamic_acid",
+     "value": 72.1,
+     "unit": "g/kg",
+     "sd": 0.8,
+     "quote": "Glu, E | 72.1 ± 0.8 | 76.1 ± 1.8 | 68.6 ± 0.7º | 64.3 ± 0.9º | 69.1 ± 3.7º | 74.6 ± 10.0 | 73.5 ± 2.4 | 73.8 ± 3.1 | 83.9 | 92.1"
+    },
+    {
+     "key": "proline",
+     "value": 22.0,
+     "unit": "g/kg",
+     "sd": 1.7,
+     "quote": "Pro, P | 22.0 ± 1.7 | 18.4 ± 0.6 | 23 ± 0.4 | 17.1 ± 0.9 | 29.2 ± 0.6 | 22.7 ± 3.7 | 17.7 ± 0.2 | 19.8 ± 1.6 | 23.1 | 24.1"
+    },
+    {
+     "key": "glycine",
+     "value": 30.2,
+     "unit": "g/kg",
+     "sd": 3.2,
+     "quote": "Gly, G | 30.2 ± 3.2º | 23.4 ± 0.6* | 29.1 ± 1.0º | 20.3 ± 0.0* | 24.2 ± 0.7 | 19.1 ± 1.3* | 21.2 ± 0.6* | 21.3 ± 0.2* | 30.8º | 21.6*"
+    },
+    {
+     "key": "tyrosine",
+     "value": 14.6,
+     "unit": "g/kg",
+     "sd": 0.8,
+     "quote": "Tyr, Y | 14.6 ± 0.8 | 18.2 ± 1.2º | 15.0 ± 0.4 | 17.7 ± 0.6 | 10.9 ± 0.2* º | 12.9 ± 0.6 | 12.7 ± 0.2 | 15.5 ± 0.1 | 15.2 | 14.7"
+    },
+    {
+     "key": "cysteine",
+     "value": 6.2,
+     "unit": "g/kg",
+     "sd": 1.0,
+     "quote": "Cys, C | 6.2 ± 1.0 | 5.4 ± 0.2 | 3.3 ± 0.1* º | 4.0 ± 0.0º | 3.2 ± 0* º | 3.5 ± 0.2* º | 4.1 ± 0.0º | 4.3 ± 0.4º | 5.7 | 6.9"
+    },
+    {
+     "key": "alanine",
+     "value": 28.5,
+     "unit": "g/kg",
+     "sd": 0.4,
+     "quote": "Ala, A | 28.5 ± 0.4*º | 29.0 ± 0.3º | 25.3 ± 0.4* | 23.6 ± 0.3* | 25.2 ± 0.4* | 26.2 ± 1.8* | 25.6 ± 0.9* | 27.8 ± 0.2*º | 32.6º | 22.4*"
+    },
+    {
+     "key": "total",
+     "value": 458.7,
+     "unit": "g/kg",
+     "quote": "SUM AA | 458.7 | 475.2 | 450 | 421 | 393.6 | 414.1 | 408 | 440.9 | 526.4 | 497.8"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "lapena-2020/nucleic-acids",
+   "field": "safety_note",
+   "value": "Nucleic acids (DNA and RNA together): 4.4 ± 0.1 % in cells grown on a laboratory medium and 4.9 ± 0.2 % in cells grown on spruce sugars and chicken by-products",
+   "record": {
+    "material": "freeze-dried whole cells of C. jadinii LYCC 7549"
+   },
+   "quote": "Nucleic acids | 4.4 ± 0.1 | 4.9 ± 0.2 | 5.8 ± 0.0 | 4.1 ± 0.4 | 2.5 ± 0.2 | 2.8 ± 0.1 | 3.1 ± 0.4 | 2.6 ± 0.0",
+   "locator": "Table 2, Nucleic acids, C. jadinii"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Nucleic acids as an RNA value",
+   "why": "The method adds DNA and RNA together, so it is not an RNA figure. Kept as a fact."
+  },
+  {
+   "what": "Protein in Table 1",
+   "why": "Same fermentations sampled at 20 h; Table 2 gives the full composition at 24 h."
+  }
+ ]
+}

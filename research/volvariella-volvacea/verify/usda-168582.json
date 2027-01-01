@@ -1,0 +1,37 @@
+{
+  "reader": "verifier (third reader, blind)",
+  "read_at": "https://api.nal.usda.gov/fdc/v1/food/168582?api_key=DEMO_KEY",
+  "sets": {
+    "usda-168582/canned": {
+      "material": "commercial_product",
+      "basis": "as_sold",
+      "record": {
+        "sample": "Mushrooms, straw, canned, drained solids",
+        "strain_or_product": "Mushrooms, straw, canned, drained solids (no strain or brand stated)",
+        "protein_method": "not stated (derivation given only as \"Analytical\"; protein from nitrogen)",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": {
+        "moisture": { "value": 89.88, "unit": "g/100 g", "quote": "Water 89.88 g" },
+        "energy": { "value": 32, "unit": "kcal/100 g", "quote": "Energy 32.0 kcal" },
+        "protein": { "value": 3.83, "unit": "g/100 g", "quote": "Protein 3.83 g" },
+        "fat": { "value": 0.68, "unit": "g/100 g", "quote": "Total lipid (fat) 0.68 g" },
+        "ash": { "value": 0.97, "unit": "g/100 g", "quote": "Ash 0.97 g" },
+        "carbohydrate": { "value": 4.64, "unit": "g/100 g", "quote": "Carbohydrate, by difference 4.64 g" },
+        "fibre": { "value": 2.5, "unit": "g/100 g", "quote": "Fiber, total dietary 2.5 g" },
+        "calcium": { "value": 10, "unit": "mg/100 g", "quote": "Calcium, Ca 10.0 mg" },
+        "iron": { "value": 1.43, "unit": "mg/100 g", "quote": "Iron, Fe 1.43 mg" },
+        "magnesium": { "value": 7, "unit": "mg/100 g", "quote": "Magnesium, Mg 7.0 mg" },
+        "phosphorus": { "value": 61, "unit": "mg/100 g", "quote": "Phosphorus, P 61.0 mg" },
+        "potassium": { "value": 78, "unit": "mg/100 g", "quote": "Potassium, K 78.0 mg" },
+        "sodium": { "value": 384, "unit": "mg/100 g", "quote": "Sodium, Na 384.0 mg" },
+        "zinc": { "value": 0.67, "unit": "mg/100 g", "quote": "Zinc, Zn 0.67 mg" },
+        "vitamin_c": { "value": 0, "unit": "mg/100 g", "quote": "Vitamin C, total ascorbic acid 0.0 mg" },
+        "riboflavin": { "value": 0.07, "unit": "mg/100 g", "quote": "Riboflavin 0.07 mg" },
+        "niacin": { "value": 0.224, "unit": "mg/100 g", "quote": "Niacin 0.224 mg" },
+        "folate": { "value": 38, "unit": "µg/100 g", "quote": "Folate, total 38.0 µg" }
+      }
+    }
+  },
+  "facts": {}
+}

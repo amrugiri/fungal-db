@@ -1,0 +1,159 @@
+{
+  "reader": "second reader (blind), claude-opus-5-6; facts and records re-read 2027-01-01 by a fresh reader; re-read again 2027-01-01 after a wording fix",
+  "read_at": "https://www.mdpi.com/2311-5637/7/4/261/pdf?version=1636468604",
+  "sets": {
+    "wikandari-2021/soy-tempeh-oryzae": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Soybeans fermented with local isolate RZ (Rhizopus oryzae); boiled dehulled soybeans inoculated with 1% (w/w) starter powder and incubated at 29.5 °C for 36 h; cooking before tasting not stated",
+        "panel_size": "60",
+        "panel_type": "untrained panelists (hedonic test)",
+        "scale_min": "1",
+        "scale_max": "7",
+        "scale_words": "1 (extremely dislike/extremely low) to 7 (extremely like/extremely high)",
+        "comparison_samples": "RO1, RO2, RO3 (R. oligosporus isolates), RD (R. delemar isolate), R (commercial starter Raprima)"
+      },
+      "rows": {
+        "appearance": {
+          "value": 3.86,
+          "unit": "score",
+          "quote": "RZ 3.86 a 4.93 a 4.45 a 4.45 ab 4.28 ab"
+        },
+        "aroma": {
+          "value": 4.93,
+          "unit": "score",
+          "quote": "RZ 3.86 a 4.93 a 4.45 a 4.45 ab 4.28 ab"
+        },
+        "texture": {
+          "value": 4.45,
+          "unit": "score",
+          "quote": "RZ 3.86 a 4.93 a 4.45 a 4.45 ab 4.28 ab"
+        },
+        "taste": {
+          "value": 4.45,
+          "unit": "score",
+          "quote": "RZ 3.86 a 4.93 a 4.45 a 4.45 ab 4.28 ab"
+        },
+        "overall": {
+          "value": 4.28,
+          "unit": "score",
+          "quote": "RZ 3.86 a 4.93 a 4.45 a 4.45 ab 4.28 ab"
+        }
+      }
+    },
+    "wikandari-2021/soy-tempeh-delemar": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Soybeans fermented with local isolate RD (Rhizopus delemar); boiled dehulled soybeans inoculated with 1% (w/w) starter powder and incubated at 29.5 °C for 36 h; cooking before tasting not stated",
+        "panel_size": "60",
+        "panel_type": "untrained panelists (hedonic test)",
+        "scale_min": "1",
+        "scale_max": "7",
+        "scale_words": "1 (extremely dislike/extremely low) to 7 (extremely like/extremely high)",
+        "comparison_samples": "RO1, RO2, RO3 (R. oligosporus isolates), RZ (R. oryzae isolate), R (commercial starter Raprima)"
+      },
+      "rows": {
+        "appearance": {
+          "value": 5.07,
+          "unit": "score",
+          "quote": "RD 5.07 b 5.1 a 4.62 a 3.93 a 4.14 a"
+        },
+        "aroma": {
+          "value": 5.1,
+          "unit": "score",
+          "quote": "RD 5.07 b 5.1 a 4.62 a 3.93 a 4.14 a"
+        },
+        "texture": {
+          "value": 4.62,
+          "unit": "score",
+          "quote": "RD 5.07 b 5.1 a 4.62 a 3.93 a 4.14 a"
+        },
+        "taste": {
+          "value": 3.93,
+          "unit": "score",
+          "quote": "RD 5.07 b 5.1 a 4.62 a 3.93 a 4.14 a"
+        },
+        "overall": {
+          "value": 4.14,
+          "unit": "score",
+          "quote": "RD 5.07 b 5.1 a 4.62 a 3.93 a 4.14 a"
+        }
+      }
+    },
+    "wikandari-2021/soy-tempeh-control": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Soybeans fermented with R, the industrial starter powder Raprima containing R. microsporus var oligosporus spores; boiled dehulled soybeans inoculated with 1% (w/w) starter powder and incubated at 29.5 °C for 36 h; cooking before tasting not stated",
+        "panel_size": "60",
+        "panel_type": "untrained panelists (hedonic test)",
+        "scale_min": "1",
+        "scale_max": "7",
+        "scale_words": "1 (extremely dislike/extremely low) to 7 (extremely like/extremely high)",
+        "comparison_samples": "RO1, RO2, RO3 (R. oligosporus isolates), RD (R. delemar isolate), RZ (R. oryzae isolate)"
+      },
+      "rows": {
+        "appearance": {
+          "value": 5.24,
+          "unit": "score",
+          "quote": "R 5.24 b 5.24 a 5 a 4.9 b 5.14 c"
+        },
+        "aroma": {
+          "value": 5.24,
+          "unit": "score",
+          "quote": "R 5.24 b 5.24 a 5 a 4.9 b 5.14 c"
+        },
+        "texture": {
+          "value": 5,
+          "unit": "score",
+          "quote": "R 5.24 b 5.24 a 5 a 4.9 b 5.14 c"
+        },
+        "taste": {
+          "value": 4.9,
+          "unit": "score",
+          "quote": "R 5.24 b 5.24 a 5 a 4.9 b 5.14 c"
+        },
+        "overall": {
+          "value": 5.14,
+          "unit": "score",
+          "quote": "R 5.24 b 5.24 a 5 a 4.9 b 5.14 c"
+        }
+      }
+    },
+    "wikandari-2021/isolate-rz-size": {
+      "material": "mycelium",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "Local isolate RZ, identified as Rhizopus oryzae, from traditional tempe starter cultures (Usar and Laru), Yogyakarta Province, Indonesia",
+        "conditions": "isolates grown in PDA; isolation on DRBC agar at 30 °C for seven days; conditions for the measurement not stated",
+        "method": "morphological identification (micromorphological characteristics); measuring method not stated"
+      },
+      "rows": {
+        "sporangiophore_length": {
+          "value": 408,
+          "unit": "µm",
+          "quote": "Sporangiophore, RZ: Solitary Length = 408 µm"
+        },
+        "sporangium_diameter": {
+          "value": 74.6,
+          "unit": "µm",
+          "quote": "Sporangium, RZ: Black–brown, globose, 74.6 µm in diameter"
+        }
+      }
+    }
+  },
+  "facts": {
+    "wikandari-2021/sour": {
+      "found": true,
+      "value": "Soybean tempe fermented with isolate RZ (R. oryzae) scored lowest for aroma (4.93), but all samples share the same significance letter and the text says no differences in aroma were observed; the authors say this might be due to R. oryzae producing amylase and lactic acid, which can cause undesirable sour off-flavors",
+      "record": {
+        "material": "test_product (soybean tempe fermented with isolate RZ)",
+        "how_judged": "hedonic test with 60 untrained panelists (aroma score); the sour off-flavor is the authors' suggested explanation, citing another study"
+      },
+      "quote": "In the current study, no differences between the samples were observed in terms of aroma and texture. … The samples of the soybeans fermented using RZ scored lowest in terms of aroma. This might be due to the ability of R. oryzae to produce amylase and lactic acid which can cause undesirable sour-off flavors [35].",
+      "agrees": true
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "mohdjoha-2021",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": true,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Crossref 10.47836/ifrj.28.1.18: matches title, first author (Mohd Joha), five authors, year 2021 (2021-02-01), International Food Research Journal 28(1): 181-188, publisher Universiti Putra Malaysia. No update records.",
+    "NOT DONE: the archived copy of the publisher PDF could not be opened. web.archive.org returned HTTP 429 (suspected bot traffic block) on every attempt, and the live ifrj.upm.edu.my host did not answer. The Wayback availability API does list snapshots (20240530104000 for this file). Title, authors and year are therefore confirmed from Crossref only, not from the PDF read_at names. Re-run when the block lifts.",
+    "Peer reviewed: journal of a university publisher with ISSN 2231-7546 and a Crossref DOI; judged from the publisher record, not from its review statement.",
+    "Retried 2027-01-01 with one slow request (curl -m 90, 30 s pause): web.archive.org still returned HTTP 429. PDF not opened; findings above stand."
+  ]
+}

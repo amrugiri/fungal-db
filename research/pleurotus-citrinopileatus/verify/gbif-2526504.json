@@ -1,0 +1,88 @@
+{
+  "reader": "verifier (blind second reader)",
+  "read_at": "https://api.gbif.org/v1/species/2526504",
+  "sets": {},
+  "facts": {
+    "gbif-2526504/name": {
+      "found": true,
+      "value": "Pleurotus citrinopileatus Singer is an accepted species name, published in 1943 in Annls Mycol. 41(1/3): 149",
+      "record": {
+        "authority": "Singer, (1943). Annls Mycol. 41(1/3): 149."
+      },
+      "quote": "\"scientificName\":\"Pleurotus citrinopileatus Singer\" … \"taxonomicStatus\":\"ACCEPTED\" … \"publishedIn\":\"(1943). Annls Mycol. 41(1/3): 149.\"",
+      "agrees": true
+    },
+    "gbif-2526504/common-name": {
+      "found": true,
+      "value": "The vernacular name given is Golden Oyster Mushroom",
+      "quote": "\"vernacularName\":\"Golden Oyster Mushroom\"",
+      "agrees": true
+    },
+    "gbif-2526504/synonym-variety": {
+      "found": true,
+      "value": "Pleurotus cornucopiae var. citrinopileatus (Singer) Ohira is listed as a synonym of Pleurotus citrinopileatus Singer",
+      "quote": "\"scientificName\":\"Pleurotus cornucopiae var. citrinopileatus (Singer) Ohira\"",
+      "agrees": true
+    },
+    "gbif-2526504/synonym-subspecies": {
+      "found": true,
+      "value": "Pleurotus cornucopiae subsp. citrinopileatus (Singer) O.Hilber, 1993 is listed as a synonym of Pleurotus citrinopileatus Singer",
+      "quote": "\"scientificName\":\"Pleurotus cornucopiae subsp. citrinopileatus (Singer) O.Hilber, 1993\"",
+      "agrees": true
+    },
+    "gbif-2526504/kingdom": {
+      "found": true,
+      "value": "GBIF places the species in the kingdom Fungi",
+      "record": {
+        "rank": "kingdom"
+      },
+      "quote": "\"kingdom\":\"Fungi\"",
+      "agrees": true
+    },
+    "gbif-2526504/phylum": {
+      "found": true,
+      "value": "GBIF places the species in the phylum Basidiomycota",
+      "record": {
+        "rank": "phylum"
+      },
+      "quote": "\"phylum\":\"Basidiomycota\"",
+      "agrees": true
+    },
+    "gbif-2526504/class": {
+      "found": true,
+      "value": "GBIF places the species in the class Agaricomycetes",
+      "record": {
+        "rank": "class"
+      },
+      "quote": "\"class\":\"Agaricomycetes\"",
+      "agrees": true
+    },
+    "gbif-2526504/order": {
+      "found": true,
+      "value": "GBIF places the species in the order Agaricales",
+      "record": {
+        "rank": "order"
+      },
+      "quote": "\"order\":\"Agaricales\"",
+      "agrees": true
+    },
+    "gbif-2526504/family": {
+      "found": true,
+      "value": "GBIF places the species in the family Pleurotaceae",
+      "record": {
+        "rank": "family"
+      },
+      "quote": "\"family\":\"Pleurotaceae\"",
+      "agrees": true
+    },
+    "gbif-2526504/genus": {
+      "found": true,
+      "value": "GBIF places the species in the genus Pleurotus",
+      "record": {
+        "rank": "genus"
+      },
+      "quote": "\"genus\":\"Pleurotus\"",
+      "agrees": true
+    }
+  }
+}

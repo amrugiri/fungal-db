@@ -1,0 +1,355 @@
+{
+ "source": {
+  "id": "tapnio-2026",
+  "kind": "journal",
+  "authors": "Tapnio LS, Dulay RMR, Mandia EH, Espiritu LM, Landingin HRR",
+  "year": 2026,
+  "title": "Production Performance and Proximate Nutrient and Myco-chemical Composition of Paddy Straw Mushroom, Volvariella volvacea, Isolates Cultivated on Supplemented Banana Leaf Substrates",
+  "venue": "Asia-Pacific Journal of Science and Technology 31(3)",
+  "doi": "10.22299/apst.2026.278552",
+  "url": "https://doi.org/10.22299/apst.2026.278552",
+  "access": "full_text",
+  "read_at": "https://so01.tci-thaijo.org/index.php/APST/article/download/278552/182899",
+  "funding": null
+ },
+ "sets": [
+  {
+   "id": "tapnio-2026/sj",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 5, column SJ; factor in section 2.4",
+   "record": {
+    "strain_or_product": "isolate SJ (commercial, San Jose City), oven-dried powder",
+    "protein_method": "Kjeldahl",
+    "nitrogen_factor": "3.99"
+   },
+   "rows": [
+    {
+     "key": "moisture",
+     "value": 10.7,
+     "unit": "%",
+     "sd": 0.0,
+     "quote": "Moisture 10.7±0.00f 16.9±0.05a 14.3±0.10b 13.5±0.00d 14.0±0.00c 11.1±0.05e"
+    },
+    {
+     "key": "ash",
+     "value": 14.2,
+     "unit": "%",
+     "sd": 0.1,
+     "quote": "Ash 14.2±0.10a 13.4±0.23c 12.2±0.05e 13.0±0.00d 13.4±0.10bc 13.7±0.00b"
+    },
+    {
+     "key": "protein",
+     "value": 29.7,
+     "unit": "%",
+     "sd": 0.2,
+     "quote": "Crude Protein 29.7±0.20a 25.2±0.36c 24.0±0.11de 24.7±0.46cd 23.8±0.23e 28.4±0.20b"
+    },
+    {
+     "key": "fat",
+     "value": 0.4,
+     "unit": "%",
+     "sd": 0.05,
+     "quote": "Fat 0.4±0.05b 0.7±0.05a 0.4±0.00b 0.7±0.05a 0.4±0.05b 0.5±0.05b"
+    },
+    {
+     "key": "fibre",
+     "value": 14.5,
+     "unit": "%",
+     "sd": 0.26,
+     "quote": "Fiber 14.5±0.26d 19.1±0.15ab 10.4±0.25e 19.7±0.36a 18.5±0.15b 15.7±0.15c"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 44.9,
+     "unit": "%",
+     "sd": 0.2,
+     "quote": "Carbohydrate 44.9±0.20d 43.8±0.45e 49.1±0.05a 48.1±0.40b 48.3±0.32ab 46.4±0.17c"
+    }
+   ]
+  },
+  {
+   "id": "tapnio-2026/tc",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 5, column TC; factor in section 2.4",
+   "record": {
+    "strain_or_product": "isolate TC (commercial, Tarlac City), oven-dried powder",
+    "protein_method": "Kjeldahl",
+    "nitrogen_factor": "3.99"
+   },
+   "rows": [
+    {
+     "key": "moisture",
+     "value": 16.9,
+     "unit": "%",
+     "sd": 0.05,
+     "quote": "Moisture 10.7±0.00f 16.9±0.05a 14.3±0.10b 13.5±0.00d 14.0±0.00c 11.1±0.05e"
+    },
+    {
+     "key": "ash",
+     "value": 13.4,
+     "unit": "%",
+     "sd": 0.23,
+     "quote": "Ash 14.2±0.10a 13.4±0.23c 12.2±0.05e 13.0±0.00d 13.4±0.10bc 13.7±0.00b"
+    },
+    {
+     "key": "protein",
+     "value": 25.2,
+     "unit": "%",
+     "sd": 0.36,
+     "quote": "Crude Protein 29.7±0.20a 25.2±0.36c 24.0±0.11de 24.7±0.46cd 23.8±0.23e 28.4±0.20b"
+    },
+    {
+     "key": "fat",
+     "value": 0.7,
+     "unit": "%",
+     "sd": 0.05,
+     "quote": "Fat 0.4±0.05b 0.7±0.05a 0.4±0.00b 0.7±0.05a 0.4±0.05b 0.5±0.05b"
+    },
+    {
+     "key": "fibre",
+     "value": 19.1,
+     "unit": "%",
+     "sd": 0.15,
+     "quote": "Fiber 14.5±0.26d 19.1±0.15ab 10.4±0.25e 19.7±0.36a 18.5±0.15b 15.7±0.15c"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 43.8,
+     "unit": "%",
+     "sd": 0.45,
+     "quote": "Carbohydrate 44.9±0.20d 43.8±0.45e 49.1±0.05a 48.1±0.40b 48.3±0.32ab 46.4±0.17c"
+    }
+   ]
+  },
+  {
+   "id": "tapnio-2026/lu",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 5, column LU; factor in section 2.4",
+   "record": {
+    "strain_or_product": "isolate LU (commercial, Agoo, La Union), oven-dried powder",
+    "protein_method": "Kjeldahl",
+    "nitrogen_factor": "3.99"
+   },
+   "rows": [
+    {
+     "key": "moisture",
+     "value": 14.3,
+     "unit": "%",
+     "sd": 0.1,
+     "quote": "Moisture 10.7±0.00f 16.9±0.05a 14.3±0.10b 13.5±0.00d 14.0±0.00c 11.1±0.05e"
+    },
+    {
+     "key": "ash",
+     "value": 12.2,
+     "unit": "%",
+     "sd": 0.05,
+     "quote": "Ash 14.2±0.10a 13.4±0.23c 12.2±0.05e 13.0±0.00d 13.4±0.10bc 13.7±0.00b"
+    },
+    {
+     "key": "protein",
+     "value": 24.0,
+     "unit": "%",
+     "sd": 0.11,
+     "quote": "Crude Protein 29.7±0.20a 25.2±0.36c 24.0±0.11de 24.7±0.46cd 23.8±0.23e 28.4±0.20b"
+    },
+    {
+     "key": "fat",
+     "value": 0.4,
+     "unit": "%",
+     "sd": 0.0,
+     "quote": "Fat 0.4±0.05b 0.7±0.05a 0.4±0.00b 0.7±0.05a 0.4±0.05b 0.5±0.05b"
+    },
+    {
+     "key": "fibre",
+     "value": 10.4,
+     "unit": "%",
+     "sd": 0.25,
+     "quote": "Fiber 14.5±0.26d 19.1±0.15ab 10.4±0.25e 19.7±0.36a 18.5±0.15b 15.7±0.15c"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 49.1,
+     "unit": "%",
+     "sd": 0.05,
+     "quote": "Carbohydrate 44.9±0.20d 43.8±0.45e 49.1±0.05a 48.1±0.40b 48.3±0.32ab 46.4±0.17c"
+    }
+   ]
+  },
+  {
+   "id": "tapnio-2026/vva",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 5, column VVA; factor in section 2.4",
+   "record": {
+    "strain_or_product": "isolate VVA (wild, Rang-ayan), oven-dried powder",
+    "protein_method": "Kjeldahl",
+    "nitrogen_factor": "3.99"
+   },
+   "rows": [
+    {
+     "key": "moisture",
+     "value": 13.5,
+     "unit": "%",
+     "sd": 0.0,
+     "quote": "Moisture 10.7±0.00f 16.9±0.05a 14.3±0.10b 13.5±0.00d 14.0±0.00c 11.1±0.05e"
+    },
+    {
+     "key": "ash",
+     "value": 13.0,
+     "unit": "%",
+     "sd": 0.0,
+     "quote": "Ash 14.2±0.10a 13.4±0.23c 12.2±0.05e 13.0±0.00d 13.4±0.10bc 13.7±0.00b"
+    },
+    {
+     "key": "protein",
+     "value": 24.7,
+     "unit": "%",
+     "sd": 0.46,
+     "quote": "Crude Protein 29.7±0.20a 25.2±0.36c 24.0±0.11de 24.7±0.46cd 23.8±0.23e 28.4±0.20b"
+    },
+    {
+     "key": "fat",
+     "value": 0.7,
+     "unit": "%",
+     "sd": 0.05,
+     "quote": "Fat 0.4±0.05b 0.7±0.05a 0.4±0.00b 0.7±0.05a 0.4±0.05b 0.5±0.05b"
+    },
+    {
+     "key": "fibre",
+     "value": 19.7,
+     "unit": "%",
+     "sd": 0.36,
+     "quote": "Fiber 14.5±0.26d 19.1±0.15ab 10.4±0.25e 19.7±0.36a 18.5±0.15b 15.7±0.15c"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 48.1,
+     "unit": "%",
+     "sd": 0.4,
+     "quote": "Carbohydrate 44.9±0.20d 43.8±0.45e 49.1±0.05a 48.1±0.40b 48.3±0.32ab 46.4±0.17c"
+    }
+   ]
+  },
+  {
+   "id": "tapnio-2026/vvb",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 5, column VVB; factor in section 2.4",
+   "record": {
+    "strain_or_product": "isolate VVB (wild, CLSU), oven-dried powder",
+    "protein_method": "Kjeldahl",
+    "nitrogen_factor": "3.99"
+   },
+   "rows": [
+    {
+     "key": "moisture",
+     "value": 14.0,
+     "unit": "%",
+     "sd": 0.0,
+     "quote": "Moisture 10.7±0.00f 16.9±0.05a 14.3±0.10b 13.5±0.00d 14.0±0.00c 11.1±0.05e"
+    },
+    {
+     "key": "ash",
+     "value": 13.4,
+     "unit": "%",
+     "sd": 0.1,
+     "quote": "Ash 14.2±0.10a 13.4±0.23c 12.2±0.05e 13.0±0.00d 13.4±0.10bc 13.7±0.00b"
+    },
+    {
+     "key": "protein",
+     "value": 23.8,
+     "unit": "%",
+     "sd": 0.23,
+     "quote": "Crude Protein 29.7±0.20a 25.2±0.36c 24.0±0.11de 24.7±0.46cd 23.8±0.23e 28.4±0.20b"
+    },
+    {
+     "key": "fat",
+     "value": 0.4,
+     "unit": "%",
+     "sd": 0.05,
+     "quote": "Fat 0.4±0.05b 0.7±0.05a 0.4±0.00b 0.7±0.05a 0.4±0.05b 0.5±0.05b"
+    },
+    {
+     "key": "fibre",
+     "value": 18.5,
+     "unit": "%",
+     "sd": 0.15,
+     "quote": "Fiber 14.5±0.26d 19.1±0.15ab 10.4±0.25e 19.7±0.36a 18.5±0.15b 15.7±0.15c"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 48.3,
+     "unit": "%",
+     "sd": 0.32,
+     "quote": "Carbohydrate 44.9±0.20d 43.8±0.45e 49.1±0.05a 48.1±0.40b 48.3±0.32ab 46.4±0.17c"
+    }
+   ]
+  },
+  {
+   "id": "tapnio-2026/sp",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 5, column SP; factor in section 2.4",
+   "record": {
+    "strain_or_product": "isolate SP (wild, San Mateo, Rizal), oven-dried powder",
+    "protein_method": "Kjeldahl",
+    "nitrogen_factor": "3.99"
+   },
+   "rows": [
+    {
+     "key": "moisture",
+     "value": 11.1,
+     "unit": "%",
+     "sd": 0.05,
+     "quote": "Moisture 10.7±0.00f 16.9±0.05a 14.3±0.10b 13.5±0.00d 14.0±0.00c 11.1±0.05e"
+    },
+    {
+     "key": "ash",
+     "value": 13.7,
+     "unit": "%",
+     "sd": 0.0,
+     "quote": "Ash 14.2±0.10a 13.4±0.23c 12.2±0.05e 13.0±0.00d 13.4±0.10bc 13.7±0.00b"
+    },
+    {
+     "key": "protein",
+     "value": 28.4,
+     "unit": "%",
+     "sd": 0.2,
+     "quote": "Crude Protein 29.7±0.20a 25.2±0.36c 24.0±0.11de 24.7±0.46cd 23.8±0.23e 28.4±0.20b"
+    },
+    {
+     "key": "fat",
+     "value": 0.5,
+     "unit": "%",
+     "sd": 0.05,
+     "quote": "Fat 0.4±0.05b 0.7±0.05a 0.4±0.00b 0.7±0.05a 0.4±0.05b 0.5±0.05b"
+    },
+    {
+     "key": "fibre",
+     "value": 15.7,
+     "unit": "%",
+     "sd": 0.15,
+     "quote": "Fiber 14.5±0.26d 19.1±0.15ab 10.4±0.25e 19.7±0.36a 18.5±0.15b 15.7±0.15c"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 46.4,
+     "unit": "%",
+     "sd": 0.17,
+     "quote": "Carbohydrate 44.9±0.20d 43.8±0.45e 49.1±0.05a 48.1±0.40b 48.3±0.32ab 46.4±0.17c"
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "rejected": []
+}

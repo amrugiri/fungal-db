@@ -1,0 +1,139 @@
+{
+  "rejected": {
+    "wang-2023/accessibility": "The printed 81.79% does not follow from the paper's own numbers. Its equation and the amounts in the same row of Table 2 give about 71%. The other samples in that column do not fit either, while this row's figure for essential amino acids does, and nothing in the paper shows which number is wrong.",
+    "karimi-2021/amino-acids#asparagine": "The paper lists asparagine and glutamine but no aspartic or glutamic acid. The standard acid method it names turns asparagine into aspartic acid, so this is almost certainly the two counted together under the wrong name.",
+    "karimi-2021/amino-acids#glutamine": "The paper lists asparagine and glutamine but no aspartic or glutamic acid. The standard acid method it names turns glutamine into glutamic acid, so this is almost certainly the two counted together under the wrong name.",
+    "hoxha-2026-analogue/panel-wine-lees#off_flavor": "Nobody ate the balls, so a score named off-flavor cannot be shown as a taste result. The paper lists it with the smells, and it did not differ between the three samples.",
+    "hoxha-2026-analogue/panel-grape-marc#off_flavor": "Nobody ate the balls, so a score named off-flavor cannot be shown as a taste result. The paper lists it with the smells, and it did not differ between the three samples.",
+    "hoxha-2026-analogue/panel-pea-control#off_flavor": "Nobody ate the balls, so a score named off-flavor cannot be shown as a taste result. The paper lists it with the smells, and it did not differ between the three samples."
+  },
+  "cautions": {
+    "hoxha-2026-quality/glucose": {
+      "note": "Protein is nitrogen × 6.25, which also counts nitrogen that is not protein: the amino acids measured in this same sample add up to only 21.4%."
+    },
+    "hoxha-2026-quality/grape-marc": {
+      "note": "Protein is nitrogen × 6.25, which also counts nitrogen that is not protein: the amino acids measured in this same sample add up to only 22.3%."
+    },
+    "hoxha-2026-quality/wine-lees": {
+      "note": "Protein is nitrogen × 6.25, which also counts nitrogen that is not protein: the amino acids measured in this same sample add up to only 32.0%."
+    },
+    "hong-2026/protein": {
+      "note": "The best of the strains tested, in a study where seven authors work for a company, DeePro Technology, and three are inventors on a patent for the strain; nitrogen × 6.25 also counts nitrogen that is not protein."
+    },
+    "hoxha-2025/ni-glucose-total": {
+      "note": "Papers on this same strain, all grown on glucose, disagree widely: their total amino acids run from about 20% to more than 45% of dry weight."
+    },
+    "hoxha-2026-quality/glucose-total-amino-acids": {
+      "note": "Papers on this same strain, all grown on glucose, disagree widely: their total amino acids run from about 20% to more than 45% of dry weight."
+    },
+    "wang-2023/total-amino-acids": {
+      "note": "Papers on this same strain, all grown on glucose, disagree widely: their total amino acids run from about 20% to more than 45% of dry weight."
+    },
+    "karimi-2021/amino-acids": {
+      "note": "Papers on this same strain, all grown on glucose, disagree widely: their total amino acids run from about 20% to more than 45% of dry weight."
+    },
+    "hoxha-2025/ni-limiting": {
+      "note": "Two other papers on the same strain, also grown on glucose, found enough methionine to meet this requirement (1.75% and 1.93% of amino acids)."
+    },
+    "gmoser-2020/fermented-bread": {
+      "note": "Stale bread with the mould grown through it, not the mould alone, and the paper does not say how much of it is mould.",
+      "ladder": false
+    },
+    "gmoser-2020/fermented-bread-amino": {
+      "note": "Stale bread with the mould grown through it, not the mould alone, and the paper does not say how much of it is mould.",
+      "ladder": false
+    },
+    "gmoser-2020/bread-before": {
+      "note": "Plain stale bread with no mould in it, for comparison.",
+      "ladder": false
+    },
+    "gmoser-2020/bite-force": {
+      "note": "Fried fermented bread, not the mould alone; the more brewers' spent grain was added, the more force it took to cut."
+    },
+    "gmoser-2020/patty": {
+      "note": "Stale bread with the mould grown through it, nobody tasted it in this study, and the 6.5% was worked out from a fitted line, not tested.",
+      "ladder": false
+    },
+    "gmoser-2020/smell": {
+      "note": "The authors' own impression of fermented bread, not a panel's, and it covers bread made with another mould as well."
+    },
+    "hellwig-2020/choice-fungi": {
+      "note": "The tasters had read how the fungi burger was made, and most could tell which burger they were eating even when blindfolded."
+    },
+    "hellwig-2020/choice-hamburger": {
+      "note": "The tasters had read how the fungi burger was made, and most could tell which burger they were eating even when blindfolded."
+    },
+    "hellwig-2020/choice-quorn": {
+      "note": "The tasters had read how the fungi burger was made, and most could tell which burger they were eating even when blindfolded."
+    },
+    "hellwig-2020/burger": {
+      "note": "Stale bread with the mould grown through it, and the tasters had read how it was made before they tried it.",
+      "ladder": false
+    },
+    "hoxha-2026-analogue/panel-wine-lees": {
+      "note": "Nobody tasted these balls: 52 untrained people rated only their look, smell and texture, so the liking score says nothing about taste."
+    },
+    "hoxha-2026-analogue/panel-grape-marc": {
+      "note": "Nobody tasted these balls: 52 untrained people rated only their look, smell and texture, so the liking score says nothing about taste."
+    },
+    "hoxha-2026-analogue/panel-pea-control": {
+      "note": "Nobody tasted these balls: 52 untrained people rated only their look, smell and texture, so the liking score says nothing about taste."
+    },
+    "hoxha-2026-analogue/balls": {
+      "note": "Nobody ate the balls, so this study does not show how they taste."
+    },
+    "maini-rekdal-2024-oncom/okara": {
+      "note": "Soy milk residue with the mould grown through it; the paper reports no other food tasted beside it, and on this scale 6 means \"like slightly\".",
+      "ladder": false
+    },
+    "maini-rekdal-2024-oncom/taste": {
+      "note": "Describes fried, fermented soy milk residue, not the mould alone."
+    },
+    "maini-rekdal-2024-oncom/mycotoxins": {
+      "note": "Covers one strain and one food made in a laboratory, checked with a broad chemical scan and not with a test for a set list of toxins."
+    },
+    "hong-2026/mycotoxins": {
+      "note": "Covers one strain only; seven of the authors work for a company, DeePro Technology, and three are inventors on a patent for the strain."
+    },
+    "hong-2026/mycelium-length": {
+      "note": "The paper does not say how this was measured or how the mould was grown, so do not compare it with lengths from other papers."
+    },
+    "maini-rekdal-2024-oncom/okara-oncom": {
+      "note": "Soy milk residue with the mould grown through it, not the mould alone, and the paper does not say how much of it is mould.",
+      "ladder": false
+    },
+    "maini-rekdal-2024-oncom/okara-before": {
+      "note": "Plain soy milk residue with no mould in it, for comparison.",
+      "ladder": false
+    }
+  },
+  "notes": [
+    "DIGESTIBILITY, wang-2023/accessibility: rejected. Table 2 gives 42.58 mg at the start, 40.36 mg in the filtered digest and 10.03 mg in the blank. Equation 2 then gives 71.2%, not 81.79%. Recalculated against printed: salmon 80.0 and 90.90, chicken 83.8 and 94.13, beef 83.1 and 92.02, A. oryzae 80.6 and 92.82, F. venenatum 74.0 and 83.63, R. delemar 75.1 and 84.7, R. oligosporus 81.9 and 92.25, casein 102.1 and 98.22. The essential column does follow for N. intermedia (92.2%). A blank near 5.5 to 6.5 mg would explain every sample but casein, so the printed blank may be the slip, but that is a guess. Ask the authors. Recalculated figures are for us only and must never be published.",
+    "DIGESTIBILITY, what it was: amino acids passing a 0.22 µm filter after a test-tube digestion with a tenth of the usual pancreatin. The authors say it only indicates what could be absorbed. If it returns, it needs a caution saying so.",
+    "SAME PROBLEM ELSEWHERE: aspergillus-oryzae holds wang-2023/accessibility (92.82%) from the same table, and it fails the same sum (80.6%). That review should be looked at again.",
+    "DISAGREEMENT, protein and amino acids: crude protein (nitrogen × 6.25) is 61.11% (hoxha-2026-quality), 60.29% (hong-2026) and 62.2% (karimi-2021, not on file as a value because its basis is not printed). Total amino acids in CBS 131.92 grown on glucose are 19.6% (hoxha-2025), 21.4% (hoxha-2026-quality) and 45.13% (wang-2023); karimi-2021 prints two sums, 227.1 and 244.8 g/kg, which together are about 47%. All stay.",
+    "WHY THEY DIFFER: not settled. Hoxha 2025 points to 15 against 30 g/L glucose and 48 against 24 hours, but Karimi grew for 72 hours and still found a high figure. Hoxha 2025 and 2026 name RNA, chitin and chitosan as nitrogen that is not protein. That can explain a gap between nitrogen and amino acids, but not why two groups of papers on one strain differ twofold.",
+    "HONG, a cross-check: its 20.70% essential amino acids by dry weight is about the same as all the amino acids in the two Hoxha glucose samples, so FF171 sits with the high group. Its full table is in a supplement we have not read.",
+    "AMINO ACIDS, counted two ways: gmoser-2020 counts them without the water lost when they join into protein; wang-2023 appears to count them with it, since its casein comes to 101.9 g per 100 g. Do not compare the totals of the two papers directly.",
+    "REPEATED FIGURES: hoxha-2025 (4 L reactor, 48 h) and hoxha-2026-quality (1,300 L reactor) print the same eight essential amino acid shares for glucose-grown biomass, spreads included, though the totals differ (19.6 and 21.4%). Two separate cultures would not do that. The shares are on file once, from the first paper, so nothing is counted twice, but we cannot tell which culture they describe. They must not be quoted as two measurements.",
+    "HOXHA-2026-QUALITY, TABLE 1: the tyrosine row repeats the valine row in all three columns. The amino acid shares are rightly left out. The protein, fat, minerals and totals show no such sign and stay.",
+    "DISAGREEMENT, the same harvests: hoxha-2026-analogue gives crude protein of 61.4% (wine lees, unpublished data) and 45.4% (grape marc, from an earlier paper) for its biomass; hoxha-2026-quality gives 68.3 and 49.0% for biomass grown the same way at the same scale.",
+    "HOXHA-2025 MISQUOTES WANG: its text gives 37.9% for N. intermedia and 45.1% for A. oryzae. Wang's Table 1 has them the other way round, so 45.13% for N. intermedia is right.",
+    "LIMITING AMINO ACID, hoxha-2025/ni-limiting: kept. The paper names the pattern and says methionine is the one that missed it, which is what limiting means, though it does not use the word. Its glucose culture was grown once (n = 1). DISAGREEMENT: methionine is 1.31% of amino acids here, 1.75% in wang-2023 and 1.93% in karimi-2021; the requirement is 1.6%. Hoxha 2026 says no oxidation step was used, and without one methionine can read low. Tryptophan was not measured in any of the three, so it cannot be ruled out.",
+    "IRON: 69.17 (grape marc) and 36.84 mg/100 g (wine lees) come from the growth liquid, against 2.576 on glucose. Hoxha 2026, citing hoxha-2025, says under 9% of the iron was released in digestion on grape marc and 24 to 34% on wine lees. Do not promote this biomass as an iron source.",
+    "MEAT ANALOGUE PANEL: overall liking stays, with the caution, because people did rate the whole product on a stated scale. Off-flavor is rejected in all three sets. Smoky, soy-sauce and off-flavor scores did not differ between samples. Liking went with softer, lighter-coloured samples and a legume-like smell. Section 2.4 says the scale runs 0 to 5; the anchors in Table 2 run 1 to 5.",
+    "MEAT ANALOGUE TEXTURE: hardness is a direct peak force and agrees with how people rated it, so it stays. The cohesiveness and springiness printed beside it are implausible and rightly left out. Three repeats per sample.",
+    "GMOSER, 6.5% SPENT GRAIN: the samples held 0, 5, 10, 15 and 20%. The 6.5% is where the fitted line meets the soybean burger. Plain fermented bread, at the low end (66 N), already took more force than the hamburger (50 N) or Quorn (46 N).",
+    "GMOSER, MINERALS: the paper itself says minerals rose because dry matter was lost in fermentation. The mould did not make them.",
+    "GMOSER, LIMITING: the paper calls methionine limiting in the bread; rightly left out by the researcher.",
+    "HELLWIG: the shares are choices among three burgers and add to 99% for taste through rounding. The paper reports no test of whether the differences between burgers are real. Quorn is itself a fungus (Fusarium), so \"no N. intermedia\" is the right label for it.",
+    "FF171, IDENTITY: placed in N. intermedia by four genes, but the authors say the Pu-erh strains form their own group, clearly apart from the reference strains. Its protein figure may not hold for oncom strains. It is also covered by a patent whose inventors are among the authors.",
+    "FF171, MYCOTOXINS: the 11 are listed in the methods; results and detection limits are in a supplement (Table S3) we have not read. Seven authors work for DeePro Technology and one for Yunnan Pulis Biotechnology.",
+    "STRAINS, the reworded facts (gmoser-2020/strain, terp-2025/strain, fgsc-2613/strain) and hong-2026/mycotoxins agree with their sources on reading. Nothing is rejected for being a mismatch.",
+    "LADDER, composition: solid proof from mycelium grown on its own (hoxha-2026-quality, hong-2026, wang-2023, karimi-2021, hoxha-2025). The bread sets are marked as not counting.",
+    "LADDER, tested: proof rests on one study, hoxha-2026-analogue/balls, where dried biomass is 21.4% of the recipe and its main protein. Nobody ate that food. The two bread foods and the okara food do not count: each is a grain or soy by-product with mould grown through it, and no paper gives the share of mould.",
+    "LADDER, approved and on sale: no proof on file. Two Hoxha papers say the species is likely to be a novel food in the EU; that is the authors' reading and not a ruling. Oncom is an everyday food in Java, but no product or regulator's page is on file.",
+    "THIRD READINGS: the first two readings agreed on every number in wang-2023 and hoxha-2025 but not on the wording of some units (\"g/100 g dry mass\", \"% dw\", \"% total AA\"). A third blind reader copied both sources again. The units in the source files are the wording of two readings of three, and the third reading is the one kept in verify/.",
+    "STRAIN SOLD UNDER ANOTHER NAME: NRRL 2884 (ATCC 36935, FGSC 2685) was isolated from oncom. On 1 January 2027 the ATCC and FGSC pages still called it N. sitophila; two genome studies (terp-2025, maini-rekdal-2024-oncom) treat it as N. intermedia. Papers on \"N. sitophila NRRL 2884\" may belong here."
+  ]
+}

@@ -1,0 +1,40 @@
+{
+ "source": {
+  "id": "underoakfarm-2027",
+  "kind": "product_page",
+  "authors": "Under Oak Farm",
+  "year": 2027,
+  "title": "Dehydrated/Dried Golden (Yellow) Oyster Gourmet Mushrooms | Pleurotus citrinopileatus",
+  "venue": "Maker's product page, read 2027-01-01",
+  "doi": null,
+  "url": "https://underoakfarm.com/products/dried-golden-yellow-oyster-mushrooms-pleurotus-citrinopileatus",
+  "access": "full_text",
+  "read_at": "https://underoakfarm.com/products/dried-golden-yellow-oyster-mushrooms-pleurotus-citrinopileatus",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "underoakfarm-2027/dried",
+   "field": "product",
+   "value": "Dried golden oyster mushrooms, with no other ingredient",
+   "record": {
+    "company": "Under Oak Farm",
+    "product_type": "dried mushrooms",
+    "date_read": "2027-01-01"
+   },
+   "quote": "Ingredients: Dried Golden (Yellow) oyster mushrooms (Pleurotus citrinopileatus).",
+   "locator": "Product description, ingredients line"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Health claims on the page",
+   "why": "Not peer-reviewed, and out of scope"
+  },
+  {
+   "what": "Three B Inc. (Japan), boiled and powdered tamogitake",
+   "why": "The maker sells it, but its page gives no Latin name"
+  }
+ ]
+}

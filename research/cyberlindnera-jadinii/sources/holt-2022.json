@@ -1,0 +1,72 @@
+{
+ "source": {
+  "id": "holt-2022",
+  "kind": "journal",
+  "authors": "Holt DA, Aldrich CG",
+  "year": 2022,
+  "title": "Evaluation of Torula yeast as a protein source in extruded feline diets",
+  "venue": "Journal of Animal Science",
+  "doi": "10.1093/jas/skac327",
+  "url": "https://doi.org/10.1093/jas/skac327",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9733508/fullTextXML",
+  "funding": "Arbiom Inc., Durham, NC, USA (the maker of the yeast)"
+ },
+ "sets": [
+  {
+   "id": "holt-2022/composition",
+   "kind": "composition",
+   "material": "biomass_ingredient",
+   "basis": "dry_weight",
+   "locator": "Table 2, Torula yeast",
+   "record": {
+    "strain_or_product": "SylPro dried torula yeast, Arbiom",
+    "protein_method": "AOAC 990.03",
+    "nitrogen_factor": "not stated"
+   },
+   "rows": [
+    {
+     "key": "ash",
+     "value": 8.41,
+     "unit": "%",
+     "quote": "Ash, % | 8.09 | 5.67 | 8.06 | 8.41"
+    },
+    {
+     "key": "protein",
+     "value": 54.58,
+     "unit": "%",
+     "quote": "Crude protein, % | 70.66 | 50.45 | 47.74 | 54.58"
+    },
+    {
+     "key": "fat",
+     "value": 6.21,
+     "unit": "%",
+     "quote": "Acid-hydrolyzed fat, % | 15.02 | 4.71 | 2.44 | 6.21"
+    },
+    {
+     "key": "fibre",
+     "value": 18.42,
+     "unit": "%",
+     "quote": "Total dietary fiber, % | 6.49 | 15.30 | 17.71 | 18.42"
+    },
+    {
+     "key": "energy",
+     "value": 4846.7,
+     "unit": "kcal/kg",
+     "quote": "Gross energy, kcal/kg | 5852.92 | 4826.11 | 4720.30 | 4846.70"
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "rejected": [
+  {
+   "what": "Apparent digestibility in cats (Table 5)",
+   "why": "Measured in cats on a whole diet with 20 % torula yeast; not a rat or pig model and not the yeast alone."
+  },
+  {
+   "what": "Kibble hardness (Table 8)",
+   "why": "Dry cat food, mostly rice and chicken meal; not a food for people."
+  }
+ ]
+}

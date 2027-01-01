@@ -13,7 +13,7 @@ export const source = (s: Species, id: string) => s.sources.find((x) => x.id ===
 /* Some papers print PDCAAS out of 100 and most out of 1. Say which, so 36 never sits beside 0.76 as if it were larger. */
 export const unitOf = (r: Row) => (/^(none|not stated|n\/a|-|score|ratio)?$/i.test(r.unit) ? (["pdcaas", "diaas"].includes(r.key) && (r.value ?? 0) > 2 ? "of 100" : "") : plain(r.unit));
 /* One spelling for one unit. The basis is printed beside every value, so "dw", "DM" and "d.m." after the unit go. */
-export const plain = (u: string) => u.replace(/\s+(dry mass|dw sample|dw|DW|DM|dm|d\.m\.)$/, "").replace(/ 100 g(−1|-1)$/, "/100 g").replace(/µ/g, "μ").replace(/proteína/, "protein").replace(/^% (total AA|of total AA)$/, "% of total amino acids");
+export const plain = (u: string) => u.replace(/\s+(dry mass|dw sample|dw|DW|DM|dm|d\.m\.|d\.w\.|f\.w\.|of dry (matter|powder|mass|weight))$/, "").replace(/^%,?\s?w\/w$/, "%").replace(/^(\S+)·100 g[–−-]1$/, "$1/100 g").replace(/ 100 g(−1|-1)$/, "/100 g").replace(/µ/g, "μ").replace(/proteína/, "protein").replace(/^% (total AA|of total AA)$/, "% of total amino acids");
 /* How a protein-quality score was reached. A lab digestion is not a feeding trial, so it is never left unsaid. */
 export const how = (x: MSet) => { const m = String(x.record.digestibility_method ?? ""); return /in vitro/i.test(m) ? "in vitro" : !m || /not stated/i.test(m) ? "method not stated" : /\brats?\b/i.test(m) ? "measured in rats" : /human|ileostom|volunteer/i.test(m) ? "measured in people" : ""; };
 /* Regulator filings are allowed, but they are not peer review, so the page says which numbers rest on one. */
@@ -39,10 +39,10 @@ export const spread = (h: Hit, all: Hit[]) => {
   const v = (x: Hit) => x.row.value ?? x.row.min!, like = all.filter((x) => x.set.source === h.set.source && x.set.material === h.set.material && x.set.basis === h.set.basis && x.row.unit === h.row.unit && x.set.record.age_group === h.set.record.age_group).map(v), lo = Math.min(...like), hi = Math.max(...like);
   return like.length < 2 || lo === hi ? "" : `${v(h) === lo ? "the lowest" : v(h) === hi ? "the highest" : "one"} of ${like.length} results, ${lo} to ${hi}`;
 };
-/* Dry weight first. An ingredient measured only as sold is shown as that, never as dry. */
+/* Dry weight first. One measured only as sold or fresh is shown as that, never as dry. */
 /* A value that never says how protein was counted can't lead while another does. */
 const counted = (h: Hit) => !/^not stated/i.test(String(h.set.record.nitrogen_factor ?? "not stated"));
-export const protein = (s: Species) => { const dry = proteinDry(s).sort((a, b) => Number(peer(s, b.set.source)) - Number(peer(s, a.set.source)) || Number(counted(b)) - Number(counted(a))); return dry.length ? dry : hits(s, "composition", "protein", (x) => x.basis === "as_sold" && x.material === "biomass_ingredient"); };
+export const protein = (s: Species) => { const dry = proteinDry(s).sort((a, b) => Number(peer(s, b.set.source)) - Number(peer(s, a.set.source)) || Number(counted(b)) - Number(counted(a))); if (dry.length) return dry; const sold = hits(s, "composition", "protein", (x) => x.basis === "as_sold" && x.material === "biomass_ingredient"); return sold.length ? sold : hits(s, "composition", "protein", (x) => ["as_sold", "fresh_weight"].includes(x.basis) && x.material !== "test_product"); };
 export const proteinDry = (s: Species) => hits(s, "composition", "protein", (x) => x.basis === "dry_weight" && x.material !== "test_product");
 export const labels = (s: Species) => sets(s, "composition", (x) => x.rows.length >= 4).sort((a, b) => Number(!!row(b, "protein")) - Number(!!row(a, "protein"))); // a table without protein never leads
 

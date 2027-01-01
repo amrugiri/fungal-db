@@ -1,0 +1,36 @@
+{
+  "reader": "second reader (blind), claude-opus-5-6; facts and records re-read 2027-01-01 by a fresh reader",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8671487/fullTextXML",
+  "sets": {},
+  "facts": {
+    "sjamsuridzal-2021/old-tempeh": {
+      "found": true,
+      "value": "R. arrhizus and R. delemar were the species most commonly found in tempeh in Java in the 1960s–1970s, when starters grown on Hibiscus tiliaceus leaves were used",
+      "record": {
+        "form": "tempeh",
+        "process": "traditional tempeh fermentation with starter from Hibiscus tiliaceus leaves (usar)"
+      },
+      "quote": "As shown in Fig. 1, two species, R. arrhizus and R. delemar, were most commonly species found in tempeh in Java in the 1960s–1970s and in other regions in Indonesia before the 2000s.",
+      "agrees": true
+    },
+    "sjamsuridzal-2021/today": {
+      "found": true,
+      "value": "Rhizopus species other than R. microsporus are now rarely found in tempeh in Indonesia, where producers generally use commercial starters",
+      "record": {
+        "form": "tempeh",
+        "process": "fermentation with commercial tempeh starter containing only R. microsporus"
+      },
+      "quote": "These days, Rhizopus species other than R. microsporus are rarely found in tempeh in Indonesia.",
+      "agrees": true
+    },
+    "sjamsuridzal-2021/spores": {
+      "found": true,
+      "value": "Sporangiospores of R. arrhizus strains from tempeh, 3 days on 4% MEA: angular, globose, subglobose and irregular, striated, up to 8 µm in length",
+      "record": {
+        "structure": "sporangiospores"
+      },
+      "quote": "sporangiospores of R. arrhizus (UICC 10, UICC 36, UICC 85, UICC 116, UICC 119, UICC 135) are angular, globose, subglobose, and irregular, striated, up to 8 µm in length",
+      "agrees": true
+    }
+  }
+}

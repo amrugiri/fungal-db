@@ -1,0 +1,34 @@
+{
+  "reader": "second reader (blind), Claude; facts re-read by a fresh verifier, 2027-01-01",
+  "read_at": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11308680&rettype=xml",
+  "sets": {},
+  "facts": {
+    "liu-2024-ustiloxin/market-samples": {
+      "found": true,
+      "value": "Seven C. militaris fruiting body materials were sampled from various markets in China. The two ustiloxins (ustiloxin B and ustiloxin I) were detectable in all the samples, and the content of ustiloxin I was much higher than that of ustiloxin B.",
+      "record": {
+        "material": "fruiting body"
+      },
+      "quote": "In addition, seven C. militaris fruiting body materials were sampled from various markets in China, including Cordyceps markets in Yunnan, Shandong, Liaoning, Inner Mongolia and Jiangsu provinces. The two ustiloxins were detectable in all the samples, and the content of ustiloxin I was much higher than that of ustiloxin B in those samples (Fig. S3).",
+      "agrees": true
+    },
+    "liu-2024-ustiloxin/pupae-higher": {
+      "found": true,
+      "value": "In three strains, fruiting bodies cultivated on pupae (Antheraea pernyi) had significantly higher contents of the two ustiloxins than those cultivated on wheat medium.",
+      "quote": "The contents of the two ustiloxins in the fruiting bodies cultivated on pupae were significantly higher (P < 0.05) than those cultivated on wheat medium",
+      "record": {
+        "material": "fruiting_body"
+      },
+      "agrees": true
+    },
+    "liu-2024-ustiloxin/toxicity-open": {
+      "found": true,
+      "value": "The toxicity of ustiloxin I is not settled, and the authors say there is a need to eliminate ustiloxins from C. militaris fruiting bodies.",
+      "quote": "Though the daily intake of C. militaris is lower than that of rice, and the toxicity of ustiloxin I remains unsolved, there is certainly a need to eliminate the ustiloxins from C. militaris fruiting bodies",
+      "record": {
+        "material": "fruiting_body"
+      },
+      "agrees": true
+    }
+  }
+}

@@ -1,0 +1,144 @@
+{
+ "source": {
+  "id": "bandura-2021",
+  "kind": "journal",
+  "authors": "Bandura II, Kulyk AS, Makohon SV, Khareba OV, Khareba VV",
+  "year": 2021,
+  "title": "Influence of the substrate composition on the yield and nutritional value of the fruiting bodies of the edible mushrooms Pleurotus citrinopileatus and Cyclocybe aegerita",
+  "venue": "Plant Varieties Studying and Protection 17(2): 130-138",
+  "doi": "10.21498/2518-1017.17.2.2021.236519",
+  "url": "https://doi.org/10.21498/2518-1017.17.2.2021.236519",
+  "access": "full_text",
+  "read_at": "https://journal.sops.gov.ua/article/download/236519/235719",
+  "funding": null
+ },
+ "sets": [
+  {
+   "id": "bandura-2021/sc1",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 4, P. citrinopileatus, row SC 1",
+   "record": {
+    "strain_or_product": "P. citrinopileatus strain 2161 IVK, grown on substrate SC1: barley straw, husks, sunflower husk pellets, rapeseed, corn, chalk (30:40:70:20:20:1)",
+    "protein_method": "total nitrogen by the chloramine method according to Pochinok",
+    "nitrogen_factor": "4.38",
+    "note": "± in Table 4 is not explained; Tables 2 and 3 use the standard error, so it is not stored as a standard deviation"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 17.38,
+     "unit": "%",
+     "quote": "1 17.38b ± 2.60 1.41b ± 0.19 4.72b ± 0.61 67.38 ± 1.64 9.12a ± 1.42 10.33a ± 0.29"
+    },
+    {
+     "key": "fat",
+     "value": 1.41,
+     "unit": "%",
+     "quote": "1 17.38b ± 2.60 1.41b ± 0.19 4.72b ± 0.61 67.38 ± 1.64 9.12a ± 1.42 10.33a ± 0.29"
+    },
+    {
+     "key": "ash",
+     "value": 9.12,
+     "unit": "%",
+     "quote": "1 17.38b ± 2.60 1.41b ± 0.19 4.72b ± 0.61 67.38 ± 1.64 9.12a ± 1.42 10.33a ± 0.29"
+    }
+   ]
+  },
+  {
+   "id": "bandura-2021/sc2",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 4, P. citrinopileatus, row SC 2",
+   "record": {
+    "strain_or_product": "P. citrinopileatus strain 2161 IVK, grown on substrate SC2: barley straw, sunflower husk pellets, rapeseed, corn, chalk (40:90:20:25:1)",
+    "protein_method": "total nitrogen by the chloramine method according to Pochinok",
+    "nitrogen_factor": "4.38",
+    "note": "± in Table 4 is not explained; Tables 2 and 3 use the standard error, so it is not stored as a standard deviation"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 20.45,
+     "unit": "%",
+     "quote": "P. citrinopileatus 2 20.45ab ± 0.90 1.41b ± 0.05 3.12bc ± 0.95 64.90 ± 1.80 10.14a ± 1.19 8.87b ± 0.05"
+    },
+    {
+     "key": "fat",
+     "value": 1.41,
+     "unit": "%",
+     "quote": "P. citrinopileatus 2 20.45ab ± 0.90 1.41b ± 0.05 3.12bc ± 0.95 64.90 ± 1.80 10.14a ± 1.19 8.87b ± 0.05"
+    },
+    {
+     "key": "ash",
+     "value": 10.14,
+     "unit": "%",
+     "quote": "P. citrinopileatus 2 20.45ab ± 0.90 1.41b ± 0.05 3.12bc ± 0.95 64.90 ± 1.80 10.14a ± 1.19 8.87b ± 0.05"
+    }
+   ]
+  },
+  {
+   "id": "bandura-2021/sc3",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 4, P. citrinopileatus, row SC 3",
+   "record": {
+    "strain_or_product": "P. citrinopileatus strain 2161 IVK, grown on substrate SC3: husks, sunflower husk pellets, rapeseed, corn, chalk (60:110:20:30:1)",
+    "protein_method": "total nitrogen by the chloramine method according to Pochinok",
+    "nitrogen_factor": "4.38",
+    "note": "± in Table 4 is not explained; Tables 2 and 3 use the standard error, so it is not stored as a standard deviation"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 22.47,
+     "unit": "%",
+     "quote": "3 22.47a ± 0.19 1.63b ± 0.41 2.54c ± 0.54 65.90 ± 1.63 7.65a ± 0.26 8.22b ± 0.03"
+    },
+    {
+     "key": "fat",
+     "value": 1.63,
+     "unit": "%",
+     "quote": "3 22.47a ± 0.19 1.63b ± 0.41 2.54c ± 0.54 65.90 ± 1.63 7.65a ± 0.26 8.22b ± 0.03"
+    },
+    {
+     "key": "ash",
+     "value": 7.65,
+     "unit": "%",
+     "quote": "3 22.47a ± 0.19 1.63b ± 0.41 2.54c ± 0.54 65.90 ± 1.63 7.65a ± 0.26 8.22b ± 0.03"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "bandura-2021/strain",
+   "field": "strain",
+   "value": "Strain 2161 IVK, from the cap mushroom culture collection of the M. G. Kholodny Institute of Botany",
+   "record": {
+    "collection": "M. G. Kholodny Institute of Botany, IVK",
+    "number": "2161",
+    "used_for": "protein, fat and ash on three substrates"
+   },
+   "quote": "strains of P. citrinopileatus 2161 IVK and C. aegerita 2230 IVK, were obtained from the collection of cap mushrooms cultures of the M. G. Kholodny Institute of Botany",
+   "locator": "Materials and methods, p. 131"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Rows for Cyclocybe aegerita",
+   "why": "Another species"
+  },
+  {
+   "what": "Dry matter (%)",
+   "why": "Measured on fresh mushrooms; does not belong in the dry set and there is no key for it"
+  },
+  {
+   "what": "Endopolysaccharides and other polysaccharides",
+   "why": "No matching key"
+  }
+ ]
+}

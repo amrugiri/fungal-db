@@ -1,0 +1,54 @@
+{
+  "reader": "verifier, final blind reading, 2027-01-01",
+  "read_at": "https://www.frontiersin.org/journals/fungal-biology/articles/10.3389/ffunb.2026.1980635/xml",
+  "sets": {
+    "adetuwo-2026/range": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "isolate strain gunju (GenBank PX630179), first-flush fruiting bodies grown on Gmelina sawdust, oil palm pressed fibre or cassava peels; oven-dried powder that retains residual moisture",
+        "protein_method": "Kjeldahl (AOAC 984.13)",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": {
+        "moisture": {
+          "min": 20.25,
+          "max": 21.3,
+          "unit": "g/100 g",
+          "quote": "Residual moisture of the dried powder ranged from 20.25 to 21.30 g/100 g, ash from 6.10 to 7.10 g/100 g, protein from 11.10 to 11.32 g/100 g, fat from 9.20 to 10.95 g/100 g, carbohydrate from 33.40 to 36.52 g/100 g, and fibre from 15.90 to 17.10 g/100 g."
+        },
+        "ash": {
+          "min": 6.1,
+          "max": 7.1,
+          "unit": "g/100 g",
+          "quote": "Residual moisture of the dried powder ranged from 20.25 to 21.30 g/100 g, ash from 6.10 to 7.10 g/100 g, protein from 11.10 to 11.32 g/100 g, fat from 9.20 to 10.95 g/100 g, carbohydrate from 33.40 to 36.52 g/100 g, and fibre from 15.90 to 17.10 g/100 g."
+        },
+        "protein": {
+          "min": 11.1,
+          "max": 11.32,
+          "unit": "g/100 g",
+          "quote": "Residual moisture of the dried powder ranged from 20.25 to 21.30 g/100 g, ash from 6.10 to 7.10 g/100 g, protein from 11.10 to 11.32 g/100 g, fat from 9.20 to 10.95 g/100 g, carbohydrate from 33.40 to 36.52 g/100 g, and fibre from 15.90 to 17.10 g/100 g."
+        },
+        "fat": {
+          "min": 9.2,
+          "max": 10.95,
+          "unit": "g/100 g",
+          "quote": "Residual moisture of the dried powder ranged from 20.25 to 21.30 g/100 g, ash from 6.10 to 7.10 g/100 g, protein from 11.10 to 11.32 g/100 g, fat from 9.20 to 10.95 g/100 g, carbohydrate from 33.40 to 36.52 g/100 g, and fibre from 15.90 to 17.10 g/100 g."
+        },
+        "carbohydrate": {
+          "min": 33.4,
+          "max": 36.52,
+          "unit": "g/100 g",
+          "quote": "Residual moisture of the dried powder ranged from 20.25 to 21.30 g/100 g, ash from 6.10 to 7.10 g/100 g, protein from 11.10 to 11.32 g/100 g, fat from 9.20 to 10.95 g/100 g, carbohydrate from 33.40 to 36.52 g/100 g, and fibre from 15.90 to 17.10 g/100 g."
+        },
+        "fibre": {
+          "min": 15.9,
+          "max": 17.1,
+          "unit": "g/100 g",
+          "quote": "Residual moisture of the dried powder ranged from 20.25 to 21.30 g/100 g, ash from 6.10 to 7.10 g/100 g, protein from 11.10 to 11.32 g/100 g, fat from 9.20 to 10.95 g/100 g, carbohydrate from 33.40 to 36.52 g/100 g, and fibre from 15.90 to 17.10 g/100 g."
+        }
+      }
+    }
+  },
+  "facts": {}
+}

@@ -1,0 +1,66 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.frontiersin.org/articles/10.3389/fsufs.2023.1285883/full",
+  "sets": {
+    "gaertner-2024/liking-germany-sweden": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "“Balkan”-style vegan spread with torula yeast powder: 50 g spread powder blended with 25 g vegetable oil, 150 mL boiled water poured over under stirring, cooled to room temperature",
+        "panel_size": "50 from Germany, 48 from Sweden",
+        "panel_type": "consumers, 18–45 years, screened for a certain openness toward new and innovative foods; no information on the protein source given before this rating",
+        "scale_min": "1",
+        "scale_max": "9",
+        "scale_words": "1 = dislike very much, 5 = neither like nor dislike, 9 = like very much",
+        "comparison_samples": "“Leberwurst”-style spread with torula yeast; no control without torula yeast"
+      },
+      "rows": {
+        "overall_liking": {
+          "value": 6.4,
+          "unit": "points",
+          "quote": "The “Balkan”-type spread is rated significantly better in Germany and Sweden, with a mean score of 6.4, compared with Icelandic results with a score of 5.1."
+        }
+      }
+    },
+    "gaertner-2024/liking-iceland": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "“Balkan”-style vegan spread with torula yeast powder: 50 g spread powder blended with 25 g vegetable oil, 150 mL boiled water poured over under stirring, cooled to room temperature",
+        "panel_size": "25 from Iceland",
+        "panel_type": "consumers, 18–45 years, screened for a certain openness toward new and innovative foods; no information on the protein source given before this rating",
+        "scale_min": "1",
+        "scale_max": "9",
+        "scale_words": "1 = dislike very much, 5 = neither like nor dislike, 9 = like very much",
+        "comparison_samples": "“Leberwurst”-style spread with torula yeast; no control without torula yeast"
+      },
+      "rows": {
+        "overall_liking": {
+          "value": 5.1,
+          "unit": "points",
+          "quote": "The “Balkan”-type spread is rated significantly better in Germany and Sweden, with a mean score of 6.4, compared with Icelandic results with a score of 5.1."
+        }
+      }
+    }
+  },
+  "facts": {
+    "gaertner-2024/leberwurst": {
+      "found": true,
+      "value": "Vegan “Leberwurst”-style (liver sausage) spread powder with a base of pea protein, torula yeast powder (ARBIOM) and different flours, plus crushed TVP made of pea protein and torula yeast powder; share of yeast not printed; liking near 5 points (neither like nor dislike) in all three countries",
+      "quote": "The recipes of both powder–based vegan spreads were composed of the base of pea protein, torula yeast powder, and different flours which are mainly responsible for the texture of the produced spreads and to achieve the “high protein” claim. … In the case of the “Leberwurst”-style, spread crushed TVP, made up of pea protein and torula yeast powder, was added to the final recipe, as certain coarseness was expected for this product. … The savory “Leberwurst”-style spread was equally well-received by consumers across three countries and is scored near 5 points on the scale (neither like nor dislike), which means they have a neutral opinion about the product.",
+      "agrees": true
+    },
+    "gaertner-2024/balkan": {
+      "found": true,
+      "value": "Vegan “Balkan”-style spread powder, smoked/rich paprika flavour, with a base of pea protein, torula yeast powder (ARBIOM) and different flours; share of yeast not printed; mean liking 6.4 in Germany and Sweden, 5.1 in Iceland, 9-point scale",
+      "quote": "The recipes of both powder–based vegan spreads were composed of the base of pea protein, torula yeast powder, and different flours which are mainly responsible for the texture of the produced spreads and to achieve the “high protein” claim. … The “Balkan”-type spread is rated significantly better in Germany and Sweden, with a mean score of 6.4, compared with Icelandic results with a score of 5.1.",
+      "agrees": true
+    },
+    "gaertner-2024/mouthfeel": {
+      "found": true,
+      "value": "Open questions from the blind tasting: sandy and slimy characteristics were identified, in a passage on both spreads that says the “Balkan”-style product in particular can be optimized in seasoning and mouthfeel",
+      "quote": "The open questions from the blind tasting provide additional information about the optimization potential for both spread products. Essentially, the seasoning and the mouthfeel are characteristics, in which the “Balkan” - style product, in particular, can be optimized. Some consumers in all countries remark that the product tastes too spicy and in general too intense. In addition, sandy and slimy characteristics were identified.",
+      "agrees": true
+    }
+  }
+}

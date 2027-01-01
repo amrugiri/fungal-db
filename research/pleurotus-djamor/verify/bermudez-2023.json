@@ -1,0 +1,184 @@
+{
+  "reader": "verifier (blind second reading)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9858442/fullTextXML",
+  "sets": {
+    "bermudez-2023/texture-control": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Control beef patty, no mushroom powder (0.7% NaCl, 10% cold water); cooked samples from the cooking loss test, pieces 1 cm x 1 cm x 2.5 cm, storage day 0",
+        "instrument": "TA.XTplus texture analyzer, Stable Micro Systems",
+        "test_settings": "TPA, double compression to 60%, cylindrical probe with flat surface area of 19.85 cm2, 3.33 mm/s",
+        "comparison_samples": "Control, Pd5, Hs2, Hs5, Pd5-Hs2, Pd7.5-Hs2.5 beef patties"
+      },
+      "rows": {
+        "hardness": {
+          "value": 85,
+          "unit": "N",
+          "sd": 4,
+          "quote": "Hardness (N) | Control | 85 ± 4 b"
+        },
+        "springiness": {
+          "value": 0.78,
+          "unit": "mm",
+          "sd": 0.01,
+          "quote": "Springiness (mm) | Control | 0.78 ± 0.01 c"
+        },
+        "cohesiveness": {
+          "value": 0.6,
+          "unit": "none",
+          "sd": 0.01,
+          "quote": "Cohesiveness | Control | 0.60 ± 0.01 b,X"
+        },
+        "gumminess": {
+          "value": 51,
+          "unit": "N",
+          "sd": 2,
+          "quote": "Gumminess (N) | Control | 51 ± 2 c,d"
+        },
+        "chewiness": {
+          "value": 39.3,
+          "unit": "N ⋅mm",
+          "sd": 0.5,
+          "quote": "Chewiness (N ⋅mm) | Control | 39.3 ± 0.5 c"
+        }
+      }
+    },
+    "bermudez-2023/texture-pd5": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Beef patty with 5% of the meat replaced by Pleurotus djamor powder (Pd5); cooked samples from the cooking loss test, pieces 1 cm x 1 cm x 2.5 cm, storage day 0",
+        "instrument": "TA.XTplus texture analyzer, Stable Micro Systems",
+        "test_settings": "TPA, double compression to 60%, cylindrical probe with flat surface area of 19.85 cm2, 3.33 mm/s",
+        "comparison_samples": "Control, Pd5, Hs2, Hs5, Pd5-Hs2, Pd7.5-Hs2.5 beef patties"
+      },
+      "rows": {
+        "hardness": {
+          "value": 64,
+          "unit": "N",
+          "sd": 2,
+          "quote": "Hardness (N) | Pd5 | 64 ± 2 a"
+        },
+        "springiness": {
+          "value": 0.65,
+          "unit": "mm",
+          "sd": 0.04,
+          "quote": "Springiness (mm) | Pd5 | 0.65 ± 0.04 a,b"
+        },
+        "cohesiveness": {
+          "value": 0.44,
+          "unit": "none",
+          "sd": 0.05,
+          "quote": "Cohesiveness | Pd5 | 0.44 ± 0.05 a"
+        },
+        "gumminess": {
+          "value": 28,
+          "unit": "N",
+          "sd": 4,
+          "quote": "Gumminess (N) | Pd5 | 28 ± 4 a"
+        },
+        "chewiness": {
+          "value": 18,
+          "unit": "N ⋅mm",
+          "sd": 4,
+          "quote": "Chewiness (N ⋅mm) | Pd5 | 18 ± 4 a"
+        }
+      }
+    },
+    "bermudez-2023/sensory-control": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Control beef patty, no mushroom powder (0.7% NaCl, 10% cold water); visual aspect scored on raw patties, other attributes on patties cooked in a convection oven at 180 °C to an internal temperature of 70 °C",
+        "panel_size": "66",
+        "panel_type": "consumers (29–45 years old)",
+        "scale_min": "1",
+        "scale_max": "7",
+        "scale_words": "7-point hedonic scale: 7 highly acceptable, 4 acceptability limit, 1 highly not acceptable",
+        "comparison_samples": "Control, Pd5, Hs2, Hs5, Pd5-Hs2, Pd7.5-Hs2.5 beef patties"
+      },
+      "rows": {
+        "visual_aspect": {
+          "value": 5.9,
+          "unit": "out of 7",
+          "quote": "Visual aspect | Control 5.9 b"
+        },
+        "odor": {
+          "value": 5.4,
+          "unit": "out of 7",
+          "quote": "Odor | Control 5.4 b"
+        },
+        "texture": {
+          "value": 5.7,
+          "unit": "out of 7",
+          "quote": "Texture | Control 5.7 c"
+        },
+        "taste": {
+          "value": 6.0,
+          "unit": "out of 7",
+          "quote": "Taste | Control 6.0 c"
+        },
+        "overall_acceptability": {
+          "value": 5.7,
+          "unit": "out of 7",
+          "quote": "Overall acceptability | Control 5.7 c"
+        }
+      }
+    },
+    "bermudez-2023/sensory-pd5": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Beef patty with 5% of the meat replaced by Pleurotus djamor powder (Pd5); visual aspect scored on raw patties, other attributes on patties cooked in a convection oven at 180 °C to an internal temperature of 70 °C",
+        "panel_size": "66",
+        "panel_type": "consumers (29–45 years old)",
+        "scale_min": "1",
+        "scale_max": "7",
+        "scale_words": "7-point hedonic scale: 7 highly acceptable, 4 acceptability limit, 1 highly not acceptable",
+        "comparison_samples": "Control, Pd5, Hs2, Hs5, Pd5-Hs2, Pd7.5-Hs2.5 beef patties"
+      },
+      "rows": {
+        "visual_aspect": {
+          "value": 6.1,
+          "unit": "out of 7",
+          "quote": "Visual aspect | Pd5 6.1 b"
+        },
+        "odor": {
+          "value": 5.1,
+          "unit": "out of 7",
+          "quote": "Odor | Pd5 5.1 b"
+        },
+        "texture": {
+          "value": 5.6,
+          "unit": "out of 7",
+          "quote": "Texture | Pd5 5.6 b,c"
+        },
+        "taste": {
+          "value": 5.5,
+          "unit": "out of 7",
+          "quote": "Taste | Pd5 5.5 c"
+        },
+        "overall_acceptability": {
+          "value": 5.1,
+          "unit": "out of 7",
+          "quote": "Overall acceptability | Pd5 5.1 c"
+        }
+      }
+    }
+  },
+  "facts": {
+    "bermudez-2023/patty": {
+      "found": true,
+      "value": "Beef patty with 5% of the meat replaced by dried, milled P. djamor powder",
+      "record": {
+        "product_type": "beef patty",
+        "form_used": "mushrooms dried at 40 °C for 2–3 days and milled (section 2.1)",
+        "inclusion_level": "5% of the meat (Pd5)",
+        "main_result": "no sensory score significantly different from control; lower hardness (64 against 85 N at day 0); cooking loss 9.46% against 22.79% at the beginning of storage; TBARs 2.42 against 0.60 mg MDA/kg at the end of storage"
+      },
+      "quote": "only samples with 5% (Pd5) and 7.5% (Pd7.5-Hs2.5) of Pd presented significantly lower cooking losses (p < 0.05) than control samples (9.46% and 16.64% vs. 22.79% at the beginning of storage, respectively) … On the contrary, the pink oyster hardly modified sensorial properties, presenting similar values to control samples (p > 0.05).",
+      "agrees": true
+    }
+  }
+}

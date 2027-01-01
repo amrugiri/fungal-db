@@ -1,0 +1,153 @@
+{
+ "source": {
+  "id": "karimi-2021",
+  "kind": "journal",
+  "authors": "Karimi S, Mahboobi Soofiani N, Mahboubi A, Ferreira JA, Lundh T, Kiessling A, Taherzadeh MJ",
+  "year": 2021,
+  "title": "Evaluation of Nutritional Composition of Pure Filamentous Fungal Biomass as a Novel Ingredient for Fish Feed",
+  "venue": "Fermentation 7(3), 152",
+  "doi": "10.3390/fermentation7030152",
+  "url": "https://doi.org/10.3390/fermentation7030152",
+  "access": "full_text",
+  "read_at": "https://www.mdpi.com/2311-5637/7/3/152/pdf?version=1629123813",
+  "funding": "none: \"This research received no external funding\""
+ },
+ "sets": [
+  {
+   "id": "karimi-2021/amino-acids",
+   "kind": "amino_acids",
+   "material": "mycelium",
+   "basis": "dry_weight",
+   "locator": "Table 1, left half (g/kg dry biomass), third column R. oryzae; total_essential is the first Sum row (indispensable amino acids)",
+   "record": {
+    "strain_or_product": "R. oryzae CCUG 61147 (name as printed), shake flask, 72 h at 35 °C on a semi-synthetic glucose medium, oven-dried at 70 °C",
+    "hydrolysis_method": "SS-EN ISO 13903:2005, accredited laboratory (Eurofins)"
+   },
+   "rows": [
+    {
+     "key": "arginine",
+     "value": 18.1,
+     "unit": "g/kg",
+     "quote": "Arginine 25.3 33.9 18.1 38.2 32.0"
+    },
+    {
+     "key": "histidine",
+     "value": 9.0,
+     "unit": "g/kg",
+     "quote": "Histidine 8.79 13.2 9.0 15.9 11.5"
+    },
+    {
+     "key": "isoleucine",
+     "value": 16.3,
+     "unit": "g/kg",
+     "quote": "Isoleucine 14.7 21.5 16.3 25.0 19.9"
+    },
+    {
+     "key": "leucine",
+     "value": 25.4,
+     "unit": "g/kg",
+     "quote": "Leucine 24.4 37.0 25.4 44.5 31.9"
+    },
+    {
+     "key": "lysine",
+     "value": 25.3,
+     "unit": "g/kg",
+     "quote": "Lysine 27.1 40.2 25.3 46.4 26.6"
+    },
+    {
+     "key": "methionine",
+     "value": 6.7,
+     "unit": "g/kg",
+     "quote": "Methionine 5.8 9.1 6.7 16.3 6.2"
+    },
+    {
+     "key": "phenylalanine",
+     "value": 15.9,
+     "unit": "g/kg",
+     "quote": "Phenylalanine 14.7 20.7 15.9 24.3 21.7"
+    },
+    {
+     "key": "threonine",
+     "value": 16.1,
+     "unit": "g/kg",
+     "quote": "Threonine 16.9 24.3 16.1 25.6 17.7"
+    },
+    {
+     "key": "valine",
+     "value": 18.4,
+     "unit": "g/kg",
+     "quote": "Valine 18.6 27.2 18.4 30.0 20.8"
+    },
+    {
+     "key": "total_essential",
+     "value": 151.2,
+     "unit": "g/kg",
+     "quote": "Sum 156.3 227.1 151.2 266.2 188.3"
+    },
+    {
+     "key": "alanine",
+     "value": 23.6,
+     "unit": "g/kg",
+     "quote": "Alanine 26.0 32.6 23.6 39.7 19.0"
+    },
+    {
+     "key": "asparagine",
+     "value": 33.3,
+     "unit": "g/kg",
+     "quote": "Aspargine 32.9 48.4 33.3 57.7 49.0"
+    },
+    {
+     "key": "cysteine",
+     "value": 3.3,
+     "unit": "g/kg",
+     "quote": "Cysteine 3.6 6.3 3.3 5.1 0.5"
+    },
+    {
+     "key": "glutamine",
+     "value": 41.6,
+     "unit": "g/kg",
+     "quote": "Glutamine 51.0 68.9 41.6 77.3 77.0"
+    },
+    {
+     "key": "glycine",
+     "value": 15.1,
+     "unit": "g/kg",
+     "quote": "Glycine 16.3 26.1 15.1 48.0 18.1"
+    },
+    {
+     "key": "proline",
+     "value": 9.75,
+     "unit": "g/kg",
+     "quote": "Proline 14.5 18.1 9.75 28.3 21.6"
+    },
+    {
+     "key": "serine",
+     "value": 15.1,
+     "unit": "g/kg",
+     "quote": "Serine 16.5 23.3 15.1 24.5 21.8"
+    },
+    {
+     "key": "tyrosine",
+     "value": 15.3,
+     "unit": "g/kg",
+     "quote": "Tyrosine 14.3 19.5 15.3 19.0 14.6"
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "rejected": [
+  {
+   "what": "Crude protein 50.6%, crude fat 17.2%",
+   "why": "Printed beside 93.6% dry matter with no word on whether they are per dry or per oven-dried weight."
+  },
+  {
+   "what": "Table 3 minerals, g/kg",
+   "why": "No basis printed."
+  },
+  {
+   "what": "Fish requirement column",
+   "why": "For fish feed, not for people."
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+  "reader": "second reader (blind), claude-opus-5-6; facts and records re-read 2027-01-01 by a fresh reader",
+  "read_at": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-21.xml?part=173&section=173.130",
+  "sets": {},
+  "facts": {
+    "us-cfr-173-130/enzyme": {
+      "found": true,
+      "value": "Carbohydrase from Rhizopus oryzae may be safely used to produce dextrose from starch under prescribed conditions, one being that the process completely removes the organism from the enzyme product",
+      "record": {
+        "jurisdiction": "United States",
+        "identifier": "21 CFR 173.130",
+        "date": "not stated in the section; edition of 2026-12-01 read",
+        "outcome_words": "may be safely used in the production of dextrose from starch",
+        "strain_or_product": "carbohydrase derived from Rhizopus oryzae; the strain must be nonpathogenic and nontoxic, no strain number given"
+      },
+      "quote": "Carbohydrase from Rhizopus oryzae may be safely used in the production of dextrose from starch in accordance with the following prescribed conditions: … (d) The carbohydrase is produced by a process which completely removes the organism Rhizopus oryzae from the carbohydrase product.",
+      "agrees": true
+    }
+  }
+}

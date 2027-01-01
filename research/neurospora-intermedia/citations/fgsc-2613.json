@@ -1,0 +1,18 @@
+{
+  "id": "fgsc-2613",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Opened https://www.fgsc.net/strain_detail.php?id=3316 (HTTP 200). It is the exact strain: \"Strain: Neurospora intermedia\", FGSC #2613, \"Reporting Genes: N. intermedia wild type\", Species: intermedia, Alternate Strain Number: ATCC #14151, Depositor: ATCC, Mating Type: A. This agrees with the fact fgsc-2613/strain.",
+    "The page shows no publication or revision date. The source year 2027 is the date of reading, not a publication year; nothing on the page contradicts it.",
+    "Catalogue page, not a peer-reviewed publication. Crossref does not apply (no DOI).",
+    "The page has a separate \"Allele: 14151\" field, which is the ATCC number repeated; the source file does not use it."
+  ]
+}

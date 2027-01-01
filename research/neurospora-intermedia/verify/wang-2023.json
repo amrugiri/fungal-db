@@ -1,0 +1,161 @@
+{
+  "reader": "rows, material and basis: the earlier blind reading; facts and set records: read again, not blind, by a fresh last reader (claude-opus-5-6) on 2027-01-01",
+  "read_at": "https://research.chalmers.se/publication/536651/file/536651_Fulltext.pdf",
+  "sets": {
+    "wang-2023/total-amino-acids": {
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "N. intermedia CBS 131.92, 24 h at 35 °C in a 4 L bubble column on 30 g/l glucose and 5 g/l yeast extract, washed, hand-squeezed, minced, freeze-dried, milled",
+        "hydrolysis_method": "about 50 mg of sample, 4 ml of 12 M HCl and 4 ml of water, 110 °C, 24 h, under nitrogen, LC/MS; tryptophan not measured; asparagine and glutamine measured with aspartic and glutamic acid"
+      },
+      "rows": {
+        "total": {
+          "value": 45.13,
+          "unit": "g/100 g dry mass",
+          "sd": 0.66,
+          "quote": "Total amino acid (g/100 g dry mass) … 45.13 ± 0.66e"
+        }
+      }
+    },
+    "wang-2023/amino-acid-profile": {
+      "material": "mycelium",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "N. intermedia CBS 131.92, 24 h at 35 °C in a 4 L bubble column on 30 g/l glucose and 5 g/l yeast extract, washed, hand-squeezed, minced, freeze-dried, milled",
+        "hydrolysis_method": "about 50 mg of sample, 4 ml of 12 M HCl and 4 ml of water, 110 °C, 24 h, under nitrogen, LC/MS; tryptophan not measured; asparagine and glutamine measured with aspartic and glutamic acid"
+      },
+      "rows": {
+        "histidine": {
+          "value": 3.29,
+          "unit": "% of total AA",
+          "sd": 0.01,
+          "quote": "Histidine … 3.29 ± 0.01e"
+        },
+        "leucine": {
+          "value": 7.23,
+          "unit": "% of total AA",
+          "sd": 0.12,
+          "quote": "Leucine … 7.23 ± 0.12e"
+        },
+        "isoleucine": {
+          "value": 4.96,
+          "unit": "% of total AA",
+          "sd": 0.16,
+          "quote": "Isoleucine … 4.96 ± 0.16c"
+        },
+        "lysine": {
+          "value": 9.77,
+          "unit": "% of total AA",
+          "sd": 0.01,
+          "quote": "Lysine … 9.77 ± 0.01c"
+        },
+        "methionine": {
+          "value": 1.75,
+          "unit": "% of total AA",
+          "sd": 0.27,
+          "quote": "Methionine … 1.75 ± 0.27abc"
+        },
+        "phenylalanine": {
+          "value": 4.25,
+          "unit": "% of total AA",
+          "sd": 0.01,
+          "quote": "Phenylalanine … 4.25 ± 0.01abcd"
+        },
+        "threonine": {
+          "value": 5.19,
+          "unit": "% of total AA",
+          "sd": 0.18,
+          "quote": "Threonine … 5.19 ± 0.18c"
+        },
+        "valine": {
+          "value": 5.46,
+          "unit": "% of total AA",
+          "sd": 0.15,
+          "quote": "Valine … 5.46 ± 0.15bcd"
+        },
+        "total_essential": {
+          "value": 41.9,
+          "unit": "% of total AA",
+          "sd": 0.93,
+          "quote": "%EAA … 41.90 ± 0.93ef"
+        },
+        "glycine": {
+          "value": 5.38,
+          "unit": "% of total AA",
+          "sd": 0.02,
+          "quote": "Glycine … 5.38 ± 0.02"
+        },
+        "alanine": {
+          "value": 7.79,
+          "unit": "% of total AA",
+          "sd": 0.2,
+          "quote": "Alanine … 7.79 ± 0.20"
+        },
+        "arginine": {
+          "value": 6.96,
+          "unit": "% of total AA",
+          "sd": 0.24,
+          "quote": "Arginine … 6.96 ± 0.24"
+        },
+        "cysteine": {
+          "value": 0.5,
+          "unit": "% of total AA",
+          "sd": 0.35,
+          "quote": "Cysteine … 0.5 ± 0.35"
+        },
+        "glutamic_acid": {
+          "value": 12.72,
+          "unit": "% of total AA",
+          "sd": 0.21,
+          "quote": "Glutamic acid … 12.72 ± 0.21"
+        },
+        "aspartic_acid": {
+          "value": 9.89,
+          "unit": "% of total AA",
+          "sd": 0.06,
+          "quote": "Aspartic acid … 9.89 ± 0.06"
+        },
+        "proline": {
+          "value": 4.4,
+          "unit": "% of total AA",
+          "sd": 0.13,
+          "quote": "Proline … 4.4 ± 0.13"
+        },
+        "serine": {
+          "value": 4.96,
+          "unit": "% of total AA",
+          "sd": 0.11,
+          "quote": "Serine … 4.96 ± 0.11"
+        },
+        "tyrosine": {
+          "value": 5.49,
+          "unit": "% of total AA",
+          "sd": 0.4,
+          "quote": "Tyrosine … 5.49 ± 0.40"
+        }
+      }
+    },
+    "wang-2023/accessibility": {
+      "material": "mycelium",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "N. intermedia CBS 131.92, 24 h at 35 °C in a 4 L bubble column on 30 g/l glucose and 5 g/l yeast extract, washed, hand-squeezed, minced, freeze-dried, milled",
+        "reference_pattern": "none; amino acid accessibility, not a score",
+        "age_group": "not stated",
+        "digestibility_method": "in vitro: static INFOGEST digestion with pancreatin and salivary amylase cut ten-fold, then amino acids passing a 0.22 μm filter, less the digestion blank, as a share of the starting total",
+        "subjects": "none (in vitro, n = 3)",
+        "funding": "FORMAS Swedish Research Council (2021-02458)"
+      },
+      "rows": {
+        "digestibility": {
+          "value": 81.79,
+          "unit": "%",
+          "sd": 5.33,
+          "quote": "Neurospora intermedia … Accessible total amino acid (%) … 81.79 ± 5.33b"
+        }
+      }
+    }
+  },
+  "facts": {}
+}

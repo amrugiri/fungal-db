@@ -1,0 +1,19 @@
+{
+  "id": "kour-2024",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": true,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "DOI difference: the first page of the PDF prints \"https://doi.org/10.36036/MR.32.1.2023.132825\", but the record's DOI is 10.36036/mr.33.1.2024.149839. The printed DOI resolves (Crossref and doi.org) to a different article, article 132825 on epubs.icar.org.in: \"Bioprospecting of selected wild mushrooms from the tribal zone of North-west Himalaya, India\" (Crossref authors Tapwal, Sharma, Sharma, Negi; issued 2023-08-01). It is not this paper. It looks like a printing error on the PDF's first page.",
+    "The record's DOI 10.36036/mr.33.1.2024.149839 resolves in Crossref and at doi.org to https://epubs.icar.org.in/index.php/MR/article/view/149839. Title matches exactly, Mushroom Research 33(1):55-61, issued 2024-07-31 in Crossref (landing page says 2024/08/02), so the year 2024 matches. The PDF at .../download/149839/55257 carries the same title, volume, issue, pages and year.",
+    "First author: Crossref lists 'Pavleen, Kour' (family name 'Pavleen', given name 'Kour'); the PDF and landing page print 'Kour Pavleen' and the running head 'KOUR PAVLEEN'. The record's 'Kour P' agrees with the running head; name order is ambiguous in the source.",
+    "Full author list matches: 5 authors, same order (Kour, Gupta M, Gupta S, Manoj, Sharma).",
+    "No update-to or updated-by in Crossref; filter=updates:<doi> returned 0 results."
+  ]
+}

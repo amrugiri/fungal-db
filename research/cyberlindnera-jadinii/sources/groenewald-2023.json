@@ -1,0 +1,47 @@
+{
+ "source": {
+  "id": "groenewald-2023",
+  "kind": "journal",
+  "authors": "Groenewald M, Hittinger CT, Bensch K, Opulente DA, Shen XX, Li Y, Liu C, LaBella AL, Zhou X, Limtong S, et al.",
+  "year": 2023,
+  "title": "A genome-informed higher rank classification of the biotechnologically important fungal subphylum Saccharomycotina",
+  "venue": "Studies in Mycology",
+  "doi": "10.3114/sim.2023.105.01",
+  "url": "https://doi.org/10.3114/sim.2023.105.01",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11182611/fullTextXML",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "groenewald-2023/order",
+   "field": "lineage",
+   "value": "Phaffomycetales",
+   "record": {
+    "rank": "order"
+   },
+   "quote": "Genera included in the Phaffomycetales based on this study: Barnettozyma, Cyberlindnera, Phaffomyces, Starmera, Wickerhamomyces.",
+   "locator": "Taxonomy, Phaffomycetales"
+  },
+  {
+   "id": "groenewald-2023/class",
+   "field": "lineage",
+   "value": "Saccharomycetes",
+   "record": {
+    "rank": "class"
+   },
+   "quote": "Included orders: Ascoideales, Phaffomycetales, Saccharomycetales, Saccharomycodales.",
+   "locator": "Taxonomy, Saccharomycetes"
+  },
+  {
+   "id": "groenewald-2023/name",
+   "field": "synonym",
+   "value": "Candida utilis, the name of its asexual form",
+   "record": {},
+   "quote": "Cyberlindnera jadinii (asexual morph Candida utilis) is a well-known fodder yeast and industrial producer of single-cell protein (SCP)",
+   "locator": "Taxonomy, Phaffomycetales, biotechnological relevance"
+  }
+ ],
+ "rejected": []
+}

@@ -1,0 +1,17 @@
+{
+  "reader": "verifier, final blind reading, 2027-01-01",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6392821/fullTextXML",
+  "sets": {},
+  "facts": {
+    "chen-2019-volvariella/shelf-life": {
+      "found": true,
+      "value": "Egg-stage fruiting bodies bought from a grower, precooled at 15 ± 1 °C for 2 h, held 12 h in paper with or without 1-MCP, then kept in 0.02 mm polyethylene bags at 15 ± 1 °C. Untreated (control) mushrooms appeared to shrink, browned at the bottom and had an unpleasant odor after 3 days, and had completely lost edible value after 4 days. The authors say the best 1-MCP dose (0.75 μl/L) gave 8 days of storage, 4 days longer than the control; the discussion says from 2–3 days to 8 days.",
+      "record": {
+        "form": "harvested egg-stage fruiting bodies",
+        "process": "postharvest storage at 15 ± 1 °C in polyethylene bags, control without 1-MCP"
+      },
+      "quote": "After 3 days of storage, the control mushrooms appeared to shrink, showed browning at the bottom, and had an unpleasant odor. After 4 days, control mushrooms completely lost edible value, with rotting odor and dark brown discoloration.",
+      "agrees": true
+    }
+  }
+}

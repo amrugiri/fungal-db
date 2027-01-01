@@ -1,0 +1,142 @@
+{
+ "source": {
+  "id": "castaneda-2026",
+  "kind": "journal",
+  "authors": "Castaneda LAF, Lu J, Auer J, Hansson H, Kravchenko O, Pokorna S, Tuccillo F, Zehnder-Wyss O, Edelmann M, Katina K, Nyström L, Zamaratskaia G, Langton M",
+  "year": 2026,
+  "title": "Changes in the nutritional profile, anti-nutrients, microstructure, and in vitro digestibility of faba bean–oat tempeh during pre-treatment and fermentation",
+  "venue": "Food Chemistry 513, 149050",
+  "doi": "10.1016/j.foodchem.2026.149050",
+  "url": "https://doi.org/10.1016/j.foodchem.2026.149050",
+  "access": "full_text",
+  "read_at": "https://www.research-collection.ethz.ch/bitstreams/162826f3-03e1-4722-8319-f1173f660851/download",
+  "funding": "Trees and Crops for the Future (TC4F), SLU, Swedish Government; PAN SWEDEN (2020-02843); HealthFerm, European Union Horizon Europe No. 101060247 and Swiss SERI No. 22.00210"
+ },
+ "sets": [
+  {
+   "id": "castaneda-2026/faba-tempeh",
+   "kind": "composition",
+   "material": "test_product",
+   "basis": "dry_weight",
+   "locator": "Table 1, column T1; starch is the ∑Starch row, fibre the ∑DF row (values are LS mean ± standard error, so no standard deviation is recorded)",
+   "record": {
+    "strain_or_product": "tempeh of 100% dehulled faba bean, fermented 40 h at 30 °C with R. oryzae starter (TopCultures, Belgium), no lactic acid bacteria (T1)",
+    "protein_method": "Kjeldahl, AOAC 978.04",
+    "nitrogen_factor": "5.4"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 44.5,
+     "unit": "g/100 g",
+     "quote": "Protein … T1 44.5a ± 1.7"
+    },
+    {
+     "key": "fat",
+     "value": 2.5,
+     "unit": "g/100 g",
+     "quote": "Fat … T1 2.5cd ± 0.6"
+    },
+    {
+     "key": "starch",
+     "value": 21.7,
+     "unit": "g/100 g",
+     "quote": "∑Starch … T1 21.7e ± 1.0"
+    },
+    {
+     "key": "fibre",
+     "value": 16.6,
+     "unit": "g/100 g",
+     "quote": "∑DF … T1 16.6cd ± 0.6"
+    },
+    {
+     "key": "ash",
+     "value": 1.3,
+     "unit": "g/100 g",
+     "quote": "Ash … T1 1.3c ± 0.1"
+    }
+   ]
+  },
+  {
+   "id": "castaneda-2026/faba-oat-tempeh",
+   "kind": "composition",
+   "material": "test_product",
+   "basis": "dry_weight",
+   "locator": "Table 1, column T3; starch is the ∑Starch row, fibre the ∑DF row (values are LS mean ± standard error, so no standard deviation is recorded)",
+   "record": {
+    "strain_or_product": "tempeh of 85% faba bean and 15% whole-grain oat, fermented 40 h at 30 °C with R. oryzae starter (TopCultures, Belgium), no lactic acid bacteria (T3)",
+    "protein_method": "Kjeldahl, AOAC 978.04",
+    "nitrogen_factor": "5.4"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 40.5,
+     "unit": "g/100 g",
+     "quote": "Protein … T3 40.5bc ± 2.5"
+    },
+    {
+     "key": "fat",
+     "value": 4.8,
+     "unit": "g/100 g",
+     "quote": "Fat … T3 4.8a ± 0.1"
+    },
+    {
+     "key": "starch",
+     "value": 28.9,
+     "unit": "g/100 g",
+     "quote": "∑Starch … T3 28.9de ± 1.7"
+    },
+    {
+     "key": "fibre",
+     "value": 16.7,
+     "unit": "g/100 g",
+     "quote": "∑DF … T3 16.7cd ± 0.6"
+    },
+    {
+     "key": "ash",
+     "value": 1.1,
+     "unit": "g/100 g",
+     "quote": "Ash … T3 1.1cd ± 0.0"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "castaneda-2026/current-name",
+   "field": "synonym",
+   "value": "Rhizopus oryzae",
+   "record": {},
+   "quote": "Powdered Rhizopus oryzae (current name Rhizopus arrhizus) for solid-state fermentation was purchased from TopCultures (Zoersel, Belgium).",
+   "locator": "Section 2.1"
+  },
+  {
+   "id": "castaneda-2026/study",
+   "field": "analogue_study",
+   "value": "Tempeh was made from faba bean, and from faba bean with oat, using an R. oryzae starter",
+   "record": {
+    "product_type": "tempeh",
+    "form_used": "starter powder grown through the boiled beans",
+    "inclusion_level": "not stated",
+    "main_result": "Faba bean tempeh held 44.5 g protein per 100 g dry matter; the same beans after boiling, before fermentation, held 37.4"
+   },
+   "quote": "For instance, faba bean tempeh (T1) reached 44.5 g/100 g DM … Protein … B1 37.4bc ± 3.4 … T1 44.5a ± 1.7",
+   "locator": "Section 3.1, and Table 1 for the boiled beans (B1)"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Moisture 9.3-11.4",
+   "why": "Moisture of the freeze-dried powder, not of the tempeh."
+  },
+  {
+   "what": "Degree of hydrolysis after simulated digestion",
+   "why": "Only drawn in a figure, and a count of cut bonds, not protein digestibility."
+  },
+  {
+   "what": "Free amino acids",
+   "why": "Shown as a heat map, and free amino acids only, not a full profile."
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "source": {
+  "id": "samakradhamrongthai-2024",
+  "kind": "journal",
+  "authors": "Sukeaw Samakradhamrongthai R, Jannu T, Tongboonchu T, Sangpimpa W, Srichan P, Sangsee O, Renaldi G, Detarun P",
+  "year": 2024,
+  "title": "Alternative protein sources from selected legumes and mushrooms in the development of high-protein instant soup for the elderly",
+  "venue": "Heliyon 10(16): e35810",
+  "doi": "10.1016/j.heliyon.2024.e35810",
+  "url": "https://doi.org/10.1016/j.heliyon.2024.e35810",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11365409/fullTextXML",
+  "funding": "National Science, Research and Innovation Fund (NSRF) and Prince of Songkla University, Thailand (AGR6505031M and AGR6505031d)"
+ },
+ "sets": [
+  {
+   "id": "samakradhamrongthai-2024/straw",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "fresh_weight",
+   "locator": "Table 1, column Straw",
+   "record": {
+    "strain_or_product": "straw mushrooms bought from a Thai wholesaler, growth stage not stated",
+    "protein_method": "Kjeldahl (AOAC 992.23)",
+    "nitrogen_factor": "not stated"
+   },
+   "rows": [
+    {
+     "key": "energy",
+     "value": 31.03,
+     "unit": "kcal/100 g",
+     "sd": 0.29,
+     "quote": "Total EnergyNS (Kcal/100g) | 335.17 ± 5.17 | 335.04 ± 5.17 | 32.30 ± 0.44b | 31.03 ± 0.29b | 55.07 ± 1.05a"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 4.22,
+     "unit": "g/100 g",
+     "sd": 0.03,
+     "quote": "CarbohydrateNS (g/100g) | 65.48 ± 1.22 | 62.85 ± 2.31 | 5.31 ± 0.03b | 4.22 ± 0.03c | 8.88 ± 0.36a"
+    },
+    {
+     "key": "protein",
+     "value": 3.4,
+     "unit": "g/100 g",
+     "sd": 0.31,
+     "quote": "Protein (g/100g) | 16.71 ± 1.13B | 19.13 ± 0.48A | 2.77 ± 0.09b | 3.40 ± 0.31b | 4.65 ± 0.61a"
+    },
+    {
+     "key": "fat",
+     "value": 0.06,
+     "unit": "g/100 g",
+     "sd": 0.01,
+     "quote": "FatNS (g/100g) | 0.78 ± 0.12 | 0.67 ± 0.08 | ND | 0.06 ± 0.01a | 0.06 ± 0.01a"
+    },
+    {
+     "key": "fibre",
+     "value": 0.62,
+     "unit": "g/100 g",
+     "sd": 0.04,
+     "quote": "Crude Fiber (g/100g) | 6.74 ± 0.30A | 4.70 ± 0.42B | 0.71 ± 0.01b | 0.62 ± 0.04c | 0.84 ± 0.05a"
+    },
+    {
+     "key": "ash",
+     "value": 1.07,
+     "unit": "g/100 g",
+     "sd": 0.08,
+     "quote": "AshNS (g/100g) | 3.71 ± 0.23 | 3.90 ± 0.12 | 0.75 ± 0.08b | 1.07 ± 0.08a | 1.11 ± 0.19a"
+    },
+    {
+     "key": "moisture",
+     "value": 91.31,
+     "unit": "g/100 g",
+     "sd": 0.61,
+     "quote": "MoistureNS (g/100g) | 13.32 ± 0.82 | 13.17 ± 0.75 | 91.17 ± 0.16a | 91.31 ± 0.61a | 85.28 ± 0.93b"
+    },
+    {
+     "key": "calcium",
+     "value": 599.11,
+     "unit": "mg/kg",
+     "sd": 1.35,
+     "quote": "Calcium (mg/kg) | 1529.19 ± 100.45B | 2308.65 ± 113.07A | 640.19 ± 0.8b | 599.11 ± 1.35c | 743.89 ± 0.66a"
+    },
+    {
+     "key": "iron",
+     "value": 5.67,
+     "unit": "mg/kg",
+     "sd": 0.38,
+     "quote": "IronNS (mg/kg) | 38.14 ± 1.52 | 40.84 ± 2.42 | 7.31 ± 0.05b | 5.67 ± 0.38b | 40.10 ± 2.15a"
+    },
+    {
+     "key": "zinc",
+     "value": 7.34,
+     "unit": "mg/kg",
+     "sd": 0.19,
+     "quote": "ZincNS (mg/kg) | 15.99 ± 1.65 | 18.06 ± 1.07 | 3.87 ± 0.03c | 7.34 ± 0.19b | 26.23 ± 0.78a"
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "rejected": [
+  {
+   "what": "The instant soup as a food made with this species",
+   "why": "The soup used oyster and split-gill mushrooms. Straw mushroom was analysed but left out of the recipe."
+  }
+ ]
+}

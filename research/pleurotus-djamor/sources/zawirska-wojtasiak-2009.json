@@ -1,0 +1,164 @@
+{
+ "source": {
+  "id": "zawirska-wojtasiak-2009",
+  "kind": "journal",
+  "authors": "Zawirska-Wojtasiak R, Siwulski M, Mildner-Szkudlarz S, Wąsowicz E",
+  "year": 2009,
+  "title": "Studies on the aroma of different species and strains of Pleurotus measured by GC/MS, sensory analysis and electronic nose",
+  "venue": "Acta Scientiarum Polonorum, Technologia Alimentaria 8(1): 47–61",
+  "doi": null,
+  "url": "https://www.food.actapol.net/pub/5_1_2009.pdf",
+  "access": "full_text",
+  "read_at": "http://www.food.actapol.net/pub/5_1_2009.pdf",
+  "funding": null
+ },
+ "sets": [
+  {
+   "id": "zawirska-wojtasiak-2009/protein-e1",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 2, row E1, last strain column (P. djamor B62)",
+   "record": {
+    "strain_or_product": "strain B62, grown on wheat straw (experiment E1)",
+    "protein_method": "Kjeldahl, nitrogen × 4.38",
+    "nitrogen_factor": "4.38"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 23.2,
+     "unit": "g·100 g-1 d.m.",
+     "quote": "E1 14.9 15.4 15.8 19.3 18.9 23.2 17.9 a"
+    }
+   ]
+  },
+  {
+   "id": "zawirska-wojtasiak-2009/volatiles-e1",
+   "kind": "taste_compounds",
+   "material": "fruiting_body",
+   "basis": "fresh_weight",
+   "locator": "Table 5, strain B62, row E1; keys follow the column names (3-octanone, 3-octanol, 1-octen-3-ol)",
+   "record": {
+    "method": "microdistillation-extraction of 75 g fresh mushroom and gas chromatography, pentadecane as internal standard",
+    "strain_or_product": "strain B62, grown on wheat straw (experiment E1)"
+   },
+   "rows": [
+    {
+     "key": "3_octanone",
+     "value": 0.32,
+     "unit": "mg·100 g-1 f.w.",
+     "quote": "E1 0.32 0.19 1.76 98.4/1.6"
+    },
+    {
+     "key": "3_octanol",
+     "value": 0.19,
+     "unit": "mg·100 g-1 f.w.",
+     "quote": "E1 0.32 0.19 1.76 98.4/1.6"
+    },
+    {
+     "key": "1_octen_3_ol",
+     "value": 1.76,
+     "unit": "mg·100 g-1 f.w.",
+     "quote": "E1 0.32 0.19 1.76 98.4/1.6"
+    }
+   ]
+  },
+  {
+   "id": "zawirska-wojtasiak-2009/protein-e2",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 2, row E2, last strain column (P. djamor B62)",
+   "record": {
+    "strain_or_product": "strain B62, grown on wheat straw (experiment E2)",
+    "protein_method": "Kjeldahl, nitrogen × 4.38",
+    "nitrogen_factor": "4.38"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 24.0,
+     "unit": "g·100 g-1 d.m.",
+     "quote": "E2 15.2 15.6 15.2 19.7 19.0 24.0 18.1 a"
+    }
+   ]
+  },
+  {
+   "id": "zawirska-wojtasiak-2009/volatiles-e2",
+   "kind": "taste_compounds",
+   "material": "fruiting_body",
+   "basis": "fresh_weight",
+   "locator": "Table 5, strain B62, row E2; keys follow the column names (3-octanone, 3-octanol, 1-octen-3-ol)",
+   "record": {
+    "method": "microdistillation-extraction of 75 g fresh mushroom and gas chromatography, pentadecane as internal standard",
+    "strain_or_product": "strain B62, grown on wheat straw (experiment E2)"
+   },
+   "rows": [
+    {
+     "key": "3_octanone",
+     "value": 0.19,
+     "unit": "mg·100 g-1 f.w.",
+     "quote": "E2 0.19 0.14 1.76 98.1/1.9"
+    },
+    {
+     "key": "3_octanol",
+     "value": 0.14,
+     "unit": "mg·100 g-1 f.w.",
+     "quote": "E2 0.19 0.14 1.76 98.1/1.9"
+    },
+    {
+     "key": "1_octen_3_ol",
+     "value": 1.76,
+     "unit": "mg·100 g-1 f.w.",
+     "quote": "E2 0.19 0.14 1.76 98.1/1.9"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "zawirska-wojtasiak-2009/firm-flesh",
+   "field": "texture_note",
+   "value": "The flesh of the cap and stem is considerably hard",
+   "record": {
+    "material": "fruiting_body",
+    "how_judged": "the authors' description of fresh mushrooms; no instrument or panel named"
+   },
+   "quote": "The highest dry matter content was found in carpophores of P. djamor, which\nwere characterized by a considerable hardness of the parenchyma of the pileus and the\nstem",
+   "locator": "p. 51, Dry matter and protein content"
+  },
+  {
+   "id": "zawirska-wojtasiak-2009/meaty-note",
+   "field": "flavour",
+   "value": "A meaty note in the smell slightly set it apart from the common oyster mushroom (P. ostreatus)",
+   "record": {
+    "material": "fruiting_body",
+    "how_judged": "smell only: 10 people experienced in profile analysis, 0-10 line scale, samples warmed to 40 °C in closed vials"
+   },
+   "quote": "A slight dis-\ntinction between P. djamor and P. ostreatus was based on meaty note (7), perceived\nin P. djamor.",
+   "locator": "p. 57, Sensory profile analysis, text under Figure 3"
+  },
+  {
+   "id": "zawirska-wojtasiak-2009/octenol",
+   "field": "aroma_compound",
+   "value": "1-Octen-3-ol, at a level similar to the common oyster mushroom (P. ostreatus)",
+   "record": {
+    "material": "fruiting_body",
+    "method": "microdistillation-extraction and gas chromatography"
+   },
+   "quote": "while in P. djamor\nit was similar to that in P. ostreatus (1.76 mg·100 g-1).",
+   "locator": "p. 54, Mushroom volatiles – Pleurotus citrinopileatus and Pleurotus djamor"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Dry matter, 13.9 and 14.1 g/100 g (Table 1)",
+   "why": "dry matter is not one of our fields, and turning it into moisture would be a conversion"
+  },
+  {
+   "what": "Panel scores for smell",
+   "why": "shown only as a PCA plot (Figure 3); no scores printed"
+  }
+ ]
+}

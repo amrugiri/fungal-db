@@ -1,0 +1,50 @@
+{
+ "source": {
+  "id": "mohdjoha-2021",
+  "kind": "journal",
+  "authors": "Mohd Joha NS, Misran A, Mahmud TMM, Abdullah S, Mohamad A",
+  "year": 2021,
+  "title": "Physical quality, amino acid contents, and health risk assessment of straw mushroom (Volvariella volvacea) at different maturity stages",
+  "venue": "International Food Research Journal 28(1): 181-188",
+  "doi": "10.47836/ifrj.28.1.18",
+  "url": "https://doi.org/10.47836/ifrj.28.1.18",
+  "access": "full_text",
+  "read_at": "https://web.archive.org/web/2023id_/http://www.ifrj.upm.edu.my/28%20(01)%202021/DONE%20-%2018%20-%20IFRJ19619.R2.pdf",
+  "funding": "Ministry of Education of Malaysia, Fundamental Research Grant Scheme (FRGS/1/2016/WAB01/UPM/15)"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "mohdjoha-2021/firmness",
+   "field": "texture_note",
+   "value": "Mushrooms picked as closed buttons were firmer than those picked when the veil was opening.",
+   "record": {
+    "material": "fruiting_body",
+    "how_judged": "Instron puncture test, 6 mm probe, 3 mm deep"
+   },
+   "quote": "The button stage of V. volvacea showed significantly higher firmness (77.96%) as compared to the veil opening stage (Figure 1).",
+   "locator": "p. 183, Firmness, and Figure 1"
+  },
+  {
+   "id": "mohdjoha-2021/glutamic",
+   "field": "flavour",
+   "value": "Closed buttons held more glutamic acid than mushrooms with the veil opening.",
+   "record": {
+    "material": "fruiting_body",
+    "how_judged": "chemical analysis (HPLC after heating in HCl), not tasting"
+   },
+   "quote": "Button stage mushrooms showed significantly higher firmness and higher content of glutamic acid.",
+   "locator": "Abstract, and p. 185"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Figure 3, 16 amino acids in g/100 g fresh weight, and Figure 1, firmness in N",
+   "why": "Printed only as bar charts. Values are never read off a graph; the authors could be asked for the numbers."
+  },
+  {
+   "what": "Glycine 0.083 and isoleucine 0.081 g/100 g fresh weight",
+   "why": "The only two amino acids given as numbers; on their own they would look like a profile."
+  }
+ ]
+}

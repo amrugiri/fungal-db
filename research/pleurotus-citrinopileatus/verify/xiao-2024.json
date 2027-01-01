@@ -1,0 +1,187 @@
+{
+  "reader": "third reader (verifier, blind)",
+  "read_at": "https://www.mdpi.com/2311-7524/10/4/377",
+  "sets": {
+    "xiao-2024/composition": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "strain X21156, wild strain from Tibet, domesticated and cultivated",
+        "protein_method": "Kjeldahl method",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "moisture": {
+          "value": 11.4,
+          "unit": "g/100 g",
+          "quote": "Moisture (g) (dry) | 11.4 ↑"
+        },
+        "protein": {
+          "value": 28.5,
+          "unit": "g/100 g",
+          "quote": "Crude protein (g) | 28.5 ↑"
+        },
+        "ash": {
+          "value": 10.2,
+          "unit": "g/100 g",
+          "quote": "Ash (g) | 10.2 ↑"
+        },
+        "fat": {
+          "value": 1.4,
+          "unit": "g/100 g",
+          "quote": "Fat(g) | 1.4"
+        },
+        "fibre": {
+          "value": 34.0,
+          "unit": "g/100 g",
+          "quote": "Dietary fiber (g) | 34.0 ↑"
+        },
+        "sodium": {
+          "value": 13.0,
+          "unit": "mg/100 g",
+          "quote": "Na (mg) | 13.0"
+        }
+      }
+    },
+    "xiao-2024/fresh-moisture": {
+      "material": "fruiting_body",
+      "basis": "fresh_weight",
+      "record": {
+        "strain_or_product": "strain X21156, wild strain from Tibet, domesticated and cultivated",
+        "protein_method": "Kjeldahl method",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "moisture": {
+          "value": 91.7,
+          "unit": "g/100 g",
+          "quote": "Moisture (g) (fresh) | 91.7 ↑"
+        }
+      }
+    },
+    "xiao-2024/amino-acids": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "strain X21156, wild strain from Tibet, domesticated and cultivated",
+        "hydrolysis_method": "not stated (automatic amino acid analyzer)"
+      },
+      "rows": {
+        "isoleucine": {
+          "value": 0.49,
+          "unit": "g/100 g",
+          "quote": "IIe | 0.49"
+        },
+        "valine": {
+          "value": 0.93,
+          "unit": "g/100 g",
+          "quote": "Val | 0.93 ↑"
+        },
+        "lysine": {
+          "value": 1.16,
+          "unit": "g/100 g",
+          "quote": "Lys | 1.16 ↑"
+        },
+        "leucine": {
+          "value": 1.02,
+          "unit": "g/100 g",
+          "quote": "Leu | 1.02"
+        },
+        "phenylalanine": {
+          "value": 0.69,
+          "unit": "g/100 g",
+          "quote": "Phe | 0.69 ↑"
+        },
+        "threonine": {
+          "value": 0.93,
+          "unit": "g/100 g",
+          "quote": "Thr | 0.93 ↑"
+        },
+        "arginine": {
+          "value": 0.89,
+          "unit": "g/100 g",
+          "quote": "Arg | 0.89 ↑"
+        },
+        "histidine": {
+          "value": 0.41,
+          "unit": "g/100 g",
+          "quote": "His | 0.41 ↑"
+        },
+        "tyrosine": {
+          "value": 0.4,
+          "unit": "g/100 g",
+          "quote": "Try | 0.40"
+        },
+        "alanine": {
+          "value": 1.14,
+          "unit": "g/100 g",
+          "quote": "Ala | 1.14 ↑"
+        },
+        "proline": {
+          "value": 0.78,
+          "unit": "g/100 g",
+          "quote": "Pro | 0.78 ↑"
+        },
+        "serine": {
+          "value": 1.08,
+          "unit": "g/100 g",
+          "quote": "Ser | 1.08 ↑"
+        },
+        "glutamic_acid": {
+          "value": 3.81,
+          "unit": "g/100 g",
+          "quote": "Glu | 3.81 ↑"
+        },
+        "glycine": {
+          "value": 0.99,
+          "unit": "g/100 g",
+          "quote": "Gly | 0.99 ↑"
+        },
+        "aspartic_acid": {
+          "value": 1.74,
+          "unit": "g/100 g",
+          "quote": "Asp | 1.74 ↑"
+        },
+        "total_essential": {
+          "value": 5.22,
+          "unit": "g/100 g",
+          "quote": "EAA | 5.22 ↑"
+        }
+      }
+    },
+    "xiao-2024/wild-stem": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "strain X21156, wild",
+        "conditions": "wild, collected in Yigong Township, Bomi, Tibet, in 2021–2022",
+        "method": "not stated"
+      },
+      "rows": {
+        "stem_length": {
+          "min": 2,
+          "max": 12,
+          "unit": "cm",
+          "quote": "The stipe was partial, white to slightly yellow, solid inside, 2–12 cm long, and 0.5–2 cm in diameter."
+        },
+        "stem_diameter": {
+          "min": 0.5,
+          "max": 2,
+          "unit": "cm",
+          "quote": "The stipe was partial, white to slightly yellow, solid inside, 2–12 cm long, and 0.5–2 cm in diameter."
+        }
+      }
+    }
+  },
+  "facts": {
+    "xiao-2024/shape": {
+      "found": true,
+      "value": "The wild mushroom was clustered, with golden-yellow, smooth caps, flat hemispherical to funnel-shaped or flat fan-shaped; flesh white, thin and brittle; stipe white to slightly yellow and solid inside",
+      "record": {
+        "structure": "fruiting body: cap, flesh and stipe"
+      },
+      "quote": "clustered or clustered substrates with golden-yellow, flat hemispherical to funnel-shaped or flat fan-shaped caps, and a smooth surface. The mushroom flesh was white, thin, and brittle, with a distinct flavor. … The stipe was partial, white to slightly yellow, solid inside",
+      "agrees": true
+    }
+  }
+}

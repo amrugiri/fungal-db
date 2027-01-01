@@ -1,0 +1,105 @@
+{
+ "rejected": {},
+ "notes": [
+  "BASIS, lapena-2020 Table 2: dry_weight stands. The table prints neither 'dry matter' nor a unit, but the methods weigh the washed, freeze-dried cells to get 'cell dry weight' and say the same dried cells were used for protein, lipid, mineral and ash analysis. The text on Table 2 speaks of 'freeze-dried yeast biomass' and prints lipid and nucleic acids from it in %. The basis is therefore printed by the source and not inferred from rows that add up to 100. Tables 3 and 4 print g/kg dry matter.",
+  "BASIS, itani-2023: per_100g_protein stands. 16 g of nitrogen is 100 g of crude protein at nitrogen x 6.25. The unit stays as printed, g/16 g N.",
+  "BASIS, tan-2026: as_sold stands. The Table 1 title prints '%, as is basis'. The yeast was made for the study and was not bought. Dry matter was 91.0 %.",
+  "ONE ANALYSIS, TWO PAPERS: cruz-2020 (doi 10.1016/j.psj.2020.01.023) and itani-2023 appear to print the same analysis of the same yeast. Dry matter, fat, ash and energy match, and every amino acid in cruz-2020 is 4.7 to 4.8 times the figure in itani-2023. That ratio fits the 47.8 % crude protein in itani-2023 Table 1, so the cruz-2020 figures look like g/kg of product printed under the wrong unit. Leaving cruz-2020 out was right. itani-2023 sends the reader to cruz-2020 for how the yeast was made and is the only one on file, so nothing is counted twice and it stays. Never add cruz-2020 as a second, independent set.",
+  "LEFT OUT, agreed: the amino acids in Verstrepen 2023 (doi 10.3390/ani13182812). Methionine at 14.1 to 18.5 % and lysine at 1.7 to 1.8 % contradict all four amino acid sets on file. Its digestibility comes from a laboratory model of pig digestion, was paid for by the maker and rests on the same amino acid analysis, so it should stay out too.",
+  "LEFT OUT, agreed: digestibility in cats, chickens and fish. Those figures describe whole animal diets, not the yeast alone.",
+  "PROTEIN QUALITY: no PDCAAS, DIAAS or limiting amino acid against a stated pattern is on file. Lapena-2020 says yeast is low in methionine and cysteine, but it compares with fish meal and soybean meal, not with a human pattern, so no limiting amino acid may be stated.",
+  "DISAGREEMENT, protein: 57.6 % and 51.9 % dry (lapena-2020, x 6.25), 54.58 % dry (holt-2022, factor not stated) and 38.3 % as is with 91.0 % dry matter (tan-2026, x 6.25). Water does not explain the low figure in tan-2026. Strain, growth medium and process all differ. Holt-2022 also cites other papers from 44.9 to 56.0 %; those are not on file.",
+  "DISAGREEMENT, protein against amino acids: in lapena-2020 the amino acids add up to 475.2 and 458.7 g/kg dry matter, against 57.6 and 51.9 % crude protein. The cells for the two tables were taken at different hours, so the gap is not a measured nucleic acid share.",
+  "DISAGREEMENT, fat: 0.5 and 1.1 % (lapena-2020), 6.21 % (holt-2022, after acid hydrolysis) and 6.67 % (tan-2026, ether extract). Methods differ. Holt-2022 itself says its fat is higher than all other reports.",
+  "DISAGREEMENT, amino acids: for their protein content, arginine, histidine and valine in tan-2026 are well below lapena-2020 and itani-2023, which agree closely with each other. All figures are copied correctly and stay.",
+  "DISAGREEMENT, iron: 255 and 44.0 mg/kg for the same strain on two media (lapena-2020). The growth medium drives minerals, so neither figure describes the species.",
+  "IDENTITY, torula yeast: 21 CFR 172.896 ties 'dried torula yeast' to Candida utilis, fsai-2022 ties 'Torula yeast' to Cyberlindnera jadinii, and eccc-2016 gives it as a common name. Holt-2022 lists Candida utilis as a keyword. Gaertner-2024 and arbiom-2027 give no Latin name for the yeast used; Verstrepen 2023, funded by Arbiom, names Arbiom's SylPro yeast as C. jadinii. That is enough to file them here, with a caution.",
+  "IDENTITY, Candida utilis: groenewald-2023 treats it as the asexual form of C. jadinii. Sousa-silva-2021 reports two sets of chromosomes in C. jadinii NRRL Y-1542 and up to five in strains filed as C. utilis, with 98 % sequence identity, and suggests that C. utilis derived from C. jadinii. One page for both names is right.",
+  "DISAGREEMENT, name and type: ATCC sells ATCC 9950 as Williopsis jadinii and calls C. jadinii a former name; GBIF accepts C. jadinii. DSMZ marks DSM 2361, the same strain, as type, while ATCC says it is not and eccc-2016 names ATCC 18201 as the type of Pichia jadinii. 'Not the type strain' stays.",
+  "DISAGREEMENT, lineage: GBIF gives the order Saccharomycetales and fsai-2022 the family Saccharomycetaceae. The order from groenewald-2023 and the family from GBIF are shown.",
+  "LADDER, composition: has proof in peer-reviewed papers, on research cells and feed trial material. None of the sets describes a yeast bought as a food ingredient for people.",
+  "LADDER, tested: limited. Both spreads are high-protein foods and the paper names torula yeast in their base, beside pea protein and flours, but it prints no share. The method uses 50 g powder, 25 g oil and 150 mL water, so torula yeast would have to be about 45 % of the powder to reach a tenth of the mix. The calculated 14.7 % protein in the liver-sausage style spread leaves little room for that. This is our inference and is not shown. If the authors give a share of a tenth or more, remove \"ladder\": false from both facts.",
+  "LADDER, approved: stands whole. 21 CFR 172.896 clears the whole dried yeast for use in food, with no limit on amount or type of food, so it covers use as a protein ingredient. It is a general rule, not a decision on one product. Fsai-2022 is a 'not novel' outcome, rightly filed as a regulatory note and not as an approval.",
+  "LADDER, on sale: limited. The Arbiom page offers ingredients to food makers through a contact form. It names no product, price or food made with the yeast, and most uses listed are for taste or texture.",
+  "INDEPENDENCE: Arbiom made the yeast in gaertner-2024 and holt-2022, paid for holt-2022, and is the company in arbiom-2027. These three are not independent of each other.",
+  "GAERTNER-2024: the abstract says both spreads were rated in the range 'like slightly', while section 3.2 puts the liver-sausage style spread near 5, neither like nor dislike. The fact follows section 3.2. The paper prints one mean, 6.4, for Germany and Sweden together.",
+  "FINAL READING: lapena-2020 was read a third time because the second reading had left out the printed sd. fsai-2022/not-novel was reworded, because the source says where the information came from, not where the cheese was eaten, and was then read again. Three cautions now say \"used in a chicken feed trial\", not \"made for\". The second readers were told this database's filing rules for yeasts (whole dried cells are biomass_ingredient; \"as is\" is as_sold) but no value."
+ ],
+ "cautions": {
+  "lapena-2020/composition-spruce-chicken": {
+   "note": "Freeze-dried research cells grown partly on chicken by-products; protein is nitrogen × 6.25, which also counts nucleic acids, and carbohydrate was calculated, not measured."
+  },
+  "lapena-2020/composition-lab-medium": {
+   "note": "Freeze-dried research cells grown on a laboratory medium; protein is nitrogen × 6.25, which also counts nucleic acids, and carbohydrate was calculated, not measured."
+  },
+  "lapena-2020/minerals-spruce-chicken": {
+   "note": "Research cells grown partly on chicken by-products; the same strain held far less iron on a laboratory medium, so minerals depend on what the yeast is fed."
+  },
+  "lapena-2020/minerals-lab-medium": {
+   "note": "Research cells grown on a laboratory medium; the same strain held far more iron on another medium, so minerals depend on what the yeast is fed."
+  },
+  "lapena-2020/amino-acids-spruce-chicken": {
+   "note": "Research cells grown partly on chicken by-products and studied as a feed ingredient, not a yeast sold for food."
+  },
+  "lapena-2020/amino-acids-lab-medium": {
+   "note": "Research cells grown on a laboratory medium and studied as a feed ingredient, not a yeast sold for food."
+  },
+  "lapena-2020/nucleic-acids": {
+   "note": "DNA and RNA together in research cells harvested late, when nucleic acids tend to be low; the paper cites 5 to 12 % from earlier studies."
+  },
+  "itani-2023/amino-acids": {
+   "note": "Yeast used in a chicken feed trial; 16 g of nitrogen equals 100 g of crude protein (nitrogen × 6.25), and cysteine and tyrosine are not listed."
+  },
+  "tan-2026/composition": {
+   "note": "Yeast used in a chicken feed trial and reported with its water still in (91.0 % dry matter); its protein, nitrogen × 6.25, is well below the other sets here."
+  },
+  "tan-2026/amino-acids": {
+   "note": "Yeast used in a chicken feed trial and reported with its water still in, so do not compare it directly with dry-weight sets."
+  },
+  "holt-2022/composition": {
+   "note": "Measured for a cat food study paid for by the yeast's maker, and the factor used to count protein is not stated."
+  },
+  "gaertner-2024/liking-germany-sweden": {
+   "note": "Tasters were chosen for being open to new foods, and no spread without torula yeast was served, so the score does not show what the yeast adds."
+  },
+  "gaertner-2024/liking-iceland": {
+   "note": "Only 25 tasters, chosen for being open to new foods, and no spread without torula yeast was served, so the score does not show what the yeast adds."
+  },
+  "gaertner-2024/leberwurst": {
+   "note": "The share of torula yeast is not stated, pea protein is also in the base, and the paper gives no Latin name for the yeast.",
+   "ladder": false
+  },
+  "gaertner-2024/balkan": {
+   "note": "The share of torula yeast is not stated, pea protein is also in the base, and the paper gives no Latin name for the yeast.",
+   "ladder": false
+  },
+  "gaertner-2024/mouthfeel": {
+   "note": "No spread without torula yeast was served, so the sandy and slimy feel cannot be blamed on the yeast; pea protein and flours were also in the base."
+  },
+  "arbiom-2027/product": {
+   "note": "An ingredient offered to food makers, mostly for taste and texture; the page names no finished food, price or Latin name.",
+   "ladder": false
+  },
+  "cfr-172-896/approval": {
+   "note": "A general US rule for dried torula yeast under its older name, Candida utilis; it does not assess any one product or strain."
+  },
+  "fsai-2022/not-novel": {
+   "note": "Covers use as a food ingredient only, not as a flavouring or additive, and it is not a safety assessment."
+  },
+  "eccc-2016/infection": {
+   "note": "About the living yeast; yeast used in food is commonly inactive."
+  },
+  "eccc-2016/allergy": {
+   "note": "Sensitisation is a reaction of the immune system, not proof of a food allergy, and the report does not say how often eating the dried yeast causes symptoms."
+  },
+  "atcc-9950/strain": {
+   "note": "ATCC uses the name Williopsis jadinii and calls Cyberlindnera jadinii a former name; GBIF accepts Cyberlindnera jadinii."
+  },
+  "sousa-silva-2021/cell-shape": {
+   "note": "One strain grown in the laboratory; the cells are longer than wide, and the paper does not say which way it measured."
+  },
+  "groenewald-2023/name": {
+   "note": "Strains filed as Candida utilis can carry more sets of chromosomes than those filed as C. jadinii, so results from one strain may not hold for another."
+  }
+ }
+}

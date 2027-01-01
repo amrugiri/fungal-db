@@ -1,0 +1,18 @@
+{
+  "reader": "second reader (blind), Claude; facts re-read by a fresh verifier, 2027-01-01",
+  "read_at": "https://www.atcc.org/products/34164",
+  "sets": {},
+  "facts": {
+    "atcc-34164/strain": {
+      "found": true,
+      "value": "ATCC 34164, strain designation CBS 128.25, not a type strain, isolated from a butterfly pupa; for laboratory research use only.",
+      "quote": "Strain designation … CBS 128.25 … Type strain … No … Isolation source … Butterfly pupa",
+      "record": {
+        "collection": "ATCC",
+        "number": "34164",
+        "used_for": "laboratory research use only; not a type strain"
+      },
+      "agrees": true
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "reader": "verifier (blind second reading)",
+  "read_at": "https://api.gbif.org/v1/species/2526599",
+  "sets": {},
+  "facts": {
+    "gbif-2526599/name": {
+      "found": true,
+      "value": "Pleurotus djamor (Rumph. ex Fr.) Boedijn",
+      "record": {
+        "authority": "(Rumph. ex Fr.) Boedijn"
+      },
+      "quote": "\"scientificName\":\"Pleurotus djamor (Rumph. ex Fr.) Boedijn\",\"taxonomicStatus\":\"ACCEPTED\"",
+      "agrees": true
+    },
+    "gbif-2526599/basionym": {
+      "found": true,
+      "value": "Agaricus djamor Rumph. ex Fr.",
+      "record": {},
+      "quote": "\"basionym\":\"Agaricus djamor Rumph. ex Fr.\"",
+      "agrees": true
+    },
+    "gbif-2526599/common-name": {
+      "found": true,
+      "value": "Pink Oyster Mushroom",
+      "record": {},
+      "quote": "\"vernacularName\":\"Pink Oyster Mushroom\"",
+      "agrees": true
+    },
+    "gbif-2526599/kingdom": {
+      "found": true,
+      "value": "Fungi",
+      "record": {
+        "rank": "kingdom"
+      },
+      "quote": "\"kingdom\":\"Fungi\"",
+      "agrees": true
+    },
+    "gbif-2526599/phylum": {
+      "found": true,
+      "value": "Basidiomycota",
+      "record": {
+        "rank": "phylum"
+      },
+      "quote": "\"phylum\":\"Basidiomycota\"",
+      "agrees": true
+    },
+    "gbif-2526599/class": {
+      "found": true,
+      "value": "Agaricomycetes",
+      "record": {
+        "rank": "class"
+      },
+      "quote": "\"class\":\"Agaricomycetes\"",
+      "agrees": true
+    },
+    "gbif-2526599/order": {
+      "found": true,
+      "value": "Agaricales",
+      "record": {
+        "rank": "order"
+      },
+      "quote": "\"order\":\"Agaricales\"",
+      "agrees": true
+    },
+    "gbif-2526599/family": {
+      "found": true,
+      "value": "Pleurotaceae",
+      "record": {
+        "rank": "family"
+      },
+      "quote": "\"family\":\"Pleurotaceae\"",
+      "agrees": true
+    },
+    "gbif-2526599/genus": {
+      "found": true,
+      "value": "Pleurotus",
+      "record": {
+        "rank": "genus"
+      },
+      "quote": "\"genus\":\"Pleurotus\"",
+      "agrees": true
+    }
+  }
+}

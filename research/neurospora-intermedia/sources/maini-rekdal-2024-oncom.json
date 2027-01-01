@@ -1,0 +1,122 @@
+{
+  "source": {
+    "id": "maini-rekdal-2024-oncom",
+    "kind": "journal",
+    "authors": "Maini Rekdal V, Villalobos-Escobedo JM, Rodriguez-Valeron N, Olaizola Garcia M, Prado Vásquez D, Rosales A, Sörensen PM, Baidoo EEK, Calheiros de Carvalho A, Riley R, Lipzen A, He G, Yan M, Haridas S, Daum C, Yoshinaga Y, Ng V, Grigoriev IV, Munk R, Wijaya CH, Nuraida L, Damayanti I, Cruz-Morales P, Keasling JD",
+    "year": 2024,
+    "title": "Neurospora intermedia from a traditional fermented food enables waste-to-food conversion",
+    "venue": "Nature Microbiology 9: 2666-2683",
+    "doi": "10.1038/s41564-024-01799-3",
+    "url": "https://doi.org/10.1038/s41564-024-01799-3",
+    "access": "full_text",
+    "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11445060/",
+    "funding": "US Department of Energy; Philomathia Foundation; Miller Institute, University of California, Berkeley; Novo Nordisk Foundation. One author has financial interests in biotechnology companies"
+  },
+  "sets": [
+    {
+      "id": "maini-rekdal-2024-oncom/okara-oncom",
+      "kind": "composition",
+      "material": "test_product",
+      "basis": "dry_weight",
+      "locator": "Extended Data Fig. 3, legend, okara after fermentation; method in \"Nutritional analysis of raw and fermented okara and other by-products\"",
+      "record": {
+        "strain_or_product": "Red oncom made in the laboratory: okara (soy milk residue) fermented with N. intermedia FGSC 2613; soy and fungus together",
+        "protein_method": "combustion (AOAC 990.03)",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": [
+        {
+          "key": "protein",
+          "value": 28,
+          "unit": "%",
+          "quote": "While the fiber did not change during the fermentation, both protein (**=p = 0.0065, unpaired two-sided t-test) and lipid content (**=p = 0.0054, unpaired t-test) significantly increased, from 25% to 28% and from 12–14%, respectively (dry weight basis)."
+        },
+        {
+          "key": "fat",
+          "value": 14,
+          "unit": "%",
+          "quote": "While the fiber did not change during the fermentation, both protein (**=p = 0.0065, unpaired two-sided t-test) and lipid content (**=p = 0.0054, unpaired t-test) significantly increased, from 25% to 28% and from 12–14%, respectively (dry weight basis)."
+        }
+      ]
+    },
+    {
+      "id": "maini-rekdal-2024-oncom/okara-before",
+      "kind": "composition",
+      "material": "test_product",
+      "basis": "dry_weight",
+      "locator": "Extended Data Fig. 3, legend, okara before fermentation; method in \"Nutritional analysis of raw and fermented okara and other by-products\"",
+      "record": {
+        "strain_or_product": "Comparison sample, no fungus: the okara (soy milk residue) before fermentation",
+        "protein_method": "combustion (AOAC 990.03)",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": [
+        {
+          "key": "protein",
+          "value": 25,
+          "unit": "%",
+          "quote": "While the fiber did not change during the fermentation, both protein (**=p = 0.0065, unpaired two-sided t-test) and lipid content (**=p = 0.0054, unpaired t-test) significantly increased, from 25% to 28% and from 12–14%, respectively (dry weight basis)."
+        },
+        {
+          "key": "fat",
+          "value": 12,
+          "unit": "%",
+          "quote": "While the fiber did not change during the fermentation, both protein (**=p = 0.0065, unpaired two-sided t-test) and lipid content (**=p = 0.0054, unpaired t-test) significantly increased, from 25% to 28% and from 12–14%, respectively (dry weight basis)."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "maini-rekdal-2024-oncom/okara",
+      "field": "analogue_study",
+      "value": "Red oncom made from okara (soy milk residue) with N. intermedia FGSC 2613, fried and tasted by 61 people in Denmark who had never tried oncom",
+      "record": {
+        "product_type": "fried fermented okara (red oncom)",
+        "form_used": "N. intermedia FGSC 2613 grown through okara by solid-state fermentation",
+        "inclusion_level": "not stated; the food is okara and fungus together",
+        "main_result": "Mean liking above 6 out of 9 for appearance, flavour and texture"
+      },
+      "quote": "the consumers also overall liked the appearance, flavour and texture of the cooked product (Fig. 5d, mean liking score >6 out of 9 across all categories)",
+      "locator": "Results, \"N. intermedia produces safe and positively received foods\"; Fig. 5"
+    },
+    {
+      "id": "maini-rekdal-2024-oncom/taste",
+      "field": "flavour",
+      "value": "Fried okara oncom: nutty, mushroom, fermented and earthy, each chosen by more than half of 61 tasters",
+      "record": {
+        "material": "okara fermented with N. intermedia, fried",
+        "how_judged": "check-all-that-apply survey with 61 Danish consumers new to oncom"
+      },
+      "quote": "These participants assigned mainly positive attributes to the cooked product, characterizing it as ‘nutty’, ‘mushroom’, ‘fermented’, ‘brown’ and ‘earthy’ (attributes selected by >50% of respondents) (Fig. 5c).",
+      "locator": "Results, \"N. intermedia produces safe and positively received foods\""
+    },
+    {
+      "id": "maini-rekdal-2024-oncom/mycotoxins",
+      "field": "safety_note",
+      "value": "The genome of strain FGSC 2613 holds no genes for known mycotoxins, and none were detected in okara fermented with it",
+      "record": {
+        "material": "genome of FGSC 2613; okara fermented with N. intermedia"
+      },
+      "quote": "N. intermedia did not encode for any known mycotoxins. In addition, we could not detect active production of any known mycotoxins or natural products during SSF of okara by N. intermedia using untargeted metabolomics",
+      "locator": "Results, \"N. intermedia produces safe and positively received foods\""
+    },
+    {
+      "id": "maini-rekdal-2024-oncom/oncom",
+      "field": "production",
+      "value": "Red oncom is made in Java from soy milk residue (okara), started from a previous batch and fermented for 36 to 48 hours into a block used as a meat substitute",
+      "record": {
+        "form": "block of fermented okara",
+        "process": "solid-state fermentation, 36 to 48 h, started from a previous batch"
+      },
+      "quote": "Whereas the red type (oncom merah) is produced from soymilk by-products (okara), the black type (oncom hitam) is made from the oil presscake left over from peanut oil production19 (Fig. 1a,b). Oncom fermentation is initiated by backslopping from a previous batch, followed by a 36–48 h fermentation period that transforms the by-product into a rectangular block that is readily used as a meat substitute",
+      "locator": "Main, paragraph on the two types of oncom"
+    }
+  ],
+  "rejected": [
+    {
+      "what": "Amino acids, aroma compounds and liking scores",
+      "why": "In supplementary files and charts, not in the text read."
+    }
+  ]
+}

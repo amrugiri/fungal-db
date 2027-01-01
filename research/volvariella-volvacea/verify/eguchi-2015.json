@@ -1,0 +1,899 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://web.archive.org/web/2023id_/http://www.aensiweb.net/AENSIWEB/aeb/aeb/2015/Special%20IPN%20Bandung%20Sept/54-65.pdf",
+  "sets": {
+    "eguchi-2015/stage-1": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "dry_weight",
+        "strain_or_product": "Philippine paddy straw mushroom, growth stage I, egg-shaped; strain not stated",
+        "protein_method": "not stated",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "moisture": {
+          "value": 10.3,
+          "unit": "%",
+          "quote": "Moisture content (dry) | % | Stage 1: 10.3"
+        },
+        "protein": {
+          "value": 32.9,
+          "unit": "g/100 g",
+          "quote": "Protein | g | Stage 1: 32.9"
+        },
+        "carbohydrate": {
+          "value": 49.3,
+          "unit": "g/100 g",
+          "quote": "Carbohydrate | g | Stage 1: 49.3"
+        },
+        "sugars": {
+          "value": 43.2,
+          "unit": "g/100 g",
+          "quote": "Sugar | g | Stage 1: 43.2"
+        },
+        "fibre": {
+          "value": 6.1,
+          "unit": "g/100 g",
+          "quote": "Crude fiber | g | Stage 1: 6.1"
+        },
+        "fat": {
+          "value": 3.9,
+          "unit": "g/100 g",
+          "quote": "Lipid | g | Stage 1: 3.9"
+        },
+        "ash": {
+          "value": 3.6,
+          "unit": "g/100 g",
+          "quote": "Ash | g | Stage 1: 3.6"
+        },
+        "riboflavin": {
+          "value": 1.33,
+          "unit": "mg/100 g",
+          "quote": "Vitamin B2 | mg | Stage 1: 1.33"
+        },
+        "niacin": {
+          "value": 8.96,
+          "unit": "mg/100 g",
+          "quote": "Vitamin B3, niacin | mg | Stage 1: 8.96"
+        },
+        "calcium": {
+          "value": 398.0,
+          "unit": "mg/100 g",
+          "quote": "Calcium | mg | Stage 1: 398.00"
+        },
+        "iron": {
+          "value": 3.61,
+          "unit": "mg/100 g",
+          "quote": "Iron | mg | Stage 1: 3.61"
+        },
+        "sodium": {
+          "value": 12.9,
+          "unit": "mg/100 g",
+          "quote": "Sodium | mg | Stage 1: 12.90"
+        },
+        "potassium": {
+          "value": 2898.33,
+          "unit": "mg/100 g",
+          "quote": "Potassium | mg | Stage 1: 2898.33"
+        }
+      }
+    },
+    "eguchi-2015/fresh-1": {
+      "material": "fruiting_body",
+      "basis": "fresh_weight",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "fresh_weight",
+        "strain_or_product": "Philippine paddy straw mushroom, growth stage I, egg-shaped; strain not stated",
+        "protein_method": "not stated",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "moisture": {
+          "value": 90.1,
+          "unit": "%",
+          "quote": "Moisture content (fresh) | % | Stage 1: 90.1"
+        }
+      }
+    },
+    "eguchi-2015/amino-1": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "dry_weight",
+        "strain_or_product": "Philippine paddy straw mushroom, growth stage I, egg-shaped; strain not stated",
+        "method": "L-8900 amino acid analyzer (Hitachi), on freeze-dried fruiting bodies; hydrolysis not stated, and free or total not stated"
+      },
+      "rows": {
+        "alanine": {
+          "value": 549.4,
+          "unit": "mg/100 g",
+          "quote": "Alanine (mg / 100 g) | Stage 1: 549.4"
+        },
+        "arginine": {
+          "value": 157.2,
+          "unit": "mg/100 g",
+          "quote": "Arginine (mg / 100 g) | Stage 1: 157.2"
+        },
+        "asparagine": {
+          "value": 182.6,
+          "unit": "mg/100 g",
+          "quote": "Asparagine (mg / 100 g) | Stage 1: 182.6"
+        },
+        "aspartic_acid": {
+          "value": 226.8,
+          "unit": "mg/100 g",
+          "quote": "Aspartic acid (mg / 100 g) | Stage 1: 226.8"
+        },
+        "cystine": {
+          "value": 163.4,
+          "unit": "mg/100 g",
+          "quote": "Cystine (mg / 100 g) | Stage 1: 163.4"
+        },
+        "glycine": {
+          "value": 120.0,
+          "unit": "mg/100 g",
+          "quote": "Glycine (mg / 100 g) | Stage 1: 120.0"
+        },
+        "glutamine": {
+          "value": 466.6,
+          "unit": "mg/100 g",
+          "quote": "Glutamine (mg / 100 g) | Stage 1: 466.6"
+        },
+        "glutamic_acid": {
+          "value": 918.9,
+          "unit": "mg/100 g",
+          "quote": "Glutamic acid (mg / 100 g) | Stage 1: 918.9"
+        },
+        "proline": {
+          "value": 143.8,
+          "unit": "mg/100 g",
+          "quote": "Proline (mg / 100 g) | Stage 1: 143.8"
+        },
+        "serine": {
+          "value": 302.2,
+          "unit": "mg/100 g",
+          "quote": "Serine (mg / 100 g) | Stage 1: 302.2"
+        },
+        "tyrosine": {
+          "value": 97.4,
+          "unit": "mg/100 g",
+          "quote": "Tyrosine (mg / 100 g) | Stage 1: 97.4"
+        },
+        "histidine": {
+          "value": 99.3,
+          "unit": "mg/100 g",
+          "quote": "Histidine (mg / 100 g) | Stage 1: 99.3"
+        },
+        "isoleucine": {
+          "value": 213.3,
+          "unit": "mg/100 g",
+          "quote": "Isoleucine (mg / 100 g) | Stage 1: 213.3"
+        },
+        "leucine": {
+          "value": 177.8,
+          "unit": "mg/100 g",
+          "quote": "Leucine (mg / 100 g) | Stage 1: 177.8"
+        },
+        "lysine": {
+          "value": 175.0,
+          "unit": "mg/100 g",
+          "quote": "Lysine (mg / 100 g) | Stage 1: 175.0"
+        },
+        "methionine": {
+          "value": 17.9,
+          "unit": "mg/100 g",
+          "quote": "Methionine (mg / 100 g) | Stage 1: 17.9"
+        },
+        "phenylalanine": {
+          "value": 39.5,
+          "unit": "mg/100 g",
+          "quote": "Phenylalanine (mg / 100 g) | Stage 1: 39.5"
+        },
+        "threonine": {
+          "value": 240.7,
+          "unit": "mg/100 g",
+          "quote": "Threonine (mg / 100 g) | Stage 1: 240.7"
+        },
+        "tryptophan": {
+          "value": 46.3,
+          "unit": "mg/100 g",
+          "quote": "Tryptophan (mg / 100 g) | Stage 1: 46.3"
+        },
+        "valine": {
+          "value": 267.4,
+          "unit": "mg/100 g",
+          "quote": "Valine (mg / 100 g) | Stage 1: 267.4"
+        },
+        "total_standard_amino_acids": {
+          "value": 4605.5,
+          "unit": "mg/100 g",
+          "quote": "Total (mg / 100 g) | Stage 1: 4605.5"
+        },
+        "gaba": {
+          "value": 103.1,
+          "unit": "mg/100 g",
+          "quote": "γ-aminobutyric acid (GABA) (mg / 100 g) | Stage 1: 103.1"
+        },
+        "ornithine": {
+          "value": 50.7,
+          "unit": "mg/100 g",
+          "quote": "Ornithine (mg / 100 g) | Stage 1: 50.7"
+        }
+      }
+    },
+    "eguchi-2015/stage-2": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "dry_weight",
+        "strain_or_product": "Philippine paddy straw mushroom, growth stage II, ruptured of the volva; strain not stated",
+        "protein_method": "not stated",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "moisture": {
+          "value": 10.4,
+          "unit": "%",
+          "quote": "Moisture content (dry) | % | Stage 2: 10.4"
+        },
+        "protein": {
+          "value": 33.1,
+          "unit": "g/100 g",
+          "quote": "Protein | g | Stage 2: 33.1"
+        },
+        "carbohydrate": {
+          "value": 49.1,
+          "unit": "g/100 g",
+          "quote": "Carbohydrate | g | Stage 2: 49.1"
+        },
+        "sugars": {
+          "value": 43.2,
+          "unit": "g/100 g",
+          "quote": "Sugar | g | Stage 2: 43.2"
+        },
+        "fibre": {
+          "value": 5.9,
+          "unit": "g/100 g",
+          "quote": "Crude fiber | g | Stage 2: 5.9"
+        },
+        "fat": {
+          "value": 4.2,
+          "unit": "g/100 g",
+          "quote": "Lipid | g | Stage 2: 4.2"
+        },
+        "ash": {
+          "value": 3.2,
+          "unit": "g/100 g",
+          "quote": "Ash | g | Stage 2: 3.2"
+        },
+        "riboflavin": {
+          "value": 1.29,
+          "unit": "mg/100 g",
+          "quote": "Vitamin B2 | mg | Stage 2: 1.29"
+        },
+        "niacin": {
+          "value": 9.64,
+          "unit": "mg/100 g",
+          "quote": "Vitamin B3, niacin | mg | Stage 2: 9.64"
+        },
+        "calcium": {
+          "value": 291.3,
+          "unit": "mg/100 g",
+          "quote": "Calcium | mg | Stage 2: 291.30"
+        },
+        "iron": {
+          "value": 3.33,
+          "unit": "mg/100 g",
+          "quote": "Iron | mg | Stage 2: 3.33"
+        },
+        "sodium": {
+          "value": 13.6,
+          "unit": "mg/100 g",
+          "quote": "Sodium | mg | Stage 2: 13.60"
+        },
+        "potassium": {
+          "value": 3204.34,
+          "unit": "mg/100 g",
+          "quote": "Potassium | mg | Stage 2: 3204.34"
+        }
+      }
+    },
+    "eguchi-2015/fresh-2": {
+      "material": "fruiting_body",
+      "basis": "fresh_weight",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "fresh_weight",
+        "strain_or_product": "Philippine paddy straw mushroom, growth stage II, ruptured of the volva; strain not stated",
+        "protein_method": "not stated",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "moisture": {
+          "value": 90.5,
+          "unit": "%",
+          "quote": "Moisture content (fresh) | % | Stage 2: 90.5"
+        }
+      }
+    },
+    "eguchi-2015/amino-2": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "dry_weight",
+        "strain_or_product": "Philippine paddy straw mushroom, growth stage II, ruptured of the volva; strain not stated",
+        "method": "L-8900 amino acid analyzer (Hitachi), on freeze-dried fruiting bodies; hydrolysis not stated, and free or total not stated"
+      },
+      "rows": {
+        "alanine": {
+          "value": 466.0,
+          "unit": "mg/100 g",
+          "quote": "Alanine (mg / 100 g) | Stage 2: 466.0"
+        },
+        "arginine": {
+          "value": 159.7,
+          "unit": "mg/100 g",
+          "quote": "Arginine (mg / 100 g) | Stage 2: 159.7"
+        },
+        "asparagine": {
+          "value": 181.2,
+          "unit": "mg/100 g",
+          "quote": "Asparagine (mg / 100 g) | Stage 2: 181.2"
+        },
+        "aspartic_acid": {
+          "value": 261.0,
+          "unit": "mg/100 g",
+          "quote": "Aspartic acid (mg / 100 g) | Stage 2: 261.0"
+        },
+        "cystine": {
+          "value": 152.6,
+          "unit": "mg/100 g",
+          "quote": "Cystine (mg / 100 g) | Stage 2: 152.6"
+        },
+        "glycine": {
+          "value": 119.7,
+          "unit": "mg/100 g",
+          "quote": "Glycine (mg / 100 g) | Stage 2: 119.7"
+        },
+        "glutamine": {
+          "value": 486.8,
+          "unit": "mg/100 g",
+          "quote": "Glutamine (mg / 100 g) | Stage 2: 486.8"
+        },
+        "glutamic_acid": {
+          "value": 958.3,
+          "unit": "mg/100 g",
+          "quote": "Glutamic acid (mg / 100 g) | Stage 2: 958.3"
+        },
+        "proline": {
+          "value": 146.6,
+          "unit": "mg/100 g",
+          "quote": "Proline (mg / 100 g) | Stage 2: 146.6"
+        },
+        "serine": {
+          "value": 308.0,
+          "unit": "mg/100 g",
+          "quote": "Serine (mg / 100 g) | Stage 2: 308.0"
+        },
+        "tyrosine": {
+          "value": 183.9,
+          "unit": "mg/100 g",
+          "quote": "Tyrosine (mg / 100 g) | Stage 2: 183.9"
+        },
+        "histidine": {
+          "value": 97.5,
+          "unit": "mg/100 g",
+          "quote": "Histidine (mg / 100 g) | Stage 2: 97.5"
+        },
+        "isoleucine": {
+          "value": 206.0,
+          "unit": "mg/100 g",
+          "quote": "Isoleucine (mg / 100 g) | Stage 2: 206.0"
+        },
+        "leucine": {
+          "value": 173.7,
+          "unit": "mg/100 g",
+          "quote": "Leucine (mg / 100 g) | Stage 2: 173.7"
+        },
+        "lysine": {
+          "value": 193.6,
+          "unit": "mg/100 g",
+          "quote": "Lysine (mg / 100 g) | Stage 2: 193.6"
+        },
+        "methionine": {
+          "value": 16.8,
+          "unit": "mg/100 g",
+          "quote": "Methionine (mg / 100 g) | Stage 2: 16.8"
+        },
+        "phenylalanine": {
+          "value": 67.7,
+          "unit": "mg/100 g",
+          "quote": "Phenylalanine (mg / 100 g) | Stage 2: 67.7"
+        },
+        "threonine": {
+          "value": 233.4,
+          "unit": "mg/100 g",
+          "quote": "Threonine (mg / 100 g) | Stage 2: 233.4"
+        },
+        "tryptophan": {
+          "value": 59.7,
+          "unit": "mg/100 g",
+          "quote": "Tryptophan (mg / 100 g) | Stage 2: 59.7"
+        },
+        "valine": {
+          "value": 259.6,
+          "unit": "mg/100 g",
+          "quote": "Valine (mg / 100 g) | Stage 2: 259.6"
+        },
+        "total_standard_amino_acids": {
+          "value": 4731.8,
+          "unit": "mg/100 g",
+          "quote": "Total (mg / 100 g) | Stage 2: 4731.8"
+        },
+        "gaba": {
+          "value": 107.3,
+          "unit": "mg/100 g",
+          "quote": "γ-aminobutyric acid (GABA) (mg / 100 g) | Stage 2: 107.3"
+        },
+        "ornithine": {
+          "value": 67.4,
+          "unit": "mg/100 g",
+          "quote": "Ornithine (mg / 100 g) | Stage 2: 67.4"
+        }
+      }
+    },
+    "eguchi-2015/stage-3": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "dry_weight",
+        "strain_or_product": "Philippine paddy straw mushroom, growth stage III, emergence of the pileus; strain not stated",
+        "protein_method": "not stated",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "moisture": {
+          "value": 10.5,
+          "unit": "%",
+          "quote": "Moisture content (dry) | % | Stage 3: 10.5"
+        },
+        "protein": {
+          "value": 36.3,
+          "unit": "g/100 g",
+          "quote": "Protein | g | Stage 3: 36.3"
+        },
+        "carbohydrate": {
+          "value": 45.2,
+          "unit": "g/100 g",
+          "quote": "Carbohydrate | g | Stage 3: 45.2"
+        },
+        "sugars": {
+          "value": 39.3,
+          "unit": "g/100 g",
+          "quote": "Sugar | g | Stage 3: 39.3"
+        },
+        "fibre": {
+          "value": 5.9,
+          "unit": "g/100 g",
+          "quote": "Crude fiber | g | Stage 3: 5.9"
+        },
+        "fat": {
+          "value": 4.6,
+          "unit": "g/100 g",
+          "quote": "Lipid | g | Stage 3: 4.6"
+        },
+        "ash": {
+          "value": 3.4,
+          "unit": "g/100 g",
+          "quote": "Ash | g | Stage 3: 3.4"
+        },
+        "riboflavin": {
+          "value": 1.37,
+          "unit": "mg/100 g",
+          "quote": "Vitamin B2 | mg | Stage 3: 1.37"
+        },
+        "niacin": {
+          "value": 12.38,
+          "unit": "mg/100 g",
+          "quote": "Vitamin B3, niacin | mg | Stage 3: 12.38"
+        },
+        "calcium": {
+          "value": 324.6,
+          "unit": "mg/100 g",
+          "quote": "Calcium | mg | Stage 3: 324.60"
+        },
+        "iron": {
+          "value": 3.48,
+          "unit": "mg/100 g",
+          "quote": "Iron | mg | Stage 3: 3.48"
+        },
+        "sodium": {
+          "value": 12.4,
+          "unit": "mg/100 g",
+          "quote": "Sodium | mg | Stage 3: 12.40"
+        },
+        "potassium": {
+          "value": 3151.7,
+          "unit": "mg/100 g",
+          "quote": "Potassium | mg | Stage 3: 3151.70"
+        }
+      }
+    },
+    "eguchi-2015/fresh-3": {
+      "material": "fruiting_body",
+      "basis": "fresh_weight",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "fresh_weight",
+        "strain_or_product": "Philippine paddy straw mushroom, growth stage III, emergence of the pileus; strain not stated",
+        "protein_method": "not stated",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "moisture": {
+          "value": 90.2,
+          "unit": "%",
+          "quote": "Moisture content (fresh) | % | Stage 3: 90.2"
+        }
+      }
+    },
+    "eguchi-2015/amino-3": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "dry_weight",
+        "strain_or_product": "Philippine paddy straw mushroom, growth stage III, emergence of the pileus; strain not stated",
+        "method": "L-8900 amino acid analyzer (Hitachi), on freeze-dried fruiting bodies; hydrolysis not stated, and free or total not stated"
+      },
+      "rows": {
+        "alanine": {
+          "value": 497.8,
+          "unit": "mg/100 g",
+          "quote": "Alanine (mg / 100 g) | Stage 3: 497.8"
+        },
+        "arginine": {
+          "value": 298.2,
+          "unit": "mg/100 g",
+          "quote": "Arginine (mg / 100 g) | Stage 3: 298.2"
+        },
+        "asparagine": {
+          "value": 213.5,
+          "unit": "mg/100 g",
+          "quote": "Asparagine (mg / 100 g) | Stage 3: 213.5"
+        },
+        "aspartic_acid": {
+          "value": 305.3,
+          "unit": "mg/100 g",
+          "quote": "Aspartic acid (mg / 100 g) | Stage 3: 305.3"
+        },
+        "cystine": {
+          "value": 179.4,
+          "unit": "mg/100 g",
+          "quote": "Cystine (mg / 100 g) | Stage 3: 179.4"
+        },
+        "glycine": {
+          "value": 137.0,
+          "unit": "mg/100 g",
+          "quote": "Glycine (mg / 100 g) | Stage 3: 137.0"
+        },
+        "glutamine": {
+          "value": 676.1,
+          "unit": "mg/100 g",
+          "quote": "Glutamine (mg / 100 g) | Stage 3: 676.1"
+        },
+        "glutamic_acid": {
+          "value": 1289.1,
+          "unit": "mg/100 g",
+          "quote": "Glutamic acid (mg / 100 g) | Stage 3: 1289.1"
+        },
+        "proline": {
+          "value": 147.3,
+          "unit": "mg/100 g",
+          "quote": "Proline (mg / 100 g) | Stage 3: 147.3"
+        },
+        "serine": {
+          "value": 340.3,
+          "unit": "mg/100 g",
+          "quote": "Serine (mg / 100 g) | Stage 3: 340.3"
+        },
+        "tyrosine": {
+          "value": 228.5,
+          "unit": "mg/100 g",
+          "quote": "Tyrosine (mg / 100 g) | Stage 3: 228.5"
+        },
+        "histidine": {
+          "value": 123.7,
+          "unit": "mg/100 g",
+          "quote": "Histidine (mg / 100 g) | Stage 3: 123.7"
+        },
+        "isoleucine": {
+          "value": 253.7,
+          "unit": "mg/100 g",
+          "quote": "Isoleucine (mg / 100 g) | Stage 3: 253.7"
+        },
+        "leucine": {
+          "value": 165.6,
+          "unit": "mg/100 g",
+          "quote": "Leucine (mg / 100 g) | Stage 3: 165.6"
+        },
+        "lysine": {
+          "value": 266.7,
+          "unit": "mg/100 g",
+          "quote": "Lysine (mg / 100 g) | Stage 3: 266.7"
+        },
+        "methionine": {
+          "value": 16.0,
+          "unit": "mg/100 g",
+          "quote": "Methionine (mg / 100 g) | Stage 3: 16.0"
+        },
+        "phenylalanine": {
+          "value": 72.4,
+          "unit": "mg/100 g",
+          "quote": "Phenylalanine (mg / 100 g) | Stage 3: 72.4"
+        },
+        "threonine": {
+          "value": 281.7,
+          "unit": "mg/100 g",
+          "quote": "Threonine (mg / 100 g) | Stage 3: 281.7"
+        },
+        "tryptophan": {
+          "value": 72.0,
+          "unit": "mg/100 g",
+          "quote": "Tryptophan (mg / 100 g) | Stage 3: 72.0"
+        },
+        "valine": {
+          "value": 335.5,
+          "unit": "mg/100 g",
+          "quote": "Valine (mg / 100 g) | Stage 3: 335.5"
+        },
+        "total_standard_amino_acids": {
+          "value": 5899.8,
+          "unit": "mg/100 g",
+          "quote": "Total (mg / 100 g) | Stage 3: 5899.8"
+        },
+        "gaba": {
+          "value": 105.1,
+          "unit": "mg/100 g",
+          "quote": "γ-aminobutyric acid (GABA) (mg / 100 g) | Stage 3: 105.1"
+        },
+        "ornithine": {
+          "value": 128.9,
+          "unit": "mg/100 g",
+          "quote": "Ornithine (mg / 100 g) | Stage 3: 128.9"
+        }
+      }
+    },
+    "eguchi-2015/stage-4": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "dry_weight",
+        "strain_or_product": "Philippine paddy straw mushroom, growth stage IV, fully expanded pileus; strain not stated",
+        "protein_method": "not stated",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "moisture": {
+          "value": 10.3,
+          "unit": "%",
+          "quote": "Moisture content (dry) | % | Stage 4: 10.3"
+        },
+        "protein": {
+          "value": 38.9,
+          "unit": "g/100 g",
+          "quote": "Protein | g | Stage 4: 38.9"
+        },
+        "carbohydrate": {
+          "value": 42.3,
+          "unit": "g/100 g",
+          "quote": "Carbohydrate | g | Stage 4: 42.3"
+        },
+        "sugars": {
+          "value": 36.2,
+          "unit": "g/100 g",
+          "quote": "Sugar | g | Stage 4: 36.2"
+        },
+        "fibre": {
+          "value": 6.1,
+          "unit": "g/100 g",
+          "quote": "Crude fiber | g | Stage 4: 6.1"
+        },
+        "fat": {
+          "value": 4.9,
+          "unit": "g/100 g",
+          "quote": "Lipid | g | Stage 4: 4.9"
+        },
+        "ash": {
+          "value": 3.6,
+          "unit": "g/100 g",
+          "quote": "Ash | g | Stage 4: 3.6"
+        },
+        "riboflavin": {
+          "value": 1.36,
+          "unit": "mg/100 g",
+          "quote": "Vitamin B2 | mg | Stage 4: 1.36"
+        },
+        "niacin": {
+          "value": 14.56,
+          "unit": "mg/100 g",
+          "quote": "Vitamin B3, niacin | mg | Stage 4: 14.56"
+        },
+        "calcium": {
+          "value": 355.6,
+          "unit": "mg/100 g",
+          "quote": "Calcium | mg | Stage 4: 355.60"
+        },
+        "iron": {
+          "value": 3.47,
+          "unit": "mg/100 g",
+          "quote": "Iron | mg | Stage 4: 3.47"
+        },
+        "sodium": {
+          "value": 13.1,
+          "unit": "mg/100 g",
+          "quote": "Sodium | mg | Stage 4: 13.10"
+        },
+        "potassium": {
+          "value": 3345.21,
+          "unit": "mg/100 g",
+          "quote": "Potassium | mg | Stage 4: 3345.21"
+        }
+      }
+    },
+    "eguchi-2015/fresh-4": {
+      "material": "fruiting_body",
+      "basis": "fresh_weight",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "fresh_weight",
+        "strain_or_product": "Philippine paddy straw mushroom, growth stage IV, fully expanded pileus; strain not stated",
+        "protein_method": "not stated",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "moisture": {
+          "value": 91.1,
+          "unit": "%",
+          "quote": "Moisture content (fresh) | % | Stage 4: 91.1"
+        }
+      }
+    },
+    "eguchi-2015/amino-4": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "dry_weight",
+        "strain_or_product": "Philippine paddy straw mushroom, growth stage IV, fully expanded pileus; strain not stated",
+        "method": "L-8900 amino acid analyzer (Hitachi), on freeze-dried fruiting bodies; hydrolysis not stated, and free or total not stated"
+      },
+      "rows": {
+        "alanine": {
+          "value": 479.4,
+          "unit": "mg/100 g",
+          "quote": "Alanine (mg / 100 g) | Stage 4: 479.4"
+        },
+        "arginine": {
+          "value": 356.1,
+          "unit": "mg/100 g",
+          "quote": "Arginine (mg / 100 g) | Stage 4: 356.1"
+        },
+        "asparagine": {
+          "value": 196.9,
+          "unit": "mg/100 g",
+          "quote": "Asparagine (mg / 100 g) | Stage 4: 196.9"
+        },
+        "aspartic_acid": {
+          "value": 247.5,
+          "unit": "mg/100 g",
+          "quote": "Aspartic acid (mg / 100 g) | Stage 4: 247.5"
+        },
+        "cystine": {
+          "value": 216.2,
+          "unit": "mg/100 g",
+          "quote": "Cystine (mg / 100 g) | Stage 4: 216.2"
+        },
+        "glycine": {
+          "value": 137.2,
+          "unit": "mg/100 g",
+          "quote": "Glycine (mg / 100 g) | Stage 4: 137.2"
+        },
+        "glutamine": {
+          "value": 626.7,
+          "unit": "mg/100 g",
+          "quote": "Glutamine (mg / 100 g) | Stage 4: 626.7"
+        },
+        "glutamic_acid": {
+          "value": 1458.9,
+          "unit": "mg/100 g",
+          "quote": "Glutamic acid (mg / 100 g) | Stage 4: 1458.9"
+        },
+        "proline": {
+          "value": 137.3,
+          "unit": "mg/100 g",
+          "quote": "Proline (mg / 100 g) | Stage 4: 137.3"
+        },
+        "serine": {
+          "value": 329.8,
+          "unit": "mg/100 g",
+          "quote": "Serine (mg / 100 g) | Stage 4: 329.8"
+        },
+        "tyrosine": {
+          "value": 266.6,
+          "unit": "mg/100 g",
+          "quote": "Tyrosine (mg / 100 g) | Stage 4: 266.6"
+        },
+        "histidine": {
+          "value": 117.8,
+          "unit": "mg/100 g",
+          "quote": "Histidine (mg / 100 g) | Stage 4: 117.8"
+        },
+        "isoleucine": {
+          "value": 241.6,
+          "unit": "mg/100 g",
+          "quote": "Isoleucine (mg / 100 g) | Stage 4: 241.6"
+        },
+        "leucine": {
+          "value": 192.5,
+          "unit": "mg/100 g",
+          "quote": "Leucine (mg / 100 g) | Stage 4: 192.5"
+        },
+        "lysine": {
+          "value": 254.3,
+          "unit": "mg/100 g",
+          "quote": "Lysine (mg / 100 g) | Stage 4: 254.3"
+        },
+        "methionine": {
+          "value": 20.4,
+          "unit": "mg/100 g",
+          "quote": "Methionine (mg / 100 g) | Stage 4: 20.4"
+        },
+        "phenylalanine": {
+          "value": 120.5,
+          "unit": "mg/100 g",
+          "quote": "Phenylalanine (mg / 100 g) | Stage 4: 120.5"
+        },
+        "threonine": {
+          "value": 259.4,
+          "unit": "mg/100 g",
+          "quote": "Threonine (mg / 100 g) | Stage 4: 259.4"
+        },
+        "tryptophan": {
+          "value": 89.5,
+          "unit": "mg/100 g",
+          "quote": "Tryptophan (mg / 100 g) | Stage 4: 89.5"
+        },
+        "valine": {
+          "value": 321.7,
+          "unit": "mg/100 g",
+          "quote": "Valine (mg / 100 g) | Stage 4: 321.7"
+        },
+        "total_standard_amino_acids": {
+          "value": 6070.3,
+          "unit": "mg/100 g",
+          "quote": "Total (mg / 100 g) | Stage 4: 6070.3"
+        },
+        "gaba": {
+          "value": 115.4,
+          "unit": "mg/100 g",
+          "quote": "γ-aminobutyric acid (GABA) (mg / 100 g) | Stage 4: 115.4"
+        },
+        "ornithine": {
+          "value": 158.7,
+          "unit": "mg/100 g",
+          "quote": "Ornithine (mg / 100 g) | Stage 4: 158.7"
+        }
+      }
+    }
+  },
+  "facts": {}
+}

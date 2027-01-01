@@ -1,0 +1,99 @@
+{
+  "reader": "second reader (blind), claude-opus-5-6; facts and records re-read 2027-01-01 by a fresh reader",
+  "read_at": "https://www.research-collection.ethz.ch/bitstreams/162826f3-03e1-4722-8319-f1173f660851/download",
+  "sets": {
+    "castaneda-2026/faba-tempeh": {
+      "material": "test_product",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "100% faba bean tempeh, T1: soaked without Lactiplantibacillus plantarum, boiled 8 min, fermented 40 h at 30 °C with powdered Rhizopus oryzae (current name Rhizopus arrhizus) starter from TopCultures (Zoersel, Belgium); strain not stated",
+        "protein_method": "Kjeldahl method (AOAC 978.04), nitrogen-to-protein conversion factor of N × 5.4",
+        "nitrogen_factor": "5.4"
+      },
+      "rows": {
+        "protein": {
+          "value": 44.5,
+          "unit": "g/100 g",
+          "quote": "Table 1 (g/100 g DM), T1: Protein 44.5a ± 1.7"
+        },
+        "fat": {
+          "value": 2.5,
+          "unit": "g/100 g",
+          "quote": "Table 1 (g/100 g DM), T1: Fat 2.5cd ± 0.6"
+        },
+        "starch": {
+          "value": 21.7,
+          "unit": "g/100 g",
+          "quote": "Table 1 (g/100 g DM), T1: ∑ Starch 21.7e ± 1.0"
+        },
+        "fibre": {
+          "value": 16.6,
+          "unit": "g/100 g",
+          "quote": "Table 1 (g/100 g DM), T1: ∑ DF 16.6cd ± 0.6"
+        },
+        "ash": {
+          "value": 1.3,
+          "unit": "g/100 g",
+          "quote": "Table 1 (g/100 g DM), T1: Ash 1.3c ± 0.1"
+        }
+      }
+    },
+    "castaneda-2026/faba-oat-tempeh": {
+      "material": "test_product",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "85% faba bean + 15% whole-grain oat tempeh, T3: soaked without Lactiplantibacillus plantarum, boiled 8 min, fermented 40 h at 30 °C with powdered Rhizopus oryzae (current name Rhizopus arrhizus) starter from TopCultures (Zoersel, Belgium); strain not stated",
+        "protein_method": "Kjeldahl method (AOAC 978.04), nitrogen-to-protein conversion factor of N × 5.4",
+        "nitrogen_factor": "5.4"
+      },
+      "rows": {
+        "protein": {
+          "value": 40.5,
+          "unit": "g/100 g",
+          "quote": "Table 1 (g/100 g DM), T3: Protein 40.5bc ± 2.5"
+        },
+        "fat": {
+          "value": 4.8,
+          "unit": "g/100 g",
+          "quote": "Table 1 (g/100 g DM), T3: Fat 4.8a ± 0.1"
+        },
+        "starch": {
+          "value": 28.9,
+          "unit": "g/100 g",
+          "quote": "Table 1 (g/100 g DM), T3: ∑ Starch 28.9de ± 1.7"
+        },
+        "fibre": {
+          "value": 16.7,
+          "unit": "g/100 g",
+          "quote": "Table 1 (g/100 g DM), T3: ∑ DF 16.7cd ± 0.6"
+        },
+        "ash": {
+          "value": 1.1,
+          "unit": "g/100 g",
+          "quote": "Table 1 (g/100 g DM), T3: Ash 1.1cd ± 0.0"
+        }
+      }
+    }
+  },
+  "facts": {
+    "castaneda-2026/current-name": {
+      "found": true,
+      "value": "Rhizopus oryzae, whose current name is given as Rhizopus arrhizus",
+      "record": {},
+      "quote": "Powdered Rhizopus oryzae (current name Rhizopus arrhizus) for solid-state fermentation was purchased from TopCultures (Zoersel, Belgium).",
+      "agrees": true
+    },
+    "castaneda-2026/study": {
+      "found": true,
+      "value": "Tempeh of 100% faba bean and of 85% faba bean with 15% whole-grain oat was made with R. oryzae starter powder; faba bean tempeh (T1) held 44.5 g protein per 100 g DM, the soaked and boiled beans before fermentation (B1) 37.4",
+      "record": {
+        "product_type": "tempeh (100% faba bean; 85% faba bean + 15% whole-grain oat)",
+        "form_used": "powdered Rhizopus oryzae starter, grown on the beans by solid-state fermentation (30 °C, 40 h)",
+        "inclusion_level": "not stated",
+        "main_result": "protein 44.5 g/100 g DM in faba bean tempeh (T1) against 37.4 in the boiled beans (B1); the increase mainly reflects loss of carbohydrates and other dry matter"
+      },
+      "quote": "For instance, faba bean tempeh (T1) reached 44.5 g/100 g DM",
+      "agrees": true
+    }
+  }
+}

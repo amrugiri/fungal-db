@@ -1,0 +1,17 @@
+{
+  "id": "ccug-28958",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Opened the page itself (https://www.ccug.se/strain?id=28958, HTTP 200). Page title 'CCUG 28958T - Rhizopus oryzae'. It is the exact strain: CCUG 28958. Other Collections line reads 'CBS 112.07;VKM F-1414;ATCC 56536;CCUG 18496+;MUCL 9668;'. Origin Netherlands, isolator F.A.F.C.Went, 1907, deposited 1991-09-04.",
+    "The source fact calls this 'the type strain'. The page marks it only with the 'T' after the number; I found no sentence saying 'type strain' in the page text (the menu has a 'Type Strain Collection' link). The 'T' suffix is the usual type mark, but the page does not spell it out.",
+    "A catalogue page carries no publication date. 'Year 2027' in the source is the date it was read, 2027-01-01. No DOI, so the retraction check by DOI does not apply. Not peer reviewed (catalogue)."
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "gbif-2526504",
+  "resolved": true,
+  "matches": { "title": true, "first_author": true, "year": true },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "GBIF API record 2526504 resolved: scientificName 'Pleurotus citrinopileatus Singer', rank SPECIES, taxonomicStatus ACCEPTED, lastInterpreted 2023-08-22, matching the source's 'interpreted 2023-08-22' and year 2023.",
+    "Authorship 'Singer' matches the title. The record is a backbone taxonomy entry with no publication authors, so 'GBIF Secretariat' as author cannot be compared to the record.",
+    "Taxonomy database, not peer reviewed. The record can change on the next backbone release."
+  ]
+}

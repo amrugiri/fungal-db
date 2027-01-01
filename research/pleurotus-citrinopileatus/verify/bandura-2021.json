@@ -1,0 +1,97 @@
+{
+  "reader": "verifier (blind second reader)",
+  "read_at": "https://journal.sops.gov.ua/article/download/236519/235719",
+  "sets": {
+    "bandura-2021/sc1": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "P. citrinopileatus 2161 IVK, grown on substrate composition SC1",
+        "protein_method": "total nitrogen by the chloramine method according to Pochinok, times a coefficient",
+        "nitrogen_factor": "4.38"
+      },
+      "rows": {
+        "protein": {
+          "value": 17.38,
+          "unit": "%",
+          "quote": "1 | 17.38b ± 2.60 | 1.41b ± 0.19 | 4.72b ± 0.61 | 67.38 ± 1.64 | 9.12a ± 1.42 | 10.33a ± 0.29"
+        },
+        "fat": {
+          "value": 1.41,
+          "unit": "%",
+          "quote": "1 | 17.38b ± 2.60 | 1.41b ± 0.19 | 4.72b ± 0.61 | 67.38 ± 1.64 | 9.12a ± 1.42 | 10.33a ± 0.29"
+        },
+        "ash": {
+          "value": 9.12,
+          "unit": "%",
+          "quote": "1 | 17.38b ± 2.60 | 1.41b ± 0.19 | 4.72b ± 0.61 | 67.38 ± 1.64 | 9.12a ± 1.42 | 10.33a ± 0.29"
+        }
+      }
+    },
+    "bandura-2021/sc2": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "P. citrinopileatus 2161 IVK, grown on substrate composition SC2",
+        "protein_method": "total nitrogen by the chloramine method according to Pochinok, times a coefficient",
+        "nitrogen_factor": "4.38"
+      },
+      "rows": {
+        "protein": {
+          "value": 20.45,
+          "unit": "%",
+          "quote": "P. citrinopileatus 2 | 20.45ab ± 0.90 | 1.41b ± 0.05 | 3.12bc ± 0.95 | 64.90 ± 1.80 | 10.14a ± 1.19 | 8.87b ± 0.05"
+        },
+        "fat": {
+          "value": 1.41,
+          "unit": "%",
+          "quote": "P. citrinopileatus 2 | 20.45ab ± 0.90 | 1.41b ± 0.05 | 3.12bc ± 0.95 | 64.90 ± 1.80 | 10.14a ± 1.19 | 8.87b ± 0.05"
+        },
+        "ash": {
+          "value": 10.14,
+          "unit": "%",
+          "quote": "P. citrinopileatus 2 | 20.45ab ± 0.90 | 1.41b ± 0.05 | 3.12bc ± 0.95 | 64.90 ± 1.80 | 10.14a ± 1.19 | 8.87b ± 0.05"
+        }
+      }
+    },
+    "bandura-2021/sc3": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "P. citrinopileatus 2161 IVK, grown on substrate composition SC3",
+        "protein_method": "total nitrogen by the chloramine method according to Pochinok, times a coefficient",
+        "nitrogen_factor": "4.38"
+      },
+      "rows": {
+        "protein": {
+          "value": 22.47,
+          "unit": "%",
+          "quote": "3 | 22.47a ± 0.19 | 1.63b ± 0.41 | 2.54c ± 0.54 | 65.90 ± 1.63 | 7.65a ± 0.26 | 8.22b ± 0.03"
+        },
+        "fat": {
+          "value": 1.63,
+          "unit": "%",
+          "quote": "3 | 22.47a ± 0.19 | 1.63b ± 0.41 | 2.54c ± 0.54 | 65.90 ± 1.63 | 7.65a ± 0.26 | 8.22b ± 0.03"
+        },
+        "ash": {
+          "value": 7.65,
+          "unit": "%",
+          "quote": "3 | 22.47a ± 0.19 | 1.63b ± 0.41 | 2.54c ± 0.54 | 65.90 ± 1.63 | 7.65a ± 0.26 | 8.22b ± 0.03"
+        }
+      }
+    }
+  },
+  "facts": {
+    "bandura-2021/strain": {
+      "found": true,
+      "value": "The P. citrinopileatus studied was strain 2161 IVK, obtained from the cap mushroom culture collection of the M. G. Kholodny Institute of Botany",
+      "record": {
+        "collection": "collection of cap mushrooms cultures, M. G. Kholodny Institute of Botany (IVK)",
+        "number": "2161",
+        "used_for": "grown on three substrates; yield and chemical composition of the fruiting bodies, including protein, lipids and ash"
+      },
+      "quote": "strains of P. citrinopileatus 2161 IVK and C. aegerita 2230 IVK, were obtained from the collection of cap mushrooms cultures of the M. G. Kholodny Institute of Botany",
+      "agrees": true
+    }
+  }
+}

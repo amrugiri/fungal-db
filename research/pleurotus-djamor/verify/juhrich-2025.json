@@ -1,0 +1,236 @@
+{
+  "reader": "verifier (blind second reading)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12766720/fullTextXML",
+  "sets": {
+    "juhrich-2025/mycelium-oco": {
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Pleurotus djamor (PDJ) mycelium grown in optimized orange carrot medium (OCO)",
+        "protein_method": "Kjeldahl, crude protein",
+        "nitrogen_factor": "5.93"
+      },
+      "rows": {
+        "protein": {
+          "value": 31.0,
+          "unit": "g·100 g–1",
+          "sd": 5.9,
+          "quote": "CP | 31.0 ± 5.9"
+        },
+        "ash": {
+          "value": 5.9,
+          "unit": "g·100 g–1",
+          "sd": 0.8,
+          "quote": "Ash | 5.9 ± 0.8"
+        },
+        "fat": {
+          "value": 1.7,
+          "unit": "g·100 g–1",
+          "sd": 0.0,
+          "quote": "Fat | 1.7 ± 0.0"
+        },
+        "beta_glucan": {
+          "value": 4.6,
+          "unit": "g·100 g–1",
+          "sd": 2.7,
+          "quote": "β-Glucan | 4.6 ± 2.7"
+        },
+        "chitin": {
+          "value": 4.1,
+          "unit": "g·100 g–1",
+          "sd": 0.0,
+          "quote": "Chitin | 4.1 ± 0.0"
+        },
+        "sugars": {
+          "value": 18.5,
+          "unit": "g·100 g–1",
+          "sd": 3.8,
+          "quote": "Total sugars | 18.5 ± 3.8"
+        }
+      }
+    },
+    "juhrich-2025/mycelium-bco": {
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Pleurotus djamor (PDJ) mycelium grown in optimized black carrot medium (BCO)",
+        "protein_method": "Kjeldahl, crude protein",
+        "nitrogen_factor": "5.80"
+      },
+      "rows": {
+        "protein": {
+          "value": 21.6,
+          "unit": "g·100 g–1",
+          "sd": 1.9,
+          "quote": "CP | 21.6 ± 1.9"
+        },
+        "ash": {
+          "value": 7.1,
+          "unit": "g·100 g–1",
+          "sd": 0.9,
+          "quote": "Ash | 7.1 ± 0.9"
+        },
+        "fat": {
+          "value": 2.4,
+          "unit": "g·100 g–1",
+          "sd": 0.2,
+          "quote": "Fat | 2.4 ± 0.2"
+        },
+        "beta_glucan": {
+          "value": 3.6,
+          "unit": "g·100 g–1",
+          "sd": 1.3,
+          "quote": "β-Glucan | 3.6 ± 1.3"
+        },
+        "chitin": {
+          "value": 5.4,
+          "unit": "g·100 g–1",
+          "sd": 0.0,
+          "quote": "Chitin | 5.4 ± 0.0"
+        },
+        "sugars": {
+          "value": 6.6,
+          "unit": "g·100 g–1",
+          "sd": 1.1,
+          "quote": "Total sugars | 6.6 ± 1.1"
+        }
+      }
+    },
+    "juhrich-2025/bv-bco": {
+      "material": "mycelium",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "Pleurotus djamor mycelium grown in optimized black carrot medium (BCO)",
+        "reference_pattern": "not stated",
+        "age_group": "not stated",
+        "digestibility_method": "not stated",
+        "subjects": "not stated",
+        "funding": "not stated"
+      },
+      "rows": {
+        "biological_value": {
+          "value": 83,
+          "unit": "none",
+          "sd": 1,
+          "quote": "The biological value (BV) of the mycelium of PDJ on BCO was 83 ± 1, and 19% higher than that in OCM (68 ± 0)."
+        }
+      }
+    },
+    "juhrich-2025/bv-oco": {
+      "material": "mycelium",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "Pleurotus djamor mycelium grown in optimized orange carrot medium (printed OCM in this sentence, OCO later)",
+        "reference_pattern": "not stated",
+        "age_group": "not stated",
+        "digestibility_method": "not stated",
+        "subjects": "not stated",
+        "funding": "not stated"
+      },
+      "rows": {
+        "biological_value": {
+          "value": 68,
+          "unit": "none",
+          "sd": 0,
+          "quote": "The biological value (BV) of the mycelium of PDJ on BCO was 83 ± 1, and 19% higher than that in OCM (68 ± 0)."
+        }
+      }
+    },
+    "juhrich-2025/patty-mycelium": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Soy-granulate patty with 100% of the 8 g soy protein isolate replaced by P. djamor mycelium, fried 3–5 min in sunflower oil",
+        "panel_size": "15",
+        "panel_type": "untrained panelists",
+        "scale_min": "0",
+        "scale_max": "5",
+        "scale_words": "0 (not good) to 5 (very good)",
+        "comparison_samples": "patties with 0%, 25%, 50%, 75% and 100% of the soy protein isolate replaced by mycelium"
+      },
+      "rows": {
+        "overall_impression": {
+          "value": 3.5,
+          "unit": "out of 5",
+          "quote": "The patties with 100% mycelium as a replacement for soy protein isolate received the highest overall likeness rating of 3.5 out of 5, while those containing 100% soy protein isolate were rated the lowest with 2.5."
+        }
+      }
+    },
+    "juhrich-2025/patty-soy-control": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Soy-granulate patty with 8 g soy protein isolate and no mycelium, fried 3–5 min in sunflower oil",
+        "panel_size": "15",
+        "panel_type": "untrained panelists",
+        "scale_min": "0",
+        "scale_max": "5",
+        "scale_words": "0 (not good) to 5 (very good)",
+        "comparison_samples": "patties with 0%, 25%, 50%, 75% and 100% of the soy protein isolate replaced by mycelium"
+      },
+      "rows": {
+        "overall_impression": {
+          "value": 2.5,
+          "unit": "out of 5",
+          "quote": "The patties with 100% mycelium as a replacement for soy protein isolate received the highest overall likeness rating of 3.5 out of 5, while those containing 100% soy protein isolate were rated the lowest with 2.5."
+        }
+      }
+    }
+  },
+  "facts": {
+    "juhrich-2025/sausage": {
+      "found": true,
+      "value": "Vegan sausage made from fresh mycelium and gluten, compared with the same sausage made from chickpeas",
+      "record": {
+        "product_type": "vegan sausage",
+        "form_used": "fresh mycelium grown on orange or black carrot side stream",
+        "inclusion_level": "100 g fresh mycelium (in place of 100 g soaked chickpeas) with 100 g gluten, tomato paste and spices",
+        "main_result": "18 untrained panelists; no significant differences in smell and taste versus chickpea sausage; all sausages spongy and firm"
+      },
+      "quote": "Olfactory and gustatory attributes across the different sausages showed similar profiles, and no significant differences were identified for both smell and taste (p > 0.05).",
+      "agrees": true
+    },
+    "juhrich-2025/patty": {
+      "found": true,
+      "value": "Soy-granulate burger patty with the soy protein isolate replaced by mycelium",
+      "record": {
+        "product_type": "burger patty",
+        "form_used": "mycelium grown on orange or black carrot side stream; fresh or dry not stated",
+        "inclusion_level": "25%, 50%, 75% and 100% of the 8 g soy protein isolate, with 40 g soy granulate and 116 mL water",
+        "main_result": "3.5 out of 5 at 100% mycelium against 2.5 for 100% soy protein isolate"
+      },
+      "quote": "The patties with 100% mycelium as a replacement for soy protein isolate received the highest overall likeness rating of 3.5 out of 5, while those containing 100% soy protein isolate were rated the lowest with 2.5.",
+      "agrees": true
+    },
+    "juhrich-2025/softer": {
+      "found": true,
+      "value": "Patties became softer and crumblier as the proportion of mycelium increased",
+      "record": {
+        "material": "test product (burger patties with mycelium)",
+        "how_judged": "described by 15 untrained panelists"
+      },
+      "quote": "The patty with 100% soy protein isolate was perceived as firmer, drier, and having a floury texture. In contrast, as the proportion of mycelium increased, the patties became softer and crumblier",
+      "agrees": true
+    },
+    "juhrich-2025/taste": {
+      "found": true,
+      "value": "All sausages were described as tasting meat-like and umami, most intense with mycelium grown on OCO",
+      "record": {
+        "material": "test product (vegan sausage with mycelium)",
+        "how_judged": "18 untrained panelists, rated 0 to 5"
+      },
+      "quote": "All sausages were described to taste meat-like as well as umami. The highest intensity was found for the sausages made of mycelium grown on an OCO.",
+      "agrees": true
+    },
+    "juhrich-2025/production": {
+      "found": true,
+      "value": "Mycelium grown in 2 L flasks in optimized carrot side-stream media yielded 15.5 ± 2.7 g/L (OCO) and 13.7 ± 2.3 g/L (BCO) dry matter",
+      "record": {
+        "form": "mycelium",
+        "process": "submerged culture in 2 L flasks on orange or black carrot side-stream medium, 24 °C, 150 rpm, dark"
+      },
+      "quote": "This cultivation resulted in DM yields of 15.5 ± 2.7 g L–1 for the OCO and 13.7 ± 2.3 g L–1 for the BCO.",
+      "agrees": true
+    }
+  }
+}

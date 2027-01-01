@@ -1,0 +1,16 @@
+{
+  "id": "gbif-2526614",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "GBIF API record 2526614 opened (https://api.gbif.org/v1/species/2526614): Pleurotus salmoneostramineus Lj.N.Vassiljeva, taxonomicStatus SYNONYM, accepted name Pleurotus djamor (Rumph. ex Fr.) Boedijn (key 2526599), lastInterpreted 2023-08-22T22:59:55, matches the recorded title and year 2023.",
+    "Not peer reviewed: taxonomy database record. This is a synonym record; the synonymy is GBIF's judgement, and the record carries no status beyond the backbone."
+  ]
+}

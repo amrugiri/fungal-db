@@ -1,0 +1,143 @@
+{
+  "source": {
+    "id": "karimi-2021",
+    "kind": "journal",
+    "authors": "Karimi S, Mahboobi Soofiani N, Mahboubi A, Ferreira JA, Lundh T, Kiessling A, Taherzadeh MJ",
+    "year": 2021,
+    "title": "Evaluation of Nutritional Composition of Pure Filamentous Fungal Biomass as a Novel Ingredient for Fish Feed",
+    "venue": "Fermentation 7: 152",
+    "doi": "10.3390/fermentation7030152",
+    "url": "https://doi.org/10.3390/fermentation7030152",
+    "access": "full_text",
+    "read_at": "https://www.mdpi.com/2311-5637/7/3/152/pdf",
+    "funding": "No external funding"
+  },
+  "sets": [
+    {
+      "id": "karimi-2021/amino-acids",
+      "kind": "amino_acids",
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "locator": "Table 1, column N. intermedia under \"Amino Acid (gKg−1 Dry Biomass)\"",
+      "record": {
+        "strain_or_product": "N. intermedia CBS 131.92, grown 72 h in shake flasks on glucose and yeast extract, washed, oven-dried at 70 °C",
+        "hydrolysis_method": "SS-EN ISO 13903:2005, accredited laboratory (Eurofins); tryptophan not reported"
+      },
+      "rows": [
+        {
+          "key": "arginine",
+          "value": 33.9,
+          "unit": "g/kg",
+          "quote": "Arginine | N. intermedia 33.9"
+        },
+        {
+          "key": "histidine",
+          "value": 13.2,
+          "unit": "g/kg",
+          "quote": "Histidine | N. intermedia 13.2"
+        },
+        {
+          "key": "isoleucine",
+          "value": 21.5,
+          "unit": "g/kg",
+          "quote": "Isoleucine | N. intermedia 21.5"
+        },
+        {
+          "key": "leucine",
+          "value": 37.0,
+          "unit": "g/kg",
+          "quote": "Leucine | N. intermedia 37.0"
+        },
+        {
+          "key": "lysine",
+          "value": 40.2,
+          "unit": "g/kg",
+          "quote": "Lysine | N. intermedia 40.2"
+        },
+        {
+          "key": "methionine",
+          "value": 9.1,
+          "unit": "g/kg",
+          "quote": "Methionine | N. intermedia 9.1"
+        },
+        {
+          "key": "phenylalanine",
+          "value": 20.7,
+          "unit": "g/kg",
+          "quote": "Phenylalanine | N. intermedia 20.7"
+        },
+        {
+          "key": "threonine",
+          "value": 24.3,
+          "unit": "g/kg",
+          "quote": "Threonine | N. intermedia 24.3"
+        },
+        {
+          "key": "valine",
+          "value": 27.2,
+          "unit": "g/kg",
+          "quote": "Valine | N. intermedia 27.2"
+        },
+        {
+          "key": "alanine",
+          "value": 32.6,
+          "unit": "g/kg",
+          "quote": "Alanine | N. intermedia 32.6"
+        },
+        {
+          "key": "asparagine",
+          "value": 48.4,
+          "unit": "g/kg",
+          "quote": "Aspargine | N. intermedia 48.4"
+        },
+        {
+          "key": "cysteine",
+          "value": 6.3,
+          "unit": "g/kg",
+          "quote": "Cysteine | N. intermedia 6.3"
+        },
+        {
+          "key": "glutamine",
+          "value": 68.9,
+          "unit": "g/kg",
+          "quote": "Glutamine | N. intermedia 68.9"
+        },
+        {
+          "key": "glycine",
+          "value": 26.1,
+          "unit": "g/kg",
+          "quote": "Glycine | N. intermedia 26.1"
+        },
+        {
+          "key": "proline",
+          "value": 18.1,
+          "unit": "g/kg",
+          "quote": "Proline | N. intermedia 18.1"
+        },
+        {
+          "key": "serine",
+          "value": 23.3,
+          "unit": "g/kg",
+          "quote": "Serine | N. intermedia 23.3"
+        },
+        {
+          "key": "tyrosine",
+          "value": 19.5,
+          "unit": "g/kg",
+          "quote": "Tyrosine | N. intermedia 19.5"
+        }
+      ]
+    }
+  ],
+  "facts": [],
+  "rejected": [
+    {
+      "what": "Crude protein 62.2%, fat 4.0% and the minerals in Table 3",
+      "why": "The table gives a dry basis for the amino acids only, not for these rows."
+    },
+    {
+      "what": "Sum of indispensable amino acids, 227.1 g/kg",
+      "why": "It includes arginine, which is not essential for people."
+    }
+  ]
+}

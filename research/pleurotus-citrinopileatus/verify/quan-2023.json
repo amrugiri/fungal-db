@@ -1,0 +1,250 @@
+{
+  "reader": "verifier (blind second reader)",
+  "read_at": "https://www.food.actapol.net/volume22/issue3/9_3_2023.pdf",
+  "sets": {
+    "quan-2023/powder": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "golden oyster mushroom powder (GOMP): fruiting bodies dried at 55°C for 8 h, ground and sieved",
+        "protein_method": "Kjeldahl method (AOAC, 1999)",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "ash": {
+          "value": 5.3,
+          "unit": "%",
+          "sd": 0.12,
+          "quote": "Ash content, %, d.b. 5.30 ±0.12"
+        },
+        "protein": {
+          "value": 24.02,
+          "unit": "%",
+          "sd": 0.05,
+          "quote": "Protein content, %, d.b. 24.02 ±0.05"
+        }
+      }
+    },
+    "quan-2023/control-panel": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "control noodles, 100% wheat flour (B0); cooked before being evaluated",
+        "panel_size": "40",
+        "panel_type": "panelists aged between 20 and 35; training not stated",
+        "scale_min": "not stated",
+        "scale_max": "9",
+        "scale_words": "9-point hedonic scale; scores between 4 and 8 described as mild dislike to like very much",
+        "comparison_samples": "noodles with 0, 5, 10 and 15% golden oyster mushroom powder"
+      },
+      "rows": {
+        "appearance": {
+          "value": 8.0,
+          "unit": "points",
+          "sd": 1.05,
+          "quote": "B0 | 8.00a ±1.05 | 7.57a ±1.20 | 6.80a ±1.16 | 7.00a ±1.46 | 7.47a ±1.32 | 7.53a ±1.11"
+        },
+        "colour": {
+          "value": 7.57,
+          "unit": "points",
+          "sd": 1.2,
+          "quote": "B0 | 8.00a ±1.05 | 7.57a ±1.20 | 6.80a ±1.16 | 7.00a ±1.46 | 7.47a ±1.32 | 7.53a ±1.11"
+        },
+        "flavour": {
+          "value": 6.8,
+          "unit": "points",
+          "sd": 1.16,
+          "quote": "B0 | 8.00a ±1.05 | 7.57a ±1.20 | 6.80a ±1.16 | 7.00a ±1.46 | 7.47a ±1.32 | 7.53a ±1.11"
+        },
+        "taste": {
+          "value": 7.0,
+          "unit": "points",
+          "sd": 1.46,
+          "quote": "B0 | 8.00a ±1.05 | 7.57a ±1.20 | 6.80a ±1.16 | 7.00a ±1.46 | 7.47a ±1.32 | 7.53a ±1.11"
+        },
+        "texture": {
+          "value": 7.47,
+          "unit": "points",
+          "sd": 1.32,
+          "quote": "B0 | 8.00a ±1.05 | 7.57a ±1.20 | 6.80a ±1.16 | 7.00a ±1.46 | 7.47a ±1.32 | 7.53a ±1.11"
+        },
+        "overall_appeal": {
+          "value": 7.53,
+          "unit": "points",
+          "sd": 1.11,
+          "quote": "B0 | 8.00a ±1.05 | 7.57a ±1.20 | 6.80a ±1.16 | 7.00a ±1.46 | 7.47a ±1.32 | 7.53a ±1.11"
+        }
+      }
+    },
+    "quan-2023/control-cut": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "control noodles, 100% wheat flour (B0); steamed at 95°C for 3 min and dried at 60°C for 1 h; cooking before the cutting test not stated",
+        "instrument": "texture analyzer (TMS Pro, USA), Light Weight Blade Set with a 1.2 mm thick stainless steel precision blade",
+        "test_settings": "compression; test speed 40 mm/min; displacement 10 mm; trigger force 50 N",
+        "comparison_samples": "noodles with 0, 5, 10 and 15% golden oyster mushroom powder"
+      },
+      "rows": {
+        "shear_force": {
+          "value": 24.14,
+          "unit": "N",
+          "sd": 0.81,
+          "quote": "B0 ... Cutting force (N) 24.14a ±0.81"
+        }
+      }
+    },
+    "quan-2023/p10-panel": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "noodles with 10:90 (%w/w) mushroom powder: wheat flour (GOMP2); cooked before being evaluated",
+        "panel_size": "40",
+        "panel_type": "panelists aged between 20 and 35; training not stated",
+        "scale_min": "not stated",
+        "scale_max": "9",
+        "scale_words": "9-point hedonic scale; scores between 4 and 8 described as mild dislike to like very much",
+        "comparison_samples": "noodles with 0, 5, 10 and 15% golden oyster mushroom powder"
+      },
+      "rows": {
+        "appearance": {
+          "value": 5.63,
+          "unit": "points",
+          "sd": 1.27,
+          "quote": "GOMP2 | 5.63a ±1.27 | 7.60a ±1.00 | 8.33a ±1.24 | 7.27a ±1.44 | 7.60a ±1.40 | 6.43a ±1.31"
+        },
+        "colour": {
+          "value": 7.6,
+          "unit": "points",
+          "sd": 1.0,
+          "quote": "GOMP2 | 5.63a ±1.27 | 7.60a ±1.00 | 8.33a ±1.24 | 7.27a ±1.44 | 7.60a ±1.40 | 6.43a ±1.31"
+        },
+        "flavour": {
+          "value": 8.33,
+          "unit": "points",
+          "sd": 1.24,
+          "quote": "GOMP2 | 5.63a ±1.27 | 7.60a ±1.00 | 8.33a ±1.24 | 7.27a ±1.44 | 7.60a ±1.40 | 6.43a ±1.31"
+        },
+        "taste": {
+          "value": 7.27,
+          "unit": "points",
+          "sd": 1.44,
+          "quote": "GOMP2 | 5.63a ±1.27 | 7.60a ±1.00 | 8.33a ±1.24 | 7.27a ±1.44 | 7.60a ±1.40 | 6.43a ±1.31"
+        },
+        "texture": {
+          "value": 7.6,
+          "unit": "points",
+          "sd": 1.4,
+          "quote": "GOMP2 | 5.63a ±1.27 | 7.60a ±1.00 | 8.33a ±1.24 | 7.27a ±1.44 | 7.60a ±1.40 | 6.43a ±1.31"
+        },
+        "overall_appeal": {
+          "value": 6.43,
+          "unit": "points",
+          "sd": 1.31,
+          "quote": "GOMP2 | 5.63a ±1.27 | 7.60a ±1.00 | 8.33a ±1.24 | 7.27a ±1.44 | 7.60a ±1.40 | 6.43a ±1.31"
+        }
+      }
+    },
+    "quan-2023/p10-cut": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "noodles with 10:90 (%w/w) mushroom powder: wheat flour (GOMP2); steamed at 95°C for 3 min and dried at 60°C for 1 h; cooking before the cutting test not stated",
+        "instrument": "texture analyzer (TMS Pro, USA), Light Weight Blade Set with a 1.2 mm thick stainless steel precision blade",
+        "test_settings": "compression; test speed 40 mm/min; displacement 10 mm; trigger force 50 N",
+        "comparison_samples": "noodles with 0, 5, 10 and 15% golden oyster mushroom powder"
+      },
+      "rows": {
+        "shear_force": {
+          "value": 17.03,
+          "unit": "N",
+          "sd": 1.38,
+          "quote": "GOMP2 ... Cutting force (N) 17.03b ±1.38"
+        }
+      }
+    },
+    "quan-2023/p15-panel": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "noodles with 15:85 (%w/w) mushroom powder: wheat flour (GOMP3); cooked before being evaluated",
+        "panel_size": "40",
+        "panel_type": "panelists aged between 20 and 35; training not stated",
+        "scale_min": "not stated",
+        "scale_max": "9",
+        "scale_words": "9-point hedonic scale; scores between 4 and 8 described as mild dislike to like very much",
+        "comparison_samples": "noodles with 0, 5, 10 and 15% golden oyster mushroom powder"
+      },
+      "rows": {
+        "appearance": {
+          "value": 4.57,
+          "unit": "points",
+          "sd": 1.43,
+          "quote": "GOMP3 | 4.57b ±1.43 | 6.83b ±1.34 | 5.87a ±1.22 | 6.83a ±1.39 | 6.13b ±1.83 | 6.40b ±1.13"
+        },
+        "colour": {
+          "value": 6.83,
+          "unit": "points",
+          "sd": 1.34,
+          "quote": "GOMP3 | 4.57b ±1.43 | 6.83b ±1.34 | 5.87a ±1.22 | 6.83a ±1.39 | 6.13b ±1.83 | 6.40b ±1.13"
+        },
+        "flavour": {
+          "value": 5.87,
+          "unit": "points",
+          "sd": 1.22,
+          "quote": "GOMP3 | 4.57b ±1.43 | 6.83b ±1.34 | 5.87a ±1.22 | 6.83a ±1.39 | 6.13b ±1.83 | 6.40b ±1.13"
+        },
+        "taste": {
+          "value": 6.83,
+          "unit": "points",
+          "sd": 1.39,
+          "quote": "GOMP3 | 4.57b ±1.43 | 6.83b ±1.34 | 5.87a ±1.22 | 6.83a ±1.39 | 6.13b ±1.83 | 6.40b ±1.13"
+        },
+        "texture": {
+          "value": 6.13,
+          "unit": "points",
+          "sd": 1.83,
+          "quote": "GOMP3 | 4.57b ±1.43 | 6.83b ±1.34 | 5.87a ±1.22 | 6.83a ±1.39 | 6.13b ±1.83 | 6.40b ±1.13"
+        },
+        "overall_appeal": {
+          "value": 6.4,
+          "unit": "points",
+          "sd": 1.13,
+          "quote": "GOMP3 | 4.57b ±1.43 | 6.83b ±1.34 | 5.87a ±1.22 | 6.83a ±1.39 | 6.13b ±1.83 | 6.40b ±1.13"
+        }
+      }
+    },
+    "quan-2023/p15-cut": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "noodles with 15:85 (%w/w) mushroom powder: wheat flour (GOMP3); steamed at 95°C for 3 min and dried at 60°C for 1 h; cooking before the cutting test not stated",
+        "instrument": "texture analyzer (TMS Pro, USA), Light Weight Blade Set with a 1.2 mm thick stainless steel precision blade",
+        "test_settings": "compression; test speed 40 mm/min; displacement 10 mm; trigger force 50 N",
+        "comparison_samples": "noodles with 0, 5, 10 and 15% golden oyster mushroom powder"
+      },
+      "rows": {
+        "shear_force": {
+          "value": 8.65,
+          "unit": "N",
+          "sd": 0.52,
+          "quote": "GOMP3 ... Cutting force (N) 8.65c ±0.52"
+        }
+      }
+    }
+  },
+  "facts": {
+    "quan-2023/noodles": {
+      "found": true,
+      "value": "Noodles of wheat flour, whole egg and salt in which golden oyster mushroom powder replaced 5, 10 or 15% of the wheat flour",
+      "record": {
+        "product_type": "wheat flour noodles with whole egg",
+        "form_used": "mushrooms dried at 55 °C and ground to powder",
+        "inclusion_level": "5, 10 and 15% in place of wheat flour (Table 1)",
+        "main_result": "All noodles with mushroom needed less cutting force than the control; 15% lowered the appearance, colour, texture and overall appeal scores"
+      },
+      "quote": "supplementing wheat flour with GOMP equivalent to 5–15% of the total wheat flour weight. … However, a lower cutting force (N) was required to cut GOMP-enriched noodles compared to control noodles. … However, adding 15% GOMP caused decreases in the appearance, color, texture, and overall appeal scores (p < 0.05).",
+      "agrees": true
+    }
+  }
+}

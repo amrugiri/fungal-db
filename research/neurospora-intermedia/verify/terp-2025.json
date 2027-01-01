@@ -1,0 +1,18 @@
+{
+  "reader": "no sets in this source; facts: read again, not blind, by a fresh last reader (claude-opus-5-6) on 2027-01-01, replacing the earlier blind reading",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12565556/",
+  "sets": {},
+  "facts": {
+    "terp-2025/strain": {
+      "found": true,
+      "value": "NRRL 2884, bought from ATCC (36935) as N. sitophila and isolated from oncom, Indonesia; the study's phylogeny places it with N. intermedia and it is renamed",
+      "record": {
+        "collection": "ATCC; NRRL",
+        "number": "ATCC 36935; NRRL 2884",
+        "used_for": "genome sequencing and assembly"
+      },
+      "quote": "Neurospora sitophila (NRRL 2884) was acquired from ATCC® (36935™) and was isolated from Oncom, Indonesia. … The acquired strain of Neurospora sitophila will be denominated as Neurospora intermedia NRRL 2884, as it was incorrectly identified when acquired from the strain collection in 2022. Revisiting the collection in 2025, it is stated that “The DNA sequences indicate that this strain is phylogenetically closer to N. intermedia than N. sitophila”, which also is confirmed in this study.",
+      "agrees": true
+    }
+  }
+}

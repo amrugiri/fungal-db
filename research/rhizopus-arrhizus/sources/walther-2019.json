@@ -1,0 +1,74 @@
+{
+ "source": {
+  "id": "walther-2019",
+  "kind": "review",
+  "authors": "Walther G, Wagner L, Kurzai O",
+  "year": 2019,
+  "title": "Updates on the Taxonomy of Mucorales with an Emphasis on Clinically Important Taxa",
+  "venue": "Journal of Fungi 5(4), 106",
+  "doi": "10.3390/jof5040106",
+  "url": "https://doi.org/10.3390/jof5040106",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6958464/fullTextXML",
+  "funding": "Deutsche Forschungsgemeinschaft WA 3518/1-1; Robert Koch Institut 1369-240"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "walther-2019/accepted-name",
+   "field": "accepted_name",
+   "value": "Rhizopus arrhizus",
+   "record": {
+    "authority": "Fischer, as cited in the text"
+   },
+   "quote": "However, Ellis [102] designated an ex-neotype strain for R. arrhizus, thus legitimizing the name R. arrhizus. Consequently, the name R. arrhizus has priority.",
+   "locator": "Section 4.7.2"
+  },
+  {
+   "id": "walther-2019/synonym-oryzae",
+   "field": "synonym",
+   "value": "Rhizopus oryzae",
+   "record": {},
+   "quote": "Because the ex-type strain of R. oryzae clusters with the ex-neotype strain of R. arrhizus, R. oryzae should be treated as synonym of R. arrhizus [26].",
+   "locator": "Section 4.7.2"
+  },
+  {
+   "id": "walther-2019/synonym-delemar",
+   "field": "synonym",
+   "value": "Rhizopus delemar, kept by these authors as the variety R. arrhizus var. delemar",
+   "record": {},
+   "quote": "In conclusion, conventional multi-locus studies and genome-based phylogenetic analyses recognized separate clades for var. arrhizus and var. delemar. … Until we fully understand the population structure in R. arrhizus, we recommend that their status as varieties be maintained.",
+   "locator": "Section 4.7.2"
+  },
+  {
+   "id": "walther-2019/synonym-amylomyces",
+   "field": "synonym",
+   "value": "Amylomyces rouxii",
+   "record": {},
+   "quote": "As a consequence, the species is now treated as a synonym of R. arrhizus.",
+   "locator": "Section 4.7.2"
+  },
+  {
+   "id": "walther-2019/infection",
+   "field": "safety_note",
+   "value": "This species is the most frequent cause of Rhizopus infections (mucormycosis) in people",
+   "record": {
+    "material": "the living mould; the species as a whole, not food strains in particular"
+   },
+   "quote": "The majority of cases are caused by two species: most frequently by R. arrhizus (syn. R. oryaze), followed by R. microsporus [83].",
+   "locator": "Section 4.7"
+  },
+  {
+   "id": "walther-2019/acids",
+   "field": "production",
+   "value": "The two varieties differ in the acid they build up: var. arrhizus makes lactic acid, var. delemar fumaric and malic acid",
+   "record": {
+    "form": "not stated",
+    "process": "not stated"
+   },
+   "quote": "Variety arrhizus produces and accumulates lactic acid in the medium because it possess two slightly differing genes for lactate dehydrogenase (ldhA and ldhB), while the fumaric and malic acid producing var. delemar possess only ldhB [41,103].",
+   "locator": "Section 4.7.2"
+  }
+ ],
+ "rejected": []
+}

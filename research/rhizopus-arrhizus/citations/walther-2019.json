@@ -1,0 +1,17 @@
+{
+  "id": "walther-2019",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": true,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Crossref: title agrees word for word, first author Walther, 3 authors, Journal of Fungi 5(4), article 106, issued 2019-11-14. No difference. Source kind 'review' is right: it is a review article, and Crossref types it journal-article.",
+    "Crossref has no update-to or updated-by on this DOI, and works?filter=updates:<doi> returns 0 records. No retraction, correction or expression of concern found.",
+    "Peer review: https://www.mdpi.com/journal/jof (HTTP 200) says 'Journal of Fungi is an international, peer-reviewed, open access journal'."
+  ]
+}

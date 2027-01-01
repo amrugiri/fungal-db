@@ -1,0 +1,106 @@
+{
+ "source": {
+  "id": "luo-2026",
+  "kind": "journal",
+  "authors": "Luo J, Pang X, Agarwal D, Buckow R",
+  "year": 2026,
+  "title": "Physical, Volatile, and Flavour Precursor Changes in Faba Bean During Rhizopus oryzae Fermentation",
+  "venue": "Foods 15(20), 3683",
+  "doi": "10.3390/foods15203683",
+  "url": "https://doi.org/10.3390/foods15203683",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13704464/fullTextXML",
+  "funding": null
+ },
+ "sets": [
+  {
+   "id": "luo-2026/split-faba-48h",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 2, row S_48H, Texture columns; settings in section 2.6",
+   "record": {
+    "preparation": "tempeh-like cake of split faba beans, autoclaved first and not cooked after fermentation, fermented 48 h at 25 °C with a commercial R. oryzae starter (Naturita, Amsterdam)",
+    "instrument": "TA.XTplusC Texture Analyser, Stable Micro Systems, P/35 cylinder probe",
+    "test_settings": "two compressions to 40% strain, 10 kg load cell, 3 cm cakes at room temperature",
+    "comparison_samples": "the same faba beans in three particle sizes at 40 and 48 h; no meat or soybean sample"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 4306.7,
+     "unit": "g",
+     "quote": "S_48H … 4306.7 ± 1020.5 a | −15.0 ± 8.2 ab | 20.3 ± 2.6 b | 0.5 ± 0.1 b | 56.5 ± 8.3 a | 1987.4 ± 421.1 a | 1120.0 ± 262.0 a",
+     "sd": 1020.5
+    },
+    {
+     "key": "adhesiveness",
+     "value": -15.0,
+     "unit": "g·s",
+     "quote": "S_48H … 4306.7 ± 1020.5 a | −15.0 ± 8.2 ab | 20.3 ± 2.6 b | 0.5 ± 0.1 b | 56.5 ± 8.3 a | 1987.4 ± 421.1 a | 1120.0 ± 262.0 a",
+     "sd": 8.2
+    },
+    {
+     "key": "resilience",
+     "value": 20.3,
+     "unit": "%",
+     "quote": "S_48H … 4306.7 ± 1020.5 a | −15.0 ± 8.2 ab | 20.3 ± 2.6 b | 0.5 ± 0.1 b | 56.5 ± 8.3 a | 1987.4 ± 421.1 a | 1120.0 ± 262.0 a",
+     "sd": 2.6
+    },
+    {
+     "key": "cohesiveness",
+     "value": 0.5,
+     "unit": "",
+     "quote": "S_48H … 4306.7 ± 1020.5 a | −15.0 ± 8.2 ab | 20.3 ± 2.6 b | 0.5 ± 0.1 b | 56.5 ± 8.3 a | 1987.4 ± 421.1 a | 1120.0 ± 262.0 a",
+     "sd": 0.1
+    },
+    {
+     "key": "springiness",
+     "value": 56.5,
+     "unit": "%",
+     "quote": "S_48H … 4306.7 ± 1020.5 a | −15.0 ± 8.2 ab | 20.3 ± 2.6 b | 0.5 ± 0.1 b | 56.5 ± 8.3 a | 1987.4 ± 421.1 a | 1120.0 ± 262.0 a",
+     "sd": 8.3
+    },
+    {
+     "key": "gumminess",
+     "value": 1987.4,
+     "unit": "",
+     "quote": "S_48H … 4306.7 ± 1020.5 a | −15.0 ± 8.2 ab | 20.3 ± 2.6 b | 0.5 ± 0.1 b | 56.5 ± 8.3 a | 1987.4 ± 421.1 a | 1120.0 ± 262.0 a",
+     "sd": 421.1
+    },
+    {
+     "key": "chewiness",
+     "value": 1120.0,
+     "unit": "",
+     "quote": "S_48H … 4306.7 ± 1020.5 a | −15.0 ± 8.2 ab | 20.3 ± 2.6 b | 0.5 ± 0.1 b | 56.5 ± 8.3 a | 1987.4 ± 421.1 a | 1120.0 ± 262.0 a",
+     "sd": 262.0
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "luo-2026/beany",
+   "field": "flavour",
+   "value": "Several compounds linked to beany and green smells rose during fermentation instead of falling",
+   "record": {
+    "material": "test_product (faba bean tempeh-like cake)",
+    "how_judged": "instrument (HS-SPME GC-MS), not a tasting panel"
+   },
+   "quote": "Several volatiles associated with beany and green odours increased rather than decreased during fermentation",
+   "locator": "Abstract"
+  },
+  {
+   "id": "luo-2026/binding",
+   "field": "texture_note",
+   "value": "A cohesive tempeh-like structure had formed by 40 h",
+   "record": {
+    "material": "test_product (faba bean tempeh-like cake)",
+    "how_judged": "seen by eye and measured by instrument"
+   },
+   "quote": "Mycelial development increased progressively, with cohesive tempeh-like structure formation evident by 40 h.",
+   "locator": "Conclusions"
+  }
+ ],
+ "rejected": []
+}

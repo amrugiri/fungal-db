@@ -1,0 +1,114 @@
+{
+ "source": {
+  "id": "gaertner-2024",
+  "kind": "journal",
+  "authors": "Gärtner AK, Matullat I, Genuttis D, Engelhardt S, Sveinsdóttir K, Niimi J, Rusu A",
+  "year": 2024,
+  "title": "Vegan spread applications of alternative protein from torula yeast: product development and consumer perception",
+  "venue": "Frontiers in Sustainable Food Systems",
+  "doi": "10.3389/fsufs.2023.1285883",
+  "url": "https://doi.org/10.3389/fsufs.2023.1285883",
+  "access": "full_text",
+  "read_at": "https://www.frontiersin.org/articles/10.3389/fsufs.2023.1285883/full",
+  "funding": "European Union Horizon 2020, NextGenProteins (862704); Circular Bio-based Europe Joint Undertaking, SylPlant"
+ },
+ "sets": [
+  {
+   "id": "gaertner-2024/liking-germany-sweden",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Section 3.2, “Balkan”-type spread, Germany and Sweden",
+   "record": {
+    "preparation": "“Balkan”-style vegan spread powder with pea protein, torula yeast powder and flours, mixed with oil and boiling water, cooled and served on bread",
+    "panel_size": "50 in Germany, 48 in Sweden",
+    "panel_type": "consumers aged 18 to 45, Germany and Sweden",
+    "scale_min": "1",
+    "scale_max": "9",
+    "scale_words": "1 = dislike very much, 5 = neither like nor dislike, 9 = like very much",
+    "comparison_samples": "“Leberwurst”-style spread, also with torula yeast; no spread without torula yeast"
+   },
+   "rows": [
+    {
+     "key": "overall_liking",
+     "value": 6.4,
+     "unit": "points",
+     "quote": "The “Balkan”-type spread is rated significantly better in Germany and Sweden, with a mean score of 6.4, compared with Icelandic results with a score of 5.1."
+    }
+   ]
+  },
+  {
+   "id": "gaertner-2024/liking-iceland",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Section 3.2, “Balkan”-type spread, Iceland",
+   "record": {
+    "preparation": "“Balkan”-style vegan spread powder with pea protein, torula yeast powder and flours, mixed with oil and boiling water, cooled and served on bread",
+    "panel_size": "25",
+    "panel_type": "consumers aged 18 to 45, Iceland",
+    "scale_min": "1",
+    "scale_max": "9",
+    "scale_words": "1 = dislike very much, 5 = neither like nor dislike, 9 = like very much",
+    "comparison_samples": "“Leberwurst”-style spread, also with torula yeast; no spread without torula yeast"
+   },
+   "rows": [
+    {
+     "key": "overall_liking",
+     "value": 5.1,
+     "unit": "points",
+     "quote": "The “Balkan”-type spread is rated significantly better in Germany and Sweden, with a mean score of 6.4, compared with Icelandic results with a score of 5.1."
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "gaertner-2024/leberwurst",
+   "field": "analogue_study",
+   "value": "Vegan spread in the style of German liver sausage, made with pea protein, torula yeast powder and flours",
+   "record": {
+    "product_type": "vegan spread, liver-sausage style",
+    "form_used": "torula yeast powder (Arbiom), and crushed textured protein made of pea protein and torula yeast",
+    "inclusion_level": "not stated",
+    "main_result": "Consumers in Germany, Sweden and Iceland scored it near 5 on a 9-point scale: neither like nor dislike"
+   },
+   "quote": "The recipes of both powder–based vegan spreads were composed of the base of pea protein, torula yeast powder, and different flours which are mainly responsible for the texture of the produced spreads and to achieve the “high protein” claim. … In the case of the “Leberwurst”-style, spread crushed TVP, made up of pea protein and torula yeast powder, was added to the final recipe, as certain coarseness was expected for this product. … The savory “Leberwurst”-style spread was equally well-received by consumers across three countries and is scored near 5 points on the scale (neither like nor dislike), which means they have a neutral opinion about the product.",
+   "locator": "Sections 3.1 and 3.2"
+  },
+  {
+   "id": "gaertner-2024/balkan",
+   "field": "analogue_study",
+   "value": "Vegan paprika spread in “Balkan” style, made with pea protein, torula yeast powder and flours",
+   "record": {
+    "product_type": "vegan spread, paprika style",
+    "form_used": "torula yeast powder (Arbiom)",
+    "inclusion_level": "not stated",
+    "main_result": "Mean liking of 6.4 in Germany and Sweden and 5.1 in Iceland on a 9-point scale"
+   },
+   "quote": "The recipes of both powder–based vegan spreads were composed of the base of pea protein, torula yeast powder, and different flours which are mainly responsible for the texture of the produced spreads and to achieve the “high protein” claim. … The “Balkan”-type spread is rated significantly better in Germany and Sweden, with a mean score of 6.4, compared with Icelandic results with a score of 5.1.",
+   "locator": "Sections 3.1 and 3.2"
+  },
+  {
+   "id": "gaertner-2024/mouthfeel",
+   "field": "texture_note",
+   "value": "In open answers, sandy and slimy characteristics were named, in a passage mainly about the “Balkan”-style spread with pea protein and torula yeast",
+   "record": {
+    "material": "test_product, vegan spreads with pea protein and torula yeast",
+    "how_judged": "open questions in a blind consumer test"
+   },
+   "quote": "The open questions from the blind tasting provide additional information about the optimization potential for both spread products. Essentially, the seasoning and the mouthfeel are characteristics, in which the “Balkan” - style product, in particular, can be optimized. Some consumers in all countries remark that the product tastes too spicy and in general too intense. In addition, sandy and slimy characteristics were identified.",
+   "locator": "Section 4"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Protein, fat, carbohydrate and fibre of the two spreads",
+   "why": "Calculated from the raw materials, not measured."
+  },
+  {
+   "what": "Liking of the “Leberwurst”-style spread as a number",
+   "why": "The text only says “near 5 points”; the means are in a graph."
+  }
+ ]
+}

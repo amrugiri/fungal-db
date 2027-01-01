@@ -1,0 +1,158 @@
+{
+  "reader": "second reader (blind), claude-opus-5-6; facts and records re-read 2027-01-01 by a fresh reader",
+  "read_at": "https://bioresources.cnr.ncsu.edu/wp-content/uploads/2018/05/BioRes_13_3_5013_Asadollahzadeh_GSRT_Prodn_Fungal_Biomass_Protein_Cultivat_Waste_Streams_Pulping_13516.pdf",
+  "sets": {
+    "asadollahzadeh-2018/dry": {
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Rhizopus oryzae CCUG 28958, grown in a 4-L airlift bioreactor on spent sulfite liquor diluted to 60% (SSL60%)",
+        "protein_method": "Kjeldahl method using a Kjeltec 2300 analyzer unit (FOSS), expressed as N × 6.25",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": {
+        "protein": {
+          "value": 448.98,
+          "unit": "g/kg",
+          "sd": 1.7,
+          "quote": "R. oryzae SSL60 448.98 ± 1.70 57.28 ± 2.84 79.17 ± 1.21 324.22 ± 3.82"
+        },
+        "fat": {
+          "value": 57.28,
+          "unit": "g/kg",
+          "sd": 2.84,
+          "quote": "R. oryzae SSL60 448.98 ± 1.70 57.28 ± 2.84 79.17 ± 1.21 324.22 ± 3.82"
+        },
+        "ash": {
+          "value": 79.17,
+          "unit": "g/kg",
+          "sd": 1.21,
+          "quote": "R. oryzae SSL60 448.98 ± 1.70 57.28 ± 2.84 79.17 ± 1.21 324.22 ± 3.82"
+        }
+      }
+    },
+    "asadollahzadeh-2018/minerals": {
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Rhizopus oryzae CCUG 28958, grown in a 4-L airlift bioreactor on spent sulfite liquor diluted to 60% (SSL60%)",
+        "protein_method": "Kjeldahl method using a Kjeltec 2300 analyzer unit (FOSS), expressed as N × 6.25",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": {
+        "calcium": {
+          "value": 1.83,
+          "unit": "g/kg",
+          "sd": 0.64,
+          "quote": "Table 5, R. oryzae SSL60%: Ca 1.83 ± 0.64"
+        },
+        "potassium": {
+          "value": 7.39,
+          "unit": "g/kg",
+          "sd": 0.66,
+          "quote": "Table 5, R. oryzae SSL60%: K 7.39 ± 0.66"
+        },
+        "magnesium": {
+          "value": 2.63,
+          "unit": "g/kg",
+          "sd": 0.7,
+          "quote": "Table 5, R. oryzae SSL60%: Mg 2.63 ± 0.70"
+        },
+        "sodium": {
+          "value": 3.19,
+          "unit": "g/kg",
+          "sd": 0.04,
+          "quote": "Table 5, R. oryzae SSL60%: Na 3.19 ± 0.04"
+        },
+        "phosphorus": {
+          "value": 20.5,
+          "unit": "g/kg",
+          "sd": 0.83,
+          "quote": "Table 5, R. oryzae SSL60%: P 20.50 ± 0.83"
+        }
+      }
+    },
+    "asadollahzadeh-2018/amino-acids": {
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Rhizopus oryzae CCUG 28958, grown in a 4-L airlift bioreactor on spent sulfite liquor diluted to 60% (SSL60%)",
+        "hydrolysis_method": "6 M HCl for 24 h at 110 °C, then derivatized with o-phthaldialdehyde (OPA); HPLC with a C18 column and fluorescence detector"
+      },
+      "rows": {
+        "histidine": {
+          "value": 35.96,
+          "unit": "g/kg",
+          "sd": 1.25,
+          "quote": "Table 3, R. oryzae SSL60%: Histidine 35.96 ± 1.25"
+        },
+        "threonine": {
+          "value": 50.19,
+          "unit": "g/kg",
+          "sd": 0.97,
+          "quote": "Table 3, R. oryzae SSL60%: Threonine 50.19 ± 0.97"
+        },
+        "arginine": {
+          "value": 19.44,
+          "unit": "g/kg",
+          "sd": 1.35,
+          "quote": "Table 3, R. oryzae SSL60%: Arginine 19.44 ± 1.35"
+        },
+        "methionine": {
+          "value": 13.1,
+          "unit": "g/kg",
+          "sd": 0.14,
+          "quote": "Table 3, R. oryzae SSL60%: Methionine 13.10 ± 0.14"
+        },
+        "valine": {
+          "value": 34.39,
+          "unit": "g/kg",
+          "sd": 0.87,
+          "quote": "Table 3, R. oryzae SSL60%: Valine 34.39 ± 0.87"
+        },
+        "phenylalanine": {
+          "value": 16.48,
+          "unit": "g/kg",
+          "sd": 1.36,
+          "quote": "Table 3, R. oryzae SSL60%: Phenylalanine 16.48 ± 1.36"
+        },
+        "isoleucine": {
+          "value": 25.77,
+          "unit": "g/kg",
+          "sd": 0.89,
+          "quote": "Table 3, R. oryzae SSL60%: Isoleucine 25.77 ± 0.89"
+        },
+        "leucine": {
+          "value": 36.5,
+          "unit": "g/kg",
+          "sd": 1.11,
+          "quote": "Table 3, R. oryzae SSL60%: Leucine 36.50 ± 1.11"
+        },
+        "lysine": {
+          "value": 13.15,
+          "unit": "g/kg",
+          "sd": 0.93,
+          "quote": "Table 3, R. oryzae SSL60%: Lysine 13.15 ± 0.93"
+        },
+        "tryptophan": {
+          "value": 6.78,
+          "unit": "g/kg",
+          "sd": 0.97,
+          "quote": "Table 3, R. oryzae SSL60%: Tryptophan 6.78 ± 0.97"
+        }
+      }
+    }
+  },
+  "facts": {
+    "asadollahzadeh-2018/production": {
+      "found": true,
+      "value": "R. oryzae was grown in a 4-L airlift bioreactor (0.85 vvm, 35 °C, pH 5.5) on spent sulfite liquor diluted to 60%, a pulping waste liquor, and gave a maximum of 5.47 g of biomass per liter of spent liquor",
+      "record": {
+        "form": "fungal biomass",
+        "process": "cultivation on diluted spent liquors in an airlift bioreactor with airflow of 0.85 vvm at 35 °C and pH 5.5"
+      },
+      "quote": "Maximum values of 10.17 g, 6.14 g, and 5.47 g of biomass per liter of spent liquor were achieved in the cultivation of A. oryzae, M. indicus, and R. oryzae on the spent sulfite liquor (SSL) diluted to 60%, respectively",
+      "agrees": true
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+ "source": {
+  "id": "us-cfr-173-130",
+  "kind": "regulatory",
+  "authors": "US Food and Drug Administration",
+  "year": 2026,
+  "title": "21 CFR 173.130, Carbohydrase derived from Rhizopus oryzae",
+  "venue": "Electronic Code of Federal Regulations, edition of 2026-12-01",
+  "doi": null,
+  "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-173/subpart-B/section-173.130",
+  "access": "full_text",
+  "read_at": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-21.xml?part=173&section=173.130",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "us-cfr-173-130/enzyme",
+   "field": "approval",
+   "value": "US rules allow an enzyme (carbohydrase) from R. oryzae for making dextrose from starch; the mould itself must be completely removed",
+   "record": {
+    "jurisdiction": "United States",
+    "identifier": "21 CFR 173.130",
+    "date": "edition of 2026-12-01; date of first adoption not read",
+    "outcome_words": "may be safely used in the production of dextrose from starch",
+    "strain_or_product": "carbohydrase enzyme from R. oryzae; no strain named"
+   },
+   "quote": "Carbohydrase from Rhizopus oryzae may be safely used in the production of dextrose from starch in accordance with the following prescribed conditions: … (d) The carbohydrase is produced by a process which completely removes the organism Rhizopus oryzae from the carbohydrase product.",
+   "locator": "Opening sentence and paragraph (d)"
+  }
+ ],
+ "rejected": []
+}

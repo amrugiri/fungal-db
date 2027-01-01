@@ -1,0 +1,98 @@
+{
+  "reader": "rows, material and basis: the earlier blind reading; facts and set records: read again, not blind, by a fresh last reader (claude-opus-5-6) on 2027-01-01",
+  "read_at": "https://zenodo.org/records/17301071",
+  "sets": {
+    "hoxha-2025/ni-glucose-total": {
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "N. intermedia CBS 131.92, 48 h in a 4 L bubble column on synthetic medium (15 g/L glucose, 5 g/L yeast extract), washed, oven-dried at 70 °C",
+        "hydrolysis_method": "6 M HCl, 110 °C, 24 h, under nitrogen, LC-MS; tryptophan could not be measured; the table prints essential amino acids only"
+      },
+      "rows": {
+        "total": {
+          "value": 19.6,
+          "unit": "% dw",
+          "sd": 0.68,
+          "quote": "SYN | NI | Total amino acids (% dw): 19.6 ± 0.68de"
+        }
+      }
+    },
+    "hoxha-2025/ni-glucose-profile": {
+      "material": "mycelium",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "N. intermedia CBS 131.92, 48 h in a 4 L bubble column on synthetic medium (15 g/L glucose, 5 g/L yeast extract), washed, oven-dried at 70 °C",
+        "hydrolysis_method": "6 M HCl, 110 °C, 24 h, under nitrogen, LC-MS; tryptophan could not be measured; the table prints essential amino acids only"
+      },
+      "rows": {
+        "lysine": {
+          "value": 9.74,
+          "unit": "% total AA",
+          "sd": 0.1,
+          "quote": "SYN | NI | Lysine: 9.74 ± 0.1b"
+        },
+        "histidine": {
+          "value": 2.87,
+          "unit": "% total AA",
+          "sd": 0.07,
+          "quote": "SYN | NI | Histidine: 2.87 ± 0.07abcd"
+        },
+        "threonine": {
+          "value": 6.28,
+          "unit": "% total AA",
+          "sd": 0.1,
+          "quote": "SYN | NI | Threonine: 6.28 ± 0.1a"
+        },
+        "valine": {
+          "value": 5.83,
+          "unit": "% total AA",
+          "sd": 0.08,
+          "quote": "SYN | NI | Valine: 5.83 ± 0.08ef"
+        },
+        "methionine": {
+          "value": 1.31,
+          "unit": "% total AA",
+          "sd": 0.03,
+          "quote": "SYN | NI | Methionine: 1.31 ± 0.03f"
+        },
+        "isoleucine": {
+          "value": 4.62,
+          "unit": "% total AA",
+          "sd": 0.22,
+          "quote": "SYN | NI | Isoleucine: 4.62 ± 0.22fg"
+        },
+        "leucine": {
+          "value": 7.71,
+          "unit": "% total AA",
+          "sd": 0.23,
+          "quote": "SYN | NI | Leucine: 7.71 ± 0.23cd"
+        },
+        "phenylalanine": {
+          "value": 4.49,
+          "unit": "% total AA",
+          "sd": 0.06,
+          "quote": "SYN | NI | Phenylalanine: 4.49 ± 0.06d"
+        },
+        "total_essential": {
+          "value": 42.85,
+          "unit": "% total AA",
+          "sd": 0.51,
+          "quote": "SYN | NI | Essential AA: 42.85 ± 0.51de"
+        }
+      }
+    }
+  },
+  "facts": {
+    "hoxha-2025/ni-limiting": {
+      "found": true,
+      "value": "Methionine is the one essential amino acid named as missing the FAO/WHO requirement, except on wine lees and grape marc. On glucose, N. intermedia had 1.31% of amino acids against 1.6% of protein. Tryptophan could not be measured. The paper does not use the word limiting here",
+      "record": {
+        "reference_pattern": "FAO/WHO adult requirement (FAO, 2007), methionine 16 mg/g protein",
+        "material": "biomass of N. intermedia CBS 131.92 grown on synthetic glucose medium"
+      },
+      "quote": "the amino acid profiles of the fungal biomass fulfill FAO/WHO essential amino acid requirements, except for methionine, which only met or surpassed the requirement when the fungi were cultivated on wine lees and grape marc. … [Table 1] SYN | NI | Methionine 1.31 ± 0.03 … Adult amino acid requirement (%protein) | Methionine 1.6",
+      "agrees": true
+    }
+  }
+}

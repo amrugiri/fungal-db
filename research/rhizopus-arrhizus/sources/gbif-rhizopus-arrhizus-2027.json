@@ -1,0 +1,105 @@
+{
+ "source": {
+  "id": "gbif-rhizopus-arrhizus-2027",
+  "kind": "taxonomy_db",
+  "authors": "GBIF Secretariat",
+  "year": 2027,
+  "title": "Rhizopus arrhizus A.Fisch., taxon 3386532",
+  "venue": "GBIF Backbone Taxonomy, read 2027-01-01",
+  "doi": null,
+  "url": "https://www.gbif.org/species/3386532",
+  "access": "full_text",
+  "read_at": "https://api.gbif.org/v1/species/3386532",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "gbif-rhizopus-arrhizus-2027/accepted-name",
+   "field": "accepted_name",
+   "value": "Rhizopus arrhizus A.Fisch.",
+   "record": {
+    "authority": "A.Fisch."
+   },
+   "quote": "\"scientificName\":\"Rhizopus arrhizus A.Fisch.\" … \"taxonomicStatus\":\"ACCEPTED\"",
+   "locator": "fields scientificName and taxonomicStatus"
+  },
+  {
+   "id": "gbif-rhizopus-arrhizus-2027/synonym-oryzae",
+   "field": "synonym",
+   "value": "Rhizopus oryzae Went & Prins.Geerl.",
+   "record": {},
+   "quote": "\"scientificName\":\"Rhizopus oryzae Went & Prins.Geerl.\" … \"taxonomicStatus\":\"HETEROTYPIC_SYNONYM\"",
+   "locator": "https://api.gbif.org/v1/species/7258386, fields scientificName, taxonomicStatus and accepted"
+  },
+  {
+   "id": "gbif-rhizopus-arrhizus-2027/synonym-delemar",
+   "field": "synonym",
+   "value": "Rhizopus delemar Boidin ex Wehmer & Hanzawa",
+   "record": {},
+   "quote": "\"scientificName\":\"Rhizopus delemar Boidin ex Wehmer & Hanzawa\" … \"taxonomicStatus\":\"SYNONYM\"",
+   "locator": "https://api.gbif.org/v1/species/3386612, fields scientificName, taxonomicStatus and accepted"
+  },
+  {
+   "id": "gbif-rhizopus-arrhizus-2027/kingdom",
+   "field": "lineage",
+   "value": "Fungi",
+   "record": {
+    "rank": "kingdom"
+   },
+   "quote": "\"kingdom\":\"Fungi\"",
+   "locator": "field kingdom"
+  },
+  {
+   "id": "gbif-rhizopus-arrhizus-2027/phylum",
+   "field": "lineage",
+   "value": "Mucoromycota",
+   "record": {
+    "rank": "phylum"
+   },
+   "quote": "\"phylum\":\"Mucoromycota\"",
+   "locator": "field phylum"
+  },
+  {
+   "id": "gbif-rhizopus-arrhizus-2027/class",
+   "field": "lineage",
+   "value": "Mucoromycetes",
+   "record": {
+    "rank": "class"
+   },
+   "quote": "\"class\":\"Mucoromycetes\"",
+   "locator": "field class"
+  },
+  {
+   "id": "gbif-rhizopus-arrhizus-2027/order",
+   "field": "lineage",
+   "value": "Mucorales",
+   "record": {
+    "rank": "order"
+   },
+   "quote": "\"order\":\"Mucorales\"",
+   "locator": "field order"
+  },
+  {
+   "id": "gbif-rhizopus-arrhizus-2027/family",
+   "field": "lineage",
+   "value": "Rhizopodaceae",
+   "record": {
+    "rank": "family"
+   },
+   "quote": "\"family\":\"Rhizopodaceae\"",
+   "locator": "field family"
+  },
+  {
+   "id": "gbif-rhizopus-arrhizus-2027/genus",
+   "field": "lineage",
+   "value": "Rhizopus",
+   "record": {
+    "rank": "genus"
+   },
+   "quote": "\"genus\":\"Rhizopus\"",
+   "locator": "field genus"
+  }
+ ],
+ "rejected": []
+}

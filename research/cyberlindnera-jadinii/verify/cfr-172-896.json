@@ -1,0 +1,13 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-21.xml?part=172&section=172.896",
+  "sets": {},
+  "facts": {
+    "cfr-172-896/approval": {
+      "found": true,
+      "value": "Dried torula yeast (Candida utilis) may be safely used in food provided its total folic acid content does not exceed 0.04 milligram per gram of yeast; text in force on 2026-12-01",
+      "quote": "Dried yeast (Saccharomyces cerevisiae and Saccharomyces fragilis) and dried torula yeast (Candida utilis) may be safely used in food provided the total folic acid content of the yeast does not exceed 0.04 milligram per gram of yeast (approximately 0.008 milligram of pteroyglutamic acid per gram of yeast).",
+      "agrees": true
+    }
+  }
+}

@@ -1,0 +1,401 @@
+{
+ "source": {
+  "id": "zhang-2022-drying",
+  "kind": "journal",
+  "authors": "Zhang M, Xing S, Fu C, Fang F, Liu J, Kan J, Qian C, Chai Q, Jin C",
+  "year": 2022,
+  "title": "Effects of Drying Methods on Taste Components and Flavor Characterization of Cordyceps militaris",
+  "venue": "Foods 11(23):3933",
+  "doi": "10.3390/foods11233933",
+  "url": "https://www.mdpi.com/2304-8158/11/23/3933",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9735880/fullTextXML",
+  "funding": "National Natural Science Foundation of China (32001820); Yangzhou Excellent Doctoral Talent Funding Project (137011931); Yangzhou University (137011662)"
+ },
+ "sets": [
+  {
+   "id": "zhang-2022-drying/hot-air-free-amino-acids",
+   "kind": "taste_compounds",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 1, column HAD",
+   "record": {
+    "method": "Extracted with 5% trichloroacetic acid, liquid chromatography",
+    "preparation": "Hot-air dried at 50 °C, moisture below 9.0%"
+   },
+   "rows": [
+    {
+     "key": "free_aspartic_acid",
+     "value": 2.03,
+     "unit": "mg/g",
+     "quote": "Asp | 2.03 ± 0.02 a | 1.59 ± 0.05 b | 1.39 ± 0.09 c | 1.69 ± 0.05 b",
+     "sd": 0.02
+    },
+    {
+     "key": "free_glutamic_acid",
+     "value": 6.78,
+     "unit": "mg/g",
+     "quote": "Glu | 6.78 ± 0.03 a | 5.28 ± 0.06 c | 3.71 ± 0.08 d | 6.22 ± 0.04 b",
+     "sd": 0.03
+    },
+    {
+     "key": "free_serine",
+     "value": 1.09,
+     "unit": "mg/g",
+     "quote": "Ser | 1.09 ± 0.01 b | 1.07 ± 0.01 b | 1.10 ± 0.02 b | 1.13 ± 0.01 a",
+     "sd": 0.01
+    },
+    {
+     "key": "free_histidine",
+     "value": 0.9,
+     "unit": "mg/g",
+     "quote": "His | 0.90 ± 0.02 c | 1.11 ± 0.01 b | 0.73 ± 0.04 d | 1.60 ± 0.02 a",
+     "sd": 0.02
+    },
+    {
+     "key": "free_glycine",
+     "value": 0.83,
+     "unit": "mg/g",
+     "quote": "Gly | 0.83 ± 0.02 b | 0.82 ± 0.04 b | 1.05 ± 0.04 a | 0.84 ± 0.04 b",
+     "sd": 0.02
+    },
+    {
+     "key": "free_proline",
+     "value": 1.64,
+     "unit": "mg/g",
+     "quote": "Pro | 1.64 ± 0.02 d | 2.20 ± 0.00 c | 2.44 ± 0.01 a | 2.35 ± 0.01 b",
+     "sd": 0.02
+    },
+    {
+     "key": "free_arginine",
+     "value": 2.78,
+     "unit": "mg/g",
+     "quote": "Arg | 2.78 ± 0.02 a | 2.52 ± 0.04 c | 2.82 ± 0.02 a | 2.67 ± 0.02 b",
+     "sd": 0.02
+    },
+    {
+     "key": "free_alanine",
+     "value": 10.85,
+     "unit": "mg/g",
+     "quote": "Ala | 10.85 ± 0.02 a | 8.55 ± 0.03 d | 10.49 ± 0.01 b | 8.64 ± 0.03 c",
+     "sd": 0.02
+    },
+    {
+     "key": "free_tyrosine",
+     "value": 2.07,
+     "unit": "mg/g",
+     "quote": "Tyr | 2.07 ± 0.02 a | 1.79 ± 0.01 b | 1.60 ± 0.03 c | 2.06 ± 0.04 a",
+     "sd": 0.02
+    },
+    {
+     "key": "free_threonine",
+     "value": 4.08,
+     "unit": "mg/g",
+     "quote": "Thr | 4.08 ± 0.02 a | 3.66 ± 0.04 b | 3.65 ± 0.04 b | 3.22 ± 0.02 c",
+     "sd": 0.02
+    },
+    {
+     "key": "free_valine",
+     "value": 3.14,
+     "unit": "mg/g",
+     "quote": "Val | 3.14 ± 0.02 c | 2.88 ± 0.02 d | 3.60 ± 0.04 a | 3.32 ± 0.02 b",
+     "sd": 0.02
+    },
+    {
+     "key": "free_methionine",
+     "value": 0.28,
+     "unit": "mg/g",
+     "quote": "Met | 0.28 ± 0.03 a | 0.19 ± 0.03 b | 0.12 ± 0.02 b | 0.14 ± 0.04 b",
+     "sd": 0.03
+    },
+    {
+     "key": "free_isoleucine",
+     "value": 0.42,
+     "unit": "mg/g",
+     "quote": "Ile | 0.42 ± 0.04 c | 0.56 ± 0.03 b | 0.66 ± 0.04 a | 0.70 ± 0.02 a",
+     "sd": 0.04
+    },
+    {
+     "key": "free_phenylalanine",
+     "value": 1.17,
+     "unit": "mg/g",
+     "quote": "Phe | 1.17 ± 0.04 a | 0.79 ± 0.02 c | 0.99 ± 0.04 b | 0.94 ± 0.03 b",
+     "sd": 0.04
+    },
+    {
+     "key": "free_leucine",
+     "value": 1.31,
+     "unit": "mg/g",
+     "quote": "Leu | 1.31 ± 0.03 b | 1.21 ± 0.03 c | 1.43 ± 0.03 a | 1.45 ± 0.03 a",
+     "sd": 0.03
+    },
+    {
+     "key": "free_lysine",
+     "value": 2.16,
+     "unit": "mg/g",
+     "quote": "Lys | 2.16 ± 0.03 a | 1.88 ± 0.02 c | 1.98 ± 0.04 b | 1.80 ± 0.04 d",
+     "sd": 0.03
+    }
+   ]
+  },
+  {
+   "id": "zhang-2022-drying/hot-air-nucleotides",
+   "kind": "taste_compounds",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 2, column HAD",
+   "record": {
+    "method": "Boiled in water, HPLC at 254 nm",
+    "preparation": "Hot-air dried at 50 °C, moisture below 9.0%"
+   },
+   "rows": [
+    {
+     "key": "cmp",
+     "value": 1.15,
+     "unit": "mg/g",
+     "quote": "5′-CMP | 1.15 ± 0.11 ab | 1.06 ± 0.07 b | 1.55 ± 0.29 a | 1.31 ± 0.15 ab",
+     "sd": 0.11
+    },
+    {
+     "key": "amp",
+     "value": 1.06,
+     "unit": "mg/g",
+     "quote": "5′-AMP | 1.06 ± 0.07 a | 0.62 ± 0.11 b | 0.68 ± 0.19 b | 1.15 ± 0.12 a",
+     "sd": 0.07
+    },
+    {
+     "key": "ump",
+     "value": 5.26,
+     "unit": "mg/g",
+     "quote": "5′-UMP | 5.26 ± 0.19 b | 5.96 ± 0.05 a | 5.04 ± 0.20 bc | 4.84 ± 0.13 c",
+     "sd": 0.19
+    },
+    {
+     "key": "gmp",
+     "value": 0.42,
+     "unit": "mg/g",
+     "quote": "5′-GMP | 0.42 ± 0.10 b | 0.53 ± 0.11 b | 0.65 ± 0.14 b | 0.98 ± 0.18 a",
+     "sd": 0.1
+    },
+    {
+     "key": "imp",
+     "value": 0.11,
+     "unit": "mg/g",
+     "quote": "5′-IMP | 0.11 ± 0.00 a | 0.09 ± 0.04 a | 0.07 ± 0.01 a | 0.05 ± 0.02 a",
+     "sd": 0.0
+    }
+   ]
+  },
+  {
+   "id": "zhang-2022-drying/freeze-dried-free-amino-acids",
+   "kind": "taste_compounds",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 1, column VFD",
+   "record": {
+    "method": "Extracted with 5% trichloroacetic acid, liquid chromatography",
+    "preparation": "Freeze-dried, moisture 9.0%"
+   },
+   "rows": [
+    {
+     "key": "free_aspartic_acid",
+     "value": 1.59,
+     "unit": "mg/g",
+     "quote": "Asp | 2.03 ± 0.02 a | 1.59 ± 0.05 b | 1.39 ± 0.09 c | 1.69 ± 0.05 b",
+     "sd": 0.05
+    },
+    {
+     "key": "free_glutamic_acid",
+     "value": 5.28,
+     "unit": "mg/g",
+     "quote": "Glu | 6.78 ± 0.03 a | 5.28 ± 0.06 c | 3.71 ± 0.08 d | 6.22 ± 0.04 b",
+     "sd": 0.06
+    },
+    {
+     "key": "free_serine",
+     "value": 1.07,
+     "unit": "mg/g",
+     "quote": "Ser | 1.09 ± 0.01 b | 1.07 ± 0.01 b | 1.10 ± 0.02 b | 1.13 ± 0.01 a",
+     "sd": 0.01
+    },
+    {
+     "key": "free_histidine",
+     "value": 1.11,
+     "unit": "mg/g",
+     "quote": "His | 0.90 ± 0.02 c | 1.11 ± 0.01 b | 0.73 ± 0.04 d | 1.60 ± 0.02 a",
+     "sd": 0.01
+    },
+    {
+     "key": "free_glycine",
+     "value": 0.82,
+     "unit": "mg/g",
+     "quote": "Gly | 0.83 ± 0.02 b | 0.82 ± 0.04 b | 1.05 ± 0.04 a | 0.84 ± 0.04 b",
+     "sd": 0.04
+    },
+    {
+     "key": "free_proline",
+     "value": 2.2,
+     "unit": "mg/g",
+     "quote": "Pro | 1.64 ± 0.02 d | 2.20 ± 0.00 c | 2.44 ± 0.01 a | 2.35 ± 0.01 b",
+     "sd": 0.0
+    },
+    {
+     "key": "free_arginine",
+     "value": 2.52,
+     "unit": "mg/g",
+     "quote": "Arg | 2.78 ± 0.02 a | 2.52 ± 0.04 c | 2.82 ± 0.02 a | 2.67 ± 0.02 b",
+     "sd": 0.04
+    },
+    {
+     "key": "free_alanine",
+     "value": 8.55,
+     "unit": "mg/g",
+     "quote": "Ala | 10.85 ± 0.02 a | 8.55 ± 0.03 d | 10.49 ± 0.01 b | 8.64 ± 0.03 c",
+     "sd": 0.03
+    },
+    {
+     "key": "free_tyrosine",
+     "value": 1.79,
+     "unit": "mg/g",
+     "quote": "Tyr | 2.07 ± 0.02 a | 1.79 ± 0.01 b | 1.60 ± 0.03 c | 2.06 ± 0.04 a",
+     "sd": 0.01
+    },
+    {
+     "key": "free_threonine",
+     "value": 3.66,
+     "unit": "mg/g",
+     "quote": "Thr | 4.08 ± 0.02 a | 3.66 ± 0.04 b | 3.65 ± 0.04 b | 3.22 ± 0.02 c",
+     "sd": 0.04
+    },
+    {
+     "key": "free_valine",
+     "value": 2.88,
+     "unit": "mg/g",
+     "quote": "Val | 3.14 ± 0.02 c | 2.88 ± 0.02 d | 3.60 ± 0.04 a | 3.32 ± 0.02 b",
+     "sd": 0.02
+    },
+    {
+     "key": "free_methionine",
+     "value": 0.19,
+     "unit": "mg/g",
+     "quote": "Met | 0.28 ± 0.03 a | 0.19 ± 0.03 b | 0.12 ± 0.02 b | 0.14 ± 0.04 b",
+     "sd": 0.03
+    },
+    {
+     "key": "free_isoleucine",
+     "value": 0.56,
+     "unit": "mg/g",
+     "quote": "Ile | 0.42 ± 0.04 c | 0.56 ± 0.03 b | 0.66 ± 0.04 a | 0.70 ± 0.02 a",
+     "sd": 0.03
+    },
+    {
+     "key": "free_phenylalanine",
+     "value": 0.79,
+     "unit": "mg/g",
+     "quote": "Phe | 1.17 ± 0.04 a | 0.79 ± 0.02 c | 0.99 ± 0.04 b | 0.94 ± 0.03 b",
+     "sd": 0.02
+    },
+    {
+     "key": "free_leucine",
+     "value": 1.21,
+     "unit": "mg/g",
+     "quote": "Leu | 1.31 ± 0.03 b | 1.21 ± 0.03 c | 1.43 ± 0.03 a | 1.45 ± 0.03 a",
+     "sd": 0.03
+    },
+    {
+     "key": "free_lysine",
+     "value": 1.88,
+     "unit": "mg/g",
+     "quote": "Lys | 2.16 ± 0.03 a | 1.88 ± 0.02 c | 1.98 ± 0.04 b | 1.80 ± 0.04 d",
+     "sd": 0.02
+    }
+   ]
+  },
+  {
+   "id": "zhang-2022-drying/freeze-dried-nucleotides",
+   "kind": "taste_compounds",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 2, column VFD",
+   "record": {
+    "method": "Boiled in water, HPLC at 254 nm",
+    "preparation": "Freeze-dried, moisture 9.0%"
+   },
+   "rows": [
+    {
+     "key": "cmp",
+     "value": 1.06,
+     "unit": "mg/g",
+     "quote": "5′-CMP | 1.15 ± 0.11 ab | 1.06 ± 0.07 b | 1.55 ± 0.29 a | 1.31 ± 0.15 ab",
+     "sd": 0.07
+    },
+    {
+     "key": "amp",
+     "value": 0.62,
+     "unit": "mg/g",
+     "quote": "5′-AMP | 1.06 ± 0.07 a | 0.62 ± 0.11 b | 0.68 ± 0.19 b | 1.15 ± 0.12 a",
+     "sd": 0.11
+    },
+    {
+     "key": "ump",
+     "value": 5.96,
+     "unit": "mg/g",
+     "quote": "5′-UMP | 5.26 ± 0.19 b | 5.96 ± 0.05 a | 5.04 ± 0.20 bc | 4.84 ± 0.13 c",
+     "sd": 0.05
+    },
+    {
+     "key": "gmp",
+     "value": 0.53,
+     "unit": "mg/g",
+     "quote": "5′-GMP | 0.42 ± 0.10 b | 0.53 ± 0.11 b | 0.65 ± 0.14 b | 0.98 ± 0.18 a",
+     "sd": 0.11
+    },
+    {
+     "key": "imp",
+     "value": 0.09,
+     "unit": "mg/g",
+     "quote": "5′-IMP | 0.11 ± 0.00 a | 0.09 ± 0.04 a | 0.07 ± 0.01 a | 0.05 ± 0.02 a",
+     "sd": 0.04
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "zhang-2022-drying/octenone",
+   "field": "aroma_compound",
+   "value": "1-octen-3-one, which smells of mushroom, had the highest odour activity value in both hot-air dried and freeze-dried fruiting bodies",
+   "record": {
+    "material": "fruiting_body",
+    "method": "GC-MS; concentration divided by its odour threshold in water"
+   },
+   "quote": "1-Octen-3-one, described as a mushroom-like odor [43], which was the typical compound of mushrooms, was formed by the enzymatic degradation of linoleic and linolenic acids [46]. … For HAD samples, 1-octen-3-one had the highest OAV (871) … In VFD samples, 1-octen-3-one had the highest OAV (35212)",
+   "locator": "Sections 3.4 and 3.5"
+  },
+  {
+   "id": "zhang-2022-drying/freeze-dried-odour",
+   "field": "flavour",
+   "value": "Freeze-dried fruiting bodies had a strong mushroom odour",
+   "record": {
+    "material": "fruiting_body",
+    "how_judged": "From the smell compounds measured by gas chromatography, not by tasters"
+   },
+   "quote": "VFD samples had strong mushroom odor.",
+   "locator": "Section 3.5, last paragraph"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Vacuum drying and microwave with hot air",
+   "why": "Left out to keep the page short; the two common methods were kept"
+  },
+  {
+   "what": "Equivalent umami concentration, 79.30 to 195.43 g MSG/100 g",
+   "why": "The values for single samples are only in a graph"
+  },
+  {
+   "what": "Cystine, 0.02 and 0.01 mg/g",
+   "why": "At the limit of the method, with an error as large as the value"
+  }
+ ]
+}

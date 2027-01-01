@@ -1,0 +1,450 @@
+{
+  "reader": "verifier (blind second reader)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11241075/fullTextXML",
+  "sets": {
+    "oh-2024/jangdari-trained": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Jangdari (KMCC0422), Pleurotus citrinopileatus, sample 745; fresh samples washed in running water, cooked samples steamed for five minutes; 10 g per sample",
+        "panel_size": "10",
+        "panel_type": "trained descriptive panel",
+        "scale_min": "0",
+        "scale_max": "15",
+        "scale_words": "0 = none; 15 = extreme",
+        "comparison_samples": "Otari, Pleurotus ostreatus, sample 548; two new yellow oyster lines, samples 483 and 629"
+      },
+      "rows": {
+        "appearance_grey": {
+          "value": 1.0,
+          "unit": "points",
+          "sd": 0.0,
+          "quote": "Appearance_grey(Cap part) | 1.00 ± 0.00 b"
+        },
+        "appearance_ivory": {
+          "value": 9.03,
+          "unit": "points",
+          "sd": 1.33,
+          "quote": "Appearance_ivory(Body part) | 9.03 ± 1.33"
+        },
+        "appearance_yellow": {
+          "value": 9.33,
+          "unit": "points",
+          "sd": 0.93,
+          "quote": "Appearance_yellow(Cap part) | 9.33 ± 0.93 a"
+        },
+        "mushroom_smell_fresh": {
+          "value": 10.7,
+          "unit": "points",
+          "sd": 0.88,
+          "quote": "Mushroom smell_fresh | 10.70 ± 0.88 a"
+        },
+        "seafood_smell_fresh": {
+          "value": 9.0,
+          "unit": "points",
+          "sd": 1.15,
+          "quote": "Seafood smell_fresh | 9.00 ± 1.15 a"
+        },
+        "woody_fresh": {
+          "value": 4.87,
+          "unit": "points",
+          "sd": 1.25,
+          "quote": "Woody_fresh | 4.87 ± 1.25"
+        },
+        "fishy_smell_fresh": {
+          "value": 6.8,
+          "unit": "points",
+          "sd": 1.58,
+          "quote": "Fishy smell_fresh | 6.80 ± 1.58 b"
+        },
+        "mushroom_smell_cooked": {
+          "value": 10.13,
+          "unit": "points",
+          "sd": 1.22,
+          "quote": "Mushroom smell_cooked | 10.13 ± 1.22"
+        },
+        "umami_smell_cooked": {
+          "value": 9.73,
+          "unit": "points",
+          "sd": 1.3,
+          "quote": "Umami smell_cooked | 9.73 ± 1.30 a"
+        },
+        "nutty_smell_cooked": {
+          "value": 8.23,
+          "unit": "points",
+          "sd": 1.52,
+          "quote": "Nutty smell_cooked | 8.23 ± 1.52 a"
+        },
+        "mushroom_taste": {
+          "value": 9.07,
+          "unit": "points",
+          "sd": 0.84,
+          "quote": "Mushroom taste | 9.07 ± 0.84"
+        },
+        "sweet_taste": {
+          "value": 6.73,
+          "unit": "points",
+          "sd": 2.1,
+          "quote": "Sweet taste | 6.73 ± 2.10"
+        },
+        "salty_taste": {
+          "value": 5.97,
+          "unit": "points",
+          "sd": 1.52,
+          "quote": "Salty taste | 5.97 ± 1.52 c"
+        },
+        "umami_taste": {
+          "value": 9.87,
+          "unit": "points",
+          "sd": 1.93,
+          "quote": "Umami taste | 9.87 ± 1.93"
+        },
+        "msg_taste": {
+          "value": 4.9,
+          "unit": "points",
+          "sd": 1.36,
+          "quote": "MSG taste | 4.90 ± 1.36 b"
+        },
+        "chewiness": {
+          "value": 9.63,
+          "unit": "points",
+          "sd": 1.63,
+          "quote": "Chewiness | 9.63 ± 1.63"
+        },
+        "softness": {
+          "value": 7.7,
+          "unit": "points",
+          "sd": 1.54,
+          "quote": "Softness | 7.70 ± 1.54"
+        },
+        "hardness": {
+          "value": 7.53,
+          "unit": "points",
+          "sd": 1.04,
+          "quote": "Hardness | 7.53 ± 1.04"
+        },
+        "squishiness": {
+          "value": 11.1,
+          "unit": "points",
+          "sd": 0.88,
+          "quote": "Squishiness | 11.10 ± 0.88"
+        },
+        "slipperiness": {
+          "value": 10.23,
+          "unit": "points",
+          "sd": 1.16,
+          "quote": "Slipperiness | 10.23 ± 1.16"
+        }
+      }
+    },
+    "oh-2024/otari-trained": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Otari, Pleurotus ostreatus, sample 548; fresh samples washed in running water, cooked samples steamed for five minutes; 10 g per sample",
+        "panel_size": "10",
+        "panel_type": "trained descriptive panel",
+        "scale_min": "0",
+        "scale_max": "15",
+        "scale_words": "0 = none; 15 = extreme",
+        "comparison_samples": "Jangdari (KMCC0422), Pleurotus citrinopileatus, sample 745; two new yellow oyster lines, samples 483 and 629"
+      },
+      "rows": {
+        "appearance_grey": {
+          "value": 9.17,
+          "unit": "points",
+          "sd": 1.07,
+          "quote": "Appearance_grey(Cap part) | 9.17 ± 1.07 a"
+        },
+        "appearance_ivory": {
+          "value": 10.07,
+          "unit": "points",
+          "sd": 2.5,
+          "quote": "Appearance_ivory(Body part) | 10.07 ± 2.50"
+        },
+        "appearance_yellow": {
+          "value": 1.1,
+          "unit": "points",
+          "sd": 0.22,
+          "quote": "Appearance_yellow(Cap part) | 1.10 ± 0.22 b"
+        },
+        "mushroom_smell_fresh": {
+          "value": 8.8,
+          "unit": "points",
+          "sd": 0.45,
+          "quote": "Mushroom smell_fresh | 8.80 ± 0.45 b"
+        },
+        "seafood_smell_fresh": {
+          "value": 6.4,
+          "unit": "points",
+          "sd": 1.26,
+          "quote": "Seafood smell_fresh | 6.40 ± 1.26 b"
+        },
+        "woody_fresh": {
+          "value": 3.7,
+          "unit": "points",
+          "sd": 1.32,
+          "quote": "Woody_fresh | 3.70 ± 1.32"
+        },
+        "fishy_smell_fresh": {
+          "value": 4.8,
+          "unit": "points",
+          "sd": 1.43,
+          "quote": "Fishy smell_fresh | 4.80 ± 1.43 c"
+        },
+        "mushroom_smell_cooked": {
+          "value": 9.57,
+          "unit": "points",
+          "sd": 1.98,
+          "quote": "Mushroom smell_cooked | 9.57 ± 1.98"
+        },
+        "umami_smell_cooked": {
+          "value": 7.1,
+          "unit": "points",
+          "sd": 1.43,
+          "quote": "Umami smell_cooked | 7.10 ± 1.43 b"
+        },
+        "nutty_smell_cooked": {
+          "value": 6.33,
+          "unit": "points",
+          "sd": 1.56,
+          "quote": "Nutty smell_cooked | 6.33 ± 1.56 b"
+        },
+        "mushroom_taste": {
+          "value": 8.27,
+          "unit": "points",
+          "sd": 0.64,
+          "quote": "Mushroom taste | 8.27 ± 0.64"
+        },
+        "sweet_taste": {
+          "value": 6.37,
+          "unit": "points",
+          "sd": 1.46,
+          "quote": "Sweet taste | 6.37 ± 1.46"
+        },
+        "salty_taste": {
+          "value": 6.5,
+          "unit": "points",
+          "sd": 1.65,
+          "quote": "Salty taste | 6.50 ± 1.65 bc"
+        },
+        "umami_taste": {
+          "value": 8.27,
+          "unit": "points",
+          "sd": 1.78,
+          "quote": "Umami taste | 8.27 ± 1.78"
+        },
+        "msg_taste": {
+          "value": 4.97,
+          "unit": "points",
+          "sd": 1.69,
+          "quote": "MSG taste | 4.97 ± 1.69 b"
+        },
+        "chewiness": {
+          "value": 10.07,
+          "unit": "points",
+          "sd": 1.64,
+          "quote": "Chewiness | 10.07 ± 1.64"
+        },
+        "softness": {
+          "value": 7.43,
+          "unit": "points",
+          "sd": 1.38,
+          "quote": "Softness | 7.43 ± 1.38"
+        },
+        "hardness": {
+          "value": 7.03,
+          "unit": "points",
+          "sd": 1.5,
+          "quote": "Hardness | 7.03 ± 1.50"
+        },
+        "squishiness": {
+          "value": 11.23,
+          "unit": "points",
+          "sd": 1.08,
+          "quote": "Squishiness | 11.23 ± 1.08"
+        },
+        "slipperiness": {
+          "value": 10.77,
+          "unit": "points",
+          "sd": 1.32,
+          "quote": "Slipperiness | 10.77 ± 1.32"
+        }
+      }
+    },
+    "oh-2024/jangdari-consumers": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Jangdari (KMCC0422), Pleurotus citrinopileatus, sample 745; presented in two forms, raw and cooked (steamed for five minutes)",
+        "panel_size": "100",
+        "panel_type": "consumers",
+        "scale_min": "1",
+        "scale_max": "9",
+        "scale_words": "1 (dislike extremely) to 9 (extremely like)",
+        "comparison_samples": "Otari, Pleurotus ostreatus, sample 548; two new yellow oyster lines, samples 483 and 629"
+      },
+      "rows": {
+        "overall_liking": {
+          "value": 4.76,
+          "unit": "points",
+          "sd": 1.92,
+          "quote": "Overall_liking | 4.76 ± 1.92 b"
+        },
+        "appearance": {
+          "value": 4.98,
+          "unit": "points",
+          "sd": 1.77,
+          "quote": "Appearance | 4.98 ± 1.77 b"
+        },
+        "overall_taste": {
+          "value": 5.02,
+          "unit": "points",
+          "sd": 1.9,
+          "quote": "Overall_taste | 5.02 ± 1.90 b"
+        },
+        "sweetness": {
+          "value": 5.04,
+          "unit": "points",
+          "sd": 1.6,
+          "quote": "Sweetness | 5.04 ± 1.60 b"
+        },
+        "texture": {
+          "value": 5.17,
+          "unit": "points",
+          "sd": 1.76,
+          "quote": "Texture | 5.17 ± 1.76 b"
+        },
+        "savory_flavor": {
+          "value": 5.41,
+          "unit": "points",
+          "sd": 1.47,
+          "quote": "Savory Flavor | 5.41 ± 1.47 bc"
+        },
+        "msg_flavor": {
+          "value": 4.95,
+          "unit": "points",
+          "sd": 1.21,
+          "quote": "MSG flavor | 4.95 ± 1.21 b"
+        },
+        "smell": {
+          "value": 4.96,
+          "unit": "points",
+          "sd": 1.93,
+          "quote": "Smell | 4.96 ± 1.93 b"
+        },
+        "color": {
+          "value": 5.1,
+          "unit": "points",
+          "sd": 1.88,
+          "quote": "Color | 5.10 ± 1.88 b"
+        },
+        "purchase": {
+          "value": 4.24,
+          "unit": "points",
+          "sd": 2.19,
+          "quote": "Purchase | 4.24 ± 2.19 b"
+        },
+        "recommend": {
+          "value": 4.32,
+          "unit": "points",
+          "sd": 2.08,
+          "quote": "Recommend | 4.32 ± 2.08 b"
+        }
+      }
+    },
+    "oh-2024/otari-consumers": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Otari, Pleurotus ostreatus, sample 548; presented in two forms, raw and cooked (steamed for five minutes)",
+        "panel_size": "100",
+        "panel_type": "consumers",
+        "scale_min": "1",
+        "scale_max": "9",
+        "scale_words": "1 (dislike extremely) to 9 (extremely like)",
+        "comparison_samples": "Jangdari (KMCC0422), Pleurotus citrinopileatus, sample 745; two new yellow oyster lines, samples 483 and 629"
+      },
+      "rows": {
+        "overall_liking": {
+          "value": 6.3,
+          "unit": "points",
+          "sd": 1.93,
+          "quote": "Overall_liking | 6.30 ± 1.93 a"
+        },
+        "appearance": {
+          "value": 6.73,
+          "unit": "points",
+          "sd": 1.86,
+          "quote": "Appearance | 6.73 ± 1.86 a"
+        },
+        "overall_taste": {
+          "value": 6.37,
+          "unit": "points",
+          "sd": 2.08,
+          "quote": "Overall_taste | 6.37 ± 2.08 a"
+        },
+        "sweetness": {
+          "value": 6.25,
+          "unit": "points",
+          "sd": 1.64,
+          "quote": "Sweetness | 6.25 ± 1.64 a"
+        },
+        "texture": {
+          "value": 6.41,
+          "unit": "points",
+          "sd": 1.91,
+          "quote": "Texture | 6.41 ± 1.91 a"
+        },
+        "savory_flavor": {
+          "value": 6.2,
+          "unit": "points",
+          "sd": 1.73,
+          "quote": "Savory Flavor | 6.20 ± 1.73 a"
+        },
+        "msg_flavor": {
+          "value": 5.54,
+          "unit": "points",
+          "sd": 1.53,
+          "quote": "MSG flavor | 5.54 ± 1.53 a"
+        },
+        "smell": {
+          "value": 5.93,
+          "unit": "points",
+          "sd": 1.88,
+          "quote": "Smell | 5.93 ± 1.88 a"
+        },
+        "color": {
+          "value": 6.41,
+          "unit": "points",
+          "sd": 2.09,
+          "quote": "Color | 6.41 ± 2.09 a"
+        },
+        "purchase": {
+          "value": 5.93,
+          "unit": "points",
+          "sd": 2.52,
+          "quote": "Purchase | 5.93 ± 2.52 a"
+        },
+        "recommend": {
+          "value": 5.99,
+          "unit": "points",
+          "sd": 2.51,
+          "quote": "Recommend | 5.99 ± 2.51 a"
+        }
+      }
+    }
+  },
+  "facts": {
+    "oh-2024/aroma": {
+      "found": true,
+      "value": "The cooked golden oyster has a pleasant savoury aroma, umami and nutty; the fresh one has a seafood and fishy odour",
+      "record": {
+        "material": "fruiting bodies, fresh (washed) and steamed for five minutes",
+        "how_judged": "ten trained panelists rating intensity on a 15-point scale, 0 = none to 15 = extreme"
+      },
+      "quote": "Our results indicate that the cooked yellow oyster mushroom presents a pleasant savory aroma, such as umami and nutty, whereas the fresh variety is characterized by seafood and fishy odor.",
+      "agrees": true
+    }
+  }
+}

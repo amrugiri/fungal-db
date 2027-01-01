@@ -1,0 +1,19 @@
+{
+  "reader": "second reader (blind), Claude; facts re-read by a fresh verifier, 2027-01-01",
+  "read_at": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=7492179&rettype=xml",
+  "sets": {},
+  "facts": {
+    "barido-2020/chicken-soup": {
+      "found": true,
+      "value": "C. militaris added to the broth of retorted samgyetang (Korean chicken soup), fresh or dried, at 0, 1, 2 and 3% of broth volume (w/v). At 2% and 3% breast and thigh meat had lower shear force (more tender) than the control and 1%; fresh and dried did not differ. No sensory panel.",
+      "quote": "Both breast and thigh meat with the addition of C. militaris mushrooms at levels of 2% and 3% in fresh and dried conditions contributed to a lower shear force value compared to the control and 1% treatments.",
+      "record": {
+        "product_type": "retorted samgyetang (chicken soup)",
+        "form_used": "fresh or dried mushroom, added to the broth",
+        "inclusion_level": "0% (control), 1%, 2% and 3% of broth volume (w/v)",
+        "main_result": "Lower shear force at 2% and 3% than in the control and 1%; no significant difference between fresh and dried"
+      },
+      "agrees": true
+    }
+  }
+}

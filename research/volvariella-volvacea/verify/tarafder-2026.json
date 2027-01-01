@@ -1,0 +1,16 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13040266/fullTextXML",
+  "sets": {},
+  "facts": {
+    "tarafder-2026/family": {
+      "found": true,
+      "value": "Volvariellaceae, in the order Agaricales: a family introduced to hold Volvariella s.str. (Vizzini et al. 2024). The passage names the genus, not V. volvacea.",
+      "record": {
+        "rank": "family"
+      },
+      "quote": "More recently, based on six-loci phylogenetic analyses, Volvariellaceae Vizzini, Consiglio & P. Alvarado was introduced to accommodate Volvariella s.str. within the order Agaricales (Vizzini et al. 2024).",
+      "agrees": true
+    }
+  }
+}

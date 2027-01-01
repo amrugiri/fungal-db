@@ -1,0 +1,14 @@
+{
+  "id": "quan-2023",
+  "resolved": true,
+  "matches": { "title": true, "first_author": true, "year": true },
+  "retraction": "none",
+  "peer_reviewed": true,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Crossref title carries a trailing ' [pdf]' that the source file lacks. Otherwise identical.",
+    "Crossref's author list is malformed: affiliation lines are entered as authors, and the entry marked sequence 'first' with a personal name is given='Tran Hong', family='Quan'. That agrees with the source's 'Quan TH', and the other five names follow in the source's order. Crossref's first entry, in list order, is an institution name, so an automatic first-author comparison fails.",
+    "Crossref issued date 2023-09-30; volume 22, issue 3, pages 351-360, as in the source.",
+    "No update-to or updated-by in the Crossref record; the updates: filter returned 0 results."
+  ]
+}

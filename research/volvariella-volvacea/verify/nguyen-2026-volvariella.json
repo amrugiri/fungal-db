@@ -1,0 +1,87 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.scielo.br/j/bjft/a/nZzMpdpnJPqxtrNrkhrvRGh/?lang=en&format=pdf",
+  "sets": {
+    "nguyen-2026-volvariella/dried-20c": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "not_applicable",
+        "preparation": "egg-stage mushrooms from a farm in Dong Thap, Vietnam, heat pump dried at 20 °C to below 10% moisture; the pre-treatment used for Table 3 is not stated there",
+        "instrument": "TA.XT plus Texture Analyzer (Stable Micro System Ltd., U.K.)",
+        "test_settings": "not stated",
+        "comparison_samples": "the same mushrooms dried at 30, 40, 50 °C"
+      },
+      "rows": {
+        "hardness": {
+          "value": 1734.74,
+          "unit": "g",
+          "sd": 145.47,
+          "quote": "20 | Hardness (g): 1734.74 ± 145.47"
+        }
+      }
+    },
+    "nguyen-2026-volvariella/dried-30c": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "not_applicable",
+        "preparation": "egg-stage mushrooms from a farm in Dong Thap, Vietnam, heat pump dried at 30 °C to below 10% moisture; the pre-treatment used for Table 3 is not stated there",
+        "instrument": "TA.XT plus Texture Analyzer (Stable Micro System Ltd., U.K.)",
+        "test_settings": "not stated",
+        "comparison_samples": "the same mushrooms dried at 20, 40, 50 °C"
+      },
+      "rows": {
+        "hardness": {
+          "value": 1841.45,
+          "unit": "g",
+          "sd": 172.95,
+          "quote": "30 | Hardness (g): 1841.45 ± 172.95"
+        }
+      }
+    },
+    "nguyen-2026-volvariella/dried-40c": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "not_applicable",
+        "preparation": "egg-stage mushrooms from a farm in Dong Thap, Vietnam, heat pump dried at 40 °C to below 10% moisture; the pre-treatment used for Table 3 is not stated there",
+        "instrument": "TA.XT plus Texture Analyzer (Stable Micro System Ltd., U.K.)",
+        "test_settings": "not stated",
+        "comparison_samples": "the same mushrooms dried at 20, 30, 50 °C"
+      },
+      "rows": {
+        "hardness": {
+          "value": 2879.43,
+          "unit": "g",
+          "sd": 227.28,
+          "quote": "40 | Hardness (g): 2879.43 ± 227.28"
+        }
+      }
+    },
+    "nguyen-2026-volvariella/dried-50c": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "not_applicable",
+        "preparation": "egg-stage mushrooms from a farm in Dong Thap, Vietnam, heat pump dried at 50 °C to below 10% moisture; the pre-treatment used for Table 3 is not stated there",
+        "instrument": "TA.XT plus Texture Analyzer (Stable Micro System Ltd., U.K.)",
+        "test_settings": "not stated",
+        "comparison_samples": "the same mushrooms dried at 20, 30, 40 °C"
+      },
+      "rows": {
+        "hardness": {
+          "value": 3442.78,
+          "unit": "g",
+          "sd": 345.11,
+          "quote": "50 | Hardness (g): 3442.78 ± 345.11"
+        }
+      }
+    }
+  },
+  "facts": {}
+}

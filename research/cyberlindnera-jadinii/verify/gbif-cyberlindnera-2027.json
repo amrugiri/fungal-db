@@ -1,0 +1,19 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://api.gbif.org/v1/species/3283823",
+  "sets": {},
+  "facts": {
+    "gbif-cyberlindnera-2027/name": {
+      "found": true,
+      "value": "Cyberlindnera jadinii (Sartory, R.Sartory, J.Weill & J.Mey.) Minter, taxonomic status ACCEPTED",
+      "quote": "\"scientificName\":\"Cyberlindnera jadinii (Sartory, R.Sartory, J.Weill & J.Mey.) Minter\" … \"taxonomicStatus\":\"ACCEPTED\"",
+      "agrees": true
+    },
+    "gbif-cyberlindnera-2027/lineage": {
+      "found": true,
+      "value": "Kingdom Fungi, phylum Ascomycota, family Phaffomycetaceae, genus Cyberlindnera (also class Saccharomycetes, order Saccharomycetales)",
+      "quote": "\"kingdom\":\"Fungi\",\"phylum\":\"Ascomycota\" … \"family\":\"Phaffomycetaceae\",\"genus\":\"Cyberlindnera\"",
+      "agrees": true
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "reader": "second reader (blind), Claude; facts re-read by a fresh verifier, 2027-01-01",
+  "read_at": "https://ec.europa.eu/food/food-feed-portal/backend/api/policy-items/POL-NF-09242",
+  "sets": {},
+  "facts": {
+    "eu-nfc-09242/novel-food": {
+      "found": true,
+      "value": "EU Novel Food status Catalogue, POL-NF-09242: mycelium and fruiting body of C. militaris, status NOT_YET_AUTHORISED_NOVEL_FOOD; entry metadata last modified 2025-02-25.",
+      "quote": "Mycelium and fruiting body … NOT_YET_AUTHORISED_NOVEL_FOOD",
+      "record": {
+        "jurisdiction": "European Union",
+        "identifier": "POL-NF-09242",
+        "date": "2025-02-25",
+        "outcome_words": "NOT_YET_AUTHORISED_NOVEL_FOOD",
+        "strain_or_product": "Mycelium and fruiting body; no strain stated"
+      },
+      "agrees": true
+    }
+  }
+}

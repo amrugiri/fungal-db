@@ -1,0 +1,48 @@
+{
+ "source": {
+  "id": "nhc-2014-10",
+  "kind": "regulatory",
+  "authors": "National Health and Family Planning Commission of China",
+  "year": 2014,
+  "title": "关于批准塔格糖等6种新食品原料的公告 (Notice on approving tagatose and five other new food ingredients), 2014 No. 10",
+  "venue": "National Health Commission of China, administrative services site",
+  "doi": null,
+  "url": "https://zwfw.nhc.gov.cn/kzx/tzgg/xspylsp_225/201405/t20140530_1266.html",
+  "access": "full_text",
+  "read_at": "https://zwfw.nhc.gov.cn/kzx/tzgg/xspylsp_225/201405/t20140530_1266.html; annex: http://www.nhc.gov.cn/ewebeditor/uploadfile/2014/06/20140618170726350.doc",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "nhc-2014-10/new-food-ingredient",
+   "field": "approval",
+   "value": "China allows this mushroom as a food ingredient: a 2014 notice changed the amount to be eaten, quality limits and permitted uses set when it was approved in 2009, and describes it as the cultivated fruiting body",
+   "record": {
+    "jurisdiction": "China",
+    "identifier": "Ministry of Health notice 2009 No. 3, changed by notice 2014 No. 10",
+    "date": "2014-05-30",
+    "outcome_words": "变更原卫生部2009年第3号公告批准蛹虫草的食用量、质量指标要求和使用范围 (changes the amount, quality requirements and uses of Cordyceps militaris approved in notice 2009 No. 3)",
+    "strain_or_product": "Cultivated fruiting body, as described in the 2014 annex"
+   },
+   "quote": "变更原卫生部2009年第3号公告批准蛹虫草的食用量、质量指标要求和使用范围 … 来源：人工培养的蛹虫草子实体",
+   "locator": "Notice text; annex, item 五"
+  },
+  {
+   "id": "nhc-2014-10/not-for-children",
+   "field": "safety_note",
+   "value": "China says infants, children and people allergic to edible fungi should not eat it, and the label must say so",
+   "record": {
+    "material": "fruiting_body"
+   },
+   "quote": "婴幼儿、儿童、食用真菌过敏者不宜食用，标签、说明书中应当标注不适宜人群。",
+   "locator": "Annex, item 五"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "The 2 g a day limit of 2009",
+   "why": "Notice 2014 No. 10 changed it, and its annex gives no amount for this mushroom"
+  }
+ ]
+}

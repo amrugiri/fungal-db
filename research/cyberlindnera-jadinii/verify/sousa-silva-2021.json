@@ -1,0 +1,19 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7827542/fullTextXML",
+  "sets": {},
+  "facts": {
+    "sousa-silva-2021/cell-shape": {
+      "found": true,
+      "value": "C. jadinii DSM 2361 on YPD or Malt Extract Agar, 3 and 12 days, 30 °C: cells ellipsoidal to elongated, diameter between 5 and 7.5 µm; which axis is not said",
+      "quote": "Figure 2 shows C. jadinii DSM 2361 strain cultivated on YPD or Malt Extract Agar media for 3 (A and C) and 12 days (B and D) at 30 °C. The colonies are white, round, with a smooth texture, an entire margin, and a convex elevation trait (C and D). Cells present an ellipsoidal to elongated form, with a diameter between 5 and 7.5 µm (A and B).",
+      "agrees": true
+    },
+    "sousa-silva-2021/old-names": {
+      "found": true,
+      "value": "Earlier names of this yeast: first Torula utilis, later Torulopsis utilis (1934); also Saccharomyces jadinii (1932), Hansenula jadinii (1951), Candida utilis (1952), Pichia jadinii (1984) and Lindnera jadinii (2008)",
+      "quote": "It was first named Torula utilis being later referred to as Torulopsis utilis (1934). The “food yeast” was also designated as Saccharomyces jadinii (1932), Hansenula jadinii (1951), Candida utilis (1952), Pichia jadinii (1984), and Lindnera jadinii (2008)",
+      "agrees": true
+    }
+  }
+}

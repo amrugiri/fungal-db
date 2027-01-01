@@ -1,0 +1,18 @@
+{
+  "id": "eu-nfc-09242",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Backend JSON https://ec.europa.eu/food/food-feed-portal/backend/api/policy-items/POL-NF-09242 carries policyItemCode POL-NF-09242, status PUBLISHED, identifyingName 'Cordyceps militaris', '(L.) Fr.', part 'Mycelium and fruiting body'.",
+    "Entry created 2023-11-30, last modified 2025-02-25, so the record year 2025 matches the last modification date.",
+    "NFCStatusCode in the entry is NOT_YET_AUTHORISED_NOVEL_FOOD. The description reads: 'The entry concerns the mycelium and fruiting body of Cordyceps militaris.'",
+    "Regulator catalogue entry, so peer_reviewed is false."
+  ]
+}

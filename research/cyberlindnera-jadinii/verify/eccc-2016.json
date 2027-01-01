@@ -1,0 +1,25 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://publications.gc.ca/collections/collection_2016/eccc/En14-249-2016-eng.pdf",
+  "sets": {},
+  "facts": {
+    "eccc-2016/infection": {
+      "found": true,
+      "value": "Incidence of human infection with C. utilis is exceedingly low, none reported for ATCC 9950; some strains can act as opportunistic pathogens in susceptible individuals, particularly those with a weakened immune system or underlying medical conditions. The assessment is of the living organism",
+      "quote": "Although C. utilis has also been extensively used in the food industry, the incidence of human infection with C. utilis is exceedingly low. There have been no reported human infections attributed specifically to the Domestic Substances List (DSL) strain C. utilis ATCC 9950; however, some strains of C. utilis can act as opportunistic pathogens in susceptible individuals, particularly those who have a weakened immune system or underlying medical conditions.",
+      "agrees": true
+    },
+    "eccc-2016/allergy": {
+      "found": true,
+      "value": "No cases of allergic reaction reported specifically for ATCC 9950; other strains linked to sensitization amongst atopic individuals (up to 35% of this sub-population). The sentence gives no form of the yeast; the next point, citing the same study, speaks of extracts",
+      "quote": "No cases of allergic reaction have been reported specifically for C. utilis ATCC 9950; however other strains of C. utilis have been linked to sensitization amongst atopic individuals (up to 35% of this sub-population) (Koivikko et al. 1988).",
+      "agrees": true
+    },
+    "eccc-2016/common-name": {
+      "found": true,
+      "value": "Torula Yeast, Fodder Yeast",
+      "quote": "Common names: Torula Yeast, Fodder Yeast",
+      "agrees": true
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+ "source": {
+  "id": "kilic-2024",
+  "kind": "journal",
+  "authors": "Kılıç C, Gürgen A, Yıldız S, Can Z, Değirmenci A",
+  "year": 2024,
+  "title": "Total phenolics, tannin contents, antioxidant properties, protein and sensory analysis of Pleurotus ostreatus, Pleurotus citrinopileatus and Pleurotus djamor cultivated on different sawdusts",
+  "venue": "Maderas. Ciencia y tecnología 26: 20",
+  "doi": "10.22320/s0718221x/2024.20",
+  "url": "https://doi.org/10.22320/s0718221x/2024.20",
+  "access": "full_text",
+  "read_at": "https://www.scielo.cl/pdf/maderas/v26/0718-221X-maderas-26-20.pdf",
+  "funding": "General Directorate of Forestry of Türkiye"
+ },
+ "sets": [
+  {
+   "id": "kilic-2024/panel",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 3 (an image in the PDF), row P. citrinopileatus",
+   "record": {
+    "preparation": "P. citrinopileatus grown on oriental beech sawdust from bought mycelium; salt and oil added, microwaved at 600 W for 4 minutes",
+    "panel_size": "25",
+    "panel_type": "semi-trained, 20 to 50 years old",
+    "scale_min": "1",
+    "scale_max": "4",
+    "scale_words": "1 (bad), 2 (medium), 3 (good), 4 (very good)",
+    "comparison_samples": "P. ostreatus, P. djamor and A. bisporus"
+   },
+   "rows": [
+    {
+     "key": "appearance",
+     "value": 1.82,
+     "unit": "points",
+     "sd": 0.95,
+     "quote": "P. citrinopileatus 1,82 ± 0,95a 1,53 ± 0,87a 2,00 ± 1,06a 1,88 ± 0,99a 1,59 ± 0,87a 1,65 ± 1,11a"
+    },
+    {
+     "key": "smell",
+     "value": 1.53,
+     "unit": "points",
+     "sd": 0.87,
+     "quote": "P. citrinopileatus 1,82 ± 0,95a 1,53 ± 0,87a 2,00 ± 1,06a 1,88 ± 0,99a 1,59 ± 0,87a 1,65 ± 1,11a"
+    },
+    {
+     "key": "colour",
+     "value": 2.0,
+     "unit": "points",
+     "sd": 1.06,
+     "quote": "P. citrinopileatus 1,82 ± 0,95a 1,53 ± 0,87a 2,00 ± 1,06a 1,88 ± 0,99a 1,59 ± 0,87a 1,65 ± 1,11a"
+    },
+    {
+     "key": "hardness",
+     "value": 1.88,
+     "unit": "points",
+     "sd": 0.99,
+     "quote": "P. citrinopileatus 1,82 ± 0,95a 1,53 ± 0,87a 2,00 ± 1,06a 1,88 ± 0,99a 1,59 ± 0,87a 1,65 ± 1,11a"
+    },
+    {
+     "key": "taste",
+     "value": 1.59,
+     "unit": "points",
+     "sd": 0.87,
+     "quote": "P. citrinopileatus 1,82 ± 0,95a 1,53 ± 0,87a 2,00 ± 1,06a 1,88 ± 0,99a 1,59 ± 0,87a 1,65 ± 1,11a"
+    },
+    {
+     "key": "overall_appreciation",
+     "value": 1.65,
+     "unit": "points",
+     "sd": 1.11,
+     "quote": "P. citrinopileatus 1,82 ± 0,95a 1,53 ± 0,87a 2,00 ± 1,06a 1,88 ± 0,99a 1,59 ± 0,87a 1,65 ± 1,11a"
+    }
+   ]
+  },
+  {
+   "id": "kilic-2024/button-control",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 3 (an image in the PDF), row A. bisporus",
+   "record": {
+    "preparation": "comparison sample, another species: button mushroom (A. bisporus), bought; salt and oil added, microwaved at 600 W for 4 minutes",
+    "panel_size": "25",
+    "panel_type": "semi-trained, 20 to 50 years old",
+    "scale_min": "1",
+    "scale_max": "4",
+    "scale_words": "1 (bad), 2 (medium), 3 (good), 4 (very good)",
+    "comparison_samples": "P. ostreatus, P. djamor and A. bisporus"
+   },
+   "rows": [
+    {
+     "key": "appearance",
+     "value": 2.65,
+     "unit": "points",
+     "sd": 0.93,
+     "quote": "A. bisporus 2,65 ± 0,93b 2,65 ± 0,99b 2,59 ± 1,12a 2,76 ± 0,83b 2,94 ± 0,97b 2,88 ± 0,93b"
+    },
+    {
+     "key": "smell",
+     "value": 2.65,
+     "unit": "points",
+     "sd": 0.99,
+     "quote": "A. bisporus 2,65 ± 0,93b 2,65 ± 0,99b 2,59 ± 1,12a 2,76 ± 0,83b 2,94 ± 0,97b 2,88 ± 0,93b"
+    },
+    {
+     "key": "colour",
+     "value": 2.59,
+     "unit": "points",
+     "sd": 1.12,
+     "quote": "A. bisporus 2,65 ± 0,93b 2,65 ± 0,99b 2,59 ± 1,12a 2,76 ± 0,83b 2,94 ± 0,97b 2,88 ± 0,93b"
+    },
+    {
+     "key": "hardness",
+     "value": 2.76,
+     "unit": "points",
+     "sd": 0.83,
+     "quote": "A. bisporus 2,65 ± 0,93b 2,65 ± 0,99b 2,59 ± 1,12a 2,76 ± 0,83b 2,94 ± 0,97b 2,88 ± 0,93b"
+    },
+    {
+     "key": "taste",
+     "value": 2.94,
+     "unit": "points",
+     "sd": 0.97,
+     "quote": "A. bisporus 2,65 ± 0,93b 2,65 ± 0,99b 2,59 ± 1,12a 2,76 ± 0,83b 2,94 ± 0,97b 2,88 ± 0,93b"
+    },
+    {
+     "key": "overall_appreciation",
+     "value": 2.88,
+     "unit": "points",
+     "sd": 0.93,
+     "quote": "A. bisporus 2,65 ± 0,93b 2,65 ± 0,99b 2,59 ± 1,12a 2,76 ± 0,83b 2,94 ± 0,97b 2,88 ± 0,93b"
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "rejected": [
+  {
+   "what": "Protein 9.86 to 13.18% (nitrogen × 4.38)",
+   "why": "The paper never prints whether it is dry or fresh weight"
+  },
+  {
+   "what": "P. ostreatus and P. djamor rows",
+   "why": "Other species; one comparison sample is enough"
+  }
+ ]
+}

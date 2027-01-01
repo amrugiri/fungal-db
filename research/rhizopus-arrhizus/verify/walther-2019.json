@@ -1,0 +1,56 @@
+{
+  "reader": "second reader (blind), claude-opus-5-6; facts and records re-read 2027-01-01 by a fresh reader",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6958464/fullTextXML",
+  "sets": {},
+  "facts": {
+    "walther-2019/accepted-name": {
+      "found": true,
+      "value": "Rhizopus arrhizus, described by Fischer three years before R. oryzae, has priority",
+      "record": {
+        "authority": "described by Fischer, three years before R. oryzae; ex-neotype strain designated by Ellis"
+      },
+      "quote": "Consequently, the name R. arrhizus has priority.",
+      "agrees": true
+    },
+    "walther-2019/synonym-oryzae": {
+      "found": true,
+      "value": "Rhizopus oryzae should be treated as a synonym of R. arrhizus",
+      "record": {},
+      "quote": "Because the ex-type strain of R. oryzae clusters with the ex-neotype strain of R. arrhizus, R. oryzae should be treated as synonym of R. arrhizus [26].",
+      "agrees": true
+    },
+    "walther-2019/synonym-delemar": {
+      "found": true,
+      "value": "delemar is kept as a variety of R. arrhizus; some authors treat it as a discrete species",
+      "record": {},
+      "quote": "Until we fully understand the population structure in R. arrhizus, we recommend that their status as varieties be maintained.",
+      "agrees": true
+    },
+    "walther-2019/synonym-amylomyces": {
+      "found": true,
+      "value": "Amylomyces rouxii is now treated as a synonym of R. arrhizus",
+      "record": {},
+      "quote": "As a consequence, the species is now treated as a synonym of R. arrhizus.",
+      "agrees": true
+    },
+    "walther-2019/infection": {
+      "found": true,
+      "value": "Within Rhizopus, the main cause of mucormycoses, most cases are caused by two species, most frequently R. arrhizus",
+      "record": {
+        "material": "not stated (the living fungus, as a human pathogen)"
+      },
+      "quote": "The majority of cases are caused by two species: most frequently by R. arrhizus (syn. R. oryaze), followed by R. microsporus [83].",
+      "agrees": true
+    },
+    "walther-2019/acids": {
+      "found": true,
+      "value": "var. arrhizus produces and accumulates lactic acid in the medium; var. delemar produces fumaric and malic acid",
+      "record": {
+        "form": "organic acids (lactic acid; fumaric and malic acid for var. delemar)",
+        "process": "accumulated in the medium; process not stated"
+      },
+      "quote": "Variety arrhizus produces and accumulates lactic acid in the medium because it possess two slightly differing genes for lactate dehydrogenase (ldhA and ldhB), while the fumaric and malic acid producing var. delemar possess only ldhB [41,103].",
+      "agrees": true
+    }
+  }
+}

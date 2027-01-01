@@ -1,0 +1,61 @@
+{
+  "reader": "verifier (fresh blind reader)",
+  "read_at": "https://web.archive.org/web/20250411174018id_/https://jssm.umt.edu.my/wp-content/uploads/sites/51/2019/12/3-14.6.pdf",
+  "sets": {
+    "nasir-2019/button": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "sample": "Button stage, harvested on day 10; fruiting body cut into half, freeze dried for a week and ground to powder; grown on used palm oil bunch, Kuala Nerang, Kedah, Malaysia",
+        "strain_or_product": "not stated",
+        "protein_method": "Kjeldahl method (crude protein)",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "moisture": { "value": 8.65, "unit": "%", "sd": 0.64, "quote": "Button stage | Moisture 8.65±0.64b" },
+        "ash": { "value": 6.22, "unit": "%", "sd": 0.17, "quote": "Button stage | Ash 6.22±0.17b" },
+        "protein": { "value": 27.67, "unit": "%", "sd": 0.58, "quote": "Button stage | Protein 27.67±0.58a" },
+        "fat": { "value": 4.32, "unit": "%", "sd": 0.04, "quote": "Button stage | Fat 4.32±0.04c" },
+        "carbohydrate": { "value": 53.14, "unit": "%", "sd": 0.00, "quote": "Button stage | Carbohydrate 53.14±0.00a" },
+        "fibre": { "value": 2.42, "unit": "%", "sd": 0.05, "quote": "Button stage | Fibre 2.42±0.05a" }
+      }
+    },
+    "nasir-2019/egg": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "sample": "Egg stage, harvested on day 12; fruiting body cut into half, freeze dried for a week and ground to powder; grown on used palm oil bunch, Kuala Nerang, Kedah, Malaysia",
+        "strain_or_product": "not stated",
+        "protein_method": "Kjeldahl method (crude protein)",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "moisture": { "value": 10.30, "unit": "%", "sd": 0.45, "quote": "Egg stage | Moisture 10.30±0.45a" },
+        "ash": { "value": 6.36, "unit": "%", "sd": 0.17, "quote": "Egg stage | Ash 6.36±0.17 a,b" },
+        "protein": { "value": 26.67, "unit": "%", "sd": 0.58, "quote": "Egg stage | Protein 26.67±0.58a,b" },
+        "fat": { "value": 4.49, "unit": "%", "sd": 0.08, "quote": "Egg stage | Fat 4.49±0.08b" },
+        "carbohydrate": { "value": 52.18, "unit": "%", "sd": 0.00, "quote": "Egg stage | Carbohydrate 52.18±0.00a" },
+        "fibre": { "value": 2.54, "unit": "%", "sd": 0.13, "quote": "Egg stage | Fibre 2.54±0.13a" }
+      }
+    },
+    "nasir-2019/elongation": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "sample": "Elongation stage, harvested on day 15; fruiting body cut into half, freeze dried for a week and ground to powder; grown on used palm oil bunch, Kuala Nerang, Kedah, Malaysia",
+        "strain_or_product": "not stated",
+        "protein_method": "Kjeldahl method (crude protein)",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "moisture": { "value": 9.80, "unit": "%", "sd": 0.21, "quote": "Elongation stage | Moisture 9.80±0.21a" },
+        "ash": { "value": 6.58, "unit": "%", "sd": 0.13, "quote": "Elongation stage | Ash 6.58±0.13a" },
+        "protein": { "value": 26.33, "unit": "%", "sd": 0.58, "quote": "Elongation stage | Protein 26.33±0.58b" },
+        "fat": { "value": 5.82, "unit": "%", "sd": 0.01, "quote": "Elongation stage | Fat 5.82±0.01a" },
+        "carbohydrate": { "value": 51.47, "unit": "%", "sd": 0.00, "quote": "Elongation stage | Carbohydrate 51.47±0.00a" },
+        "fibre": { "value": 1.39, "unit": "%", "sd": 0.25, "quote": "Elongation stage | Fibre 1.39±0.25b" }
+      }
+    }
+  },
+  "facts": {}
+}

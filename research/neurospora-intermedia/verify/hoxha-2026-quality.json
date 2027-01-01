@@ -1,0 +1,214 @@
+{
+  "reader": "rows, material and basis: the earlier blind reading; facts and set records: read again, not blind, by a fresh last reader (claude-opus-5-6) on 2027-01-01",
+  "read_at": "https://www.research.unipd.it/bitstream/11577/3572205/1/1-s2.0-S221242922502320X-main.pdf",
+  "sets": {
+    "hoxha-2026-quality/glucose": {
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "N. intermedia CBS 131.92, submerged in a 1,300 L bubble column on synthetic medium (1.5% glucose) with 0.5% yeast extract, rinsed three times, pressed, oven-dried at 70 °C",
+        "protein_method": "nitrogen by elemental analyzer",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": {
+        "protein": {
+          "value": 61.11,
+          "unit": "%",
+          "sd": 0.03,
+          "quote": "Table 1, SYN. Crude protein (%): 61.11 ± 0.03"
+        },
+        "fat": {
+          "value": 11.28,
+          "unit": "%",
+          "sd": 0.53,
+          "quote": "Table 1, SYN. Crude fat (%): 11.28 ± 0.53"
+        },
+        "phosphorus": {
+          "value": 1097,
+          "unit": "mg/100 g",
+          "sd": 24,
+          "quote": "Table 1, SYN. Phosphorus (P): 1097 ± 24"
+        },
+        "magnesium": {
+          "value": 90.0,
+          "unit": "mg/100 g",
+          "sd": 0.4,
+          "quote": "Table 1, SYN. Magnesium (Mg): 90.0 ± 0.4"
+        },
+        "calcium": {
+          "value": 45.2,
+          "unit": "mg/100 g",
+          "sd": 1.4,
+          "quote": "Table 1, SYN. Calcium (Ca): 45.2 ± 1.4"
+        },
+        "iron": {
+          "value": 2.576,
+          "unit": "mg/100 g",
+          "sd": 0.04,
+          "quote": "Table 1, SYN. Iron (Fe): 2.576 ± 0.04"
+        },
+        "zinc": {
+          "value": 8.56,
+          "unit": "mg/100 g",
+          "sd": 0.46,
+          "quote": "Table 1, SYN. Zinc (Zn): 8.56 ± 0.46"
+        }
+      }
+    },
+    "hoxha-2026-quality/glucose-total-amino-acids": {
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "N. intermedia CBS 131.92, submerged in a 1,300 L bubble column on synthetic medium (1.5% glucose) with 0.5% yeast extract, rinsed three times, pressed, oven-dried at 70 °C",
+        "hydrolysis_method": "6 M HCl at 110 °C, no oxidation before hydrolysis, LC-MS"
+      },
+      "rows": {
+        "total": {
+          "value": 21.4,
+          "unit": "%",
+          "sd": 0.8,
+          "quote": "Table 1, SYN. Total amino acids (%): 21.4 ± 0.8"
+        }
+      }
+    },
+    "hoxha-2026-quality/grape-marc": {
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "N. intermedia CBS 131.92, submerged in a 1,300 L bubble column on grape marc liquor (4% w/v) with 0.5% yeast extract, rinsed three times, pressed, freeze-dried",
+        "protein_method": "nitrogen by elemental analyzer",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": {
+        "protein": {
+          "value": 49.0,
+          "unit": "%",
+          "sd": 1.5,
+          "quote": "Table 1, GM. Crude protein (%): 49.0 ± 1.5"
+        },
+        "fat": {
+          "value": 1.08,
+          "unit": "%",
+          "sd": 0.03,
+          "quote": "Table 1, GM. Crude fat (%): 1.08 ± 0.03"
+        },
+        "phosphorus": {
+          "value": 1316,
+          "unit": "mg/100 g",
+          "sd": 38,
+          "quote": "Table 1, GM. Phosphorus (P): 1316 ± 38"
+        },
+        "magnesium": {
+          "value": 133,
+          "unit": "mg/100 g",
+          "sd": 2,
+          "quote": "Table 1, GM. Magnesium (Mg): 133 ± 2"
+        },
+        "calcium": {
+          "value": 528,
+          "unit": "mg/100 g",
+          "sd": 11,
+          "quote": "Table 1, GM. Calcium (Ca): 528 ± 11"
+        },
+        "iron": {
+          "value": 69.17,
+          "unit": "mg/100 g",
+          "sd": 2.74,
+          "quote": "Table 1, GM. Iron (Fe): 69.17 ± 2.74"
+        },
+        "zinc": {
+          "value": 19.98,
+          "unit": "mg/100 g",
+          "sd": 0.53,
+          "quote": "Table 1, GM. Zinc (Zn): 19.98 ± 0.53"
+        }
+      }
+    },
+    "hoxha-2026-quality/grape-marc-total-amino-acids": {
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "N. intermedia CBS 131.92, submerged in a 1,300 L bubble column on grape marc liquor (4% w/v) with 0.5% yeast extract, rinsed three times, pressed, freeze-dried",
+        "hydrolysis_method": "6 M HCl at 110 °C, no oxidation before hydrolysis, LC-MS"
+      },
+      "rows": {
+        "total": {
+          "value": 22.3,
+          "unit": "%",
+          "sd": 3.5,
+          "quote": "Table 1, GM. Total amino acids (%): 22.3 ± 3.5"
+        }
+      }
+    },
+    "hoxha-2026-quality/wine-lees": {
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "N. intermedia CBS 131.92, submerged in a 1,300 L bubble column on the liquid from wine lees (50% v/v) with 0.5% yeast extract, rinsed three times, pressed, freeze-dried",
+        "protein_method": "nitrogen by elemental analyzer",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": {
+        "protein": {
+          "value": 68.3,
+          "unit": "%",
+          "sd": 1.6,
+          "quote": "Table 1, WL. Crude protein (%): 68.3 ± 1.6"
+        },
+        "fat": {
+          "value": 0.58,
+          "unit": "%",
+          "sd": 0.01,
+          "quote": "Table 1, WL. Crude fat (%): 0.58 ± 0.01"
+        },
+        "phosphorus": {
+          "value": 2747,
+          "unit": "mg/100 g",
+          "sd": 52,
+          "quote": "Table 1, WL. Phosphorus (P): 2747 ± 52"
+        },
+        "magnesium": {
+          "value": 256,
+          "unit": "mg/100 g",
+          "sd": 5,
+          "quote": "Table 1, WL. Magnesium (Mg): 256 ± 5"
+        },
+        "calcium": {
+          "value": 67.3,
+          "unit": "mg/100 g",
+          "sd": 2.6,
+          "quote": "Table 1, WL. Calcium (Ca): 67.3 ± 2.6"
+        },
+        "iron": {
+          "value": 36.84,
+          "unit": "mg/100 g",
+          "sd": 0.73,
+          "quote": "Table 1, WL. Iron (Fe): 36.84 ± 0.73"
+        },
+        "zinc": {
+          "value": 36.14,
+          "unit": "mg/100 g",
+          "sd": 0.36,
+          "quote": "Table 1, WL. Zinc (Zn): 36.14 ± 0.36"
+        }
+      }
+    },
+    "hoxha-2026-quality/wine-lees-total-amino-acids": {
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "N. intermedia CBS 131.92, submerged in a 1,300 L bubble column on the liquid from wine lees (50% v/v) with 0.5% yeast extract, rinsed three times, pressed, freeze-dried",
+        "hydrolysis_method": "6 M HCl at 110 °C, no oxidation before hydrolysis, LC-MS"
+      },
+      "rows": {
+        "total": {
+          "value": 32.0,
+          "unit": "%",
+          "sd": 2.1,
+          "quote": "Table 1, WL. Total amino acids (%): 32.0 ± 2.1"
+        }
+      }
+    }
+  },
+  "facts": {}
+}

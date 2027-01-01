@@ -1,0 +1,39 @@
+{
+  "reader": "second reader (blind), claude-opus-5-6; facts and records re-read 2027-01-01 by a fresh reader",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5880086/fullTextXML",
+  "sets": {
+    "souzafilho-2018/pea-dry": {
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Rhizopus oryzae CCUG 61147, harvested after 36 h in 2% pea-processing byproduct (PpB) medium, without α-amylase",
+        "protein_method": "total nitrogen by Kjeldahl (InKjel P digestor, Behrotest S1 distiller), multiplied by the nitrogen-to-protein conversion factor of 6.25",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": {
+        "protein": {
+          "value": 50.03,
+          "unit": "%",
+          "quote": "Without α-amylase: R. oryzae 50.03 0.09 (% Protein in dry fungal biomass; Protein yield g/g PpB substrate)"
+        }
+      }
+    },
+    "souzafilho-2018/pea-enzyme-dry": {
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Rhizopus oryzae CCUG 61147, harvested after 36 h in 2% pea-processing byproduct (PpB) medium, with α-amylase",
+        "protein_method": "total nitrogen by Kjeldahl (InKjel P digestor, Behrotest S1 distiller), multiplied by the nitrogen-to-protein conversion factor of 6.25",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": {
+        "protein": {
+          "value": 54.79,
+          "unit": "%",
+          "quote": "With α-amylase: R. oryzae 54.79 0.11 (% Protein in dry fungal biomass; Protein yield g/g PpB substrate)"
+        }
+      }
+    }
+  },
+  "facts": {}
+}

@@ -1,0 +1,210 @@
+{
+ "source": {
+  "id": "wikandari-2021",
+  "kind": "journal",
+  "authors": "Wikandari R, Kinanti DA, Permatasari RD, Rahmaningtyas NL, Chairunisa NR, Sardjono, Hellwig C, Taherzadeh MJ",
+  "year": 2021,
+  "title": "Correlations between the Chemical, Microbiological Characteristics and Sensory Profile of Fungal Fermented Food",
+  "venue": "Fermentation 7(4), 261",
+  "doi": "10.3390/fermentation7040261",
+  "url": "https://doi.org/10.3390/fermentation7040261",
+  "access": "full_text",
+  "read_at": "https://www.mdpi.com/2311-5637/7/4/261/pdf?version=1636468604",
+  "funding": "DIKTI Indonesia through PDUPT 2018 (137/UN1/DITLIT/DIT-LIT/LT/2018); World Class Professor Program, Ministry of Education and Culture of Indonesia 2021"
+ },
+ "sets": [
+  {
+   "id": "wikandari-2021/soy-tempeh-oryzae",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 3, row RZ; panel in section 2.4. Unit: write \"score\"",
+   "record": {
+    "preparation": "soybean tempeh fermented 36 h with local isolate RZ, identified as R. oryzae by its morphology; how it was cooked for tasting is not stated",
+    "panel_size": "60",
+    "panel_type": "untrained panelists, hedonic test",
+    "scale_min": "1",
+    "scale_max": "7",
+    "scale_words": "1 (extremely dislike) to 7 (extremely like)",
+    "comparison_samples": "soybean tempeh from five local isolates (three R. oligosporus, one R. delemar, one R. oryzae) and from the industrial starter Raprima (R. microsporus var. oligosporus)"
+   },
+   "rows": [
+    {
+     "key": "appearance",
+     "value": 3.86,
+     "unit": "score",
+     "quote": "RZ 3.86 a 4.93 a 4.45 a 4.45 ab 4.28 ab"
+    },
+    {
+     "key": "aroma",
+     "value": 4.93,
+     "unit": "score",
+     "quote": "RZ 3.86 a 4.93 a 4.45 a 4.45 ab 4.28 ab"
+    },
+    {
+     "key": "texture",
+     "value": 4.45,
+     "unit": "score",
+     "quote": "RZ 3.86 a 4.93 a 4.45 a 4.45 ab 4.28 ab"
+    },
+    {
+     "key": "taste",
+     "value": 4.45,
+     "unit": "score",
+     "quote": "RZ 3.86 a 4.93 a 4.45 a 4.45 ab 4.28 ab"
+    },
+    {
+     "key": "overall",
+     "value": 4.28,
+     "unit": "score",
+     "quote": "RZ 3.86 a 4.93 a 4.45 a 4.45 ab 4.28 ab"
+    }
+   ]
+  },
+  {
+   "id": "wikandari-2021/soy-tempeh-delemar",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 3, row RD; panel in section 2.4. Unit: write \"score\"",
+   "record": {
+    "preparation": "soybean tempeh fermented 36 h with local isolate RD, identified as R. delemar by its morphology; how it was cooked for tasting is not stated",
+    "panel_size": "60",
+    "panel_type": "untrained panelists, hedonic test",
+    "scale_min": "1",
+    "scale_max": "7",
+    "scale_words": "1 (extremely dislike) to 7 (extremely like)",
+    "comparison_samples": "soybean tempeh from five local isolates (three R. oligosporus, one R. delemar, one R. oryzae) and from the industrial starter Raprima (R. microsporus var. oligosporus)"
+   },
+   "rows": [
+    {
+     "key": "appearance",
+     "value": 5.07,
+     "unit": "score",
+     "quote": "RD 5.07 b 5.1 a 4.62 a 3.93 a 4.14 a"
+    },
+    {
+     "key": "aroma",
+     "value": 5.1,
+     "unit": "score",
+     "quote": "RD 5.07 b 5.1 a 4.62 a 3.93 a 4.14 a"
+    },
+    {
+     "key": "texture",
+     "value": 4.62,
+     "unit": "score",
+     "quote": "RD 5.07 b 5.1 a 4.62 a 3.93 a 4.14 a"
+    },
+    {
+     "key": "taste",
+     "value": 3.93,
+     "unit": "score",
+     "quote": "RD 5.07 b 5.1 a 4.62 a 3.93 a 4.14 a"
+    },
+    {
+     "key": "overall",
+     "value": 4.14,
+     "unit": "score",
+     "quote": "RD 5.07 b 5.1 a 4.62 a 3.93 a 4.14 a"
+    }
+   ]
+  },
+  {
+   "id": "wikandari-2021/soy-tempeh-control",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 3, row R; panel in section 2.4. Unit: write \"score\"",
+   "record": {
+    "preparation": "control: soybean tempeh fermented 36 h with the industrial starter Raprima (R. microsporus var. oligosporus, another species); how it was cooked for tasting is not stated",
+    "panel_size": "60",
+    "panel_type": "untrained panelists, hedonic test",
+    "scale_min": "1",
+    "scale_max": "7",
+    "scale_words": "1 (extremely dislike) to 7 (extremely like)",
+    "comparison_samples": "soybean tempeh from five local isolates (three R. oligosporus, one R. delemar, one R. oryzae) and from the industrial starter Raprima (R. microsporus var. oligosporus)"
+   },
+   "rows": [
+    {
+     "key": "appearance",
+     "value": 5.24,
+     "unit": "score",
+     "quote": "R 5.24 b 5.24 a 5 a 4.9 b 5.14 c"
+    },
+    {
+     "key": "aroma",
+     "value": 5.24,
+     "unit": "score",
+     "quote": "R 5.24 b 5.24 a 5 a 4.9 b 5.14 c"
+    },
+    {
+     "key": "texture",
+     "value": 5,
+     "unit": "score",
+     "quote": "R 5.24 b 5.24 a 5 a 4.9 b 5.14 c"
+    },
+    {
+     "key": "taste",
+     "value": 4.9,
+     "unit": "score",
+     "quote": "R 5.24 b 5.24 a 5 a 4.9 b 5.14 c"
+    },
+    {
+     "key": "overall",
+     "value": 5.14,
+     "unit": "score",
+     "quote": "R 5.24 b 5.24 a 5 a 4.9 b 5.14 c"
+    }
+   ]
+  },
+  {
+   "id": "wikandari-2021/isolate-rz-size",
+   "kind": "dimensions",
+   "material": "mycelium",
+   "basis": "not_applicable",
+   "locator": "Table 1, last column (RZ), rows Sporangiophore and Sporangium",
+   "record": {
+    "strain_or_product": "isolate RZ from a traditional tempeh starter, Yogyakarta, identified as R. oryzae by its morphology",
+    "conditions": "not stated",
+    "method": "micromorphology; instrument and number of measurements not stated"
+   },
+   "rows": [
+    {
+     "key": "sporangiophore_length",
+     "value": 408,
+     "unit": "µm",
+     "quote": "Solitary Length = 408 µm"
+    },
+    {
+     "key": "sporangium_diameter",
+     "value": 74.6,
+     "unit": "µm",
+     "quote": "Black–brown, globose, 74.6 µm in diameter"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "wikandari-2021/sour",
+   "field": "flavour",
+   "value": "Soybean tempeh made with R. oryzae had the lowest aroma score, though not significantly; the authors suggest lactic acid from the mould as a possible cause of sour off-flavours",
+   "record": {
+    "material": "test_product (soybean tempeh)",
+    "how_judged": "60 untrained panelists; the cause is the authors' suggestion, not tested"
+   },
+   "quote": "In the current study, no differences between the samples were observed in terms of aroma and texture. … The samples of the soybeans fermented using RZ scored lowest in terms of aroma. This might be due to the ability of R. oryzae to produce amylase and lactic acid which can cause undesirable sour-off flavors [35].",
+   "locator": "Section 3.3, text above Table 3"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Table 2, amino acids of the tempeh, mg/g",
+   "why": "The paper does not say whether per dry or fresh weight, and hydrolysis was only 4 hours."
+  },
+  {
+   "what": "Columella and spore sizes of isolate RZ",
+   "why": "The columella is printed as 4557 µm, a misprint; the spore is given as a diameter, which has no key."
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "source": {
+  "id": "zhao-2019-volvariella",
+  "kind": "journal",
+  "authors": "Zhao X, Yu C, Zhao Y, Liu S, Wang H, Wang C, Guo L, Chen M",
+  "year": 2019,
+  "title": "Changes in Mannitol Content, Regulation of Genes Involved in Mannitol Metabolism, and the Protective Effect of Mannitol on Volvariella volvacea at Low Temperature",
+  "venue": "BioMed Research International 2019: 1493721",
+  "doi": "10.1155/2019/1493721",
+  "url": "https://doi.org/10.1155/2019/1493721",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6610757/fullTextXML",
+  "funding": "Shanghai Agricultural Commission Program (2014-7-1-5 and 2015-5-6); Shanghai Rising-Star Program (16QB1400300); Natural Science Foundation of Shanghai (18ZR1416800); National Natural Science Foundation of China (31301828)"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "zhao-2019-volvariella/cold",
+   "field": "production",
+   "value": "At 4 °C, egg-stage mushrooms lost weight, shrank and scored lower for hardness, flavour, colour and wetness the longer they were kept, over 48 hours.",
+   "record": {
+    "form": "fresh fruiting body, egg stage",
+    "process": "stored at 4 °C and 80% humidity for 0 to 48 h"
+   },
+   "quote": "overall scores of hardness, flavor, color, and wetness of V. volvacea fruiting bodies exhibited decreasing trends with prolonged storage time at a low temperature of 4°C. [...] the weight loss rate of the fruiting bodies of V. volvacea increased with prolonged storage at 4°C [...] which indicates that the fruiting bodies shrank after water loss and collapsed in the middle",
+   "locator": "Methods, storage of fruiting bodies; Results, Figures 6 and 7"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Sensory scores and weight loss at 4 °C",
+   "why": "Printed only as line charts (Figure 7)."
+  }
+ ]
+}

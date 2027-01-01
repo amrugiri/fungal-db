@@ -1,0 +1,15 @@
+{
+  "id": "gbif-cyberlindnera-2027",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "API record https://api.gbif.org/v1/species/3283823 (HTTP 200): scientificName 'Cyberlindnera jadinii (Sartory, R.Sartory, J.Weill & J.Mey.) Minter', taxonomicStatus ACCEPTED, kingdom Fungi, phylum Ascomycota, family Phaffomycetaceae, genus Cyberlindnera, as quoted. The same record gives order Saccharomycetales, which differs from groenewald-2023 (Phaffomycetales); the record already rejects the GBIF order. GBIF lastCrawled 2023-08-22. Taxonomy database, not peer reviewed. Year 2027 is the read date."
+  ]
+}

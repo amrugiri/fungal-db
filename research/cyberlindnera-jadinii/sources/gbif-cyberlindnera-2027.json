@@ -1,0 +1,44 @@
+{
+ "source": {
+  "id": "gbif-cyberlindnera-2027",
+  "kind": "taxonomy_db",
+  "authors": "GBIF Secretariat",
+  "year": 2027,
+  "title": "Cyberlindnera jadinii (Sartory, R.Sartory, J.Weill & J.Mey.) Minter",
+  "venue": "GBIF Backbone Taxonomy, read 2027-01-01",
+  "doi": null,
+  "url": "https://www.gbif.org/species/3283823",
+  "access": "full_text",
+  "read_at": "https://api.gbif.org/v1/species/3283823",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "gbif-cyberlindnera-2027/name",
+   "field": "accepted_name",
+   "value": "Cyberlindnera jadinii (Sartory, R.Sartory, J.Weill & J.Mey.) Minter",
+   "record": {
+    "authority": "GBIF Backbone Taxonomy"
+   },
+   "quote": "\"scientificName\":\"Cyberlindnera jadinii (Sartory, R.Sartory, J.Weill & J.Mey.) Minter\" … \"taxonomicStatus\":\"ACCEPTED\"",
+   "locator": "species/3283823"
+  },
+  {
+   "id": "gbif-cyberlindnera-2027/lineage",
+   "field": "lineage",
+   "value": "Fungi, Ascomycota, Phaffomycetaceae, Cyberlindnera",
+   "record": {
+    "rank": "kingdom, phylum, family, genus"
+   },
+   "quote": "\"kingdom\":\"Fungi\",\"phylum\":\"Ascomycota\" … \"family\":\"Phaffomycetaceae\",\"genus\":\"Cyberlindnera\"",
+   "locator": "species/3283823"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Order Saccharomycetales",
+   "why": "The 2023 revision of the yeasts puts Cyberlindnera in the order Phaffomycetales; see groenewald-2023."
+  }
+ ]
+}

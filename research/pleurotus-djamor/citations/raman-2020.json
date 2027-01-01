@@ -1,0 +1,18 @@
+{
+  "id": "raman-2020",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": true,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Crossref does not hold this DOI (API returned 404). doi.org/doiRA/10.14480 reports the registration agency as KISTI, so the DOI is real but outside Crossref. https://doi.org/10.14480/JM.2020.18.3.189 redirects (302) to the KoreaScience journal page, which shows title, 6 authors with Raman J first, published 2020-09-30, 18(3) 189-200, matching the record; the KoreaScience article page for JAKO202028959352853 shows the same.",
+    "Difference: the record gives the venue as \"Journal of Mushrooms\"; KoreaScience gives \"Journal of Mushroom\" (Korean Society of Mushroom Science). The source file was not changed.",
+    "Retraction status: the Crossref updates check could not be run because Crossref does not index this DOI. The KoreaScience pages show no retraction or correction notice, but this check is weaker than for Crossref items.",
+    "peer_reviewed true on the basis of a society journal article; the journal policy page was not opened, so the review process is not confirmed."
+  ]
+}

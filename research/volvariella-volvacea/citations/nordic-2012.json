@@ -1,0 +1,18 @@
+{
+  "id": "nordic-2012",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Crossref 10.6027/anp2012-739: type report, publisher Nordisk Ministerraad, issued 2012-09-11, title matches exactly. Crossref author is the corporate entry \"NMR Publikations\", which stands for the Nordic Council of Ministers; the named text author \"Gry J\" is not in the record and could not be confirmed.",
+    "NOT DONE: the archived copy of the PDF could not be opened. web.archive.org returned HTTP 429 on every attempt, the live norden.diva-portal.org host gave 503, and the DOI resolves to a KB URN page saying the destination is unreachable (503). The Wayback availability API lists a snapshot (20240809084055). The report number ANP 2012:739 is confirmed only by the DOI, not by the document text.",
+    "Report of a Nordic intergovernmental body, not a peer-reviewed paper. Its use as a regulatory source is for the reviewer to judge.",
+    "Retried 2027-01-01 with one slow request (curl -m 90, 30 s pause): web.archive.org still returned HTTP 429. PDF not opened; findings above stand."
+  ]
+}

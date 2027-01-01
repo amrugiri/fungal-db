@@ -1,0 +1,281 @@
+{
+  "source": {
+    "id": "hoxha-2026-quality",
+    "kind": "journal",
+    "authors": "Hoxha L, Battisti I, Arrigoni G, Taherzadeh MJ, Marangon M",
+    "year": 2026,
+    "title": "Quality and safety assessment of Neurospora intermedia biomass cultivated on oenological by-products as a new protein ingredient for food",
+    "venue": "Food Bioscience 75: 108142",
+    "doi": "10.1016/j.fbio.2025.108142",
+    "url": "https://doi.org/10.1016/j.fbio.2025.108142",
+    "access": "full_text",
+    "read_at": "https://www.research.unipd.it/bitstream/11577/3572205/1/1-s2.0-S221242922502320X-main.pdf",
+    "funding": "European Commission, Horizon Europe Marie Skłodowska-Curie (101105437, BionovFOOD); FORMAS"
+  },
+  "sets": [
+    {
+      "id": "hoxha-2026-quality/glucose",
+      "kind": "composition",
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "locator": "Table 1, column SYN",
+      "record": {
+        "strain_or_product": "N. intermedia CBS 131.92, grown in a 1,300 L bubble column on synthetic glucose medium (SYN) with yeast extract, rinsed three times, oven-dried at 70 °C",
+        "protein_method": "nitrogen by elemental analyser",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": [
+        {
+          "key": "protein",
+          "value": 61.11,
+          "unit": "%",
+          "sd": 0.03,
+          "quote": "Crude protein (%) | SYN 61.11 ± 0.03"
+        },
+        {
+          "key": "fat",
+          "value": 11.28,
+          "unit": "%",
+          "sd": 0.53,
+          "quote": "Crude fat (%) | SYN 11.28 ± 0.53"
+        },
+        {
+          "key": "phosphorus",
+          "value": 1097.0,
+          "unit": "mg/100 g",
+          "sd": 24.0,
+          "quote": "Phosphorus (P) | SYN 1097 ± 24"
+        },
+        {
+          "key": "magnesium",
+          "value": 90.0,
+          "unit": "mg/100 g",
+          "sd": 0.4,
+          "quote": "Magnesium (Mg) | SYN 90.0 ± 0.4"
+        },
+        {
+          "key": "calcium",
+          "value": 45.2,
+          "unit": "mg/100 g",
+          "sd": 1.4,
+          "quote": "Calcium (Ca) | SYN 45.2 ± 1.4"
+        },
+        {
+          "key": "iron",
+          "value": 2.576,
+          "unit": "mg/100 g",
+          "sd": 0.04,
+          "quote": "Iron (Fe) | SYN 2.576 ± 0.04"
+        },
+        {
+          "key": "zinc",
+          "value": 8.56,
+          "unit": "mg/100 g",
+          "sd": 0.46,
+          "quote": "Zinc (Zn) | SYN 8.56 ± 0.46"
+        }
+      ]
+    },
+    {
+      "id": "hoxha-2026-quality/glucose-total-amino-acids",
+      "kind": "amino_acids",
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "locator": "Table 1, column SYN, row \"Total amino acids (%)\"",
+      "record": {
+        "strain_or_product": "N. intermedia CBS 131.92, grown in a 1,300 L bubble column on synthetic glucose medium (SYN) with yeast extract, rinsed three times, oven-dried at 70 °C",
+        "hydrolysis_method": "6 M HCl, 110 °C, no oxidation step, LC-MS"
+      },
+      "rows": [
+        {
+          "key": "total",
+          "value": 21.4,
+          "unit": "%",
+          "sd": 0.8,
+          "quote": "Total amino acids (%) | SYN 21.4 ± 0.8"
+        }
+      ]
+    },
+    {
+      "id": "hoxha-2026-quality/grape-marc",
+      "kind": "composition",
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "locator": "Table 1, column GM",
+      "record": {
+        "strain_or_product": "N. intermedia CBS 131.92, grown in a 1,300 L bubble column on the liquid from grape marc (GM) with yeast extract, rinsed three times, freeze-dried",
+        "protein_method": "nitrogen by elemental analyser",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": [
+        {
+          "key": "protein",
+          "value": 49.0,
+          "unit": "%",
+          "sd": 1.5,
+          "quote": "Crude protein (%) | GM 49.0 ± 1.5"
+        },
+        {
+          "key": "fat",
+          "value": 1.08,
+          "unit": "%",
+          "sd": 0.03,
+          "quote": "Crude fat (%) | GM 1.08 ± 0.03"
+        },
+        {
+          "key": "phosphorus",
+          "value": 1316.0,
+          "unit": "mg/100 g",
+          "sd": 38.0,
+          "quote": "Phosphorus (P) | GM 1316 ± 38"
+        },
+        {
+          "key": "magnesium",
+          "value": 133.0,
+          "unit": "mg/100 g",
+          "sd": 2.0,
+          "quote": "Magnesium (Mg) | GM 133 ± 2"
+        },
+        {
+          "key": "calcium",
+          "value": 528.0,
+          "unit": "mg/100 g",
+          "sd": 11.0,
+          "quote": "Calcium (Ca) | GM 528 ± 11"
+        },
+        {
+          "key": "iron",
+          "value": 69.17,
+          "unit": "mg/100 g",
+          "sd": 2.74,
+          "quote": "Iron (Fe) | GM 69.17 ± 2.74"
+        },
+        {
+          "key": "zinc",
+          "value": 19.98,
+          "unit": "mg/100 g",
+          "sd": 0.53,
+          "quote": "Zinc (Zn) | GM 19.98 ± 0.53"
+        }
+      ]
+    },
+    {
+      "id": "hoxha-2026-quality/grape-marc-total-amino-acids",
+      "kind": "amino_acids",
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "locator": "Table 1, column GM, row \"Total amino acids (%)\"",
+      "record": {
+        "strain_or_product": "N. intermedia CBS 131.92, grown in a 1,300 L bubble column on the liquid from grape marc (GM) with yeast extract, rinsed three times, freeze-dried",
+        "hydrolysis_method": "6 M HCl, 110 °C, no oxidation step, LC-MS"
+      },
+      "rows": [
+        {
+          "key": "total",
+          "value": 22.3,
+          "unit": "%",
+          "sd": 3.5,
+          "quote": "Total amino acids (%) | GM 22.3 ± 3.5"
+        }
+      ]
+    },
+    {
+      "id": "hoxha-2026-quality/wine-lees",
+      "kind": "composition",
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "locator": "Table 1, column WL",
+      "record": {
+        "strain_or_product": "N. intermedia CBS 131.92, grown in a 1,300 L bubble column on the liquid from wine lees (WL) with yeast extract, rinsed three times, freeze-dried",
+        "protein_method": "nitrogen by elemental analyser",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": [
+        {
+          "key": "protein",
+          "value": 68.3,
+          "unit": "%",
+          "sd": 1.6,
+          "quote": "Crude protein (%) | WL 68.3 ± 1.6"
+        },
+        {
+          "key": "fat",
+          "value": 0.58,
+          "unit": "%",
+          "sd": 0.01,
+          "quote": "Crude fat (%) | WL 0.58 ± 0.01"
+        },
+        {
+          "key": "phosphorus",
+          "value": 2747.0,
+          "unit": "mg/100 g",
+          "sd": 52.0,
+          "quote": "Phosphorus (P) | WL 2747 ± 52"
+        },
+        {
+          "key": "magnesium",
+          "value": 256.0,
+          "unit": "mg/100 g",
+          "sd": 5.0,
+          "quote": "Magnesium (Mg) | WL 256 ± 5"
+        },
+        {
+          "key": "calcium",
+          "value": 67.3,
+          "unit": "mg/100 g",
+          "sd": 2.6,
+          "quote": "Calcium (Ca) | WL 67.3 ± 2.6"
+        },
+        {
+          "key": "iron",
+          "value": 36.84,
+          "unit": "mg/100 g",
+          "sd": 0.73,
+          "quote": "Iron (Fe) | WL 36.84 ± 0.73"
+        },
+        {
+          "key": "zinc",
+          "value": 36.14,
+          "unit": "mg/100 g",
+          "sd": 0.36,
+          "quote": "Zinc (Zn) | WL 36.14 ± 0.36"
+        }
+      ]
+    },
+    {
+      "id": "hoxha-2026-quality/wine-lees-total-amino-acids",
+      "kind": "amino_acids",
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "locator": "Table 1, column WL, row \"Total amino acids (%)\"",
+      "record": {
+        "strain_or_product": "N. intermedia CBS 131.92, grown in a 1,300 L bubble column on the liquid from wine lees (WL) with yeast extract, rinsed three times, freeze-dried",
+        "hydrolysis_method": "6 M HCl, 110 °C, no oxidation step, LC-MS"
+      },
+      "rows": [
+        {
+          "key": "total",
+          "value": 32.0,
+          "unit": "%",
+          "sd": 2.1,
+          "quote": "Total amino acids (%) | WL 32.0 ± 2.1"
+        }
+      ]
+    }
+  ],
+  "facts": [],
+  "rejected": [
+    {
+      "what": "Amino acid profile, % of total (Table 1)",
+      "why": "The essential amino acids of the glucose-grown biomass are the same figures as in the group's earlier paper (hoxha-2025), and the tyrosine row is identical to the valine row in all three columns, which looks like a copying slip."
+    },
+    {
+      "what": "Novel food in the EU",
+      "why": "The authors' own reading of the law, not a decision by a regulator."
+    },
+    {
+      "what": "Predicted allergens",
+      "why": "Computer prediction against N. crassa proteins; no test on people."
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+ "source": {
+  "id": "gbif-2027-cordyceps",
+  "kind": "taxonomy_db",
+  "authors": "GBIF Secretariat",
+  "year": 2027,
+  "title": "Cordyceps militaris (L.) Fr., taxon 7567077",
+  "venue": "GBIF Backbone Taxonomy, read 2027-01-01",
+  "doi": null,
+  "url": "https://www.gbif.org/species/7567077",
+  "access": "full_text",
+  "read_at": "https://api.gbif.org/v1/species/7567077",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "gbif-2027-cordyceps/accepted-name",
+   "field": "accepted_name",
+   "value": "Cordyceps militaris (L.) Fr.",
+   "record": {
+    "authority": "(L.) Fr."
+   },
+   "quote": "\"scientificName\":\"Cordyceps militaris (L.) Fr.\" … \"taxonomicStatus\":\"ACCEPTED\"",
+   "locator": "fields scientificName and taxonomicStatus"
+  },
+  {
+   "id": "gbif-2027-cordyceps/kingdom",
+   "field": "lineage",
+   "value": "Fungi",
+   "record": {
+    "rank": "kingdom"
+   },
+   "quote": "\"kingdom\":\"Fungi\"",
+   "locator": "field kingdom"
+  },
+  {
+   "id": "gbif-2027-cordyceps/phylum",
+   "field": "lineage",
+   "value": "Ascomycota",
+   "record": {
+    "rank": "phylum"
+   },
+   "quote": "\"phylum\":\"Ascomycota\"",
+   "locator": "field phylum"
+  },
+  {
+   "id": "gbif-2027-cordyceps/class",
+   "field": "lineage",
+   "value": "Sordariomycetes",
+   "record": {
+    "rank": "class"
+   },
+   "quote": "\"class\":\"Sordariomycetes\"",
+   "locator": "field class"
+  },
+  {
+   "id": "gbif-2027-cordyceps/order",
+   "field": "lineage",
+   "value": "Hypocreales",
+   "record": {
+    "rank": "order"
+   },
+   "quote": "\"order\":\"Hypocreales\"",
+   "locator": "field order"
+  },
+  {
+   "id": "gbif-2027-cordyceps/family",
+   "field": "lineage",
+   "value": "Cordycipitaceae",
+   "record": {
+    "rank": "family"
+   },
+   "quote": "\"family\":\"Cordycipitaceae\"",
+   "locator": "field family"
+  },
+  {
+   "id": "gbif-2027-cordyceps/genus",
+   "field": "lineage",
+   "value": "Cordyceps",
+   "record": {
+    "rank": "genus"
+   },
+   "quote": "\"genus\":\"Cordyceps\"",
+   "locator": "field genus"
+  },
+  {
+   "id": "gbif-2027-cordyceps/common-name",
+   "field": "common_name",
+   "value": "Scarlet Caterpillarclub",
+   "record": {},
+   "quote": "\"vernacularName\":\"Scarlet Caterpillarclub\"",
+   "locator": "field vernacularName"
+  }
+ ],
+ "rejected": []
+}

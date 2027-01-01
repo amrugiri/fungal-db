@@ -1,0 +1,61 @@
+{
+ "source": {
+  "id": "cantabrana-2015",
+  "kind": "journal",
+  "authors": "Cantabrana I, Perise R, Hernández I",
+  "year": 2015,
+  "title": "Uses of Rhizopus oryzae in the kitchen",
+  "venue": "International Journal of Gastronomy and Food Science 2(2), 103-111",
+  "doi": "10.1016/j.ijgfs.2015.01.001",
+  "url": "https://doi.org/10.1016/j.ijgfs.2015.01.001",
+  "access": "full_text",
+  "read_at": "https://dspace.azti.es/bitstream/24689/289/1/uses%20Rhizopus.pdf",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "cantabrana-2015/legume-flavour",
+   "field": "flavour",
+   "value": "Peas, beans and fava beans fermented with R. oryzae tasted similar to unleavened bread and fungal, with acid and sweet notes; the first taste was acidic, bitter and slightly sweet",
+   "record": {
+    "material": "test_product (cooked legumes fermented 48 h)",
+    "how_judged": "4-5 panelists experienced in sensory analysis, consensus words"
+   },
+   "quote": "Flavor was similar to unleavened bread, fungal, with acid and sweet notes. … In the three cases, initial taste was acidic, bitter and slightly sweet.",
+   "locator": "Legumes, p. 109"
+  },
+  {
+   "id": "cantabrana-2015/legume-texture",
+   "field": "texture_note",
+   "value": "Peas, beans and fava beans fermented with R. oryzae were soft, velvety and juicy",
+   "record": {
+    "material": "test_product (cooked legumes fermented 48 h)",
+    "how_judged": "4-5 panelists experienced in sensory analysis, consensus words"
+   },
+   "quote": "Texture was soft, velvety and juicy.",
+   "locator": "Legumes, p. 109"
+  },
+  {
+   "id": "cantabrana-2015/hazelnut-texture",
+   "field": "texture_note",
+   "value": "Cooked hazelnuts bound by R. oryzae were soft, creamy and lightly starchy",
+   "record": {
+    "material": "test_product (cooked hazelnuts fermented 48 h)",
+    "how_judged": "4-5 panelists experienced in sensory analysis, consensus words"
+   },
+   "quote": "The texture was soft, creamy and lightly starchy.",
+   "locator": "Nuts, p. 108"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "\"R. oryzae is considered GRAS by FDA\"",
+   "why": "The paper cites no notice, and FDA's own records found here cover enzymes from the mould, not the mould."
+  },
+  {
+   "what": "\"no toxin production by R. oryzae has been reported\"",
+   "why": "A passing remark to the authors' best knowledge in a cooking paper, not a finding."
+  }
+ ]
+}

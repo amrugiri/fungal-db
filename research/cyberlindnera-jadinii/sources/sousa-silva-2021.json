@@ -1,0 +1,50 @@
+{
+ "source": {
+  "id": "sousa-silva-2021",
+  "kind": "review",
+  "authors": "Sousa-Silva M, Vieira D, Soares P, Casal M, Soares-Silva I",
+  "year": 2021,
+  "title": "Expanding the Knowledge on the Skillful Yeast Cyberlindnera jadinii",
+  "venue": "Journal of Fungi",
+  "doi": "10.3390/jof7010036",
+  "url": "https://doi.org/10.3390/jof7010036",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7827542/fullTextXML",
+  "funding": "Fundação para a Ciência e a Tecnologia, Portugal; European Regional Development Fund"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "sousa-silva-2021/cell-shape",
+   "field": "morphology",
+   "value": "Cells are ellipsoidal to elongated, with a diameter between 5 and 7.5 µm (strain DSM 2361, grown at 30 °C)",
+   "record": {
+    "structure": "yeast cell"
+   },
+   "quote": "Figure 2 shows C. jadinii DSM 2361 strain cultivated on YPD or Malt Extract Agar media for 3 (A and C) and 12 days (B and D) at 30 °C. The colonies are white, round, with a smooth texture, an entire margin, and a convex elevation trait (C and D). Cells present an ellipsoidal to elongated form, with a diameter between 5 and 7.5 µm (A and B).",
+   "locator": "Text on Figure 2"
+  },
+  {
+   "id": "sousa-silva-2021/old-names",
+   "field": "synonym",
+   "value": "Torula utilis, Torulopsis utilis, Saccharomyces jadinii, Hansenula jadinii, Candida utilis, Pichia jadinii, Lindnera jadinii",
+   "record": {},
+   "quote": "It was first named Torula utilis being later referred to as Torulopsis utilis (1934). The “food yeast” was also designated as Saccharomyces jadinii (1932), Hansenula jadinii (1951), Candida utilis (1952), Pichia jadinii (1984), and Lindnera jadinii (2008)",
+   "locator": "Section 2, Ecology, Taxonomy, and Evolution, first paragraph"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Pseudohypha diameters 2.5–8.0 and 4.1–11.2 µm",
+   "why": "Repeated from Kurtzman et al. 2011, which we could not open, and the wording does not make clear which figure is width and which is length."
+  },
+  {
+   "what": "Statement that the FDA gave this yeast GRAS status",
+   "why": "Repeated from other papers. The FDA record is a food additive rule, 21 CFR 172.896."
+  },
+  {
+   "what": "5 to 7.5 µm as a cell length or width",
+   "why": "The paper calls it a diameter of cells that are longer than wide and does not say which axis. Kept as a fact."
+  }
+ ]
+}

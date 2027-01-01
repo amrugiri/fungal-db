@@ -1,0 +1,17 @@
+{
+  "id": "us-cfr-173-130",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Fetched https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-21.xml?part=173&section=173.130 with curl --compressed (HTTP 200). Heading: '§ 173.130 Carbohydrase derived from Rhizopus oryzae.' The section number is its own. The opening sentence and paragraph (d) match the source quote word for word. Paragraph (a) names the species as 'Class, Phycomycetes; order, Mucorales; family, Mucoraceae; genus, Rhizopus; species, Rhizopus oryzae', and (b) says the strain 'is nonpathogenic and nontoxic' without naming one.",
+    "The eCFR versioner record for this section (versions/title-21.json?part=173&section=173.130) lists one version: amendment_date 2016-11-22, issue_date 2016-12-31. The text read is the version in force on 2026-12-01 and was last amended 2016-11-22. The source says 'date of first adoption not read', which is still true: 2016-11-22 is the last amendment, not first adoption. The XML itself carries no date (its path shows a placeholder).",
+    "Year 2026 in the source is the edition year. The regulation names Rhizopus oryzae; it is an enzyme (carbohydrase) approval and says the organism must be completely removed, so it is not an approval of the mould as food. Not peer reviewed (regulation)."
+  ]
+}

@@ -1,0 +1,252 @@
+{
+ "source": {
+  "id": "xiao-2024",
+  "kind": "journal",
+  "authors": "Xiao X, Li Y, Li X, Hu X, Zhang J, Wu X, Fu J",
+  "year": 2024,
+  "title": "Identification, Nutrient Composition, and Evaluation of a Wild Pleurotus citrinopileatus Strain (X21156) from Tibet for Antioxidant and Cytotoxic Activities",
+  "venue": "Horticulturae 10(4): 377",
+  "doi": "10.3390/horticulturae10040377",
+  "url": "https://doi.org/10.3390/horticulturae10040377",
+  "access": "full_text",
+  "read_at": "https://www.mdpi.com/2311-7524/10/4/377",
+  "funding": "Key Development Project of Science and Technology Department of Tibet, grants XZ202301ZY0013N and XZ202001ZY0041N"
+ },
+ "sets": [
+  {
+   "id": "xiao-2024/composition",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 1, column Pleurotus citrinopileatus, except the row \"Moisture (g) (fresh)\"",
+   "record": {
+    "strain_or_product": "P. citrinopileatus strain X21156, isolated in the wild in Tibet and identified by form and ITS sequence; cultivated fruiting bodies",
+    "protein_method": "Kjeldahl, AOAC",
+    "nitrogen_factor": "not stated",
+    "note": "Dried fruiting bodies; the row \"Moisture (g) (dry)\" shows the powder still held 11.4 g water per 100 g"
+   },
+   "rows": [
+    {
+     "key": "moisture",
+     "value": 11.4,
+     "unit": "g/100 g",
+     "quote": "Moisture (g) (dry) | 11.4 ↑ | -"
+    },
+    {
+     "key": "protein",
+     "value": 28.5,
+     "unit": "g/100 g",
+     "quote": "Crude protein (g) | 28.5 ↑ | 12.04"
+    },
+    {
+     "key": "ash",
+     "value": 10.2,
+     "unit": "g/100 g",
+     "quote": "Ash (g) | 10.2 ↑ | 0.9"
+    },
+    {
+     "key": "fat",
+     "value": 1.4,
+     "unit": "g/100 g",
+     "quote": "Fat(g) | 1.4 | 8.6"
+    },
+    {
+     "key": "fibre",
+     "value": 34.0,
+     "unit": "g/100 g",
+     "quote": "Dietary fiber (g) | 34.0 ↑ | 0"
+    },
+    {
+     "key": "sodium",
+     "value": 13.0,
+     "unit": "mg/100 g",
+     "quote": "Na (mg) | 13.0 | 131.5"
+    }
+   ]
+  },
+  {
+   "id": "xiao-2024/fresh-moisture",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "fresh_weight",
+   "locator": "Table 1, column Pleurotus citrinopileatus, row \"Moisture (g) (fresh)\" only",
+   "record": {
+    "strain_or_product": "P. citrinopileatus strain X21156, isolated in the wild in Tibet and identified by form and ITS sequence; cultivated fruiting bodies",
+    "protein_method": "not applicable: water only",
+    "nitrogen_factor": "not applicable"
+   },
+   "rows": [
+    {
+     "key": "moisture",
+     "value": 91.7,
+     "unit": "g/100 g",
+     "quote": "Moisture (g) (fresh) | 91.7 ↑ | 75.2"
+    }
+   ]
+  },
+  {
+   "id": "xiao-2024/amino-acids",
+   "kind": "amino_acids",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 2, column Pleurotus citrinopileatus",
+   "record": {
+    "strain_or_product": "P. citrinopileatus strain X21156, isolated in the wild in Tibet and identified by form and ITS sequence; cultivated fruiting bodies",
+    "hydrolysis_method": "not stated; automatic amino acid analyzer",
+    "note": "Dried fruiting bodies; the row \"Moisture (g) (dry)\" shows the powder still held 11.4 g water per 100 g. Methionine, tryptophan and cysteine are printed as \"-\". The table prints \"Try\" beside a separate \"Trp\" row, read here as tyrosine"
+   },
+   "rows": [
+    {
+     "key": "isoleucine",
+     "value": 0.49,
+     "unit": "g/100 g",
+     "quote": "EAA | IIe | 0.49 | 0.65"
+    },
+    {
+     "key": "valine",
+     "value": 0.93,
+     "unit": "g/100 g",
+     "quote": "Val | 0.93 ↑ | 0.64"
+    },
+    {
+     "key": "lysine",
+     "value": 1.16,
+     "unit": "g/100 g",
+     "quote": "Lys | 1.16 ↑ | 0.85"
+    },
+    {
+     "key": "leucine",
+     "value": 1.02,
+     "unit": "g/100 g",
+     "quote": "Leu | 1.02 | 1.05"
+    },
+    {
+     "key": "phenylalanine",
+     "value": 0.69,
+     "unit": "g/100 g",
+     "quote": "Phe | 0.69 ↑ | 0.65"
+    },
+    {
+     "key": "threonine",
+     "value": 0.93,
+     "unit": "g/100 g",
+     "quote": "Thr | 0.93 ↑ | 0.59"
+    },
+    {
+     "key": "arginine",
+     "value": 0.89,
+     "unit": "g/100 g",
+     "quote": "NEAA | Arg | 0.89 ↑ | 0.74"
+    },
+    {
+     "key": "histidine",
+     "value": 0.41,
+     "unit": "g/100 g",
+     "quote": "His | 0.41 ↑ | 0.27"
+    },
+    {
+     "key": "tyrosine",
+     "value": 0.4,
+     "unit": "g/100 g",
+     "quote": "Try | 0.40 | 0.50"
+    },
+    {
+     "key": "alanine",
+     "value": 1.14,
+     "unit": "g/100 g",
+     "quote": "Ala | 1.14 ↑ | 0.66"
+    },
+    {
+     "key": "proline",
+     "value": 0.78,
+     "unit": "g/100 g",
+     "quote": "Pro | 0.78 ↑ | 0.34"
+    },
+    {
+     "key": "serine",
+     "value": 1.08,
+     "unit": "g/100 g",
+     "quote": "Ser | 1.08 ↑ | 0.91"
+    },
+    {
+     "key": "glutamic_acid",
+     "value": 3.81,
+     "unit": "g/100 g",
+     "quote": "Glu | 3.81 ↑ | 1.59"
+    },
+    {
+     "key": "glycine",
+     "value": 0.99,
+     "unit": "g/100 g",
+     "quote": "Gly | 0.99 ↑ | 0.39"
+    },
+    {
+     "key": "aspartic_acid",
+     "value": 1.74,
+     "unit": "g/100 g",
+     "quote": "Asp | 1.74 ↑ | 1.21"
+    },
+    {
+     "key": "total_essential",
+     "value": 5.22,
+     "unit": "g/100 g",
+     "quote": "EAA … 5.22 ↑ | 4.93"
+    }
+   ]
+  },
+  {
+   "id": "xiao-2024/wild-stem",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Section 3.1.1",
+   "record": {
+    "strain_or_product": "P. citrinopileatus strain X21156, wild mushroom from Tibet",
+    "conditions": "collected in the wild, Yigong Township, Bomi, Tibet",
+    "method": "not stated"
+   },
+   "rows": [
+    {
+     "key": "stem_length",
+     "min": 2,
+     "max": 12,
+     "unit": "cm",
+     "quote": "The stipe was partial, white to slightly yellow, solid inside, 2–12 cm long, and 0.5–2 cm in diameter."
+    },
+    {
+     "key": "stem_diameter",
+     "min": 0.5,
+     "max": 2,
+     "unit": "cm",
+     "quote": "The stipe was partial, white to slightly yellow, solid inside, 2–12 cm long, and 0.5–2 cm in diameter."
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "xiao-2024/shape",
+   "field": "morphology",
+   "value": "Grows in clusters; caps golden-yellow and smooth, from flat half-round to funnel or flat fan shape; flesh white, thin and brittle; stem white to slightly yellow and solid",
+   "record": {
+    "structure": "whole mushroom"
+   },
+   "quote": "clustered or clustered substrates with golden-yellow, flat hemispherical to funnel-shaped or flat fan-shaped caps, and a smooth surface. The mushroom flesh was white, thin, and brittle, with a distinct flavor. … The stipe was partial, white to slightly yellow, solid inside",
+   "locator": "Section 3.1.1"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Total amino acids",
+   "why": "Table 2 prints 16.40 and the text prints 16.46 for the same sample"
+  },
+  {
+   "what": "Total sugar 4.5 g",
+   "why": "No matching key: \"sugars\" would read as free sugars"
+  },
+  {
+   "what": "Egg columns",
+   "why": "Copied from other papers"
+  }
+ ]
+}

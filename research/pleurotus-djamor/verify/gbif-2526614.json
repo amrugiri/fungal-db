@@ -1,0 +1,14 @@
+{
+  "reader": "verifier (blind second reading)",
+  "read_at": "https://api.gbif.org/v1/species/2526614",
+  "sets": {},
+  "facts": {
+    "gbif-2526614/synonym": {
+      "found": true,
+      "value": "Pleurotus salmoneostramineus Lj.N.Vassiljeva",
+      "record": {},
+      "quote": "\"accepted\":\"Pleurotus djamor (Rumph. ex Fr.) Boedijn\",\"scientificName\":\"Pleurotus salmoneostramineus Lj.N.Vassiljeva\",\"taxonomicStatus\":\"SYNONYM\"",
+      "agrees": true
+    }
+  }
+}

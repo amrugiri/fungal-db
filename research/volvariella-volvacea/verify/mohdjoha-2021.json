@@ -1,0 +1,27 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://web.archive.org/web/2023id_/http://www.ifrj.upm.edu.my/28%20(01)%202021/DONE%20-%2018%20-%20IFRJ19619.R2.pdf",
+  "sets": {},
+  "facts": {
+    "mohdjoha-2021/firmness": {
+      "found": true,
+      "value": "Button-stage mushrooms were significantly firmer (77.96%) than mushrooms at the veil opening stage, whose tissue is fragile and easily fractured or torn.",
+      "record": {
+        "material": "fruiting_body",
+        "how_judged": "Instron Universal Testing Machine, 6 mm probe, 3 mm depth, 20 mm/min, pierced on the upper surface of the button tip or the centre of the pileus"
+      },
+      "quote": "The button stage of V. volvacea showed significantly higher firmness (77.96%) as compared to the veil opening stage (Figure 1).",
+      "agrees": true
+    },
+    "mohdjoha-2021/glutamic": {
+      "found": true,
+      "value": "Glutamic acid was significantly higher at the button stage than at veil opening (73.19%). The paper says the amino acids are important to the flavour and taste; it ran no taste test.",
+      "record": {
+        "material": "fruiting_body",
+        "how_judged": "chemical analysis: HPLC with fluorescence detector after heating with HCl for 24 h; not tasted"
+      },
+      "quote": "Nevertheless, there was a significantly higher percentage in alanine (11.11%) at the veil opening stage, and glutamic acid (73.19%) at the button stage.",
+      "agrees": true
+    }
+  }
+}

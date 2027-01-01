@@ -1,0 +1,48 @@
+{
+ "source": {
+  "id": "wirasathien-2026",
+  "kind": "journal",
+  "authors": "Wirasathien L, Sriputhon N, Tangkiatkumjai M",
+  "year": 2026,
+  "title": "Post-marketing surveillance of cordyceps products online: identifying falsified products and regulatory challenges",
+  "venue": "BMC Complementary Medicine and Therapies 26:184",
+  "doi": "10.1186/s12906-026-05363-w",
+  "url": "https://link.springer.com/article/10.1186/s12906-026-05363-w",
+  "access": "full_text",
+  "read_at": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13188502/",
+  "funding": "Faculty of Pharmacy, Srinakharinwirot University (538/2566)"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "wirasathien-2026/thai-limit",
+   "field": "regulatory_note",
+   "value": "For food supplements, Thailand lists 230 mg of the powder a day, or no more than 0.03% cordycepin",
+   "record": {
+    "jurisdiction": "Thailand",
+    "identifier": "Thai FDA positive list of active ingredients for dietary supplements, 2024",
+    "date": "2024",
+    "outcome_words": "suggest a daily intake of 230 mg of C. militaris powder or no more than 0.03%of cordycepin",
+    "strain_or_product": "Cordyceps militaris powder in dietary supplements"
+   },
+   "quote": "The Thai FDA’s recommended active ingredient levels for dietary supplements suggest a daily intake of 230 mg of C. militaris powder or no more than 0.03%of cordycepin. These levels are part of the positive list of Cordyceps products, enabling expedited product registration through notification [38].",
+   "locator": "Discussion; the list itself is reference 38"
+  },
+  {
+   "id": "wirasathien-2026/kidney-reports",
+   "field": "safety_note",
+   "value": "In Thailand, acute kidney injury has been reported in people who took supplements labelled C. militaris; some products tested in this study were contaminated with corticosteroids",
+   "record": {
+    "material": "commercial_product"
+   },
+   "quote": "Although generally regarded as safe, healthcare providers in Thailand have reported cases of acute kidney injury related to the consumption of dietary supplements labeled with C. militaris [16]. Subsequent analyses in this study revealed that some products were contaminated with corticosteroids and contained high amounts of C. militaris.",
+   "locator": "Discussion, first paragraph"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Content of cordycepin and adenosine in products",
+   "why": "Supplements, and out of scope"
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://api.gbif.org/v1/species/5241445",
+  "sets": {},
+  "facts": {
+    "gbif-volvariella-2027/name": {
+      "found": true,
+      "value": "Volvariella volvacea (Bull.) Singer",
+      "record": {
+        "authority": "(Bull.) Singer"
+      },
+      "quote": "\"scientificName\":\"Volvariella volvacea (Bull.) Singer\" ... \"taxonomicStatus\":\"ACCEPTED\"",
+      "agrees": true
+    },
+    "gbif-volvariella-2027/lineage": {
+      "found": true,
+      "value": "Fungi, Basidiomycota, Agaricomycetes, Agaricales, Pluteaceae, Volvariella",
+      "record": {
+        "rank": "kingdom, phylum, class, order, family, genus"
+      },
+      "quote": "\"kingdom\":\"Fungi\",\"phylum\":\"Basidiomycota\",\"order\":\"Agaricales\",\"family\":\"Pluteaceae\",\"genus\":\"Volvariella\" ... \"class\":\"Agaricomycetes\"",
+      "agrees": true
+    },
+    "gbif-volvariella-2027/synonym": {
+      "found": true,
+      "value": "19 synonyms listed, among them Agaricus volvaceus Bull., Volvaria volvacea (Bull.) P.Kumm. and Volvariopsis volvacea (Bull.) Murrill",
+      "record": {},
+      "quote": "\"scientificName\":\"Agaricus volvaceus Bull.\" ... \"taxonomicStatus\":\"SYNONYM\"; \"scientificName\":\"Volvaria volvacea (Bull.) P.Kumm.\" ... \"taxonomicStatus\":\"SYNONYM\"; \"scientificName\":\"Volvariopsis volvacea (Bull.) Murrill\" ... \"taxonomicStatus\":\"SYNONYM\"",
+      "agrees": true
+    },
+    "gbif-volvariella-2027/common": {
+      "found": true,
+      "value": "paddy straw mushroom",
+      "record": {},
+      "quote": "\"vernacularName\":\"paddy straw mushroom\"",
+      "agrees": true
+    }
+  }
+}

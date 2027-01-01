@@ -1,0 +1,18 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.atcc.org/products/mya-4968",
+  "sets": {},
+  "facts": {
+    "atcc-mya4968/strain": {
+      "found": true,
+      "value": "ATCC MYA-4968, strain designation PS #WC 439 [WC 439]; from China; WC 439 of the Penn State Spawn Collection; genome sequencing strain; not a type strain",
+      "record": {
+        "collection": "ATCC",
+        "number": "MYA-4968",
+        "used_for": "genome sequencing (Joint Genome Institute); specific application listed: cellulose degradation"
+      },
+      "quote": "Strain designation PS #WC 439 [WC 439]; Geographical isolation China; Genome sequencing strain (the Joint Genome Institute at the Department of Energy, USA); WC 439 of Penn State Spawn Collection",
+      "agrees": true
+    }
+  }
+}

@@ -1,0 +1,207 @@
+{
+ "source": {
+  "id": "asadollahzadeh-2018",
+  "kind": "journal",
+  "authors": "Asadollahzadeh M, Ghasemian A, Saraeian A, Resalati H, Taherzadeh MJ",
+  "year": 2018,
+  "title": "Production of Fungal Biomass Protein by Filamentous Fungi Cultivation on Liquid Waste Streams from Pulping Process",
+  "venue": "BioResources 13(3), 5013-5031",
+  "doi": "10.15376/biores.13.3.5013-5031",
+  "url": "https://doi.org/10.15376/biores.13.3.5013-5031",
+  "access": "full_text",
+  "read_at": "https://bioresources.cnr.ncsu.edu/wp-content/uploads/2018/05/BioRes_13_3_5013_Asadollahzadeh_GSRT_Prodn_Fungal_Biomass_Protein_Cultivat_Waste_Streams_Pulping_13516.pdf",
+  "funding": "Swedish Centre for Resource Recovery, University of Borås; Gorgan University of Agricultural Sciences and Natural Resources"
+ },
+ "sets": [
+  {
+   "id": "asadollahzadeh-2018/dry",
+   "kind": "composition",
+   "material": "mycelium",
+   "basis": "dry_weight",
+   "locator": "Table 2, row R. oryzae (SSL60), p. 5023; method on p. 5016",
+   "record": {
+    "strain_or_product": "R. oryzae CCUG 28958 (name as printed), grown in a 4 L airlift bioreactor on spent sulfite liquor from a pulp mill, diluted to 60%, with ammonium phosphate and ammonia; 48 h, 35 °C, pH 5.5; washed and freeze-dried",
+    "protein_method": "Kjeldahl",
+    "nitrogen_factor": "6.25"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 448.98,
+     "unit": "g/kg",
+     "quote": "R. oryzae | SSL60 | 448.98 ± 1.70 | 57.28 ± 2.84 | 79.17 ± 1.21 | 324.22 ± 3.82",
+     "sd": 1.7
+    },
+    {
+     "key": "fat",
+     "value": 57.28,
+     "unit": "g/kg",
+     "quote": "R. oryzae | SSL60 | 448.98 ± 1.70 | 57.28 ± 2.84 | 79.17 ± 1.21 | 324.22 ± 3.82",
+     "sd": 2.84
+    },
+    {
+     "key": "ash",
+     "value": 79.17,
+     "unit": "g/kg",
+     "quote": "R. oryzae | SSL60 | 448.98 ± 1.70 | 57.28 ± 2.84 | 79.17 ± 1.21 | 324.22 ± 3.82",
+     "sd": 1.21
+    }
+   ]
+  },
+  {
+   "id": "asadollahzadeh-2018/minerals",
+   "kind": "composition",
+   "material": "mycelium",
+   "basis": "dry_weight",
+   "locator": "Table 5, column R. oryzae (SSL60%), p. 5025",
+   "record": {
+    "strain_or_product": "R. oryzae CCUG 28958 (name as printed), grown in a 4 L airlift bioreactor on spent sulfite liquor from a pulp mill, diluted to 60%, with ammonium phosphate and ammonia; 48 h, 35 °C, pH 5.5; washed and freeze-dried",
+    "protein_method": "not applicable: minerals only",
+    "nitrogen_factor": "not applicable: minerals only"
+   },
+   "rows": [
+    {
+     "key": "calcium",
+     "value": 1.83,
+     "unit": "g/kg",
+     "quote": "Ca 2.93 ± 0.32 3.46 ± 0.62 4.43 ± 0.70 1.83 ± 0.64 52.1 3.4",
+     "sd": 0.64
+    },
+    {
+     "key": "potassium",
+     "value": 7.39,
+     "unit": "g/kg",
+     "quote": "K 11.25 ± 0.48 12.85 ± 0.97 14.45 ± 0.20 7.39 ± 0.66 7 21.4",
+     "sd": 0.66
+    },
+    {
+     "key": "magnesium",
+     "value": 2.63,
+     "unit": "g/kg",
+     "quote": "Mg 3.59 ± 0.80 3.96 ± 0.60 3.92 ± 0.62 2.63 ± 0.70 1.6 3",
+     "sd": 0.7
+    },
+    {
+     "key": "sodium",
+     "value": 3.19,
+     "unit": "g/kg",
+     "quote": "Na 4.54 ± 0.06 4.87 ± 0.04 6.10 ± 0.20 3.19 ± 0.04 4 0.2",
+     "sd": 0.04
+    },
+    {
+     "key": "phosphorus",
+     "value": 20.5,
+     "unit": "g/kg",
+     "quote": "P 17.12 ± 0.90 16.75 ± 0.22 14.68 ± 0.68 20.50 ± 0.83 30.4 6.9",
+     "sd": 0.83
+    }
+   ]
+  },
+  {
+   "id": "asadollahzadeh-2018/amino-acids",
+   "kind": "amino_acids",
+   "material": "mycelium",
+   "basis": "dry_weight",
+   "locator": "Table 3, column R. oryzae (SSL60%), p. 5024; method on p. 5017",
+   "record": {
+    "strain_or_product": "R. oryzae CCUG 28958 (name as printed), grown in a 4 L airlift bioreactor on spent sulfite liquor from a pulp mill, diluted to 60%, with ammonium phosphate and ammonia; 48 h, 35 °C, pH 5.5; washed and freeze-dried",
+    "hydrolysis_method": "6 M HCl, 24 h, 110 °C; o-phthaldialdehyde, HPLC with fluorescence detection; how tryptophan was protected is not stated"
+   },
+   "rows": [
+    {
+     "key": "histidine",
+     "value": 35.96,
+     "unit": "g/kg",
+     "quote": "Histidine 33.55 ± 2.19 29.18 ± 1.07 32.94 ± 1.67 35.96 ± 1.25 17.8 12.8",
+     "sd": 1.25
+    },
+    {
+     "key": "threonine",
+     "value": 50.19,
+     "unit": "g/kg",
+     "quote": "Threonine 53.80 ± 0.44 57.44 ± 2.65 46.24 ± 1.22 50.19 ± 0.97 26.4 18.5",
+     "sd": 0.97
+    },
+    {
+     "key": "arginine",
+     "value": 19.44,
+     "unit": "g/kg",
+     "quote": "Arginine 23.12 ± 1.50 24.05 ± 0.85 20.47 ± 0.88 19.44 ± 1.35 36.6 34.8",
+     "sd": 1.35
+    },
+    {
+     "key": "methionine",
+     "value": 13.1,
+     "unit": "g/kg",
+     "quote": "Methionine 6.52 ± 0.10 8.97 ± 2.13 4.60 ± 0.75 13.10 ± 0.14 17.7 6.7",
+     "sd": 0.14
+    },
+    {
+     "key": "valine",
+     "value": 34.39,
+     "unit": "g/kg",
+     "quote": "Valine 34.93 ± 2.16 35.98 ± 0.67 40.02 ± 1.77 34.39 ± 0.87 30.3 22.7",
+     "sd": 0.87
+    },
+    {
+     "key": "phenylalanine",
+     "value": 16.48,
+     "unit": "g/kg",
+     "quote": "Phenylalanine 16.82 ± 0.15 16.23 ± 0.34 15.95 ± 0.10 16.48 ± 1.36 25.1 23.9",
+     "sd": 1.36
+    },
+    {
+     "key": "isoleucine",
+     "value": 25.77,
+     "unit": "g/kg",
+     "quote": "Isoleucine 25.25 ± 0.97 25.99 ± 0.91 23.86 ± 1.20 25.77 ± 0.89 25.7 21.6",
+     "sd": 0.89
+    },
+    {
+     "key": "leucine",
+     "value": 36.5,
+     "unit": "g/kg",
+     "quote": "Leucine 38.52 ± 1.08 38.52 ± 0.74 34.35 ± 0.96 36.50 ± 1.11 45.4 36.6",
+     "sd": 1.11
+    },
+    {
+     "key": "lysine",
+     "value": 13.15,
+     "unit": "g/kg",
+     "quote": "Lysine 12.65 ± 0.95 11.93 ± 1.82 9.07 ± 0.46 13.15 ± 0.93 48.1 30.2",
+     "sd": 0.93
+    },
+    {
+     "key": "tryptophan",
+     "value": 6.78,
+     "unit": "g/kg",
+     "quote": "Tryptophan 6.48 ± 0.13 5.78 ± 0.10 7.71 ± 0.87 6.78 ± 0.97 6.6 6.5",
+     "sd": 0.97
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "asadollahzadeh-2018/production",
+   "field": "production",
+   "value": "Grown in a 4 L airlift bioreactor on diluted spent sulfite liquor, a pulp-mill side stream, giving 5.47 g of biomass per litre of liquor",
+   "record": {
+    "form": "mycelium",
+    "process": "submerged, airlift bioreactor, 0.85 vvm air, 35 °C, pH 5.5"
+   },
+   "quote": "Maximum values of 10.17 g, 6.14 g, and 5.47 g of biomass per liter of spent liquor were achieved in the cultivation of A. oryzae, M. indicus, and R. oryzae on the spent sulfite liquor (SSL) diluted to 60%, respectively",
+   "locator": "Abstract, p. 5013"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Alkali-insoluble material 324.22 g/kg",
+   "why": "Cell wall residue, not dietary fibre. No key for it."
+  },
+  {
+   "what": "Gross energy 19.86 MJ/kg",
+   "why": "Heat of combustion, not the energy on a nutrition label."
+  }
+ ]
+}

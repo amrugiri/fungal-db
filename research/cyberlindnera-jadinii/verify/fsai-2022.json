@@ -1,0 +1,19 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://food.ec.europa.eu/system/files/2022-01/novel-food_consult-status_torula-yeast.pdf",
+  "sets": {},
+  "facts": {
+    "fsai-2022/not-novel": {
+      "found": true,
+      "value": "Under Regulation (EU) 2015/2283 the FSAI (Ireland) concluded, in a document dated 19/01/2022, Ref. Ares(2022)476788, that Torula yeast (Cyberlindnera jadinii) is not novel when used as a food ingredient; the conclusion applies only to that use. Reason: the FSAI is aware of information from the Czech Republic of a history of consumption as a food ingredient in cheese before May 15th, 1997",
+      "quote": "The FSAI has concluded that Torula yeast (Cyberlindnera jadinii) is not novel when used as a food ingredient. … The FSAI is aware of information from the Czech Republic of a history of consumption of Torula yeast (Cyberlindnera jadinii or Candida utilis) as a food ingredient in cheese before May 15th, 1997.",
+      "agrees": true
+    },
+    "fsai-2022/production": {
+      "found": true,
+      "value": "Continuous fermentation of a sugar source in aerobic conditions, then centrifugation, washing, thermal pasteurization and drying into a powder",
+      "quote": "Torula yeast biomass is produced through continuous fermentation of a sugar source in aerobic conditions, followed by centrifugation, washing, thermal pasteurization and drying into a powder.",
+      "agrees": true
+    }
+  }
+}

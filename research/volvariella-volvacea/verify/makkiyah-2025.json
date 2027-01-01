@@ -1,0 +1,128 @@
+{
+  "reader": "verifier, final blind reading, 2027-01-01",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12575036/fullTextXML",
+  "sets": {
+    "makkiyah-2025/cracker-f1": {
+      "material": "test_product",
+      "basis": "as_sold",
+      "record": {
+        "strain_or_product": "Straw mushroom cracker F1: 50 g straw mushroom powder with 100 g wheat flour (strain not stated)",
+        "protein_method": "Kjeldahl",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "moisture": {
+          "value": 2.16,
+          "unit": "% w/w",
+          "quote": "F1 | 2.16a | 3.76a | 12.36a | 15.74b | 65.98a"
+        },
+        "ash": {
+          "value": 3.76,
+          "unit": "% w/w",
+          "quote": "F1 | 2.16a | 3.76a | 12.36a | 15.74b | 65.98a"
+        },
+        "protein": {
+          "value": 12.36,
+          "unit": "% w/w",
+          "quote": "F1 | 2.16a | 3.76a | 12.36a | 15.74b | 65.98a"
+        },
+        "fat": {
+          "value": 15.74,
+          "unit": "% w/w",
+          "quote": "F1 | 2.16a | 3.76a | 12.36a | 15.74b | 65.98a"
+        },
+        "carbohydrate": {
+          "value": 65.98,
+          "unit": "% w/w",
+          "quote": "F1 | 2.16a | 3.76a | 12.36a | 15.74b | 65.98a"
+        }
+      }
+    },
+    "makkiyah-2025/cracker-f2": {
+      "material": "test_product",
+      "basis": "as_sold",
+      "record": {
+        "strain_or_product": "Straw mushroom cracker F2: 100 g straw mushroom powder with 100 g wheat flour (strain not stated)",
+        "protein_method": "Kjeldahl",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "moisture": {
+          "value": 3.4,
+          "unit": "% w/w",
+          "quote": "F2 | 3.40b | 4.39b | 14.42b | 15.32b | 62.47b"
+        },
+        "ash": {
+          "value": 4.39,
+          "unit": "% w/w",
+          "quote": "F2 | 3.40b | 4.39b | 14.42b | 15.32b | 62.47b"
+        },
+        "protein": {
+          "value": 14.42,
+          "unit": "% w/w",
+          "quote": "F2 | 3.40b | 4.39b | 14.42b | 15.32b | 62.47b"
+        },
+        "fat": {
+          "value": 15.32,
+          "unit": "% w/w",
+          "quote": "F2 | 3.40b | 4.39b | 14.42b | 15.32b | 62.47b"
+        },
+        "carbohydrate": {
+          "value": 62.47,
+          "unit": "% w/w",
+          "quote": "F2 | 3.40b | 4.39b | 14.42b | 15.32b | 62.47b"
+        }
+      }
+    },
+    "makkiyah-2025/cracker-f3": {
+      "material": "test_product",
+      "basis": "as_sold",
+      "record": {
+        "strain_or_product": "Straw mushroom cracker F3: 150 g straw mushroom powder with 100 g wheat flour (strain not stated)",
+        "protein_method": "Kjeldahl",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "moisture": {
+          "value": 6.28,
+          "unit": "% w/w",
+          "quote": "F3 | 6.28c | 3.83a | 15.39c | 12.77a | 61.73b"
+        },
+        "ash": {
+          "value": 3.83,
+          "unit": "% w/w",
+          "quote": "F3 | 6.28c | 3.83a | 15.39c | 12.77a | 61.73b"
+        },
+        "protein": {
+          "value": 15.39,
+          "unit": "% w/w",
+          "quote": "F3 | 6.28c | 3.83a | 15.39c | 12.77a | 61.73b"
+        },
+        "fat": {
+          "value": 12.77,
+          "unit": "% w/w",
+          "quote": "F3 | 6.28c | 3.83a | 15.39c | 12.77a | 61.73b"
+        },
+        "carbohydrate": {
+          "value": 61.73,
+          "unit": "% w/w",
+          "quote": "F3 | 6.28c | 3.83a | 15.39c | 12.77a | 61.73b"
+        }
+      }
+    }
+  },
+  "facts": {
+    "makkiyah-2025/crackers": {
+      "found": true,
+      "value": "Baked wheat crackers were made with 50, 100 or 150 g of freeze-dried straw mushroom powder per 100 g of wheat flour (F1, F2, F3). Protein was 12.36, 14.42 and 15.39 % w/w. There was no cracker without mushroom, and the paper says no hedonic test was carried out (it words this for the broth) and that organoleptic tests are still needed.",
+      "record": {
+        "product_type": "baked wheat crackers",
+        "form_used": "straw mushroom powder (freeze-dried)",
+        "inclusion_level": "50, 100 or 150 g powder with 100 g wheat flour, in a recipe with other ingredients",
+        "main_result": "protein rose from 12.36% (F1) to 14.42% (F2) and 15.39% (F3); moisture also rose, 2.16, 3.40 and 6.28%; F2 was chosen as the best formulation by weighted score"
+      },
+      "quote": "F3 had the highest protein content (15.39%), which was significantly higher than F2 (14.42%) and F1 (12.36%).",
+      "agrees": true
+    }
+  }
+}

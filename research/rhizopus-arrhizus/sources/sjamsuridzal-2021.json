@@ -1,0 +1,51 @@
+{
+ "source": {
+  "id": "sjamsuridzal-2021",
+  "kind": "journal",
+  "authors": "Sjamsuridzal W, Khasanah M, Febriani R, Vebliza Y, Oetari A, Santoso I, Gandjar I",
+  "year": 2021,
+  "title": "The effect of the use of commercial tempeh starter on the diversity of Rhizopus tempeh in Indonesia",
+  "venue": "Scientific Reports 11, 23932",
+  "doi": "10.1038/s41598-021-03308-6",
+  "url": "https://doi.org/10.1038/s41598-021-03308-6",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8671487/fullTextXML",
+  "funding": "Universitas Indonesia, NKB-0280/UN2.R3.1/HKP.05.00/2019"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "sjamsuridzal-2021/old-tempeh",
+   "field": "production",
+   "value": "R. arrhizus and R. delemar were the species most often found in Javanese tempeh in the 1960s and 1970s",
+   "record": {
+    "form": "soybean and other tempeh",
+    "process": "traditional starters grown on leaves"
+   },
+   "quote": "As shown in Fig. 1, two species, R. arrhizus and R. delemar, were most commonly species found in tempeh in Java in the 1960s–1970s and in other regions in Indonesia before the 2000s.",
+   "locator": "Discussion"
+  },
+  {
+   "id": "sjamsuridzal-2021/today",
+   "field": "production",
+   "value": "Today Rhizopus species other than R. microsporus are rarely found in tempeh in Indonesia",
+   "record": {
+    "form": "tempeh",
+    "process": "commercial starters"
+   },
+   "quote": "These days, Rhizopus species other than R. microsporus are rarely found in tempeh in Indonesia.",
+   "locator": "Discussion"
+  },
+  {
+   "id": "sjamsuridzal-2021/spores",
+   "field": "morphology",
+   "value": "Spores are angular, round, nearly round or irregular, with fine stripes, up to 8 µm long",
+   "record": {
+    "structure": "sporangiospores, tempeh strains, 3 days on 4% malt extract agar"
+   },
+   "quote": "sporangiospores of R. arrhizus (UICC 10, UICC 36, UICC 85, UICC 116, UICC 119, UICC 135) are angular, globose, subglobose, and irregular, striated, up to 8 µm in length",
+   "locator": "Results, morphological characterization"
+  }
+ ],
+ "rejected": []
+}

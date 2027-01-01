@@ -1,0 +1,227 @@
+{
+  "reader": "verifier (blind second reading)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10474366/fullTextXML",
+  "sets": {
+    "meyer-2023-shrimp/fibre-flush1": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Pink oyster mushroom (Pleurotus djamor), flush 1, grown from a Pilzmännchen kit on straw, freeze-dried",
+        "protein_method": "total nitrogen with a TOC-TN analyzer",
+        "nitrogen_factor": "4.4"
+      },
+      "rows": {
+        "beta_glucan": {
+          "value": 19.37,
+          "unit": "%w/w",
+          "sd": 0.96,
+          "quote": "β-Glucan [%w/w] 19.37 ± 0.96a"
+        },
+        "fibre": {
+          "value": 29.64,
+          "unit": "%w/w",
+          "sd": 3.44,
+          "quote": "Dietary Fibre [%w/w] 29.64 ± 3.44a"
+        }
+      }
+    },
+    "meyer-2023-shrimp/fibre-flush3": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Pink oyster mushroom (Pleurotus djamor), flush 3, grown from a Pilzmännchen kit on straw, freeze-dried",
+        "protein_method": "total nitrogen with a TOC-TN analyzer",
+        "nitrogen_factor": "4.4"
+      },
+      "rows": {
+        "beta_glucan": {
+          "value": 33.35,
+          "unit": "%w/w",
+          "sd": 1.04,
+          "quote": "β-Glucan [%w/w] 33.35 ± 1.04d"
+        },
+        "fibre": {
+          "value": 46.67,
+          "unit": "%w/w",
+          "sd": 3.3,
+          "quote": "Dietary Fibre [%w/w] 46.67 ± 3.30b"
+        }
+      }
+    },
+    "meyer-2023-shrimp/minerals-flush1": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Pink oyster mushroom (Pleurotus djamor), flush 1, grown from a Pilzmännchen kit on straw, freeze-dried",
+        "protein_method": "total nitrogen with a TOC-TN analyzer",
+        "nitrogen_factor": "4.4"
+      },
+      "rows": {
+        "sodium": {
+          "value": 10.9,
+          "unit": "μg/g of dry matter",
+          "sd": 0.8,
+          "quote": "Na | 10.9 ± 0.8"
+        },
+        "calcium": {
+          "value": 59.1,
+          "unit": "μg/g of dry matter",
+          "sd": 1.0,
+          "quote": "Ca | 59.1 ± 1.0"
+        },
+        "iron": {
+          "value": 164.2,
+          "unit": "μg/g of dry matter",
+          "sd": 0.6,
+          "quote": "Fe | 164.2 ± 0.6"
+        },
+        "zinc": {
+          "value": 176.9,
+          "unit": "μg/g of dry matter",
+          "sd": 2.3,
+          "quote": "Zn | 176.9 ± 2.3"
+        }
+      }
+    },
+    "meyer-2023-shrimp/minerals-flush3": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Pink oyster mushroom (Pleurotus djamor), flush 3, grown from a Pilzmännchen kit on straw, freeze-dried",
+        "protein_method": "total nitrogen with a TOC-TN analyzer",
+        "nitrogen_factor": "4.4"
+      },
+      "rows": {
+        "sodium": {
+          "value": 22.8,
+          "unit": "μg/g of dry matter",
+          "sd": 0.8,
+          "quote": "Na | 22.8 ± 0.8"
+        },
+        "calcium": {
+          "value": 326.2,
+          "unit": "μg/g of dry matter",
+          "sd": 2.2,
+          "quote": "Ca | 326.2 ± 2.2"
+        },
+        "iron": {
+          "value": 120.6,
+          "unit": "μg/g of dry matter",
+          "sd": 8.6,
+          "quote": "Fe | 120.6 ± 8.6"
+        },
+        "zinc": {
+          "value": 102.2,
+          "unit": "μg/g of dry matter",
+          "sd": 1.6,
+          "quote": "Zn | 102.2 ± 1.6"
+        }
+      }
+    },
+    "meyer-2023-shrimp/tpa-steamed-fried": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Shrimp-alternative prototype: 12% mungbean starch, 10% mushroom powder, 8% konjac glucomannan, 2% sugar, in water; steamed 15 min and fried 5 min. Methods state that lion’s mane from Pilzmännchen was used for prototyping and texture analysis; the results name pink oyster and lion’s mane powder; the species in the tested prototype is not stated in the table",
+        "instrument": "TA.XT plus Texture Analyser, Stable Micro System",
+        "test_settings": "TPA, 100 mm compression plate, 5 kg load cell, pre-test 1 mm/s, test and post-test 5 mm/s, 30% strain, 5 s, trigger 0.049 N; cylinders 18 mm diameter, 10 mm high",
+        "comparison_samples": "other heat treatments of the prototype; fried shrimp (stress-strain curve, Fig. 2)"
+      },
+      "rows": {
+        "hardness": {
+          "value": 19.49,
+          "unit": "N",
+          "sd": 1.65,
+          "quote": "steamed + fried | 19.49 ± 1.65b"
+        }
+      }
+    },
+    "meyer-2023-shrimp/tpa-steamed-microwaved-fried": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Shrimp-alternative prototype: 12% mungbean starch, 10% mushroom powder, 8% konjac glucomannan, 2% sugar, in water; steamed 15 min, microwaved and fried 5 min. Methods state that lion’s mane from Pilzmännchen was used for prototyping and texture analysis; the results name pink oyster and lion’s mane powder; the species in the tested prototype is not stated in the table",
+        "instrument": "TA.XT plus Texture Analyser, Stable Micro System",
+        "test_settings": "TPA, 100 mm compression plate, 5 kg load cell, pre-test 1 mm/s, test and post-test 5 mm/s, 30% strain, 5 s, trigger 0.049 N; cylinders 18 mm diameter, 10 mm high",
+        "comparison_samples": "other heat treatments of the prototype; fried shrimp (stress-strain curve, Fig. 2)"
+      },
+      "rows": {
+        "hardness": {
+          "value": 10.58,
+          "unit": "N",
+          "sd": 0.72,
+          "quote": "steamed + microwave + fried | 10.58 ± 0.72c"
+        }
+      }
+    },
+    "meyer-2023-shrimp/cut-steamed-fried": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Shrimp-alternative prototype: 12% mungbean starch, 10% mushroom powder, 8% konjac glucomannan, 2% sugar, in water; steamed 15 min and fried 5 min. Methods state that lion’s mane from Pilzmännchen was used for prototyping and texture analysis; the results name pink oyster and lion’s mane powder; the species in the tested prototype is not stated in the table",
+        "instrument": "TA.XT plus Texture Analyser, Stable Micro System",
+        "test_settings": "Cutting force, fake Warner-Bratzler blade probe, 50 kg load cell, pre-test and test 1 mm/s, post-test 10 mm/s, trigger 5 g",
+        "comparison_samples": "other heat treatments of the prototype; fried shrimp (stress-strain curve, Fig. 2)"
+      },
+      "rows": {
+        "shear_force": {
+          "value": 18.81,
+          "unit": "N",
+          "sd": 1.31,
+          "quote": "steamed + fried | 18.81 ± 1.31b"
+        }
+      }
+    },
+    "meyer-2023-shrimp/cut-steamed-microwaved-fried": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Shrimp-alternative prototype: 12% mungbean starch, 10% mushroom powder, 8% konjac glucomannan, 2% sugar, in water; steamed 15 min, microwaved 35 s and fried 5 min. Methods state that lion’s mane from Pilzmännchen was used for prototyping and texture analysis; the results name pink oyster and lion’s mane powder; the species in the tested prototype is not stated in the table",
+        "instrument": "TA.XT plus Texture Analyser, Stable Micro System",
+        "test_settings": "Cutting force, fake Warner-Bratzler blade probe, 50 kg load cell, pre-test and test 1 mm/s, post-test 10 mm/s, trigger 5 g",
+        "comparison_samples": "other heat treatments of the prototype; fried shrimp (stress-strain curve, Fig. 2)"
+      },
+      "rows": {
+        "shear_force": {
+          "value": 32.58,
+          "unit": "N",
+          "sd": 5.29,
+          "quote": "steamed + microwave (35 s) + fried | 32.58 ± 5.29a"
+        }
+      }
+    }
+  },
+  "facts": {
+    "meyer-2023-shrimp/flush": {
+      "found": true,
+      "value": "Protein fell by half after the first flush: 31.51% in flush 1, 15.76% in flush 2, 15.34% in flush 3",
+      "record": {
+        "form": "fruiting bodies, freeze-dried",
+        "process": "three flushes from a growing kit on straw, substrate not replaced; total nitrogen × 4.4"
+      },
+      "quote": "for the later flushes, the protein content decreased by half, resulting in 15.76 ± 0.84% for the second flush and 15.34 ± 1.27% for the third flush",
+      "agrees": true
+    },
+    "meyer-2023-shrimp/shrimp-alternative": {
+      "found": true,
+      "value": "Shrimp alternative developed with pink oyster and lion’s mane mushroom powder",
+      "record": {
+        "product_type": "vegan shrimp alternative",
+        "form_used": "powder of fruiting bodies; the results name pink oyster and lion’s mane, the methods only lion’s mane for prototyping",
+        "inclusion_level": "10% mushroom powder; share of each mushroom not stated",
+        "main_result": "texture results close to fried shrimp; to the senses similar but still clearly different"
+      },
+      "quote": "Texture analysis results of the prototypes were close to the values of the shrimp evaluation. However, sensorially the final prototypes were perceived as similar but still clearly different compared to shrimp.",
+      "agrees": true
+    },
+    "meyer-2023-shrimp/cadmium": {
+      "found": true,
+      "value": "Cadmium 1.1 ± 0.0 (flush 1), 0.8 ± 0.0 (flush 2) and 0.8 ± 0.0 (flush 3) μg/g of dry matter",
+      "record": {
+        "material": "fruiting body, freeze-dried"
+      },
+      "quote": "Cd | 1.1 ± 0.0 | 0.8 ± 0.0 | 0.8 ± 0.0 | 0.5 ± 0.0",
+      "agrees": true
+    }
+  }
+}

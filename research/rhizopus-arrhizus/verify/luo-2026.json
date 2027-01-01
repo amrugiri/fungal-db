@@ -1,0 +1,82 @@
+{
+  "reader": "second reader (blind), claude-opus-5-6; facts and records re-read 2027-01-01 by a fresh reader",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13704464/fullTextXML",
+  "sets": {
+    "luo-2026/split-faba-48h": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Split faba beans (S), autoclaved, soaked 6 h at a 1:1 water-to-bean ratio, inoculated with commercial R. oryzae starter (Naturita) and fermented 48 h at 25 °C; stored at 4 °C, equilibrated to room temperature, cut into circular cakes of 3 cm diameter; not cooked after fermentation as far as stated",
+        "instrument": "TA.XTplusC Texture Analyser (Stable Micro Systems, Godalming, UK), SMS P/35 cylindrical probe, 10 kg load cell",
+        "test_settings": "texture profile analysis, double compression test, compressed to 40% strain; four biological replicates, three cakes each",
+        "comparison_samples": "S at 40 h; 5K (4000–5000 μm) and 2K (1000–2000 μm) faba bean at 40 and 48 h"
+      },
+      "rows": {
+        "hardness": {
+          "value": 4306.7,
+          "unit": "g",
+          "sd": 1020.5,
+          "quote": "S_48H: 4306.7 ± 1020.5 a | −15.0 ± 8.2 ab | 20.3 ± 2.6 b | 0.5 ± 0.1 b | 56.5 ± 8.3 a | 1987.4 ± 421.1 a | 1120.0 ± 262.0 a"
+        },
+        "adhesiveness": {
+          "value": -15,
+          "unit": "g·s",
+          "sd": 8.2,
+          "quote": "S_48H: 4306.7 ± 1020.5 a | −15.0 ± 8.2 ab | 20.3 ± 2.6 b | 0.5 ± 0.1 b | 56.5 ± 8.3 a | 1987.4 ± 421.1 a | 1120.0 ± 262.0 a"
+        },
+        "resilience": {
+          "value": 20.3,
+          "unit": "%",
+          "sd": 2.6,
+          "quote": "S_48H: 4306.7 ± 1020.5 a | −15.0 ± 8.2 ab | 20.3 ± 2.6 b | 0.5 ± 0.1 b | 56.5 ± 8.3 a | 1987.4 ± 421.1 a | 1120.0 ± 262.0 a"
+        },
+        "cohesiveness": {
+          "value": 0.5,
+          "unit": "",
+          "sd": 0.1,
+          "quote": "S_48H: 4306.7 ± 1020.5 a | −15.0 ± 8.2 ab | 20.3 ± 2.6 b | 0.5 ± 0.1 b | 56.5 ± 8.3 a | 1987.4 ± 421.1 a | 1120.0 ± 262.0 a"
+        },
+        "springiness": {
+          "value": 56.5,
+          "unit": "%",
+          "sd": 8.3,
+          "quote": "S_48H: 4306.7 ± 1020.5 a | −15.0 ± 8.2 ab | 20.3 ± 2.6 b | 0.5 ± 0.1 b | 56.5 ± 8.3 a | 1987.4 ± 421.1 a | 1120.0 ± 262.0 a"
+        },
+        "gumminess": {
+          "value": 1987.4,
+          "unit": "",
+          "sd": 421.1,
+          "quote": "S_48H: 4306.7 ± 1020.5 a | −15.0 ± 8.2 ab | 20.3 ± 2.6 b | 0.5 ± 0.1 b | 56.5 ± 8.3 a | 1987.4 ± 421.1 a | 1120.0 ± 262.0 a"
+        },
+        "chewiness": {
+          "value": 1120,
+          "unit": "",
+          "sd": 262,
+          "quote": "S_48H: 4306.7 ± 1020.5 a | −15.0 ± 8.2 ab | 20.3 ± 2.6 b | 0.5 ± 0.1 b | 56.5 ± 8.3 a | 1987.4 ± 421.1 a | 1120.0 ± 262.0 a"
+        }
+      }
+    }
+  },
+  "facts": {
+    "luo-2026/beany": {
+      "found": true,
+      "value": "Several volatile compounds associated with beany and green odours increased during R. oryzae fermentation of faba bean; measured by HS-SPME-GC–MS, with no sensory panel",
+      "record": {
+        "material": "test_product (faba bean tempeh-like products)",
+        "how_judged": "volatile compounds by HS-SPME-GC–MS; no sensory panel"
+      },
+      "quote": "Several volatiles associated with beany and green odours increased rather than decreased during fermentation",
+      "agrees": true
+    },
+    "luo-2026/binding": {
+      "found": true,
+      "value": "Cohesive tempeh-like structure was evident by 40 h, from visual assessment and texture measurement",
+      "record": {
+        "material": "test_product (faba bean tempeh-like products fermented with Rhizopus oryzae)",
+        "how_judged": "visual assessment of mycelial development and instrumental texture profile analysis at 40 and 48 h"
+      },
+      "quote": "Mycelial development increased progressively, with cohesive tempeh-like structure formation evident by 40 h.",
+      "agrees": true
+    }
+  }
+}

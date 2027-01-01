@@ -1,0 +1,199 @@
+{
+  "reader": "verifier (blind second reading)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13447471/fullTextXML",
+  "sets": {
+    "guzmandecasa-2026/cata-darkness": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "P. djamor fruiting bodies grown in darkness on oak sawdust with 15% wheat bran, dehydrated at 45 °C for 16 h, then rehydrated",
+        "panel_size": "27",
+        "panel_type": "semi-trained panel",
+        "scale_min": "not stated",
+        "scale_max": "not stated",
+        "scale_words": "Check-All-That-Apply (CATA); no scale printed for the table",
+        "comparison_samples": "P. ostreatus, N. ponderosus, H. erinaceus, P. djamor (darkness and blue light) and L. edodes"
+      },
+      "rows": {
+        "sweetness": {
+          "value": 0.185,
+          "unit": "score",
+          "quote": "Sweetness | P. djamor Darkness 0.185 a"
+        },
+        "salty": {
+          "value": 0.667,
+          "unit": "score",
+          "quote": "Salty | P. djamor Darkness 0.667 b"
+        },
+        "bitterness": {
+          "value": 0.296,
+          "unit": "score",
+          "quote": "Bitterness | P. djamor Darkness 0.296 a"
+        },
+        "sourness": {
+          "value": 0.111,
+          "unit": "score",
+          "quote": "Sourness | P. djamor Darkness 0.111 a"
+        },
+        "cereal_like_flavor": {
+          "value": 0.37,
+          "unit": "score",
+          "quote": "Cereal-like flavor | P. djamor Darkness 0.370 ab"
+        },
+        "mushroom": {
+          "value": 0.704,
+          "unit": "score",
+          "quote": "Mushroom | P. djamor Darkness 0.704 c"
+        },
+        "brown_color": {
+          "value": 0.63,
+          "unit": "score",
+          "quote": "Brown color | P. djamor Darkness 0.630 ab"
+        },
+        "astringency": {
+          "value": 0.333,
+          "unit": "score",
+          "quote": "Astringency | P. djamor Darkness 0.333 a"
+        },
+        "pungency": {
+          "value": 0,
+          "unit": "score",
+          "quote": "Pungency | P. djamor Darkness 0 a"
+        },
+        "hardness": {
+          "value": 0.333,
+          "unit": "score",
+          "quote": "Hardness | P. djamor Darkness 0.333 a"
+        },
+        "fibrousness": {
+          "value": 0.148,
+          "unit": "score",
+          "quote": "Fibrousness | P. djamor Darkness 0.148 a"
+        },
+        "elasticity": {
+          "value": 0.63,
+          "unit": "score",
+          "quote": "Elasticity | P. djamor Darkness 0.630 a"
+        },
+        "chewiness": {
+          "value": 0.593,
+          "unit": "score",
+          "quote": "Chewiness | P. djamor Darkness 0.593 b"
+        }
+      }
+    },
+    "guzmandecasa-2026/cata-blue-light": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "P. djamor fruiting bodies grown under blue light on oak sawdust with 15% wheat bran, dehydrated at 45 °C for 16 h, then rehydrated",
+        "panel_size": "27",
+        "panel_type": "semi-trained panel",
+        "scale_min": "not stated",
+        "scale_max": "not stated",
+        "scale_words": "Check-All-That-Apply (CATA); no scale printed for the table",
+        "comparison_samples": "P. ostreatus, N. ponderosus, H. erinaceus, P. djamor (darkness and blue light) and L. edodes"
+      },
+      "rows": {
+        "sweetness": {
+          "value": 0.259,
+          "unit": "score",
+          "quote": "Sweetness | P. djamor Blue light 0.259 a"
+        },
+        "salty": {
+          "value": 0.63,
+          "unit": "score",
+          "quote": "Salty | P. djamor Blue light 0.630 ab"
+        },
+        "bitterness": {
+          "value": 0.259,
+          "unit": "score",
+          "quote": "Bitterness | P. djamor Blue light 0.259 a"
+        },
+        "sourness": {
+          "value": 0.296,
+          "unit": "score",
+          "quote": "Sourness | P. djamor Blue light 0.296 ab"
+        },
+        "cereal_like_flavor": {
+          "value": 0.37,
+          "unit": "score",
+          "quote": "Cereal-like flavor | P. djamor Blue light 0.370 ab"
+        },
+        "mushroom": {
+          "value": 0.63,
+          "unit": "score",
+          "quote": "Mushroom | P. djamor Blue light 0.630 bc"
+        },
+        "brown_color": {
+          "value": 0.741,
+          "unit": "score",
+          "quote": "Brown color | P. djamor Blue light 0.741 bc"
+        },
+        "astringency": {
+          "value": 0.333,
+          "unit": "score",
+          "quote": "Astringency | P. djamor Blue light 0.333 a"
+        },
+        "pungency": {
+          "value": 0.037,
+          "unit": "score",
+          "quote": "Pungency | P. djamor Blue light 0.037 a"
+        },
+        "hardness": {
+          "value": 0.593,
+          "unit": "score",
+          "quote": "Hardness | P. djamor Blue light 0.593 a"
+        },
+        "fibrousness": {
+          "value": 0.333,
+          "unit": "score",
+          "quote": "Fibrousness | P. djamor Blue light 0.333 a"
+        },
+        "elasticity": {
+          "value": 0.407,
+          "unit": "score",
+          "quote": "Elasticity | P. djamor Blue light 0.407 a"
+        },
+        "chewiness": {
+          "value": 0.63,
+          "unit": "score",
+          "quote": "Chewiness | P. djamor Blue light 0.630 b"
+        }
+      }
+    }
+  },
+  "facts": {
+    "guzmandecasa-2026/flavour": {
+      "found": true,
+      "value": "Mainly associated with mushroom-like and cereal-like flavours and chewy textures",
+      "record": {
+        "material": "fruiting body, dehydrated and rehydrated",
+        "how_judged": "Check-All-That-Apply by 27 semi-trained panelists selected for sensitivity to the bitterness of PROP"
+      },
+      "quote": "P. ostreatus, P. djamor, and N. ponderosus were mainly associated with mushroom-like and cereal-like flavors, as well as chewy textures",
+      "agrees": true
+    },
+    "guzmandecasa-2026/light": {
+      "found": true,
+      "value": "Productivity 310.8 ± 38.0 g/bag under blue light and 58.8 ± 21.0 g/bag in darkness",
+      "record": {
+        "form": "fruiting bodies",
+        "process": "oak sawdust with 15% wheat bran; blue light 25 µmol m⁻² s⁻¹, 8 h photoperiod, compared with darkness"
+      },
+      "quote": "P. djamor | 58.8 ± 21.0d | 310.8 ± 38.0ab | 11.6 ± 4.2b | 62.2 ± 7.6ab | 428%",
+      "agrees": true
+    },
+    "guzmandecasa-2026/strain-ebum": {
+      "found": true,
+      "value": "Commercial P. djamor strain from local producers; specimen deposited as EBUM-F 01417",
+      "record": {
+        "collection": "Herbarium of the Universidad Michoacana de San Nicolás de Hidalgo",
+        "number": "EBUM-F 01417",
+        "used_for": "cultivation under blue light and darkness, chemical analyses and sensory testing"
+      },
+      "quote": "commercial strains of P. ostreatus, P. djamor, and L. edodes were obtained from local producers. All specimens were taxonomically identified and deposited in the Herbarium of the Universidad Michoacana de San Nicolás de Hidalgo (P. djamor EBUM-F 01417",
+      "agrees": true
+    }
+  }
+}

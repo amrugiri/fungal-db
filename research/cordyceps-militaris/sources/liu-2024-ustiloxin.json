@@ -1,0 +1,54 @@
+{
+ "source": {
+  "id": "liu-2024-ustiloxin",
+  "kind": "journal",
+  "authors": "Liu M, Wang A, Meng G, Liu Q, Yang Y, Wang M, Wang Z, Wang F, Dong C",
+  "year": 2024,
+  "title": "Innovative application of CRISPR for eliminating Ustiloxin in Cordyceps militaris: Enhancing food safety and quality",
+  "venue": "LWT 204:116420",
+  "doi": "10.1016/j.lwt.2024.116420",
+  "url": "https://doi.org/10.1016/j.lwt.2024.116420",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11308680/fullTextXML",
+  "funding": "National Key Research and Development Program of China (2022YFD1200602); Chifeng Regional Collaborative Innovation Platform (2022zk007); US National Institutes of Health (AI146584); US National Science Foundation (IOS 1457044); as named in the acknowledgement"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "liu-2024-ustiloxin/market-samples",
+   "field": "safety_note",
+   "value": "Two ustiloxins, a group of fungal toxins, were found in all seven fruiting body samples taken from markets in China",
+   "record": {
+    "material": "fruiting_body"
+   },
+   "quote": "In addition, seven C. militaris fruiting body materials were sampled from various markets in China, including Cordyceps markets in Yunnan, Shandong, Liaoning, Inner Mongolia and Jiangsu provinces. The two ustiloxins were detectable in all the samples",
+   "locator": "Results, Confirmation of ustiloxin B and a new ustiloxin"
+  },
+  {
+   "id": "liu-2024-ustiloxin/pupae-higher",
+   "field": "safety_note",
+   "value": "Fruiting bodies grown on insect pupae held more ustiloxins than those of the same strains grown on wheat",
+   "record": {
+    "material": "fruiting_body"
+   },
+   "quote": "The contents of the two ustiloxins in the fruiting bodies cultivated on pupae were significantly higher (P < 0.05) than those cultivated on wheat medium (Fig. S5A).",
+   "locator": "Same section, next paragraph"
+  },
+  {
+   "id": "liu-2024-ustiloxin/toxicity-open",
+   "field": "safety_note",
+   "value": "The toxicity of one of the two, ustiloxin I, is not yet known",
+   "record": {
+    "material": "fruiting_body"
+   },
+   "quote": "Though the daily intake of C. militaris is lower than that of rice, and the toxicity of ustiloxin I remains unsolved, there is certainly a need to eliminate the ustiloxins from C. militaris fruiting bodies, one of the popular food sources.",
+   "locator": "Same section, last paragraph"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Toxicity tests listed in the introduction",
+   "why": "They repeat other papers"
+  }
+ ]
+}

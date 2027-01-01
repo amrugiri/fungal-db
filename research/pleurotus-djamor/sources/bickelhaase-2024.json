@@ -1,0 +1,228 @@
+{
+ "source": {
+  "id": "bickelhaase-2024",
+  "kind": "journal",
+  "authors": "Bickel Haase T, Klis V, Hammer AK, Pinto Lopez C, Verheyen C, Naumann-Gola S, Zorn H",
+  "year": 2024,
+  "title": "Fermentation of cocoa pod husks with Pleurotus salmoneo-stramineus for food applications",
+  "venue": "Food Science & Nutrition 12: 2551–2566",
+  "doi": "10.1002/fsn3.3937",
+  "url": "https://doi.org/10.1002/fsn3.3937",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11016415/fullTextXML",
+  "funding": "German Federal Ministry of Education and Research (BMBF), 031B0819"
+ },
+ "sets": [
+  {
+   "id": "bickelhaase-2024/amino-acids-mycelium",
+   "kind": "amino_acids",
+   "material": "mycelium",
+   "basis": "dry_weight",
+   "locator": "Table 2, column PSS mycelium, first number in each cell (not the percentage in brackets)",
+   "record": {
+    "strain_or_product": "pure mycelium printed as Pleurotus salmoneo-stramineus (PSS); grown in malt extract medium",
+    "hydrolysis_method": "6 M hydrochloric acid, 110 °C, 24 h; oxidation first for cysteine and methionine; alkaline hydrolysis for tryptophan"
+   },
+   "rows": [
+    {
+     "key": "alanine",
+     "value": 1.02,
+     "unit": "g/100 g DM",
+     "sd": 0.01,
+     "quote": "Alanine | 0.34 ± 0.01b (5.9%) | 1.28 ± 0.01a (6.2%) | 1.02 ± 0.01a (4.4%) | ‐"
+    },
+    {
+     "key": "arginine",
+     "value": 1.53,
+     "unit": "g/100 g DM",
+     "sd": 0.03,
+     "quote": "Arginine | 0.20 ± 0.03c (3.6%) | 1.01 ± 0.05b (4.9%) | 1.53 ± 0.03a (6.6%) | ‐"
+    },
+    {
+     "key": "aspartic_acid",
+     "value": 1.72,
+     "unit": "g/100 g DM",
+     "sd": 0.05,
+     "quote": "Aspartic acid/asparagine | 0.98 ± 0.02c (17.2%) | 2.91 ± 0.15a (14.1%) | 1.72 ± 0.05b (7.4%) | ‐"
+    },
+    {
+     "key": "cysteine",
+     "value": 0.31,
+     "unit": "g/100 g DM",
+     "sd": 0.0,
+     "quote": "Cysteine | 0.08 ± 0.00a (1.4%) | 0.30 ± 0.01a (1.4%) | 0.31 ± 0.00a (1.3%) | ‐"
+    },
+    {
+     "key": "glutamic_acid",
+     "value": 7.21,
+     "unit": "g/100 g DM",
+     "sd": 0.49,
+     "quote": "Glutamic acid/glutamine | 0.80 ± 0.02c (14.1%) | 3.82 ± 0.07b (18.5%) | 7.21 ± 0.49a (31.2%) | ‐"
+    },
+    {
+     "key": "glycine",
+     "value": 0.92,
+     "unit": "g/100 g DM",
+     "sd": 0.02,
+     "quote": "Glycine | 0.27 ± 0.00b (4.8%) | 0.93 ± 0.04a (4.5%) | 0.92 ± 0.02a (4.0%) | ‐"
+    },
+    {
+     "key": "histidine",
+     "value": 2.38,
+     "unit": "g/100 g DM",
+     "sd": 0.07,
+     "quote": "Histidine | 0.24 ± 0.00c (4.2%) | 1.42 ± 0.07b (6.9%) | 2.38 ± 0.07a (10.3%) | ‐"
+    },
+    {
+     "key": "isoleucine",
+     "value": 0.64,
+     "unit": "g/100 g DM",
+     "sd": 0.03,
+     "quote": "Isoleucine | 0.23 ± 0.00b (4.0%) | 0.88 ± 0.05a (4.3%) | 0.64 ± 0.03a (2.8%) | 4.0%"
+    },
+    {
+     "key": "leucine",
+     "value": 1.12,
+     "unit": "g/100 g DM",
+     "sd": 0.05,
+     "quote": "Leucine | 0.39 ± 0.01c (6.8%) | 1.51 ± 0.07a (7.3%) | 1.12 ± 0.05b (4.8%) | 7.0%"
+    },
+    {
+     "key": "lysine",
+     "value": 1.07,
+     "unit": "g/100 g DM",
+     "sd": 0.04,
+     "quote": "Lysine | 0.44 ± 0.01b (7.7%) | 0.93 ± 0.05a (4.5%) | 1.07 ± 0.04a (4.6%) | 5.5%"
+    },
+    {
+     "key": "methionine",
+     "value": 0.24,
+     "unit": "g/100 g DM",
+     "sd": 0.01,
+     "quote": "Methionine | 0.10 ± 0.00a (1.7%) | 0.34 ± 0.01a (1.7%) | 0.24 ± 0.01a (1.0%) | ‐"
+    },
+    {
+     "key": "phenylalanine",
+     "value": 0.7,
+     "unit": "g/100 g DM",
+     "sd": 0.02,
+     "quote": "Phenylalanine | 0.28 ± 0.01b (4.8%) | 0.92 ± 0.05a (4.5%) | 0.70 ± 0.02a (3.0%) | ‐"
+    },
+    {
+     "key": "proline",
+     "value": 0.72,
+     "unit": "g/100 g DM",
+     "sd": 0.02,
+     "quote": "Proline | 0.28 ± 0.01b (4.9%) | 0.78 ± 0.04a (3.8%) | 0.72 ± 0.02a (3.1%) | ‐"
+    },
+    {
+     "key": "serine",
+     "value": 1.02,
+     "unit": "g/100 g DM",
+     "sd": 0.0,
+     "quote": "Serine | 0.34 ± 0.00b (5.9%) | 1.07 ± 0.05a (5.2%) | 1.02 ± 0.00a (4.4%) | ‐"
+    },
+    {
+     "key": "threonine",
+     "value": 1.04,
+     "unit": "g/100 g DM",
+     "sd": 0.01,
+     "quote": "Threonine | 0.24 ± 0.00b (4.1%) | 0.91 ± 0.05a (4.4%) | 1.04 ± 0.01a (4.5%) | 4.0%"
+    },
+    {
+     "key": "tryptophan",
+     "value": 0.2,
+     "unit": "g/100 g DM",
+     "sd": 0.0,
+     "quote": "Tryptophane | 0.03 ± 0.01a (0.5%) | 0.12 ± 0.01a (0.6%) | 0.20 ± 0.00a (0.9%) | 1.0%"
+    },
+    {
+     "key": "tyrosine",
+     "value": 0.39,
+     "unit": "g/100 g DM",
+     "sd": 0.01,
+     "quote": "Tyrsoine | 0.17 ± 0.01a (3.0%) | 0.34 ± 0.03a (1.7%) | 0.39 ± 0.01a (1.7%) | ‐"
+    },
+    {
+     "key": "valine",
+     "value": 0.91,
+     "unit": "g/100 g DM",
+     "sd": 0.02,
+     "quote": "Valine | 0.31 ± 0.01b (5.4%) | 1.13 ± 0.05a (5.5%) | 0.91 ± 0.02a (3.9%) | 5.0%"
+    },
+    {
+     "key": "methionine_cysteine",
+     "value": 0.55,
+     "unit": "g/100 g DM",
+     "sd": 0.02,
+     "quote": "Cysteine+Methionine | 0.17 ± 0.00 (3.1%) | 0.64 ± 0.01 (3.2%) | 0.55 ± 0.02 (2.5%) | 3.5%"
+    },
+    {
+     "key": "phenylalanine_tyrosine",
+     "value": 1.09,
+     "unit": "g/100 g DM",
+     "sd": 0.02,
+     "quote": "Phenylalanine+Tyrosine | 0.47 ± 0.03 (8.2%) | 1.26 ± 0.09 (5.9%) | 1.09 ± 0.02 (4.9%) | 6%"
+    }
+   ]
+  },
+  {
+   "id": "bickelhaase-2024/bv-mycelium",
+   "kind": "protein_quality",
+   "material": "mycelium",
+   "basis": "not_applicable",
+   "locator": "Table 2, row BV, column PSS mycelium; method in section on amino acids and biological value",
+   "record": {
+    "strain_or_product": "pure mycelium printed as Pleurotus salmoneo-stramineus (PSS); grown in malt extract medium",
+    "reference_pattern": "FAO/WHO 1973 reference protein, set at 100",
+    "age_group": "not stated",
+    "digestibility_method": "none; calculated from amino acids through the essential amino acid index",
+    "subjects": "none",
+    "funding": "German Federal Ministry of Education and Research (BMBF)"
+   },
+   "rows": [
+    {
+     "key": "biological_value",
+     "value": 74.0,
+     "unit": "none",
+     "sd": 3.0,
+     "quote": "BV | 85 ± 2 | 86 ± 0 | 74 ± 3 | 100"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "bickelhaase-2024/limiting",
+   "field": "limiting_amino_acid",
+   "value": "Cysteine and methionine together, then isoleucine, then leucine",
+   "record": {
+    "reference_pattern": "FAO/WHO 1973 reference protein",
+    "material": "mycelium"
+   },
+   "quote": "1st limiting AA | Trp | Trp | Cys + Met | ‐ … 2nd limiting AA | Cys + Met | Lys | Ile | ‐ … 3rd limiting AA | ‐ | Cys + Met | Leu | ‐",
+   "locator": "Table 2, last three rows, column PSS mycelium"
+  },
+  {
+   "id": "bickelhaase-2024/cocoa-husk",
+   "field": "production",
+   "value": "Growing the fungus on cocoa pod husk raised the protein of the husk from 7.3 to 18.9 g per 100 g of dry matter",
+   "record": {
+    "form": "mixture of mycelium and fermented cocoa pod husk",
+    "process": "submerged culture for 8 days on ground cocoa pod husk"
+   },
+   "quote": "The protein content of CPH was 7.3 g/100 g DM, and it increased by fermentation to 18.9 g/100 g DM in CPHF.",
+   "locator": "Results, text above Table 2"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Composition and amino acids of the fermented husk (CPHF)",
+   "why": "a mixture: by ergosterol about half of it is cocoa pod husk"
+  },
+  {
+   "what": "Bread dough with fermented husk",
+   "why": "cereal dough, not a protein food, and the dough was never baked and tasted"
+  }
+ ]
+}

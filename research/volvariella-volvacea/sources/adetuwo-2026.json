@@ -1,0 +1,84 @@
+{
+ "source": {
+  "id": "adetuwo-2026",
+  "kind": "journal",
+  "authors": "Adetuwo OJ, Fakoya S, Ogundana FN",
+  "year": 2026,
+  "title": "Substrate-dependent nutritional, mycochemical and bioactive properties of Volvariella volvacea cultivated on tropical agricultural wastes: implications for functional food and nutraceutical applications",
+  "venue": "Frontiers in Fungal Biology 7: 1980635",
+  "doi": "10.3389/ffunb.2026.1980635",
+  "url": "https://doi.org/10.3389/ffunb.2026.1980635",
+  "access": "full_text",
+  "read_at": "https://www.frontiersin.org/journals/fungal-biology/articles/10.3389/ffunb.2026.1980635/xml",
+  "funding": "The author(s) declared that financial support was not received for this work and/or its publication."
+ },
+ "sets": [
+  {
+   "id": "adetuwo-2026/range",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Results, paragraph on proximate composition (Figure 1); basis and factor in the methods",
+   "record": {
+    "strain_or_product": "strain gunju, grown on Gmelina sawdust, oil palm pressed fibre or cassava peels, picked at cap expansion, oven-dried powder",
+    "protein_method": "Kjeldahl (AOAC 984.13)",
+    "nitrogen_factor": "6.25"
+   },
+   "rows": [
+    {
+     "key": "moisture",
+     "min": 20.25,
+     "max": 21.3,
+     "unit": "g/100 g",
+     "quote": "Residual moisture of the dried powder ranged from 20.25 to 21.30 g/100 g, ash from 6.10 to 7.10 g/100 g, protein from 11.10 to 11.32 g/100 g, fat from 9.20 to 10.95 g/100 g, carbohydrate from 33.40 to 36.52 g/100 g, and fibre from 15.90 to 17.10 g/100 g."
+    },
+    {
+     "key": "ash",
+     "min": 6.1,
+     "max": 7.1,
+     "unit": "g/100 g",
+     "quote": "Residual moisture of the dried powder ranged from 20.25 to 21.30 g/100 g, ash from 6.10 to 7.10 g/100 g, protein from 11.10 to 11.32 g/100 g, fat from 9.20 to 10.95 g/100 g, carbohydrate from 33.40 to 36.52 g/100 g, and fibre from 15.90 to 17.10 g/100 g."
+    },
+    {
+     "key": "protein",
+     "min": 11.1,
+     "max": 11.32,
+     "unit": "g/100 g",
+     "quote": "Residual moisture of the dried powder ranged from 20.25 to 21.30 g/100 g, ash from 6.10 to 7.10 g/100 g, protein from 11.10 to 11.32 g/100 g, fat from 9.20 to 10.95 g/100 g, carbohydrate from 33.40 to 36.52 g/100 g, and fibre from 15.90 to 17.10 g/100 g."
+    },
+    {
+     "key": "fat",
+     "min": 9.2,
+     "max": 10.95,
+     "unit": "g/100 g",
+     "quote": "Residual moisture of the dried powder ranged from 20.25 to 21.30 g/100 g, ash from 6.10 to 7.10 g/100 g, protein from 11.10 to 11.32 g/100 g, fat from 9.20 to 10.95 g/100 g, carbohydrate from 33.40 to 36.52 g/100 g, and fibre from 15.90 to 17.10 g/100 g."
+    },
+    {
+     "key": "carbohydrate",
+     "min": 33.4,
+     "max": 36.52,
+     "unit": "g/100 g",
+     "quote": "Residual moisture of the dried powder ranged from 20.25 to 21.30 g/100 g, ash from 6.10 to 7.10 g/100 g, protein from 11.10 to 11.32 g/100 g, fat from 9.20 to 10.95 g/100 g, carbohydrate from 33.40 to 36.52 g/100 g, and fibre from 15.90 to 17.10 g/100 g."
+    },
+    {
+     "key": "fibre",
+     "min": 15.9,
+     "max": 17.1,
+     "unit": "g/100 g",
+     "quote": "Residual moisture of the dried powder ranged from 20.25 to 21.30 g/100 g, ash from 6.10 to 7.10 g/100 g, protein from 11.10 to 11.32 g/100 g, fat from 9.20 to 10.95 g/100 g, carbohydrate from 33.40 to 36.52 g/100 g, and fibre from 15.90 to 17.10 g/100 g."
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "rejected": [
+  {
+   "what": "Minerals and vitamins",
+   "why": "Printed only as bar charts (Figures 2 and 3)."
+  },
+  {
+   "what": "Antioxidant and antimicrobial results",
+   "why": "Health claims are out of scope."
+  }
+ ]
+}

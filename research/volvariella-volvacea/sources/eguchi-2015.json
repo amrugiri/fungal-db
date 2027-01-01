@@ -1,0 +1,1084 @@
+{
+ "source": {
+  "id": "eguchi-2015",
+  "kind": "journal",
+  "authors": "Eguchi F, Kalaw SP, Dulay RMR, Miyasawa N, Yoshimoto H, Seyama T, Reyes RG",
+  "year": 2015,
+  "title": "Nutrient Composition and Functional Activity of Different Stages in the Fruiting Body Development of Philippine Paddy Straw Mushroom, Volvariella volvacea (Bull.:Fr.) Sing.",
+  "venue": "Advances in Environmental Biology 9(22): 54-65",
+  "doi": null,
+  "url": "http://www.aensiweb.net/AENSIWEB/aeb/aeb/2015/Special%20IPN%20Bandung%20Sept/54-65.pdf",
+  "access": "full_text",
+  "read_at": "http://www.aensiweb.net/AENSIWEB/aeb/aeb/2015/Special%20IPN%20Bandung%20Sept/54-65.pdf",
+  "funding": null
+ },
+ "sets": [
+  {
+   "id": "eguchi-2015/stage-1",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 2, column Stage 1 (moisture: the \"dry\" row)",
+   "record": {
+    "strain_or_product": "Philippine V. volvacea grown on rice straw, growth stage I (egg-shaped), freeze-dried",
+    "protein_method": "not stated",
+    "nitrogen_factor": "not stated"
+   },
+   "rows": [
+    {
+     "key": "moisture",
+     "value": 10.3,
+     "unit": "%",
+     "quote": "Moisture content (dry) % 10.3 10.4 101% 10.5 102% 10.3 100%"
+    },
+    {
+     "key": "protein",
+     "value": 32.9,
+     "unit": "g/100 g",
+     "quote": "Protein g 32.9 33.1 101% 36.3 110% 38.9 118%"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 49.3,
+     "unit": "g/100 g",
+     "quote": "Carbohydrate g 49.3 49.1 100% 45.2 92% 42.3 86%"
+    },
+    {
+     "key": "sugars",
+     "value": 43.2,
+     "unit": "g/100 g",
+     "quote": "Sugar g 43.2 43.2 100% 39.3 91% 36.2 84%"
+    },
+    {
+     "key": "fibre",
+     "value": 6.1,
+     "unit": "g/100 g",
+     "quote": "Crude fiber g 6.1 5.9 97% 5.9 97% 6.1 100%"
+    },
+    {
+     "key": "fat",
+     "value": 3.9,
+     "unit": "g/100 g",
+     "quote": "Lipid g 3.9 4.2 108% 4.6 118% 4.9 126%"
+    },
+    {
+     "key": "ash",
+     "value": 3.6,
+     "unit": "g/100 g",
+     "quote": "Ash g 3.6 3.2 89% 3.4 94% 3.6 100%"
+    },
+    {
+     "key": "riboflavin",
+     "value": 1.33,
+     "unit": "mg/100 g",
+     "quote": "Vitamin B2 mg 1.33 1.29 97% 1.37 103% 1.36 102%"
+    },
+    {
+     "key": "niacin",
+     "value": 8.96,
+     "unit": "mg/100 g",
+     "quote": "Vitamin B3, niacin mg 8.96 9.64 108% 12.38 138% 14.56 163%"
+    },
+    {
+     "key": "calcium",
+     "value": 398.0,
+     "unit": "mg/100 g",
+     "quote": "Calcium mg 398.00 291.30 73% 324.60 82% 355.60 89%"
+    },
+    {
+     "key": "iron",
+     "value": 3.61,
+     "unit": "mg/100 g",
+     "quote": "Iron mg 3.61 3.33 92% 3.48 96% 3.47 96%"
+    },
+    {
+     "key": "sodium",
+     "value": 12.9,
+     "unit": "mg/100 g",
+     "quote": "Sodium mg 12.90 13.60 105% 12.40 96% 13.10 102%"
+    },
+    {
+     "key": "potassium",
+     "value": 2898.33,
+     "unit": "mg/100 g",
+     "quote": "Potassium mg 2898.33 3204.34 111% 3151.70 109% 3345.21 115%"
+    }
+   ]
+  },
+  {
+   "id": "eguchi-2015/fresh-1",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "fresh_weight",
+   "locator": "Table 2, column Stage 1, the \"fresh\" moisture row",
+   "record": {
+    "strain_or_product": "Philippine V. volvacea grown on rice straw, growth stage I (egg-shaped), fresh",
+    "protein_method": "not stated",
+    "nitrogen_factor": "not stated"
+   },
+   "rows": [
+    {
+     "key": "moisture",
+     "value": 90.1,
+     "unit": "%",
+     "quote": "Moisture content (fresh) % 90.1 90.5 100% 90.2 100% 91.1 101%"
+    }
+   ]
+  },
+  {
+   "id": "eguchi-2015/amino-1",
+   "kind": "taste_compounds",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 1, column Stage 1",
+   "record": {
+    "method": "Hitachi L-8900 amino acid analyser, freeze-dried mushroom; the paper does not say whether the protein was hydrolysed first"
+   },
+   "rows": [
+    {
+     "key": "alanine",
+     "value": 549.4,
+     "unit": "mg/100 g",
+     "quote": "Alanine 549.4 466.0 85% 497.8 91% 479.4 87%"
+    },
+    {
+     "key": "arginine",
+     "value": 157.2,
+     "unit": "mg/100 g",
+     "quote": "Arginine 157.2 159.7 102% 298.2 190% 356.1 227%"
+    },
+    {
+     "key": "asparagine",
+     "value": 182.6,
+     "unit": "mg/100 g",
+     "quote": "Asparagine 182.6 181.2 99% 213.5 117% 196.9 108%"
+    },
+    {
+     "key": "aspartic_acid",
+     "value": 226.8,
+     "unit": "mg/100 g",
+     "quote": "Aspartic acid 226.8 261.0 115% 305.3 135% 247.5 109%"
+    },
+    {
+     "key": "cystine",
+     "value": 163.4,
+     "unit": "mg/100 g",
+     "quote": "Cystine 163.4 152.6 93% 179.4 110% 216.2 132%"
+    },
+    {
+     "key": "glycine",
+     "value": 120.0,
+     "unit": "mg/100 g",
+     "quote": "Glycine 120.0 119.7 100% 137.0 114% 137.2 114%"
+    },
+    {
+     "key": "glutamine",
+     "value": 466.6,
+     "unit": "mg/100 g",
+     "quote": "Glutamine 466.6 486.8 104% 676.1 145% 626.7 134%"
+    },
+    {
+     "key": "glutamic_acid",
+     "value": 918.9,
+     "unit": "mg/100 g",
+     "quote": "Glutamic acid 918.9 958.3 104% 1289.1 140% 1458.9 159%"
+    },
+    {
+     "key": "proline",
+     "value": 143.8,
+     "unit": "mg/100 g",
+     "quote": "Proline 143.8 146.6 102% 147.3 102% 137.3 95%"
+    },
+    {
+     "key": "serine",
+     "value": 302.2,
+     "unit": "mg/100 g",
+     "quote": "Serine 302.2 308.0 102% 340.3 113% 329.8 109%"
+    },
+    {
+     "key": "tyrosine",
+     "value": 97.4,
+     "unit": "mg/100 g",
+     "quote": "Tyrosine 97.4 183.9 189% 228.5 235% 266.6 274%"
+    },
+    {
+     "key": "histidine",
+     "value": 99.3,
+     "unit": "mg/100 g",
+     "quote": "Histidine 99.3 97.5 98% 123.7 125% 117.8 119%"
+    },
+    {
+     "key": "isoleucine",
+     "value": 213.3,
+     "unit": "mg/100 g",
+     "quote": "Isoleucine 213.3 206.0 97% 253.7 119% 241.6 113%"
+    },
+    {
+     "key": "leucine",
+     "value": 177.8,
+     "unit": "mg/100 g",
+     "quote": "Leucine 177.8 173.7 98% 165.6 93% 192.5 108%"
+    },
+    {
+     "key": "lysine",
+     "value": 175.0,
+     "unit": "mg/100 g",
+     "quote": "Lysine 175.0 193.6 111% 266.7 152% 254.3 145%"
+    },
+    {
+     "key": "methionine",
+     "value": 17.9,
+     "unit": "mg/100 g",
+     "quote": "Methionine 17.9 16.8 94% 16.0 89% 20.4 114%"
+    },
+    {
+     "key": "phenylalanine",
+     "value": 39.5,
+     "unit": "mg/100 g",
+     "quote": "Phenylalanine 39.5 67.7 171% 72.4 183% 120.5 305%"
+    },
+    {
+     "key": "threonine",
+     "value": 240.7,
+     "unit": "mg/100 g",
+     "quote": "Threonine 240.7 233.4 97% 281.7 117% 259.4 108%"
+    },
+    {
+     "key": "tryptophan",
+     "value": 46.3,
+     "unit": "mg/100 g",
+     "quote": "Tryptophan 46.3 59.7 129% 72.0 156% 89.5 193%"
+    },
+    {
+     "key": "valine",
+     "value": 267.4,
+     "unit": "mg/100 g",
+     "quote": "Valine 267.4 259.6 97% 335.5 125% 321.7 120%"
+    },
+    {
+     "key": "total_standard_amino_acids",
+     "value": 4605.5,
+     "unit": "mg/100 g",
+     "quote": "Total 4605.5 4731.8 103% 5899.8 128% 6070.3 132%"
+    },
+    {
+     "key": "gaba",
+     "value": 103.1,
+     "unit": "mg/100 g",
+     "quote": "γ-aminobutyric acid（GABA） 103.1 107.3 104% 105.1 102% 115.4 112%"
+    },
+    {
+     "key": "ornithine",
+     "value": 50.7,
+     "unit": "mg/100 g",
+     "quote": "Ornithine 50.7 67.4 133% 128.9 254% 158.7 313%"
+    }
+   ]
+  },
+  {
+   "id": "eguchi-2015/stage-2",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 2, column Stage 2 (moisture: the \"dry\" row)",
+   "record": {
+    "strain_or_product": "Philippine V. volvacea grown on rice straw, growth stage II (volva ruptured), freeze-dried",
+    "protein_method": "not stated",
+    "nitrogen_factor": "not stated"
+   },
+   "rows": [
+    {
+     "key": "moisture",
+     "value": 10.4,
+     "unit": "%",
+     "quote": "Moisture content (dry) % 10.3 10.4 101% 10.5 102% 10.3 100%"
+    },
+    {
+     "key": "protein",
+     "value": 33.1,
+     "unit": "g/100 g",
+     "quote": "Protein g 32.9 33.1 101% 36.3 110% 38.9 118%"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 49.1,
+     "unit": "g/100 g",
+     "quote": "Carbohydrate g 49.3 49.1 100% 45.2 92% 42.3 86%"
+    },
+    {
+     "key": "sugars",
+     "value": 43.2,
+     "unit": "g/100 g",
+     "quote": "Sugar g 43.2 43.2 100% 39.3 91% 36.2 84%"
+    },
+    {
+     "key": "fibre",
+     "value": 5.9,
+     "unit": "g/100 g",
+     "quote": "Crude fiber g 6.1 5.9 97% 5.9 97% 6.1 100%"
+    },
+    {
+     "key": "fat",
+     "value": 4.2,
+     "unit": "g/100 g",
+     "quote": "Lipid g 3.9 4.2 108% 4.6 118% 4.9 126%"
+    },
+    {
+     "key": "ash",
+     "value": 3.2,
+     "unit": "g/100 g",
+     "quote": "Ash g 3.6 3.2 89% 3.4 94% 3.6 100%"
+    },
+    {
+     "key": "riboflavin",
+     "value": 1.29,
+     "unit": "mg/100 g",
+     "quote": "Vitamin B2 mg 1.33 1.29 97% 1.37 103% 1.36 102%"
+    },
+    {
+     "key": "niacin",
+     "value": 9.64,
+     "unit": "mg/100 g",
+     "quote": "Vitamin B3, niacin mg 8.96 9.64 108% 12.38 138% 14.56 163%"
+    },
+    {
+     "key": "calcium",
+     "value": 291.3,
+     "unit": "mg/100 g",
+     "quote": "Calcium mg 398.00 291.30 73% 324.60 82% 355.60 89%"
+    },
+    {
+     "key": "iron",
+     "value": 3.33,
+     "unit": "mg/100 g",
+     "quote": "Iron mg 3.61 3.33 92% 3.48 96% 3.47 96%"
+    },
+    {
+     "key": "sodium",
+     "value": 13.6,
+     "unit": "mg/100 g",
+     "quote": "Sodium mg 12.90 13.60 105% 12.40 96% 13.10 102%"
+    },
+    {
+     "key": "potassium",
+     "value": 3204.34,
+     "unit": "mg/100 g",
+     "quote": "Potassium mg 2898.33 3204.34 111% 3151.70 109% 3345.21 115%"
+    }
+   ]
+  },
+  {
+   "id": "eguchi-2015/fresh-2",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "fresh_weight",
+   "locator": "Table 2, column Stage 2, the \"fresh\" moisture row",
+   "record": {
+    "strain_or_product": "Philippine V. volvacea grown on rice straw, growth stage II (volva ruptured), fresh",
+    "protein_method": "not stated",
+    "nitrogen_factor": "not stated"
+   },
+   "rows": [
+    {
+     "key": "moisture",
+     "value": 90.5,
+     "unit": "%",
+     "quote": "Moisture content (fresh) % 90.1 90.5 100% 90.2 100% 91.1 101%"
+    }
+   ]
+  },
+  {
+   "id": "eguchi-2015/amino-2",
+   "kind": "taste_compounds",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 1, column Stage 2",
+   "record": {
+    "method": "Hitachi L-8900 amino acid analyser, freeze-dried mushroom; the paper does not say whether the protein was hydrolysed first"
+   },
+   "rows": [
+    {
+     "key": "alanine",
+     "value": 466.0,
+     "unit": "mg/100 g",
+     "quote": "Alanine 549.4 466.0 85% 497.8 91% 479.4 87%"
+    },
+    {
+     "key": "arginine",
+     "value": 159.7,
+     "unit": "mg/100 g",
+     "quote": "Arginine 157.2 159.7 102% 298.2 190% 356.1 227%"
+    },
+    {
+     "key": "asparagine",
+     "value": 181.2,
+     "unit": "mg/100 g",
+     "quote": "Asparagine 182.6 181.2 99% 213.5 117% 196.9 108%"
+    },
+    {
+     "key": "aspartic_acid",
+     "value": 261.0,
+     "unit": "mg/100 g",
+     "quote": "Aspartic acid 226.8 261.0 115% 305.3 135% 247.5 109%"
+    },
+    {
+     "key": "cystine",
+     "value": 152.6,
+     "unit": "mg/100 g",
+     "quote": "Cystine 163.4 152.6 93% 179.4 110% 216.2 132%"
+    },
+    {
+     "key": "glycine",
+     "value": 119.7,
+     "unit": "mg/100 g",
+     "quote": "Glycine 120.0 119.7 100% 137.0 114% 137.2 114%"
+    },
+    {
+     "key": "glutamine",
+     "value": 486.8,
+     "unit": "mg/100 g",
+     "quote": "Glutamine 466.6 486.8 104% 676.1 145% 626.7 134%"
+    },
+    {
+     "key": "glutamic_acid",
+     "value": 958.3,
+     "unit": "mg/100 g",
+     "quote": "Glutamic acid 918.9 958.3 104% 1289.1 140% 1458.9 159%"
+    },
+    {
+     "key": "proline",
+     "value": 146.6,
+     "unit": "mg/100 g",
+     "quote": "Proline 143.8 146.6 102% 147.3 102% 137.3 95%"
+    },
+    {
+     "key": "serine",
+     "value": 308.0,
+     "unit": "mg/100 g",
+     "quote": "Serine 302.2 308.0 102% 340.3 113% 329.8 109%"
+    },
+    {
+     "key": "tyrosine",
+     "value": 183.9,
+     "unit": "mg/100 g",
+     "quote": "Tyrosine 97.4 183.9 189% 228.5 235% 266.6 274%"
+    },
+    {
+     "key": "histidine",
+     "value": 97.5,
+     "unit": "mg/100 g",
+     "quote": "Histidine 99.3 97.5 98% 123.7 125% 117.8 119%"
+    },
+    {
+     "key": "isoleucine",
+     "value": 206.0,
+     "unit": "mg/100 g",
+     "quote": "Isoleucine 213.3 206.0 97% 253.7 119% 241.6 113%"
+    },
+    {
+     "key": "leucine",
+     "value": 173.7,
+     "unit": "mg/100 g",
+     "quote": "Leucine 177.8 173.7 98% 165.6 93% 192.5 108%"
+    },
+    {
+     "key": "lysine",
+     "value": 193.6,
+     "unit": "mg/100 g",
+     "quote": "Lysine 175.0 193.6 111% 266.7 152% 254.3 145%"
+    },
+    {
+     "key": "methionine",
+     "value": 16.8,
+     "unit": "mg/100 g",
+     "quote": "Methionine 17.9 16.8 94% 16.0 89% 20.4 114%"
+    },
+    {
+     "key": "phenylalanine",
+     "value": 67.7,
+     "unit": "mg/100 g",
+     "quote": "Phenylalanine 39.5 67.7 171% 72.4 183% 120.5 305%"
+    },
+    {
+     "key": "threonine",
+     "value": 233.4,
+     "unit": "mg/100 g",
+     "quote": "Threonine 240.7 233.4 97% 281.7 117% 259.4 108%"
+    },
+    {
+     "key": "tryptophan",
+     "value": 59.7,
+     "unit": "mg/100 g",
+     "quote": "Tryptophan 46.3 59.7 129% 72.0 156% 89.5 193%"
+    },
+    {
+     "key": "valine",
+     "value": 259.6,
+     "unit": "mg/100 g",
+     "quote": "Valine 267.4 259.6 97% 335.5 125% 321.7 120%"
+    },
+    {
+     "key": "total_standard_amino_acids",
+     "value": 4731.8,
+     "unit": "mg/100 g",
+     "quote": "Total 4605.5 4731.8 103% 5899.8 128% 6070.3 132%"
+    },
+    {
+     "key": "gaba",
+     "value": 107.3,
+     "unit": "mg/100 g",
+     "quote": "γ-aminobutyric acid（GABA） 103.1 107.3 104% 105.1 102% 115.4 112%"
+    },
+    {
+     "key": "ornithine",
+     "value": 67.4,
+     "unit": "mg/100 g",
+     "quote": "Ornithine 50.7 67.4 133% 128.9 254% 158.7 313%"
+    }
+   ]
+  },
+  {
+   "id": "eguchi-2015/stage-3",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 2, column Stage 3 (moisture: the \"dry\" row)",
+   "record": {
+    "strain_or_product": "Philippine V. volvacea grown on rice straw, growth stage III (cap emerging), freeze-dried",
+    "protein_method": "not stated",
+    "nitrogen_factor": "not stated"
+   },
+   "rows": [
+    {
+     "key": "moisture",
+     "value": 10.5,
+     "unit": "%",
+     "quote": "Moisture content (dry) % 10.3 10.4 101% 10.5 102% 10.3 100%"
+    },
+    {
+     "key": "protein",
+     "value": 36.3,
+     "unit": "g/100 g",
+     "quote": "Protein g 32.9 33.1 101% 36.3 110% 38.9 118%"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 45.2,
+     "unit": "g/100 g",
+     "quote": "Carbohydrate g 49.3 49.1 100% 45.2 92% 42.3 86%"
+    },
+    {
+     "key": "sugars",
+     "value": 39.3,
+     "unit": "g/100 g",
+     "quote": "Sugar g 43.2 43.2 100% 39.3 91% 36.2 84%"
+    },
+    {
+     "key": "fibre",
+     "value": 5.9,
+     "unit": "g/100 g",
+     "quote": "Crude fiber g 6.1 5.9 97% 5.9 97% 6.1 100%"
+    },
+    {
+     "key": "fat",
+     "value": 4.6,
+     "unit": "g/100 g",
+     "quote": "Lipid g 3.9 4.2 108% 4.6 118% 4.9 126%"
+    },
+    {
+     "key": "ash",
+     "value": 3.4,
+     "unit": "g/100 g",
+     "quote": "Ash g 3.6 3.2 89% 3.4 94% 3.6 100%"
+    },
+    {
+     "key": "riboflavin",
+     "value": 1.37,
+     "unit": "mg/100 g",
+     "quote": "Vitamin B2 mg 1.33 1.29 97% 1.37 103% 1.36 102%"
+    },
+    {
+     "key": "niacin",
+     "value": 12.38,
+     "unit": "mg/100 g",
+     "quote": "Vitamin B3, niacin mg 8.96 9.64 108% 12.38 138% 14.56 163%"
+    },
+    {
+     "key": "calcium",
+     "value": 324.6,
+     "unit": "mg/100 g",
+     "quote": "Calcium mg 398.00 291.30 73% 324.60 82% 355.60 89%"
+    },
+    {
+     "key": "iron",
+     "value": 3.48,
+     "unit": "mg/100 g",
+     "quote": "Iron mg 3.61 3.33 92% 3.48 96% 3.47 96%"
+    },
+    {
+     "key": "sodium",
+     "value": 12.4,
+     "unit": "mg/100 g",
+     "quote": "Sodium mg 12.90 13.60 105% 12.40 96% 13.10 102%"
+    },
+    {
+     "key": "potassium",
+     "value": 3151.7,
+     "unit": "mg/100 g",
+     "quote": "Potassium mg 2898.33 3204.34 111% 3151.70 109% 3345.21 115%"
+    }
+   ]
+  },
+  {
+   "id": "eguchi-2015/fresh-3",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "fresh_weight",
+   "locator": "Table 2, column Stage 3, the \"fresh\" moisture row",
+   "record": {
+    "strain_or_product": "Philippine V. volvacea grown on rice straw, growth stage III (cap emerging), fresh",
+    "protein_method": "not stated",
+    "nitrogen_factor": "not stated"
+   },
+   "rows": [
+    {
+     "key": "moisture",
+     "value": 90.2,
+     "unit": "%",
+     "quote": "Moisture content (fresh) % 90.1 90.5 100% 90.2 100% 91.1 101%"
+    }
+   ]
+  },
+  {
+   "id": "eguchi-2015/amino-3",
+   "kind": "taste_compounds",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 1, column Stage 3",
+   "record": {
+    "method": "Hitachi L-8900 amino acid analyser, freeze-dried mushroom; the paper does not say whether the protein was hydrolysed first"
+   },
+   "rows": [
+    {
+     "key": "alanine",
+     "value": 497.8,
+     "unit": "mg/100 g",
+     "quote": "Alanine 549.4 466.0 85% 497.8 91% 479.4 87%"
+    },
+    {
+     "key": "arginine",
+     "value": 298.2,
+     "unit": "mg/100 g",
+     "quote": "Arginine 157.2 159.7 102% 298.2 190% 356.1 227%"
+    },
+    {
+     "key": "asparagine",
+     "value": 213.5,
+     "unit": "mg/100 g",
+     "quote": "Asparagine 182.6 181.2 99% 213.5 117% 196.9 108%"
+    },
+    {
+     "key": "aspartic_acid",
+     "value": 305.3,
+     "unit": "mg/100 g",
+     "quote": "Aspartic acid 226.8 261.0 115% 305.3 135% 247.5 109%"
+    },
+    {
+     "key": "cystine",
+     "value": 179.4,
+     "unit": "mg/100 g",
+     "quote": "Cystine 163.4 152.6 93% 179.4 110% 216.2 132%"
+    },
+    {
+     "key": "glycine",
+     "value": 137.0,
+     "unit": "mg/100 g",
+     "quote": "Glycine 120.0 119.7 100% 137.0 114% 137.2 114%"
+    },
+    {
+     "key": "glutamine",
+     "value": 676.1,
+     "unit": "mg/100 g",
+     "quote": "Glutamine 466.6 486.8 104% 676.1 145% 626.7 134%"
+    },
+    {
+     "key": "glutamic_acid",
+     "value": 1289.1,
+     "unit": "mg/100 g",
+     "quote": "Glutamic acid 918.9 958.3 104% 1289.1 140% 1458.9 159%"
+    },
+    {
+     "key": "proline",
+     "value": 147.3,
+     "unit": "mg/100 g",
+     "quote": "Proline 143.8 146.6 102% 147.3 102% 137.3 95%"
+    },
+    {
+     "key": "serine",
+     "value": 340.3,
+     "unit": "mg/100 g",
+     "quote": "Serine 302.2 308.0 102% 340.3 113% 329.8 109%"
+    },
+    {
+     "key": "tyrosine",
+     "value": 228.5,
+     "unit": "mg/100 g",
+     "quote": "Tyrosine 97.4 183.9 189% 228.5 235% 266.6 274%"
+    },
+    {
+     "key": "histidine",
+     "value": 123.7,
+     "unit": "mg/100 g",
+     "quote": "Histidine 99.3 97.5 98% 123.7 125% 117.8 119%"
+    },
+    {
+     "key": "isoleucine",
+     "value": 253.7,
+     "unit": "mg/100 g",
+     "quote": "Isoleucine 213.3 206.0 97% 253.7 119% 241.6 113%"
+    },
+    {
+     "key": "leucine",
+     "value": 165.6,
+     "unit": "mg/100 g",
+     "quote": "Leucine 177.8 173.7 98% 165.6 93% 192.5 108%"
+    },
+    {
+     "key": "lysine",
+     "value": 266.7,
+     "unit": "mg/100 g",
+     "quote": "Lysine 175.0 193.6 111% 266.7 152% 254.3 145%"
+    },
+    {
+     "key": "methionine",
+     "value": 16.0,
+     "unit": "mg/100 g",
+     "quote": "Methionine 17.9 16.8 94% 16.0 89% 20.4 114%"
+    },
+    {
+     "key": "phenylalanine",
+     "value": 72.4,
+     "unit": "mg/100 g",
+     "quote": "Phenylalanine 39.5 67.7 171% 72.4 183% 120.5 305%"
+    },
+    {
+     "key": "threonine",
+     "value": 281.7,
+     "unit": "mg/100 g",
+     "quote": "Threonine 240.7 233.4 97% 281.7 117% 259.4 108%"
+    },
+    {
+     "key": "tryptophan",
+     "value": 72.0,
+     "unit": "mg/100 g",
+     "quote": "Tryptophan 46.3 59.7 129% 72.0 156% 89.5 193%"
+    },
+    {
+     "key": "valine",
+     "value": 335.5,
+     "unit": "mg/100 g",
+     "quote": "Valine 267.4 259.6 97% 335.5 125% 321.7 120%"
+    },
+    {
+     "key": "total_standard_amino_acids",
+     "value": 5899.8,
+     "unit": "mg/100 g",
+     "quote": "Total 4605.5 4731.8 103% 5899.8 128% 6070.3 132%"
+    },
+    {
+     "key": "gaba",
+     "value": 105.1,
+     "unit": "mg/100 g",
+     "quote": "γ-aminobutyric acid（GABA） 103.1 107.3 104% 105.1 102% 115.4 112%"
+    },
+    {
+     "key": "ornithine",
+     "value": 128.9,
+     "unit": "mg/100 g",
+     "quote": "Ornithine 50.7 67.4 133% 128.9 254% 158.7 313%"
+    }
+   ]
+  },
+  {
+   "id": "eguchi-2015/stage-4",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 2, column Stage 4 (moisture: the \"dry\" row)",
+   "record": {
+    "strain_or_product": "Philippine V. volvacea grown on rice straw, growth stage IV (cap fully open), freeze-dried",
+    "protein_method": "not stated",
+    "nitrogen_factor": "not stated"
+   },
+   "rows": [
+    {
+     "key": "moisture",
+     "value": 10.3,
+     "unit": "%",
+     "quote": "Moisture content (dry) % 10.3 10.4 101% 10.5 102% 10.3 100%"
+    },
+    {
+     "key": "protein",
+     "value": 38.9,
+     "unit": "g/100 g",
+     "quote": "Protein g 32.9 33.1 101% 36.3 110% 38.9 118%"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 42.3,
+     "unit": "g/100 g",
+     "quote": "Carbohydrate g 49.3 49.1 100% 45.2 92% 42.3 86%"
+    },
+    {
+     "key": "sugars",
+     "value": 36.2,
+     "unit": "g/100 g",
+     "quote": "Sugar g 43.2 43.2 100% 39.3 91% 36.2 84%"
+    },
+    {
+     "key": "fibre",
+     "value": 6.1,
+     "unit": "g/100 g",
+     "quote": "Crude fiber g 6.1 5.9 97% 5.9 97% 6.1 100%"
+    },
+    {
+     "key": "fat",
+     "value": 4.9,
+     "unit": "g/100 g",
+     "quote": "Lipid g 3.9 4.2 108% 4.6 118% 4.9 126%"
+    },
+    {
+     "key": "ash",
+     "value": 3.6,
+     "unit": "g/100 g",
+     "quote": "Ash g 3.6 3.2 89% 3.4 94% 3.6 100%"
+    },
+    {
+     "key": "riboflavin",
+     "value": 1.36,
+     "unit": "mg/100 g",
+     "quote": "Vitamin B2 mg 1.33 1.29 97% 1.37 103% 1.36 102%"
+    },
+    {
+     "key": "niacin",
+     "value": 14.56,
+     "unit": "mg/100 g",
+     "quote": "Vitamin B3, niacin mg 8.96 9.64 108% 12.38 138% 14.56 163%"
+    },
+    {
+     "key": "calcium",
+     "value": 355.6,
+     "unit": "mg/100 g",
+     "quote": "Calcium mg 398.00 291.30 73% 324.60 82% 355.60 89%"
+    },
+    {
+     "key": "iron",
+     "value": 3.47,
+     "unit": "mg/100 g",
+     "quote": "Iron mg 3.61 3.33 92% 3.48 96% 3.47 96%"
+    },
+    {
+     "key": "sodium",
+     "value": 13.1,
+     "unit": "mg/100 g",
+     "quote": "Sodium mg 12.90 13.60 105% 12.40 96% 13.10 102%"
+    },
+    {
+     "key": "potassium",
+     "value": 3345.21,
+     "unit": "mg/100 g",
+     "quote": "Potassium mg 2898.33 3204.34 111% 3151.70 109% 3345.21 115%"
+    }
+   ]
+  },
+  {
+   "id": "eguchi-2015/fresh-4",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "fresh_weight",
+   "locator": "Table 2, column Stage 4, the \"fresh\" moisture row",
+   "record": {
+    "strain_or_product": "Philippine V. volvacea grown on rice straw, growth stage IV (cap fully open), fresh",
+    "protein_method": "not stated",
+    "nitrogen_factor": "not stated"
+   },
+   "rows": [
+    {
+     "key": "moisture",
+     "value": 91.1,
+     "unit": "%",
+     "quote": "Moisture content (fresh) % 90.1 90.5 100% 90.2 100% 91.1 101%"
+    }
+   ]
+  },
+  {
+   "id": "eguchi-2015/amino-4",
+   "kind": "taste_compounds",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 1, column Stage 4",
+   "record": {
+    "method": "Hitachi L-8900 amino acid analyser, freeze-dried mushroom; the paper does not say whether the protein was hydrolysed first"
+   },
+   "rows": [
+    {
+     "key": "alanine",
+     "value": 479.4,
+     "unit": "mg/100 g",
+     "quote": "Alanine 549.4 466.0 85% 497.8 91% 479.4 87%"
+    },
+    {
+     "key": "arginine",
+     "value": 356.1,
+     "unit": "mg/100 g",
+     "quote": "Arginine 157.2 159.7 102% 298.2 190% 356.1 227%"
+    },
+    {
+     "key": "asparagine",
+     "value": 196.9,
+     "unit": "mg/100 g",
+     "quote": "Asparagine 182.6 181.2 99% 213.5 117% 196.9 108%"
+    },
+    {
+     "key": "aspartic_acid",
+     "value": 247.5,
+     "unit": "mg/100 g",
+     "quote": "Aspartic acid 226.8 261.0 115% 305.3 135% 247.5 109%"
+    },
+    {
+     "key": "cystine",
+     "value": 216.2,
+     "unit": "mg/100 g",
+     "quote": "Cystine 163.4 152.6 93% 179.4 110% 216.2 132%"
+    },
+    {
+     "key": "glycine",
+     "value": 137.2,
+     "unit": "mg/100 g",
+     "quote": "Glycine 120.0 119.7 100% 137.0 114% 137.2 114%"
+    },
+    {
+     "key": "glutamine",
+     "value": 626.7,
+     "unit": "mg/100 g",
+     "quote": "Glutamine 466.6 486.8 104% 676.1 145% 626.7 134%"
+    },
+    {
+     "key": "glutamic_acid",
+     "value": 1458.9,
+     "unit": "mg/100 g",
+     "quote": "Glutamic acid 918.9 958.3 104% 1289.1 140% 1458.9 159%"
+    },
+    {
+     "key": "proline",
+     "value": 137.3,
+     "unit": "mg/100 g",
+     "quote": "Proline 143.8 146.6 102% 147.3 102% 137.3 95%"
+    },
+    {
+     "key": "serine",
+     "value": 329.8,
+     "unit": "mg/100 g",
+     "quote": "Serine 302.2 308.0 102% 340.3 113% 329.8 109%"
+    },
+    {
+     "key": "tyrosine",
+     "value": 266.6,
+     "unit": "mg/100 g",
+     "quote": "Tyrosine 97.4 183.9 189% 228.5 235% 266.6 274%"
+    },
+    {
+     "key": "histidine",
+     "value": 117.8,
+     "unit": "mg/100 g",
+     "quote": "Histidine 99.3 97.5 98% 123.7 125% 117.8 119%"
+    },
+    {
+     "key": "isoleucine",
+     "value": 241.6,
+     "unit": "mg/100 g",
+     "quote": "Isoleucine 213.3 206.0 97% 253.7 119% 241.6 113%"
+    },
+    {
+     "key": "leucine",
+     "value": 192.5,
+     "unit": "mg/100 g",
+     "quote": "Leucine 177.8 173.7 98% 165.6 93% 192.5 108%"
+    },
+    {
+     "key": "lysine",
+     "value": 254.3,
+     "unit": "mg/100 g",
+     "quote": "Lysine 175.0 193.6 111% 266.7 152% 254.3 145%"
+    },
+    {
+     "key": "methionine",
+     "value": 20.4,
+     "unit": "mg/100 g",
+     "quote": "Methionine 17.9 16.8 94% 16.0 89% 20.4 114%"
+    },
+    {
+     "key": "phenylalanine",
+     "value": 120.5,
+     "unit": "mg/100 g",
+     "quote": "Phenylalanine 39.5 67.7 171% 72.4 183% 120.5 305%"
+    },
+    {
+     "key": "threonine",
+     "value": 259.4,
+     "unit": "mg/100 g",
+     "quote": "Threonine 240.7 233.4 97% 281.7 117% 259.4 108%"
+    },
+    {
+     "key": "tryptophan",
+     "value": 89.5,
+     "unit": "mg/100 g",
+     "quote": "Tryptophan 46.3 59.7 129% 72.0 156% 89.5 193%"
+    },
+    {
+     "key": "valine",
+     "value": 321.7,
+     "unit": "mg/100 g",
+     "quote": "Valine 267.4 259.6 97% 335.5 125% 321.7 120%"
+    },
+    {
+     "key": "total_standard_amino_acids",
+     "value": 6070.3,
+     "unit": "mg/100 g",
+     "quote": "Total 4605.5 4731.8 103% 5899.8 128% 6070.3 132%"
+    },
+    {
+     "key": "gaba",
+     "value": 115.4,
+     "unit": "mg/100 g",
+     "quote": "γ-aminobutyric acid（GABA） 103.1 107.3 104% 105.1 102% 115.4 112%"
+    },
+    {
+     "key": "ornithine",
+     "value": 158.7,
+     "unit": "mg/100 g",
+     "quote": "Ornithine 50.7 67.4 133% 128.9 254% 158.7 313%"
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "rejected": [
+  {
+   "what": "Table 2, phosphorous 3.17-3.42 mg",
+   "why": "Hundreds of times below every other report for mushrooms (57-1700 mg/100 g); almost certainly a unit error in the paper."
+  },
+  {
+   "what": "Table 2, second \"Protein %\" row (52.36-57.89), sugars and organic acids",
+   "why": "The rows describe an extract or carry no unit; the paper does not label them clearly."
+  },
+  {
+   "what": "Table 1 as an amino acid profile of the protein",
+   "why": "The listed amino acids add up to 4.6-6.1 g/100 g against 32.9-38.9 g protein, and asparagine and glutamine are present, so these look like free amino acids. Filed as taste compounds."
+  },
+  {
+   "what": "Platelet, inflammation and ACE results",
+   "why": "Health claims are out of scope."
+  }
+ ]
+}

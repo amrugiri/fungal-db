@@ -1,0 +1,18 @@
+{
+  "id": "barido-2020",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": true,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Crossref 10.5851/kosfa.2020.e53: title, year (2020-09), volume 40(5), pages 772-784 and venue Food Science of Animal Resources all match.",
+    "Full author list matches: 5 authors (Barido, Jang, Pak, Kim, Lee), same order.",
+    "Crossref title contains line-break whitespace only; no wording difference.",
+    "No update-to or updated-by in Crossref; filter=updates:<doi> returned 0 results."
+  ]
+}

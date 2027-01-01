@@ -1,0 +1,35 @@
+{
+ "source": {
+  "id": "chen-2019-volvariella",
+  "kind": "journal",
+  "authors": "Chen B, Wu G, Li L, Wei Q, Zhong Q, Chen X, Xiao K, Xie B, Jiang Y",
+  "year": 2019,
+  "title": "Effects of 1-methylcyclopropene on the quality attributes of harvested Chinese mushroom (Volvariella volvacea) fruiting bodies",
+  "venue": "Food Science & Nutrition 7(2): 747-754",
+  "doi": "10.1002/fsn3.919",
+  "url": "https://doi.org/10.1002/fsn3.919",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6392821/fullTextXML",
+  "funding": "National Natural Science Foundation of China (31801920); National Modern Agriculture Technology System of Edible Fungi Industry (KMD16001A); Key Technologies R&D Program of China (2013BAD16B03); High Level University Construction Projects of Fujian Agriculture and Forestry University (612014042)"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "chen-2019-volvariella/shelf-life",
+   "field": "production",
+   "value": "Kept at 15 °C with no treatment, fresh mushrooms shrank and smelled bad after 3 days and could not be eaten after 4.",
+   "record": {
+    "form": "fresh fruiting body",
+    "process": "stored at 15 ± 1 °C, untreated control"
+   },
+   "quote": "After 3 days of storage, the control mushrooms appeared to shrink, showed browning at the bottom, and had an unpleasant odor. After 4 days, control mushrooms completely lost edible value, with rotting odor and dark brown discoloration.",
+   "locator": "Results, sensory evaluation (control mushrooms); storage temperature in Table 1 caption"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Table 1, scores from 0 (putrefied) to 10 (fresh)",
+   "why": "A freshness score after storage, not how the mushroom tastes. It would be read as a taste panel."
+  }
+ ]
+}

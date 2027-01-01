@@ -1,0 +1,18 @@
+{
+  "id": "nhc-2014-10",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Page https://zwfw.nhc.gov.cn/kzx/tzgg/xspylsp_225/201405/t20140530_1266.html is titled '关于批准塔格糖等6种新食品原料的公告（2014年第10号）', page date 2014-05-30, signed 国家卫生计生委. Notice number and date match the record.",
+    "The notice text does not approve Cordyceps militaris for the first time. It reads: '变更原卫生部2009年第3号公告批准蛹虫草的食用量、质量指标要求和使用范围' (changes the intake, quality indicators and scope of use of the Cordyceps militaris approved in the former Ministry of Health's 2009 No. 3 notice). The original approval is that 2009 No. 3 notice, which was not checked here.",
+    "The .doc annex opens with textutil. Item 5 is 蛹虫草 / Cordyceps militaris, 'source: artificially cultured C. militaris fruiting body', with two notes: not suitable for infants, children and people allergic to edible fungi, and hygiene indicators must meet national standards.",
+    "Regulator notice, so peer_reviewed is false."
+  ]
+}

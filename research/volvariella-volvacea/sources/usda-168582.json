@@ -1,0 +1,146 @@
+{
+ "source": {
+  "id": "usda-168582",
+  "kind": "regulatory",
+  "authors": "US Department of Agriculture, Agricultural Research Service",
+  "year": 2019,
+  "title": "Mushrooms, straw, canned, drained solids (FDC ID 168582, NDB 11989)",
+  "venue": "USDA FoodData Central, SR Legacy",
+  "doi": null,
+  "url": "https://fdc.nal.usda.gov/food-details/168582/nutrients",
+  "access": "full_text",
+  "read_at": "https://api.nal.usda.gov/fdc/v1/food/168582?api_key=DEMO_KEY",
+  "funding": null
+ },
+ "sets": [
+  {
+   "id": "usda-168582/canned",
+   "kind": "composition",
+   "material": "commercial_product",
+   "basis": "as_sold",
+   "locator": "foodNutrients, amounts per 100 g",
+   "record": {
+    "strain_or_product": "canned straw mushrooms, drained solids",
+    "protein_method": "not stated",
+    "nitrogen_factor": "6.25"
+   },
+   "rows": [
+    {
+     "key": "moisture",
+     "value": 89.88,
+     "unit": "g/100 g",
+     "quote": "\"name\":\"Water\" [...] \"unitName\":\"g\" [...] \"amount\":89.88000000"
+    },
+    {
+     "key": "energy",
+     "value": 32.0,
+     "unit": "kcal/100 g",
+     "quote": "\"name\":\"Energy\" [...] \"unitName\":\"kcal\" [...] \"amount\":32.00000000"
+    },
+    {
+     "key": "protein",
+     "value": 3.83,
+     "unit": "g/100 g",
+     "quote": "\"name\":\"Protein\" [...] \"unitName\":\"g\" [...] \"amount\":3.83000000"
+    },
+    {
+     "key": "fat",
+     "value": 0.68,
+     "unit": "g/100 g",
+     "quote": "\"name\":\"Total lipid (fat)\" [...] \"unitName\":\"g\" [...] \"amount\":0.68000000"
+    },
+    {
+     "key": "ash",
+     "value": 0.97,
+     "unit": "g/100 g",
+     "quote": "\"name\":\"Ash\" [...] \"unitName\":\"g\" [...] \"amount\":0.97000000"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 4.64,
+     "unit": "g/100 g",
+     "quote": "\"name\":\"Carbohydrate, by difference\" [...] \"unitName\":\"g\" [...] \"amount\":4.64000000"
+    },
+    {
+     "key": "fibre",
+     "value": 2.5,
+     "unit": "g/100 g",
+     "quote": "\"name\":\"Fiber, total dietary\" [...] \"unitName\":\"g\" [...] \"amount\":2.50000000"
+    },
+    {
+     "key": "calcium",
+     "value": 10.0,
+     "unit": "mg/100 g",
+     "quote": "\"name\":\"Calcium, Ca\" [...] \"unitName\":\"mg\" [...] \"amount\":10.00000000"
+    },
+    {
+     "key": "iron",
+     "value": 1.43,
+     "unit": "mg/100 g",
+     "quote": "\"name\":\"Iron, Fe\" [...] \"unitName\":\"mg\" [...] \"amount\":1.43000000"
+    },
+    {
+     "key": "magnesium",
+     "value": 7.0,
+     "unit": "mg/100 g",
+     "quote": "\"name\":\"Magnesium, Mg\" [...] \"unitName\":\"mg\" [...] \"amount\":7.00000000"
+    },
+    {
+     "key": "phosphorus",
+     "value": 61.0,
+     "unit": "mg/100 g",
+     "quote": "\"name\":\"Phosphorus, P\" [...] \"unitName\":\"mg\" [...] \"amount\":61.00000000"
+    },
+    {
+     "key": "potassium",
+     "value": 78.0,
+     "unit": "mg/100 g",
+     "quote": "\"name\":\"Potassium, K\" [...] \"unitName\":\"mg\" [...] \"amount\":78.00000000"
+    },
+    {
+     "key": "sodium",
+     "value": 384.0,
+     "unit": "mg/100 g",
+     "quote": "\"name\":\"Sodium, Na\" [...] \"unitName\":\"mg\" [...] \"amount\":384.00000000"
+    },
+    {
+     "key": "zinc",
+     "value": 0.67,
+     "unit": "mg/100 g",
+     "quote": "\"name\":\"Zinc, Zn\" [...] \"unitName\":\"mg\" [...] \"amount\":0.67000000"
+    },
+    {
+     "key": "vitamin_c",
+     "value": 0.0,
+     "unit": "mg/100 g",
+     "quote": "\"name\":\"Vitamin C, total ascorbic acid\" [...] \"unitName\":\"mg\" [...] \"amount\":0"
+    },
+    {
+     "key": "riboflavin",
+     "value": 0.07,
+     "unit": "mg/100 g",
+     "quote": "\"name\":\"Riboflavin\" [...] \"unitName\":\"mg\" [...] \"amount\":0.07000000"
+    },
+    {
+     "key": "niacin",
+     "value": 0.224,
+     "unit": "mg/100 g",
+     "quote": "\"name\":\"Niacin\" [...] \"unitName\":\"mg\" [...] \"amount\":0.22400000"
+    },
+    {
+     "key": "folate",
+     "value": 38.0,
+     "unit": "µg/100 g",
+     "quote": "\"name\":\"Folate, total\" [...] \"unitName\":\"µg\" [...] \"amount\":38.00000000"
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "rejected": [
+  {
+   "what": "Saturated fat, selenium, manganese, vitamin B12, cholesterol",
+   "why": "The record says these were taken from a similar food or assumed to be zero, not measured."
+  }
+ ]
+}

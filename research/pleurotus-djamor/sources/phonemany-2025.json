@@ -1,0 +1,64 @@
+{
+ "source": {
+  "id": "phonemany-2025",
+  "kind": "journal",
+  "authors": "Phonemany M, Sysouphanthong P, Rujanapun N, Sarker SD, Nahar L, Puttarak P, Hiransai P, Thongklang N, Charoensup R",
+  "year": 2025,
+  "title": "Identification and therapeutic efficacy of Pleurotus djamor var fuscopruinosus",
+  "venue": "Scientific Reports 15",
+  "doi": "10.1038/s41598-025-02900-4",
+  "url": "https://doi.org/10.1038/s41598-025-02900-4",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12122881/fullTextXML",
+  "funding": "Office of the Permanent Secretary, Ministry of Higher Education, Science, Research and Innovation, Thailand (F01-673R17-135)"
+ },
+ "sets": [
+  {
+   "id": "phonemany-2025/composition",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Nutritional analysis: protein in the sentence above Table 5, fat in the Table 5 row printed per 100 g DW; the factor is in Methods, proximate analysis",
+   "record": {
+    "strain_or_product": "P. djamor var. fuscopruinosus, a greyish to white variety from Thailand, identified by form and DNA; grown on rubber sawdust",
+    "protein_method": "Kjeldahl, nitrogen × 6.25",
+    "nitrogen_factor": "6.25"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 25.0,
+     "unit": "g/100 g DW",
+     "sd": 1.5,
+     "quote": "the protein content was recorded at 25.00 ± 1.5 g/100 g DW."
+    },
+    {
+     "key": "fat",
+     "value": 2.07,
+     "unit": "g/100 g DW",
+     "sd": 0.5,
+     "quote": "Fat (g/100 g DW) | 2.07 ± 0.5"
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "rejected": [
+  {
+   "what": "Ash, carbohydrate and crude fibre (Table 5)",
+   "why": "printed as % without saying dry or fresh"
+  },
+  {
+   "what": "Moisture, 30.25 g/100 g FW",
+   "why": "not credible for a fresh mushroom"
+  },
+  {
+   "what": "Sizes",
+   "why": "of a greyish variety whose form differs from the pink mushroom; the sizes in Zeng 2025 are of P. djamor itself"
+  },
+  {
+   "what": "Extract tests on cells",
+   "why": "health claims, out of scope"
+  }
+ ]
+}

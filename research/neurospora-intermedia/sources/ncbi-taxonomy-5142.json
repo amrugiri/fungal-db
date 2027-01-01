@@ -1,0 +1,89 @@
+{
+  "source": {
+    "id": "ncbi-taxonomy-5142",
+    "kind": "taxonomy_db",
+    "authors": "NCBI",
+    "year": 2027,
+    "title": "Neurospora intermedia, taxonomy ID 5142",
+    "venue": "NCBI Taxonomy, read 2027-01-01",
+    "doi": null,
+    "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=5142",
+    "access": "full_text",
+    "read_at": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=taxonomy&id=5142&retmode=xml",
+    "funding": null
+  },
+  "sets": [],
+  "facts": [
+    {
+      "id": "ncbi-taxonomy-5142/name",
+      "field": "accepted_name",
+      "value": "Neurospora intermedia",
+      "record": {
+        "authority": "F. L. Tai, 1935"
+      },
+      "quote": "<ScientificName>Neurospora intermedia</ScientificName> … <DispName>Neurospora intermedia F. L. Tai, 1935</DispName>",
+      "locator": "Taxon, ScientificName and OtherNames"
+    },
+    {
+      "id": "ncbi-taxonomy-5142/kingdom",
+      "field": "lineage",
+      "value": "Fungi",
+      "record": {
+        "rank": "kingdom"
+      },
+      "quote": "<ScientificName>Fungi</ScientificName> <Rank>kingdom</Rank>",
+      "locator": "LineageEx"
+    },
+    {
+      "id": "ncbi-taxonomy-5142/phylum",
+      "field": "lineage",
+      "value": "Ascomycota",
+      "record": {
+        "rank": "phylum"
+      },
+      "quote": "<ScientificName>Ascomycota</ScientificName> <Rank>phylum</Rank>",
+      "locator": "LineageEx"
+    },
+    {
+      "id": "ncbi-taxonomy-5142/class",
+      "field": "lineage",
+      "value": "Sordariomycetes",
+      "record": {
+        "rank": "class"
+      },
+      "quote": "<ScientificName>Sordariomycetes</ScientificName> <Rank>class</Rank>",
+      "locator": "LineageEx"
+    },
+    {
+      "id": "ncbi-taxonomy-5142/order",
+      "field": "lineage",
+      "value": "Sordariales",
+      "record": {
+        "rank": "order"
+      },
+      "quote": "<ScientificName>Sordariales</ScientificName> <Rank>order</Rank>",
+      "locator": "LineageEx"
+    },
+    {
+      "id": "ncbi-taxonomy-5142/family",
+      "field": "lineage",
+      "value": "Sordariaceae",
+      "record": {
+        "rank": "family"
+      },
+      "quote": "<ScientificName>Sordariaceae</ScientificName> <Rank>family</Rank>",
+      "locator": "LineageEx"
+    },
+    {
+      "id": "ncbi-taxonomy-5142/genus",
+      "field": "lineage",
+      "value": "Neurospora",
+      "record": {
+        "rank": "genus"
+      },
+      "quote": "<ScientificName>Neurospora</ScientificName> <Rank>genus</Rank>",
+      "locator": "LineageEx"
+    }
+  ],
+  "rejected": []
+}

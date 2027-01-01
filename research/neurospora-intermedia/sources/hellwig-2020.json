@@ -1,0 +1,150 @@
+{
+  "source": {
+    "id": "hellwig-2020",
+    "kind": "journal",
+    "authors": "Hellwig C, Gmoser R, Lundin M, Taherzadeh MJ, Rousta K",
+    "year": 2020,
+    "title": "Fungi Burger from Stale Bread? A Case Study on Perceptions of a Novel Protein-Rich Food Product Made from an Edible Fungus",
+    "venue": "Foods 9: 1112",
+    "doi": "10.3390/foods9081112",
+    "url": "https://doi.org/10.3390/foods9081112",
+    "access": "full_text",
+    "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7466323/",
+    "funding": "Swedish Agency for Economic and Regional Growth, through the European Regional Development Fund"
+  },
+  "sets": [
+    {
+      "id": "hellwig-2020/choice-fungi",
+      "kind": "sensory_panel",
+      "material": "test_product",
+      "basis": "not_applicable",
+      "locator": "Section 3.1, percentages for the fungi burger",
+      "record": {
+        "preparation": "Patty of breadcrumbs fermented 5 days with N. intermedia, fried in butter, frozen, reheated in a microwave, served in 2 cm pieces",
+        "panel_size": "72",
+        "panel_type": "participants at a tasting event, blindfolded while tasting; they had read how the fungi burger was made, and answered with the blindfold off",
+        "scale_min": "not applicable",
+        "scale_max": "not applicable",
+        "scale_words": "share of participants who chose this patty over the other two",
+        "comparison_samples": "fungi burger, hamburger (beef and pork), Quorn vegan burger"
+      },
+      "rows": [
+        {
+          "key": "most_appealing_taste",
+          "value": 26,
+          "unit": "%",
+          "quote": "in terms of most appealing overall taste, 26% of the participants preferred the fungi burger, while 51% preferred the hamburger patties and 22% preferred the Quorn patties."
+        },
+        {
+          "key": "most_appealing_texture",
+          "value": 24,
+          "unit": "%",
+          "quote": "In terms of most appealing overall texture, 24% of the participants preferred the fungi burger patties, while 40% preferred the hamburger and 36% the Quorn burger patties."
+        },
+        {
+          "key": "would_buy_at_same_price",
+          "value": 35,
+          "unit": "%",
+          "quote": "If all the three burger patties were to cost the same at the grocery store, 35% of the participants said that they would purchase fungi burger patties, while 21% would purchase Quorn burger patties and 44% hamburger patties."
+        }
+      ]
+    },
+    {
+      "id": "hellwig-2020/choice-hamburger",
+      "kind": "sensory_panel",
+      "material": "commercial_product",
+      "basis": "not_applicable",
+      "locator": "Section 3.1, percentages for the hamburger",
+      "record": {
+        "preparation": "Comparison sample, no N. intermedia: hamburger, fried in butter, frozen, reheated in a microwave, served in 2 cm pieces",
+        "panel_size": "72",
+        "panel_type": "participants at a tasting event, blindfolded while tasting; they had read how the fungi burger was made, and answered with the blindfold off",
+        "scale_min": "not applicable",
+        "scale_max": "not applicable",
+        "scale_words": "share of participants who chose this patty over the other two",
+        "comparison_samples": "fungi burger, hamburger (beef and pork), Quorn vegan burger"
+      },
+      "rows": [
+        {
+          "key": "most_appealing_taste",
+          "value": 51,
+          "unit": "%",
+          "quote": "in terms of most appealing overall taste, 26% of the participants preferred the fungi burger, while 51% preferred the hamburger patties and 22% preferred the Quorn patties."
+        },
+        {
+          "key": "most_appealing_texture",
+          "value": 40,
+          "unit": "%",
+          "quote": "In terms of most appealing overall texture, 24% of the participants preferred the fungi burger patties, while 40% preferred the hamburger and 36% the Quorn burger patties."
+        },
+        {
+          "key": "would_buy_at_same_price",
+          "value": 44,
+          "unit": "%",
+          "quote": "If all the three burger patties were to cost the same at the grocery store, 35% of the participants said that they would purchase fungi burger patties, while 21% would purchase Quorn burger patties and 44% hamburger patties."
+        }
+      ]
+    },
+    {
+      "id": "hellwig-2020/choice-quorn",
+      "kind": "sensory_panel",
+      "material": "commercial_product",
+      "basis": "not_applicable",
+      "locator": "Section 3.1, percentages for the Quorn burger",
+      "record": {
+        "preparation": "Comparison sample, no N. intermedia: Quorn burger, fried in butter, frozen, reheated in a microwave, served in 2 cm pieces",
+        "panel_size": "72",
+        "panel_type": "participants at a tasting event, blindfolded while tasting; they had read how the fungi burger was made, and answered with the blindfold off",
+        "scale_min": "not applicable",
+        "scale_max": "not applicable",
+        "scale_words": "share of participants who chose this patty over the other two",
+        "comparison_samples": "fungi burger, hamburger (beef and pork), Quorn vegan burger"
+      },
+      "rows": [
+        {
+          "key": "most_appealing_taste",
+          "value": 22,
+          "unit": "%",
+          "quote": "in terms of most appealing overall taste, 26% of the participants preferred the fungi burger, while 51% preferred the hamburger patties and 22% preferred the Quorn patties."
+        },
+        {
+          "key": "most_appealing_texture",
+          "value": 36,
+          "unit": "%",
+          "quote": "In terms of most appealing overall texture, 24% of the participants preferred the fungi burger patties, while 40% preferred the hamburger and 36% the Quorn burger patties."
+        },
+        {
+          "key": "would_buy_at_same_price",
+          "value": 21,
+          "unit": "%",
+          "quote": "If all the three burger patties were to cost the same at the grocery store, 35% of the participants said that they would purchase fungi burger patties, while 21% would purchase Quorn burger patties and 44% hamburger patties."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "hellwig-2020/burger",
+      "field": "analogue_study",
+      "value": "Burger patties of stale bread fermented with N. intermedia, tasted by 72 people beside a hamburger and a Quorn burger",
+      "record": {
+        "product_type": "burger patty",
+        "form_used": "N. intermedia grown through breadcrumbs by solid-state fermentation for 5 days",
+        "inclusion_level": "not stated; the patty is bread and fungus together",
+        "main_result": "26% of 72 participants liked its taste best, against 51% for the hamburger and 22% for the Quorn burger"
+      },
+      "quote": "in terms of most appealing overall taste, 26% of the participants preferred the fungi burger, while 51% preferred the hamburger patties and 22% preferred the Quorn patties. … Twenty fungi burger patties were produced in accordance with Gmoser et al. [9]. The cultivation of N. intermedia was carried out in sterile petri dishes (100 × 20 mm), to which breadcrumbs were added.",
+      "locator": "Sections 2.4 and 3.1"
+    }
+  ],
+  "rejected": [
+    {
+      "what": "Ratings of smell, taste and texture from 1 to 5 (Figure 2)",
+      "why": "Only in bar charts. Participants were told that a high mark for bitterness, saltiness and sweetness meant a good balance, not a strong taste."
+    },
+    {
+      "what": "Choice for environmental reasons",
+      "why": "An opinion, not a sensory result."
+    }
+  ]
+}

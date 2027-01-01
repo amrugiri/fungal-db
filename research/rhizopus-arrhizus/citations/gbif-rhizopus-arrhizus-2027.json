@@ -1,0 +1,17 @@
+{
+  "id": "gbif-rhizopus-arrhizus-2027",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Read https://api.gbif.org/v1/species/3386532 (HTTP 200): key 3386532, scientificName 'Rhizopus arrhizus A.Fisch.', taxonomicStatus ACCEPTED, kingdom Fungi, phylum Mucoromycota, class Mucoromycetes, order Mucorales, family Rhizopodaceae, genus Rhizopus. All seven lineage and name facts agree.",
+    "Read the synonym records: species/7258386 is 'Rhizopus oryzae Went & Prins.Geerl.', HETEROTYPIC_SYNONYM, accepted Rhizopus arrhizus A.Fisch. (key 3386532). species/3386612 is 'Rhizopus delemar Boidin ex Wehmer & Hanzawa', SYNONYM, accepted Rhizopus arrhizus A.Fisch. Both agree with the source.",
+    "The source title says 'taxon 3386532' and the key matches. The source url is the website page (https://www.gbif.org/species/3386532); I read the API record, as read_at says, and not the website page. 'Year 2027' is the date it was read. No DOI, so the retraction check by DOI does not apply. Not peer reviewed (taxonomy database)."
+  ]
+}

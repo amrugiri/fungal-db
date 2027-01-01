@@ -1,0 +1,211 @@
+{
+ "source": {
+  "id": "park-2025-insect",
+  "kind": "journal",
+  "authors": "Park MJ, Kim E, Park K, Song J-H, Ji S, Koo B, Kim SY",
+  "year": 2025,
+  "title": "Nutritional Enhancement of Cordyceps militaris Cultivated on Insect-Based Substrates Using Tenebrio molitor Larvae",
+  "venue": "International Journal of Industrial Entomology and Biomaterials 49(3):180-190",
+  "doi": "10.7852/ijie.2025.49.3.180",
+  "url": "https://koreascience.or.kr/article/JAKO202529439652352.page",
+  "access": "full_text",
+  "read_at": "https://koreascience.or.kr/article/JAKO202529439652352.pdf",
+  "funding": "Rural Development Administration, Republic of Korea (RS-2021-RD010149, and a fellowship), as named in the acknowledgement"
+ },
+ "sets": [
+  {
+   "id": "park-2025-insect/brown-rice-composition",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 1, p. 183, column CTR-f",
+   "record": {
+    "strain_or_product": "Yedang 5-ho (KACC 19960, KACC 19961), grown on brown rice (CTR-f)",
+    "protein_method": "micro-Kjeldahl, AOAC",
+    "nitrogen_factor": "not stated"
+   },
+   "rows": [
+    {
+     "key": "moisture",
+     "value": 8.9,
+     "unit": "%",
+     "quote": "Moisture … CTR-f 8.9 ± 0.2",
+     "sd": 0.2
+    },
+    {
+     "key": "protein",
+     "value": 24.8,
+     "unit": "%",
+     "quote": "Crude protein … CTR-f 24.8 ± 0.4",
+     "sd": 0.4
+    },
+    {
+     "key": "fat",
+     "value": 2.6,
+     "unit": "%",
+     "quote": "Crude fat … CTR-f 2.6 ± 0.2",
+     "sd": 0.2
+    },
+    {
+     "key": "ash",
+     "value": 4.2,
+     "unit": "%",
+     "quote": "Crude ash … CTR-f 4.2 ± 0.0",
+     "sd": 0.0
+    },
+    {
+     "key": "fibre",
+     "value": 22.5,
+     "unit": "%",
+     "quote": "Dietary fiber … CTR-f 22.5 ± 1.2",
+     "sd": 1.2
+    },
+    {
+     "key": "carbohydrate",
+     "value": 59.6,
+     "unit": "%",
+     "quote": "Carbohydrate … CTR-f 59.6 ± 0.1",
+     "sd": 0.1
+    }
+   ]
+  },
+  {
+   "id": "park-2025-insect/brown-rice-amino-acids",
+   "kind": "amino_acids",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Abstract, p. 180, the values for CTR-f; the other amino acids are only in a graph",
+   "record": {
+    "strain_or_product": "Yedang 5-ho (KACC 19960, KACC 19961), grown on brown rice (CTR-f)",
+    "hydrolysis_method": "4 N HCl, 110 °C, 24 h, under nitrogen"
+   },
+   "rows": [
+    {
+     "key": "lysine",
+     "value": 0.43,
+     "unit": "%",
+     "quote": "lysine content increased from 0.43 ± 0.01% to 1.76 ± 0.03%, and leucine from 1.01 ± 0.01% to 2.12 ± 0.02% in WTM-f compared to those in CTR-f",
+     "sd": 0.01
+    },
+    {
+     "key": "leucine",
+     "value": 1.01,
+     "unit": "%",
+     "quote": "lysine content increased from 0.43 ± 0.01% to 1.76 ± 0.03%, and leucine from 1.01 ± 0.01% to 2.12 ± 0.02% in WTM-f compared to those in CTR-f",
+     "sd": 0.01
+    }
+   ]
+  },
+  {
+   "id": "park-2025-insect/mealworm-composition",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 1, p. 183, column WTM-f",
+   "record": {
+    "strain_or_product": "Yedang 5-ho (KACC 19960, KACC 19961), grown on whole mealworms, Tenebrio molitor (WTM-f)",
+    "protein_method": "micro-Kjeldahl, AOAC",
+    "nitrogen_factor": "not stated"
+   },
+   "rows": [
+    {
+     "key": "moisture",
+     "value": 6.9,
+     "unit": "%",
+     "quote": "Moisture … WTM-f 6.9 ± 0.5",
+     "sd": 0.5
+    },
+    {
+     "key": "protein",
+     "value": 40.6,
+     "unit": "%",
+     "quote": "Crude protein … WTM-f 40.6 ± 0.2",
+     "sd": 0.2
+    },
+    {
+     "key": "fat",
+     "value": 3.2,
+     "unit": "%",
+     "quote": "Crude fat … WTM-f 3.2 ± 0.4",
+     "sd": 0.4
+    },
+    {
+     "key": "ash",
+     "value": 3.3,
+     "unit": "%",
+     "quote": "Crude ash … WTM-f 3.3 ± 0.0",
+     "sd": 0.0
+    },
+    {
+     "key": "fibre",
+     "value": 22.6,
+     "unit": "%",
+     "quote": "Dietary fiber … WTM-f 22.6 ± 1.5",
+     "sd": 1.5
+    },
+    {
+     "key": "carbohydrate",
+     "value": 46.0,
+     "unit": "%",
+     "quote": "Carbohydrate … WTM-f 46.0 ± 1.2",
+     "sd": 1.2
+    }
+   ]
+  },
+  {
+   "id": "park-2025-insect/mealworm-amino-acids",
+   "kind": "amino_acids",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Abstract, p. 180, the values for WTM-f; the other amino acids are only in a graph",
+   "record": {
+    "strain_or_product": "Yedang 5-ho (KACC 19960, KACC 19961), grown on whole mealworms, Tenebrio molitor (WTM-f)",
+    "hydrolysis_method": "4 N HCl, 110 °C, 24 h, under nitrogen"
+   },
+   "rows": [
+    {
+     "key": "lysine",
+     "value": 1.76,
+     "unit": "%",
+     "quote": "lysine content increased from 0.43 ± 0.01% to 1.76 ± 0.03%, and leucine from 1.01 ± 0.01% to 2.12 ± 0.02% in WTM-f compared to those in CTR-f",
+     "sd": 0.03
+    },
+    {
+     "key": "leucine",
+     "value": 2.12,
+     "unit": "%",
+     "quote": "lysine content increased from 0.43 ± 0.01% to 1.76 ± 0.03%, and leucine from 1.01 ± 0.01% to 2.12 ± 0.02% in WTM-f compared to those in CTR-f",
+     "sd": 0.02
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "park-2025-insect/strain-yedang",
+   "field": "strain",
+   "value": "Yedang 5-ho, KACC 19960 and KACC 19961",
+   "record": {
+    "collection": "Korean Agricultural Culture Collection (KACC)",
+    "number": "KACC 19960, KACC 19961",
+    "used_for": "Growing fruiting bodies on brown rice and on mealworms"
+   },
+   "quote": "The C. militaris strain used for inoculation was Yedang 5-ho (KACC 19960, KACC 19961), obtained from the Korean Agricultural Culture Collection (KACC).",
+   "locator": "p. 182, Inoculation"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "The “mycelia” samples (CTR-m, TMP-m, WTM-m), 5.8 to 71.5% protein",
+   "why": "They are the whole cultivation medium left after the fruiting bodies were cut off, so they are mostly rice or mealworm"
+  },
+  {
+   "what": "TMP-f, fruiting bodies on rice with 2% mealworm powder, 29.6 ± 11.2% protein",
+   "why": "Two samples that differ by about as much as the effect; the value says little"
+  },
+  {
+   "what": "Amino acids other than lysine and leucine, and all minerals",
+   "why": "Shown only in graphs"
+  }
+ ]
+}

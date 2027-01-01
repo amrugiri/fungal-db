@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "terp-2025",
+    "kind": "journal",
+    "authors": "Terp M, Nyitrai M, Rusbjerg-Weberskov CE, Sondergaard TE, Lübeck M",
+    "year": 2025,
+    "title": "Gapless near Telomer-to-Telomer Assembly of Neurospora intermedia, Aspergillus oryzae, and Trichoderma asperellum from Nanopore Simplex Reads",
+    "venue": "Journal of Fungi 11: 701",
+    "doi": "10.3390/jof11100701",
+    "url": "https://doi.org/10.3390/jof11100701",
+    "access": "full_text",
+    "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12565556/",
+    "funding": "Novo Nordisk Foundation"
+  },
+  "sets": [],
+  "facts": [
+    {
+      "id": "terp-2025/strain",
+      "field": "strain",
+      "value": "NRRL 2884 (ATCC 36935), isolated from oncom in Indonesia and supplied as N. sitophila; its DNA shows that it is N. intermedia",
+      "record": {
+        "collection": "ATCC; NRRL",
+        "number": "ATCC 36935 = NRRL 2884",
+        "used_for": "Genome sequencing"
+      },
+      "quote": "Neurospora sitophila (NRRL 2884) was acquired from ATCC® (36935™) and was isolated from Oncom, Indonesia. … The acquired strain of Neurospora sitophila will be denominated as Neurospora intermedia NRRL 2884, as it was incorrectly identified when acquired from the strain collection in 2022. Revisiting the collection in 2025, it is stated that “The DNA sequences indicate that this strain is phylogenetically closer to N. intermedia than N. sitophila”, which also is confirmed in this study.",
+      "locator": "Materials and methods, fungal strains"
+    }
+  ],
+  "rejected": []
+}

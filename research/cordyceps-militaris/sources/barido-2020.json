@@ -1,0 +1,37 @@
+{
+ "source": {
+  "id": "barido-2020",
+  "kind": "journal",
+  "authors": "Barido FH, Jang A, Pak JI, Kim DY, Lee SK",
+  "year": 2020,
+  "title": "Investigation of Taste-Related Compounds and Antioxidative Profiles of Retorted Samgyetang Made from Fresh and Dried Cordyceps militaris Mushrooms",
+  "venue": "Food Science of Animal Resources 40(5):772-784",
+  "doi": "10.5851/kosfa.2020.e53",
+  "url": "https://doi.org/10.5851/kosfa.2020.e53",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7492179/fullTextXML",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "barido-2020/chicken-soup",
+   "field": "analogue_study",
+   "value": "Adding 2% or 3% of the mushroom to retorted ginseng chicken soup (samgyetang) made the chicken more tender",
+   "record": {
+    "product_type": "Retorted ginseng chicken soup (samgyetang)",
+    "form_used": "Fresh or dried fruiting body",
+    "inclusion_level": "0, 1, 2 or 3% of the broth volume (w/v)",
+    "main_result": "Lower shear force of breast and thigh at 2% and 3% than at 0% and 1%"
+   },
+   "quote": "Both breast and thigh meat with the addition of C. militaris mushrooms at levels of 2% and 3% in fresh and dried conditions contributed to a lower shear force value compared to the control and 1% treatments.",
+   "locator": "Results, text on shear force; levels in Materials and Methods"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Nutrition, texture and taste tables",
+   "why": "They measure chicken and broth, not the mushroom"
+  }
+ ]
+}

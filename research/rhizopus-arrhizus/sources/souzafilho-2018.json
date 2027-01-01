@@ -1,0 +1,59 @@
+{
+ "source": {
+  "id": "souzafilho-2018",
+  "kind": "journal",
+  "authors": "Souza Filho PF, Nair RB, Andersson D, Lennartsson PR, Taherzadeh MJ",
+  "year": 2018,
+  "title": "Vegan-mycoprotein concentrate from pea-processing industry byproduct using edible filamentous fungi",
+  "venue": "Fungal Biology and Biotechnology 5, 5",
+  "doi": "10.1186/s40694-018-0050-9",
+  "url": "https://doi.org/10.1186/s40694-018-0050-9",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5880086/fullTextXML",
+  "funding": "Swedish Research Council FORMAS; CAPES (Brazil)"
+ },
+ "sets": [
+  {
+   "id": "souzafilho-2018/pea-dry",
+   "kind": "composition",
+   "material": "mycelium",
+   "basis": "dry_weight",
+   "locator": "Table 2, block Without α-amylase, row R. oryzae",
+   "record": {
+    "strain_or_product": "R. oryzae CCUG 61147 (name as printed), shake flask, 36 h at 35 °C on 2% pea-processing by-product, no enzyme added",
+    "protein_method": "Kjeldahl",
+    "nitrogen_factor": "6.25"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 50.03,
+     "unit": "%",
+     "quote": "Without α-amylase … R. oryzae | 50.03 | 0.09"
+    }
+   ]
+  },
+  {
+   "id": "souzafilho-2018/pea-enzyme-dry",
+   "kind": "composition",
+   "material": "mycelium",
+   "basis": "dry_weight",
+   "locator": "Table 2, block With α-amylase, row R. oryzae",
+   "record": {
+    "strain_or_product": "R. oryzae CCUG 61147 (name as printed), shake flask, 36 h at 35 °C on 2% pea-processing by-product with α-amylase added",
+    "protein_method": "Kjeldahl",
+    "nitrogen_factor": "6.25"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 54.79,
+     "unit": "%",
+     "quote": "With α-amylase … R. oryzae | 54.79 | 0.11"
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "rejected": []
+}

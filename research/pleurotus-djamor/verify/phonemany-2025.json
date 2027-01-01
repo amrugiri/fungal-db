@@ -1,0 +1,30 @@
+{
+  "reader": "verifier (blind second reading)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12122881/fullTextXML",
+  "sets": {
+    "phonemany-2025/composition": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "P. djamor var. fuscopruinosus basidiomata cultivated in rubber sawdust",
+        "protein_method": "Kjeldahl",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": {
+        "protein": {
+          "value": 25.0,
+          "unit": "g of/100 g DW",
+          "sd": 1.5,
+          "quote": "Protein (g of/100 g DW) | 25.00 ± 1.5"
+        },
+        "fat": {
+          "value": 2.07,
+          "unit": "g/100 g DW",
+          "sd": 0.5,
+          "quote": "Fat (g/100 g DW) | 2.07 ± 0.5"
+        }
+      }
+    }
+  },
+  "facts": {}
+}

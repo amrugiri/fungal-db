@@ -1,0 +1,36 @@
+{
+ "source": {
+  "id": "atcc-9950",
+  "kind": "catalogue",
+  "authors": "ATCC",
+  "year": 2027,
+  "title": "Williopsis jadinii (Sartory et al.) Wang et al., ATCC 9950",
+  "venue": "ATCC online catalogue, read 2027-01-01",
+  "doi": null,
+  "url": "https://www.atcc.org/products/9950",
+  "access": "full_text",
+  "read_at": "https://www.atcc.org/products/9950",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "atcc-9950/strain",
+   "field": "strain",
+   "value": "ATCC 9950 (= NRRL Y-900, CBS 5609, DSM 2361, NBRC 0988, NCYC 707), sold as Williopsis jadinii; not the type strain",
+   "record": {
+    "collection": "ATCC",
+    "number": "ATCC 9950",
+    "used_for": "bioremediation, quality control, food production research"
+   },
+   "quote": "Strain designation NRRL Y-900 [CBS 5609, CCRC 20325, DSM 2361, IFO 0988, NBRC 0988, NCYC 707, NRCC 2721, VTT C-78085] Type strain No … Former name Cyberlindnera jadinii (Sartory et al.) Minter Candida utilis (Henneberg) Lodder et Kreger-van Rij Applications Bioremediation Quality control Food production research",
+   "locator": "Product details"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "DSM 2361 marked (T) in the DSMZ catalogue",
+   "why": "ATCC says the same strain is not the type strain, and the Canadian assessment names ATCC 18201 as the type."
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "source": {
+  "id": "gbif-2526599",
+  "kind": "taxonomy_db",
+  "authors": "GBIF Secretariat",
+  "year": 2023,
+  "title": "Pleurotus djamor (Rumph. ex Fr.) Boedijn, GBIF Backbone Taxonomy",
+  "venue": "GBIF species record 2526599, interpreted 2023-08-22",
+  "doi": null,
+  "url": "https://www.gbif.org/species/2526599",
+  "access": "full_text",
+  "read_at": "https://api.gbif.org/v1/species/2526599",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "gbif-2526599/name",
+   "field": "accepted_name",
+   "value": "Pleurotus djamor (Rumph. ex Fr.) Boedijn",
+   "record": {
+    "authority": "(Rumph. ex Fr.) Boedijn"
+   },
+   "quote": "\"scientificName\":\"Pleurotus djamor (Rumph. ex Fr.) Boedijn\"",
+   "locator": "Fields scientificName, authorship and taxonomicStatus"
+  },
+  {
+   "id": "gbif-2526599/basionym",
+   "field": "synonym",
+   "value": "Agaricus djamor Rumph. ex Fr., the basionym",
+   "record": {},
+   "quote": "\"basionym\":\"Agaricus djamor Rumph. ex Fr.\"",
+   "locator": "Field basionym"
+  },
+  {
+   "id": "gbif-2526599/common-name",
+   "field": "common_name",
+   "value": "Pink oyster mushroom",
+   "record": {},
+   "quote": "\"vernacularName\":\"Pink Oyster Mushroom\"",
+   "locator": "Field vernacularName"
+  },
+  {
+   "id": "gbif-2526599/kingdom",
+   "field": "lineage",
+   "value": "Fungi",
+   "record": {
+    "rank": "kingdom"
+   },
+   "quote": "\"kingdom\":\"Fungi\"",
+   "locator": "Field kingdom"
+  },
+  {
+   "id": "gbif-2526599/phylum",
+   "field": "lineage",
+   "value": "Basidiomycota",
+   "record": {
+    "rank": "phylum"
+   },
+   "quote": "\"phylum\":\"Basidiomycota\"",
+   "locator": "Field phylum"
+  },
+  {
+   "id": "gbif-2526599/class",
+   "field": "lineage",
+   "value": "Agaricomycetes",
+   "record": {
+    "rank": "class"
+   },
+   "quote": "\"class\":\"Agaricomycetes\"",
+   "locator": "Field class"
+  },
+  {
+   "id": "gbif-2526599/order",
+   "field": "lineage",
+   "value": "Agaricales",
+   "record": {
+    "rank": "order"
+   },
+   "quote": "\"order\":\"Agaricales\"",
+   "locator": "Field order"
+  },
+  {
+   "id": "gbif-2526599/family",
+   "field": "lineage",
+   "value": "Pleurotaceae",
+   "record": {
+    "rank": "family"
+   },
+   "quote": "\"family\":\"Pleurotaceae\"",
+   "locator": "Field family"
+  },
+  {
+   "id": "gbif-2526599/genus",
+   "field": "lineage",
+   "value": "Pleurotus",
+   "record": {
+    "rank": "genus"
+   },
+   "quote": "\"genus\":\"Pleurotus\"",
+   "locator": "Field genus"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "P. flabellatus and P. eous as synonyms",
+   "why": "GBIF lists both as accepted names of their own (records 2526509 and 3329733)"
+  }
+ ]
+}

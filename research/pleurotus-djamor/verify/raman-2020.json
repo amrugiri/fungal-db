@@ -1,0 +1,325 @@
+{
+  "reader": "verifier (blind second reading)",
+  "read_at": "https://koreascience.or.kr/article/JAKO202028959352853.pdf",
+  "sets": {
+    "raman-2020/composition-basidiomata": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "P. djamor var. roseus basidiomata, grown on paddy straw, dried at 60°C",
+        "protein_method": "Bradford (1976)",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "protein": {
+          "value": 35.5,
+          "unit": "g/100g of dry powder",
+          "sd": 1.78,
+          "quote": "Protein | 35.50 1.78"
+        },
+        "carbohydrate": {
+          "value": 44.75,
+          "unit": "g/100g of dry powder",
+          "sd": 2.02,
+          "quote": "Carbohydrate | 44.75 2.02"
+        },
+        "fat": {
+          "value": 1.72,
+          "unit": "g/100g of dry powder",
+          "sd": 0.03,
+          "quote": "Fat | 1.72 0.03"
+        },
+        "ash": {
+          "value": 5.9,
+          "unit": "g/100g of dry powder",
+          "sd": 0.05,
+          "quote": "Total ash | 5.90 0.05"
+        },
+        "riboflavin": {
+          "value": 2.82,
+          "unit": "mg/100g of dry powder",
+          "sd": 0.03,
+          "quote": "Riboflavin | 2.82 0.03"
+        }
+      }
+    },
+    "raman-2020/composition-mycelia": {
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "P. djamor var. roseus mycelia, grown in potato dextrose broth for 18 days, dried at 60°C",
+        "protein_method": "Bradford (1976)",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "protein": {
+          "value": 33.3,
+          "unit": "g/100g of dry powder",
+          "sd": 1.51,
+          "quote": "Protein | 33.30 1.51"
+        },
+        "carbohydrate": {
+          "value": 48.9,
+          "unit": "g/100g of dry powder",
+          "sd": 2.02,
+          "quote": "Carbohydrate | 48.90 2.02"
+        },
+        "fat": {
+          "value": 1.53,
+          "unit": "g/100g of dry powder",
+          "sd": 0.02,
+          "quote": "Fat | 1.53 0.02"
+        },
+        "ash": {
+          "value": 4.03,
+          "unit": "g/100g of dry powder",
+          "sd": 0.03,
+          "quote": "Total ash | 4.03 0.03"
+        },
+        "riboflavin": {
+          "value": 0.31,
+          "unit": "mg/100g of dry powder",
+          "sd": 0.01,
+          "quote": "Riboflavin | 0.31 0.01"
+        }
+      }
+    },
+    "raman-2020/amino-acids-basidiomata": {
+      "material": "fruiting_body",
+      "basis": "per_100g_protein",
+      "record": {
+        "strain_or_product": "P. djamor var. roseus basidiomata, grown on paddy straw, dried at 60°C",
+        "hydrolysis_method": "not stated (according to Bach et al., 2017; reverse-phase HPLC)"
+      },
+      "rows": {
+        "threonine": {
+          "value": 5.29,
+          "unit": "g/100 g proteins",
+          "sd": 0.01,
+          "quote": "Threonine | 5.29 0.01"
+        },
+        "valine": {
+          "value": 4.3,
+          "unit": "g/100 g proteins",
+          "sd": 0.01,
+          "quote": "Valine | 4.30 0.01"
+        },
+        "methionine": {
+          "value": 7.65,
+          "unit": "g/100 g proteins",
+          "sd": 0.01,
+          "quote": "Methionine | 7.65 0.01"
+        },
+        "isoleucine": {
+          "value": 1.39,
+          "unit": "g/100 g proteins",
+          "sd": 0.005,
+          "quote": "Isoleucine | 1.39 0.005"
+        },
+        "leucine": {
+          "value": 3.66,
+          "unit": "g/100 g proteins",
+          "sd": 0.002,
+          "quote": "Leucine | 3.66 0.002"
+        },
+        "phenylalanine": {
+          "value": 3.96,
+          "unit": "g/100 g proteins",
+          "sd": 0.006,
+          "quote": "Phenylalanine | 3.96 0.006"
+        },
+        "histidine": {
+          "value": 3.21,
+          "unit": "g/100 g proteins",
+          "sd": 0.006,
+          "quote": "Histidine | 3.21 0.006"
+        },
+        "lysine": {
+          "value": 4.02,
+          "unit": "g/100 g proteins",
+          "sd": 0.015,
+          "quote": "Lysine | 4.02 0.015"
+        },
+        "arginine": {
+          "value": 9.94,
+          "unit": "g/100 g proteins",
+          "sd": 0.005,
+          "quote": "Arginine | 9.94 0.005"
+        },
+        "tryptophan": {
+          "value": 1.32,
+          "unit": "g/100 g proteins",
+          "sd": 0.01,
+          "quote": "Tryptophan | 1.32 0.01"
+        },
+        "aspartic_acid": {
+          "value": 7.06,
+          "unit": "g/100 g proteins",
+          "sd": 0.006,
+          "quote": "Aspartate | 7.06 0.006"
+        },
+        "serine": {
+          "value": 8.86,
+          "unit": "g/100 g proteins",
+          "sd": 0.005,
+          "quote": "Serine | 8.86 0.005"
+        },
+        "glutamic_acid": {
+          "value": 9.61,
+          "unit": "g/100 g proteins",
+          "sd": 0.005,
+          "quote": "Glutamate | 9.61 0.005"
+        },
+        "proline": {
+          "value": 1.54,
+          "unit": "g/100 g proteins",
+          "sd": 0.01,
+          "quote": "Proline | 1.54 0.01"
+        },
+        "glycine": {
+          "value": 15.98,
+          "unit": "g/100 g proteins",
+          "sd": 0.01,
+          "quote": "Glycine | 15.98 0.01"
+        },
+        "alanine": {
+          "value": 5.65,
+          "unit": "g/100 g proteins",
+          "sd": 0.005,
+          "quote": "Alanine | 5.65 0.005"
+        },
+        "cysteine": {
+          "value": 0.92,
+          "unit": "g/100 g proteins",
+          "sd": 0.015,
+          "quote": "Cysteine | 0.92 0.015"
+        },
+        "tyrosine": {
+          "value": 7.11,
+          "unit": "g/100 g proteins",
+          "sd": 0.01,
+          "quote": "Tyrosine | 7.11 0.01"
+        }
+      }
+    },
+    "raman-2020/amino-acids-mycelia": {
+      "material": "mycelium",
+      "basis": "per_100g_protein",
+      "record": {
+        "strain_or_product": "P. djamor var. roseus mycelia, grown in potato dextrose broth for 18 days, dried at 60°C",
+        "hydrolysis_method": "not stated (according to Bach et al., 2017; reverse-phase HPLC)"
+      },
+      "rows": {
+        "threonine": {
+          "value": 4.53,
+          "unit": "g/100 g proteins",
+          "sd": 0.02,
+          "quote": "Threonine | 4.53 0.02"
+        },
+        "valine": {
+          "value": 3.81,
+          "unit": "g/100 g proteins",
+          "sd": 0.01,
+          "quote": "Valine | 3.81 0.01"
+        },
+        "methionine": {
+          "value": 7.65,
+          "unit": "g/100 g proteins",
+          "sd": 0.005,
+          "quote": "Methionine | 7.65 0.005"
+        },
+        "isoleucine": {
+          "value": 1.18,
+          "unit": "g/100 g proteins",
+          "sd": 0.005,
+          "quote": "Isoleucine | 1.18 0.005"
+        },
+        "leucine": {
+          "value": 3.51,
+          "unit": "g/100 g proteins",
+          "sd": 0.01,
+          "quote": "Leucine | 3.51 0.01"
+        },
+        "phenylalanine": {
+          "value": 3.15,
+          "unit": "g/100 g proteins",
+          "sd": 0.01,
+          "quote": "Phenylalanine | 3.15 0.01"
+        },
+        "histidine": {
+          "value": 2.68,
+          "unit": "g/100 g proteins",
+          "sd": 0.01,
+          "quote": "Histidine | 2.68 0.01"
+        },
+        "lysine": {
+          "value": 5.47,
+          "unit": "g/100 g proteins",
+          "sd": 0.006,
+          "quote": "Lysine | 5.47 0.006"
+        },
+        "arginine": {
+          "value": 9.13,
+          "unit": "g/100 g proteins",
+          "sd": 0.008,
+          "quote": "Arginine | 9.13 0.008"
+        },
+        "tryptophan": {
+          "value": 1.18,
+          "unit": "g/100 g proteins",
+          "sd": 0.01,
+          "quote": "Tryptophan | 1.18 0.01"
+        },
+        "aspartic_acid": {
+          "value": 8.44,
+          "unit": "g/100 g proteins",
+          "sd": 0.005,
+          "quote": "Aspartate | 8.44 0.005"
+        },
+        "serine": {
+          "value": 10.77,
+          "unit": "g/100 g proteins",
+          "sd": 0.005,
+          "quote": "Serine | 10.77 0.005"
+        },
+        "glutamic_acid": {
+          "value": 11.91,
+          "unit": "g/100 g proteins",
+          "sd": 0.01,
+          "quote": "Glutamate | 11.91 0.01"
+        },
+        "proline": {
+          "value": 0.86,
+          "unit": "g/100 g proteins",
+          "sd": 0.002,
+          "quote": "Proline | 0.86 0.002"
+        },
+        "glycine": {
+          "value": 6.32,
+          "unit": "g/100 g proteins",
+          "sd": 0.01,
+          "quote": "Glycine | 6.32 0.01"
+        },
+        "alanine": {
+          "value": 9.53,
+          "unit": "g/100 g proteins",
+          "sd": 0.003,
+          "quote": "Alanine | 9.53 0.003"
+        },
+        "cysteine": {
+          "value": 0.85,
+          "unit": "g/100 g proteins",
+          "sd": 0.005,
+          "quote": "Cysteine | 0.85 0.005"
+        },
+        "tyrosine": {
+          "value": 8.91,
+          "unit": "g/100 g proteins",
+          "sd": 0.01,
+          "quote": "Tyrosine | 8.91 0.01"
+        }
+      }
+    }
+  },
+  "facts": {}
+}

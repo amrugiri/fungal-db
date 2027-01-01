@@ -1,0 +1,321 @@
+{
+ "source": {
+  "id": "quan-2023",
+  "kind": "journal",
+  "authors": "Quan TH, Tram GPN, Yen TT, Tien NP, Kaewthong P, Karnjanapratum S",
+  "year": 2023,
+  "title": "The effect of golden oyster mushroom (Pleurotus citrinopileatus) powder on the physiochemical, antioxidative, and sensory properties of noodles",
+  "venue": "Acta Scientiarum Polonorum Technologia Alimentaria 22(3): 351-360",
+  "doi": "10.17306/J.AFS.2023.1160",
+  "url": "https://doi.org/10.17306/J.AFS.2023.1160",
+  "access": "full_text",
+  "read_at": "https://www.food.actapol.net/volume22/issue3/9_3_2023.pdf",
+  "funding": null
+ },
+ "sets": [
+  {
+   "id": "quan-2023/powder",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 2, rows marked \"d.b.\"",
+   "record": {
+    "strain_or_product": "P. citrinopileatus grown at Vinh Long University, dried at 55 °C and ground to powder",
+    "protein_method": "Kjeldahl, AOAC",
+    "nitrogen_factor": "not stated",
+    "note": "The text on page 357 gives 24.64% for the same powder"
+   },
+   "rows": [
+    {
+     "key": "ash",
+     "value": 5.3,
+     "unit": "%",
+     "sd": 0.12,
+     "quote": "Ash content, %, d.b. 5.30 ±0.12"
+    },
+    {
+     "key": "protein",
+     "value": 24.02,
+     "unit": "%",
+     "sd": 0.05,
+     "quote": "Protein content, %, d.b. 24.02 ±0.05"
+    }
+   ]
+  },
+  {
+   "id": "quan-2023/control-panel",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 5, row B0",
+   "record": {
+    "preparation": "control, no mushroom: wheat noodles with 70 g whole egg and 2 g salt per 100 g of flour and powder; cooked before tasting",
+    "panel_size": "40",
+    "panel_type": "panelists aged 20 to 35; training not stated",
+    "scale_min": "not stated",
+    "scale_max": "9",
+    "scale_words": "9-point hedonic scale; the results text reads 4 as mild dislike and 8 as like very much",
+    "comparison_samples": "noodles with 0, 5, 10 and 15% mushroom powder"
+   },
+   "rows": [
+    {
+     "key": "appearance",
+     "value": 8.0,
+     "unit": "points",
+     "sd": 1.05,
+     "quote": "B0 8.00a ±1.05 7.57a ±1.20 6.80a ±1.16 7.00a ±1.46 7.47a ±1.32 7.53a ±1.11"
+    },
+    {
+     "key": "colour",
+     "value": 7.57,
+     "unit": "points",
+     "sd": 1.2,
+     "quote": "B0 8.00a ±1.05 7.57a ±1.20 6.80a ±1.16 7.00a ±1.46 7.47a ±1.32 7.53a ±1.11"
+    },
+    {
+     "key": "flavour",
+     "value": 6.8,
+     "unit": "points",
+     "sd": 1.16,
+     "quote": "B0 8.00a ±1.05 7.57a ±1.20 6.80a ±1.16 7.00a ±1.46 7.47a ±1.32 7.53a ±1.11"
+    },
+    {
+     "key": "taste",
+     "value": 7.0,
+     "unit": "points",
+     "sd": 1.46,
+     "quote": "B0 8.00a ±1.05 7.57a ±1.20 6.80a ±1.16 7.00a ±1.46 7.47a ±1.32 7.53a ±1.11"
+    },
+    {
+     "key": "texture",
+     "value": 7.47,
+     "unit": "points",
+     "sd": 1.32,
+     "quote": "B0 8.00a ±1.05 7.57a ±1.20 6.80a ±1.16 7.00a ±1.46 7.47a ±1.32 7.53a ±1.11"
+    },
+    {
+     "key": "overall_appeal",
+     "value": 7.53,
+     "unit": "points",
+     "sd": 1.11,
+     "quote": "B0 8.00a ±1.05 7.57a ±1.20 6.80a ±1.16 7.00a ±1.46 7.47a ±1.32 7.53a ±1.11"
+    }
+   ]
+  },
+  {
+   "id": "quan-2023/p10-panel",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 5, row GOMP2",
+   "record": {
+    "preparation": "10% of the flour replaced by dried golden oyster powder: wheat noodles with 70 g whole egg and 2 g salt per 100 g of flour and powder; cooked before tasting",
+    "panel_size": "40",
+    "panel_type": "panelists aged 20 to 35; training not stated",
+    "scale_min": "not stated",
+    "scale_max": "9",
+    "scale_words": "9-point hedonic scale; the results text reads 4 as mild dislike and 8 as like very much",
+    "comparison_samples": "noodles with 0, 5, 10 and 15% mushroom powder"
+   },
+   "rows": [
+    {
+     "key": "appearance",
+     "value": 5.63,
+     "unit": "points",
+     "sd": 1.27,
+     "quote": "GOMP2 5.63a ±1.27 7.60a ±1.00 8.33a ±1.24 7.27a ±1.44 7.60a ±1.40 6.43a ±1.31"
+    },
+    {
+     "key": "colour",
+     "value": 7.6,
+     "unit": "points",
+     "sd": 1.0,
+     "quote": "GOMP2 5.63a ±1.27 7.60a ±1.00 8.33a ±1.24 7.27a ±1.44 7.60a ±1.40 6.43a ±1.31"
+    },
+    {
+     "key": "flavour",
+     "value": 8.33,
+     "unit": "points",
+     "sd": 1.24,
+     "quote": "GOMP2 5.63a ±1.27 7.60a ±1.00 8.33a ±1.24 7.27a ±1.44 7.60a ±1.40 6.43a ±1.31"
+    },
+    {
+     "key": "taste",
+     "value": 7.27,
+     "unit": "points",
+     "sd": 1.44,
+     "quote": "GOMP2 5.63a ±1.27 7.60a ±1.00 8.33a ±1.24 7.27a ±1.44 7.60a ±1.40 6.43a ±1.31"
+    },
+    {
+     "key": "texture",
+     "value": 7.6,
+     "unit": "points",
+     "sd": 1.4,
+     "quote": "GOMP2 5.63a ±1.27 7.60a ±1.00 8.33a ±1.24 7.27a ±1.44 7.60a ±1.40 6.43a ±1.31"
+    },
+    {
+     "key": "overall_appeal",
+     "value": 6.43,
+     "unit": "points",
+     "sd": 1.31,
+     "quote": "GOMP2 5.63a ±1.27 7.60a ±1.00 8.33a ±1.24 7.27a ±1.44 7.60a ±1.40 6.43a ±1.31"
+    }
+   ]
+  },
+  {
+   "id": "quan-2023/p15-panel",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 5, row GOMP3",
+   "record": {
+    "preparation": "15% of the flour replaced by dried golden oyster powder: wheat noodles with 70 g whole egg and 2 g salt per 100 g of flour and powder; cooked before tasting",
+    "panel_size": "40",
+    "panel_type": "panelists aged 20 to 35; training not stated",
+    "scale_min": "not stated",
+    "scale_max": "9",
+    "scale_words": "9-point hedonic scale; the results text reads 4 as mild dislike and 8 as like very much",
+    "comparison_samples": "noodles with 0, 5, 10 and 15% mushroom powder"
+   },
+   "rows": [
+    {
+     "key": "appearance",
+     "value": 4.57,
+     "unit": "points",
+     "sd": 1.43,
+     "quote": "GOMP3 4.57b ±1.43 6.83b ±1.34 5.87a ±1.22 6.83a ±1.39 6.13b ±1.83 6.40b ±1.13"
+    },
+    {
+     "key": "colour",
+     "value": 6.83,
+     "unit": "points",
+     "sd": 1.34,
+     "quote": "GOMP3 4.57b ±1.43 6.83b ±1.34 5.87a ±1.22 6.83a ±1.39 6.13b ±1.83 6.40b ±1.13"
+    },
+    {
+     "key": "flavour",
+     "value": 5.87,
+     "unit": "points",
+     "sd": 1.22,
+     "quote": "GOMP3 4.57b ±1.43 6.83b ±1.34 5.87a ±1.22 6.83a ±1.39 6.13b ±1.83 6.40b ±1.13"
+    },
+    {
+     "key": "taste",
+     "value": 6.83,
+     "unit": "points",
+     "sd": 1.39,
+     "quote": "GOMP3 4.57b ±1.43 6.83b ±1.34 5.87a ±1.22 6.83a ±1.39 6.13b ±1.83 6.40b ±1.13"
+    },
+    {
+     "key": "texture",
+     "value": 6.13,
+     "unit": "points",
+     "sd": 1.83,
+     "quote": "GOMP3 4.57b ±1.43 6.83b ±1.34 5.87a ±1.22 6.83a ±1.39 6.13b ±1.83 6.40b ±1.13"
+    },
+    {
+     "key": "overall_appeal",
+     "value": 6.4,
+     "unit": "points",
+     "sd": 1.13,
+     "quote": "GOMP3 4.57b ±1.43 6.83b ±1.34 5.87a ±1.22 6.83a ±1.39 6.13b ±1.83 6.40b ±1.13"
+    }
+   ]
+  },
+  {
+   "id": "quan-2023/control-cut",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 3, row B0, cutting force",
+   "record": {
+    "preparation": "control, no mushroom: wheat noodles with 70 g whole egg and 2 g salt per 100 g of flour and powder; steamed 3 min and dried; whether cooked before cutting is not stated",
+    "instrument": "texture analyzer TMS Pro with Light Weight Blade Set, 1.2 mm blade",
+    "test_settings": "compression, 40 mm/min, displacement 10 mm, trigger force 50 N",
+    "comparison_samples": "noodles with 0, 5, 10 and 15% mushroom powder"
+   },
+   "rows": [
+    {
+     "key": "shear_force",
+     "value": 24.14,
+     "unit": "N",
+     "sd": 0.81,
+     "quote": "B0 95.14a ±0.69* –0.84d ±0.03 28.66b ±0.08 0.61a ±0.01 24.14a ±0.81"
+    }
+   ]
+  },
+  {
+   "id": "quan-2023/p10-cut",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 3, row GOMP2, cutting force",
+   "record": {
+    "preparation": "10% of the flour replaced by dried golden oyster powder: wheat noodles with 70 g whole egg and 2 g salt per 100 g of flour and powder; steamed 3 min and dried; whether cooked before cutting is not stated",
+    "instrument": "texture analyzer TMS Pro with Light Weight Blade Set, 1.2 mm blade",
+    "test_settings": "compression, 40 mm/min, displacement 10 mm, trigger force 50 N",
+    "comparison_samples": "noodles with 0, 5, 10 and 15% mushroom powder"
+   },
+   "rows": [
+    {
+     "key": "shear_force",
+     "value": 17.03,
+     "unit": "N",
+     "sd": 1.38,
+     "quote": "GOMP2 85.47b ±0.57 2.03b ±0.17 23.48c ±0.58 0.54b ±0.01 17.03b ±1.38"
+    }
+   ]
+  },
+  {
+   "id": "quan-2023/p15-cut",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 3, row GOMP3, cutting force",
+   "record": {
+    "preparation": "15% of the flour replaced by dried golden oyster powder: wheat noodles with 70 g whole egg and 2 g salt per 100 g of flour and powder; steamed 3 min and dried; whether cooked before cutting is not stated",
+    "instrument": "texture analyzer TMS Pro with Light Weight Blade Set, 1.2 mm blade",
+    "test_settings": "compression, 40 mm/min, displacement 10 mm, trigger force 50 N",
+    "comparison_samples": "noodles with 0, 5, 10 and 15% mushroom powder"
+   },
+   "rows": [
+    {
+     "key": "shear_force",
+     "value": 8.65,
+     "unit": "N",
+     "sd": 0.52,
+     "quote": "GOMP3 72.49c ±4.41 2.66a ±0.15 18.84d ±0.76 0.52b ±0.01 8.65c ±0.52"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "quan-2023/noodles",
+   "field": "analogue_study",
+   "value": "Wheat noodles with 5, 10 or 15% of the flour replaced by dried golden oyster powder",
+   "record": {
+    "product_type": "wheat and egg noodles",
+    "form_used": "dried mushroom powder",
+    "inclusion_level": "5, 10 or 15% of the flour",
+    "main_result": "Noodles with mushroom took less force to cut; at 15% the scores for appearance, colour, texture and overall appeal fell"
+   },
+   "quote": "supplementing wheat flour with GOMP equivalent to 5–15% of the total wheat flour weight. … However, a lower cutting force (N) was required to cut GOMP-enriched noodles compared to control noodles. … However, adding 15% GOMP caused decreases in the appearance, color, texture, and overall appeal scores (p < 0.05).",
+   "locator": "Abstract; p. 357, sensory section"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Protein of the noodles, 26.18 to 38.27%",
+   "why": "Impossible: replacing 15% of the flour with a powder of 24% protein cannot add 12 points of protein"
+  },
+  {
+   "what": "5% noodles",
+   "why": "Left out to keep the set small; the control and the higher doses are kept"
+  },
+  {
+   "what": "Moisture 5.29%",
+   "why": "Printed without a basis"
+  }
+ ]
+}

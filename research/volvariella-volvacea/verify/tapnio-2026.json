@@ -1,0 +1,301 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://so01.tci-thaijo.org/index.php/APST/article/download/278552/182899",
+  "sets": {
+    "tapnio-2026/sj": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "dry_weight",
+        "strain_or_product": "SJ, commercially cultivated isolate, San Jose City, Nueva Ecija; grown on banana leaves + 10 % rice bran",
+        "protein_method": "Kjeldahl",
+        "nitrogen_factor": "3.99"
+      },
+      "rows": {
+        "moisture": {
+          "value": 10.7,
+          "unit": "%",
+          "sd": 0.0,
+          "quote": "Moisture (%) | SJ: 10.7±0.00"
+        },
+        "ash": {
+          "value": 14.2,
+          "unit": "%",
+          "sd": 0.1,
+          "quote": "Ash (%) | SJ: 14.2±0.10"
+        },
+        "protein": {
+          "value": 29.7,
+          "unit": "%",
+          "sd": 0.2,
+          "quote": "Crude Protein (%) | SJ: 29.7±0.20"
+        },
+        "fat": {
+          "value": 0.4,
+          "unit": "%",
+          "sd": 0.05,
+          "quote": "Fat (%) | SJ: 0.4±0.05"
+        },
+        "fibre": {
+          "value": 14.5,
+          "unit": "%",
+          "sd": 0.26,
+          "quote": "Fiber (%) | SJ: 14.5±0.26"
+        },
+        "carbohydrate": {
+          "value": 44.9,
+          "unit": "%",
+          "sd": 0.2,
+          "quote": "Carbohydrate (%) | SJ: 44.9±0.20"
+        }
+      }
+    },
+    "tapnio-2026/tc": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "dry_weight",
+        "strain_or_product": "TC, commercially cultivated isolate, Tarlac City, Tarlac; grown on banana leaves + 10 % rice bran",
+        "protein_method": "Kjeldahl",
+        "nitrogen_factor": "3.99"
+      },
+      "rows": {
+        "moisture": {
+          "value": 16.9,
+          "unit": "%",
+          "sd": 0.05,
+          "quote": "Moisture (%) | TC: 16.9±0.05"
+        },
+        "ash": {
+          "value": 13.4,
+          "unit": "%",
+          "sd": 0.23,
+          "quote": "Ash (%) | TC: 13.4±0.23"
+        },
+        "protein": {
+          "value": 25.2,
+          "unit": "%",
+          "sd": 0.36,
+          "quote": "Crude Protein (%) | TC: 25.2±0.36"
+        },
+        "fat": {
+          "value": 0.7,
+          "unit": "%",
+          "sd": 0.05,
+          "quote": "Fat (%) | TC: 0.7±0.05"
+        },
+        "fibre": {
+          "value": 19.1,
+          "unit": "%",
+          "sd": 0.15,
+          "quote": "Fiber (%) | TC: 19.1±0.15"
+        },
+        "carbohydrate": {
+          "value": 43.8,
+          "unit": "%",
+          "sd": 0.45,
+          "quote": "Carbohydrate (%) | TC: 43.8±0.45"
+        }
+      }
+    },
+    "tapnio-2026/lu": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "dry_weight",
+        "strain_or_product": "LU, commercially cultivated isolate, Agoo, La Union; grown on banana leaves + 10 % rice bran",
+        "protein_method": "Kjeldahl",
+        "nitrogen_factor": "3.99"
+      },
+      "rows": {
+        "moisture": {
+          "value": 14.3,
+          "unit": "%",
+          "sd": 0.1,
+          "quote": "Moisture (%) | LU: 14.3±0.10"
+        },
+        "ash": {
+          "value": 12.2,
+          "unit": "%",
+          "sd": 0.05,
+          "quote": "Ash (%) | LU: 12.2±0.05"
+        },
+        "protein": {
+          "value": 24.0,
+          "unit": "%",
+          "sd": 0.11,
+          "quote": "Crude Protein (%) | LU: 24.0±0.11"
+        },
+        "fat": {
+          "value": 0.4,
+          "unit": "%",
+          "sd": 0.0,
+          "quote": "Fat (%) | LU: 0.4±0.00"
+        },
+        "fibre": {
+          "value": 10.4,
+          "unit": "%",
+          "sd": 0.25,
+          "quote": "Fiber (%) | LU: 10.4±0.25"
+        },
+        "carbohydrate": {
+          "value": 49.1,
+          "unit": "%",
+          "sd": 0.05,
+          "quote": "Carbohydrate (%) | LU: 49.1±0.05"
+        }
+      }
+    },
+    "tapnio-2026/vva": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "dry_weight",
+        "strain_or_product": "VVA, wild isolate, Brgy. Rang-ayan Muñoz, Nueva Ecija; grown on banana leaves + 10 % coconut water",
+        "protein_method": "Kjeldahl",
+        "nitrogen_factor": "3.99"
+      },
+      "rows": {
+        "moisture": {
+          "value": 13.5,
+          "unit": "%",
+          "sd": 0.0,
+          "quote": "Moisture (%) | VVA: 13.5±0.00"
+        },
+        "ash": {
+          "value": 13.0,
+          "unit": "%",
+          "sd": 0.0,
+          "quote": "Ash (%) | VVA: 13.0±0.00"
+        },
+        "protein": {
+          "value": 24.7,
+          "unit": "%",
+          "sd": 0.46,
+          "quote": "Crude Protein (%) | VVA: 24.7±0.46"
+        },
+        "fat": {
+          "value": 0.7,
+          "unit": "%",
+          "sd": 0.05,
+          "quote": "Fat (%) | VVA: 0.7±0.05"
+        },
+        "fibre": {
+          "value": 19.7,
+          "unit": "%",
+          "sd": 0.36,
+          "quote": "Fiber (%) | VVA: 19.7±0.36"
+        },
+        "carbohydrate": {
+          "value": 48.1,
+          "unit": "%",
+          "sd": 0.4,
+          "quote": "Carbohydrate (%) | VVA: 48.1±0.40"
+        }
+      }
+    },
+    "tapnio-2026/vvb": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "dry_weight",
+        "strain_or_product": "VVB, wild isolate, CLSU, Nueva Ecija; grown on banana leaves + 10 % coconut water",
+        "protein_method": "Kjeldahl",
+        "nitrogen_factor": "3.99"
+      },
+      "rows": {
+        "moisture": {
+          "value": 14.0,
+          "unit": "%",
+          "sd": 0.0,
+          "quote": "Moisture (%) | VVB: 14.0±0.00"
+        },
+        "ash": {
+          "value": 13.4,
+          "unit": "%",
+          "sd": 0.1,
+          "quote": "Ash (%) | VVB: 13.4±0.10"
+        },
+        "protein": {
+          "value": 23.8,
+          "unit": "%",
+          "sd": 0.23,
+          "quote": "Crude Protein (%) | VVB: 23.8±0.23"
+        },
+        "fat": {
+          "value": 0.4,
+          "unit": "%",
+          "sd": 0.05,
+          "quote": "Fat (%) | VVB: 0.4±0.05"
+        },
+        "fibre": {
+          "value": 18.5,
+          "unit": "%",
+          "sd": 0.15,
+          "quote": "Fiber (%) | VVB: 18.5±0.15"
+        },
+        "carbohydrate": {
+          "value": 48.3,
+          "unit": "%",
+          "sd": 0.32,
+          "quote": "Carbohydrate (%) | VVB: 48.3±0.32"
+        }
+      }
+    },
+    "tapnio-2026/sp": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "dry_weight",
+        "strain_or_product": "SP, wild isolate, San Mateo, Rizal; grown on banana leaves + 10 % rice bran",
+        "protein_method": "Kjeldahl",
+        "nitrogen_factor": "3.99"
+      },
+      "rows": {
+        "moisture": {
+          "value": 11.1,
+          "unit": "%",
+          "sd": 0.05,
+          "quote": "Moisture (%) | SP: 11.1±0.05"
+        },
+        "ash": {
+          "value": 13.7,
+          "unit": "%",
+          "sd": 0.0,
+          "quote": "Ash (%) | SP: 13.7±0.00"
+        },
+        "protein": {
+          "value": 28.4,
+          "unit": "%",
+          "sd": 0.2,
+          "quote": "Crude Protein (%) | SP: 28.4±0.20"
+        },
+        "fat": {
+          "value": 0.5,
+          "unit": "%",
+          "sd": 0.05,
+          "quote": "Fat (%) | SP: 0.5±0.05"
+        },
+        "fibre": {
+          "value": 15.7,
+          "unit": "%",
+          "sd": 0.15,
+          "quote": "Fiber (%) | SP: 15.7±0.15"
+        },
+        "carbohydrate": {
+          "value": 46.4,
+          "unit": "%",
+          "sd": 0.17,
+          "quote": "Carbohydrate (%) | SP: 46.4±0.17"
+        }
+      }
+    }
+  },
+  "facts": {}
+}

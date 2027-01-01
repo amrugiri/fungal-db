@@ -1,0 +1,430 @@
+{
+  "source": {
+    "id": "gmoser-2020",
+    "kind": "journal",
+    "authors": "Gmoser R, Fristedt R, Larsson K, Undeland I, Taherzadeh MJ, Lennartsson PR",
+    "year": 2020,
+    "title": "From stale bread and brewers spent grain to a new food source using edible filamentous fungi",
+    "venue": "Bioengineered 11: 582-598",
+    "doi": "10.1080/21655979.2020.1768694",
+    "url": "https://doi.org/10.1080/21655979.2020.1768694",
+    "access": "full_text",
+    "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8291841/",
+    "funding": "Swedish Agency for Economic and Regional Growth, through the European Regional Development Fund; the bread and the brewers' spent grain were given by companies"
+  },
+  "sets": [
+    {
+      "id": "gmoser-2020/fermented-bread",
+      "kind": "composition",
+      "material": "test_product",
+      "basis": "dry_weight",
+      "locator": "Table 1, column \"Fungal product 100% stale sourdough bread\"",
+      "record": {
+        "strain_or_product": "Stale sourdough bread fermented for 6 days with N. intermedia CBS 131.92; bread and fungus together",
+        "protein_method": "no protein row in Table 1; the paper uses total amino acids, which are in their own set, as the protein content",
+        "nitrogen_factor": "5.64 in Table 1, which has no protein row; section 3.4 uses it to turn 5.5% nitrogen into 31.1% protein"
+      },
+      "rows": [
+        {
+          "key": "fat",
+          "value": 10.5,
+          "unit": "%",
+          "sd": 1.3,
+          "quote": "Lipids | Fungal product 10.5 ± 1.3"
+        },
+        {
+          "key": "fibre",
+          "value": 22.0,
+          "unit": "%",
+          "sd": 1.0,
+          "quote": "Total dietary fiber | Fungal product 22.0 ± 1.0"
+        },
+        {
+          "key": "starch",
+          "value": 8.5,
+          "unit": "%",
+          "sd": 0.1,
+          "quote": "Of which starch | Fungal product 8.5 ± 0.1"
+        },
+        {
+          "key": "ash",
+          "value": 7.3,
+          "unit": "%",
+          "sd": 0.1,
+          "quote": "Ash | Fungal product 7.3 ± 0.1"
+        },
+        {
+          "key": "iron",
+          "value": 52.17,
+          "unit": "µg/g",
+          "sd": 2.79,
+          "quote": "Fe | Fungal product 52.17 ± 2.79"
+        },
+        {
+          "key": "zinc",
+          "value": 34.12,
+          "unit": "µg/g",
+          "sd": 1.56,
+          "quote": "Zn | Fungal product 34.12 ± 1.56"
+        },
+        {
+          "key": "vitamin_d2",
+          "value": 0.89,
+          "unit": "µg/g",
+          "sd": 0.11,
+          "quote": "D2 | Fungal product 0.89 ± 0.11"
+        }
+      ]
+    },
+    {
+      "id": "gmoser-2020/bread-before",
+      "kind": "composition",
+      "material": "test_product",
+      "basis": "dry_weight",
+      "locator": "Table 1, column \"Stale sourdough bread\"",
+      "record": {
+        "strain_or_product": "Comparison sample: the same stale sourdough bread before fermentation, no fungus",
+        "protein_method": "no protein row in Table 1; the paper uses total amino acids as the protein content",
+        "nitrogen_factor": "5.3 in Table 1, which has no protein row"
+      },
+      "rows": [
+        {
+          "key": "fat",
+          "value": 2.4,
+          "unit": "%",
+          "sd": 0.2,
+          "quote": "Lipids | Stale sourdough bread 2.4 ± 0.2"
+        },
+        {
+          "key": "fibre",
+          "value": 3.8,
+          "unit": "%",
+          "sd": 1.2,
+          "quote": "Total dietary fiber | Stale sourdough bread 3.8 ± 1.2"
+        },
+        {
+          "key": "starch",
+          "value": 65.1,
+          "unit": "%",
+          "sd": 0.2,
+          "quote": "Of which starch | Stale sourdough bread 65.1 ± 0.2"
+        },
+        {
+          "key": "ash",
+          "value": 3.2,
+          "unit": "%",
+          "sd": 0.1,
+          "quote": "Ash | Stale sourdough bread 3.2 ± 0.1"
+        },
+        {
+          "key": "iron",
+          "value": 28.36,
+          "unit": "µg/g",
+          "sd": 0.63,
+          "quote": "Fe | Stale sourdough bread 28.36 ± 0.63"
+        },
+        {
+          "key": "zinc",
+          "value": 11.95,
+          "unit": "µg/g",
+          "sd": 0.44,
+          "quote": "Zn | Stale sourdough bread 11.95 ± 0.44"
+        },
+        {
+          "key": "vitamin_d2",
+          "value": 0.02,
+          "unit": "µg/g",
+          "sd": 0.0,
+          "quote": "D2 | Stale sourdough bread 0.02 ± 0.00"
+        }
+      ]
+    },
+    {
+      "id": "gmoser-2020/fermented-bread-amino",
+      "kind": "amino_acids",
+      "material": "test_product",
+      "basis": "dry_weight",
+      "locator": "Table 2, \"g AA/100 g sample\", column After",
+      "record": {
+        "strain_or_product": "Stale sourdough bread fermented for 6 days with N. intermedia CBS 131.92; bread and fungus together",
+        "hydrolysis_method": "not stated; the paper cites an earlier method. Amounts are counted without the water lost when amino acids join into protein; tryptophan was not analyzed"
+      },
+      "rows": [
+        {
+          "key": "glycine",
+          "value": 0.8,
+          "unit": "g/100 g",
+          "sd": 0.1,
+          "quote": "Glycine | After 0.8 ± 0.1"
+        },
+        {
+          "key": "alanine",
+          "value": 1.2,
+          "unit": "g/100 g",
+          "sd": 0.1,
+          "quote": "Alanine | After 1.2 ± 0.1"
+        },
+        {
+          "key": "serine",
+          "value": 1.2,
+          "unit": "g/100 g",
+          "sd": 0.1,
+          "quote": "Serine | After 1.2 ± 0.1"
+        },
+        {
+          "key": "proline",
+          "value": 1.1,
+          "unit": "g/100 g",
+          "sd": 0.1,
+          "quote": "Proline | After 1.1 ± 0.1"
+        },
+        {
+          "key": "valine",
+          "value": 1.2,
+          "unit": "g/100 g",
+          "sd": 0.1,
+          "quote": "Valine | After 1.2 ± 0.1"
+        },
+        {
+          "key": "threonine",
+          "value": 1.3,
+          "unit": "g/100 g",
+          "sd": 0.1,
+          "quote": "Threonine | After 1.3 ± 0.1"
+        },
+        {
+          "key": "isoleucine",
+          "value": 1.1,
+          "unit": "g/100 g",
+          "sd": 0.0,
+          "quote": "Isoleucine | After 1.1 ± 0.0"
+        },
+        {
+          "key": "leucine",
+          "value": 1.7,
+          "unit": "g/100 g",
+          "sd": 0.1,
+          "quote": "Leucine | After 1.7 ± 0.1"
+        },
+        {
+          "key": "aspartic_acid",
+          "value": 2.3,
+          "unit": "g/100 g",
+          "sd": 0.1,
+          "quote": "Aspartic | After 2.3 ± 0.1"
+        },
+        {
+          "key": "lysine",
+          "value": 1.0,
+          "unit": "g/100 g",
+          "sd": 0.1,
+          "quote": "Lysine | After 1.0 ± 0.1"
+        },
+        {
+          "key": "glutamic_acid",
+          "value": 3.8,
+          "unit": "g/100 g",
+          "sd": 0.3,
+          "quote": "Glutamic acid | After 3.8 ± 0.3"
+        },
+        {
+          "key": "methionine",
+          "value": 0.5,
+          "unit": "g/100 g",
+          "sd": 0.0,
+          "quote": "Methionine | After 0.5 ± 0.0"
+        },
+        {
+          "key": "histidine",
+          "value": 0.7,
+          "unit": "g/100 g",
+          "sd": 0.0,
+          "quote": "Histidine | After 0.7 ± 0.0"
+        },
+        {
+          "key": "phenylalanine",
+          "value": 1.0,
+          "unit": "g/100 g",
+          "sd": 0.0,
+          "quote": "Phenylalanine | After 1.0 ± 0.0"
+        },
+        {
+          "key": "arginine",
+          "value": 1.4,
+          "unit": "g/100 g",
+          "sd": 0.1,
+          "quote": "Arginine | After 1.4 ± 0.1"
+        },
+        {
+          "key": "tyrosine",
+          "value": 0.7,
+          "unit": "g/100 g",
+          "sd": 0.0,
+          "quote": "Tyrosine | After 0.7 ± 0.0"
+        },
+        {
+          "key": "cysteine",
+          "value": 0.3,
+          "unit": "g/100 g",
+          "sd": 0.0,
+          "quote": "Cysteine | After 0.3 ± 0.0"
+        },
+        {
+          "key": "total",
+          "value": 21.1,
+          "unit": "g/100 g",
+          "sd": 0.5,
+          "quote": "TAA | After 21.1 ± 0.5"
+        },
+        {
+          "key": "total_essential",
+          "value": 8.4,
+          "unit": "g/100 g",
+          "sd": 0.2,
+          "quote": "TIAA | After 8.4 ± 0.2"
+        }
+      ]
+    },
+    {
+      "id": "gmoser-2020/bite-force",
+      "kind": "texture",
+      "material": "test_product",
+      "basis": "not_applicable",
+      "locator": "Section on texture analysis, sentence giving the range for N. intermedia with 0–20% spent grain",
+      "record": {
+        "preparation": "Stale sourdough bread with 0 to 20% brewers' spent grain, fermented 6 days with N. intermedia, fried at 110 °C in rapeseed oil for 5 min on each side",
+        "instrument": "TVT 6700 texture analyzer (Perten Instruments), knife blade",
+        "test_settings": "blade pushed through the sample, test speed 1 mm/s, trigger force 50 mN, six repeats (the statistics section says five); maximum peak (bite) force",
+        "comparison_samples": "hamburger (pork and beef), Quorn vegan burger, soybean burger"
+      },
+      "rows": [
+        {
+          "key": "shear_force",
+          "min": 66,
+          "max": 130,
+          "unit": "N",
+          "quote": "N. intermedia product with 0–20% addition of BSG resulted in a higher peak force compared to R. oryzae, ranging between 66–130 N and 42–109 N, respectively (Figure 1)."
+        }
+      ]
+    },
+    {
+      "id": "gmoser-2020/bite-force-hamburger",
+      "kind": "texture",
+      "material": "commercial_product",
+      "basis": "not_applicable",
+      "locator": "Section on texture analysis, sentence on the commercial control products, hamburger of pork and beef",
+      "record": {
+        "preparation": "Comparison sample, no N. intermedia: hamburger of pork and beef, fried at 110 °C in rapeseed oil for 5 min on each side",
+        "instrument": "TVT 6700 texture analyzer (Perten Instruments), knife blade",
+        "test_settings": "blade pushed through the sample, test speed 1 mm/s, trigger force 50 mN, six repeats (the statistics section says five); maximum peak (bite) force",
+        "comparison_samples": "hamburger (pork and beef), Quorn vegan burger, soybean burger"
+      },
+      "rows": [
+        {
+          "key": "shear_force",
+          "value": 50,
+          "unit": "N",
+          "quote": "The commercial control products resulted in a bite force of 50, 46, or 81 N for hamburger, Quorn® and soybean burger."
+        }
+      ]
+    },
+    {
+      "id": "gmoser-2020/bite-force-quorn",
+      "kind": "texture",
+      "material": "commercial_product",
+      "basis": "not_applicable",
+      "locator": "Section on texture analysis, sentence on the commercial control products, Quorn vegan burger",
+      "record": {
+        "preparation": "Comparison sample, no N. intermedia: Quorn vegan burger, fried at 110 °C in rapeseed oil for 5 min on each side",
+        "instrument": "TVT 6700 texture analyzer (Perten Instruments), knife blade",
+        "test_settings": "blade pushed through the sample, test speed 1 mm/s, trigger force 50 mN, six repeats (the statistics section says five); maximum peak (bite) force",
+        "comparison_samples": "hamburger (pork and beef), Quorn vegan burger, soybean burger"
+      },
+      "rows": [
+        {
+          "key": "shear_force",
+          "value": 46,
+          "unit": "N",
+          "quote": "The commercial control products resulted in a bite force of 50, 46, or 81 N for hamburger, Quorn® and soybean burger."
+        }
+      ]
+    },
+    {
+      "id": "gmoser-2020/bite-force-soy",
+      "kind": "texture",
+      "material": "commercial_product",
+      "basis": "not_applicable",
+      "locator": "Section on texture analysis, sentence on the commercial control products, soybean burger",
+      "record": {
+        "preparation": "Comparison sample, no N. intermedia: soybean burger, fried at 110 °C in rapeseed oil for 5 min on each side",
+        "instrument": "TVT 6700 texture analyzer (Perten Instruments), knife blade",
+        "test_settings": "blade pushed through the sample, test speed 1 mm/s, trigger force 50 mN, six repeats (the statistics section says five); maximum peak (bite) force",
+        "comparison_samples": "hamburger (pork and beef), Quorn vegan burger, soybean burger"
+      },
+      "rows": [
+        {
+          "key": "shear_force",
+          "value": 81,
+          "unit": "N",
+          "quote": "The commercial control products resulted in a bite force of 50, 46, or 81 N for hamburger, Quorn® and soybean burger."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "gmoser-2020/patty",
+      "field": "analogue_study",
+      "value": "Stale sourdough bread fermented into a cake with N. intermedia, fried, and its bite force compared with a hamburger, a Quorn burger and a soybean burger",
+      "record": {
+        "product_type": "burger-like cake of fermented bread",
+        "form_used": "N. intermedia CBS 131.92 grown through milled bread by solid-state fermentation for 6 days",
+        "inclusion_level": "not stated; the cake is bread and fungus together",
+        "main_result": "A fitted line puts the match with a commercial soybean burger at 6.5% brewers' spent grain; fermented bread with no spent grain already took more force to cut than the hamburger"
+      },
+      "quote": "Similar textural behavior to a commercial soybean burger, reported for the first time in this study, was attained when stale sourdough bread with 6.5% or 11.8% added BSG was used as substrate to cultivate N. intermedia or R. oryzae respectively.",
+      "locator": "Results and discussion, first paragraph"
+    },
+    {
+      "id": "gmoser-2020/smell",
+      "field": "flavour",
+      "value": "Fermented bread smelled like fresh mushrooms, with a nutty and fruity note; after more than 6 days the smell became less pleasant",
+      "record": {
+        "material": "stale bread, with or without 10% brewers' spent grain, fermented with N. intermedia or R. oryzae",
+        "how_judged": "the authors' own description; no panel"
+      },
+      "quote": "The fungal products smelled similar to fresh mushrooms and with a pleasant nutty and fruity smell and none of them showed any sign of contamination. … However, SSF for more than 6 days resulted in less pleasant smell and appearance.",
+      "locator": "Section on nitrogen content over time"
+    },
+    {
+      "id": "gmoser-2020/strain",
+      "field": "strain",
+      "value": "CBS 131.92, isolated from oncom in Indonesia",
+      "record": {
+        "collection": "CBS (Centraalbureau voor Schimmelcultures, The Netherlands)",
+        "number": "CBS 131.92",
+        "used_for": "Fermenting stale bread into a food"
+      },
+      "quote": "Neurospora intermedia CBS 131.92 (Centraalbureau voor Schimmelcultures, The Netherlands) and Rhizopus oryzae CCUG 28,958 (Culture Collection University of Gothenburg, Sweden), originally isolated from Indonesian food production, Oncom (fermented peanuts) and Tempeh, respectively, were used in the current study.",
+      "locator": "Materials and methods, fungal strains"
+    }
+  ],
+  "rejected": [
+    {
+      "what": "Methionine as the limiting amino acid of the fermented bread",
+      "why": "The paper's own table does not bear it out: methionine and cysteine together are 3.3% of amino acids, above the 22.7 mg per g protein (about 2.3%) that it prints as the 2007 requirement."
+    },
+    {
+      "what": "Amino acid score 0.4",
+      "why": "The same figure as the ratio of essential to total amino acids in the row above, so it does not look like a score."
+    },
+    {
+      "what": "Total nitrogen 6.0% and factor 5.64",
+      "why": "Table 1 prints no protein figure from them; section 3.4 gives 31.1% from a separate nitrogen measurement (5.5%), far more than the 21.1% of amino acids measured."
+    },
+    {
+      "what": "Bread before fermentation, total amino acids",
+      "why": "Printed as 16.5% in Table 1 and 18.4% in Table 2."
+    }
+  ]
+}

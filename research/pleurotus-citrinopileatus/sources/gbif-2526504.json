@@ -1,0 +1,113 @@
+{
+ "source": {
+  "id": "gbif-2526504",
+  "kind": "taxonomy_db",
+  "authors": "GBIF Secretariat",
+  "year": 2023,
+  "title": "Pleurotus citrinopileatus Singer, GBIF Backbone Taxonomy",
+  "venue": "GBIF species record 2526504, interpreted 2023-08-22",
+  "doi": null,
+  "url": "https://www.gbif.org/species/2526504",
+  "access": "full_text",
+  "read_at": "https://api.gbif.org/v1/species/2526504",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "gbif-2526504/name",
+   "field": "accepted_name",
+   "value": "Pleurotus citrinopileatus Singer",
+   "record": {
+    "authority": "Singer, Annls Mycol. 41(1/3): 149 (1943)"
+   },
+   "quote": "\"scientificName\":\"Pleurotus citrinopileatus Singer\" … \"taxonomicStatus\":\"ACCEPTED\" … \"publishedIn\":\"(1943). Annls Mycol. 41(1/3): 149.\"",
+   "locator": "Fields scientificName, taxonomicStatus and publishedIn"
+  },
+  {
+   "id": "gbif-2526504/common-name",
+   "field": "common_name",
+   "value": "Golden oyster mushroom",
+   "record": {},
+   "quote": "\"vernacularName\":\"Golden Oyster Mushroom\"",
+   "locator": "Field vernacularName"
+  },
+  {
+   "id": "gbif-2526504/synonym-variety",
+   "field": "synonym",
+   "value": "Pleurotus cornucopiae var. citrinopileatus (Singer) Ohira",
+   "record": {},
+   "quote": "\"scientificName\":\"Pleurotus cornucopiae var. citrinopileatus (Singer) Ohira\"",
+   "locator": "Synonyms list, https://api.gbif.org/v1/species/2526504/synonyms"
+  },
+  {
+   "id": "gbif-2526504/synonym-subspecies",
+   "field": "synonym",
+   "value": "Pleurotus cornucopiae subsp. citrinopileatus (Singer) O.Hilber",
+   "record": {},
+   "quote": "\"scientificName\":\"Pleurotus cornucopiae subsp. citrinopileatus (Singer) O.Hilber, 1993\"",
+   "locator": "Synonyms list, https://api.gbif.org/v1/species/2526504/synonyms"
+  },
+  {
+   "id": "gbif-2526504/kingdom",
+   "field": "lineage",
+   "value": "Fungi",
+   "record": {
+    "rank": "kingdom"
+   },
+   "quote": "\"kingdom\":\"Fungi\"",
+   "locator": "Field kingdom"
+  },
+  {
+   "id": "gbif-2526504/phylum",
+   "field": "lineage",
+   "value": "Basidiomycota",
+   "record": {
+    "rank": "phylum"
+   },
+   "quote": "\"phylum\":\"Basidiomycota\"",
+   "locator": "Field phylum"
+  },
+  {
+   "id": "gbif-2526504/class",
+   "field": "lineage",
+   "value": "Agaricomycetes",
+   "record": {
+    "rank": "class"
+   },
+   "quote": "\"class\":\"Agaricomycetes\"",
+   "locator": "Field class"
+  },
+  {
+   "id": "gbif-2526504/order",
+   "field": "lineage",
+   "value": "Agaricales",
+   "record": {
+    "rank": "order"
+   },
+   "quote": "\"order\":\"Agaricales\"",
+   "locator": "Field order"
+  },
+  {
+   "id": "gbif-2526504/family",
+   "field": "lineage",
+   "value": "Pleurotaceae",
+   "record": {
+    "rank": "family"
+   },
+   "quote": "\"family\":\"Pleurotaceae\"",
+   "locator": "Field family"
+  },
+  {
+   "id": "gbif-2526504/genus",
+   "field": "lineage",
+   "value": "Pleurotus",
+   "record": {
+    "rank": "genus"
+   },
+   "quote": "\"genus\":\"Pleurotus\"",
+   "locator": "Field genus"
+  }
+ ],
+ "rejected": []
+}

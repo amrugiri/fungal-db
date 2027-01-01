@@ -1,0 +1,122 @@
+{
+  "rejected": {
+    "quan-2023/p10-panel": "The row contradicts its own table: appearance 5.63 is marked as no different from 8.00, flavour 8.33 as no different from 5.87, and overall 6.43 as different from 6.40. Nothing in the paper shows which numbers or marks are misprinted."
+  },
+  "cautions": {
+    "gbif-2526504/name": {
+      "note": "Experts do not fully agree: a 1999 study treats this mushroom as the yellow form of Pleurotus cornucopiae, and notes that the two can mate."
+    },
+    "petersen-1999/yellow-form": {
+      "note": "This is one side of an open question: the GBIF database lists the golden oyster as a species of its own."
+    },
+    "quan-2023/powder": {
+      "note": "Nitrogen factor not stated, so not comparable with other papers; one passage of the same paper prints 24.64% protein instead of 24.02%."
+    },
+    "quan-2023/control-panel": {
+      "note": "The plain noodles contain no mushroom."
+    },
+    "quan-2023/p15-panel": {
+      "note": "The noodles with 15% mushroom powder are mostly wheat and egg, so these scores do not describe the mushroom itself."
+    },
+    "quan-2023/control-cut": {
+      "note": "The plain noodles contain no mushroom."
+    },
+    "quan-2023/p10-cut": {
+      "note": "Mostly wheat and egg. The printed trigger force of 50 N is higher than every result, so compare only within this study."
+    },
+    "quan-2023/p15-cut": {
+      "note": "Mostly wheat and egg. The printed trigger force of 50 N is higher than every result, so compare only within this study."
+    },
+    "quan-2023/noodles": {
+      "note": "A wheat and egg noodle with a little mushroom powder, not a protein food; the protein figures printed for the noodles are impossible and are not shown here.",
+      "ladder": false
+    },
+    "xiao-2024/composition": {
+      "note": "One strain from Tibet; the dried mushroom still held 11.4% water; nitrogen factor not stated, so not comparable with other papers."
+    },
+    "xiao-2024/amino-acids": {
+      "note": "Methionine, cysteine and tryptophan have no value in the paper, so this cannot show which amino acid runs short."
+    },
+    "xiao-2024/wild-stem": {
+      "note": "One wild strain from Tibet; golden oysters grown on straw in another study had stems of 2.0 cm."
+    },
+    "diamantis-2024/wheat-straw": {
+      "note": "Protein was measured with a dye, not from nitrogen, so do not compare it with other papers; on another growing material the same strain gave 34.7%."
+    },
+    "diamantis-2024/spent-substrate": {
+      "note": "The highest of twelve growing materials. Protein was measured with a dye, not from nitrogen, so do not compare it with other papers; on wheat straw the same strain gave 24.4%."
+    },
+    "diamantis-2024/size": {
+      "note": "One strain grown on wheat straw; wild ones in another study had stems of 2 to 12 cm."
+    },
+    "bandura-2021/sc1": {
+      "note": "Protein uses a factor of 4.38, so it reads about 30% lower than with 6.25; the same strain gave up to 22.47% on other growing material."
+    },
+    "bandura-2021/sc2": {
+      "note": "Protein uses a factor of 4.38, so it reads about 30% lower than with 6.25; the same strain gave 17.38 to 22.47% depending on growing material."
+    },
+    "bandura-2021/sc3": {
+      "note": "Protein uses a factor of 4.38, so it reads about 30% lower than with 6.25; the same strain gave only 17.38% on other growing material."
+    },
+    "bandura-2021/strain": {
+      "note": "Named in a 2021 paper, not checked in the collection's own list, so ask whether it can still be ordered."
+    },
+    "dsm-5341/strain": {
+      "note": "The catalogue does not say how the species was checked or whether the strain is suitable for food."
+    },
+    "hsu-2025/uv-fresh": {
+      "note": "Only after treatment with strong UV light; the same mushrooms untreated held less than 1 µg per 100 g."
+    },
+    "kilic-2024/panel": {
+      "note": "The golden oyster was cooked with salt and oil. The paper says 25 people tasted, but its averages only fit 17, so treat these scores as rough."
+    },
+    "kilic-2024/button-control": {
+      "note": "The button mushroom is another species, shown only for comparison."
+    },
+    "oh-2024/jangdari-trained": {
+      "note": "Scores show how strong each trait is, not how much people liked it; the panel found no clear texture difference between golden and grey oyster mushrooms."
+    },
+    "oh-2024/otari-trained": {
+      "note": "The 'Otari' sample is another species, the grey oyster mushroom (Pleurotus ostreatus), shown only for comparison."
+    },
+    "oh-2024/jangdari-consumers": {
+      "note": "Raw and cooked golden oyster are mixed in one score, and the authors think people preferred the grey one partly because they know it better."
+    },
+    "oh-2024/otari-consumers": {
+      "note": "The 'Otari' sample is another species, the grey oyster mushroom (Pleurotus ostreatus), shown only for comparison."
+    },
+    "oh-2024/aroma": {
+      "note": "\"Pleasant\" is the authors' word: 100 consumers in the same study liked the smell of grey oyster mushroom more."
+    },
+    "veerabahu-2025/spread": {
+      "note": "This is about harm to forests, not about eating the mushroom; growers should keep it from escaping."
+    },
+    "veerabahu-2025/native-fungi": {
+      "note": "A survey of 26 dead elms in one city, which shows a link but not the cause; it is about forests, not about eating the mushroom."
+    },
+    "underoakfarm-2027/dried": {
+      "note": "A dried mushroom for cooking, not a protein food or a meat substitute.",
+      "ladder": false
+    }
+  },
+  "notes": [
+    "RESOLUTION, as reported by the lead of this species: each mismatch was settled by the majority of three independent readings, and the third reading is now the one in verify/. This review saw only that third reading, not the earlier ones. (1) diamantis-2024: the table prints '%, w/w' for carbohydrate, protein and fat, where the draft had '%'; the draft was changed. (2) kilic-2024/panel and kilic-2024/button-control: material set to test_product; the first reading had fruiting_body. (3) hsu-2025/uv-fresh: material set to test_product; the first reading had fruiting_body. (4) xiao-2024/wild-stem: material set to fruiting_body; the first reading had stem. (5) underoakfarm-2027/dried: 'whole' removed from product_type, because the page does not say it.",
+    "NAMING: GBIF accepts Pleurotus citrinopileatus Singer and lists the variety and subspecies of P. cornucopiae as synonyms. Petersen and Krisai-Greilhuber 1999 call it the yellow form of P. cornucopiae: Ohira 1990 and Petersen and Hughes 1993 found that the two can mate, and the paper cites Vilgalys and Sun 1994 for identical DNA sequences. Both views are shown to readers.",
+    "IDENTITY of each sample: only xiao-2024 tested the species (form and ITS, 99.66 and 99.32% match). oh-2024 used a registered Korean cultivar, diamantis-2024 and bandura-2021 used numbered collection strains, kilic-2024 bought the mycelium, quan-2023 grew its own and hsu-2025 used a farmer's mushrooms. None of these six reports a species test, but nothing found contradicts the name, and the yellow cap makes confusion with other cultivated oyster mushrooms unlikely. An ITS match may not separate it from P. cornucopiae.",
+    "quan-2023, noodle composition: the draft already left out the noodle protein (26.18 to 38.27%) as impossible. The noodle ash is impossible too: 2 g of salt in 100 g of flour and 70 g of egg is by itself more than the 1.42% dry-basis ash printed for the control. These faults sit in Table 4, not in the powder's Table 2, so the powder values stay with a caution.",
+    "quan-2023, taste table: with 40 tasters and the printed spreads, 8.00 against 5.63 for appearance and 8.33 against 5.87 for flavour are very large gaps, yet both pairs share a letter, while 6.43 and 6.40 do not. The text repeats that appearance at 10% did not differ from the control. The 10% row is rejected whole. The control and 15% rows stay, because their letters fit the text, except in flavour, where 6.80 and 5.87 share a letter although the smaller colour gap does not. The table's footnote says n = 3, which cannot apply to a panel. The cutting forces stay: table and text agree.",
+    "quan-2023, scale: the low end is not printed. The paper names a 9-point hedonic scale and reads 4 as mild dislike and 8 as like very much, so the direction is clear and the scores are kept.",
+    "kilic-2024, panel size: all 24 averages in Table 3 can be made from 17 whole-number scores, but only 7 of them from 25. The record keeps 25 as printed. Golden oyster scored below button mushroom on everything except colour, where the table shows no significant difference. The text both claims and denies a significant difference in overall appreciation; the table's letters show one. 'Hardness' here is a liking score, not a measure of firmness.",
+    "xiao-2024, basis: kept as dry weight. The methods say the mushrooms were dried, and the table gives separate water values for fresh (91.7) and dried (11.4) mushrooms. 'Dried to a constant weight' does not fit 11.4% water, so the values are for the dried powder as it was and not for water-free matter.",
+    "xiao-2024, amino acids: the kept rows add up to the printed 5.22 for essential amino acids. The other rows add up to 11.24, not the printed 11.18, and the total to 16.46, as in the text, not the 16.40 in the table. So the single values look sound and the table's two other sums look misprinted. Neither is in our rows. 'Try' is read as tyrosine because tryptophan has its own row. The 16.46 g of amino acids is far below the 28.5 g of crude protein, so the crude figure may overstate true protein.",
+    "diamantis-2024, basis: ash, carbohydrate, protein and fat add up to 100 without the water column in both rows, and the caption says dry biomass, so dry weight stands.",
+    "DISAGREEMENT, protein of the dried mushroom: 17.38 to 22.47% (bandura-2021, factor 4.38), 24.02% (quan-2023, factor not stated), 24.4 to 34.7% (diamantis-2024, dye method), 28.5% (xiao-2024, factor not stated). Method, factor, strain and growing material all differ. All stay; no two papers can be compared directly.",
+    "DISAGREEMENT, ash: 5.30% (quan-2023), 6.6 and 8.2% (diamantis-2024), 7.65 to 10.14% (bandura-2021), 10.2% (xiao-2024). DISAGREEMENT, stem length: 2.0 cm grown on straw (diamantis-2024), 2 to 12 cm in the wild (xiao-2024). All stay.",
+    "DISAGREEMENT, smell: the trained panel and authors of oh-2024 call the cooked smell pleasant, while consumers in the same study scored smell 4.96 against 5.93 for grey oyster, and kilic-2024 tasters gave smell 1.53 of 4.",
+    "COMPARISON SAMPLES: oh-2024/otari-trained, oh-2024/otari-consumers and kilic-2024/button-control are other species. They stay because the brief asks for a study's control. Their sample names begin with 'comparison sample, another species', and each caution names the sample, because the page lists a panel's cautions together under the chart.",
+    "veerabahu-2025: 13 pairs of dead elms at three sites in Madison, Wisconsin, each tree with golden oyster matched to one nearby without it. The authors suggest several mechanisms but did not test them in this survey. Both facts are filed as safety notes although the risk is to forests, so the cautions say so.",
+    "ACCESS: this review opened the full text of quan-2023, xiao-2024, diamantis-2024, hsu-2025, oh-2024, kilic-2024, bandura-2021, petersen-1999 and veerabahu-2025, and the pages of Under Oak Farm and DSMZ. The GBIF record was not reopened. On the day it was read, the farm's page listed the 1.4 oz pack in stock and the other three sizes as out of stock.",
+    "LADDER: composition has proof (xiao-2024, bandura-2021, diamantis-2024, quan-2023). Tested is limited: the only food is a wheat and egg noodle. Approved has no proof: no regulator's decision is on file. On sale is limited: underoakfarm-2027 is a dried mushroom. Strain listings prove no step.",
+    "FINAL READING 2027-01-01: a fresh reader checked every fact, set record and caution against the sources; all facts agree. Three cautions (quan-2023/powder, gbif-2526504/name, veerabahu-2025/spread) were reworded to that reader's text. Two sample names were left short, because changing them would need another reading: the diamantis-2024 straw substrate was 80% wheat straw with 15% wheat bran and 5% soybean flour, the spent-substrate one also held 5% wheat bran and 5% soybean flour, and quan-2023 grew its mushrooms at Vinh Long University of Technology Education."
+  ]
+}

@@ -1,0 +1,409 @@
+{
+  "source": {
+    "id": "hoxha-2026-analogue",
+    "kind": "journal",
+    "authors": "Hoxha L, Sucic I, Taherzadeh MJ, Marangon M",
+    "year": 2026,
+    "title": "Development of new meat analogues from filamentous fungi cultivated on oenological by-products: A quality perspective",
+    "venue": "Innovative Food Science & Emerging Technologies 108: 104409",
+    "doi": "10.1016/j.ifset.2025.104409",
+    "url": "https://doi.org/10.1016/j.ifset.2025.104409",
+    "access": "full_text",
+    "read_at": "https://www.research.unipd.it/bitstream/11577/3570526/1/1-s2.0-S146685642500493X-main.pdf",
+    "funding": "European Commission, Horizon Europe Marie Skłodowska-Curie (101105437, BionovFOOD); FORMAS (2023-02018)"
+  },
+  "sets": [
+    {
+      "id": "hoxha-2026-analogue/texture-wine-lees",
+      "kind": "texture",
+      "material": "test_product",
+      "basis": "not_applicable",
+      "locator": "Section 3.4, sentence on hardness after cooking, sample WL",
+      "record": {
+        "preparation": "Meat analogue balls of about 20 g with 21.4% freeze-dried N. intermedia biomass grown on wine lees (WL), methylcellulose, sunflower oil, rice flour, bamboo fibre, spices and beetroot colour; air-fried at 180 °C for 5 min",
+        "instrument": "TA.XTplus Texture Analyzer (Stable Micro Systems), 50 kg load cell, HDP/PFS flat probe",
+        "test_settings": "double compression to 40% strain, pre-test 5 mm/s, test 1 mm/s, room temperature, n = 3",
+        "comparison_samples": "TVP (pea protein), WL and GM (N. intermedia biomass)"
+      },
+      "rows": [
+        {
+          "key": "hardness",
+          "value": 0.91,
+          "unit": "kg",
+          "quote": "Cooking significantly increased hardness, especially in GM (3.10 kg), followed by TVP (1.19 kg) and WL (0.91 kg) (p < 0.05)."
+        }
+      ]
+    },
+    {
+      "id": "hoxha-2026-analogue/panel-wine-lees",
+      "kind": "sensory_panel",
+      "material": "test_product",
+      "basis": "not_applicable",
+      "locator": "Table 2, column WL, rows under Odor and Texture and the last row",
+      "record": {
+        "preparation": "Meat analogue balls of about 20 g with 21.4% freeze-dried N. intermedia biomass grown on wine lees (WL), methylcellulose, sunflower oil, rice flour, bamboo fibre, spices and beetroot colour; air-fried at 180 °C for 5 min, served hot; rated for appearance, smell, texture and liking without tasting",
+        "panel_size": "52",
+        "panel_type": "untrained panelists, blind, non-tasting conditions",
+        "scale_min": "1",
+        "scale_max": "5",
+        "scale_words": "odors: 1 no detectable, 5 extremely intense; hardness: 1 very soft, 5 very hard; crispiness: 1 not crispy at all, 5 extremely crispy; cutting resistance: 1 very easy to cut, 5 very difficult to cut; overall liking: 1 dislike extremely, 5 like extremely",
+        "comparison_samples": "TVP (pea protein), WL and GM (N. intermedia biomass)"
+      },
+      "rows": [
+        {
+          "key": "legume_like_odor",
+          "value": 1.85,
+          "unit": "points",
+          "sd": 0.98,
+          "quote": "Legume-like | WL 1.85 ± 0.98"
+        },
+        {
+          "key": "soy_sauce_like_odor",
+          "value": 2.48,
+          "unit": "points",
+          "sd": 1.13,
+          "quote": "Soy Sauce-like | WL 2.48 ± 1.13"
+        },
+        {
+          "key": "meat_like_odor",
+          "value": 2.48,
+          "unit": "points",
+          "sd": 1.2,
+          "quote": "Meat-like | WL 2.48 ± 1.20"
+        },
+        {
+          "key": "fungi_like_odor",
+          "value": 3.27,
+          "unit": "points",
+          "sd": 1.27,
+          "quote": "Fungi-like | WL 3.27 ± 1.27"
+        },
+        {
+          "key": "smoky_grill_like_odor",
+          "value": 2.37,
+          "unit": "points",
+          "sd": 1.1,
+          "quote": "Smoky/Grill-like | WL 2.37 ± 1.10"
+        },
+        {
+          "key": "off_flavor",
+          "value": 1.5,
+          "unit": "points",
+          "sd": 0.72,
+          "quote": "Off-flavor | WL 1.50 ± 0.72"
+        },
+        {
+          "key": "unusual_odor",
+          "value": 1.92,
+          "unit": "points",
+          "sd": 1.01,
+          "quote": "Unusual odor | WL 1.92 ± 1.01"
+        },
+        {
+          "key": "hardness",
+          "value": 1.56,
+          "unit": "points",
+          "sd": 0.75,
+          "quote": "Hardness | WL 1.56 ± 0.75"
+        },
+        {
+          "key": "crispiness",
+          "value": 1.31,
+          "unit": "points",
+          "sd": 0.61,
+          "quote": "Crispiness | WL 1.31 ± 0.61"
+        },
+        {
+          "key": "cutting_resistance",
+          "value": 1.38,
+          "unit": "points",
+          "sd": 0.77,
+          "quote": "Cutting resistance | WL 1.38 ± 0.77"
+        },
+        {
+          "key": "overall_liking",
+          "value": 2.58,
+          "unit": "points",
+          "sd": 1.1,
+          "quote": "Overall liking | WL 2.58 ± 1.10"
+        }
+      ]
+    },
+    {
+      "id": "hoxha-2026-analogue/texture-grape-marc",
+      "kind": "texture",
+      "material": "test_product",
+      "basis": "not_applicable",
+      "locator": "Section 3.4, sentence on hardness after cooking, sample GM",
+      "record": {
+        "preparation": "Meat analogue balls of about 20 g with 21.4% freeze-dried N. intermedia biomass grown on grape marc (GM), methylcellulose, sunflower oil, rice flour, bamboo fibre, spices and beetroot colour; air-fried at 180 °C for 5 min",
+        "instrument": "TA.XTplus Texture Analyzer (Stable Micro Systems), 50 kg load cell, HDP/PFS flat probe",
+        "test_settings": "double compression to 40% strain, pre-test 5 mm/s, test 1 mm/s, room temperature, n = 3",
+        "comparison_samples": "TVP (pea protein), WL and GM (N. intermedia biomass)"
+      },
+      "rows": [
+        {
+          "key": "hardness",
+          "value": 3.1,
+          "unit": "kg",
+          "quote": "Cooking significantly increased hardness, especially in GM (3.10 kg), followed by TVP (1.19 kg) and WL (0.91 kg) (p < 0.05)."
+        }
+      ]
+    },
+    {
+      "id": "hoxha-2026-analogue/panel-grape-marc",
+      "kind": "sensory_panel",
+      "material": "test_product",
+      "basis": "not_applicable",
+      "locator": "Table 2, column GM, rows under Odor and Texture and the last row",
+      "record": {
+        "preparation": "Meat analogue balls of about 20 g with 21.4% freeze-dried N. intermedia biomass grown on grape marc (GM), methylcellulose, sunflower oil, rice flour, bamboo fibre, spices and beetroot colour; air-fried at 180 °C for 5 min, served hot; rated for appearance, smell, texture and liking without tasting",
+        "panel_size": "52",
+        "panel_type": "untrained panelists, blind, non-tasting conditions",
+        "scale_min": "1",
+        "scale_max": "5",
+        "scale_words": "odors: 1 no detectable, 5 extremely intense; hardness: 1 very soft, 5 very hard; crispiness: 1 not crispy at all, 5 extremely crispy; cutting resistance: 1 very easy to cut, 5 very difficult to cut; overall liking: 1 dislike extremely, 5 like extremely",
+        "comparison_samples": "TVP (pea protein), WL and GM (N. intermedia biomass)"
+      },
+      "rows": [
+        {
+          "key": "legume_like_odor",
+          "value": 1.58,
+          "unit": "points",
+          "sd": 0.82,
+          "quote": "Legume-like | GM 1.58 ± 0.82"
+        },
+        {
+          "key": "soy_sauce_like_odor",
+          "value": 2.73,
+          "unit": "points",
+          "sd": 1.32,
+          "quote": "Soy Sauce-like | GM 2.73 ± 1.32"
+        },
+        {
+          "key": "meat_like_odor",
+          "value": 1.96,
+          "unit": "points",
+          "sd": 0.97,
+          "quote": "Meat-like | GM 1.96 ± 0.97"
+        },
+        {
+          "key": "fungi_like_odor",
+          "value": 2.29,
+          "unit": "points",
+          "sd": 1.26,
+          "quote": "Fungi-like | GM 2.29 ± 1.26"
+        },
+        {
+          "key": "smoky_grill_like_odor",
+          "value": 2.37,
+          "unit": "points",
+          "sd": 1.21,
+          "quote": "Smoky/Grill-like | GM 2.37 ± 1.21"
+        },
+        {
+          "key": "off_flavor",
+          "value": 1.56,
+          "unit": "points",
+          "sd": 0.83,
+          "quote": "Off-flavor | GM 1.56 ± 0.83"
+        },
+        {
+          "key": "unusual_odor",
+          "value": 2.02,
+          "unit": "points",
+          "sd": 1.21,
+          "quote": "Unusual odor | GM 2.02 ± 1.21"
+        },
+        {
+          "key": "hardness",
+          "value": 4.02,
+          "unit": "points",
+          "sd": 0.94,
+          "quote": "Hardness | GM 4.02 ± 0.94"
+        },
+        {
+          "key": "crispiness",
+          "value": 2.08,
+          "unit": "points",
+          "sd": 1.13,
+          "quote": "Crispiness | GM 2.08 ± 1.13"
+        },
+        {
+          "key": "cutting_resistance",
+          "value": 3.83,
+          "unit": "points",
+          "sd": 1.02,
+          "quote": "Cutting resistance | GM 3.83 ± 1.02"
+        },
+        {
+          "key": "overall_liking",
+          "value": 2.23,
+          "unit": "points",
+          "sd": 1.08,
+          "quote": "Overall liking | GM 2.23 ± 1.08"
+        }
+      ]
+    },
+    {
+      "id": "hoxha-2026-analogue/texture-pea-control",
+      "kind": "texture",
+      "material": "test_product",
+      "basis": "not_applicable",
+      "locator": "Section 3.4, sentence on hardness after cooking, sample TVP",
+      "record": {
+        "preparation": "Comparison sample, no fungus: meat analogue balls of about 20 g with 21.4% dried pea-based textured vegetable protein (TVP), methylcellulose, sunflower oil, rice flour, bamboo fibre, spices and beetroot colour; air-fried at 180 °C for 5 min",
+        "instrument": "TA.XTplus Texture Analyzer (Stable Micro Systems), 50 kg load cell, HDP/PFS flat probe",
+        "test_settings": "double compression to 40% strain, pre-test 5 mm/s, test 1 mm/s, room temperature, n = 3",
+        "comparison_samples": "TVP (pea protein), WL and GM (N. intermedia biomass)"
+      },
+      "rows": [
+        {
+          "key": "hardness",
+          "value": 1.19,
+          "unit": "kg",
+          "quote": "Cooking significantly increased hardness, especially in GM (3.10 kg), followed by TVP (1.19 kg) and WL (0.91 kg) (p < 0.05)."
+        }
+      ]
+    },
+    {
+      "id": "hoxha-2026-analogue/panel-pea-control",
+      "kind": "sensory_panel",
+      "material": "test_product",
+      "basis": "not_applicable",
+      "locator": "Table 2, column TVP, rows under Odor and Texture and the last row",
+      "record": {
+        "preparation": "Comparison sample, no fungus: meat analogue balls of about 20 g with 21.4% dried pea-based textured vegetable protein (TVP), methylcellulose, sunflower oil, rice flour, bamboo fibre, spices and beetroot colour; air-fried at 180 °C for 5 min, served hot; rated for appearance, smell, texture and liking without tasting",
+        "panel_size": "52",
+        "panel_type": "untrained panelists, blind, non-tasting conditions",
+        "scale_min": "1",
+        "scale_max": "5",
+        "scale_words": "odors: 1 no detectable, 5 extremely intense; hardness: 1 very soft, 5 very hard; crispiness: 1 not crispy at all, 5 extremely crispy; cutting resistance: 1 very easy to cut, 5 very difficult to cut; overall liking: 1 dislike extremely, 5 like extremely",
+        "comparison_samples": "TVP (pea protein), WL and GM (N. intermedia biomass)"
+      },
+      "rows": [
+        {
+          "key": "legume_like_odor",
+          "value": 3.12,
+          "unit": "points",
+          "sd": 1.22,
+          "quote": "Legume-like | TVP 3.12 ± 1.22"
+        },
+        {
+          "key": "soy_sauce_like_odor",
+          "value": 2.52,
+          "unit": "points",
+          "sd": 1.08,
+          "quote": "Soy Sauce-like | TVP 2.52 ± 1.08"
+        },
+        {
+          "key": "meat_like_odor",
+          "value": 2.08,
+          "unit": "points",
+          "sd": 1.06,
+          "quote": "Meat-like | TVP 2.08 ± 1.06"
+        },
+        {
+          "key": "fungi_like_odor",
+          "value": 2.1,
+          "unit": "points",
+          "sd": 1.03,
+          "quote": "Fungi-like | TVP 2.10 ± 1.03"
+        },
+        {
+          "key": "smoky_grill_like_odor",
+          "value": 2.37,
+          "unit": "points",
+          "sd": 1.24,
+          "quote": "Smoky/Grill-like | TVP 2.37 ± 1.24"
+        },
+        {
+          "key": "off_flavor",
+          "value": 1.37,
+          "unit": "points",
+          "sd": 0.69,
+          "quote": "Off-flavor | TVP 1.37 ± 0.69"
+        },
+        {
+          "key": "unusual_odor",
+          "value": 1.54,
+          "unit": "points",
+          "sd": 0.83,
+          "quote": "Unusual odor | TVP 1.54 ± 0.83"
+        },
+        {
+          "key": "hardness",
+          "value": 3.35,
+          "unit": "points",
+          "sd": 0.81,
+          "quote": "Hardness | TVP 3.35 ± 0.81"
+        },
+        {
+          "key": "crispiness",
+          "value": 2.52,
+          "unit": "points",
+          "sd": 1.04,
+          "quote": "Crispiness | TVP 2.52 ± 1.04"
+        },
+        {
+          "key": "cutting_resistance",
+          "value": 2.35,
+          "unit": "points",
+          "sd": 0.68,
+          "quote": "Cutting resistance | TVP 2.35 ± 0.68"
+        },
+        {
+          "key": "overall_liking",
+          "value": 4.08,
+          "unit": "points",
+          "sd": 0.88,
+          "quote": "Overall liking | TVP 4.08 ± 0.88"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "hoxha-2026-analogue/balls",
+      "field": "analogue_study",
+      "value": "Vegan meat analogue balls with 21.4% freeze-dried N. intermedia biomass, compared with the same recipe made with textured pea protein",
+      "record": {
+        "product_type": "vegan, gluten-free meat analogue balls",
+        "form_used": "freeze-dried biomass of N. intermedia CBS 131.92, grown on wine lees or grape marc",
+        "inclusion_level": "21.4% of the recipe (w/w)",
+        "main_result": "52 untrained panelists, who did not taste the balls, gave overall liking 2.58 and 2.23 out of 5 for the two fungal versions and 4.08 for the pea version"
+      },
+      "quote": "In this study, meat analogue balls (MABs) were prepared using 21.4 % (w/w) of three alternative protein sources: freeze-dried Neurospora intermedia biomass grown on grape marc (GM) and wine lees (WL), and dried pea-based textured vegetable protein (TVP). … Overall liking | TVP 4.08 ± 0.88a | WL 2.58 ± 1.10b | GM 2.23 ± 1.08b | 1 – dislike extremely; 5 - like extremely",
+      "locator": "Section 2.2; Table 2, last row"
+    },
+    {
+      "id": "hoxha-2026-analogue/production",
+      "field": "production",
+      "value": "Grown in a 1,300 L bubble column at 35 °C for 24 h, then washed, pressed and freeze-dried",
+      "record": {
+        "form": "freeze-dried biomass",
+        "process": "submerged fermentation on liquid from grape marc or wine lees, with yeast extract"
+      },
+      "quote": "The resulting biomass suspension was transferred to the 1300 L BCR, where cultivation was incubated at 35 °C with 1 vvm aeration for 24 h. Harvested fungal biomass was washed three times with tap water, to remove residual cultivation medium … and pressed using a 12 L juice press (Bauhaus, Belp, Switzerland), then freeze-dried",
+      "locator": "Section 2.1"
+    }
+  ],
+  "rejected": [
+    {
+      "what": "Cohesiveness and springiness",
+      "why": "Printed values reach 2.23 and 2.45. Cohesiveness is the second bite divided by the first and is normally below 1, so these cannot be compared with other studies."
+    },
+    {
+      "what": "Protein, fat, ash and minerals of the balls (Fig. 2)",
+      "why": "The text prints ranges across samples for protein and fat, and only some ash and mineral values for single samples. The full set for each sample is in bar charts."
+    },
+    {
+      "what": "Water and oil absorption, cooking yield, colour",
+      "why": "No key in data/fields.json. Water absorption was 6.51 and 5.92 g/g for the fungus against 4.22 for pea protein."
+    },
+    {
+      "what": "Scale of 0 to 5 in section 2.4",
+      "why": "Table 2 prints the scale anchors as 1 and 5, which are used here."
+    }
+  ]
+}

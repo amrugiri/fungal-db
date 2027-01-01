@@ -1,0 +1,332 @@
+{
+ "reader": "second reader (blind), Claude",
+ "read_at": "https://koreascience.or.kr/article/JAKO201433150756913.pdf",
+ "sets": {
+  "kim-2014-mycelium/composition": {
+   "material": "mycelium",
+   "basis": "dry_weight",
+   "record": {
+    "material": "mycelium",
+    "basis": "dry_weight",
+    "strain_or_product": "C. militaris mycelium; strain kept at the Jangheung Research Institute for Mushroom Industry, no strain number given; grown in liquid culture and freeze-dried",
+    "protein_method": "micro-Kjeldahl",
+    "nitrogen_factor": "6.25"
+   },
+   "rows": {
+    "moisture": {
+     "value": 9.47,
+     "unit": "%",
+     "sd": 1.04,
+     "quote": "Moisture … C. militaris mycelial 9.47±1.04"
+    },
+    "ash": {
+     "value": 5.59,
+     "unit": "%",
+     "sd": 0.37,
+     "quote": "Crude ash … C. militaris mycelial 5.59±0.37"
+    },
+    "protein": {
+     "value": 18.86,
+     "unit": "%",
+     "sd": 2.11,
+     "quote": "Crude protein … C. militaris mycelial 18.86±2.11"
+    },
+    "fat": {
+     "value": 4.18,
+     "unit": "%",
+     "sd": 0.29,
+     "quote": "Crude fat … C. militaris mycelial 4.18±0.29"
+    },
+    "fibre": {
+     "value": 0.11,
+     "unit": "%",
+     "sd": 0.12,
+     "quote": "Crude fiber … C. militaris mycelial 0.11±0.12"
+    }
+   }
+  },
+  "kim-2014-mycelium/amino-acids": {
+   "material": "mycelium",
+   "basis": "dry_weight",
+   "record": {
+    "material": "mycelium",
+    "basis": "dry_weight",
+    "strain_or_product": "C. militaris mycelium; strain kept at the Jangheung Research Institute for Mushroom Industry, no strain number given; grown in liquid culture and freeze-dried",
+    "hydrolysis_method": "6 N HCl, 110 °C, 24 h; AccQ-Tag, HPLC"
+   },
+   "rows": {
+    "aspartic_acid": {
+     "value": 1463.95,
+     "unit": "mg%",
+     "sd": 102.34,
+     "quote": "Aspartic acid … C. militaris mycelial 1,463.95±102.34"
+    },
+    "threonine": {
+     "value": 952.1,
+     "unit": "mg%",
+     "sd": 61.21,
+     "quote": "Threonine … C. militaris mycelial 952.10±61.21"
+    },
+    "serine": {
+     "value": 472.79,
+     "unit": "mg%",
+     "sd": 21.32,
+     "quote": "Serine … C. militaris mycelial 472.79±21.32"
+    },
+    "glutamic_acid": {
+     "value": 2066.06,
+     "unit": "mg%",
+     "sd": 153.23,
+     "quote": "Glutamic acid … C. militaris mycelial 2,066.06±153.23"
+    },
+    "proline": {
+     "value": 333.15,
+     "unit": "mg%",
+     "sd": 14.36,
+     "quote": "Proline … C. militaris mycelial 333.15±14.36"
+    },
+    "glycine": {
+     "value": 1113.3,
+     "unit": "mg%",
+     "sd": 71.26,
+     "quote": "Glycine … C. militaris mycelial 1,113.30±71.26"
+    },
+    "alanine": {
+     "value": 1460.24,
+     "unit": "mg%",
+     "sd": 82.39,
+     "quote": "Alanine … C. militaris mycelial 1,460.24±82.39"
+    },
+    "cysteine": {
+     "value": 948.4,
+     "unit": "mg%",
+     "sd": 25.24,
+     "quote": "Cysteine … C. militaris mycelial 948.40±25.24"
+    },
+    "valine": {
+     "value": 684.76,
+     "unit": "mg%",
+     "sd": 11.36,
+     "quote": "Valine … C. militaris mycelial 684.76±11.36"
+    },
+    "methionine": {
+     "value": 1251.32,
+     "unit": "mg%",
+     "sd": 92.31,
+     "quote": "Methionine … C. militaris mycelial 1,251.32±92.31"
+    },
+    "isoleucine": {
+     "value": 1838.82,
+     "unit": "mg%",
+     "sd": 101.34,
+     "quote": "Isoleucine … C. militaris mycelial 1,838.82±101.34"
+    },
+    "leucine": {
+     "value": 1398.89,
+     "unit": "mg%",
+     "sd": 77.6,
+     "quote": "Leucine … C. militaris mycelial 1398.89±77.60"
+    },
+    "tyrosine": {
+     "value": 238.05,
+     "unit": "mg%",
+     "sd": 1.48,
+     "quote": "Tyrosine … C. militaris mycelial 238.05±1.48"
+    },
+    "phenylalanine": {
+     "value": 1775.33,
+     "unit": "mg%",
+     "sd": 106.31,
+     "quote": "Phenylalanine … C. militaris mycelial 1,775.33±106.31"
+    },
+    "histidine": {
+     "value": 689.11,
+     "unit": "mg%",
+     "sd": 30.11,
+     "quote": "Histidine … C. militaris mycelial 689.11±30.11"
+    },
+    "lysine": {
+     "value": 1743.61,
+     "unit": "mg%",
+     "sd": 91.01,
+     "quote": "Lysine … C. militaris mycelial 1,743.61±91.01"
+    },
+    "arginine": {
+     "value": 535.52,
+     "unit": "mg%",
+     "sd": 24.9,
+     "quote": "Arginine … C. militaris mycelial 535.52±24.90"
+    },
+    "total_essential": {
+     "value": 10333.94,
+     "unit": "mg%",
+     "quote": "EAA2) … C. militaris mycelial 10,333.94"
+    },
+    "total": {
+     "value": 18965.4,
+     "unit": "mg%",
+     "quote": "TAA1) … C. militaris mycelial 18,965.40"
+    }
+   }
+  },
+  "kim-2014-mycelium/free-amino-acids": {
+   "material": "mycelium",
+   "basis": "dry_weight",
+   "record": {
+    "material": "mycelium",
+    "basis": "dry_weight",
+    "method": "Water extraction, filtered, method of Ohara and Ariyoshi (1970); measured under the same HPLC conditions as total amino acids (AccQ-Tag)"
+   },
+   "rows": {
+    "free_aspartic_acid": {
+     "value": 487.89,
+     "unit": "mg%",
+     "sd": 12.36,
+     "quote": "Aspartic acid … C. militaris mycelial 487.89±12.36"
+    },
+    "free_threonine": {
+     "value": 417.36,
+     "unit": "mg%",
+     "sd": 29.22,
+     "quote": "Threonine … C. militaris mycelial 417.36±29.22"
+    },
+    "free_serine": {
+     "value": 157.59,
+     "unit": "mg%",
+     "sd": 5.3,
+     "quote": "Serine … C. militaris mycelial 157.59±5.30"
+    },
+    "free_glutamic_acid": {
+     "value": 888.68,
+     "unit": "mg%",
+     "sd": 40.39,
+     "quote": "Glutamic acid … C. militaris mycelial 888.68±40.39"
+    },
+    "free_proline": {
+     "value": 111.05,
+     "unit": "mg%",
+     "sd": 3.61,
+     "quote": "Proline … C. militaris mycelial 111.05±3.61"
+    },
+    "free_glycine": {
+     "value": 373.21,
+     "unit": "mg%",
+     "sd": 14.37,
+     "quote": "Glycine … C. militaris mycelial 373.21±14.37"
+    },
+    "free_alanine": {
+     "value": 486.74,
+     "unit": "mg%",
+     "sd": 25.31,
+     "quote": "Alanine … C. militaris mycelial 486.74±25.31"
+    },
+    "free_cysteine": {
+     "value": 316.13,
+     "unit": "mg%",
+     "sd": 11.96,
+     "quote": "Cysteine … C. militaris mycelial 316.13±11.96"
+    },
+    "free_valine": {
+     "value": 228.24,
+     "unit": "mg%",
+     "sd": 16.31,
+     "quote": "Valine … C. militaris mycelial 228.24±16.31"
+    },
+    "free_methionine": {
+     "value": 317.1,
+     "unit": "mg%",
+     "sd": 8.31,
+     "quote": "Methionine … C. militaris mycelial 317.1±8.31"
+    },
+    "free_isoleucine": {
+     "value": 412.94,
+     "unit": "mg%",
+     "sd": 18.9,
+     "quote": "Isoleucine … C. militaris mycelial 412.94±18.90"
+    },
+    "free_leucine": {
+     "value": 366.29,
+     "unit": "mg%",
+     "sd": 30.01,
+     "quote": "Leucine … C. militaris mycelial 366.29±30.01"
+    },
+    "free_tyrosine": {
+     "value": 79.35,
+     "unit": "mg%",
+     "sd": 4.35,
+     "quote": "Tyrosine … C. militaris mycelial 79.35±4.35"
+    },
+    "free_phenylalanine": {
+     "value": 491.77,
+     "unit": "mg%",
+     "sd": 28.33,
+     "quote": "Phenylalanine … C. militaris mycelial 491.77±28.33"
+    },
+    "free_histidine": {
+     "value": 229.7,
+     "unit": "mg%",
+     "sd": 14.96,
+     "quote": "Histidine … C. militaris mycelial 229.7±14.96"
+    },
+    "free_lysine": {
+     "value": 481.2,
+     "unit": "mg%",
+     "sd": 20.01,
+     "quote": "Lysine … C. militaris mycelial 481.2±20.01"
+    },
+    "free_arginine": {
+     "value": 178.5,
+     "unit": "mg%",
+     "sd": 15.21,
+     "quote": "Arginine … C. militaris mycelial 178.5±15.21"
+    },
+    "free_total": {
+     "value": 6023.74,
+     "unit": "mg%",
+     "quote": "TAA1) … C. militaris mycelial 6,023.74"
+    }
+   }
+  },
+  "kim-2014-mycelium/nucleotides": {
+   "material": "mycelium",
+   "basis": "dry_weight",
+   "record": {
+    "material": "mycelium",
+    "basis": "dry_weight",
+    "method": "10% HClO4 extraction; HPLC, u-Bondapak C18, 265 nm, 30% methanol; external standard"
+   },
+   "rows": {
+    "gmp": {
+     "value": 9.92,
+     "unit": "mg%",
+     "sd": 0.75,
+     "quote": "C. militaris mycelial 5'-GMP 9.92±0.75"
+    },
+    "imp": {
+     "value": 24.51,
+     "unit": "mg%",
+     "sd": 2.3,
+     "quote": "C. militaris mycelial 5'-IMP 24.51±2.30"
+    },
+    "xmp": {
+     "value": 42.42,
+     "unit": "mg%",
+     "sd": 3.61,
+     "quote": "C. militaris mycelial 5'-XMP 42.42±3.61"
+    }
+   }
+  }
+ },
+ "facts": {
+  "kim-2014-mycelium/liquid-culture": {
+   "found": true,
+   "value": "Mycelium from a strain kept at the Jangheung institute was grown in liquid culture, freeze-dried and stored cold",
+   "record": {
+    "form": "mycelium",
+    "process": "liquid culture, then freeze-drying and cold storage"
+   },
+   "quote": "팽이버섯균사체 및 동충하초균사체는 재단법인 장흥군버섯산업연구원에서 보존하고 있는 균주를 액체 배양하여 동결건조한 후에 냉장 보관하여 사용하였다.",
+   "agrees": true
+  }
+ }
+}

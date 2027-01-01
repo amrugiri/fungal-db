@@ -1,0 +1,29 @@
+{
+  "reader": "second reader (blind), Claude; facts re-read by a fresh verifier, 2027-01-01",
+  "read_at": "https://zwfw.nhc.gov.cn/kzx/tzgg/xspylsp_225/201405/t20140530_1266.html; http://www.nhc.gov.cn/ewebeditor/uploadfile/2014/06/20140618170726350.doc",
+  "sets": {},
+  "facts": {
+    "nhc-2014-10/new-food-ingredient": {
+      "found": true,
+      "value": "The notice changes the consumption amount, quality requirements and scope of use of Cordyceps militaris (蛹虫草), which the former Ministry of Health had approved in its 2009 No. 3 notice. The annex on six new food ingredients lists it as item 五, sourced from artificially cultivated fruiting bodies, dried.",
+      "record": {
+        "jurisdiction": "China",
+        "identifier": "2014年 第10号 (2014 No. 10)",
+        "date": "2014-05-30",
+        "outcome_words": "变更原卫生部2009年第3号公告批准蛹虫草的食用量、质量指标要求和使用范围",
+        "strain_or_product": "人工培养的蛹虫草子实体 (artificially cultivated C. militaris fruiting bodies); no strain stated"
+      },
+      "quote": "变更原卫生部2009年第3号公告批准蛹虫草的食用量、质量指标要求和使用范围",
+      "agrees": true
+    },
+    "nhc-2014-10/not-for-children": {
+      "found": true,
+      "value": "Not suitable for infants and young children, children, or people allergic to edible fungi; the label and instructions must state who should not eat it.",
+      "quote": "婴幼儿、儿童、食用真菌过敏者不宜食用，标签、说明书中应当标注不适宜人群。",
+      "record": {
+        "material": "fruiting_body"
+      },
+      "agrees": true
+    }
+  }
+}

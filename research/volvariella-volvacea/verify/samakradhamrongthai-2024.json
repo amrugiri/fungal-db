@@ -1,0 +1,78 @@
+{
+  "reader": "verifier, final blind reading, 2027-01-01",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11365409/fullTextXML",
+  "sets": {
+    "samakradhamrongthai-2024/straw": {
+      "material": "fruiting_body",
+      "basis": "fresh_weight",
+      "record": {
+        "strain_or_product": "straw mushrooms (Volvariella volvacea) (Siammakro Co., Ltd.), purchased from Makro, Thailand; strain not stated",
+        "protein_method": "Kjeldahl (AOAC 992.23)",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "energy": {
+          "value": 31.03,
+          "unit": "kcal/100 g",
+          "sd": 0.29,
+          "quote": "Total Energy (Kcal/100g) | Straw 31.03 ± 0.29b"
+        },
+        "carbohydrate": {
+          "value": 4.22,
+          "unit": "g/100 g",
+          "sd": 0.03,
+          "quote": "Carbohydrate (g/100g) | Straw 4.22 ± 0.03c"
+        },
+        "protein": {
+          "value": 3.4,
+          "unit": "g/100 g",
+          "sd": 0.31,
+          "quote": "Protein (g/100g) | Straw 3.40 ± 0.31b"
+        },
+        "fat": {
+          "value": 0.06,
+          "unit": "g/100 g",
+          "sd": 0.01,
+          "quote": "Fat (g/100g) | Straw 0.06 ± 0.01a"
+        },
+        "fibre": {
+          "value": 0.62,
+          "unit": "g/100 g",
+          "sd": 0.04,
+          "quote": "Crude Fiber (g/100g) | Straw 0.62 ± 0.04c"
+        },
+        "ash": {
+          "value": 1.07,
+          "unit": "g/100 g",
+          "sd": 0.08,
+          "quote": "Ash (g/100g) | Straw 1.07 ± 0.08a"
+        },
+        "moisture": {
+          "value": 91.31,
+          "unit": "g/100 g",
+          "sd": 0.61,
+          "quote": "Moisture (g/100g) | Straw 91.31 ± 0.61a"
+        },
+        "calcium": {
+          "value": 599.11,
+          "unit": "mg/kg",
+          "sd": 1.35,
+          "quote": "Calcium (mg/kg) | Straw 599.11 ± 1.35c"
+        },
+        "iron": {
+          "value": 5.67,
+          "unit": "mg/kg",
+          "sd": 0.38,
+          "quote": "Iron (mg/kg) | Straw 5.67 ± 0.38b"
+        },
+        "zinc": {
+          "value": 7.34,
+          "unit": "mg/kg",
+          "sd": 0.19,
+          "quote": "Zinc (mg/kg) | Straw 7.34 ± 0.19b"
+        }
+      }
+    }
+  },
+  "facts": {}
+}

@@ -1,0 +1,37 @@
+{
+  "reader": "second reader (blind), claude-opus-5-6; facts and records re-read 2027-01-01 by a fresh reader; re-read again 2027-01-01 after a wording fix",
+  "read_at": "https://dspace.azti.es/bitstream/24689/289/1/uses%20Rhizopus.pdf",
+  "sets": {},
+  "facts": {
+    "cantabrana-2015/legume-flavour": {
+      "found": true,
+      "value": "Cooked peas, beans and fava beans fermented 48 h with R. oryzae: flavor similar to unleavened bread and fungal, with acid and sweet notes; in all three the initial taste was acidic, bitter and slightly sweet",
+      "record": {
+        "material": "test_product (cooked peas, beans and fava beans fermented with R. oryzae, 48 h at 33 °C)",
+        "how_judged": "sensory panel of AZTI and Mugaritz, flavor profile methodology, 4–5 panelists with broad expertise, consensus descriptors"
+      },
+      "quote": "Flavor was similar to unleavened bread, fungal, with acid and sweet notes. … In the three cases, initial taste was acidic, bitter and slightly sweet.",
+      "agrees": true
+    },
+    "cantabrana-2015/legume-texture": {
+      "found": true,
+      "value": "Cooked peas, beans and fava beans fermented 48 h with R. oryzae had a soft, velvety and juicy texture",
+      "record": {
+        "material": "test_product (cooked peas, beans and fava beans fermented with R. oryzae, 48 h at 33 °C)",
+        "how_judged": "sensory panel of AZTI and Mugaritz, flavor profile methodology, 4–5 panelists with broad expertise, consensus descriptors"
+      },
+      "quote": "Texture was soft, velvety and juicy.",
+      "agrees": true
+    },
+    "cantabrana-2015/hazelnut-texture": {
+      "found": true,
+      "value": "Cooked hazelnuts fermented 48 h with R. oryzae, stuck together by mycelium into a continuous product, had a soft, creamy and lightly starchy texture",
+      "record": {
+        "material": "test_product (cooked hazelnuts fermented with R. oryzae, 48 h at 33 °C)",
+        "how_judged": "sensory panel of AZTI and Mugaritz, flavor profile methodology, 4–5 panelists with broad expertise, consensus descriptors"
+      },
+      "quote": "The texture was soft, creamy and lightly starchy.",
+      "agrees": true
+    }
+  }
+}

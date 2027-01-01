@@ -1,0 +1,324 @@
+{
+  "reader": "second reader (blind), Claude; facts re-read by a fresh verifier, 2027-01-01",
+  "read_at": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=9735880&rettype=xml",
+  "sets": {
+    "zhang-2022-drying/hot-air-free-amino-acids": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "dry_weight",
+        "method": "5% trichloroacetic acid extraction with ultrasound; Agilent 1100 liquid chromatograph"
+      },
+      "rows": {
+        "free_aspartic_acid": {
+          "value": 2.03,
+          "unit": "mg/g",
+          "sd": 0.02,
+          "quote": "Asp … HAD 2.03 ± 0.02"
+        },
+        "free_glutamic_acid": {
+          "value": 6.78,
+          "unit": "mg/g",
+          "sd": 0.03,
+          "quote": "Glu … HAD 6.78 ± 0.03"
+        },
+        "free_serine": {
+          "value": 1.09,
+          "unit": "mg/g",
+          "sd": 0.01,
+          "quote": "Ser … HAD 1.09 ± 0.01"
+        },
+        "free_histidine": {
+          "value": 0.9,
+          "unit": "mg/g",
+          "sd": 0.02,
+          "quote": "His … HAD 0.90 ± 0.02"
+        },
+        "free_glycine": {
+          "value": 0.83,
+          "unit": "mg/g",
+          "sd": 0.02,
+          "quote": "Gly … HAD 0.83 ± 0.02"
+        },
+        "free_proline": {
+          "value": 1.64,
+          "unit": "mg/g",
+          "sd": 0.02,
+          "quote": "Pro … HAD 1.64 ± 0.02"
+        },
+        "free_arginine": {
+          "value": 2.78,
+          "unit": "mg/g",
+          "sd": 0.02,
+          "quote": "Arg … HAD 2.78 ± 0.02"
+        },
+        "free_alanine": {
+          "value": 10.85,
+          "unit": "mg/g",
+          "sd": 0.02,
+          "quote": "Ala … HAD 10.85 ± 0.02"
+        },
+        "free_tyrosine": {
+          "value": 2.07,
+          "unit": "mg/g",
+          "sd": 0.02,
+          "quote": "Tyr … HAD 2.07 ± 0.02"
+        },
+        "free_threonine": {
+          "value": 4.08,
+          "unit": "mg/g",
+          "sd": 0.02,
+          "quote": "Thr … HAD 4.08 ± 0.02"
+        },
+        "free_valine": {
+          "value": 3.14,
+          "unit": "mg/g",
+          "sd": 0.02,
+          "quote": "Val … HAD 3.14 ± 0.02"
+        },
+        "free_methionine": {
+          "value": 0.28,
+          "unit": "mg/g",
+          "sd": 0.03,
+          "quote": "Met … HAD 0.28 ± 0.03"
+        },
+        "free_isoleucine": {
+          "value": 0.42,
+          "unit": "mg/g",
+          "sd": 0.04,
+          "quote": "Ile … HAD 0.42 ± 0.04"
+        },
+        "free_phenylalanine": {
+          "value": 1.17,
+          "unit": "mg/g",
+          "sd": 0.04,
+          "quote": "Phe … HAD 1.17 ± 0.04"
+        },
+        "free_leucine": {
+          "value": 1.31,
+          "unit": "mg/g",
+          "sd": 0.03,
+          "quote": "Leu … HAD 1.31 ± 0.03"
+        },
+        "free_lysine": {
+          "value": 2.16,
+          "unit": "mg/g",
+          "sd": 0.03,
+          "quote": "Lys … HAD 2.16 ± 0.03"
+        }
+      }
+    },
+    "zhang-2022-drying/hot-air-nucleotides": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "dry_weight",
+        "method": "Water extraction, boiled 1 min; HPLC, Sunfire C18 column, UV 254 nm"
+      },
+      "rows": {
+        "cmp": {
+          "value": 1.15,
+          "unit": "mg/g",
+          "sd": 0.11,
+          "quote": "5′-CMP … HAD 1.15 ± 0.11"
+        },
+        "amp": {
+          "value": 1.06,
+          "unit": "mg/g",
+          "sd": 0.07,
+          "quote": "5′-AMP … HAD 1.06 ± 0.07"
+        },
+        "ump": {
+          "value": 5.26,
+          "unit": "mg/g",
+          "sd": 0.19,
+          "quote": "5′-UMP … HAD 5.26 ± 0.19"
+        },
+        "gmp": {
+          "value": 0.42,
+          "unit": "mg/g",
+          "sd": 0.1,
+          "quote": "5′-GMP … HAD 0.42 ± 0.10"
+        },
+        "imp": {
+          "value": 0.11,
+          "unit": "mg/g",
+          "sd": 0.0,
+          "quote": "5′-IMP … HAD 0.11 ± 0.00"
+        }
+      }
+    },
+    "zhang-2022-drying/freeze-dried-free-amino-acids": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "dry_weight",
+        "method": "5% trichloroacetic acid extraction with ultrasound; Agilent 1100 liquid chromatograph"
+      },
+      "rows": {
+        "free_aspartic_acid": {
+          "value": 1.59,
+          "unit": "mg/g",
+          "sd": 0.05,
+          "quote": "Asp … VFD 1.59 ± 0.05"
+        },
+        "free_glutamic_acid": {
+          "value": 5.28,
+          "unit": "mg/g",
+          "sd": 0.06,
+          "quote": "Glu … VFD 5.28 ± 0.06"
+        },
+        "free_serine": {
+          "value": 1.07,
+          "unit": "mg/g",
+          "sd": 0.01,
+          "quote": "Ser … VFD 1.07 ± 0.01"
+        },
+        "free_histidine": {
+          "value": 1.11,
+          "unit": "mg/g",
+          "sd": 0.01,
+          "quote": "His … VFD 1.11 ± 0.01"
+        },
+        "free_glycine": {
+          "value": 0.82,
+          "unit": "mg/g",
+          "sd": 0.04,
+          "quote": "Gly … VFD 0.82 ± 0.04"
+        },
+        "free_proline": {
+          "value": 2.2,
+          "unit": "mg/g",
+          "sd": 0.0,
+          "quote": "Pro … VFD 2.20 ± 0.00"
+        },
+        "free_arginine": {
+          "value": 2.52,
+          "unit": "mg/g",
+          "sd": 0.04,
+          "quote": "Arg … VFD 2.52 ± 0.04"
+        },
+        "free_alanine": {
+          "value": 8.55,
+          "unit": "mg/g",
+          "sd": 0.03,
+          "quote": "Ala … VFD 8.55 ± 0.03"
+        },
+        "free_tyrosine": {
+          "value": 1.79,
+          "unit": "mg/g",
+          "sd": 0.01,
+          "quote": "Tyr … VFD 1.79 ± 0.01"
+        },
+        "free_threonine": {
+          "value": 3.66,
+          "unit": "mg/g",
+          "sd": 0.04,
+          "quote": "Thr … VFD 3.66 ± 0.04"
+        },
+        "free_valine": {
+          "value": 2.88,
+          "unit": "mg/g",
+          "sd": 0.02,
+          "quote": "Val … VFD 2.88 ± 0.02"
+        },
+        "free_methionine": {
+          "value": 0.19,
+          "unit": "mg/g",
+          "sd": 0.03,
+          "quote": "Met … VFD 0.19 ± 0.03"
+        },
+        "free_isoleucine": {
+          "value": 0.56,
+          "unit": "mg/g",
+          "sd": 0.03,
+          "quote": "Ile … VFD 0.56 ± 0.03"
+        },
+        "free_phenylalanine": {
+          "value": 0.79,
+          "unit": "mg/g",
+          "sd": 0.02,
+          "quote": "Phe … VFD 0.79 ± 0.02"
+        },
+        "free_leucine": {
+          "value": 1.21,
+          "unit": "mg/g",
+          "sd": 0.03,
+          "quote": "Leu … VFD 1.21 ± 0.03"
+        },
+        "free_lysine": {
+          "value": 1.88,
+          "unit": "mg/g",
+          "sd": 0.02,
+          "quote": "Lys … VFD 1.88 ± 0.02"
+        }
+      }
+    },
+    "zhang-2022-drying/freeze-dried-nucleotides": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "dry_weight",
+        "method": "Water extraction, boiled 1 min; HPLC, Sunfire C18 column, UV 254 nm"
+      },
+      "rows": {
+        "cmp": {
+          "value": 1.06,
+          "unit": "mg/g",
+          "sd": 0.07,
+          "quote": "5′-CMP … VFD 1.06 ± 0.07"
+        },
+        "amp": {
+          "value": 0.62,
+          "unit": "mg/g",
+          "sd": 0.11,
+          "quote": "5′-AMP … VFD 0.62 ± 0.11"
+        },
+        "ump": {
+          "value": 5.96,
+          "unit": "mg/g",
+          "sd": 0.05,
+          "quote": "5′-UMP … VFD 5.96 ± 0.05"
+        },
+        "gmp": {
+          "value": 0.53,
+          "unit": "mg/g",
+          "sd": 0.11,
+          "quote": "5′-GMP … VFD 0.53 ± 0.11"
+        },
+        "imp": {
+          "value": 0.09,
+          "unit": "mg/g",
+          "sd": 0.04,
+          "quote": "5′-IMP … VFD 0.09 ± 0.04"
+        }
+      }
+    }
+  },
+  "facts": {
+    "zhang-2022-drying/octenone": {
+      "found": true,
+      "value": "1-Octen-3-one, described as a mushroom-like odor, had the highest odor activity value in hot-air-dried (871), freeze-dried (35212) and microwave plus hot-air dried (295) samples; not found in vacuum-dried samples. Measured by HS-SPME GC-MS on dried fruiting bodies, odor activity from literature thresholds in water.",
+      "quote": "1-Octen-3-one, described as a mushroom-like odor … In VFD samples, 1-octen-3-one had the highest OAV (35212), followed by 3-octanone (267)",
+      "record": {
+        "material": "fruiting_body (dried)",
+        "method": "HS-SPME GC-MS; odour activity value from thresholds in water"
+      },
+      "agrees": true
+    },
+    "zhang-2022-drying/freeze-dried-odour": {
+      "found": true,
+      "value": "Freeze-dried samples had strong mushroom odor. This is concluded from GC-MS and odor activity values; no tasting or smelling panel is described.",
+      "quote": "VFD samples had strong mushroom odor.",
+      "record": {
+        "material": "fruiting_body (freeze-dried)",
+        "how_judged": "Inferred from GC-MS and odour activity values; no human panel"
+      },
+      "agrees": true
+    }
+  }
+}

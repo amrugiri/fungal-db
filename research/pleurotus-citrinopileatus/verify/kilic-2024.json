@@ -1,0 +1,109 @@
+{
+  "reader": "third reader (verifier, blind)",
+  "read_at": "https://www.scielo.cl/pdf/maderas/v26/0718-221X-maderas-26-20.pdf",
+  "sets": {
+    "kilic-2024/panel": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Grown on oriental beech (Fagus orientalis) sawdust; equal amount of salt and oil added, heated in a household microwave oven at 600 W for 4 minutes",
+        "panel_size": "25",
+        "panel_type": "semi-trained panelists, aged 20 to 50, both sexes",
+        "scale_min": "1",
+        "scale_max": "4",
+        "scale_words": "hedonic scale: 1 (bad), 2 (medium), 3 (good), 4 (very good)",
+        "comparison_samples": "P. ostreatus, P. djamor, A. bisporus (control)"
+      },
+      "rows": {
+        "appearance": {
+          "value": 1.82,
+          "unit": "points",
+          "sd": 0.95,
+          "quote": "P. citrinopileatus | 1,82 ± 0,95a | 1,53 ± 0,87a | 2,00 ± 1,06a | 1,88 ± 0,99a | 1,59 ± 0,87a | 1,65 ± 1,11a"
+        },
+        "smell": {
+          "value": 1.53,
+          "unit": "points",
+          "sd": 0.87,
+          "quote": "P. citrinopileatus | 1,82 ± 0,95a | 1,53 ± 0,87a | 2,00 ± 1,06a | 1,88 ± 0,99a | 1,59 ± 0,87a | 1,65 ± 1,11a"
+        },
+        "colour": {
+          "value": 2.0,
+          "unit": "points",
+          "sd": 1.06,
+          "quote": "P. citrinopileatus | 1,82 ± 0,95a | 1,53 ± 0,87a | 2,00 ± 1,06a | 1,88 ± 0,99a | 1,59 ± 0,87a | 1,65 ± 1,11a"
+        },
+        "hardness": {
+          "value": 1.88,
+          "unit": "points",
+          "sd": 0.99,
+          "quote": "P. citrinopileatus | 1,82 ± 0,95a | 1,53 ± 0,87a | 2,00 ± 1,06a | 1,88 ± 0,99a | 1,59 ± 0,87a | 1,65 ± 1,11a"
+        },
+        "taste": {
+          "value": 1.59,
+          "unit": "points",
+          "sd": 0.87,
+          "quote": "P. citrinopileatus | 1,82 ± 0,95a | 1,53 ± 0,87a | 2,00 ± 1,06a | 1,88 ± 0,99a | 1,59 ± 0,87a | 1,65 ± 1,11a"
+        },
+        "overall_appreciation": {
+          "value": 1.65,
+          "unit": "points",
+          "sd": 1.11,
+          "quote": "P. citrinopileatus | 1,82 ± 0,95a | 1,53 ± 0,87a | 2,00 ± 1,06a | 1,88 ± 0,99a | 1,59 ± 0,87a | 1,65 ± 1,11a"
+        }
+      }
+    },
+    "kilic-2024/button-control": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "Bought from a commercial company (Afacan Mushroom, Trabzon); equal amount of salt and oil added, heated in a household microwave oven at 600 W for 4 minutes",
+        "panel_size": "25",
+        "panel_type": "semi-trained panelists, aged 20 to 50, both sexes",
+        "scale_min": "1",
+        "scale_max": "4",
+        "scale_words": "hedonic scale: 1 (bad), 2 (medium), 3 (good), 4 (very good)",
+        "comparison_samples": "P. ostreatus, P. citrinopileatus, P. djamor"
+      },
+      "rows": {
+        "appearance": {
+          "value": 2.65,
+          "unit": "points",
+          "sd": 0.93,
+          "quote": "A. bisporus | 2,65 ± 0,93b | 2,65 ± 0,99b | 2,59 ± 1,12a | 2,76 ± 0,83b | 2,94 ± 0,97b | 2,88 ± 0,93b"
+        },
+        "smell": {
+          "value": 2.65,
+          "unit": "points",
+          "sd": 0.99,
+          "quote": "A. bisporus | 2,65 ± 0,93b | 2,65 ± 0,99b | 2,59 ± 1,12a | 2,76 ± 0,83b | 2,94 ± 0,97b | 2,88 ± 0,93b"
+        },
+        "colour": {
+          "value": 2.59,
+          "unit": "points",
+          "sd": 1.12,
+          "quote": "A. bisporus | 2,65 ± 0,93b | 2,65 ± 0,99b | 2,59 ± 1,12a | 2,76 ± 0,83b | 2,94 ± 0,97b | 2,88 ± 0,93b"
+        },
+        "hardness": {
+          "value": 2.76,
+          "unit": "points",
+          "sd": 0.83,
+          "quote": "A. bisporus | 2,65 ± 0,93b | 2,65 ± 0,99b | 2,59 ± 1,12a | 2,76 ± 0,83b | 2,94 ± 0,97b | 2,88 ± 0,93b"
+        },
+        "taste": {
+          "value": 2.94,
+          "unit": "points",
+          "sd": 0.97,
+          "quote": "A. bisporus | 2,65 ± 0,93b | 2,65 ± 0,99b | 2,59 ± 1,12a | 2,76 ± 0,83b | 2,94 ± 0,97b | 2,88 ± 0,93b"
+        },
+        "overall_appreciation": {
+          "value": 2.88,
+          "unit": "points",
+          "sd": 0.93,
+          "quote": "A. bisporus | 2,65 ± 0,93b | 2,65 ± 0,99b | 2,59 ± 1,12a | 2,76 ± 0,83b | 2,94 ± 0,97b | 2,88 ± 0,93b"
+        }
+      }
+    }
+  },
+  "facts": {}
+}

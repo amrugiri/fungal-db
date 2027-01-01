@@ -1,0 +1,50 @@
+{
+ "source": {
+  "id": "hsu-2025",
+  "kind": "journal",
+  "authors": "Hsu CC, Chen CM, Ju YM, Wu YC, Hsieh HM, Yang SH, Su CT, Fang TC, Setyaningsih W, Li SC",
+  "year": 2025,
+  "title": "Effects of Consuming Pulsed UV Light-Treated Pleurotus citrinopileatus on Vitamin D Nutritional Status in Healthy Adults",
+  "venue": "Foods 14(2): 259",
+  "doi": "10.3390/foods14020259",
+  "url": "https://doi.org/10.3390/foods14020259",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11765126/fullTextXML",
+  "funding": "Council of Agriculture in Taiwan, 111AS-11.1.2-CI-C1"
+ },
+ "sets": [
+  {
+   "id": "hsu-2025/uv-fresh",
+   "kind": "composition",
+   "material": "test_product",
+   "basis": "fresh_weight",
+   "locator": "Table 1, row Average, column Fresh PC Mushroom",
+   "record": {
+    "strain_or_product": "fresh P. citrinopileatus from a mushroom farmer in Yuchi, Taiwan, treated with pulsed UV light; average of four batches",
+    "protein_method": "not applicable: vitamin D2 only",
+    "nitrogen_factor": "not applicable",
+    "note": "Untreated fresh mushrooms held less than 1 µg per 100 g"
+   },
+   "rows": [
+    {
+     "key": "vitamin_d2",
+     "value": 248.2,
+     "unit": "µg/100 g",
+     "sd": 10.0,
+     "quote": "Average | 248.2 ± 10.0 | 228.9 ± 5.6 | 7.8"
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "rejected": [
+  {
+   "what": "Blood vitamin D results",
+   "why": "Health outcome, out of scope"
+  },
+  {
+   "what": "Cooked mushroom column",
+   "why": "Kept to the fresh value; the loss on cooking was 7.8%"
+  }
+ ]
+}

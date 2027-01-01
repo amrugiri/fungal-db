@@ -1,0 +1,212 @@
+{
+ "source": {
+  "id": "zeng-2025-djamor",
+  "kind": "journal",
+  "authors": "Zeng L, Xu Y-H, Wan L-L, Sun Y-F, Cui B-K",
+  "year": 2025,
+  "title": "Taxonomy and phylogeny of the Pleurotus djamor complex with descriptions of a new species from China",
+  "venue": "MycoKeys 126: 119–133",
+  "doi": "10.3897/mycokeys.126.162530",
+  "url": "https://doi.org/10.3897/mycokeys.126.162530",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12712628/fullTextXML",
+  "funding": "National Natural Science Foundation of China (32325001); National Key R&D Program of China (2023YFD1201600); Fundamental Research Funds for the Central Universities (QNTD202509)"
+ },
+ "sets": [
+  {
+   "id": "zeng-2025-djamor/size",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Taxonomy, Pleurotus djamor, Description (first sentences); cap_diameter is the second, wider pair of numbers printed for the pileus; cap_thickness is the context when dry",
+   "record": {
+    "strain_or_product": "wild specimens from Puerto Rico (Cui 16855, 16861, 16862, 16890, 16902, 16920, 16922, 16925), identified by form, four of the eight also by DNA",
+    "conditions": "wild, collected in July 2018; on angiosperm trees",
+    "method": "not stated beside the description"
+   },
+   "rows": [
+    {
+     "key": "cap_diameter",
+     "min": 20,
+     "max": 100,
+     "unit": "mm",
+     "quote": "Pileus 20–70 × 20–100 mm, flabelliform, clay-buff to salmon (6B/C4–6A4) or white when young, brown at maturity"
+    },
+    {
+     "key": "stem_length",
+     "min": 5,
+     "max": 10,
+     "unit": "mm",
+     "quote": "Stipe 5–10 mm long, 4–8 mm in diam., laterally stipitate or sessile."
+    },
+    {
+     "key": "stem_diameter",
+     "min": 4,
+     "max": 8,
+     "unit": "mm",
+     "quote": "Stipe 5–10 mm long, 4–8 mm in diam., laterally stipitate or sessile."
+    },
+    {
+     "key": "cap_thickness",
+     "min": 1,
+     "max": 3,
+     "unit": "mm",
+     "quote": "Context 1–3 mm thick when dry."
+    }
+   ]
+  },
+  {
+   "id": "zeng-2025-djamor/microscopic-size",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Taxonomy, Pleurotus djamor, Description, paragraph on basidiospores and basidia, main ranges without the bracketed extremes; hypha_diameter is that of the generative hyphae of the pileus trama",
+   "record": {
+    "strain_or_product": "wild specimens from Puerto Rico (Cui 16855, 16861, 16862, 16890, 16902, 16920, 16922, 16925), identified by form, four of the eight also by DNA",
+    "conditions": "wild, collected in July 2018; on angiosperm trees",
+    "method": "not stated beside the description"
+   },
+   "rows": [
+    {
+     "key": "spore_length",
+     "min": 7.0,
+     "max": 9.5,
+     "unit": "μm",
+     "quote": "Basidiospores (6.8–) 7.0–9.5 (–10.6) × (2.8–) 3.1–4.2 (–4.4) μm, L = 8.0 μm, W = 3.54 μm, Q = 2.24–2.28 (n = 60/2), cylindrical-oblong, hyaline, thin-walled, smooth, IKI–, CB–."
+    },
+    {
+     "key": "spore_width",
+     "min": 3.1,
+     "max": 4.2,
+     "unit": "μm",
+     "quote": "Basidiospores (6.8–) 7.0–9.5 (–10.6) × (2.8–) 3.1–4.2 (–4.4) μm, L = 8.0 μm, W = 3.54 μm, Q = 2.24–2.28 (n = 60/2), cylindrical-oblong, hyaline, thin-walled, smooth, IKI–, CB–."
+    },
+    {
+     "key": "basidium_length",
+     "min": 27.1,
+     "max": 31.8,
+     "unit": "μm",
+     "quote": "Basidia 27.1–31.8 × 5.2–7.3 μm, clavate, 4–spored, hyaline, thin-walled."
+    },
+    {
+     "key": "basidium_width",
+     "min": 5.2,
+     "max": 7.3,
+     "unit": "μm",
+     "quote": "Basidia 27.1–31.8 × 5.2–7.3 μm, clavate, 4–spored, hyaline, thin-walled."
+    },
+    {
+     "key": "hypha_diameter",
+     "min": 4.0,
+     "max": 8.5,
+     "unit": "μm",
+     "quote": "Pileus trama dimitic, with generative hyphae 4.0–8.5 μm in diam, and skeletal hyphae 3.1–5.2 μm in diam."
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "zeng-2025-djamor/name",
+   "field": "accepted_name",
+   "value": "Pleurotus djamor (Rumph. ex Fr.) Boedijn",
+   "record": {
+    "authority": "(Rumph. ex Fr.) Boedijn"
+   },
+   "quote": "Pleurotus djamor (Rumph. ex Fr.) Boedijn was first described by Rumphius (1750) as Boletus fecundus arboreus",
+   "locator": "Introduction, first paragraph"
+  },
+  {
+   "id": "zeng-2025-djamor/synonym-salmoneostramineus",
+   "field": "synonym",
+   "value": "Pleurotus salmoneostramineus, previously regarded as a synonym",
+   "record": {},
+   "quote": "P. djamor var. roseus, P. flabellatus, P. ostreatoroseus, and P. salmoneostramineus have previously been regarded as synonyms of P. djamor (Corner 1981; Nicholl and Petersen 2000; Zervakis et al. 2019).",
+   "locator": "Discussion, paragraph on sequences labelled under different names"
+  },
+  {
+   "id": "zeng-2025-djamor/synonym-flabellatus",
+   "field": "synonym",
+   "value": "Pleurotus flabellatus, previously regarded as a synonym",
+   "record": {},
+   "quote": "P. djamor var. roseus, P. flabellatus, P. ostreatoroseus, and P. salmoneostramineus have previously been regarded as synonyms of P. djamor (Corner 1981; Nicholl and Petersen 2000; Zervakis et al. 2019).",
+   "locator": "Discussion, paragraph on sequences labelled under different names"
+  },
+  {
+   "id": "zeng-2025-djamor/synonym-ostreatoroseus",
+   "field": "synonym",
+   "value": "Pleurotus ostreatoroseus, previously regarded as a synonym",
+   "record": {},
+   "quote": "P. djamor var. roseus, P. flabellatus, P. ostreatoroseus, and P. salmoneostramineus have previously been regarded as synonyms of P. djamor (Corner 1981; Nicholl and Petersen 2000; Zervakis et al. 2019).",
+   "locator": "Discussion, paragraph on sequences labelled under different names"
+  },
+  {
+   "id": "zeng-2025-djamor/synonym-roseus",
+   "field": "synonym",
+   "value": "Pleurotus djamor var. roseus, previously regarded as a synonym",
+   "record": {},
+   "quote": "P. djamor var. roseus, P. flabellatus, P. ostreatoroseus, and P. salmoneostramineus have previously been regarded as synonyms of P. djamor (Corner 1981; Nicholl and Petersen 2000; Zervakis et al. 2019).",
+   "locator": "Discussion, paragraph on sequences labelled under different names"
+  },
+  {
+   "id": "zeng-2025-djamor/cap",
+   "field": "morphology",
+   "value": "Fan-shaped cap, clay-buff to salmon or white when young and brown at maturity, with a dry, hairless surface",
+   "record": {
+    "structure": "cap"
+   },
+   "quote": "flabelliform, clay-buff to salmon (6B/C4–6A4) or white when young, brown at maturity; surface dry, glabrous; margin entire.",
+   "locator": "Taxonomy, Pleurotus djamor, Description"
+  },
+  {
+   "id": "zeng-2025-djamor/gills",
+   "field": "morphology",
+   "value": "Gills run down the stem; white when young, pinkish buff when old",
+   "record": {
+    "structure": "gills"
+   },
+   "quote": "Lamellae decurrent, margin entire … white when young becoming pinkish buff (5A3) when old.",
+   "locator": "Taxonomy, Pleurotus djamor, Description"
+  },
+  {
+   "id": "zeng-2025-djamor/stem",
+   "field": "morphology",
+   "value": "Stem attached at the side, or absent",
+   "record": {
+    "structure": "stem"
+   },
+   "quote": "laterally stipitate or sessile.",
+   "locator": "Taxonomy, Pleurotus djamor, Description"
+  },
+  {
+   "id": "zeng-2025-djamor/hyphae",
+   "field": "morphology",
+   "value": "The cap flesh and the stem have two kinds of hyphae, generative and skeletal (dimitic)",
+   "record": {
+    "structure": "hyphae"
+   },
+   "quote": "Pileus trama dimitic, with generative hyphae 4.0–8.5 μm in diam, and skeletal hyphae 3.1–5.2 μm in diam. Stem context dimitic, with generative hyphae 3.4–6.8 μm in diam, and skeletal hyphae 2.6–4.2 μm in diam.",
+   "locator": "Taxonomy, Pleurotus djamor, Description, last sentences"
+  },
+  {
+   "id": "zeng-2025-djamor/growth",
+   "field": "morphology",
+   "value": "Grows alone, in groups or in overlapping tiers, on broadleaf trees",
+   "record": {
+    "structure": "growth habit"
+   },
+   "quote": "Solitary, gregarious to imbricate, on angiosperm trees in the tropical forests of Southeast Asia and the Americas.",
+   "locator": "Taxonomy, Pleurotus djamor, Habitat and distribution"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Breadth of the gills",
+   "why": "the lower end is printed with the letter l in place of the digit 1 (\"l–7.5 mm in dry state\")"
+  },
+  {
+   "what": "P. eous as a synonym",
+   "why": "the paper does not mention the name"
+  }
+ ]
+}

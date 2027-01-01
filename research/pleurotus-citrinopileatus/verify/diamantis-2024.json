@@ -1,0 +1,100 @@
+{
+  "reader": "third reader (verifier, blind)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11434184/fullTextXML",
+  "sets": {
+    "diamantis-2024/wheat-straw": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "commercial strain AMRL 155, grown on the control substrate (wheat straw, WS)",
+        "protein_method": "Bradford method (Coomassie Brilliant blue, 595 nm)",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "ash": {
+          "value": 6.6,
+          "unit": "%",
+          "sd": 1.0,
+          "quote": "WS | 90.4 ± 2.8 | 6.6 ± 1.0 | 65.7 ± 3.4 | 24.4 ± 1.0 | 3.3 ± 0.5"
+        },
+        "carbohydrate": {
+          "value": 65.7,
+          "unit": "%, w/w",
+          "sd": 3.4,
+          "quote": "WS | 90.4 ± 2.8 | 6.6 ± 1.0 | 65.7 ± 3.4 | 24.4 ± 1.0 | 3.3 ± 0.5"
+        },
+        "protein": {
+          "value": 24.4,
+          "unit": "%, w/w",
+          "sd": 1.0,
+          "quote": "WS | 90.4 ± 2.8 | 6.6 ± 1.0 | 65.7 ± 3.4 | 24.4 ± 1.0 | 3.3 ± 0.5"
+        },
+        "fat": {
+          "value": 3.3,
+          "unit": "%, w/w",
+          "sd": 0.5,
+          "quote": "WS | 90.4 ± 2.8 | 6.6 ± 1.0 | 65.7 ± 3.4 | 24.4 ± 1.0 | 3.3 ± 0.5"
+        }
+      }
+    },
+    "diamantis-2024/spent-substrate": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "commercial strain AMRL 155, grown on SMS 50%-HRL 40% (spent mushroom substrate and hydroponic roots of leafy vegetables)",
+        "protein_method": "Bradford method (Coomassie Brilliant blue, 595 nm)",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "ash": {
+          "value": 8.2,
+          "unit": "%",
+          "sd": 0.8,
+          "quote": "SMS 50%-HRL 40% | 88.8 ± 2.8 | 8.2 ± 0.8 | 52.0 ± 2.9 | 34.7 ± 0.8 | 5.1 ± 0.7"
+        },
+        "carbohydrate": {
+          "value": 52.0,
+          "unit": "%, w/w",
+          "sd": 2.9,
+          "quote": "SMS 50%-HRL 40% | 88.8 ± 2.8 | 8.2 ± 0.8 | 52.0 ± 2.9 | 34.7 ± 0.8 | 5.1 ± 0.7"
+        },
+        "protein": {
+          "value": 34.7,
+          "unit": "%, w/w",
+          "sd": 0.8,
+          "quote": "SMS 50%-HRL 40% | 88.8 ± 2.8 | 8.2 ± 0.8 | 52.0 ± 2.9 | 34.7 ± 0.8 | 5.1 ± 0.7"
+        },
+        "fat": {
+          "value": 5.1,
+          "unit": "%, w/w",
+          "sd": 0.7,
+          "quote": "SMS 50%-HRL 40% | 88.8 ± 2.8 | 8.2 ± 0.8 | 52.0 ± 2.9 | 34.7 ± 0.8 | 5.1 ± 0.7"
+        }
+      }
+    },
+    "diamantis-2024/size": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "commercial strain AMRL 155",
+        "conditions": "grown in 1 kg bags on the control substrate (wheat straw, WS); fructification at 17 ± 1 °C",
+        "method": "not stated"
+      },
+      "rows": {
+        "cap_diameter": {
+          "value": 5.2,
+          "unit": "cm",
+          "sd": 0.7,
+          "quote": "WS | 27 ± 6 | 73.5 ± 5.3 | 5.2 ± 0.7 | 2.0 ± 0.0"
+        },
+        "stem_length": {
+          "value": 2.0,
+          "unit": "cm",
+          "sd": 0.0,
+          "quote": "WS | 27 ± 6 | 73.5 ± 5.3 | 5.2 ± 0.7 | 2.0 ± 0.0"
+        }
+      }
+    }
+  },
+  "facts": {}
+}

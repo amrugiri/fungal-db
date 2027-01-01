@@ -1,0 +1,29 @@
+{
+  "reader": "second reader (blind), Claude; facts re-read by a fresh verifier, 2027-01-01",
+  "read_at": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13188502&rettype=xml",
+  "sets": {},
+  "facts": {
+    "wirasathien-2026/thai-limit": {
+      "found": true,
+      "value": "The Thai FDA limits dietary supplements to 230 mg of C. militaris powder (given elsewhere in the Discussion as a daily intake) and no more than 0.03% of cordycepin. Reference 38 is the Food Division's positive lists of active ingredients for dietary supplements, 2024.",
+      "quote": "the Thai FDA limits the dose in dietary supplements containing 230 mg of C. militaris powder, no more than 0.03% of cordycepin, and no more than three grams of C. sinensis [38].",
+      "record": {
+        "jurisdiction": "Thailand",
+        "identifier": "Positive lists of active ingredients for dietary supplements (reference 38)",
+        "date": "2024 (reference 38)",
+        "outcome_words": "the Thai FDA limits the dose in dietary supplements containing 230 mg of C. militaris powder, no more than 0.03% of cordycepin",
+        "strain_or_product": "C. militaris powder in dietary supplements; no strain stated"
+      },
+      "agrees": true
+    },
+    "wirasathien-2026/kidney-reports": {
+      "found": true,
+      "value": "Healthcare providers in Thailand have reported cases of acute kidney injury related to dietary supplements labelled with C. militaris. The paper reports a link, not proof of cause; it also found corticosteroids in some Cordyceps products.",
+      "quote": "Although generally regarded as safe, healthcare providers in Thailand have reported cases of acute kidney injury related to the consumption of dietary supplements labeled with C. militaris [16].",
+      "record": {
+        "material": "commercial_product (dietary supplements)"
+      },
+      "agrees": true
+    }
+  }
+}

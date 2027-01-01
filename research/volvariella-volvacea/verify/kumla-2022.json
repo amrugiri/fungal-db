@@ -1,0 +1,50 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.mdpi.com/1424-2818/14/3/161/pdf",
+  "sets": {
+    "kumla-2022/sizes": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "not_applicable",
+        "strain_or_product": "not stated for the row; species range compiled from references [9,51] and this study",
+        "conditions": "specimens from Asia and East Africa",
+        "method": "not stated for the row; table compares published descriptions with this study"
+      },
+      "rows": {
+        "cap_diameter": {
+          "min": 50,
+          "max": 100,
+          "unit": "mm",
+          "quote": "V. volvacea | Asia and East Africa | 50–100 | 6.0–9.0 × 4.7–5.7 | 30–35 × 7.5–9.0 | 45–120 × 17–30 | 40–70 × 10–15 | [9,51], This study"
+        },
+        "spore_length": {
+          "min": 6.0,
+          "max": 9.0,
+          "unit": "µm",
+          "quote": "V. volvacea | Asia and East Africa | 50–100 | 6.0–9.0 × 4.7–5.7 | 30–35 × 7.5–9.0 | 45–120 × 17–30 | 40–70 × 10–15 | [9,51], This study"
+        },
+        "spore_width": {
+          "min": 4.7,
+          "max": 5.7,
+          "unit": "µm",
+          "quote": "V. volvacea | Asia and East Africa | 50–100 | 6.0–9.0 × 4.7–5.7 | 30–35 × 7.5–9.0 | 45–120 × 17–30 | 40–70 × 10–15 | [9,51], This study"
+        },
+        "basidium_length": {
+          "min": 30,
+          "max": 35,
+          "unit": "µm",
+          "quote": "V. volvacea | Asia and East Africa | 50–100 | 6.0–9.0 × 4.7–5.7 | 30–35 × 7.5–9.0 | 45–120 × 17–30 | 40–70 × 10–15 | [9,51], This study"
+        },
+        "basidium_width": {
+          "min": 7.5,
+          "max": 9.0,
+          "unit": "µm",
+          "quote": "V. volvacea | Asia and East Africa | 50–100 | 6.0–9.0 × 4.7–5.7 | 30–35 × 7.5–9.0 | 45–120 × 17–30 | 40–70 × 10–15 | [9,51], This study"
+        }
+      }
+    }
+  },
+  "facts": {}
+}

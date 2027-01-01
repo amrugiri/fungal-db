@@ -1,0 +1,20 @@
+{
+  "id": "eguchi-2015",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "No DOI. Crossref has no record for it: a title search and a journal lookup (Advances in Environmental Biology, ISSN 1995-0756 / 1998-1066, publisher AENSI) found only 198 backfile DOIs, none for 2015 Special Issue. Resolved from the PDF itself at the source URL (HTTP 200, 12 pages).",
+    "PDF first page matches: title, first author Fumio Eguchi, 7 authors, \"Advances in Environmental Biology, 9(22) Special 2015, Pages: 54-65\", received 5 Aug 2015, accepted 20 Sept 2015, available online 30 Sept 2015.",
+    "Source file writes the first author as \"Eguchi F\"; PDF gives Fumio Eguchi. Consistent.",
+    "Peer review NOT established, so peer_reviewed is recorded as false (meaning not confirmed, not proven absent). The PDF shows received/accepted dates but no statement of review. The journal home page (aensiweb.com/AEB/) claims \"An International open free access peer Reviewed Research Journal\" and links a review policy; that policy page says only \"Manuscripts are reviewed by expertise in the research area\", with no number of reviewers or timeline. It links an Article Processing Charges page.",
+    "Not listed in DOAJ (searched both ISSNs: 0 results). Crossref holds no current DOIs for the journal (last DOI year 2022). Publisher AENSI (American-Eurasian Network for Scientific Information) lists its own indexing (CABI, EBSCOhost, Gale, Index Copernicus, DOAJ, SIS and others) on its Abstracting and Indexing page; the DOAJ claim is contradicted by my DOAJ search, and I did not verify the others. I could not check Beall list entries (Wikipedia page does not reproduce it; archive.org blocked). I did not confirm from memory that AENSI is a predatory publisher and make no such claim.",
+    "Treat as not confirmed peer reviewed; a person should decide. The URL folder name \"Special IPN Bandung Sept\" suggests a special issue tied to a meeting; I did not confirm that it holds proceedings."
+  ]
+}

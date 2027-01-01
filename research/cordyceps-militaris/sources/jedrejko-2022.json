@@ -1,0 +1,206 @@
+{
+ "source": {
+  "id": "jedrejko-2022",
+  "kind": "journal",
+  "authors": "Jędrejko KJ, Kała K, Sułkowska-Ziaja K, Krakowska A, Zięba P, Marzec K, Szewczyk A, Sękara A, Pytko-Polończyk J, Muszyńska B",
+  "year": 2022,
+  "title": "Cordyceps militaris—Fruiting Bodies, Mycelium, and Supplements: Valuable Component of Daily Diet",
+  "venue": "Antioxidants 11(10):1861",
+  "doi": "10.3390/antiox11101861",
+  "url": "https://www.mdpi.com/2076-3921/11/10/1861",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9598386/fullTextXML",
+  "funding": "qLIFE Priority Research Area, Strategic Programme Excellence Initiative at the Jagiellonian University; N41/DBS/000803 project"
+ },
+ "sets": [
+  {
+   "id": "jedrejko-2022/mycelium-minerals",
+   "kind": "composition",
+   "material": "mycelium",
+   "basis": "dry_weight",
+   "locator": "Table 1, upper block (before digestion), row Mycelium from in vitro cultures",
+   "record": {
+    "strain_or_product": "Mycelium grown by the authors in a bioreactor holding 10 L of medium, freeze-dried; strain not stated",
+    "protein_method": "not measured",
+    "nitrogen_factor": "not applicable"
+   },
+   "rows": [
+    {
+     "key": "calcium",
+     "value": 351.0,
+     "unit": "mg/100 g d.w.",
+     "quote": "Mycelium from in vitro cultures | 351 ± 5 b | 1.77 ± 0.06 d | 9.36 ± 0.27 b | 1371 ± 21 e | 332 ± 10 a | nd | 932 ± 15 f | 14.0 ± 0.8 c",
+     "sd": 5.0
+    },
+    {
+     "key": "iron",
+     "value": 9.36,
+     "unit": "mg/100 g d.w.",
+     "quote": "Mycelium from in vitro cultures | 351 ± 5 b | 1.77 ± 0.06 d | 9.36 ± 0.27 b | 1371 ± 21 e | 332 ± 10 a | nd | 932 ± 15 f | 14.0 ± 0.8 c",
+     "sd": 0.27
+    },
+    {
+     "key": "potassium",
+     "value": 1371.0,
+     "unit": "mg/100 g d.w.",
+     "quote": "Mycelium from in vitro cultures | 351 ± 5 b | 1.77 ± 0.06 d | 9.36 ± 0.27 b | 1371 ± 21 e | 332 ± 10 a | nd | 932 ± 15 f | 14.0 ± 0.8 c",
+     "sd": 21.0
+    },
+    {
+     "key": "magnesium",
+     "value": 332.0,
+     "unit": "mg/100 g d.w.",
+     "quote": "Mycelium from in vitro cultures | 351 ± 5 b | 1.77 ± 0.06 d | 9.36 ± 0.27 b | 1371 ± 21 e | 332 ± 10 a | nd | 932 ± 15 f | 14.0 ± 0.8 c",
+     "sd": 10.0
+    },
+    {
+     "key": "sodium",
+     "value": 932.0,
+     "unit": "mg/100 g d.w.",
+     "quote": "Mycelium from in vitro cultures | 351 ± 5 b | 1.77 ± 0.06 d | 9.36 ± 0.27 b | 1371 ± 21 e | 332 ± 10 a | nd | 932 ± 15 f | 14.0 ± 0.8 c",
+     "sd": 15.0
+    },
+    {
+     "key": "zinc",
+     "value": 14.0,
+     "unit": "mg/100 g d.w.",
+     "quote": "Mycelium from in vitro cultures | 351 ± 5 b | 1.77 ± 0.06 d | 9.36 ± 0.27 b | 1371 ± 21 e | 332 ± 10 a | nd | 932 ± 15 f | 14.0 ± 0.8 c",
+     "sd": 0.8
+    }
+   ]
+  },
+  {
+   "id": "jedrejko-2022/mycelium-ergosterol",
+   "kind": "composition",
+   "material": "mycelium",
+   "basis": "dry_weight",
+   "locator": "Table 2, upper block (before digestion), row Ergosterol, column Mycelium from in vitro cultures",
+   "record": {
+    "strain_or_product": "Mycelium grown by the authors in a bioreactor holding 10 L of medium, freeze-dried; strain not stated",
+    "protein_method": "not measured",
+    "nitrogen_factor": "not applicable"
+   },
+   "rows": [
+    {
+     "key": "ergosterol",
+     "value": 477,
+     "unit": "mg/100 g d.w.",
+     "quote": "Ergosterol | 477 ± 1 a | 95.5 ± 0.4 e | 259 ± 1 b | 142 ± 3 d | 155 ± 1 c | 4.28 ± 0.01 f",
+     "sd": 1
+    }
+   ]
+  },
+  {
+   "id": "jedrejko-2022/fruiting-body-minerals",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 1, upper block (before digestion), row Fruiting bodies (own cultivation)",
+   "record": {
+    "strain_or_product": "Fruiting bodies grown by the authors; strain not stated",
+    "protein_method": "not measured",
+    "nitrogen_factor": "not applicable"
+   },
+   "rows": [
+    {
+     "key": "calcium",
+     "value": 312.0,
+     "unit": "mg/100 g d.w.",
+     "quote": "Fruiting bodies(own cultivation) | 312 ± 8 c | 0.982 ± 0.071 f | 7.54 ± 0.51 c | 1306 ± 33 e | 398 ± 7 b | 0.687 ± 0.160 c | 1224 ± 25 c | 10.8 ± 0.6 b",
+     "sd": 8.0
+    },
+    {
+     "key": "iron",
+     "value": 7.54,
+     "unit": "mg/100 g d.w.",
+     "quote": "Fruiting bodies(own cultivation) | 312 ± 8 c | 0.982 ± 0.071 f | 7.54 ± 0.51 c | 1306 ± 33 e | 398 ± 7 b | 0.687 ± 0.160 c | 1224 ± 25 c | 10.8 ± 0.6 b",
+     "sd": 0.51
+    },
+    {
+     "key": "potassium",
+     "value": 1306.0,
+     "unit": "mg/100 g d.w.",
+     "quote": "Fruiting bodies(own cultivation) | 312 ± 8 c | 0.982 ± 0.071 f | 7.54 ± 0.51 c | 1306 ± 33 e | 398 ± 7 b | 0.687 ± 0.160 c | 1224 ± 25 c | 10.8 ± 0.6 b",
+     "sd": 33.0
+    },
+    {
+     "key": "magnesium",
+     "value": 398.0,
+     "unit": "mg/100 g d.w.",
+     "quote": "Fruiting bodies(own cultivation) | 312 ± 8 c | 0.982 ± 0.071 f | 7.54 ± 0.51 c | 1306 ± 33 e | 398 ± 7 b | 0.687 ± 0.160 c | 1224 ± 25 c | 10.8 ± 0.6 b",
+     "sd": 7.0
+    },
+    {
+     "key": "sodium",
+     "value": 1224.0,
+     "unit": "mg/100 g d.w.",
+     "quote": "Fruiting bodies(own cultivation) | 312 ± 8 c | 0.982 ± 0.071 f | 7.54 ± 0.51 c | 1306 ± 33 e | 398 ± 7 b | 0.687 ± 0.160 c | 1224 ± 25 c | 10.8 ± 0.6 b",
+     "sd": 25.0
+    },
+    {
+     "key": "zinc",
+     "value": 10.8,
+     "unit": "mg/100 g d.w.",
+     "quote": "Fruiting bodies(own cultivation) | 312 ± 8 c | 0.982 ± 0.071 f | 7.54 ± 0.51 c | 1306 ± 33 e | 398 ± 7 b | 0.687 ± 0.160 c | 1224 ± 25 c | 10.8 ± 0.6 b",
+     "sd": 0.6
+    }
+   ]
+  },
+  {
+   "id": "jedrejko-2022/fruiting-body-ergosterol",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 2, upper block (before digestion), row Ergosterol, column Fruiting bodies (own cultivation)",
+   "record": {
+    "strain_or_product": "Fruiting bodies grown by the authors; strain not stated",
+    "protein_method": "not measured",
+    "nitrogen_factor": "not applicable"
+   },
+   "rows": [
+    {
+     "key": "ergosterol",
+     "value": 95.5,
+     "unit": "mg/100 g d.w.",
+     "quote": "Ergosterol | 477 ± 1 a | 95.5 ± 0.4 e | 259 ± 1 b | 142 ± 3 d | 155 ± 1 c | 4.28 ± 0.01 f",
+     "sd": 0.4
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "jedrejko-2022/bioreactor-yield",
+   "field": "production",
+   "value": "In aerated bioreactors the mycelium reached 16–17 g of dry weight per litre on average",
+   "record": {
+    "form": "mycelium",
+    "process": "Liquid Oddoux medium, 10 L, mixed by air, 10 days at 25 ± 2 °C"
+   },
+   "quote": "The yield of mycelium from the in vitro cultures grown on the Oddoux medium in aerated bioreactors was on average 16–17 g d.w./L.",
+   "locator": "Section 3, first paragraph; process in Section 2.4"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Fruiting bodies bought from ChinaLover Store",
+   "why": "The paper does not say how the species was confirmed"
+  },
+  {
+   "what": "Food supplements 1 and 2",
+   "why": "Supplements, one of them an extract"
+  },
+  {
+   "what": "Values after gastric and intestinal juice",
+   "why": "Amounts released in a test tube, not composition"
+  },
+  {
+   "what": "Free tryptophan and phenylalanine in Table 2",
+   "why": "Methanol extracts, not total amino acids"
+  },
+  {
+   "what": "Cordycepin and other bioactive compounds",
+   "why": "Out of scope"
+  }
+ ]
+}

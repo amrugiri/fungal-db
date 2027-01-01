@@ -1,0 +1,80 @@
+{
+  "reader": "second reader (blind), Claude; facts re-read by a fresh verifier, 2027-01-01",
+  "read_at": "https://epubs.icar.org.in/index.php/MR/article/download/149839/55257",
+  "sets": {
+    "kour-2024/composition": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "dry_weight",
+        "strain_or_product": "C. militaris DMRO116 (also printed DMRO 1164), ICAR-Directorate of Mushroom Research, Solan; grown on brown rice",
+        "protein_method": "Kjeldahl, AOAC (1984)",
+        "nitrogen_factor": "4.38"
+      },
+      "rows": {
+        "fat": {
+          "value": 3.84,
+          "unit": "% DW",
+          "sd": 0.02,
+          "quote": "Crude fat % DW 3.84 ± 0.02"
+        },
+        "protein": {
+          "value": 23.02,
+          "unit": "% DW",
+          "sd": 0.1,
+          "quote": "Crude protein % DW 23.02 ± 0.10"
+        },
+        "ash": {
+          "value": 2.06,
+          "unit": "% DW",
+          "sd": 0.12,
+          "quote": "Ash content % DW 2.06 ± 0.12"
+        },
+        "fibre": {
+          "value": 11.06,
+          "unit": "% DW",
+          "sd": 0.04,
+          "quote": "Crude fibre % DW 11.06 ± 0.04"
+        },
+        "carbohydrate": {
+          "value": 60.04,
+          "unit": "% DW",
+          "sd": 0.07,
+          "quote": "Total carbohydrate % DW 60.04 ± 0.07"
+        }
+      }
+    },
+    "kour-2024/moisture": {
+      "material": "fruiting_body",
+      "basis": "fresh_weight",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "fresh_weight",
+        "strain_or_product": "C. militaris DMRO116 (also printed DMRO 1164), ICAR-Directorate of Mushroom Research, Solan; grown on brown rice",
+        "protein_method": "Kjeldahl, AOAC (1984)",
+        "nitrogen_factor": "4.38"
+      },
+      "rows": {
+        "moisture": {
+          "value": 85.48,
+          "unit": "%",
+          "sd": 0.56,
+          "quote": "Moisture content % 85.48 ± 0.56"
+        }
+      }
+    }
+  },
+  "facts": {
+    "kour-2024/brown-rice": {
+      "found": true,
+      "value": "Fruiting bodies grown on brown rice in autoclaved culture bottles: 10 g brown rice plus 10 ml nutrient medium, inoculated with 5 ml liquid culture, incubated in the dark at 22°C, then lit 12 hours a day, and harvested 50 days after inoculation. Form: fruiting body; process: solid state fermentation.",
+      "quote": "was added to culture bottles containing 10 g brown rice substrate. The culture bottles were autoclaved and inoculated using 5 ml liquid culture. … Fruit bodies were harvested after 50 days of inoculation",
+      "record": {
+        "form": "fruiting body",
+        "process": "solid state fermentation on brown rice"
+      },
+      "agrees": true
+    }
+  }
+}

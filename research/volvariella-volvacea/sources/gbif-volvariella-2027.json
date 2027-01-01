@@ -1,0 +1,55 @@
+{
+ "source": {
+  "id": "gbif-volvariella-2027",
+  "kind": "taxonomy_db",
+  "authors": "GBIF Secretariat",
+  "year": 2027,
+  "title": "Volvariella volvacea (Bull.) Singer, GBIF Backbone Taxonomy",
+  "venue": "GBIF",
+  "doi": null,
+  "url": "https://www.gbif.org/species/5241445",
+  "access": "full_text",
+  "read_at": "https://api.gbif.org/v1/species/5241445",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "gbif-volvariella-2027/name",
+   "field": "accepted_name",
+   "value": "Volvariella volvacea (Bull.) Singer",
+   "record": {
+    "authority": "(Bull.) Singer"
+   },
+   "quote": "\"scientificName\":\"Volvariella volvacea (Bull.) Singer\"",
+   "locator": "record 5241445, scientificName and taxonomicStatus"
+  },
+  {
+   "id": "gbif-volvariella-2027/lineage",
+   "field": "lineage",
+   "value": "Fungi, Basidiomycota, Agaricomycetes, Agaricales, Pluteaceae, Volvariella",
+   "record": {
+    "rank": "species"
+   },
+   "quote": "\"kingdom\":\"Fungi\",\"phylum\":\"Basidiomycota\",\"order\":\"Agaricales\",\"family\":\"Pluteaceae\",\"genus\":\"Volvariella\" [...] \"class\":\"Agaricomycetes\"",
+   "locator": "record 5241445, kingdom to genus, and class"
+  },
+  {
+   "id": "gbif-volvariella-2027/synonym",
+   "field": "synonym",
+   "value": "Volvaria volvacea (Bull.) P.Kumm.",
+   "record": {},
+   "quote": "\"scientificName\":\"Volvaria volvacea (Bull.) P.Kumm.\" [...] \"taxonomicStatus\":\"SYNONYM\"",
+   "locator": "https://api.gbif.org/v1/species/5241445/synonyms?limit=50"
+  },
+  {
+   "id": "gbif-volvariella-2027/common",
+   "field": "common_name",
+   "value": "paddy straw mushroom",
+   "record": {},
+   "quote": "\"vernacularName\":\"paddy straw mushroom\"",
+   "locator": "record 5241445, vernacularName"
+  }
+ ],
+ "rejected": []
+}

@@ -1,0 +1,112 @@
+{
+ "source": {
+  "id": "nguyen-2026-volvariella",
+  "kind": "journal",
+  "authors": "Nguyen HN, Vu ND, Uyen LH, An TNT, Viet NT, Pham DTN",
+  "year": 2026,
+  "title": "Effect of pre-treatment methods and heat pump drying temperature on the quality of Volvariella volvacea",
+  "venue": "Brazilian Journal of Food Technology 29: e2025152",
+  "doi": "10.1590/1981-6723.1522025",
+  "url": "https://doi.org/10.1590/1981-6723.1522025",
+  "access": "full_text",
+  "read_at": "https://www.scielo.br/j/bjft/a/nZzMpdpnJPqxtrNrkhrvRGh/?lang=en&format=pdf",
+  "funding": "Trường Đại học Nguyễn Tất Thành (2025.01.245)"
+ },
+ "sets": [
+  {
+   "id": "nguyen-2026-volvariella/dried-20c",
+   "kind": "texture",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 3, row 20 °C",
+   "record": {
+    "preparation": "egg-stage mushrooms dried in a heat pump dryer at 20 °C, tested dry",
+    "instrument": "TA.XT plus Texture Analyzer (Stable Micro System)",
+    "test_settings": "not stated",
+    "comparison_samples": "mushrooms dried at 20, 30, 40 and 50 °C"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 1734.74,
+     "unit": "g",
+     "sd": 145.47,
+     "quote": "20 5.89 ± 0.20ᶜ 0.53 ± 0.14ᵇ 1734.74 ± 145.47ᵃ"
+    }
+   ]
+  },
+  {
+   "id": "nguyen-2026-volvariella/dried-30c",
+   "kind": "texture",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 3, row 30 °C",
+   "record": {
+    "preparation": "egg-stage mushrooms dried in a heat pump dryer at 30 °C, tested dry",
+    "instrument": "TA.XT plus Texture Analyzer (Stable Micro System)",
+    "test_settings": "not stated",
+    "comparison_samples": "mushrooms dried at 20, 30, 40 and 50 °C"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 1841.45,
+     "unit": "g",
+     "sd": 172.95,
+     "quote": "30 5.44 ± 0.13ᶜ 0.48 ± 0.10ᵇ 1841.45 ± 172.95ᵇ"
+    }
+   ]
+  },
+  {
+   "id": "nguyen-2026-volvariella/dried-40c",
+   "kind": "texture",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 3, row 40 °C",
+   "record": {
+    "preparation": "egg-stage mushrooms dried in a heat pump dryer at 40 °C, tested dry",
+    "instrument": "TA.XT plus Texture Analyzer (Stable Micro System)",
+    "test_settings": "not stated",
+    "comparison_samples": "mushrooms dried at 20, 30, 40 and 50 °C"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 2879.43,
+     "unit": "g",
+     "sd": 227.28,
+     "quote": "40 4.32 ± 0.02ᵇ 0.41 ± 0.10ᵇ 2879.43 ± 227.28ᶜ"
+    }
+   ]
+  },
+  {
+   "id": "nguyen-2026-volvariella/dried-50c",
+   "kind": "texture",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 3, row 50 °C",
+   "record": {
+    "preparation": "egg-stage mushrooms dried in a heat pump dryer at 50 °C, tested dry",
+    "instrument": "TA.XT plus Texture Analyzer (Stable Micro System)",
+    "test_settings": "not stated",
+    "comparison_samples": "mushrooms dried at 20, 30, 40 and 50 °C"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 3442.78,
+     "unit": "g",
+     "sd": 345.11,
+     "quote": "50 3.72 ± 0.03ᵃ 0.37 ± 0.12ᵃ 3442.78 ± 345.11ᵈ"
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "rejected": [
+  {
+   "what": "Table 1, composition of the fresh mushroom",
+   "why": "Mixed bases: 87.17% water with 9.70% ash, 5.71% fibre, 3.62% fat and 7.85% starch adds up to more than 100%, and no basis is printed."
+  }
+ ]
+}

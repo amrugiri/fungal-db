@@ -1,0 +1,118 @@
+{
+  "reader": "verifier (blind second reading)",
+  "read_at": "http://www.food.actapol.net/pub/5_1_2009.pdf",
+  "sets": {
+    "zawirska-wojtasiak-2009/protein-e1": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "P. djamor strain B62, carpophores, experiment E1, grown on wheat straw",
+        "protein_method": "Kjeldahl total nitrogen",
+        "nitrogen_factor": "4.38"
+      },
+      "rows": {
+        "protein": {
+          "value": 23.2,
+          "unit": "g·100 g-1 d.m.",
+          "quote": "E1 | 14.9 | 15.4 | 15.8 | 19.3 | 18.9 | 23.2"
+        }
+      }
+    },
+    "zawirska-wojtasiak-2009/protein-e2": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "P. djamor strain B62, carpophores, experiment E2, grown on wheat straw",
+        "protein_method": "Kjeldahl total nitrogen",
+        "nitrogen_factor": "4.38"
+      },
+      "rows": {
+        "protein": {
+          "value": 24.0,
+          "unit": "g·100 g-1 d.m.",
+          "quote": "E2 | 15.2 | 15.6 | 15.2 | 19.7 | 19.0 | 24.0"
+        }
+      }
+    },
+    "zawirska-wojtasiak-2009/volatiles-e1": {
+      "material": "fruiting_body",
+      "basis": "fresh_weight",
+      "record": {
+        "method": "Likens-Nickerson microdistillation-extraction of fresh mushrooms, ether-pentane; GC with FID, pentadecane internal standard; identity by MS"
+      },
+      "rows": {
+        "3_octanone": {
+          "value": 0.32,
+          "unit": "mg·100 g-1 f.w.",
+          "quote": "B62 E1 | 0.32 | 0.19 | 1.76"
+        },
+        "3_octanol": {
+          "value": 0.19,
+          "unit": "mg·100 g-1 f.w.",
+          "quote": "B62 E1 | 0.32 | 0.19 | 1.76"
+        },
+        "1_octen_3_ol": {
+          "value": 1.76,
+          "unit": "mg·100 g-1 f.w.",
+          "quote": "B62 E1 | 0.32 | 0.19 | 1.76"
+        }
+      }
+    },
+    "zawirska-wojtasiak-2009/volatiles-e2": {
+      "material": "fruiting_body",
+      "basis": "fresh_weight",
+      "record": {
+        "method": "Likens-Nickerson microdistillation-extraction of fresh mushrooms, ether-pentane; GC with FID, pentadecane internal standard; identity by MS"
+      },
+      "rows": {
+        "3_octanone": {
+          "value": 0.19,
+          "unit": "mg·100 g-1 f.w.",
+          "quote": "B62 E2 | 0.19 | 0.14 | 1.76"
+        },
+        "3_octanol": {
+          "value": 0.14,
+          "unit": "mg·100 g-1 f.w.",
+          "quote": "B62 E2 | 0.19 | 0.14 | 1.76"
+        },
+        "1_octen_3_ol": {
+          "value": 1.76,
+          "unit": "mg·100 g-1 f.w.",
+          "quote": "B62 E2 | 0.19 | 0.14 | 1.76"
+        }
+      }
+    }
+  },
+  "facts": {
+    "zawirska-wojtasiak-2009/firm-flesh": {
+      "found": true,
+      "value": "Considerable hardness of the flesh (parenchyma) of the cap and stem",
+      "record": {
+        "material": "fruiting body (cap and stem)",
+        "how_judged": "not stated (authors’ description)"
+      },
+      "quote": "carpophores of P. djamor, which were characterized by a considerable hardness of the parenchyma of the pileus and the stem",
+      "agrees": true
+    },
+    "zawirska-wojtasiak-2009/meaty-note": {
+      "found": true,
+      "value": "A meaty note was perceived in the smell of P. djamor, slightly setting it apart from P. ostreatus",
+      "record": {
+        "material": "fruiting body (30 g samples in closed vials, preheated at 40°C)",
+        "how_judged": "odour only: panel of 10 people experienced in profile analysis, 0-10 graphic line scale"
+      },
+      "quote": "A slight dis-\ntinction between P. djamor and P. ostreatus was based on meaty note (7), perceived\nin P. djamor.",
+      "agrees": true
+    },
+    "zawirska-wojtasiak-2009/octenol": {
+      "found": true,
+      "value": "1-octen-3-ol, 1.76 mg·100 g-1 fresh weight, similar to P. ostreatus",
+      "record": {
+        "material": "fresh fruiting bodies, strain B62",
+        "method": "Likens-Nickerson distillation-extraction, GC and GC/MS"
+      },
+      "quote": "while in P. djamor it was similar to that in P. ostreatus (1.76 mg·100 g-1)",
+      "agrees": true
+    }
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "source": {
+    "id": "hong-2026",
+    "kind": "journal",
+    "authors": "Hong C, Kang D, Zhou F, Dong L, Yang G, Li M, Wang L, Zhao H, Zhang W, Cui Y, Cao J, Zhao W",
+    "year": 2026,
+    "title": "A Novel Mycoprotein Candidate: Neurospora intermedia FF171 from Pu-Erh Tea with Genomics-Based Safety Profiling",
+    "venue": "Fermentation 12: 27",
+    "doi": "10.3390/fermentation12010027",
+    "url": "https://doi.org/10.3390/fermentation12010027",
+    "access": "full_text",
+    "read_at": "https://www.mdpi.com/2311-5637/12/1/27/pdf",
+    "funding": "Dali University; Beijing Municipal Science and Technology Commission; Pinggu District, Beijing. Seven authors are employed by DeePro Technology (Beijing) and one by Yunnan Pulis Biotechnology"
+  },
+  "sets": [
+    {
+      "id": "hong-2026/protein",
+      "kind": "composition",
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "locator": "Section 3.2, sentence on strain FF171",
+      "record": {
+        "strain_or_product": "N. intermedia FF171 (CGMCC 40496), grown 24 h in shake flasks on glucose and yeast extract, dried at 70 °C",
+        "protein_method": "Dumas combustion",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": [
+        {
+          "key": "protein",
+          "value": 60.29,
+          "unit": "%",
+          "sd": 0.86,
+          "quote": "the protein content of the dried mycelium was greater than 45% (Figure 2a). Superior performance was found in FF171, which showed a dry biomass yield of 4.13 ± 0.31 g/L and a protein content of 60.29 ± 0.86%"
+        }
+      ]
+    },
+    {
+      "id": "hong-2026/essential",
+      "kind": "amino_acids",
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "locator": "Section 3.2, sentence on essential amino acids",
+      "record": {
+        "strain_or_product": "N. intermedia FF171 (CGMCC 40496)",
+        "hydrolysis_method": "not stated in the article"
+      },
+      "rows": [
+        {
+          "key": "total_essential",
+          "value": 20.7,
+          "unit": "%",
+          "quote": "N. intermedia FF171 contains all nine essential amino acids, with a total essential amino acid content of 20.70% on a dry weight basis (see Table S2)."
+        }
+      ]
+    },
+    {
+      "id": "hong-2026/mycelium-length",
+      "kind": "dimensions",
+      "material": "mycelium",
+      "basis": "not_applicable",
+      "locator": "Section 3.1, last sentences before Figure 1",
+      "record": {
+        "strain_or_product": "N. intermedia FF171 (CGMCC 40496)",
+        "conditions": "not stated",
+        "method": "not stated; the length follows a description of the mycelium under the microscope"
+      },
+      "rows": [
+        {
+          "key": "hyphal_length",
+          "min": 585,
+          "max": 1216,
+          "unit": "µm",
+          "quote": "The FF171 strain exhibits a mycelial length of 585–1216 µm."
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "hong-2026/strain",
+      "field": "strain",
+      "value": "FF171, isolated from fermented Pu-erh tea",
+      "record": {
+        "collection": "CGMCC",
+        "number": "CGMCC 40496",
+        "used_for": "Candidate strain for mycoprotein"
+      },
+      "quote": "In this study, Neurospora intermedia FF171 was isolated and identified from Pu-erh fermented tea. … N. intermedia FF171 has been deposited in the China General Microbiological Culture Collection Center (CGMCC) under the accession number CGMCC NO. 40496.",
+      "locator": "Abstract; section 3.2, last sentence"
+    },
+    {
+      "id": "hong-2026/mycotoxins",
+      "field": "safety_note",
+      "value": "No mycotoxins were found in FF171 biomass; 11 were tested for, aflatoxins among them",
+      "record": {
+        "material": "biomass of strain FF171"
+      },
+      "quote": "FF171 exhibits genetic stability, and no mycotoxins were detected in the biomass. … a total of 11 mycotoxins in N. intermedia FF171 biomass were detected using liquid chromatography–tandem mass spectrometry (LC-MS/MS). The tested mycotoxins included aflatoxin B1, aflatoxin B2, aflatoxin G1, aflatoxin G2, fumonisin B1, fumonisin B2, deoxynivalenol, T-2 toxin, HT-2 toxin, ochratoxin A, and zearalenone.",
+      "locator": "Abstract; section 2.5"
+    },
+    {
+      "id": "hong-2026/colour",
+      "field": "morphology",
+      "value": "White mycelium in the dark; in daylight the tips of the aerial mycelium turn orange-red as spores form",
+      "record": {
+        "structure": "colony"
+      },
+      "quote": "Under dark conditions, the mycelium remained consistently white. Under natural light, the tips of the aerial mycelium turned orange–red and were accompanied by conidia production.",
+      "locator": "Section 3.1"
+    },
+    {
+      "id": "hong-2026/hyphae",
+      "field": "morphology",
+      "value": "Hyphae are colourless to light brown, divided by cross-walls, branched and smooth",
+      "record": {
+        "structure": "hyphae"
+      },
+      "quote": "Under the microscope, the mycelium consists of hyaline to light-brown hyphae, which are septate, branched, reticulate, and smooth.",
+      "locator": "Section 3.1"
+    }
+  ],
+  "rejected": [
+    {
+      "what": "Protein 67.48% on molasses and corn gluten meal",
+      "why": "Corn gluten meal is itself rich in protein and only partly soluble. The biomass was filtered off with no washing step described, so leftover meal may be counted."
+    },
+    {
+      "what": "Conidiophores of 10 to 12 µm",
+      "why": "Described as spherical to oval, so spores were probably meant. The wording and the size are almost the same as in a 2017 paper on another strain (10.1371/journal.pone.0182556)."
+    },
+    {
+      "what": "Computer predictions of allergens and toxins",
+      "why": "Predictions from the genome, not tests."
+    }
+  ]
+}

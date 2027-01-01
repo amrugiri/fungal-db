@@ -1,0 +1,25 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11182611/fullTextXML",
+  "sets": {},
+  "facts": {
+    "groenewald-2023/order": {
+      "found": true,
+      "value": "The order Phaffomycetales includes the genus Cyberlindnera",
+      "quote": "Genera included in the Phaffomycetales based on this study: Barnettozyma, Cyberlindnera, Phaffomyces, Starmera, Wickerhamomyces.",
+      "agrees": true
+    },
+    "groenewald-2023/class": {
+      "found": true,
+      "value": "The class Saccharomycetes includes the order Phaffomycetales",
+      "quote": "Included orders: Ascoideales, Phaffomycetales, Saccharomycetales, Saccharomycodales.",
+      "agrees": true
+    },
+    "groenewald-2023/name": {
+      "found": true,
+      "value": "Candida utilis is the asexual morph of Cyberlindnera jadinii",
+      "quote": "Cyberlindnera jadinii (asexual morph Candida utilis) is a well-known fodder yeast and industrial producer of single-cell protein (SCP)",
+      "agrees": true
+    }
+  }
+}

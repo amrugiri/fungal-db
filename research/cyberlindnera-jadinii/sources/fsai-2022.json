@@ -1,0 +1,53 @@
+{
+ "source": {
+  "id": "fsai-2022",
+  "kind": "regulatory",
+  "authors": "Food Safety Authority of Ireland",
+  "year": 2022,
+  "title": "Article 4 Request, Regulation (EU) 2015/2283: Torula yeast (Cyberlindnera jadinii) biomass",
+  "venue": "European Commission, novel food consultation outcomes, Ares(2022)476788",
+  "doi": null,
+  "url": "https://food.ec.europa.eu/system/files/2022-01/novel-food_consult-status_torula-yeast.pdf",
+  "access": "full_text",
+  "read_at": "https://food.ec.europa.eu/system/files/2022-01/novel-food_consult-status_torula-yeast.pdf",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "fsai-2022/not-novel",
+   "field": "regulatory_note",
+   "value": "Not a novel food in the EU when used as a food ingredient, because information from the Czech Republic shows a history of use in cheese before 15 May 1997",
+   "record": {
+    "jurisdiction": "European Union (Ireland)",
+    "identifier": "Ares(2022)476788",
+    "date": "19/01/2022",
+    "outcome_words": "not novel when used as a food ingredient",
+    "strain_or_product": "Torula yeast (Cyberlindnera jadinii) biomass"
+   },
+   "quote": "The FSAI has concluded that Torula yeast (Cyberlindnera jadinii) is not novel when used as a food ingredient. … The FSAI is aware of information from the Czech Republic of a history of consumption of Torula yeast (Cyberlindnera jadinii or Candida utilis) as a food ingredient in cheese before May 15th, 1997.",
+   "locator": "Novel or Not Novel; Reasons why it is not novel"
+  },
+  {
+   "id": "fsai-2022/production",
+   "field": "production",
+   "value": "Continuous fermentation of a sugar source with air, then centrifugation, washing, thermal pasteurisation and drying into a powder",
+   "record": {
+    "form": "dried powder",
+    "process": "aerobic continuous fermentation"
+   },
+   "quote": "Torula yeast biomass is produced through continuous fermentation of a sugar source in aerobic conditions, followed by centrifugation, washing, thermal pasteurization and drying into a powder.",
+   "locator": "Description of the food"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Family Saccharomycetaceae",
+   "why": "The 2023 revision of the yeasts puts Cyberlindnera in the order Phaffomycetales; see groenewald-2023."
+  },
+  {
+   "what": "Use at 0.2 to 10 % of the finished product",
+   "why": "The intended use in the request, not a limit set by the authority."
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+  "reader": "verifier (blind second reader)",
+  "read_at": "https://research.fs.usda.gov/download/treesearch/69886.pdf",
+  "sets": {},
+  "facts": {
+    "veerabahu-2025/spread": {
+      "found": true,
+      "value": "The golden oyster mushroom is invasive in North America: imported in the early 2000s, sold in growing kits, and now found in 25 US states and one Canadian province",
+      "record": {
+        "material": "the living fungus: sold in growing kits, and growing uncultivated in forests"
+      },
+      "quote": "GOM was imported into North America in the early 2000s and is now sold in popular mushroom-growing kits. … GOM has spread quickly and widely in just 8 years, and it is now found in 25 states and 1 Canadian province.",
+      "agrees": true
+    },
+    "veerabahu-2025/native-fungi": {
+      "found": true,
+      "value": "In a survey of dead elms in south-central Wisconsin, trees with golden oyster held significantly fewer fungal species than trees without it (median 22 against 42 taxonomic units)",
+      "record": {
+        "material": "golden oyster growing wild in dead elm trees"
+      },
+      "quote": "We conducted a field survey of fungal communities from dead elm trees in south-central Wisconsin, USA … When GOM is present, fungal community composition significantly changes, and fungal species richness significantly decreases.",
+      "agrees": true
+    }
+  }
+}

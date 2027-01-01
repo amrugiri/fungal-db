@@ -1,0 +1,542 @@
+{
+ "source": {
+  "id": "oh-2024",
+  "kind": "journal",
+  "authors": "Oh M, Ju JH, Ju S",
+  "year": 2024,
+  "title": "What Are the Sensory Attributes Associated with Consumer Acceptance of Yellow Oyster Mushrooms (Pleurotus citrinopileatus)?",
+  "venue": "Foods 13(13): 2061",
+  "doi": "10.3390/foods13132061",
+  "url": "https://doi.org/10.3390/foods13132061",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11241075/fullTextXML",
+  "funding": "Rural Development Administration research project, PJ01733102"
+ },
+ "sets": [
+  {
+   "id": "oh-2024/jangdari-trained",
+   "kind": "sensory_panel",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 3, sample 745",
+   "record": {
+    "preparation": "P. citrinopileatus cultivar 'Jangdari' (KMCC0422), sample 745; washed raw mushroom for the fresh smells, steamed 5 min for the cooked ones, 10 g served",
+    "panel_size": "10",
+    "panel_type": "trained panel, 20 to 40 years old",
+    "scale_min": "0",
+    "scale_max": "15",
+    "scale_words": "0 = none; 15 = extreme",
+    "comparison_samples": "four samples tasted together: three P. citrinopileatus and one P. ostreatus ('Otari')"
+   },
+   "rows": [
+    {
+     "key": "appearance_grey",
+     "value": 1.0,
+     "unit": "points",
+     "sd": 0.0,
+     "quote": "Appearance_grey(Cap part) | 1.00 ± 0.00 b | 9.17 ± 1.07 a | 1.00 ± 0.00 b | 1.00 ± 0.00 b | <0.001"
+    },
+    {
+     "key": "appearance_ivory",
+     "value": 9.03,
+     "unit": "points",
+     "sd": 1.33,
+     "quote": "Appearance_ivory(Body part) | 8.67 ± 1.41 | 10.07 ± 2.50 | 8.40 ± 1.74 | 9.03 ± 1.33 | 0.197"
+    },
+    {
+     "key": "appearance_yellow",
+     "value": 9.33,
+     "unit": "points",
+     "sd": 0.93,
+     "quote": "Appearance_yellow(Cap part) | 9.43 ± 0.90 a | 1.10 ± 0.22 b | 8.50 ± 1.45 a | 9.33 ± 0.93 a | <0.001"
+    },
+    {
+     "key": "mushroom_smell_fresh",
+     "value": 10.7,
+     "unit": "points",
+     "sd": 0.88,
+     "quote": "Mushroom smell_fresh | 10.40 ± 1.40 a | 8.80 ± 0.45 b | 10.37 ± 0.78 a | 10.70 ± 0.88 a | <0.001"
+    },
+    {
+     "key": "seafood_smell_fresh",
+     "value": 9.0,
+     "unit": "points",
+     "sd": 1.15,
+     "quote": "Seafood smell_fresh | 9.43 ± 1.16 a | 6.40 ± 1.26 b | 8.83 ± 1.23 a | 9.00 ± 1.15 a | <0.001"
+    },
+    {
+     "key": "woody_fresh",
+     "value": 4.87,
+     "unit": "points",
+     "sd": 1.25,
+     "quote": "Woody_fresh | 4.13 ± 1.23 | 3.70 ± 1.32 | 4.17 ± 1.53 | 4.87 ± 1.25 | 0.289"
+    },
+    {
+     "key": "fishy_smell_fresh",
+     "value": 6.8,
+     "unit": "points",
+     "sd": 1.58,
+     "quote": "Fishy smell_fresh | 8.37 ± 1.05 a | 4.80 ± 1.43 c | 8.20 ± 1.16 a | 6.80 ± 1.58 b | <0.001"
+    },
+    {
+     "key": "mushroom_smell_cooked",
+     "value": 10.13,
+     "unit": "points",
+     "sd": 1.22,
+     "quote": "Mushroom smell_cooked | 9.57 ± 1.01 | 9.57 ± 1.98 | 10.17 ± 1.27 | 10.13 ± 1.22 | 0.641"
+    },
+    {
+     "key": "umami_smell_cooked",
+     "value": 9.73,
+     "unit": "points",
+     "sd": 1.3,
+     "quote": "Umami smell_cooked | 9.50 ± 1.03 a | 7.10 ± 1.43 b | 9.67 ± 1.49 a | 9.73 ± 1.30 a | <0.001"
+    },
+    {
+     "key": "nutty_smell_cooked",
+     "value": 8.23,
+     "unit": "points",
+     "sd": 1.52,
+     "quote": "Nutty smell_cooked | 8.63 ± 1.30 a | 6.33 ± 1.56 b | 7.53 ± 1.32 ab | 8.23 ± 1.52 a | <0.005"
+    },
+    {
+     "key": "mushroom_taste",
+     "value": 9.07,
+     "unit": "points",
+     "sd": 0.84,
+     "quote": "Mushroom taste | 8.30 ± 1.14 | 8.27 ± 0.64 | 9.07 ± 1.64 | 9.07 ± 0.84 | 0.205"
+    },
+    {
+     "key": "sweet_taste",
+     "value": 6.73,
+     "unit": "points",
+     "sd": 2.1,
+     "quote": "Sweet taste | 6.30 ± 1.74 | 6.37 ± 1.46 | 5.70 ± 1.56 | 6.73 ± 2.10 | 0.613"
+    },
+    {
+     "key": "salty_taste",
+     "value": 5.97,
+     "unit": "points",
+     "sd": 1.52,
+     "quote": "Salty taste | 7.83 ± 1.58 ab | 6.50 ± 1.65 bc | 8.90 ± 2.07 a | 5.97 ± 1.52 c | <0.005"
+    },
+    {
+     "key": "umami_taste",
+     "value": 9.87,
+     "unit": "points",
+     "sd": 1.93,
+     "quote": "Umami taste | 9.90 ± 1.32 | 8.27 ± 1.78 | 10.10 ± 1.74 | 9.87 ± 1.93 | 0.076"
+    },
+    {
+     "key": "msg_taste",
+     "value": 4.9,
+     "unit": "points",
+     "sd": 1.36,
+     "quote": "MSG taste | 6.90 ± 1.98 a | 4.97 ± 1.69 b | 6.53 ± 1.42 a | 4.90 ± 1.36 b | <0.005"
+    },
+    {
+     "key": "chewiness",
+     "value": 9.63,
+     "unit": "points",
+     "sd": 1.63,
+     "quote": "Chewiness | 9.53 ± 1.76 | 10.07 ± 1.64 | 9.57 ± 1.74 | 9.63 ± 1.63 | 0.885"
+    },
+    {
+     "key": "softness",
+     "value": 7.7,
+     "unit": "points",
+     "sd": 1.54,
+     "quote": "Softness | 7.20 ± 1.46 | 7.43 ± 1.38 | 7.20 ± 1.52 | 7.70 ± 1.54 | 0.853"
+    },
+    {
+     "key": "hardness",
+     "value": 7.53,
+     "unit": "points",
+     "sd": 1.04,
+     "quote": "Hardness | 7.07 ± 1.39 | 7.03 ± 1.50 | 7.10 ± 1.16 | 7.53 ± 1.04 | 0.801"
+    },
+    {
+     "key": "squishiness",
+     "value": 11.1,
+     "unit": "points",
+     "sd": 0.88,
+     "quote": "Squishiness | 11.23 ± 1.13 | 11.23 ± 1.08 | 11.27 ± 1.24 | 11.10 ± 0.88 | 0.986"
+    },
+    {
+     "key": "slipperiness",
+     "value": 10.23,
+     "unit": "points",
+     "sd": 1.16,
+     "quote": "Slipperiness | 10.87 ± 1.24 | 10.77 ± 1.32 | 10.87 ± 1.51 | 10.23 ± 1.16 | 0.662"
+    }
+   ]
+  },
+  {
+   "id": "oh-2024/otari-trained",
+   "kind": "sensory_panel",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 3, sample 548",
+   "record": {
+    "preparation": "comparison sample, another species: P. ostreatus cultivar 'Otari', sample 548; washed raw mushroom for the fresh smells, steamed 5 min for the cooked ones, 10 g served",
+    "panel_size": "10",
+    "panel_type": "trained panel, 20 to 40 years old",
+    "scale_min": "0",
+    "scale_max": "15",
+    "scale_words": "0 = none; 15 = extreme",
+    "comparison_samples": "four samples tasted together: three P. citrinopileatus and one P. ostreatus ('Otari')"
+   },
+   "rows": [
+    {
+     "key": "appearance_grey",
+     "value": 9.17,
+     "unit": "points",
+     "sd": 1.07,
+     "quote": "Appearance_grey(Cap part) | 1.00 ± 0.00 b | 9.17 ± 1.07 a | 1.00 ± 0.00 b | 1.00 ± 0.00 b | <0.001"
+    },
+    {
+     "key": "appearance_ivory",
+     "value": 10.07,
+     "unit": "points",
+     "sd": 2.5,
+     "quote": "Appearance_ivory(Body part) | 8.67 ± 1.41 | 10.07 ± 2.50 | 8.40 ± 1.74 | 9.03 ± 1.33 | 0.197"
+    },
+    {
+     "key": "appearance_yellow",
+     "value": 1.1,
+     "unit": "points",
+     "sd": 0.22,
+     "quote": "Appearance_yellow(Cap part) | 9.43 ± 0.90 a | 1.10 ± 0.22 b | 8.50 ± 1.45 a | 9.33 ± 0.93 a | <0.001"
+    },
+    {
+     "key": "mushroom_smell_fresh",
+     "value": 8.8,
+     "unit": "points",
+     "sd": 0.45,
+     "quote": "Mushroom smell_fresh | 10.40 ± 1.40 a | 8.80 ± 0.45 b | 10.37 ± 0.78 a | 10.70 ± 0.88 a | <0.001"
+    },
+    {
+     "key": "seafood_smell_fresh",
+     "value": 6.4,
+     "unit": "points",
+     "sd": 1.26,
+     "quote": "Seafood smell_fresh | 9.43 ± 1.16 a | 6.40 ± 1.26 b | 8.83 ± 1.23 a | 9.00 ± 1.15 a | <0.001"
+    },
+    {
+     "key": "woody_fresh",
+     "value": 3.7,
+     "unit": "points",
+     "sd": 1.32,
+     "quote": "Woody_fresh | 4.13 ± 1.23 | 3.70 ± 1.32 | 4.17 ± 1.53 | 4.87 ± 1.25 | 0.289"
+    },
+    {
+     "key": "fishy_smell_fresh",
+     "value": 4.8,
+     "unit": "points",
+     "sd": 1.43,
+     "quote": "Fishy smell_fresh | 8.37 ± 1.05 a | 4.80 ± 1.43 c | 8.20 ± 1.16 a | 6.80 ± 1.58 b | <0.001"
+    },
+    {
+     "key": "mushroom_smell_cooked",
+     "value": 9.57,
+     "unit": "points",
+     "sd": 1.98,
+     "quote": "Mushroom smell_cooked | 9.57 ± 1.01 | 9.57 ± 1.98 | 10.17 ± 1.27 | 10.13 ± 1.22 | 0.641"
+    },
+    {
+     "key": "umami_smell_cooked",
+     "value": 7.1,
+     "unit": "points",
+     "sd": 1.43,
+     "quote": "Umami smell_cooked | 9.50 ± 1.03 a | 7.10 ± 1.43 b | 9.67 ± 1.49 a | 9.73 ± 1.30 a | <0.001"
+    },
+    {
+     "key": "nutty_smell_cooked",
+     "value": 6.33,
+     "unit": "points",
+     "sd": 1.56,
+     "quote": "Nutty smell_cooked | 8.63 ± 1.30 a | 6.33 ± 1.56 b | 7.53 ± 1.32 ab | 8.23 ± 1.52 a | <0.005"
+    },
+    {
+     "key": "mushroom_taste",
+     "value": 8.27,
+     "unit": "points",
+     "sd": 0.64,
+     "quote": "Mushroom taste | 8.30 ± 1.14 | 8.27 ± 0.64 | 9.07 ± 1.64 | 9.07 ± 0.84 | 0.205"
+    },
+    {
+     "key": "sweet_taste",
+     "value": 6.37,
+     "unit": "points",
+     "sd": 1.46,
+     "quote": "Sweet taste | 6.30 ± 1.74 | 6.37 ± 1.46 | 5.70 ± 1.56 | 6.73 ± 2.10 | 0.613"
+    },
+    {
+     "key": "salty_taste",
+     "value": 6.5,
+     "unit": "points",
+     "sd": 1.65,
+     "quote": "Salty taste | 7.83 ± 1.58 ab | 6.50 ± 1.65 bc | 8.90 ± 2.07 a | 5.97 ± 1.52 c | <0.005"
+    },
+    {
+     "key": "umami_taste",
+     "value": 8.27,
+     "unit": "points",
+     "sd": 1.78,
+     "quote": "Umami taste | 9.90 ± 1.32 | 8.27 ± 1.78 | 10.10 ± 1.74 | 9.87 ± 1.93 | 0.076"
+    },
+    {
+     "key": "msg_taste",
+     "value": 4.97,
+     "unit": "points",
+     "sd": 1.69,
+     "quote": "MSG taste | 6.90 ± 1.98 a | 4.97 ± 1.69 b | 6.53 ± 1.42 a | 4.90 ± 1.36 b | <0.005"
+    },
+    {
+     "key": "chewiness",
+     "value": 10.07,
+     "unit": "points",
+     "sd": 1.64,
+     "quote": "Chewiness | 9.53 ± 1.76 | 10.07 ± 1.64 | 9.57 ± 1.74 | 9.63 ± 1.63 | 0.885"
+    },
+    {
+     "key": "softness",
+     "value": 7.43,
+     "unit": "points",
+     "sd": 1.38,
+     "quote": "Softness | 7.20 ± 1.46 | 7.43 ± 1.38 | 7.20 ± 1.52 | 7.70 ± 1.54 | 0.853"
+    },
+    {
+     "key": "hardness",
+     "value": 7.03,
+     "unit": "points",
+     "sd": 1.5,
+     "quote": "Hardness | 7.07 ± 1.39 | 7.03 ± 1.50 | 7.10 ± 1.16 | 7.53 ± 1.04 | 0.801"
+    },
+    {
+     "key": "squishiness",
+     "value": 11.23,
+     "unit": "points",
+     "sd": 1.08,
+     "quote": "Squishiness | 11.23 ± 1.13 | 11.23 ± 1.08 | 11.27 ± 1.24 | 11.10 ± 0.88 | 0.986"
+    },
+    {
+     "key": "slipperiness",
+     "value": 10.77,
+     "unit": "points",
+     "sd": 1.32,
+     "quote": "Slipperiness | 10.87 ± 1.24 | 10.77 ± 1.32 | 10.87 ± 1.51 | 10.23 ± 1.16 | 0.662"
+    }
+   ]
+  },
+  {
+   "id": "oh-2024/jangdari-consumers",
+   "kind": "sensory_panel",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 4, sample 745",
+   "record": {
+    "preparation": "P. citrinopileatus cultivar 'Jangdari' (KMCC0422), sample 745; served raw and steamed 5 min, 10 g; the table does not separate the two",
+    "panel_size": "100",
+    "panel_type": "consumers, 20 to 58 years old",
+    "scale_min": "1",
+    "scale_max": "9",
+    "scale_words": "1 dislike extremely, 9 extremely like",
+    "comparison_samples": "four samples tasted together: three P. citrinopileatus and one P. ostreatus ('Otari')"
+   },
+   "rows": [
+    {
+     "key": "overall_liking",
+     "value": 4.76,
+     "unit": "points",
+     "sd": 1.92,
+     "quote": "Overall_liking | 5.01 ± 1.89 b | 6.30 ± 1.93 a | 4.73 ± 2.03 b | 4.76 ± 1.92 b | <0.001"
+    },
+    {
+     "key": "appearance",
+     "value": 4.98,
+     "unit": "points",
+     "sd": 1.77,
+     "quote": "Appearance | 5.05 ± 1.75 b | 6.73 ± 1.86 a | 4.79 ± 2.04 b | 4.98 ± 1.77 b | <0.001"
+    },
+    {
+     "key": "overall_taste",
+     "value": 5.02,
+     "unit": "points",
+     "sd": 1.9,
+     "quote": "Overall_taste | 5.16 ± 1.96 b | 6.37 ± 2.08 a | 4.75 ± 2.01 b | 5.02 ± 1.90 b | <0.001"
+    },
+    {
+     "key": "sweetness",
+     "value": 5.04,
+     "unit": "points",
+     "sd": 1.6,
+     "quote": "Sweetness | 4.96 ± 1.59 b | 6.25 ± 1.64 a | 5.00 ± 1.82 b | 5.04 ± 1.60 b | <0.001"
+    },
+    {
+     "key": "texture",
+     "value": 5.17,
+     "unit": "points",
+     "sd": 1.76,
+     "quote": "Texture | 5.46 ± 1.77 b | 6.41 ± 1.91 a | 5.10 ± 1.96 b | 5.17 ± 1.76 b | <0.001"
+    },
+    {
+     "key": "savory_flavor",
+     "value": 5.41,
+     "unit": "points",
+     "sd": 1.47,
+     "quote": "Savory Flavor | 5.54 ± 1.73 b | 6.20 ± 1.73 a | 5.01 ± 1.80 c | 5.41 ± 1.47 bc | <0.001"
+    },
+    {
+     "key": "msg_flavor",
+     "value": 4.95,
+     "unit": "points",
+     "sd": 1.21,
+     "quote": "MSG flavor | 4.95 ± 1.55 b | 5.54 ± 1.53 a | 4.85 ± 1.62 b | 4.95 ± 1.21 b | 0.014"
+    },
+    {
+     "key": "smell",
+     "value": 4.96,
+     "unit": "points",
+     "sd": 1.93,
+     "quote": "Smell | 4.68 ± 2.10 b | 5.93 ± 1.88 a | 5.03 ± 1.88 b | 4.96 ± 1.93 b | <0.001"
+    },
+    {
+     "key": "color",
+     "value": 5.1,
+     "unit": "points",
+     "sd": 1.88,
+     "quote": "Color | 5.13 ± 1.93 b | 6.41 ± 2.09 a | 5.24 ± 1.85 b | 5.10 ± 1.88 b | <0.001"
+    },
+    {
+     "key": "purchase",
+     "value": 4.24,
+     "unit": "points",
+     "sd": 2.19,
+     "quote": "Purchase | 4.15 ± 1.99 b | 5.93 ± 2.52 a | 4.20 ± 2.14 b | 4.24 ± 2.19 b | <0.001"
+    },
+    {
+     "key": "recommend",
+     "value": 4.32,
+     "unit": "points",
+     "sd": 2.08,
+     "quote": "Recommend | 4.42 ± 1.94 b | 5.99 ± 2.51 a | 4.36 ± 2.08 b | 4.32 ± 2.08 b | <0.001"
+    }
+   ]
+  },
+  {
+   "id": "oh-2024/otari-consumers",
+   "kind": "sensory_panel",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 4, sample 548",
+   "record": {
+    "preparation": "comparison sample, another species: P. ostreatus cultivar 'Otari', sample 548; served raw and steamed 5 min, 10 g; the table does not separate the two",
+    "panel_size": "100",
+    "panel_type": "consumers, 20 to 58 years old",
+    "scale_min": "1",
+    "scale_max": "9",
+    "scale_words": "1 dislike extremely, 9 extremely like",
+    "comparison_samples": "four samples tasted together: three P. citrinopileatus and one P. ostreatus ('Otari')"
+   },
+   "rows": [
+    {
+     "key": "overall_liking",
+     "value": 6.3,
+     "unit": "points",
+     "sd": 1.93,
+     "quote": "Overall_liking | 5.01 ± 1.89 b | 6.30 ± 1.93 a | 4.73 ± 2.03 b | 4.76 ± 1.92 b | <0.001"
+    },
+    {
+     "key": "appearance",
+     "value": 6.73,
+     "unit": "points",
+     "sd": 1.86,
+     "quote": "Appearance | 5.05 ± 1.75 b | 6.73 ± 1.86 a | 4.79 ± 2.04 b | 4.98 ± 1.77 b | <0.001"
+    },
+    {
+     "key": "overall_taste",
+     "value": 6.37,
+     "unit": "points",
+     "sd": 2.08,
+     "quote": "Overall_taste | 5.16 ± 1.96 b | 6.37 ± 2.08 a | 4.75 ± 2.01 b | 5.02 ± 1.90 b | <0.001"
+    },
+    {
+     "key": "sweetness",
+     "value": 6.25,
+     "unit": "points",
+     "sd": 1.64,
+     "quote": "Sweetness | 4.96 ± 1.59 b | 6.25 ± 1.64 a | 5.00 ± 1.82 b | 5.04 ± 1.60 b | <0.001"
+    },
+    {
+     "key": "texture",
+     "value": 6.41,
+     "unit": "points",
+     "sd": 1.91,
+     "quote": "Texture | 5.46 ± 1.77 b | 6.41 ± 1.91 a | 5.10 ± 1.96 b | 5.17 ± 1.76 b | <0.001"
+    },
+    {
+     "key": "savory_flavor",
+     "value": 6.2,
+     "unit": "points",
+     "sd": 1.73,
+     "quote": "Savory Flavor | 5.54 ± 1.73 b | 6.20 ± 1.73 a | 5.01 ± 1.80 c | 5.41 ± 1.47 bc | <0.001"
+    },
+    {
+     "key": "msg_flavor",
+     "value": 5.54,
+     "unit": "points",
+     "sd": 1.53,
+     "quote": "MSG flavor | 4.95 ± 1.55 b | 5.54 ± 1.53 a | 4.85 ± 1.62 b | 4.95 ± 1.21 b | 0.014"
+    },
+    {
+     "key": "smell",
+     "value": 5.93,
+     "unit": "points",
+     "sd": 1.88,
+     "quote": "Smell | 4.68 ± 2.10 b | 5.93 ± 1.88 a | 5.03 ± 1.88 b | 4.96 ± 1.93 b | <0.001"
+    },
+    {
+     "key": "color",
+     "value": 6.41,
+     "unit": "points",
+     "sd": 2.09,
+     "quote": "Color | 5.13 ± 1.93 b | 6.41 ± 2.09 a | 5.24 ± 1.85 b | 5.10 ± 1.88 b | <0.001"
+    },
+    {
+     "key": "purchase",
+     "value": 5.93,
+     "unit": "points",
+     "sd": 2.52,
+     "quote": "Purchase | 4.15 ± 1.99 b | 5.93 ± 2.52 a | 4.20 ± 2.14 b | 4.24 ± 2.19 b | <0.001"
+    },
+    {
+     "key": "recommend",
+     "value": 5.99,
+     "unit": "points",
+     "sd": 2.51,
+     "quote": "Recommend | 4.42 ± 1.94 b | 5.99 ± 2.51 a | 4.36 ± 2.08 b | 4.32 ± 2.08 b | <0.001"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "oh-2024/aroma",
+   "field": "flavour",
+   "value": "Raw, it smells of seafood and fish; cooked, it has a pleasant umami and nutty smell",
+   "record": {
+    "material": "fruiting body, raw and steamed 5 min",
+    "how_judged": "trained panel of 10, 15-point scale"
+   },
+   "quote": "Our results indicate that the cooked yellow oyster mushroom presents a pleasant savory aroma, such as umami and nutty, whereas the fresh variety is characterized by seafood and fishy odor.",
+   "locator": "Section 3.1, text after Table 3"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Samples 483 and 629 (new breeding lines)",
+   "why": "Not released cultivars; consumer scores did not differ between the yellow samples"
+  }
+ ]
+}

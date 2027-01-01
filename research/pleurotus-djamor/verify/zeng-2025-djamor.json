@@ -1,0 +1,166 @@
+{
+  "reader": "verifier (blind second reading)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12712628/fullTextXML",
+  "sets": {
+    "zeng-2025-djamor/size": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "Pleurotus djamor specimens from Puerto Rico (BJFC)",
+        "conditions": "wild specimens, tropical forest; context measured when dry",
+        "method": "field and microscopic description"
+      },
+      "rows": {
+        "cap_diameter": {
+          "min": 20,
+          "max": 100,
+          "unit": "mm",
+          "quote": "Pileus 20–70 × 20–100 mm"
+        },
+        "stem_length": {
+          "min": 5,
+          "max": 10,
+          "unit": "mm",
+          "quote": "Stipe 5–10 mm long, 4–8 mm in diam."
+        },
+        "stem_diameter": {
+          "min": 4,
+          "max": 8,
+          "unit": "mm",
+          "quote": "Stipe 5–10 mm long, 4–8 mm in diam."
+        },
+        "cap_thickness": {
+          "min": 1,
+          "max": 3,
+          "unit": "mm",
+          "quote": "Context 1–3 mm thick when dry."
+        }
+      }
+    },
+    "zeng-2025-djamor/microscopic-size": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "Pleurotus djamor specimens from Puerto Rico (BJFC)",
+        "conditions": "wild specimens, tropical forest; spores n = 60/2",
+        "method": "field and microscopic description"
+      },
+      "rows": {
+        "spore_length": {
+          "min": 7.0,
+          "max": 9.5,
+          "unit": "μm",
+          "quote": "Basidiospores (6.8–) 7.0–9.5 (–10.6) × (2.8–) 3.1–4.2 (–4.4) μm"
+        },
+        "spore_width": {
+          "min": 3.1,
+          "max": 4.2,
+          "unit": "μm",
+          "quote": "Basidiospores (6.8–) 7.0–9.5 (–10.6) × (2.8–) 3.1–4.2 (–4.4) μm"
+        },
+        "basidium_length": {
+          "min": 27.1,
+          "max": 31.8,
+          "unit": "μm",
+          "quote": "Basidia 27.1–31.8 × 5.2–7.3 μm"
+        },
+        "basidium_width": {
+          "min": 5.2,
+          "max": 7.3,
+          "unit": "μm",
+          "quote": "Basidia 27.1–31.8 × 5.2–7.3 μm"
+        },
+        "hypha_diameter": {
+          "min": 4.0,
+          "max": 8.5,
+          "unit": "μm",
+          "quote": "Pileus trama dimitic, with generative hyphae 4.0–8.5 μm in diam"
+        }
+      }
+    }
+  },
+  "facts": {
+    "zeng-2025-djamor/name": {
+      "found": true,
+      "value": "Pleurotus djamor (Rumph. ex Fr.) Boedijn",
+      "record": {
+        "authority": "(Rumph. ex Fr.) Boedijn"
+      },
+      "quote": "Pleurotus djamor (Rumph. ex Fr.) Boedijn was first described by Rumphius (1750) as Boletus fecundus arboreus",
+      "agrees": true
+    },
+    "zeng-2025-djamor/synonym-salmoneostramineus": {
+      "found": true,
+      "value": "P. salmoneostramineus, previously regarded as a synonym; sequences under this name fell in three distinct clades here",
+      "record": {},
+      "quote": "P. djamor var. roseus, P. flabellatus, P. ostreatoroseus, and P. salmoneostramineus have previously been regarded as synonyms of P. djamor (Corner 1981; Nicholl and Petersen 2000; Zervakis et al. 2019).",
+      "agrees": true
+    },
+    "zeng-2025-djamor/synonym-flabellatus": {
+      "found": true,
+      "value": "P. flabellatus, previously regarded as a synonym; its sequences were placed in P. djamor var. fuscopruinosus here",
+      "record": {},
+      "quote": "P. djamor var. roseus, P. flabellatus, P. ostreatoroseus, and P. salmoneostramineus have previously been regarded as synonyms of P. djamor (Corner 1981; Nicholl and Petersen 2000; Zervakis et al. 2019).",
+      "agrees": true
+    },
+    "zeng-2025-djamor/synonym-ostreatoroseus": {
+      "found": true,
+      "value": "P. ostreatoroseus, previously regarded as a synonym; its sequences were placed within P. djamor here",
+      "record": {},
+      "quote": "P. djamor var. roseus, P. flabellatus, P. ostreatoroseus, and P. salmoneostramineus have previously been regarded as synonyms of P. djamor (Corner 1981; Nicholl and Petersen 2000; Zervakis et al. 2019).",
+      "agrees": true
+    },
+    "zeng-2025-djamor/synonym-roseus": {
+      "found": true,
+      "value": "P. djamor var. roseus, previously regarded as a synonym; its sequence was placed in P. djamor var. fuscopruinosus here",
+      "record": {},
+      "quote": "P. djamor var. roseus, P. flabellatus, P. ostreatoroseus, and P. salmoneostramineus have previously been regarded as synonyms of P. djamor (Corner 1981; Nicholl and Petersen 2000; Zervakis et al. 2019).",
+      "agrees": true
+    },
+    "zeng-2025-djamor/cap": {
+      "found": true,
+      "value": "Cap fan-shaped, clay-buff to salmon or white when young, brown at maturity; surface dry and glabrous, margin entire",
+      "record": {
+        "structure": "cap (pileus)"
+      },
+      "quote": "flabelliform, clay-buff to salmon (6B/C4–6A4) or white when young, brown at maturity; surface dry, glabrous; margin entire.",
+      "agrees": true
+    },
+    "zeng-2025-djamor/gills": {
+      "found": true,
+      "value": "Gills decurrent, margin entire, white when young becoming pinkish buff when old",
+      "record": {
+        "structure": "gills (lamellae)"
+      },
+      "quote": "Lamellae decurrent, margin entire, l–7.5 mm in dry state, white when young becoming pinkish buff (5A3) when old.",
+      "agrees": true
+    },
+    "zeng-2025-djamor/stem": {
+      "found": true,
+      "value": "Stem lateral, or absent (sessile)",
+      "record": {
+        "structure": "stem (stipe)"
+      },
+      "quote": "Stipe 5–10 mm long, 4–8 mm in diam., laterally stipitate or sessile.",
+      "agrees": true
+    },
+    "zeng-2025-djamor/hyphae": {
+      "found": true,
+      "value": "Dimitic: generative and skeletal hyphae in gill trama, cap trama and stem context; clamped generative hyphae in the hymenophoral trama",
+      "record": {
+        "structure": "hyphal system"
+      },
+      "quote": "Pileus trama dimitic, with generative hyphae 4.0–8.5 μm in diam, and skeletal hyphae 3.1–5.2 μm in diam. Stem context dimitic, with generative hyphae 3.4–6.8 μm in diam, and skeletal hyphae 2.6–4.2 μm in diam.",
+      "agrees": true
+    },
+    "zeng-2025-djamor/growth": {
+      "found": true,
+      "value": "Solitary, gregarious to imbricate, on angiosperm trees in tropical forests",
+      "record": {
+        "structure": "growth habit"
+      },
+      "quote": "Solitary, gregarious to imbricate, on angiosperm trees in the tropical forests of Southeast Asia and the Americas.",
+      "agrees": true
+    }
+  }
+}

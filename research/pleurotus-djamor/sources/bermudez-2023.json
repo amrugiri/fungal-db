@@ -1,0 +1,238 @@
+{
+ "source": {
+  "id": "bermudez-2023",
+  "kind": "journal",
+  "authors": "Bermúdez R, Rangel-Vargas E, Lorenzo JM, Rodríguez JA, Munekata PES, Teixeira A, Pateiro M, Romero L, Santos EM",
+  "year": 2023,
+  "title": "Effect of Partial Meat Replacement by Hibiscus sabdariffa By-Product and Pleurotus djamor Powder on the Quality of Beef Patties",
+  "venue": "Foods 12(2): 391",
+  "doi": "10.3390/foods12020391",
+  "url": "https://doi.org/10.3390/foods12020391",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9858442/fullTextXML",
+  "funding": "Red de Científicos Españoles en Mexico (RECEMX); Ramón Areces Foundation (second edition)"
+ },
+ "sets": [
+  {
+   "id": "bermudez-2023/texture-control",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 5, Control rows, storage day 0",
+   "record": {
+    "preparation": "beef patty without mushroom, 0.7% salt, 10% water",
+    "instrument": "TA.XTplus texture analyser (Stable Micro Systems)",
+    "test_settings": "texture profile analysis, two compressions to 60%, 3.33 mm/s, 19.85 cm2 flat cylindrical probe, pieces 1 × 1 × 2.5 cm, cooked at 80 °C to 72 °C inside",
+    "comparison_samples": "all-beef control; patties with Hibiscus sabdariffa by-product, alone or with the mushroom"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 85.0,
+     "unit": "N",
+     "sd": 4.0,
+     "quote": "Hardness (N) | Control | 85 ± 4 b | 95 ± 16 b,c | 97 ± 19 b | 86 ± 4 c"
+    },
+    {
+     "key": "springiness",
+     "value": 0.78,
+     "unit": "mm",
+     "sd": 0.01,
+     "quote": "Springiness (mm) | Control | 0.78 ± 0.01 c | 0.780 ± 0.001 c | 0.79 ± 0.02 d | 0.78 ± 0.03 d,e"
+    },
+    {
+     "key": "cohesiveness",
+     "value": 0.6,
+     "unit": "none",
+     "sd": 0.01,
+     "quote": "Cohesiveness | Control | 0.60 ± 0.01 b,X | 0.602 ± 0.004 c,X | 0.631 ± 0.006 f,Y | 0.62 ± 0.01 d,Y"
+    },
+    {
+     "key": "gumminess",
+     "value": 51.0,
+     "unit": "N",
+     "sd": 2.0,
+     "quote": "Gumminess (N) | Control | 51 ± 2 c,d | 57 ± 9 b | 61 ± 13 b | 54 ± 1 c"
+    },
+    {
+     "key": "chewiness",
+     "value": 39.3,
+     "unit": "N ⋅mm",
+     "sd": 0.5,
+     "quote": "Chewiness (N ⋅mm) | Control | 39.3 ± 0.5 c | 45 ± 7 b | 48 ± 9 b | 42 ± 2 c"
+    }
+   ]
+  },
+  {
+   "id": "bermudez-2023/texture-pd5",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 5, Pd5 rows, storage day 0",
+   "record": {
+    "preparation": "beef patty with 5% of the meat replaced by dried P. djamor powder, 0.7% salt, 10% water",
+    "instrument": "TA.XTplus texture analyser (Stable Micro Systems)",
+    "test_settings": "texture profile analysis, two compressions to 60%, 3.33 mm/s, 19.85 cm2 flat cylindrical probe, pieces 1 × 1 × 2.5 cm, cooked at 80 °C to 72 °C inside",
+    "comparison_samples": "all-beef control; patties with Hibiscus sabdariffa by-product, alone or with the mushroom"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 64.0,
+     "unit": "N",
+     "sd": 2.0,
+     "quote": "Pd5 | 64 ± 2 a | 75 ± 4 a,b | 62 ± 11 a | 65 ± 2 a,b"
+    },
+    {
+     "key": "springiness",
+     "value": 0.65,
+     "unit": "mm",
+     "sd": 0.04,
+     "quote": "Pd5 | 0.65 ± 0.04 a,b | 0.720 ± 0.008 b | 0.70 ± 0.04 b,c | 0.728 ± 0.002 c"
+    },
+    {
+     "key": "cohesiveness",
+     "value": 0.44,
+     "unit": "none",
+     "sd": 0.05,
+     "quote": "Pd5 | 0.44 ± 0.05 a | 0.48 ± 0.04 b | 0.487 ± 0.008 c | 0.54 ± 0.01 b"
+    },
+    {
+     "key": "gumminess",
+     "value": 28.0,
+     "unit": "N",
+     "sd": 4.0,
+     "quote": "Pd5 | 28 ± 4 a | 36 ± 1 a | 30 ± 7 a | 35 ± 2 b"
+    },
+    {
+     "key": "chewiness",
+     "value": 18.0,
+     "unit": "N ⋅mm",
+     "sd": 4.0,
+     "quote": "Pd5 | 18 ± 4 a | 25.9 ± 0.6 a | 21 ± 4 a | 26 ± 2 b"
+    }
+   ]
+  },
+  {
+   "id": "bermudez-2023/sensory-control",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 6, column Control; scale in section 2.9",
+   "record": {
+    "preparation": "beef patty without mushroom, 0.7% salt, 10% water, oven-cooked at 180 °C to 70 °C inside (raw for visual aspect)",
+    "panel_size": 66,
+    "panel_type": "consumers, aged 29-45",
+    "scale_min": "1 (highly not acceptable)",
+    "scale_max": "7 (highly acceptable)",
+    "scale_words": "7-point hedonic scale; 4 is the limit of acceptability",
+    "comparison_samples": "all-beef control; patties with Hibiscus sabdariffa by-product, alone or with the mushroom"
+   },
+   "rows": [
+    {
+     "key": "visual_aspect",
+     "value": 5.9,
+     "unit": "out of 7",
+     "quote": "Visual aspect | 5.9 b | 6.1 b | 3.5 a | 2.1 a | 2.7 a | 2.9 a | 0.342"
+    },
+    {
+     "key": "odor",
+     "value": 5.4,
+     "unit": "out of 7",
+     "quote": "Odor | 5.4 b | 5.1 b | 4.6 a,b | 4.1 a | 4.6 a,b | 4.5 a,b | 0.235"
+    },
+    {
+     "key": "texture",
+     "value": 5.7,
+     "unit": "out of 7",
+     "quote": "Texture | 5.7 c | 5.6 b,c | 4.8 b,c | 3.2 a | 4.0 a,b | 3.0 a | 0.386"
+    },
+    {
+     "key": "taste",
+     "value": 6.0,
+     "unit": "out of 7",
+     "quote": "Taste | 6.0 c | 5.5 c | 4.8 b,c | 3.3 a | 4.0 a,b | 2.8 a | 0.313"
+    },
+    {
+     "key": "overall_acceptability",
+     "value": 5.7,
+     "unit": "out of 7",
+     "quote": "Overall acceptability | 5.7 c | 5.1 c | 4.6 b,c | 2.9 a | 3.6 a,b | 2.5 a | 0.343"
+    }
+   ]
+  },
+  {
+   "id": "bermudez-2023/sensory-pd5",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 6, column Pd5; scale in section 2.9",
+   "record": {
+    "preparation": "beef patty with 5% of the meat replaced by dried P. djamor powder, 0.7% salt, 10% water, oven-cooked at 180 °C to 70 °C inside (raw for visual aspect)",
+    "panel_size": 66,
+    "panel_type": "consumers, aged 29-45",
+    "scale_min": "1 (highly not acceptable)",
+    "scale_max": "7 (highly acceptable)",
+    "scale_words": "7-point hedonic scale; 4 is the limit of acceptability",
+    "comparison_samples": "all-beef control; patties with Hibiscus sabdariffa by-product, alone or with the mushroom"
+   },
+   "rows": [
+    {
+     "key": "visual_aspect",
+     "value": 6.1,
+     "unit": "out of 7",
+     "quote": "Visual aspect | 5.9 b | 6.1 b | 3.5 a | 2.1 a | 2.7 a | 2.9 a | 0.342"
+    },
+    {
+     "key": "odor",
+     "value": 5.1,
+     "unit": "out of 7",
+     "quote": "Odor | 5.4 b | 5.1 b | 4.6 a,b | 4.1 a | 4.6 a,b | 4.5 a,b | 0.235"
+    },
+    {
+     "key": "texture",
+     "value": 5.6,
+     "unit": "out of 7",
+     "quote": "Texture | 5.7 c | 5.6 b,c | 4.8 b,c | 3.2 a | 4.0 a,b | 3.0 a | 0.386"
+    },
+    {
+     "key": "taste",
+     "value": 5.5,
+     "unit": "out of 7",
+     "quote": "Taste | 6.0 c | 5.5 c | 4.8 b,c | 3.3 a | 4.0 a,b | 2.8 a | 0.313"
+    },
+    {
+     "key": "overall_acceptability",
+     "value": 5.1,
+     "unit": "out of 7",
+     "quote": "Overall acceptability | 5.7 c | 5.1 c | 4.6 b,c | 2.9 a | 3.6 a,b | 2.5 a | 0.343"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "bermudez-2023/patty",
+   "field": "analogue_study",
+   "value": "Beef patty with 5% of the meat replaced by dried pink oyster powder",
+   "record": {
+    "product_type": "beef patty",
+    "form_used": "fruiting bodies dried at 40 °C and milled",
+    "inclusion_level": "5% of the meat",
+    "main_result": "Tasters' scores did not differ significantly from the all-beef patty; the patty was softer and lost less weight in cooking (9.46% against 22.79%), but its fat oxidised more in cold storage"
+   },
+   "quote": "The Pd powder replaced 5% of meat in formulations Pd5 and Pd5-Hs2 … samples containing Pd powder presented significantly (p < 0.05) higher or similar TBARs values than control samples (2.42 vs. 0.60 mg MDA/kg at the end of storage, respectively) … only samples with 5% (Pd5) and 7.5% (Pd7.5-Hs2.5) of Pd presented significantly lower cooking losses (p < 0.05) than control samples (9.46% and 16.64% vs. 22.79% at the beginning of storage, respectively) … However, samples with 5% Pd (Pd5) and 5% of Hs (Hs5) exhibited the lowest values of hardness (64.00 N and 57.37 N, respectively). … On the contrary, the pink oyster hardly modified sensorial properties, presenting similar values to control samples (p > 0.05).",
+   "locator": "Sections 2.1, 2.3, 3.2, 3.4, 3.5 and 3.6"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Composition of the mushroom powder and the patties (Table 1)",
+   "why": "printed as % without saying dry or fresh"
+  },
+  {
+   "what": "Patties with Hibiscus and mushroom together",
+   "why": "the effects of the two cannot be told apart"
+  }
+ ]
+}

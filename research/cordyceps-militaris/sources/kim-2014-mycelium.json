@@ -1,0 +1,413 @@
+{
+ "source": {
+  "id": "kim-2014-mycelium",
+  "kind": "journal",
+  "authors": "Kim Y-D, Kwak S-H, Kim K-J, Seo K-S, Park T-Y, Yu K-Y, Jin S-W",
+  "year": 2014,
+  "title": "The analysis of useful components in Flammulina velutipes fruit body, Flammulina velutipes mycelium and Cordyceps militaris mycelium",
+  "venue": "Journal of Mushrooms 12(3):193-200",
+  "doi": "10.14480/JM.2014.12.3.193",
+  "url": "https://koreascience.or.kr/article/JAKO201433150756913.page",
+  "access": "full_text",
+  "read_at": "https://koreascience.or.kr/article/JAKO201433150756913.pdf",
+  "funding": "Ministry of Trade, Industry and Energy (Korea), regional technology convergence programme, as named in the acknowledgement; no separate funding statement"
+ },
+ "sets": [
+  {
+   "id": "kim-2014-mycelium/composition",
+   "kind": "composition",
+   "material": "mycelium",
+   "basis": "dry_weight",
+   "locator": "Table 1, p. 196, column C. militaris mycelial",
+   "record": {
+    "strain_or_product": "Cordyceps militaris mycelium, strain kept at the Jangheung Research Institute for Mushroom Industry, Korea; grown in liquid culture and freeze-dried",
+    "protein_method": "micro-Kjeldahl, AOAC (1984)",
+    "nitrogen_factor": "6.25"
+   },
+   "rows": [
+    {
+     "key": "moisture",
+     "value": 9.47,
+     "unit": "%",
+     "quote": "Moisture … C. militaris mycelial 9.47±1.04",
+     "sd": 1.04
+    },
+    {
+     "key": "ash",
+     "value": 5.59,
+     "unit": "%",
+     "quote": "Crude ash … C. militaris mycelial 5.59±0.37",
+     "sd": 0.37
+    },
+    {
+     "key": "protein",
+     "value": 18.86,
+     "unit": "%",
+     "quote": "Crude protein … C. militaris mycelial 18.86±2.11",
+     "sd": 2.11
+    },
+    {
+     "key": "fat",
+     "value": 4.18,
+     "unit": "%",
+     "quote": "Crude fat … C. militaris mycelial 4.18±0.29",
+     "sd": 0.29
+    },
+    {
+     "key": "fibre",
+     "value": 0.11,
+     "unit": "%",
+     "quote": "Crude fiber … C. militaris mycelial 0.11±0.12",
+     "sd": 0.12
+    }
+   ]
+  },
+  {
+   "id": "kim-2014-mycelium/amino-acids",
+   "kind": "amino_acids",
+   "material": "mycelium",
+   "basis": "dry_weight",
+   "locator": "Table 6, p. 198, column C. militaris mycelial",
+   "record": {
+    "strain_or_product": "Cordyceps militaris mycelium, strain kept at the Jangheung Research Institute for Mushroom Industry, Korea; grown in liquid culture and freeze-dried",
+    "hydrolysis_method": "6 N HCl, 110 °C, 24 h; AccQ-Tag HPLC"
+   },
+   "rows": [
+    {
+     "key": "aspartic_acid",
+     "value": 1463.95,
+     "unit": "mg%",
+     "quote": "Aspartic acid … C. militaris mycelial 1,463.95±102.34",
+     "sd": 102.34
+    },
+    {
+     "key": "threonine",
+     "value": 952.1,
+     "unit": "mg%",
+     "quote": "Threonine … C. militaris mycelial 952.10±61.21",
+     "sd": 61.21
+    },
+    {
+     "key": "serine",
+     "value": 472.79,
+     "unit": "mg%",
+     "quote": "Serine … C. militaris mycelial 472.79±21.32",
+     "sd": 21.32
+    },
+    {
+     "key": "glutamic_acid",
+     "value": 2066.06,
+     "unit": "mg%",
+     "quote": "Glutamic acid … C. militaris mycelial 2,066.06±153.23",
+     "sd": 153.23
+    },
+    {
+     "key": "proline",
+     "value": 333.15,
+     "unit": "mg%",
+     "quote": "Proline … C. militaris mycelial 333.15±14.36",
+     "sd": 14.36
+    },
+    {
+     "key": "glycine",
+     "value": 1113.3,
+     "unit": "mg%",
+     "quote": "Glycine … C. militaris mycelial 1,113.30±71.26",
+     "sd": 71.26
+    },
+    {
+     "key": "alanine",
+     "value": 1460.24,
+     "unit": "mg%",
+     "quote": "Alanine … C. militaris mycelial 1,460.24±82.39",
+     "sd": 82.39
+    },
+    {
+     "key": "cysteine",
+     "value": 948.4,
+     "unit": "mg%",
+     "quote": "Cysteine … C. militaris mycelial 948.40±25.24",
+     "sd": 25.24
+    },
+    {
+     "key": "valine",
+     "value": 684.76,
+     "unit": "mg%",
+     "quote": "Valine … C. militaris mycelial 684.76±11.36",
+     "sd": 11.36
+    },
+    {
+     "key": "methionine",
+     "value": 1251.32,
+     "unit": "mg%",
+     "quote": "Methionine … C. militaris mycelial 1,251.32±92.31",
+     "sd": 92.31
+    },
+    {
+     "key": "isoleucine",
+     "value": 1838.82,
+     "unit": "mg%",
+     "quote": "Isoleucine … C. militaris mycelial 1,838.82±101.34",
+     "sd": 101.34
+    },
+    {
+     "key": "leucine",
+     "value": 1398.89,
+     "unit": "mg%",
+     "quote": "Leucine … C. militaris mycelial 1398.89±77.60",
+     "sd": 77.6
+    },
+    {
+     "key": "tyrosine",
+     "value": 238.05,
+     "unit": "mg%",
+     "quote": "Tyrosine … C. militaris mycelial 238.05±1.48",
+     "sd": 1.48
+    },
+    {
+     "key": "phenylalanine",
+     "value": 1775.33,
+     "unit": "mg%",
+     "quote": "Phenylalanine … C. militaris mycelial 1,775.33±106.31",
+     "sd": 106.31
+    },
+    {
+     "key": "histidine",
+     "value": 689.11,
+     "unit": "mg%",
+     "quote": "Histidine … C. militaris mycelial 689.11±30.11",
+     "sd": 30.11
+    },
+    {
+     "key": "lysine",
+     "value": 1743.61,
+     "unit": "mg%",
+     "quote": "Lysine … C. militaris mycelial 1,743.61±91.01",
+     "sd": 91.01
+    },
+    {
+     "key": "arginine",
+     "value": 535.52,
+     "unit": "mg%",
+     "quote": "Arginine … C. militaris mycelial 535.52±24.90",
+     "sd": 24.9
+    },
+    {
+     "key": "total_essential",
+     "value": 10333.94,
+     "unit": "mg%",
+     "quote": "EAA … C. militaris mycelial 10,333.94"
+    },
+    {
+     "key": "total",
+     "value": 18965.4,
+     "unit": "mg%",
+     "quote": "TAA … C. militaris mycelial 18,965.40"
+    }
+   ]
+  },
+  {
+   "id": "kim-2014-mycelium/free-amino-acids",
+   "kind": "taste_compounds",
+   "material": "mycelium",
+   "basis": "dry_weight",
+   "locator": "Table 7, p. 199, column C. militaris mycelial",
+   "record": {
+    "method": "Extracted with water, AccQ-Tag HPLC",
+    "strain_or_product": "Cordyceps militaris mycelium, strain kept at the Jangheung Research Institute for Mushroom Industry, Korea; grown in liquid culture and freeze-dried"
+   },
+   "rows": [
+    {
+     "key": "free_aspartic_acid",
+     "value": 487.89,
+     "unit": "mg%",
+     "quote": "Aspartic acid … C. militaris mycelial 487.89±12.36",
+     "sd": 12.36
+    },
+    {
+     "key": "free_threonine",
+     "value": 417.36,
+     "unit": "mg%",
+     "quote": "Threonine … C. militaris mycelial 417.36±29.22",
+     "sd": 29.22
+    },
+    {
+     "key": "free_serine",
+     "value": 157.59,
+     "unit": "mg%",
+     "quote": "Serine … C. militaris mycelial 157.59±5.30",
+     "sd": 5.3
+    },
+    {
+     "key": "free_glutamic_acid",
+     "value": 888.68,
+     "unit": "mg%",
+     "quote": "Glutamic acid … C. militaris mycelial 888.68±40.39",
+     "sd": 40.39
+    },
+    {
+     "key": "free_proline",
+     "value": 111.05,
+     "unit": "mg%",
+     "quote": "Proline … C. militaris mycelial 111.05±3.61",
+     "sd": 3.61
+    },
+    {
+     "key": "free_glycine",
+     "value": 373.21,
+     "unit": "mg%",
+     "quote": "Glycine … C. militaris mycelial 373.21±14.37",
+     "sd": 14.37
+    },
+    {
+     "key": "free_alanine",
+     "value": 486.74,
+     "unit": "mg%",
+     "quote": "Alanine … C. militaris mycelial 486.74±25.31",
+     "sd": 25.31
+    },
+    {
+     "key": "free_cysteine",
+     "value": 316.13,
+     "unit": "mg%",
+     "quote": "Cysteine … C. militaris mycelial 316.13±11.96",
+     "sd": 11.96
+    },
+    {
+     "key": "free_valine",
+     "value": 228.24,
+     "unit": "mg%",
+     "quote": "Valine … C. militaris mycelial 228.24±16.31",
+     "sd": 16.31
+    },
+    {
+     "key": "free_methionine",
+     "value": 317.1,
+     "unit": "mg%",
+     "quote": "Methionine … C. militaris mycelial 317.1±8.31",
+     "sd": 8.31
+    },
+    {
+     "key": "free_isoleucine",
+     "value": 412.94,
+     "unit": "mg%",
+     "quote": "Isoleucine … C. militaris mycelial 412.94±18.90",
+     "sd": 18.9
+    },
+    {
+     "key": "free_leucine",
+     "value": 366.29,
+     "unit": "mg%",
+     "quote": "Leucine … C. militaris mycelial 366.29±30.01",
+     "sd": 30.01
+    },
+    {
+     "key": "free_tyrosine",
+     "value": 79.35,
+     "unit": "mg%",
+     "quote": "Tyrosine … C. militaris mycelial 79.35±4.35",
+     "sd": 4.35
+    },
+    {
+     "key": "free_phenylalanine",
+     "value": 491.77,
+     "unit": "mg%",
+     "quote": "Phenylalanine … C. militaris mycelial 491.77±28.33",
+     "sd": 28.33
+    },
+    {
+     "key": "free_histidine",
+     "value": 229.7,
+     "unit": "mg%",
+     "quote": "Histidine … C. militaris mycelial 229.7±14.96",
+     "sd": 14.96
+    },
+    {
+     "key": "free_lysine",
+     "value": 481.2,
+     "unit": "mg%",
+     "quote": "Lysine … C. militaris mycelial 481.2±20.01",
+     "sd": 20.01
+    },
+    {
+     "key": "free_arginine",
+     "value": 178.5,
+     "unit": "mg%",
+     "quote": "Arginine … C. militaris mycelial 178.5±15.21",
+     "sd": 15.21
+    },
+    {
+     "key": "free_total",
+     "value": 6023.74,
+     "unit": "mg%",
+     "quote": "TAA … C. militaris mycelial 6,023.74"
+    }
+   ]
+  },
+  {
+   "id": "kim-2014-mycelium/nucleotides",
+   "kind": "taste_compounds",
+   "material": "mycelium",
+   "basis": "dry_weight",
+   "locator": "Table 5, p. 197, row C. militaris mycelial",
+   "record": {
+    "method": "Extracted with 10% HClO4, HPLC at 265 nm",
+    "strain_or_product": "Cordyceps militaris mycelium, strain kept at the Jangheung Research Institute for Mushroom Industry, Korea; grown in liquid culture and freeze-dried"
+   },
+   "rows": [
+    {
+     "key": "gmp",
+     "value": 9.92,
+     "unit": "mg%",
+     "quote": "C. militaris mycelial 9.92±0.75 24.51±2.30 42.42±3.61 76.85",
+     "sd": 0.75
+    },
+    {
+     "key": "imp",
+     "value": 24.51,
+     "unit": "mg%",
+     "quote": "C. militaris mycelial 9.92±0.75 24.51±2.30 42.42±3.61 76.85",
+     "sd": 2.3
+    },
+    {
+     "key": "xmp",
+     "value": 42.42,
+     "unit": "mg%",
+     "quote": "C. militaris mycelial 9.92±0.75 24.51±2.30 42.42±3.61 76.85",
+     "sd": 3.61
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "kim-2014-mycelium/liquid-culture",
+   "field": "production",
+   "value": "The mycelium was grown in liquid culture, freeze-dried and kept cold",
+   "record": {
+    "form": "mycelium",
+    "process": "Liquid culture, then freeze-drying"
+   },
+   "quote": "팽이버섯균사체 및 동충하초균사체는 재단법인 장흥군버섯산업연구원에서 보존하고 있는 균주를 액체 배양하여 동결건조한 후에 냉장 보관하여 사용하였다.",
+   "locator": "p. 194, Materials"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Nitrogen-free extract, 61.79%",
+   "why": "Not a key we record, and not the same as total carbohydrate"
+  },
+  {
+   "what": "Tables 2 to 4, the protein-bound polysaccharide",
+   "why": "An extract, not the mycelium"
+  },
+  {
+   "what": "Flammulina velutipes columns",
+   "why": "Another species"
+  },
+  {
+   "what": "Totals in the text of p. 198 (18,429.88 and 5,845.24 mg%)",
+   "why": "They differ from the totals printed in Tables 6 and 7; the tables were used"
+  }
+ ]
+}

@@ -1,5 +1,7 @@
 {
-  "rejected": {},
+  "rejected": {
+    "wang-2023/accessibility": "The printed 92.82% does not follow from the paper's own numbers. Its equation and the amounts in the same row of Table 2 give about 81%. The other samples in that column do not fit either, and nothing in the paper shows which number is wrong."
+  },
   "notes": [
     "Protein of the same strain (CBS 819.72) grown on glucose differs a lot between papers. As the sum of amino acids it is 37.9% (wang-2023, 24 h), 25.4% (rousta-2022, 48 h) and 18.4% (hoxha-2025, 48 h, half the glucose of Wang). As nitrogen times 6.25 it is 41.73% (uwineza-2023, 48 h). Growing time, medium and method all differ, and nitrogen times 6.25 also counts nitrogen that is not protein. All four stay.",
     "Hoxha 2025 misquotes Wang 2023: its text gives 45.1% for A. oryzae and 37.9% for N. intermedia. Wang's own Table 1 has them the other way round, so 37.9% for A. oryzae is right.",
@@ -19,7 +21,8 @@
     "The tasters in rousta-2021 were told which burger was which, so the scores are not from a blind tasting.",
     "The FDA letter covers biomass grown with added minerals, used as a mineral source at up to 250 mg per serving. It excludes infant and baby foods and foods regulated by the US Department of Agriculture. It does not cover A. oryzae as a main protein ingredient.",
     "The product on record is a mineral ingredient, not a protein food. Its page advertises 100% of the Daily Value of iron from under a quarter of a gram, while the FDA letter covers 25% per serving in conventional foods. The maker's home page says the products are commercially produced, but neither page gives a price or a place to buy.",
-    "Collections disagree on risk: DSMZ puts DSM 1863 in risk group 2 under German rules, while NBRC lists NBRC 30113 and NBRC 100959 at biosafety level 1."
+    "Collections disagree on risk: DSMZ puts DSM 1863 in risk group 2 under German rules, while NBRC lists NBRC 30113 and NBRC 100959 at biosafety level 1.",
+    "2027-01-01: wang-2023/accessibility withdrawn after the Neurospora intermedia review found the fault in the whole column. Table 2 gives 39.80 mg at the start, 42.1 mg in the filtered digest and 10.03 mg in the blank, so the paper's Equation 2 gives 80.6%, not 92.82%. Recalculated figures are for us only and must never be published."
   ],
   "cautions": {
     "fda-grn-829/approval": {

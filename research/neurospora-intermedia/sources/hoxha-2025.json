@@ -1,0 +1,136 @@
+{
+  "source": {
+    "id": "hoxha-2025",
+    "kind": "journal",
+    "authors": "Hoxha L, Wang R, Taherzadeh MJ, Undeland I",
+    "year": 2025,
+    "title": "In vitro protein digestion and mineral accessibility of edible filamentous fungi cultivated on winery and distillery by-products",
+    "venue": "Food Bioscience 73: 107711",
+    "doi": "10.1016/j.fbio.2025.107711",
+    "url": "https://doi.org/10.1016/j.fbio.2025.107711",
+    "access": "full_text",
+    "read_at": "https://zenodo.org/records/17301071/files/1-s2.0-S2212429225018887-main.pdf",
+    "funding": "European Commission, Horizon Europe Marie Skłodowska-Curie (101105437, BionovFOOD); FORMAS (2023-02018)"
+  },
+  "sets": [
+    {
+      "id": "hoxha-2025/ni-glucose-total",
+      "kind": "amino_acids",
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "locator": "Table 1, substrate SYN, fungi NI, column \"Total amino acids (% dw)\"",
+      "record": {
+        "strain_or_product": "N. intermedia CBS 131.92, grown submerged on synthetic glucose medium (SYN) for 48 h, washed, oven-dried at 70 °C",
+        "hydrolysis_method": "acid hydrolysis; only essential amino acids are printed; tryptophan not measured"
+      },
+      "rows": [
+        {
+          "key": "total",
+          "value": 19.6,
+          "unit": "% dw",
+          "sd": 0.68,
+          "quote": "SYN | NI | 19.6 ± 0.68de"
+        }
+      ]
+    },
+    {
+      "id": "hoxha-2025/ni-glucose-profile",
+      "kind": "amino_acids",
+      "material": "mycelium",
+      "basis": "not_applicable",
+      "locator": "Table 1, substrate SYN, fungi NI, \"Amino acid profile (% total AA)\"",
+      "record": {
+        "strain_or_product": "N. intermedia CBS 131.92, grown submerged on synthetic glucose medium (SYN) for 48 h, washed, oven-dried at 70 °C",
+        "hydrolysis_method": "acid hydrolysis; only essential amino acids are printed; tryptophan not measured"
+      },
+      "rows": [
+        {
+          "key": "lysine",
+          "value": 9.74,
+          "unit": "% total AA",
+          "sd": 0.1,
+          "quote": "SYN | NI | Lysine 9.74 ± 0.1"
+        },
+        {
+          "key": "histidine",
+          "value": 2.87,
+          "unit": "% total AA",
+          "sd": 0.07,
+          "quote": "SYN | NI | Histidine 2.87 ± 0.07"
+        },
+        {
+          "key": "threonine",
+          "value": 6.28,
+          "unit": "% total AA",
+          "sd": 0.1,
+          "quote": "SYN | NI | Threonine 6.28 ± 0.1"
+        },
+        {
+          "key": "valine",
+          "value": 5.83,
+          "unit": "% total AA",
+          "sd": 0.08,
+          "quote": "SYN | NI | Valine 5.83 ± 0.08"
+        },
+        {
+          "key": "methionine",
+          "value": 1.31,
+          "unit": "% total AA",
+          "sd": 0.03,
+          "quote": "SYN | NI | Methionine 1.31 ± 0.03"
+        },
+        {
+          "key": "isoleucine",
+          "value": 4.62,
+          "unit": "% total AA",
+          "sd": 0.22,
+          "quote": "SYN | NI | Isoleucine 4.62 ± 0.22"
+        },
+        {
+          "key": "leucine",
+          "value": 7.71,
+          "unit": "% total AA",
+          "sd": 0.23,
+          "quote": "SYN | NI | Leucine 7.71 ± 0.23"
+        },
+        {
+          "key": "phenylalanine",
+          "value": 4.49,
+          "unit": "% total AA",
+          "sd": 0.06,
+          "quote": "SYN | NI | Phenylalanine 4.49 ± 0.06"
+        },
+        {
+          "key": "total_essential",
+          "value": 42.85,
+          "unit": "% total AA",
+          "sd": 0.51,
+          "quote": "SYN | NI | Essential AA 42.85 ± 0.51"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "hoxha-2025/ni-limiting",
+      "field": "limiting_amino_acid",
+      "value": "Methionine: 1.31% of amino acids in glucose-grown biomass, below the adult requirement of 1.6%. Tryptophan was not measured",
+      "record": {
+        "reference_pattern": "FAO/WHO adult requirement (FAO, 2007): methionine 16 mg/g protein",
+        "material": "mycelium of N. intermedia CBS 131.92, grown on synthetic glucose medium"
+      },
+      "quote": "the amino acid profiles of the fungal biomass fulfill FAO/WHO essential amino acid requirements, except for methionine, which only met or surpassed the requirement when the fungi were cultivated on wine lees and grape marc. … [Table 1] SYN | NI | Methionine 1.31 ± 0.03 … Adult amino acid requirement (%protein) | Methionine 1.6",
+      "locator": "Section 3.1; Table 1, row SYN NI and last row"
+    }
+  ],
+  "rejected": [
+    {
+      "what": "N. intermedia grown on wine lees, grape marc and vinasse (Tables 1 and 2)",
+      "why": "The vinasse was used as a suspension that holds solids. For wine lees and grape marc the larger, demonstration-scale study by the same group is recorded instead (hoxha-2026-quality)."
+    },
+    {
+      "what": "Degree of hydrolysis: 84 to 95% on glucose for all three fungi, 86% on grape marc and 78% on vinasse for N. intermedia",
+      "why": "Total values include amines present before digestion, and the net values for N. intermedia alone are only in a bar chart. Amino acid accessibility (wang-2023) is the clearer measure."
+    }
+  ]
+}

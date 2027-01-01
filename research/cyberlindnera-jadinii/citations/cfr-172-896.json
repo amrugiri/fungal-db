@@ -1,0 +1,15 @@
+{
+  "id": "cfr-172-896",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "eCFR API (curl --compressed) for the 2026-12-01 version returned section 172.896 'Dried yeasts'; the quoted sentence is word for word in it. The versions endpoint lists one version for this section, amended 2016-11-22, so the text was unchanged through 2026-12-01 (record year 2026 is the as-in-force date, not an amendment year). The rule names 'dried torula yeast (Candida utilis)' and does not name Cyberlindnera jadinii. Regulation, not peer reviewed."
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "source": {
+    "id": "fgsc-2613",
+    "kind": "catalogue",
+    "authors": "Fungal Genetics Stock Center",
+    "year": 2027,
+    "title": "Neurospora intermedia FGSC #2613",
+    "venue": "FGSC online catalogue, read 2027-01-01",
+    "doi": null,
+    "url": "https://www.fgsc.net/strain_detail.php?id=3316",
+    "access": "full_text",
+    "read_at": "https://www.fgsc.net/strain_detail.php?id=3316",
+    "funding": null
+  },
+  "sets": [],
+  "facts": [
+    {
+      "id": "fgsc-2613/strain",
+      "field": "strain",
+      "value": "FGSC 2613, wild type, also ATCC 14151",
+      "record": {
+        "collection": "FGSC",
+        "number": "FGSC 2613 = ATCC 14151",
+        "used_for": "not stated"
+      },
+      "quote": "FGSC #2613 … Reporting Genes: N. intermedia wild type … Alternate Strain Number: ATCC #14151 … Depositor: ATCC … Mating Type: A",
+      "locator": "Catalogue entry"
+    }
+  ],
+  "rejected": [
+    {
+      "what": "FGSC 2685 (NRRL 2884)",
+      "why": "The FGSC page still calls it N. sitophila. Two genome studies place it in N. intermedia; see terp-2025."
+    }
+  ]
+}

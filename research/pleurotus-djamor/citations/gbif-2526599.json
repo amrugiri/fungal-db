@@ -1,0 +1,16 @@
+{
+  "id": "gbif-2526599",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "GBIF API record 2526599 opened (https://api.gbif.org/v1/species/2526599): Pleurotus djamor (Rumph. ex Fr.) Boedijn, ACCEPTED, rank SPECIES, lastInterpreted 2023-08-22T22:59:55, matches the recorded title and the interpreted date in the source year 2023.",
+    "Not peer reviewed: taxonomy database record. The GBIF Backbone has no retraction mechanism; status can change with later backbone versions."
+  ]
+}

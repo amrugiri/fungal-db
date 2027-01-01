@@ -1,0 +1,33 @@
+{
+ "source": {
+  "id": "eu-nfc-09242",
+  "kind": "regulatory",
+  "authors": "European Commission",
+  "year": 2025,
+  "title": "Cordyceps militaris, entry POL-NF-09242",
+  "venue": "EU Novel Food status Catalogue, read 2027-01-01",
+  "doi": null,
+  "url": "https://ec.europa.eu/food/food-feed-portal/screen/novel-food-catalogue/search/details/POL-NF-09242",
+  "access": "full_text",
+  "read_at": "https://ec.europa.eu/food/food-feed-portal/backend/api/policy-items/POL-NF-09242",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "eu-nfc-09242/novel-food",
+   "field": "regulatory_note",
+   "value": "In the EU both the mycelium and the fruiting body are a novel food and are not yet authorised",
+   "record": {
+    "jurisdiction": "European Union",
+    "identifier": "POL-NF-09242",
+    "date": "2025-02-25",
+    "outcome_words": "NOT_YET_AUTHORISED_NOVEL_FOOD",
+    "strain_or_product": "Mycelium and fruiting body"
+   },
+   "quote": "NFCItemPart: Mycelium and fruiting body … NFCStatusCode: NOT_YET_AUTHORISED_NOVEL_FOOD",
+   "locator": "Status fields; date is lastModificationDate"
+  }
+ ],
+ "rejected": []
+}

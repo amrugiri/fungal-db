@@ -1,0 +1,110 @@
+{
+ "source": {
+  "id": "kour-2024",
+  "kind": "journal",
+  "authors": "Kour P, Gupta M, Gupta S, Manoj BS, Sharma M",
+  "year": 2024,
+  "title": "Nutritional composition of in-vitro grown fruit bodies of Cordyceps militaris for health and wellness",
+  "venue": "Mushroom Research 33(1):55-61",
+  "doi": "10.36036/mr.33.1.2024.149839",
+  "url": "https://epubs.icar.org.in/index.php/MR/article/view/149839",
+  "access": "full_text",
+  "read_at": "https://epubs.icar.org.in/index.php/MR/article/download/149839/55257",
+  "funding": "Council of Scientific & Industrial Research (CSIR), New Delhi, fellowship to the first author, as named in the acknowledgement"
+ },
+ "sets": [
+  {
+   "id": "kour-2024/composition",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 1, p. 59, the rows in % DW",
+   "record": {
+    "strain_or_product": "Strain DMRO116 (the figure caption says DMRO 1164), ICAR-Directorate of Mushroom Research, Solan, India; grown on brown rice",
+    "protein_method": "Kjeldahl, AOAC (1984)",
+    "nitrogen_factor": "4.38"
+   },
+   "rows": [
+    {
+     "key": "fat",
+     "value": 3.84,
+     "unit": "% DW",
+     "quote": "Crude fat % DW 3.84 ± 0.02",
+     "sd": 0.02
+    },
+    {
+     "key": "protein",
+     "value": 23.02,
+     "unit": "% DW",
+     "quote": "Crude protein % DW 23.02 ± 0.10",
+     "sd": 0.1
+    },
+    {
+     "key": "ash",
+     "value": 2.06,
+     "unit": "% DW",
+     "quote": "Ash content % DW 2.06 ± 0.12",
+     "sd": 0.12
+    },
+    {
+     "key": "fibre",
+     "value": 11.06,
+     "unit": "% DW",
+     "quote": "Crude fibre % DW 11.06 ± 0.04",
+     "sd": 0.04
+    },
+    {
+     "key": "carbohydrate",
+     "value": 60.04,
+     "unit": "% DW",
+     "quote": "Total carbohydrate % DW 60.04 ± 0.07",
+     "sd": 0.07
+    }
+   ]
+  },
+  {
+   "id": "kour-2024/moisture",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "fresh_weight",
+   "locator": "Table 1, p. 59, row Moisture content",
+   "record": {
+    "strain_or_product": "Strain DMRO116 (the figure caption says DMRO 1164), ICAR-Directorate of Mushroom Research, Solan, India; grown on brown rice",
+    "protein_method": "not measured",
+    "nitrogen_factor": "not applicable"
+   },
+   "rows": [
+    {
+     "key": "moisture",
+     "value": 85.48,
+     "unit": "%",
+     "quote": "Moisture content % 85.48 ± 0.56",
+     "sd": 0.56
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "kour-2024/brown-rice",
+   "field": "production",
+   "value": "Fruiting bodies were grown in bottles of brown rice and harvested 50 days after inoculation",
+   "record": {
+    "form": "fruiting body",
+    "process": "Liquid spawn on sterilised brown rice with nutrient broth, in the dark at 22 °C, then 12 hours of light a day"
+   },
+   "quote": "Fruit bodies were harvested after 50 days of inoculation, dried at 50°C until the constant weight was obtained.",
+   "locator": "p. 56, Solid state fermentation"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Energy, 366.66 Kcal/100g",
+   "why": "Calculated by the authors, and the table does not print dry or fresh"
+  },
+  {
+   "what": "Cordycepin, adenosine, cordycepic acid",
+   "why": "Out of scope"
+  }
+ ]
+}

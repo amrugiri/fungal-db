@@ -1,0 +1,95 @@
+{
+  "reader": "rows, material and basis: the earlier blind reading; facts and set records: read again by a fresh final reader (claude-opus-5-6) on 2027-01-01, not blind, after the last wording change",
+  "read_at": "https://www.mdpi.com/2311-5637/12/1/27/pdf",
+  "sets": {
+    "hong-2026/protein": {
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "N. intermedia FF171 (CGMCC 40496), 24 h at 35 °C and 220 rpm in liquid medium with 10 g/L glucose, 5 g/L yeast extract and ammonium sulfate; mycelium filtered off and dried at 70 °C",
+        "protein_method": "Dumas combustion",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": {
+        "protein": {
+          "value": 60.29,
+          "sd": 0.86,
+          "unit": "%",
+          "quote": "Superior performance was found in FF171, which showed a dry biomass yield of 4.13 ± 0.31 g/L and a protein content of 60.29 ± 0.86% (protein yield: 2.49 g/L)."
+        }
+      }
+    },
+    "hong-2026/essential": {
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "N. intermedia FF171 (CGMCC 40496)",
+        "hydrolysis_method": "no amino acid method in the article; the profile is in supplementary Table S2"
+      },
+      "rows": {
+        "total_essential": {
+          "value": 20.7,
+          "unit": "%",
+          "quote": "N. intermedia FF171 contains all nine essential amino acids, with a total essential amino acid content of 20.70% on a dry weight basis (see Table S2)."
+        }
+      }
+    },
+    "hong-2026/mycelium-length": {
+      "material": "mycelium",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "N. intermedia FF171 (CGMCC 40496)",
+        "conditions": "not stated for this measurement",
+        "method": "not stated; the sentence follows the microscope description of the hyphae"
+      },
+      "rows": {
+        "hyphal_length": {
+          "min": 585,
+          "max": 1216,
+          "unit": "µm",
+          "quote": "The FF171 strain exhibits a mycelial length of 585–1216 µm."
+        }
+      }
+    }
+  },
+  "facts": {
+    "hong-2026/strain": {
+      "found": true,
+      "value": "FF171, isolated from Pu-erh fermented tea; deposited as CGMCC 40496",
+      "record": {
+        "collection": "China General Microbiological Culture Collection Center (CGMCC)",
+        "number": "CGMCC NO. 40496",
+        "used_for": "candidate for mycoprotein production"
+      },
+      "quote": "In this study, Neurospora intermedia FF171 was isolated and identified from Pu-erh fermented tea. … N. intermedia FF171 has been deposited in the China General Microbiological Culture Collection Center (CGMCC) under the accession number CGMCC NO. 40496.",
+      "agrees": true
+    },
+    "hong-2026/mycotoxins": {
+      "found": true,
+      "value": "None of the mycotoxins tested was detected in FF171 biomass; 11 were tested by LC-MS/MS, including four aflatoxins",
+      "record": {
+        "material": "biomass of N. intermedia FF171"
+      },
+      "quote": "FF171 exhibits genetic stability, and no mycotoxins were detected in the biomass. … In this study, laboratory analyses confirmed the absence of mycotoxin production by FF171 (Table S3).",
+      "agrees": true
+    },
+    "hong-2026/colour": {
+      "found": true,
+      "value": "The mycelium stays white in the dark; under natural light the tips of the aerial mycelium turn orange-red, with conidia forming",
+      "record": {
+        "structure": "colony on PDA plates"
+      },
+      "quote": "Under dark conditions, the mycelium remained consistently white. Under natural light, the tips of the aerial mycelium turned orange–red and were accompanied by conidia production.",
+      "agrees": true
+    },
+    "hong-2026/hyphae": {
+      "found": true,
+      "value": "Hyphae are hyaline to light brown, septate, branched, reticulate and smooth",
+      "record": {
+        "structure": "hyphae under the microscope"
+      },
+      "quote": "Under the microscope, the mycelium consists of hyaline to light-brown hyphae, which are septate, branched, reticulate, and smooth.",
+      "agrees": true
+    }
+  }
+}

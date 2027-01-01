@@ -1,0 +1,18 @@
+{
+  "id": "nasir-2019",
+  "resolved": false,
+  "matches": {
+    "title": false,
+    "first_author": false,
+    "year": false
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "No DOI in the source file. Crossref title search (bibliographic query, also filtered to ISSN 2672-7226 and 1823-8556) found no record of this article, so there is nothing in Crossref to compare. Crossref does know the journal (Journal of Sustainability Science and Management, Penerbit UMT, Universiti Malaysia Terengganu, ISSN 1823-8556 / 2672-7226; 1124 DOIs), but a 2019 issue 6 article is absent; its filtered search for 2019 returned 0 results. Other JSSM Volvariella papers exist (2023, 2020, 2025), none is this one.",
+    "Document not opened: the archived PDF at read_at returned HTTP 429 from web.archive.org, and the live URL on jssm.umt.edu.my did not answer. So title, first author (Abd Nasir) and year 2019 are unconfirmed; matches are false meaning not confirmed, not shown different.",
+    "Retraction: no Crossref record to hold update-to or updated-by, so none could be seen; none is known. Not checked beyond that.",
+    "Peer review not confirmed, so peer_reviewed is false (not confirmed). The journal is not in DOAJ (both ISSNs searched, 0 results). The journal home page did not answer within the time limit, so I could not read its review statement or indexing claims. I did not state indexing from memory. A person should decide or re-run when the site and archive respond."
+  ]
+}

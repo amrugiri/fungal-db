@@ -1,0 +1,108 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4035324/fullTextXML",
+  "sets": {
+    "tao-2014/button": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "not_applicable",
+        "strain_or_product": "H1521 (ACCC52633)",
+        "method": "not stated; approximate sizes given in the figure legend, with a ruler in the pictures",
+        "conditions": "button stage, day 10 after inoculation, grown on rice straw compost"
+      },
+      "rows": {
+        "stem_length": {
+          "value": 0.2,
+          "unit": "cm",
+          "quote": "The button stage (BU) shows a closed pileus, a ∼0.2 cm long stipe and universal veil."
+        }
+      }
+    },
+    "tao-2014/egg": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "not_applicable",
+        "strain_or_product": "H1521 (ACCC52633)",
+        "method": "not stated; approximate sizes given in the figure legend, with a ruler in the pictures",
+        "conditions": "egg stage, day 13 after inoculation, grown on rice straw compost"
+      },
+      "rows": {
+        "stem_length": {
+          "min": 0.5,
+          "max": 1,
+          "unit": "cm",
+          "quote": "The egg stage (EG) is larger, the universal veil still enveloping the ∼0.5–1 cm long stipe and pileus."
+        }
+      }
+    },
+    "tao-2014/elongation": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "not_applicable",
+        "strain_or_product": "H1521 (ACCC52633)",
+        "method": "not stated; approximate sizes given in the figure legend, with a ruler in the pictures",
+        "conditions": "elongation stage, day 13.5 after inoculation, grown on rice straw compost"
+      },
+      "rows": {
+        "stem_length": {
+          "min": 5,
+          "max": 7,
+          "unit": "cm",
+          "quote": "The elongation stage (EL) shows a still closed pileus and largely elongated stipe (∼5–7 cm)"
+        }
+      }
+    },
+    "tao-2014/mature": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "not_applicable",
+        "strain_or_product": "H1521 (ACCC52633)",
+        "method": "not stated; approximate sizes given in the figure legend, with a ruler in the pictures",
+        "conditions": "maturation stage, day 14 after inoculation, grown on rice straw compost"
+      },
+      "rows": {
+        "stem_length": {
+          "min": 5,
+          "max": 10,
+          "unit": "cm",
+          "quote": "maximal stipe size of ∼5–10 cm in length and ∼0.5–1.5 cm in diameter"
+        },
+        "stem_diameter": {
+          "min": 0.5,
+          "max": 1.5,
+          "unit": "cm",
+          "quote": "maximal stipe size of ∼5–10 cm in length and ∼0.5–1.5 cm in diameter"
+        }
+      }
+    }
+  },
+  "facts": {
+    "tao-2014/veil": {
+      "found": true,
+      "value": "The universal veil encloses the stipe and pileus in the egg stage. It ruptures as the stipe elongates and forms the volva attached to the bottom of the stipe.",
+      "record": {
+        "structure": "universal veil and volva"
+      },
+      "quote": "the ruptured veil will form the volva attached to the bottom of the stipe (better visible in MA stage)",
+      "agrees": true
+    },
+    "tao-2014/egg-harvest": {
+      "found": true,
+      "value": "As a rule the mushroom is harvested in the egg stage, because taste, shelf life, nutrition and commodity value are considerably better than in later stages.",
+      "record": {
+        "form": "fruiting bodies in the egg stage",
+        "process": "harvest in the egg stage, before the veil ruptures"
+      },
+      "quote": "As a rule, V. volvacea is harvested in its egg stage, since taste, shelf life, nutritious and thus commodity value are considerably better in this than in later developmental stages [4].",
+      "agrees": true
+    }
+  }
+}

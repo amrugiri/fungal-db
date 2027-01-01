@@ -1,0 +1,17 @@
+{
+  "id": "zawirska-wojtasiak-2009",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": true,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "No DOI. Crossref bibliographic search by title and author returned no matching record (top hits were other papers), so Crossref does not index it. The PDF opened at the http link (HTTP 200) and the first page reads \"Acta Sci. Pol., Technol. Aliment. 8(1) 2009, 47-61\", corresponding author Zawirska-Wojtasiak, title \"Studies on the aroma of different species and strains of Pleurotus measured by GC/MS, sensory analysis and electronic nose\", matching the record.",
+    "The https link also returned HTTP 200 on this check (no 403). The PDF carries no correction notice on its pages read; no retraction lookup is possible without a DOI.",
+    "peer_reviewed true on the basis of a journal article in Acta Scientiarum Polonorum; the journal policy page was not opened."
+  ]
+}

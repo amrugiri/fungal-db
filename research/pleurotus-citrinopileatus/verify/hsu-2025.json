@@ -1,0 +1,24 @@
+{
+  "reader": "third reader (verifier, blind)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11765126/fullTextXML",
+  "sets": {
+    "hsu-2025/uv-fresh": {
+      "material": "test_product",
+      "basis": "fresh_weight",
+      "record": {
+        "strain_or_product": "fresh mushrooms from a farmer in Yuchi Township, Nantou County, exposed after harvest to pulsed UV light (9.465 J/cm2), before cooking; strain not stated",
+        "protein_method": "not stated",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "vitamin_d2": {
+          "value": 248.2,
+          "unit": "µg /100 g",
+          "sd": 10.0,
+          "quote": "Average | 248.2 ± 10.0 | 228.9 ± 5.6 | 7.8"
+        }
+      }
+    }
+  },
+  "facts": {}
+}

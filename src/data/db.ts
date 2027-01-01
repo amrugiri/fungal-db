@@ -4,6 +4,7 @@ import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { cache } from "react";
 import pictures from "./pictures.json";
+import { version } from "./version.json";
 import type { Fact, Img, MSet, Row, Scan, Source, Species } from "./types";
 
 type DbSet = Omit<MSet, "rows"> & { measurements: (Row & { position: number })[] };
@@ -12,7 +13,7 @@ type DbSpecies = Pick<Species, "slug" | "name" | "kind" | "ladder" | "shape"> & 
 async function read<T>(query: string): Promise<T> {
   const url = process.env.NEXT_PUBLIC_SUPABASE_URL, key = process.env.NEXT_PUBLIC_SUPABASE_KEY;
   if (!url || !key) throw new Error("Set NEXT_PUBLIC_SUPABASE_URL and NEXT_PUBLIC_SUPABASE_KEY");
-  const r = await fetch(`${url}/rest/v1/${query}`, { headers: { apikey: key }, next: { revalidate: 3600, tags: ["species"] } });
+  const r = await fetch(`${url}/rest/v1/${query}`, { headers: { apikey: key, "x-data-version": version }, next: { revalidate: 3600, tags: ["species"] } });
   if (!r.ok) throw new Error(`Supabase answered ${r.status} for ${query.split("?")[0]}`);
   return r.json() as Promise<T>;
 }
