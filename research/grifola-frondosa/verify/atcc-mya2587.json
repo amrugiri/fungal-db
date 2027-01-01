@@ -1,0 +1,18 @@
+{
+  "reader": "verifier (blind second reading)",
+  "read_at": "https://www.atcc.org/products/mya-2587",
+  "sets": {},
+  "facts": {
+    "atcc-mya2587/strain": {
+      "found": true,
+      "value": "ATCC MYA-2587, strain designation WC828, isolated from commercial maitake mushroom spawn, United States; application: food production research; specific application: potential strain for mycoprotein production",
+      "quote": "Strain designation WC828 Type strain No Isolation source Commercial maitake mushroom spawn Geographical isolation United States Applications Food production research",
+      "record": {
+        "collection": "ATCC",
+        "number": "MYA-2587",
+        "used_for": "Food production research; Potential strain for mycoprotein production"
+      },
+      "agrees": true
+    }
+  }
+}

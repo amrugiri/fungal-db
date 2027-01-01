@@ -1,0 +1,19 @@
+{
+  "id": "hokto-bunapi",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Maker's page read directly: https://www.hokto-kinoko.co.jp/lang/en/kinoko/bunapi/ returns HTTP 200. Title \"Bunapi® | Hokuto Corporation\"; page footer \"Copyright (C) 2017 HOKUTO Corporation\". The source quote appears on the page word for word: \"Bunapi are an original Hokuto white bunashimeji mushroom, created through the selective breeding of bunashimeji.\" and \"Approx. 100g per clump.\" (the page also says \"Net 100g per pack\").",
+    "The page has no publication date; the source year 2027 is the read date. The page does not name a species.",
+    "The page also makes health claims (lowering blood cholesterol, arteriosclerosis, immunity); the source already rejects them as out of scope.",
+    "Conflict of interest: Hokuto Corporation is the maker and also employs seven of the nine authors of nakano-2026.",
+    "peer_reviewed is false because this is a maker's product page."
+  ]
+}

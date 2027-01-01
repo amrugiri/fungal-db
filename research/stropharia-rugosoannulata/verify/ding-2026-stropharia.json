@@ -1,0 +1,71 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13340152&rettype=xml",
+  "sets": {
+    "ding-2026-stropharia/corn-straw": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "not_applicable",
+        "strain_or_product": "not stated",
+        "conditions": "C group, 100% corn straw; field cultivation, Zunyi, Guizhou, China, sown 16 October 2023, harvested March to April 2024",
+        "method": "vernier calipers"
+      },
+      "rows": {
+        "cap_diameter": {
+          "value": 40.67,
+          "unit": "mm",
+          "quote": "the C group exhibited superior performance in cap diameter (40.67 mm)"
+        },
+        "stem_length": {
+          "value": 76.85,
+          "unit": "mm",
+          "quote": "The cap thickness in the TC group (31.72 mm) was significantly greater than in all other groups. The R group recorded the longest stipes (108.86 mm), followed closely by the TC group (107.83 mm), while the C group had the shortest stipes (76.85 mm)."
+        }
+      }
+    },
+    "ding-2026-stropharia/rice-straw": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "not_applicable",
+        "strain_or_product": "not stated",
+        "conditions": "R group, 100% rice straw; field cultivation, Zunyi, Guizhou, China, sown 16 October 2023, harvested March to April 2024",
+        "method": "vernier calipers"
+      },
+      "rows": {
+        "stem_length": {
+          "value": 108.86,
+          "unit": "mm",
+          "quote": "The cap thickness in the TC group (31.72 mm) was significantly greater than in all other groups. The R group recorded the longest stipes (108.86 mm), followed closely by the TC group (107.83 mm), while the C group had the shortest stipes (76.85 mm)."
+        }
+      }
+    },
+    "ding-2026-stropharia/tobacco-corn": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "not_applicable",
+        "strain_or_product": "not stated",
+        "conditions": "TC group, 10% tobacco stalk + 90% corn straw; field cultivation, Zunyi, Guizhou, China, sown 16 October 2023, harvested March to April 2024",
+        "method": "vernier calipers"
+      },
+      "rows": {
+        "cap_thickness": {
+          "value": 31.72,
+          "unit": "mm",
+          "quote": "The cap thickness in the TC group (31.72 mm) was significantly greater than in all other groups. The R group recorded the longest stipes (108.86 mm), followed closely by the TC group (107.83 mm), while the C group had the shortest stipes (76.85 mm)."
+        },
+        "stem_length": {
+          "value": 107.83,
+          "unit": "mm",
+          "quote": "The cap thickness in the TC group (31.72 mm) was significantly greater than in all other groups. The R group recorded the longest stipes (108.86 mm), followed closely by the TC group (107.83 mm), while the C group had the shortest stipes (76.85 mm)."
+        }
+      }
+    }
+  },
+  "facts": {}
+}

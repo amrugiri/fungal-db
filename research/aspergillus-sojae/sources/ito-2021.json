@@ -1,0 +1,45 @@
+{
+  "source": {
+    "id": "ito-2021",
+    "kind": "review",
+    "authors": "Ito K, Matsuyama A",
+    "year": 2021,
+    "title": "Koji Molds for Japanese Soy Sauce Brewing: Characteristics and Key Enzymes",
+    "venue": "Journal of Fungi 7(8): 658",
+    "doi": "10.3390/jof7080658",
+    "url": "https://doi.org/10.3390/jof7080658",
+    "access": "full_text",
+    "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8399179/fullTextXML",
+    "funding": "No external funding; both authors work for Kikkoman Corporation"
+  },
+  "sets": [],
+  "facts": [
+    {
+      "id": "ito-2021/use",
+      "field": "production",
+      "value": "Used only for miso and soy sauce, mostly soy sauce, while A. oryzae is also used for sake, amazake and mirin",
+      "record": {
+        "form": "koji for soy sauce and miso",
+        "process": "not stated here for miso; for soy sauce, koji of soybeans and wheat is brewed in brine"
+      },
+      "quote": "A. oryzae is widely used in the manufacture of sake, amazake (Japanese sweet beverage), mirin (Japanese sweet rice wine), miso, and soy sauce, whereas A. sojae is only used in miso and soy sauce production (mostly in soy sauce).",
+      "locator": "Section 3, first paragraph"
+    },
+    {
+      "id": "ito-2021/no-aflatoxin",
+      "field": "safety_note",
+      "value": "A. sojae carries the aflatoxin gene cluster but does not make aflatoxin, because a mutation stops its control gene, aflR, from working",
+      "record": {
+        "material": "strains used for food fermentation"
+      },
+      "quote": "A. sojae harbors a 70-kb aflatoxin biosynthetic gene cluster in its genome. However, there is a nonsense mutation in the transcription factor AflR, which positively regulates gene expression in the AF biosynthetic gene cluster, resulting in the deletion of 62 amino acids on the C-terminal side, including the transcriptional activation region. This results in the loss of transcriptional activation, and genes involved in aflatoxin biosynthesis are not expressed [27].",
+      "locator": "Section on safety of koji molds"
+    }
+  ],
+  "rejected": [
+    {
+      "what": "Differences in soy sauce aroma between the two species",
+      "why": "Taken from Ishihara 1996. The review is not the source."
+    }
+  ]
+}

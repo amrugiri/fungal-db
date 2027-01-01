@@ -1,0 +1,13 @@
+{
+  "reader": "verifier (blind second reading)",
+  "read_at": "https://api.gbif.org/v1/species/2540812",
+  "sets": {},
+  "facts": {
+    "gbif-2540812/synonym": {
+      "found": true,
+      "value": "Grifola albicans Imazeki has the status synonym; the accepted name is Grifola frondosa (Dicks.) Gray",
+      "quote": "\"accepted\":\"Grifola frondosa (Dicks.) Gray\",\"scientificName\":\"Grifola albicans Imazeki\"",
+      "agrees": true
+    }
+  }
+}

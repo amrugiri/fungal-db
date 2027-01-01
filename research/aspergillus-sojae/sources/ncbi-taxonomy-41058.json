@@ -1,0 +1,89 @@
+{
+  "source": {
+    "id": "ncbi-taxonomy-41058",
+    "kind": "taxonomy_db",
+    "authors": "NCBI Taxonomy",
+    "year": 2027,
+    "title": "Aspergillus sojae (taxon 41058)",
+    "venue": "US National Library of Medicine, read 2027-01-01",
+    "doi": null,
+    "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=41058",
+    "access": "full_text",
+    "read_at": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=taxonomy&id=41058&retmode=xml",
+    "funding": null
+  },
+  "sets": [],
+  "facts": [
+    {
+      "id": "ncbi-taxonomy-41058/name",
+      "field": "accepted_name",
+      "value": "Aspergillus sojae",
+      "record": {
+        "authority": "Sakaguchi & K. Yamada ex Murakami, 1971"
+      },
+      "quote": "<DispName>Aspergillus sojae Sakaguchi &amp; K. Yamada ex Murakami, 1971</DispName>",
+      "locator": "OtherNames, authority"
+    },
+    {
+      "id": "ncbi-taxonomy-41058/kingdom",
+      "field": "lineage",
+      "value": "Fungi",
+      "record": {
+        "rank": "kingdom"
+      },
+      "quote": "<ScientificName>Fungi</ScientificName> <Rank>kingdom</Rank>",
+      "locator": "LineageEx, rank \"kingdom\""
+    },
+    {
+      "id": "ncbi-taxonomy-41058/phylum",
+      "field": "lineage",
+      "value": "Ascomycota",
+      "record": {
+        "rank": "phylum"
+      },
+      "quote": "<ScientificName>Ascomycota</ScientificName> <Rank>phylum</Rank>",
+      "locator": "LineageEx, rank \"phylum\""
+    },
+    {
+      "id": "ncbi-taxonomy-41058/class",
+      "field": "lineage",
+      "value": "Eurotiomycetes",
+      "record": {
+        "rank": "class"
+      },
+      "quote": "<ScientificName>Eurotiomycetes</ScientificName> <Rank>class</Rank>",
+      "locator": "LineageEx, rank \"class\""
+    },
+    {
+      "id": "ncbi-taxonomy-41058/order",
+      "field": "lineage",
+      "value": "Eurotiales",
+      "record": {
+        "rank": "order"
+      },
+      "quote": "<ScientificName>Eurotiales</ScientificName> <Rank>order</Rank>",
+      "locator": "LineageEx, rank \"order\""
+    },
+    {
+      "id": "ncbi-taxonomy-41058/family",
+      "field": "lineage",
+      "value": "Aspergillaceae",
+      "record": {
+        "rank": "family"
+      },
+      "quote": "<ScientificName>Aspergillaceae</ScientificName> <Rank>family</Rank>",
+      "locator": "LineageEx, rank \"family\""
+    },
+    {
+      "id": "ncbi-taxonomy-41058/genus",
+      "field": "lineage",
+      "value": "Aspergillus",
+      "record": {
+        "rank": "genus"
+      },
+      "quote": "<ScientificName>Aspergillus</ScientificName> <Rank>genus</Rank>",
+      "locator": "LineageEx, rank \"genus\""
+    }
+  ],
+  "rejected": []
+}

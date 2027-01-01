@@ -1,0 +1,17 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10534211/fullTextXML",
+  "sets": {},
+  "facts": {
+    "xu-2023-protein/extract": {
+      "found": true,
+      "value": "Protein extract from dried, crushed H. marmoreus by-products, 62.79%±1.14% protein by Kjeldahl",
+      "record": {
+        "form": "freeze-dried protein extract",
+        "process": "water 1:20 (w/v), pH 12.0, precipitated at pH 3.8, washed three times, freeze-dried"
+      },
+      "quote": "the pH was changed to 12.0 with 1 mol/L NaOH, and they were then stirred at room temperature for 5 h and centrifuged at 8000 r/min for 20 min with the pH adjusted to 3.8 with 1 mol/L HCl for protein precipitation. […] The protein content was determined by the Kjeldahl method to be 62.79%±1.14%.",
+      "agrees": true
+    }
+  }
+}

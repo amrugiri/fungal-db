@@ -1,0 +1,160 @@
+{
+ "rejected": {
+  "chen-2023-stropharia/fresh-panel": "The scale is unclear: the paper scores aroma and taste from 1 to 5 each, but never says how the overall score was made or where it starts and ends, and some overall scores are above 5.",
+  "chen-2023-stropharia/hot-air-panel": "The scale is unclear: the paper scores aroma and taste from 1 to 5 each, but never says how the overall score was made or where it starts and ends, and some overall scores are above 5.",
+  "chen-2023-stropharia/freeze-dried-panel": "The scale is unclear: the paper scores aroma and taste from 1 to 5 each, but never says how the overall score was made or where it starts and ends, and some overall scores are above 5.",
+  "chen-2023-stropharia/microwave-panel": "The scale is unclear: the paper scores aroma and taste from 1 to 5 each, but never says how the overall score was made or where it starts and ends, and some overall scores are above 5.",
+  "chen-2023-stropharia/air-dried-panel": "The scale is unclear: the paper scores aroma and taste from 1 to 5 each, but never says how the overall score was made or where it starts and ends, and some overall scores are above 5.",
+  "ding-2026-stropharia/corn-straw": "The text and Fig. 2A of the paper disagree on cap thickness and stem length, and two of the stems would be longer than the whole mushroom, so its sizes are not safe to show.",
+  "ding-2026-stropharia/rice-straw": "The text and Fig. 2A of the paper disagree on cap thickness and stem length, and two of the stems would be longer than the whole mushroom, so its sizes are not safe to show.",
+  "ding-2026-stropharia/tobacco-corn": "The text and Fig. 2A of the paper disagree on cap thickness and stem length, and two of the stems would be longer than the whole mushroom, so its sizes are not safe to show."
+ },
+ "cautions": {
+  "zwinkels-2026/mycelium-protein": {
+   "note": "Lab-grown mycelium, not the mushroom, and protein is nitrogen times 4.4, so it cannot be compared directly with values that use 6.25."
+  },
+  "zwinkels-2026/mycelium-amino-acids-dry": {
+   "note": "Mycelium grown in liquid in a lab, not the mushroom that people eat."
+  },
+  "zwinkels-2026/mycelium-amino-acids-protein": {
+   "note": "Mycelium grown in liquid in a lab, not the mushroom that people eat."
+  },
+  "zwinkels-2026/mycelium-pdcaas": {
+   "note": "This score comes from a test-tube digestion of lab-grown mycelium, not from people or animals, and the authors say the child pattern used is not the right basis for regulatory protein quality claims."
+  },
+  "zwinkels-2026/mycelium-digestibility": {
+   "note": "Measured in test tubes on lab-grown mycelium, not in people or animals, and not on the mushroom."
+  },
+  "zwinkels-2026/mycelium-limiting": {
+   "note": "For lab-grown mycelium, not the mushroom, and the shortfall is small: 8.0 mg of tryptophan per gram of protein against 8.5 in the child pattern."
+  },
+  "zwinkels-2026/fruiting-body-protein": {
+   "note": "Counted as nitrogen times 4.4, but the authors' own data for this mushroom give 3.1, so this may overstate true protein."
+  },
+  "zwinkels-2026/fruiting-body-amino-acids-protein": {
+   "note": "Protein was counted as nitrogen times 4.4, but the authors' own data for this mushroom give 3.1, and a lower factor would raise every value here."
+  },
+  "zwinkels-2026/fruiting-body-pdcaas": {
+   "note": "This score comes from a test-tube digestion, not from people or animals; it would change with the nitrogen factor (4.4 was used, but the authors' own data for this mushroom give 3.1), and the authors say the child pattern used is not the right basis for regulatory protein quality claims."
+  },
+  "zwinkels-2026/fruiting-body-digestibility": {
+   "note": "Measured in test tubes, not in people or animals."
+  },
+  "zwinkels-2026/fruiting-body-limiting": {
+   "note": "These are the lowest, but lysine, leucine, valine and tryptophan are also below the child pattern, which the authors say is not the right basis for regulatory protein quality claims."
+  },
+  "zwinkels-2026-growth/yield": {
+   "note": "The share of the growth medium's dry weight that became mycelium in small lab flasks, so a low number means less mycelium from the same medium."
+  },
+  "jiang-2023-stropharia/hot-air": {
+   "note": "Listed as dry weight, but the figures add up to 100 only with the 9.3% water left in the mushroom, so fully dry mushroom would probably read a little higher."
+  },
+  "jiang-2023-stropharia/freeze-dried": {
+   "note": "Listed as dry weight, but the figures add up to 100 only with the 6.7% water left in the mushroom, so fully dry mushroom would probably read a little higher."
+  },
+  "jiang-2023-stropharia/air-dried": {
+   "note": "Listed as dry weight, but the figures add up to 100 only with the 9.1% water left in the mushroom, so fully dry mushroom would probably read a little higher."
+  },
+  "jiang-2023-stropharia/hot-air-minerals": {
+   "note": "Listed as dry weight, but the dried mushroom still held about 9% water and the paper does not say whether this was taken into account; all samples came from one harvest on one farm."
+  },
+  "jiang-2023-stropharia/air-dried-minerals": {
+   "note": "Listed as dry weight, but the dried mushroom still held about 9% water and the paper does not say whether this was taken into account; all samples came from one harvest on one farm."
+  },
+  "jiang-2023-stropharia/arsenic": {
+   "note": "This is total arsenic in one harvest from one farm; by the authors' own sums, eating the freeze-dried sample long term could carry a health risk, and they did not test whether the dryer was the cause, so test your own supply."
+  },
+  "chen-2023-stropharia/fresh-umami": {
+   "note": "Calculated from a chemical analysis, not tasted, and papers disagree widely: another one calculated only 26.8 for this mushroom."
+  },
+  "chen-2023-stropharia/hot-air-umami": {
+   "note": "Calculated from a chemical analysis, not tasted, and papers disagree widely: another one calculated only 26.8 for this mushroom."
+  },
+  "chen-2023-stropharia/freeze-dried-umami": {
+   "note": "Calculated from a chemical analysis, not tasted, and papers disagree widely: another one calculated only 26.8 for this mushroom."
+  },
+  "chen-2023-stropharia/microwave-umami": {
+   "note": "Calculated from a chemical analysis, not tasted, and papers disagree widely: another one calculated only 26.8 for this mushroom."
+  },
+  "chen-2023-stropharia/air-dried-umami": {
+   "note": "Calculated from a chemical analysis, not tasted, and papers disagree widely: another one calculated only 26.8 for this mushroom."
+  },
+  "chen-2023-stropharia/taste-fresh": {
+   "note": "Judged on a small amount of mushroom in water, not on a cooked dish."
+  },
+  "chen-2023-stropharia/taste-hot-air": {
+   "note": "Judged on a small amount of mushroom in water, not on a cooked dish."
+  },
+  "chen-2023-stropharia/taste-freeze-dried": {
+   "note": "Judged on a small amount of mushroom in water, not on a cooked dish."
+  },
+  "chen-2023-stropharia/taste-microwave": {
+   "note": "Judged on a small amount of mushroom in water, not on a cooked dish."
+  },
+  "hu-2026-stropharia/curdlan-0": {
+   "note": "Half of the recipe is wet mycelium, which is three quarters water, and the rest is water and pea protein; a machine measured it and the paper reports no tasting."
+  },
+  "hu-2026-stropharia/curdlan-2": {
+   "note": "Half of the recipe is wet mycelium, which is three quarters water, and the rest is water, pea protein and curdlan (a gelling agent); a machine measured it and the paper reports no tasting."
+  },
+  "hu-2026-stropharia/curdlan-4": {
+   "note": "Half of the recipe is wet mycelium, which is three quarters water, and the rest is water, pea protein and curdlan (a gelling agent); a machine measured it and the paper reports no tasting."
+  },
+  "hu-2026-stropharia/curdlan-6": {
+   "note": "Half of the recipe is wet mycelium, which is three quarters water, and the rest is water, pea protein and curdlan (a gelling agent); a machine measured it and the paper reports no tasting."
+  },
+  "hu-2026-stropharia/chicken": {
+   "note": "Boiled chicken with no fungus in it, for comparison."
+  },
+  "hu-2026-stropharia/pork": {
+   "note": "Boiled pork with no fungus in it, for comparison."
+  },
+  "hu-2026-stropharia/beef": {
+   "note": "Boiled beef with no fungus in it, for comparison."
+  },
+  "hu-2026-stropharia/analogue": {
+   "note": "The paper reports no tasting, and the product was still softer, less springy and less chewy than chicken breast; it also contains pea protein and a gelling agent."
+  },
+  "cao-2026-stropharia/psilocybin": {
+   "note": "One dried, stored specimen from Beijing, tested for psilocybin but not for the related compound psilocin; the authors say such a result is not proof that a species cannot make them."
+  },
+  "blv-2025/listed": {
+   "note": "This is a general list for the mushroom itself, not a permit for a product; extracts, isolates and biomass (which could include mycelium) may still need approval as novel foods."
+  },
+  "italy-1995-dpr376/fresh": {
+   "note": "This is a general Italian list for the mushroom itself, not a permit for a product, and the Swiss food safety office warns that wild ones can cause stomach and bowel complaints."
+  },
+  "italy-1995-dpr376/preserved": {
+   "note": "This is a general Italian list for preserved mushrooms, not a permit for a product; dried mushrooms have their own list in the decree, which does not name this species."
+  },
+  "lichang-2027/dried": {
+   "note": "A dried mushroom for cooking, not a protein food or a meat substitute; the species name is the company's own statement.",
+   "ladder": false
+  },
+  "nbrc-30225/strain": {
+   "note": "The catalogue page does not say whether the strain is suitable for food."
+  }
+ },
+ "notes": [
+  "zwinkels-2026, FACTOR: the paper uses 4.4 for everything and says this aligns with its own data, but supplementary table 4 gives 3.1 ± 0.4 for this fruiting body and 4.7 ± 0.1 for the mycelium. A lower factor lowers the protein and raises the amino acids per gram of protein and the PDCAAS. Values stay as printed, with cautions; nothing was recalculated for readers.",
+  "zwinkels-2026, SCORES: both PDCAAS values check out from the paper's own numbers. Fruiting body: sulphur amino acids 20.6 / 27 x 87.5% = 0.67. Mycelium: tryptophan 8.0 / 8.5 x 99.0% = 0.93. The bars in Fig. 3, Fig. 4 and supplementary fig. 5 were looked at again and match. The colour names in the caption of Fig. 4 do not match the picture; the key in the picture does, and the arithmetic agrees with the key.",
+  "zwinkels-2026, LIMITING: in the fruiting body lysine (48.1 against 57), leucine (54.8 / 66), valine (41.5 / 43) and tryptophan (7.9 / 8.5) are also below the FAO 2013 child pattern in supplementary table 3. With a factor near 3.1 these gaps would shrink or close.",
+  "zwinkels-2026 and zwinkels-2026-growth, FUNDER: the Good Food Institute promotes alternative proteins. It is in the records and the authors declare no competing interests, so no caution, as in schizophyllum-commune.",
+  "jiang-2023-stropharia, BASIS, KEPT: section 2.3 says all results are percent of dry weight and section 2.6 says mg/kg of dry weight, so the basis is printed, not inferred. But carbohydrate is 100 minus ash, fat, moisture and protein, and the columns reach 100 only with 6.73 to 9.26% water counted in. Same choice as renthlei-2024 (schizophyllum-commune) and yamanaka-2014 (agaricus-subrufescens): keep the printed basis, with a caution. The sets rejected in volvariella-volvacea and cordyceps-militaris never print a basis. phonemany-2025 (pleurotus-djamor) did print one and was rejected, but with 30.25% water, where the label misleads far more.",
+  "jiang-2023-stropharia, PROTEIN: 17.99 (hot air), 22.69 (natural air) and 25.67% (freeze dried) come from one harvest with one factor, 4.38. The authors suggest less protein breakdown in the cold. Leftover water does not explain the gap.",
+  "jiang-2023-stropharia, ARSENIC: 3.65 mg/kg freeze dried, 1.04 natural air, 0.52 hot air. The dryer is the authors' suspicion, not a test result. ICP-MS gives total arsenic. Leaving out the freeze-dried minerals is right; the freeze-dried protein set stays.",
+  "chen-2023-stropharia, PANEL, REJECTED: Table 1 gives 1 to 5 for aroma and for taste. The overall scores run from 3.30 to 6.30, so they are not on that scale; a sum (2 to 10) is likely but never stated. The order printed is freeze dried, hot air, naturally dried, fresh, microwave. The flavour facts do not depend on the scale and stay. The sets could return if the authors confirm the scale.",
+  "chen-2023-stropharia, UMAMI, DISAGREEMENT: 237.70 to 550.91 g MSG per 100 g dry here, against 26.8 in zwinkels-2026. Zwinkels prints 26.8 only as the bottom of the range for fruiting bodies, and Fig. 1 shows the wine cap mushroom as the lowest of the five, so the link is safe. Chen's five values reproduce from the amino acids and nucleotides in Table 4 with the printed formula, so this is not a slip in the sum. Variety, age, handling and analysis differ. Both papers stand.",
+  "chen-2023-stropharia, BASIS: section 1.3.4 defines the umami value per 100 g of dry sample, so dry_weight is printed. The mg/g values in Table 4 have no stated basis and were rightly left out.",
+  "chen-2023-stropharia, PEER REVIEW: accepted. It is a regular research article with a received date in an established journal with an expert-review system. No page states that this article was reviewed, and Crossref has no record to check for a retraction.",
+  "hu-2026-stropharia, TESTED STEP, KEPT WHOLE: the mycelium is half of the recipe as mixed and the main fungal and fibrous ingredient, and the product is a meat analogue that was made, steamed and measured. The strain is not named. The authors list consumer acceptance and digestibility as future work. Every texture value of the 6% curdlan product differs significantly from chicken breast in Table 2, although the radar-chart overlap is 72.3%.",
+  "cao-2026-stropharia: the authors name storage, drying at 55 °C and the missing psilocin standard as limits. They also say no psilocybin-producing species has been reported from Stropharia.",
+  "ding-2026-stropharia, REJECTED after the last reading: the text calls 31.72 mm the thickest cap (TC group), but in Fig. 2A that group's bar is at about 57 mm; the printed stems of the R and TC groups (108.86 and 107.83 mm) are longer than the bars for the whole mushroom (about 99 and 87 mm). Bar heights are read by eye, only to show the conflict. The cap diameter of 40.67 mm fits its bar, but is left out with the rest. Both readers copied the text correctly, so the script could not see this.",
+  "SIZE: only chen-2023-stropharia is left (average cap 7.51 cm, stem 10.25 cm, one variety and harvest).",
+  "DISAGREEMENT, wild mushrooms: Italy's 1995 decree allows wild and cultivated ones; the Swiss letter of 2025 allows only cultivated ones because wild forms can cause stomach and bowel complaints. Both stay, and the Italian entry carries the Swiss warning.",
+  "italy-1995-dpr376: articles 4, 5 and 9 and both annexes were read on Normattiva on 2027-01-01, version 1, in force from 1995-09-11. Later ministerial decrees were not searched.",
+  "lichang-2027: limited, like the other plain dried mushrooms (mendham-2026 in pleurotus-pulmonarius, halfmoon-pink-oyster in pleurotus-djamor). The page shows no price, sells on inquiry, and says no separate report exists for this product. The title and year marked false in the citation file are a page heading and a reading date, not a wrong source.",
+  "LADDER: composition has proof (zwinkels-2026, jiang-2023-stropharia). Tested has proof (hu-2026-stropharia). Approved has proof for the mushroom itself only, from two national lists, not for mycelium, which is the form used in the meat analogue. On sale is limited: a plain dried mushroom.",
+  "LAST READING: found the conflict inside ding-2026-stropharia, wording slightly stronger than the sources in the hu, blv and zwinkels cautions, and a health finding missing from the jiang arsenic caution. The species lead changed them, four locators, one funding line and the wording of chen-2023-stropharia/hexanal, and the same reader checked the new text."
+ ]
+}

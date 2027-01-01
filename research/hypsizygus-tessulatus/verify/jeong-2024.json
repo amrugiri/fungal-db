@@ -1,0 +1,64 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11508092/fullTextXML",
+  "sets": {
+    "jeong-2024/white": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "material": "fruiting_body",
+        "strain_or_product": "White beech mushroom, Yooho Co., Ltd.",
+        "method": "freeze-dried powder, 100 mg in 2 mL 80% methanol, sonicated 60 min; HPLC"
+      },
+      "rows": {
+        "epi_catechin": {
+          "value": 0.033,
+          "unit": "mg/g",
+          "sd": 0.001,
+          "quote": "White beech mushroom | 0.024 ± 0.001 | 0.033 ± 0.001 | 0.056 ± 0.002"
+        },
+        "gallic_acid": {
+          "value": 0.024,
+          "unit": "mg/g",
+          "sd": 0.001,
+          "quote": "White beech mushroom | 0.024 ± 0.001 | 0.033 ± 0.001 | 0.056 ± 0.002"
+        }
+      }
+    },
+    "jeong-2024/brown": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "material": "fruiting_body",
+        "strain_or_product": "Brown beech mushroom, Yooho Co., Ltd.",
+        "method": "freeze-dried powder, 100 mg in 2 mL 80% methanol, sonicated 60 min; HPLC"
+      },
+      "rows": {
+        "epi_catechin": {
+          "value": 0.039,
+          "unit": "mg/g",
+          "sd": 0.001,
+          "quote": "Brown beech mushroom | 0.064 ± 0.001 *** | 0.039 ± 0.001 ** | 0.102 ± 0.001 ***"
+        },
+        "gallic_acid": {
+          "value": 0.064,
+          "unit": "mg/g",
+          "sd": 0.001,
+          "quote": "Brown beech mushroom | 0.064 ± 0.001 *** | 0.039 ± 0.001 ** | 0.102 ± 0.001 ***"
+        }
+      }
+    }
+  },
+  "facts": {
+    "jeong-2024/brown-bitter": {
+      "found": true,
+      "value": "Brown beech mushrooms have a bitter taste compared with white ones, which might be due to more phenolic compounds",
+      "record": {
+        "material": "fruiting_body",
+        "how_judged": "stated by the authors in the Discussion; the methods describe no taste panel"
+      },
+      "quote": "Brown beech mushrooms have a bitter taste compared with white beech mushrooms, which might be due to the higher levels of phenolic compounds in brown mushrooms, as several phenolic compounds have a bitter taste.",
+      "agrees": true
+    }
+  }
+}

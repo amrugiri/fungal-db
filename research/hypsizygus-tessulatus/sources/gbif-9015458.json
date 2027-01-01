@@ -1,0 +1,97 @@
+{
+ "source": {
+  "id": "gbif-9015458",
+  "kind": "taxonomy_db",
+  "authors": "GBIF Secretariat",
+  "year": 2023,
+  "title": "Hypsizygus tessulatus (Bull.) Singer, GBIF Backbone Taxonomy",
+  "venue": "GBIF species record 9015458, interpreted 2023-08-22",
+  "doi": null,
+  "url": "https://www.gbif.org/species/9015458",
+  "access": "full_text",
+  "read_at": "https://api.gbif.org/v1/species/9015458",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "gbif-9015458/name",
+   "field": "accepted_name",
+   "value": "Hypsizygus tessulatus (Bull.) Singer",
+   "record": {
+    "authority": "Singer, Mycologia 39(1): 78 (1947)"
+   },
+   "quote": "\"scientificName\":\"Hypsizygus tessulatus (Bull.) Singer\" … \"taxonomicStatus\":\"ACCEPTED\" … \"publishedIn\":\"(1947). Mycologia 39(1): 78.\"",
+   "locator": "Fields scientificName, taxonomicStatus and publishedIn"
+  },
+  {
+   "id": "gbif-9015458/common-name",
+   "field": "common_name",
+   "value": "Beech mushroom",
+   "record": {},
+   "quote": "\"vernacularName\":\"Beech Mushroom\"",
+   "locator": "Field vernacularName"
+  },
+  {
+   "id": "gbif-9015458/kingdom",
+   "field": "lineage",
+   "value": "Fungi",
+   "record": {
+    "rank": "kingdom"
+   },
+   "quote": "\"kingdom\":\"Fungi\"",
+   "locator": "Field kingdom"
+  },
+  {
+   "id": "gbif-9015458/phylum",
+   "field": "lineage",
+   "value": "Basidiomycota",
+   "record": {
+    "rank": "phylum"
+   },
+   "quote": "\"phylum\":\"Basidiomycota\"",
+   "locator": "Field phylum"
+  },
+  {
+   "id": "gbif-9015458/class",
+   "field": "lineage",
+   "value": "Agaricomycetes",
+   "record": {
+    "rank": "class"
+   },
+   "quote": "\"class\":\"Agaricomycetes\"",
+   "locator": "Field class"
+  },
+  {
+   "id": "gbif-9015458/order",
+   "field": "lineage",
+   "value": "Agaricales",
+   "record": {
+    "rank": "order"
+   },
+   "quote": "\"order\":\"Agaricales\"",
+   "locator": "Field order"
+  },
+  {
+   "id": "gbif-9015458/family",
+   "field": "lineage",
+   "value": "Lyophyllaceae",
+   "record": {
+    "rank": "family"
+   },
+   "quote": "\"family\":\"Lyophyllaceae\"",
+   "locator": "Field family"
+  },
+  {
+   "id": "gbif-9015458/genus",
+   "field": "lineage",
+   "value": "Hypsizygus",
+   "record": {
+    "rank": "genus"
+   },
+   "quote": "\"genus\":\"Hypsizygus\"",
+   "locator": "Field genus"
+  }
+ ],
+ "rejected": []
+}

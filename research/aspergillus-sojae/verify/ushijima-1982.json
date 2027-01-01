@@ -1,0 +1,77 @@
+{
+  "reader": "verifier (fresh final reading of facts and set records, Claude, 2027-01-01); set rows read blind by an earlier verifier",
+  "read_at": "https://www.jstage.jst.go.jp/article/bbb1961/46/9/46_9_2365/_pdf",
+  "sets": {
+    "ushijima-1982/conidia-42251": {
+      "material": "mycelium",
+      "basis": "not_applicable",
+      "record": {
+        "material": "mycelium",
+        "basis": "not_applicable",
+        "strain_or_product": "A. sojae ATCC 42251 (= RIB 1045)",
+        "conditions": "usually incubated on Czapek's agar; 25 °C for 3 weeks for conidial walls",
+        "method": "microscope; how the diameter was measured is not stated"
+      },
+      "rows": {
+        "conidium_diameter": {
+          "min": 5.0,
+          "max": 6.0,
+          "unit": "μm",
+          "quote": "42251, Conidia, Diameter (μm) 5.0～6.0, A. sojae"
+        }
+      }
+    },
+    "ushijima-1982/conidia-42249": {
+      "material": "mycelium",
+      "basis": "not_applicable",
+      "record": {
+        "material": "mycelium",
+        "basis": "not_applicable",
+        "strain_or_product": "A. sojae ATCC 42249 (= RIB 1042)",
+        "conditions": "usually incubated on Czapek's agar; 25 °C for 3 weeks for conidial walls",
+        "method": "microscope; how the diameter was measured is not stated"
+      },
+      "rows": {
+        "conidium_diameter": {
+          "min": 4.0,
+          "max": 5.0,
+          "unit": "μm",
+          "quote": "42249, Conidia, Diameter (μm) 4.0～5.0, A. sojae"
+        }
+      }
+    },
+    "ushijima-1982/conidia-20387": {
+      "material": "mycelium",
+      "basis": "not_applicable",
+      "record": {
+        "material": "mycelium",
+        "basis": "not_applicable",
+        "strain_or_product": "A. sojae ATCC 20387 (held at ATCC as A. parasiticus, identified as A. sojae by the authors)",
+        "conditions": "usually incubated on Czapek's agar; 25 °C for 3 weeks for conidial walls",
+        "method": "microscope; how the diameter was measured is not stated"
+      },
+      "rows": {
+        "conidium_diameter": {
+          "min": 6.7,
+          "max": 7.7,
+          "unit": "μm",
+          "quote": "20387, Conidia, Diameter (μm) 6.7～7.7, A. sojae"
+        }
+      }
+    }
+  },
+  "facts": {
+    "ushijima-1982/conidia": {
+      "found": true,
+      "value": "The yellow green strains Sakaguchi and Yamada described as A. sojae had prominently echinulate (spiny) conidia and smooth-walled conidiophores",
+      "quote": "yellow green Aspergillus strains, which produced prominently echinulate conidia and smooth-walled conidiophores, from koji used in the production of shoyu",
+      "agrees": true
+    },
+    "ushijima-1982/no-aflatoxin": {
+      "found": true,
+      "value": "None of the 8 strains deposited as A. sojae from Japan produced aflatoxin in a shaken culture tested by thin-layer chromatography; 7 of the 8 were confirmed as A. sojae",
+      "quote": "However, none of the 8 strains (A~H) which had been deposited as A. sojae from Japan had this ability.",
+      "agrees": true
+    }
+  }
+}

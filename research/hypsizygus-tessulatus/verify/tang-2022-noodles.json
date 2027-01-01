@@ -1,0 +1,58 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.scielo.br/j/cta/a/7bnL9N6DWYbK4hh7mdtKN3Q/?lang=en",
+  "sets": {
+    "tang-2022-noodles/control": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "material": "test_product",
+        "preparation": "wheat noodles with 0% H. marmoreus powder (mushroom dried at 50 °C and ground)",
+        "instrument": "texture analyzer, A/LKB-F probe",
+        "test_settings": "trigger force 15 g, 1 mm/sec before, 0.17 mm/sec during, 10 mm/sec after, displacement 2 mm, 10 measurements",
+        "comparison_samples": "0, 4, 8, 12, 16 and 20% mushroom powder"
+      },
+      "rows": {
+        "hardness": {
+          "value": 4569.66,
+          "unit": "g",
+          "sd": 704.87,
+          "quote": "0 | Hardness (g) 4569.66 ± 704.87 a"
+        }
+      }
+    },
+    "tang-2022-noodles/p12": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "material": "test_product",
+        "preparation": "wheat noodles with 12% H. marmoreus powder (mushroom dried at 50 °C and ground)",
+        "instrument": "texture analyzer, A/LKB-F probe",
+        "test_settings": "trigger force 15 g, 1 mm/sec before, 0.17 mm/sec during, 10 mm/sec after, displacement 2 mm, 10 measurements",
+        "comparison_samples": "0, 4, 8, 12, 16 and 20% mushroom powder"
+      },
+      "rows": {
+        "hardness": {
+          "value": 5373.92,
+          "unit": "g",
+          "sd": 359,
+          "quote": "12 | Hardness (g) 5373.92 ± 359 a"
+        }
+      }
+    }
+  },
+  "facts": {
+    "tang-2022-noodles/noodles": {
+      "found": true,
+      "value": "Wheat noodles with 4 to 20% H. marmoreus powder, compared with noodles without it",
+      "record": {
+        "product_type": "wheat noodles",
+        "form_used": "mushroom dried at 50 °C and crushed to powder",
+        "inclusion_level": "4, 8, 12, 16 and 20%",
+        "main_result": "Total sensory score 89.83 at 0%, 86.30 at 4%, 76.80 at 20% (Table 5); hardness carries the same letter at every level (Table 4)"
+      },
+      "quote": "The addition of 4% to 20% mass fraction of mushroom powder had no significant effect on the cooking time and hardness of the noodles. […] 0 | 9.07 ± 0.15 a | […] 89.83 ± 1.68 a | […] 4 | […] 86.30 ± 2.01 ab | […] 20 | […] 76.80 ± 3.01 d",
+      "agrees": true
+    }
+  }
+}

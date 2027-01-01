@@ -1,0 +1,88 @@
+{
+  "source": {
+    "id": "kim-2017",
+    "kind": "journal",
+    "authors": "Kim KM, Lim J, Lee JJ, Hurh BS, Lee I",
+    "year": 2017,
+    "title": "Characterization of Aspergillus sojae Isolated from Meju, Korean Traditional Fermented Soybean Brick",
+    "venue": "Journal of Microbiology and Biotechnology 27(2): 251-261",
+    "doi": "10.4014/jmb.1610.10013",
+    "url": "https://doi.org/10.4014/jmb.1610.10013",
+    "access": "full_text",
+    "read_at": "https://www.jmb.or.kr/journal/download_pdf.php?doi=10.4014/jmb.1610.10013",
+    "funding": "World-Class 300 Project, Small and Medium Business Administration, Republic of Korea; Ministry of Agriculture, Food and Rural Affairs, Republic of Korea"
+  },
+  "sets": [
+    {
+      "id": "kim-2017/conidia-type",
+      "kind": "dimensions",
+      "material": "mycelium",
+      "basis": "not_applicable",
+      "locator": "Table 1, IFO 30112, column \"Conidia size (μm)\"",
+      "record": {
+        "strain_or_product": "A. sojae IFO 30112",
+        "conditions": "potato dextrose agar, 5 days",
+        "method": "microscope"
+      },
+      "rows": [
+        {
+          "key": "conidium_diameter",
+          "min": 4.3,
+          "max": 6.4,
+          "unit": "μm",
+          "quote": "IFO 30112 T Koji of soy sauce, Japan Echinulate 4.3-6.4"
+        }
+      ]
+    },
+    {
+      "id": "kim-2017/conidia-smf134",
+      "kind": "dimensions",
+      "material": "mycelium",
+      "basis": "not_applicable",
+      "locator": "Table 1, SMF 134, column \"Conidia size (μm)\"",
+      "record": {
+        "strain_or_product": "A. sojae SMF 134",
+        "conditions": "potato dextrose agar, 5 days",
+        "method": "microscope"
+      },
+      "rows": [
+        {
+          "key": "conidium_diameter",
+          "min": 4.0,
+          "max": 6.3,
+          "unit": "μm",
+          "quote": "SMF 134 Meju, Okcheon, Chungbuk, Korea Echinulate 4.0-6.3"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "kim-2017/meju",
+      "field": "production",
+      "value": "Found in meju, the naturally moulded soybean brick of Korea: 14 strains were isolated from different regions",
+      "record": {
+        "form": "meju (fermented soybean brick)",
+        "process": "natural inoculation"
+      },
+      "quote": "our successful isolation of A. sojae from various meju samples, which are fermented soybean products obtained by natural inoculation with a mold",
+      "locator": "Discussion, p. 259; Table 1"
+    },
+    {
+      "id": "kim-2017/short-stalks",
+      "field": "morphology",
+      "value": "Of 15 strains from Korean meju with green colonies, 14 of them later identified as A. sojae, all had shorter spore stalks than the A. oryzae and A. flavus reference strains",
+      "record": {
+        "structure": "colony and conidiophores"
+      },
+      "quote": "15 strains that formed green colonies had shorter conidiophores, which were more similar to those of A. sojae than the A. oryzae/flavus reference strains.",
+      "locator": "Results, p. 255"
+    }
+  ],
+  "rejected": [
+    {
+      "what": "\"A. sojae is classified as GRAS\"",
+      "why": "A remark in a paper, with no notice number. Not a regulator's decision."
+    }
+  ]
+}

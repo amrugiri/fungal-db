@@ -1,0 +1,19 @@
+{
+  "id": "tsai-2019-beech",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": true,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Crossref record for 10.18178/joaat.6.1.9-13 matches the source on title, year 2019, and first author Tsai Shu-Yao; Journal of Advanced Agricultural Technologies 6(1): 9-13; publisher EJournal Publishing. Crossref lists four author entries because it tags the first author's affiliation string (Department of Food Nutrition and Health Biotechnology, Asia University) as an extra first entry; the three real authors are Tsai, Huang, Chen, as in the source. No update-to or updated-by, and https://api.crossref.org/works?filter=updates:<doi> returns 0 works, so Crossref records no retraction, correction or concern.",
+    "doi.org resolves to the journal's article page (https://www.joaat.com/index.php?m=content&c=index&a=show&catid=54&id=298), which shows Volume 6 No. 1 March 2019 and the same title and authors. It lists the affiliations Asia University (Tsai) and LeShroom Co., Ltd, Taipei (Huang, Chen), which confirms the conflict noted in the source. The read_at PDF could not be read here (no PDF text tool), so its own received and accepted dates were not seen and the article page shows none.",
+    "Peer review, evidence found: the journal's home page (http://www.joaat.com/) says \"JOAAT is a scholarly peer-reviewed international scientific journal\" and \"All papers will be blind reviewed and accepted papers will be published in online version (open access)\". It lists an editor-in-chief (Prof. Byoung Ryong Jeong, Gyeongsang National University), an APC of 500 USD, and \"Indexed by: Google Scholar, Crossref, CNKI\".",
+    "Peer review, evidence NOT found: no separate peer review policy or submission rules page could be located (the home page links only a reviewer application form); the journal is not in DOAJ (ISSN 2373-423X, 0 results); it does not claim Scopus or Web of Science indexing; and no received or accepted dates were found for this paper. So peer_reviewed is set true only on the journal's own statement, which nothing independent corroborates. The evidence reviewer should treat this as a small, self-described peer-reviewed journal and not give it the weight of an indexed one.",
+    "Identifier difference: Crossref gives ISSN 2373-423X, while the journal's home page prints E-ISSN 2972-3264. Not resolved."
+  ]
+}

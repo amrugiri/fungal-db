@@ -1,0 +1,259 @@
+{
+  "reader": "verifier (fresh final reading of facts and set records, Claude, 2027-01-01); set rows read blind by an earlier verifier",
+  "read_at": "https://www.jstage.jst.go.jp/article/jbrewsocjapan1988/89/11/89_11_901/_pdf",
+  "sets": {
+    "harayama-1994/miso": {
+      "material": "test_product",
+      "basis": "fresh_weight",
+      "record": {
+        "material": "test_product",
+        "basis": "fresh_weight",
+        "strain_or_product": "miso fermented 60 days at 30 °C, rice koji made with A. sojae No. 601, a white mutant of JCM 2260 obtained by ultraviolet light; set up at 12% salt, 47% moisture, koji ratio 7",
+        "protein_method": "not applicable: total nitrogen is printed, protein is not",
+        "nitrogen_factor": "not applicable"
+      },
+      "rows": {
+        "moisture": {
+          "value": 47.2,
+          "unit": "%",
+          "quote": "60 day, A. sojae 601, Moist (%) 47.2"
+        },
+        "salt": {
+          "value": 11.8,
+          "unit": "%",
+          "quote": "60 day, A. sojae 601, NaCl (%) 11.8"
+        }
+      }
+    },
+    "harayama-1994/hardness": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "material": "test_product",
+        "basis": "not_applicable",
+        "preparation": "miso fermented 60 days at 30 °C, rice koji made with A. sojae No. 601, a white mutant of JCM 2260 obtained by ultraviolet light; set up at 12% salt, 47% moisture, koji ratio 7",
+        "instrument": "not stated",
+        "test_settings": "not stated",
+        "comparison_samples": "miso made with A. oryzae BF-1"
+      },
+      "rows": {
+        "hardness": {
+          "value": 175,
+          "unit": "g",
+          "quote": "60 day, A. sojae 601, Hardness (g) 175"
+        }
+      }
+    },
+    "harayama-1994/hardness-oryzae": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "material": "test_product",
+        "basis": "not_applicable",
+        "preparation": "miso fermented 60 days at 30 °C, rice koji made with A. oryzae BF-1, a commercial miso seed koji; set up at 12% salt, 47% moisture, koji ratio 7",
+        "instrument": "not stated",
+        "test_settings": "not stated",
+        "comparison_samples": "miso made with A. sojae No. 601"
+      },
+      "rows": {
+        "hardness": {
+          "value": 190,
+          "unit": "g",
+          "quote": "60 day, A. oryzae BF-1, Hardness (g) 190"
+        }
+      }
+    },
+    "harayama-1994/free-aa": {
+      "material": "test_product",
+      "basis": "fresh_weight",
+      "record": {
+        "material": "test_product",
+        "basis": "fresh_weight",
+        "strain_or_product": "miso fermented 60 days at 30 °C, rice koji made with A. sojae No. 601, a white mutant of JCM 2260 obtained by ultraviolet light; set up at 12% salt, 47% moisture, koji ratio 7",
+        "method": "Hitachi high-speed amino acid analyser (L-8500)"
+      },
+      "rows": {
+        "aspartic_acid": {
+          "value": 218.6,
+          "unit": "mg/100g",
+          "quote": "Asp, A. sojae 601, FAA 218.6"
+        },
+        "threonine": {
+          "value": 187.5,
+          "unit": "mg/100g",
+          "quote": "Thr, A. sojae 601, FAA 187.5"
+        },
+        "serine": {
+          "value": 207.2,
+          "unit": "mg/100g",
+          "quote": "Ser, A. sojae 601, FAA 207.2"
+        },
+        "glutamic_acid": {
+          "value": 415.5,
+          "unit": "mg/100g",
+          "quote": "Glu, A. sojae 601, FAA 415.5"
+        },
+        "glycine": {
+          "value": 93.6,
+          "unit": "mg/100g",
+          "quote": "Gly, A. sojae 601, FAA 93.6"
+        },
+        "alanine": {
+          "value": 214.6,
+          "unit": "mg/100g",
+          "quote": "Ala, A. sojae 601, FAA 214.6"
+        },
+        "valine": {
+          "value": 217.7,
+          "unit": "mg/100g",
+          "quote": "Val, A. sojae 601, FAA 217.7"
+        },
+        "methionine": {
+          "value": 59.6,
+          "unit": "mg/100g",
+          "quote": "Met, A. sojae 601, FAA 59.6"
+        },
+        "isoleucine": {
+          "value": 172.5,
+          "unit": "mg/100g",
+          "quote": "Ile, A. sojae 601, FAA 172.5"
+        },
+        "leucine": {
+          "value": 349.8,
+          "unit": "mg/100g",
+          "quote": "Leu, A. sojae 601, FAA 349.8"
+        },
+        "tyrosine": {
+          "value": 171.0,
+          "unit": "mg/100g",
+          "quote": "Tyr, A. sojae 601, FAA 171.0"
+        },
+        "phenylalanine": {
+          "value": 176.1,
+          "unit": "mg/100g",
+          "quote": "Phe, A. sojae 601, FAA 176.1"
+        },
+        "lysine": {
+          "value": 257.1,
+          "unit": "mg/100g",
+          "quote": "Lys, A. sojae 601, FAA 257.1"
+        },
+        "histidine": {
+          "value": 84.6,
+          "unit": "mg/100g",
+          "quote": "His, A. sojae 601, FAA 84.6"
+        },
+        "arginine": {
+          "value": 272.4,
+          "unit": "mg/100g",
+          "quote": "Arg, A. sojae 601, FAA 272.4"
+        },
+        "proline": {
+          "value": 173.8,
+          "unit": "mg/100g",
+          "quote": "Pro, A. sojae 601, FAA 173.8"
+        }
+      }
+    },
+    "harayama-1994/free-aa-oryzae": {
+      "material": "test_product",
+      "basis": "fresh_weight",
+      "record": {
+        "material": "test_product",
+        "basis": "fresh_weight",
+        "strain_or_product": "miso fermented 60 days at 30 °C, rice koji made with A. oryzae BF-1, a commercial miso seed koji; set up at 12% salt, 47% moisture, koji ratio 7",
+        "method": "Hitachi high-speed amino acid analyser (L-8500)"
+      },
+      "rows": {
+        "aspartic_acid": {
+          "value": 272.8,
+          "unit": "mg/100g",
+          "quote": "Asp, A. oryzae BF-1, FAA 272.8"
+        },
+        "threonine": {
+          "value": 201.9,
+          "unit": "mg/100g",
+          "quote": "Thr, A. oryzae BF-1, FAA 201.9"
+        },
+        "serine": {
+          "value": 221.8,
+          "unit": "mg/100g",
+          "quote": "Ser, A. oryzae BF-1, FAA 221.8"
+        },
+        "glutamic_acid": {
+          "value": 453.1,
+          "unit": "mg/100g",
+          "quote": "Glu, A. oryzae BF-1, FAA 453.1"
+        },
+        "glycine": {
+          "value": 105.9,
+          "unit": "mg/100g",
+          "quote": "Gly, A. oryzae BF-1, FAA 105.9"
+        },
+        "alanine": {
+          "value": 255.9,
+          "unit": "mg/100g",
+          "quote": "Ala, A. oryzae BF-1, FAA 255.9"
+        },
+        "valine": {
+          "value": 236.0,
+          "unit": "mg/100g",
+          "quote": "Val, A. oryzae BF-1, FAA 236.0"
+        },
+        "methionine": {
+          "value": 71.2,
+          "unit": "mg/100g",
+          "quote": "Met, A. oryzae BF-1, FAA 71.2"
+        },
+        "isoleucine": {
+          "value": 192.2,
+          "unit": "mg/100g",
+          "quote": "Ile, A. oryzae BF-1, FAA 192.2"
+        },
+        "leucine": {
+          "value": 390.6,
+          "unit": "mg/100g",
+          "quote": "Leu, A. oryzae BF-1, FAA 390.6"
+        },
+        "tyrosine": {
+          "value": 225.5,
+          "unit": "mg/100g",
+          "quote": "Tyr, A. oryzae BF-1, FAA 225.5"
+        },
+        "phenylalanine": {
+          "value": 234.0,
+          "unit": "mg/100g",
+          "quote": "Phe, A. oryzae BF-1, FAA 234.0"
+        },
+        "lysine": {
+          "value": 291.4,
+          "unit": "mg/100g",
+          "quote": "Lys, A. oryzae BF-1, FAA 291.4"
+        },
+        "histidine": {
+          "value": 84.3,
+          "unit": "mg/100g",
+          "quote": "His, A. oryzae BF-1, FAA 84.3"
+        },
+        "arginine": {
+          "value": 335.8,
+          "unit": "mg/100g",
+          "quote": "Arg, A. oryzae BF-1, FAA 335.8"
+        },
+        "proline": {
+          "value": 207.7,
+          "unit": "mg/100g",
+          "quote": "Pro, A. oryzae BF-1, FAA 207.7"
+        }
+      }
+    }
+  },
+  "facts": {
+    "harayama-1994/miso-taste": {
+      "found": true,
+      "value": "60-day miso made with the white mutant No. 601 was judged by several people: slightly reddish brown but clear and attractive in colour, with a characteristic aroma, umami, and a slightly softer texture than the A. oryzae BF-1 control. Number of tasters and scale not stated.",
+      "quote": "No.601 miso was well evaluated on brightness, clearness and gloss in color, characteristic flavor, favorite taste and softness in texture, though it was somewhat bronwned.",
+      "agrees": true
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "reader": "verifier (blind second reading)",
+  "read_at": "https://food.ec.europa.eu/document/download/07f605ff-a65c-45c5-b6fc-2aa68d1fb025_en?filename=novel-food_consult-status_grifola-frondosa_aesan.pdf (copy of the PDF as published)",
+  "sets": {},
+  "facts": {
+    "aesan-2019-grifola/mycelium-novel": {
+      "found": true,
+      "value": "Dehydrated Grifola frondosa mycelium powder has novel food status in the EU, because no safe and significant consumption before 15 May 1997 was shown",
+      "quote": "Grifola frondosa dehydrated mycelium powder is considered as novel food since it does not present history of safe and significant consumption in the European Union before May 15, 1997",
+      "record": {
+        "jurisdiction": "European Union (consultation handled by Spain, AESAN)",
+        "identifier": "Ref. Ares(2019)6700914",
+        "date": "29/10/2019",
+        "outcome_words": "is considered as novel food",
+        "strain_or_product": "Grifola frondosa dehydrated mycelium powder, intended as food supplement and for smoothies; strain not stated"
+      },
+      "agrees": true
+    },
+    "aesan-2019-grifola/fruiting-body-history": {
+      "found": true,
+      "value": "The carpophore (fruiting body) has a history of safe and significant consumption in the EU before 15 May 1997; that history is not valid for the mycelium",
+      "quote": "Although the carpophore (reproductive part) has a history of safe and significant consumption in the European Union before May 15, 1997, this consumption history is not valid for the mycelium (vegetative part)",
+      "record": {
+        "jurisdiction": "European Union (consultation handled by Spain, AESAN)",
+        "identifier": "Ref. Ares(2019)6700914",
+        "date": "29/10/2019",
+        "outcome_words": "has a history of safe and significant consumption in the European Union before May 15, 1997",
+        "strain_or_product": "carpophore (reproductive part) of Grifola frondosa; strain not stated"
+      },
+      "agrees": true
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "nakano-2026",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": true,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Crossref does not hold this DOI (api.crossref.org/works/10.18962/jjom.jjom.R8-69 returns 404). https://doi.org/ra/10.18962/jjom.jjom.R8-69 returns RA = JaLC, and a Crossref bibliographic title search does not find the paper, so the absence is expected and the DOI is not wrong.",
+    "https://doi.org/10.18962/jjom.jjom.R8-69 resolves (HTTP 200) to the J-STAGE article page https://www.jstage.jst.go.jp/article/jjom/67/2/67_jjom.R8-69/_article/-char/ja/. The page's citation metadata carries citation_doi 10.18962/jjom.jjom.R8-69.",
+    "J-STAGE page matches the source record: English title \"Resolving taxonomic confusion in Bunashimeji: Hypsizygus tessulatus as the correct name\" (the Japanese title in the page metadata is ブナシメジの分類と学名における混乱の解消: 正名としてのHypsizygus tessulatus), first author Shota Nakano (仲野 翔太), nine authors in the same order, Japanese Journal of Mycology (日本菌学会会報) vol. 67 issue 2 pp. 69-82, published 2026-11-01, available on J-STAGE 2026-12-01. ISSN 0029-0289 print, 2424-1296 online.",
+    "Retraction: no erratum, correction, retraction or concern notice on the article page (searched the page text for 訂正, 正誤, 撤回, Erratum, Correction, Retract). JaLC has no update-relation service like Crossref, so this rests on the page and not on a registry.",
+    "Peer review: the J-STAGE journal page (https://www.jstage.jst.go.jp/browse/jjom/-char/en) and the About page carry the label \"JOURNAL PEER REVIEWED\"; the journal is edited and published by The Mycological Society of Japan. The article page shows Accepted 2026-07-02 (Received and Revised are blank) and article type Full Paper. The pages give no description of the review procedure or submission rules, so peer_reviewed rests on the J-STAGE label and the Accepted date.",
+    "Affiliations on J-STAGE confirm the funding note in the source: seven of nine authors (Nakano, Nakagoshi-Koike, Harada, Goto, Ishikawa, Oku, Ouchi) are at Hokuto Corporation's mushroom research institute (ホクト株式会社きのこ総合研究所); Thorn is at the University of Western Ontario and Nagasawa at the Japan Mushroom Center Institute. Hokuto is also the maker in the source hokto-bunapi."
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "efsa-fez-2026-dap",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Crossref record for the DOI matches the source record on title, first author and year; no update-to or updated-by, and filter=updates:<doi> returned 0 works, so Crossref records no retraction, correction or concern.",
+    "Crossref: EFSA Journal 24(10), issued 2026-10; first author is the corporate author \"EFSA Panel on Food Enzymes (FEZ)\" (followed by Zorn and others), same as the record. Europe PMC full text (PMC13643652) shows published 7 October 2026, Adopted 8 September 2026, and the question number EFSA-Q-2023-00247 (written with non-breaking hyphens in the text), so the identifier and date in the record's fact are present on the source. Requestor: European Commission. Applicant: Shin Nihon Chemical Co., Ltd.",
+    "The text says the strain DAP 19-109 is \"deposited as A. sojae\" at NITE, but the opinion's title and conclusion use \"Aspergillus sp.\" because the phylogenetic analysis did not give an unambiguous species. The record's wording already says this.",
+    "Publisher page at efsa.onlinelibrary.wiley.com returned HTTP 403, so the Wiley page was not read; all of the above comes from Crossref and Europe PMC.",
+    "peer_reviewed is false because this is a regulator scientific opinion, treated as not peer-reviewed in this project (as in the earlier efsa-2021 citation file), although it appears in the EFSA Journal. The journal's review process was not checked."
+  ]
+}

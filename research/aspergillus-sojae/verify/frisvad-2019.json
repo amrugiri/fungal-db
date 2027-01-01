@@ -1,0 +1,37 @@
+{
+  "reader": "verifier (fresh final reading of facts and set records, Claude, 2027-01-01); set rows read blind by an earlier verifier",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6080641/fullTextXML",
+  "sets": {},
+  "facts": {
+    "frisvad-2019/sojae-name": {
+      "found": true,
+      "value": "Aspergillus sojae Sakag. & K. Yamada (1944), listed as an accepted species in section Flavi",
+      "quote": "Aspergillus sojae Sakag. & K. Yamada, J. Agric. Chem. Soc. Japan 20: 72. 1944. [MB102834].",
+      "agrees": true
+    },
+    "frisvad-2019/sojae-synonym": {
+      "found": true,
+      "value": "Aspergillus flavus subsp. parasiticus var. sojae (Sakag. & K. Yamada ex Murak.) Kurtzman, M.J. Smiley, Robnett & Wicklow",
+      "quote": "Synonym: Aspergillus flavus subsp. parasiticus var. sojae (Sakag. & K. Yamada ex Murak.) Kurtzman, M.J. Smiley, Robnett & Wicklow, Mycologia 78: 958. 1986.",
+      "agrees": true
+    },
+    "frisvad-2019/sojae-domesticated": {
+      "found": true,
+      "value": "The domesticated form of Aspergillus parasiticus; the two are morphologically and chemically very similar",
+      "quote": "Aspergillus sojae is the domesticated form of A. parasiticus, but these two species are morphologically and chemically very similar.",
+      "agrees": true
+    },
+    "frisvad-2019/sojae-toxins": {
+      "found": true,
+      "value": "A. sojae does not produce aflatoxins, but one strain was found to produce versicolorin, an aflatoxin precursor",
+      "quote": "Even though A. sojae does not produce aflatoxins, one strain was found to produce versicolorin, which is an aflatoxin precursor.",
+      "agrees": true
+    },
+    "frisvad-2019/sojae-identity": {
+      "found": true,
+      "value": "Partial calmodulin sequencing, the recommended identification method, cannot separate A. sojae from its wild type A. parasiticus; they are told apart first by A. sojae not producing aflatoxins, then by the origin of the strain",
+      "quote": "Partial calmodulin gene sequencing, the recommended method for identification of Aspergilli, can’t differentiate these domesticated forms from their wild types.",
+      "agrees": true
+    }
+  }
+}

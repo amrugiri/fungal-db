@@ -1,0 +1,18 @@
+{
+  "id": "atcc-mya2659",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Catalogue page read directly: https://www.atcc.org/products/mya-2659 returns HTTP 200. Page title \"Hypsizygus marmoreus (Peck) Bigelow - MYA-2659 | ATCC\". This is the exact strain the source cites: Strain designation KHM 941 [Yamabiko], Type strain No, Isolation source Isolated March 14, 1994, Geographical isolation Japan, Applications Food production research, product category Fungi, format Frozen. The quoted sentence in the source matches the page text word for word.",
+    "The page carries no publication date; the source year 2027 is the read date, as for other catalogue records. The page also showed a \"Notify me when available\" stock form.",
+    "Name caution: ATCC files this strain as Hypsizygus marmoreus, not H. tessulatus. The strain is not a type strain.",
+    "peer_reviewed is false because this is a culture collection catalogue page."
+  ]
+}

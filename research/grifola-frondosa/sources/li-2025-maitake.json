@@ -1,0 +1,70 @@
+{
+ "source": {
+  "id": "li-2025-maitake",
+  "kind": "journal",
+  "authors": "Li R, Peng Z, Yao S, Huang J, Wei Y, Cheng Y, Xu L, Hou L, Meng J, Chang M, Geng X",
+  "year": 2025,
+  "title": "The Effects of Iterative Freeze–Thaw Cycles on the Structure, Functionality, and Digestibility of Grifola frondosa Protein",
+  "venue": "Foods",
+  "doi": "10.3390/foods14213608",
+  "url": "https://doi.org/10.3390/foods14213608",
+  "access": "full_text",
+  "read_at": "https://www.mdpi.com/2304-8158/14/21/3608",
+  "funding": "Shanxi Province programmes (2024SJ139, 202301140601015, S202410113035); National Key Research and Development Program, China (2024YFD2100801)"
+ },
+ "sets": [
+  {
+   "id": "li-2025-maitake/untreated",
+   "kind": "protein_quality",
+   "material": "protein_isolate",
+   "basis": "not_applicable",
+   "locator": "Section 3.12, gastrointestinal digestibility, untreated",
+   "record": {
+    "strain_or_product": "Protein extracted from maitake fruiting bodies, no freeze–thaw cycles",
+    "reference_pattern": "not applicable",
+    "age_group": "not applicable",
+    "digestibility_method": "in vitro, pepsin then trypsin with bile salts, 2 h each; protein left in solution after 10% trichloroacetic acid",
+    "subjects": "none; test tube",
+    "funding": "Shanxi Province programmes; National Key Research and Development Program, China"
+   },
+   "rows": [
+    {
+     "key": "digestibility",
+     "value": 46.71,
+     "unit": "%",
+     "quote": "gastrointestinal digestibility increased from 46.71% to 62.75%, 64.88%, 62.45%, 58.90%, and 54.26%."
+    }
+   ]
+  },
+  {
+   "id": "li-2025-maitake/two-freeze-thaws",
+   "kind": "protein_quality",
+   "material": "protein_isolate",
+   "basis": "not_applicable",
+   "locator": "Section 3.12, gastrointestinal digestibility after two freeze–thaw cycles",
+   "record": {
+    "strain_or_product": "Protein extracted from maitake fruiting bodies, two freeze–thaw cycles",
+    "reference_pattern": "not applicable",
+    "age_group": "not applicable",
+    "digestibility_method": "in vitro, pepsin then trypsin with bile salts, 2 h each; protein left in solution after 10% trichloroacetic acid",
+    "subjects": "none; test tube",
+    "funding": "Shanxi Province programmes; National Key Research and Development Program, China"
+   },
+   "rows": [
+    {
+     "key": "digestibility",
+     "value": 64.88,
+     "unit": "%",
+     "quote": "gastrointestinal digestibility increased from 46.71% to 62.75%, 64.88%, 62.45%, 58.90%, and 54.26%."
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "rejected": [
+  {
+   "what": "19.06% protein and 2.37% fat of the mushrooms bought",
+   "why": "No dry or fresh basis, method or factor is given."
+  }
+ ]
+}

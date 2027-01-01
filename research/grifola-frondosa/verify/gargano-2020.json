@@ -1,0 +1,82 @@
+{
+  "reader": "verifier (blind second reading)",
+  "read_at": "https://www.mdpi.com/1424-2818/12/6/230 (copy of the PDF as published)",
+  "sets": {
+    "gargano-2020/size": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "wild white (albino) maitake specimen, herbarium SAAF 450, culture SAF 323",
+        "conditions": "collected in January in an oak forest at Castelbuono, Sicily; stored at <4 °C for up to 24 h before examination",
+        "method": "macroscopic characters on fresh material; microscopic characters in 3% potassium hydroxide and ammoniacal Congo Red"
+      },
+      "rows": {
+        "cap_diameter": {
+          "min": 4,
+          "max": 10,
+          "unit": "cm",
+          "quote": "4 to 10 cm wide and 5 to 10 mm thick"
+        },
+        "cap_thickness": {
+          "min": 5,
+          "max": 10,
+          "unit": "mm",
+          "quote": "4 to 10 cm wide and 5 to 10 mm thick"
+        },
+        "spore_length": {
+          "min": 5.0,
+          "max": 7.0,
+          "unit": "µm",
+          "quote": "Basidiospores [...] were found to be broadly ellipsoidal, smooth, 5.0–7.0 × 3.2–4.0 µm"
+        },
+        "spore_width": {
+          "min": 3.2,
+          "max": 4.0,
+          "unit": "µm",
+          "quote": "Basidiospores [...] were found to be broadly ellipsoidal, smooth, 5.0–7.0 × 3.2–4.0 µm"
+        },
+        "basidium_length": {
+          "min": 25,
+          "max": 30,
+          "unit": "µm",
+          "quote": "Basidia were 25–30 × 6–8 µm; clavate; and 4-sterigmata"
+        },
+        "basidium_width": {
+          "min": 6,
+          "max": 8,
+          "unit": "µm",
+          "quote": "Basidia were 25–30 × 6–8 µm; clavate; and 4-sterigmata"
+        }
+      }
+    }
+  },
+  "facts": {
+    "gargano-2020/rosette": {
+      "found": true,
+      "value": "The fruiting body is several caps in a rosette on a shared, branched stem-like structure; single caps are more or less fan-shaped or deltoid",
+      "quote": "Basidioma is composed of multiple pilei in the form of a rosette, sharing a branched stem-like structure (Figure 1a).",
+      "record": {
+        "structure": "fruiting body (basidioma)"
+      },
+      "agrees": true
+    },
+    "gargano-2020/pores": {
+      "found": true,
+      "value": "The pore surface is white, yellowish when ripe, 2 to 3 mm deep, with irregular pores from round to elongated",
+      "quote": "The pore surface was shown to be white, staining yellowish when ripe, 2 to 3 mm deep, and irregular, and varying in shape from round to elongated (Figure 1b); it is slightly decurrent to the stipe.",
+      "record": {
+        "structure": "pore surface"
+      },
+      "agrees": true
+    },
+    "gargano-2020/hyphae": {
+      "found": true,
+      "value": "The hyphal system is dimitic, with generative and skeletal hyphae",
+      "quote": "The hyphal system is dimitic, and the spore print white.",
+      "record": {
+        "structure": "hyphae"
+      },
+      "agrees": true
+    }
+  }
+}

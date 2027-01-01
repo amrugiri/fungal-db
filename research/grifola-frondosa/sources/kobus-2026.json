@@ -1,0 +1,175 @@
+{
+ "source": {
+  "id": "kobus-2026",
+  "kind": "journal",
+  "authors": "Kobus Z, Krzywicka M, Blicharz-Kania A, Bosacka A, Pecyna A, Ivanišová E, Kozłowicz K, Kovačiková E, Ślusarczyk L, Matwijczuk A, Krajewska M",
+  "year": 2026,
+  "title": "Grifola frondosa as a natural additive enhancing antioxidant activity and nutritional value in gluten-free bread",
+  "venue": "Scientific Reports",
+  "doi": "10.1038/s41598-026-40938-0",
+  "url": "https://doi.org/10.1038/s41598-026-40938-0",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13044267/fullTextXML",
+  "funding": "Project BPN/BSK/2023/1/00002, Poland and Slovakia"
+ },
+ "sets": [
+  {
+   "id": "kobus-2026/control",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 4, row '0'",
+   "record": {
+    "preparation": "Gluten-free bread without maitake (control), rice and corn flour, baked at 230 °C for 40 min",
+    "instrument": "Zwick/Roell Z0.5 universal testing machine",
+    "test_settings": "double compression to 50% of height at 50 mm/min, 100 mm flat probe, 30 × 30 × 10 mm pieces, 4 h after baking",
+    "comparison_samples": "the same bread with 0, 5, 10, 15 and 20% maitake"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 17.62,
+     "unit": "N",
+     "sd": 0.97,
+     "quote": "| 17.62 ± 0.97^bc | 0.925 ± 0.026^ab | 0.465 ± 0.030^a | 7.58 ± 0.81^a |"
+    },
+    {
+     "key": "springiness",
+     "value": 0.925,
+     "unit": "ratio",
+     "sd": 0.026,
+     "quote": "| 17.62 ± 0.97^bc | 0.925 ± 0.026^ab | 0.465 ± 0.030^a | 7.58 ± 0.81^a |"
+    },
+    {
+     "key": "cohesiveness",
+     "value": 0.465,
+     "unit": "ratio",
+     "sd": 0.03,
+     "quote": "| 17.62 ± 0.97^bc | 0.925 ± 0.026^ab | 0.465 ± 0.030^a | 7.58 ± 0.81^a |"
+    },
+    {
+     "key": "chewiness",
+     "value": 7.58,
+     "unit": "N",
+     "sd": 0.81,
+     "quote": "| 17.62 ± 0.97^bc | 0.925 ± 0.026^ab | 0.465 ± 0.030^a | 7.58 ± 0.81^a |"
+    }
+   ]
+  },
+  {
+   "id": "kobus-2026/maitake-10",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 4, row '10'",
+   "record": {
+    "preparation": "Gluten-free bread with 10% maitake powder, rice and corn flour, baked at 230 °C for 40 min",
+    "instrument": "Zwick/Roell Z0.5 universal testing machine",
+    "test_settings": "double compression to 50% of height at 50 mm/min, 100 mm flat probe, 30 × 30 × 10 mm pieces, 4 h after baking",
+    "comparison_samples": "the same bread with 0, 5, 10, 15 and 20% maitake"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 18.58,
+     "unit": "N",
+     "sd": 0.54,
+     "quote": "| 18.58 ± 0.54^abc | 0.885 ± 0.020^bc | 0.484 ± 0.029^a | 7.98 ± 0.70^a |"
+    },
+    {
+     "key": "springiness",
+     "value": 0.885,
+     "unit": "ratio",
+     "sd": 0.02,
+     "quote": "| 18.58 ± 0.54^abc | 0.885 ± 0.020^bc | 0.484 ± 0.029^a | 7.98 ± 0.70^a |"
+    },
+    {
+     "key": "cohesiveness",
+     "value": 0.484,
+     "unit": "ratio",
+     "sd": 0.029,
+     "quote": "| 18.58 ± 0.54^abc | 0.885 ± 0.020^bc | 0.484 ± 0.029^a | 7.98 ± 0.70^a |"
+    },
+    {
+     "key": "chewiness",
+     "value": 7.98,
+     "unit": "N",
+     "sd": 0.7,
+     "quote": "| 18.58 ± 0.54^abc | 0.885 ± 0.020^bc | 0.484 ± 0.029^a | 7.98 ± 0.70^a |"
+    }
+   ]
+  },
+  {
+   "id": "kobus-2026/maitake-20",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 4, row '20'",
+   "record": {
+    "preparation": "Gluten-free bread with 20% maitake powder, rice and corn flour, baked at 230 °C for 40 min",
+    "instrument": "Zwick/Roell Z0.5 universal testing machine",
+    "test_settings": "double compression to 50% of height at 50 mm/min, 100 mm flat probe, 30 × 30 × 10 mm pieces, 4 h after baking",
+    "comparison_samples": "the same bread with 0, 5, 10, 15 and 20% maitake"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 19.3,
+     "unit": "N",
+     "sd": 0.91,
+     "quote": "| 19.30 ± 0.91^a | 0.822 ± 0.054^c | 0.468 ± 0.016^a | 7.42 ± 0.53^a |"
+    },
+    {
+     "key": "springiness",
+     "value": 0.822,
+     "unit": "ratio",
+     "sd": 0.054,
+     "quote": "| 19.30 ± 0.91^a | 0.822 ± 0.054^c | 0.468 ± 0.016^a | 7.42 ± 0.53^a |"
+    },
+    {
+     "key": "cohesiveness",
+     "value": 0.468,
+     "unit": "ratio",
+     "sd": 0.016,
+     "quote": "| 19.30 ± 0.91^a | 0.822 ± 0.054^c | 0.468 ± 0.016^a | 7.42 ± 0.53^a |"
+    },
+    {
+     "key": "chewiness",
+     "value": 7.42,
+     "unit": "N",
+     "sd": 0.53,
+     "quote": "| 19.30 ± 0.91^a | 0.822 ± 0.054^c | 0.468 ± 0.016^a | 7.42 ± 0.53^a |"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "kobus-2026/bread",
+   "field": "analogue_study",
+   "value": "Gluten-free bread with dried maitake powder in place of part of the rice flour",
+   "record": {
+    "product_type": "Gluten-free bread",
+    "form_used": "dried, milled fruiting body",
+    "inclusion_level": "5, 10, 15 and 20%, in place of rice flour",
+    "main_result": "20 tasters scored overall acceptability on a 1 to 5 scale: 4.5 without maitake, 4.3 with 5% maitake and 2.7 with 20%, which left a bitter aftertaste"
+   },
+   "quote": "Bread with mushroom addition was considered acceptable when the mean overall acceptability score was ≥ 3. The highest acceptability—besides the control sample (M0; 4.5 points, without mushrooms)—was recorded for bread with a 5% mushroom addition (M5; 4.3 points). The most highly rated features were external appearance, aroma, taste, and texture. As the level of maitake (Grifola frondosa) increased, panelists assigned progressively lower scores for individual sensory attributes. Bread containing 20% maitake was judged least palatable (2.2 points) and exhibited inadequate structure and texture (2.9 and 2.7 points, respectively). The low score likely resulted from a bitter aftertaste, which also reduced the overall acceptability rating to 2.7 points.",
+   "locator": "Sensory results, text below Fig. 3; Table 7"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Protein and fat of the breads",
+   "why": "Printed only as %, with no dry or fresh basis, and they describe rice and corn bread."
+  },
+  {
+   "what": "Nutrition of the maitake powder",
+   "why": "Copied from the packaging, not measured."
+  },
+  {
+   "what": "Scores for the 20% bread",
+   "why": "The text gives single scores for some attributes only, and the rest are in a graph."
+  }
+ ]
+}

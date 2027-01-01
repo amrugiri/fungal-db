@@ -1,0 +1,152 @@
+{
+ "rejected": {
+  "li-2026-maitake/amino-acids#methionine": "The paper prints 2.35 g methionine per 100 g, about 83 mg per g of protein. That is roughly ten times the share in USDA's figures for maitake, and the paper itself says earlier work found methionine to be the scarcest amino acid in maitake. The method described has no step to protect methionine, so an error is more likely than a real difference. Held back until the authors confirm it.",
+  "li-2026-maitake/amino-acids#total": "This total includes the methionine figure that we do not trust.",
+  "li-2026-maitake/amino-acids#total_essential": "This total includes the methionine figure that we do not trust.",
+  "li-2026-maitake/protein-quality": "Both scores depend on the methionine figure that we do not trust: the index includes it, and isoleucine is the lowest score only if methionine is as high as printed. The paper also does not say which edition of the FAO/WHO pattern it used.",
+  "li-2026-maitake/limiting": "Isoleucine comes out as the scarcest amino acid only if the methionine figure is right, and we do not trust that figure."
+ },
+ "notes": [
+  "NAME: xie-2024-grifola (45 samples, seven genes) finds East Asian, European and North American groups. It keeps G. frondosa for Europe, calls East Asia G. albicans and leaves North America as G. cf. frondosa. Support for the East Asian group is good with seven genes (94 / 76 / 0.99) and weaker with ITS alone (62 by likelihood). GBIF (interpreted 2023) predates the paper. Two later papers, 10.3390/jof11120865 and 10.1080/21501203.2026.2693413, use G. albicans f. huishuhua, but share authors with Xie. The slug can stay; the dispute is shown as a caution.",
+  "NAME, where the material comes from. East Asia: tabata-2004 (Japan), yamazaki-2016 (Niigata, Japan), yukiguni-2027 (maitake boiled in Japan), liu-2026-cooking (company in Xi'an), li-2025-maitake (Qingyuan, Zhejiang), li-2026-maitake (Yunnan), xie-2024-grifola. Europe: gargano-2020 (Sicily), atcc-48141 (Norway). Not stated: usda-169403, chun-2020-lexicon, kobus-2026, atcc-mya2587 (commercial spawn in the US). tanaka-2004 is a farm in Japan. So nearly all food data with a known origin is from the East Asian group. None of the food papers reports a DNA check.",
+  "SIZES: basidia are 25-30 µm long in gargano-2020 and 10.8-20 µm in xie-2024-grifola. Xie uses this difference to separate the species, so both stay and must not be merged.",
+  "LI 2026, identity: kept, with a caution. The mushroom was bought at a market as a new cultivar; the paper gives no strain name, breeder, DNA or specimen number. It is compact and looks like Thelephora ganbajun. Two other species, Grifola edulis and G. sinensis, were described from Yunnan in 2024 and grown in trials (10.3897/mycokeys.102.118518), and the paper does not mention or exclude them. Nothing shows it is one of them. If the owner wants a stricter rule, hold the whole source.",
+  "LI 2026, methionine: 2.35 g of 28.34 g protein is 83 mg/g; usda-169403 gives 0.015 of 1.94, about 8 mg/g. Most other amino acids agree with USDA within about a third; proline (71 against 31) and leucine (61 against 41) are further apart. The paper's score of 2.70 for methionine + cysteine uses the same number, so it is not a slip in one table. Free methionine is ordinary (17.98 mg/100 g).",
+  "LI 2026, sum: the rows add up to 25.27 against a printed 25.25. That is 89% of the protein at N × 6.25, high for a mushroom, where chitin and other compounds hold part of the nitrogen, but not impossible: these amino acids would hold about 3.4 of the 4.5 g nitrogen.",
+  "LI 2026, scores: the printed scores fit a pattern of isoleucine 40, leucine 70, lysine 55, methionine + cysteine 35 and threonine 40 mg/g, which is the 1973 FAO/WHO pattern. The paper says only 'FAO/WHO adult'. No digestibility is included, so 0.86 is not a PDCAAS.",
+  "LIU 2026: the composition sentence is sound. The paper prints 'expressed on a dry weight basis', dried the sample to constant weight, and the four values add up to 100. Carbohydrate is by difference and includes fibre. No spread is given. The impossible panel means (9.06 and 9.05 on a 0 to 9 scale) belong to another experiment and do not touch it.",
+  "TABATA 2004: the basis is clear enough. The footnote to Table 1, which Table 2 refers to, says the numbers in brackets are the percentage on a dry basis; the main numbers stand beside 90.41% and 92.47% moisture in the same column. This is the printed label of one of two bases, not an inference from a sum. They also agree: 1.78 / (100 - 90.41) gives 18.56. In Table 5, AMP and GMP stand under mg/g dry weight; only UMP is under the wrong unit.",
+  "LI 2025 and 10.3390/gels12050412: 46.71 to 64.88% against over 80%. Li measured protein left in solution after trichloroacetic acid; the other paper compares free amino groups before and after. Extraction and enzymes differ too. Both used extracted protein, so neither says how well the whole mushroom is digested. The second paper is open and could be added, but its exact values are in a graph. In Li the solids, not the liquid, went on to the intestinal step, and the paper does not say whether the stomach part was added back.",
+  "DISAGREEMENT, protein of dry fruiting body: 13.55 and 18.56% (tabata-2004, × 4.33), 18.6% (liu-2026-cooking, factor not stated), 28.34% (li-2026-maitake, × 6.25). Our own check, not for publication: nitrogen is 3.1 and 4.3% in Tabata, 4.5% in Li and about 3.2% in USDA, so much of the gap between Tabata's sawdust mushroom and Li is the factor. All stay.",
+  "DISAGREEMENT, other: fat is 1.46 to 2.4% (tabata-2004), 4.5% (liu-2026-cooking) and 7.4% (li-2026-maitake) of dry weight.",
+  "USDA: vitamin D2 has 4 data points, 0.10 to 63.20 µg; the record does not say why, though light exposure is a known cause. Protein, fat, ash, fibre and most minerals rest on 2 data points. The amino acids add up to 1.61 g against 1.94 g protein, which is believable.",
+  "USDA, third reading: moisture and niacin on usda-169403/raw were 90.37 and 6.585 in the first and third readings (API record) and 90.4 and 6.58 in the second (USDA's bulk file, which rounds). The third reading replaced the second in verify/. The API copy read third was saved that morning by the lead, because the API was over its rate limit; the citation check compared it with the bulk file.",
+  "SETTLED WORDING: three facts that the second reader marked as not agreeing (xie-2024-grifola/east-asian-name, yamazaki-2016/beef-softened, yamazaki-2016/protease) were reworded, as were several others after the review. A fresh reader then read all 29 facts and 22 set records again. It found the conditions and method of xie-2024-grifola/size wrong; these were corrected, the beef quote was given back its significance letters, and another fresh reader confirmed both. No number changed.",
+  "LADDER: composition has proof (usda-169403, tabata-2004, liu-2026-cooking). Tested is limited: the only food study is bread. The beef facts are texture and production notes and prove no step. Approved has no proof: the EU letter is a status opinion on mycelium. On sale has proof: kinoko no oniku is sold as a stand-in for meat with boiled maitake as first ingredient. We read the maker's page, not a shop's stock.",
+  "LEFT OUT, agreed: sim-2017 (10.1590/1678-457x.28816), mycelium from liquid culture, 39.1% protein when vacuum-dried. The lead reports that its text and table contradict each other on drying; the table also gives 3.1% protein and 95.4% carbohydrate for fresh mycelium, which cannot be on the same basis as 39.1%.",
+  "LEFT OUT, full text not openly readable to us: 10.1016/j.lwt.2024.116123 (dried mycelium as a novel food) and 10.1016/j.lwt.2014.05.027 (soymilk fermented with maitake).",
+  "LEFT OUT, agreed: 10.1016/j.fochx.2025.102655 puts 0.03 to 0.09% maitake extract in pork sausage as an antioxidant. That is an additive, and would not prove the tested step.",
+  "GAPS: no PDCAAS, DIAAS or limiting amino acid that holds; no digestibility of the whole mushroom; no verified protein value for mycelium; no instrument texture of the mushroom; no published test of a meat-like food made from maitake; no approval.",
+  "IMAGES: no photograph shows a mushroom stated to be cultivated. Commons was limiting requests; 'Cultivated grifola frondosa.jpg' (CC BY-SA 4.0, 2921 x 3362, as reported by the image search) is worth adding later. A Tokyo photo was dropped because its page misspells the species name."
+ ],
+ "cautions": {
+  "gbif-2540800/name": {
+   "note": "Experts disagree on this name: a 2024 study says the maitake of East Asia, including all it tested from China and Japan, is a separate species, Grifola albicans."
+  },
+  "gbif-2540812/synonym": {
+   "note": "This database treats the two names as one species, but a 2024 study says they are two."
+  },
+  "xie-2024-grifola/east-asian-name": {
+   "note": "This is the view of one 2024 study, and the GBIF database still treats both names as one species."
+  },
+  "xie-2024-grifola/size": {
+   "note": "Describes the maitake of East Asia, which this study calls Grifola albicans and not Grifola frondosa."
+  },
+  "xie-2024-grifola/whole-size": {
+   "note": "Describes the maitake of East Asia, which this study calls Grifola albicans and not Grifola frondosa."
+  },
+  "xie-2024-grifola/pores": {
+   "note": "Describes the maitake of East Asia, which this study calls Grifola albicans and not Grifola frondosa."
+  },
+  "gargano-2020/size": {
+   "note": "Measured on one rare white mushroom found wild in Sicily, so farmed maitake may differ."
+  },
+  "gargano-2020/rosette": {
+   "note": "Seen on one rare white mushroom found wild in Sicily; maitake is usually grey to brown on top."
+  },
+  "gargano-2020/pores": {
+   "note": "Seen on one rare white mushroom found wild in Sicily; maitake is usually grey to brown on top."
+  },
+  "gargano-2020/hyphae": {
+   "note": "Seen on one rare white mushroom found wild in Sicily; maitake is usually grey to brown on top."
+  },
+  "tabata-2004/sawdust-fresh": {
+   "note": "Protein was counted as nitrogen × 4.33, which gives a lower figure than the common 6.25, and the mushroom was grown in Japan, where some experts call it Grifola albicans."
+  },
+  "tabata-2004/sawdust-dry": {
+   "note": "Protein was counted as nitrogen × 4.33, which gives a lower figure than the common 6.25, and the mushroom was grown in Japan, where some experts call it Grifola albicans."
+  },
+  "tabata-2004/log-fresh": {
+   "note": "Protein was counted as nitrogen × 4.33, which gives a lower figure than the common 6.25, and the mushroom was grown in Japan, where some experts call it Grifola albicans."
+  },
+  "tabata-2004/log-dry": {
+   "note": "Protein was counted as nitrogen × 4.33, which gives a lower figure than the common 6.25, and the mushroom was grown in Japan, where some experts call it Grifola albicans."
+  },
+  "tabata-2004/sawdust-taste": {
+   "note": "Measured by instrument on oven-dried mushrooms grown in Japan; nobody tasted them."
+  },
+  "tabata-2004/log-taste": {
+   "note": "Measured by instrument on oven-dried mushrooms grown in Japan; nobody tasted them."
+  },
+  "liu-2026-cooking/composition": {
+   "note": "The paper does not say how it turned nitrogen into protein, and the mushroom came from China, where some experts call it Grifola albicans."
+  },
+  "liu-2026-cooking/octenol": {
+   "note": "Measured by instrument, not by people smelling it, on mushrooms that had been soaked in warm water."
+  },
+  "li-2026-maitake/composition": {
+   "note": "An unusual form of maitake bought at a market in China, with no DNA test reported, and its protein was counted as nitrogen × 6.25, which tends to read high for mushrooms."
+  },
+  "li-2026-maitake/minerals": {
+   "note": "An unusual form of maitake bought at a market in China, with no DNA test reported, so other maitake may differ."
+  },
+  "li-2026-maitake/amino-acids": {
+   "note": "We left out methionine and the totals because the printed methionine is too high to trust, and the mushroom was an unusual market form with no DNA test reported."
+  },
+  "li-2026-maitake/free-amino-acids": {
+   "note": "An unusual form of maitake bought at a market in China, with no DNA test reported; nobody on a panel tasted it."
+  },
+  "li-2025-maitake/untreated": {
+   "note": "A test-tube result for protein taken out of the mushroom, not for the whole mushroom or for people, and other test methods can give very different figures."
+  },
+  "li-2025-maitake/two-freeze-thaws": {
+   "note": "A test-tube result for protein taken out of the mushroom, not for the whole mushroom or for people, and other test methods can give very different figures."
+  },
+  "usda-169403/raw": {
+   "note": "Vitamin D2 is the average of four samples that ran from 0.10 to 63.20 µg, so a single mushroom may hold almost none or far more."
+  },
+  "usda-169403/raw-amino-acids": {
+   "note": "These are amounts in 100 g of raw mushroom, which is about nine tenths water, so they look small beside figures for dried mushroom."
+  },
+  "chun-2020-lexicon/maitake-dried-broth": {
+   "note": "Scores are for a broth made from dried maitake, not for the mushroom itself, and most mushroom flavours score low on this scale."
+  },
+  "kobus-2026/bread": {
+   "note": "A rice and corn bread with maitake powder as 5 to 20% of the flour, not a protein food.",
+   "ladder": false
+  },
+  "kobus-2026/control": {
+   "note": "This bread has no maitake; it is here only for comparison."
+  },
+  "kobus-2026/maitake-10": {
+   "note": "This is the texture of a bread, not of the mushroom, and none of these four measures differed clearly from the bread without maitake."
+  },
+  "kobus-2026/maitake-20": {
+   "note": "This is the texture of a bread, not of the mushroom; only hardness and springiness differed clearly from the bread without maitake."
+  },
+  "yukiguni-2027/kinoko-no-oniku": {
+   "note": "Maitake is the first ingredient, but the product also contains rice and milk protein, so its protein does not come from maitake alone."
+  },
+  "yamazaki-2016/beef-softened": {
+   "note": "This is about beef treated with a water extract of maitake, not about the texture of maitake or a food made from it."
+  },
+  "yamazaki-2016/beef-sticky": {
+   "note": "This is about beef treated with a water extract of maitake, not about the texture of maitake or a food made from it."
+  },
+  "yamazaki-2016/protease": {
+   "note": "Shown in beef treated with a water extract of raw maitake; the enzyme itself was not isolated."
+  },
+  "aesan-2019-grifola/mycelium-novel": {
+   "note": "This is not an approval: a novel food must be authorised before it can be sold in the EU."
+  },
+  "aesan-2019-grifola/fruiting-body-history": {
+   "note": "This is a remark in a letter about the mycelium, not an approval of the mushroom."
+  },
+  "tanaka-2004/spores": {
+   "note": "This is one person's case and concerns breathing in spores at work, not eating the mushroom."
+  },
+  "atcc-mya2587/strain": {
+   "note": "The catalogue page does not say whether this strain is of European, American or East Asian origin."
+  }
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "source": {
+  "id": "cao-2026-stropharia",
+  "kind": "journal",
+  "authors": "Cao B, Yang W-Q, Feng H-Y, He M-Q, Li J-X, Zhao R-L, Phurbu D",
+  "year": 2026,
+  "title": "Taxonomic diversity and psilocybin detection in “superfamily” Strophariacea from China, with descriptions of two new species",
+  "venue": "IMA Fungus 17, e204344",
+  "doi": "10.3897/imafungus.17.204344",
+  "url": "https://doi.org/10.3897/imafungus.17.204344",
+  "access": "full_text",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13809970/",
+  "funding": "National Natural Science Foundation of China (32500009); Science and Technology Projects of Xizang Autonomous Region, China (XZ202501JD0013); Biological Resources Programme, Chinese Academy of Sciences"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "cao-2026-stropharia/name",
+   "field": "accepted_name",
+   "value": "Stropharia rugosoannulata Farl. ex Murrill",
+   "record": {
+    "authority": "Farl. ex Murrill"
+   },
+   "quote": "S. rugosoannulata Farl. ex Murrill | ZRL20210016 (HMAS 288349) | no | Beijing",
+   "locator": "Table of samples for psilocybin detection, last row"
+  },
+  {
+   "id": "cao-2026-stropharia/psilocybin",
+   "field": "safety_note",
+   "value": "No psilocybin was detected in the one specimen tested.",
+   "record": {
+    "material": "dried specimen ZRL20210016, Beijing"
+   },
+   "quote": "S. rugosoannulata Farl. ex Murrill | ZRL20210016 (HMAS 288349) | no | Beijing [...] “no” indicates that psilocybin was not detected in the examined specimen.",
+   "locator": "Table of samples for psilocybin detection, and its note"
+  }
+ ],
+ "rejected": []
+}

@@ -1,0 +1,16 @@
+{
+  "id": "jeong-2024",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": true,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Crossref record for the DOI matches the source record on title, first author, year and author count; no update-to or updated-by in the record, and https://api.crossref.org/works?filter=updates:<doi> returns 0 works, so Crossref records no retraction, correction or concern. Foods 13(20): 3325, issued 2024-10-19, ten authors, first Jeong Sang-Wook; funder Jangheung Mushroom Industry Research, award JMI 2024-01, as in the source.",
+    "Peer review: MDPI's Foods page (https://www.mdpi.com/journal/foods) says \"Foods is an international, peer-reviewed, open access journal\"; DOAJ (ISSN 2304-8158) lists \"Single anonymous peer review\"."
+  ]
+}

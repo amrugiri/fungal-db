@@ -1,0 +1,16 @@
+{
+  "id": "xu-2023-protein",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": true,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Crossref record for the DOI matches the source record on title, first author, year and author count; no update-to or updated-by in the record, and https://api.crossref.org/works?filter=updates:<doi> returns 0 works, so Crossref records no retraction, correction or concern. Food Chemistry: X 19: 100849, issued 2023-10, eleven authors, first Xu Dan. Crossref funders National Key R&D Program of China 2021YFD1600400 and National Natural Science Foundation of China 32101979, as in the source; the Shaanxi award in the source is not in Crossref's list (not checked further).",
+    "Peer review: DOAJ (ISSN 2590-1575) lists Food Chemistry: X with \"Single anonymous peer review\". Europe PMC full text shows received 2023-07-07, revised 2023-08-10, accepted 2023-08-23, article type research-article. The publisher page (sciencedirect.com) returned 403 to an automated request."
+  ]
+}

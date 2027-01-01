@@ -1,0 +1,18 @@
+{
+  "id": "gbif-9015458",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Record read directly at https://api.gbif.org/v1/species/9015458 (HTTP 200): key 9015458, scientificName \"Hypsizygus tessulatus (Bull.) Singer\", taxonomicStatus ACCEPTED, publishedIn \"(1947). Mycologia 39(1): 78.\", vernacularName \"Beech Mushroom\", kingdom Fungi, phylum Basidiomycota, class Agaricomycetes, order Agaricales, family Lyophyllaceae, genus Hypsizygus, lastInterpreted 2023-08-22T23:00:36Z. All eight facts in the source match these fields, and the year 2023 is the interpreted date. Dataset d7dddbf4-2cf0-4f39-9b2a-bb099caae36c is titled \"GBIF Backbone Taxonomy\".",
+    "The record does not print an author; \"GBIF Secretariat\" rests on the dataset being the GBIF Backbone. The record carries the issue ORIGINAL_NAME_DERIVED.",
+    "Name caution: GBIF currently lists H. marmoreus (Peck) H.E.Bigelow as a separate ACCEPTED species (species/match returns status ACCEPTED), so the GBIF backbone does not treat marmoreus as a synonym of tessulatus. Several other sources here (MEXT, ATCC, Park, Jeong, Lai) use marmoreus. Also, the dataset was modified 2026-12-25, after the 2023 interpretation date the source records, so a fresh read may differ.",
+    "peer_reviewed is false because this is a taxonomy database record."
+  ]
+}

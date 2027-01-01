@@ -1,0 +1,13 @@
+{
+  "reader": "verifier (fresh final reading of facts and set records, Claude, 2027-01-01); set rows read blind by an earlier verifier",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11683219/fullTextXML",
+  "sets": {},
+  "facts": {
+    "chin-2025/sojae-aroma": {
+      "found": true,
+      "value": "Cooked soybeans fermented with A. sojae (ATCC 42251) for 72 h had mushroom-like and earthy odours, attributed to 1-octen-3-ol. Volatiles by headspace SPME GC-MS; no human panel.",
+      "quote": "Fungi-fermented samples, such as those with AS and PN, exhibited mushroom-like and earthy odours due to the formation of 1-octen-3-ol from linoleic acid oxygenation.",
+      "agrees": true
+    }
+  }
+}

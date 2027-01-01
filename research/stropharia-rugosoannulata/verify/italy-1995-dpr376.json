@@ -1,0 +1,33 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.ccpb.it/wp-content/uploads/documenti/DPR_1995_07_14_-_376.pdf",
+  "sets": {},
+  "facts": {
+    "italy-1995-dpr376/fresh": {
+      "found": true,
+      "value": "Listed among the species of fresh wild and cultivated fungi whose sale is permitted.",
+      "quote": "E' consentita la commercializzazione delle specie di funghi freschi spontanei e coltivati, elencate all'allegato I. | 49) Stropharia rugosoannulata.",
+      "record": {
+        "jurisdiction": "Italy",
+        "identifier": "D.P.R. 14 luglio 1995, n. 376, art. 4(1), Allegato I no. 49",
+        "date": "14/07/1995 (Gazzetta Ufficiale n. 212, 11/09/1995)",
+        "outcome_words": "E' consentita la commercializzazione delle specie di funghi freschi spontanei e coltivati, elencate all'allegato I. | 49) Stropharia rugosoannulata.",
+        "strain_or_product": "Stropharia rugosoannulata; no strain stated"
+      },
+      "agrees": true
+    },
+    "italy-1995-dpr376/preserved": {
+      "found": true,
+      "value": "Listed among the species that may be preserved in oil, vinegar or brine, frozen, deep-frozen or otherwise prepared.",
+      "quote": "I funghi delle specie elencate nell'allegato II possono essere conservati sott'olio, sott'aceto, in salamoia, congelati, surgelati o altrimenti preparati. | 39) Stropharia rugosoannulata.",
+      "record": {
+        "jurisdiction": "Italy",
+        "identifier": "D.P.R. 14 luglio 1995, n. 376, art. 9(1), Allegato II no. 39",
+        "date": "14/07/1995 (Gazzetta Ufficiale n. 212, 11/09/1995)",
+        "outcome_words": "I funghi delle specie elencate nell'allegato II possono essere conservati sott'olio, sott'aceto, in salamoia, congelati, surgelati o altrimenti preparati. | 39) Stropharia rugosoannulata.",
+        "strain_or_product": "Stropharia rugosoannulata; no strain stated"
+      },
+      "agrees": true
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "reader": "verifier (blind second reading)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13235474/fullTextXML",
+  "sets": {
+    "liu-2026-cooking/composition": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Grifola frondosa harvested from Xi'an Baisite Biotechnology Co., Ltd. in 2024; strain not stated",
+        "protein_method": "Kjeldahl, AOAC 978.04",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "carbohydrate": {
+          "value": 70.4,
+          "unit": "%",
+          "quote": "The main chemical components of the raw materials are: carbohydrate 70.4%, crude protein 18.6%, crude fat 4.5%, crude ash 6.5%. The final results of all components are expressed on a dry weight basis."
+        },
+        "protein": {
+          "value": 18.6,
+          "unit": "%",
+          "quote": "The main chemical components of the raw materials are: carbohydrate 70.4%, crude protein 18.6%, crude fat 4.5%, crude ash 6.5%. The final results of all components are expressed on a dry weight basis."
+        },
+        "fat": {
+          "value": 4.5,
+          "unit": "%",
+          "quote": "The main chemical components of the raw materials are: carbohydrate 70.4%, crude protein 18.6%, crude fat 4.5%, crude ash 6.5%. The final results of all components are expressed on a dry weight basis."
+        },
+        "ash": {
+          "value": 6.5,
+          "unit": "%",
+          "quote": "The main chemical components of the raw materials are: carbohydrate 70.4%, crude protein 18.6%, crude fat 4.5%, crude ash 6.5%. The final results of all components are expressed on a dry weight basis."
+        }
+      }
+    }
+  },
+  "facts": {
+    "liu-2026-cooking/octenol": {
+      "found": true,
+      "value": "1-Octen-3-ol has a strong mushroom and grassy odour and was the highest of the detected alcohols in the uncooked sample, which had been soaked in water at 50 °C; measured by HS-SPME-GC–MS",
+      "quote": "Among the detected alcohols, 1-octen-3-ol, responsible for a strong mushroom and grassy odor, was a major contributor to mushroom aroma (Hiraide et al., 2004). In uncooked sample, the content of 1-octen-3-ol was the highest among the detected alcohols, at 1343.8 μg/kg, indicating it was the predominant alcohol in Grifola frondosa.",
+      "record": {
+        "material": "uncooked fruiting body, soaked in warm water",
+        "method": "HS-SPME-GC–MS"
+      },
+      "agrees": true
+    }
+  }
+}

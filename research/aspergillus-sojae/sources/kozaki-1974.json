@@ -1,0 +1,163 @@
+{
+  "source": {
+    "id": "kozaki-1974",
+    "kind": "journal",
+    "authors": "Kozaki M, Kitahara K",
+    "year": 1974,
+    "title": "Content of Fungal Body in Soy Koji",
+    "venue": "Nippon Shokuhin Kogyo Gakkaishi 21(1): 38-41",
+    "doi": "10.3136/nskkk1962.21.38",
+    "url": "https://doi.org/10.3136/nskkk1962.21.38",
+    "access": "full_text",
+    "read_at": "https://www.jstage.jst.go.jp/article/nskkk1962/21/1/21_1_38/_pdf",
+    "funding": null
+  },
+  "sets": [
+    {
+      "id": "kozaki-1974/fungal-mat",
+      "kind": "composition",
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "locator": "Table 1, column \"Fungal mat (%)\"",
+      "record": {
+        "strain_or_product": "Aspergillus sojae for soy sauce brewing, kept at Tokyo University of Agriculture; strain number not stated; surface mat with spores, one week at 28 °C on a filtered extract of soy sauce koji, washed and dried at 105 °C",
+        "protein_method": "Kjeldahl",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": [
+        {
+          "key": "protein",
+          "value": 28.5,
+          "unit": "%",
+          "quote": "Crude protein 44.1 11.9 37.2 28.5"
+        }
+      ]
+    },
+    {
+      "id": "kozaki-1974/soy-koji",
+      "kind": "composition",
+      "material": "test_product",
+      "basis": "dry_weight",
+      "locator": "Table 1, column \"Soy koji (%)\"",
+      "record": {
+        "strain_or_product": "Soy sauce koji, equal weights of defatted soybean and wheat grown with A. sojae for 3 days",
+        "protein_method": "Kjeldahl",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": [
+        {
+          "key": "protein",
+          "value": 37.2,
+          "unit": "%",
+          "quote": "Crude protein 44.1 11.9 37.2 28.5"
+        }
+      ]
+    },
+    {
+      "id": "kozaki-1974/mat-amino-acids",
+      "kind": "amino_acids",
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "locator": "Table 2, column \"Fungal mat\"; drying is in the methods, p. 39",
+      "record": {
+        "strain_or_product": "Aspergillus sojae for soy sauce brewing, kept at Tokyo University of Agriculture; strain number not stated; surface mat with spores, washed and dried at 105 °C",
+        "hydrolysis_method": "3 N HCl, 30 volumes, 120 °C for 10 h; measured by microbiological assay"
+      },
+      "rows": [
+        {
+          "key": "lysine",
+          "value": 17.8,
+          "unit": "mg/g",
+          "quote": "lysine 41.0 3.8 27.5 17.8"
+        },
+        {
+          "key": "arginine",
+          "value": 13.9,
+          "unit": "mg/g",
+          "quote": "arginine 38.8 5.4 25.0 13.9"
+        },
+        {
+          "key": "aspartic_acid",
+          "value": 23.4,
+          "unit": "mg/g",
+          "quote": "asp. acid 56.5 5.9 39.9 23.4"
+        },
+        {
+          "key": "threonine",
+          "value": 19.6,
+          "unit": "mg/g",
+          "quote": "threonine 27.0 4.4 22.7 19.6"
+        },
+        {
+          "key": "serine",
+          "value": 20.9,
+          "unit": "mg/g",
+          "quote": "serine 38.8 5.8 37.0 20.9"
+        },
+        {
+          "key": "glutamic_acid",
+          "value": 46.0,
+          "unit": "mg/g",
+          "quote": "glu. acid 110.8 27.9 100.0 46.0"
+        },
+        {
+          "key": "valine",
+          "value": 10.4,
+          "unit": "mg/g",
+          "quote": "valine 27.7 5.8 24.1 10.4"
+        },
+        {
+          "key": "methionine",
+          "value": 5.3,
+          "unit": "mg/g",
+          "quote": "methionine 10.0 1.9 8.8 5.3"
+        },
+        {
+          "key": "isoleucine",
+          "value": 13.3,
+          "unit": "mg/g",
+          "quote": "isoleucine 31.4 5.0 26.4 13.3"
+        },
+        {
+          "key": "leucine",
+          "value": 17.7,
+          "unit": "mg/g",
+          "quote": "leucine 41.5 7.8 36.8 17.7"
+        },
+        {
+          "key": "phenylalanine",
+          "value": 8.5,
+          "unit": "mg/g",
+          "quote": "phenylalanine 25.0 5.1 21.3 8.5"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "kozaki-1974/share",
+      "field": "production",
+      "value": "In soy sauce koji made with A. sojae, the fungus itself was worked out to be 12.6% of the koji after 3 days, 16.6% after 4 days and 27.8% after 10 days",
+      "record": {
+        "form": "soy sauce koji (defatted soybean and wheat)",
+        "process": "solid-state culture at 28 °C; fungal share calculated from glucosamine"
+      },
+      "quote": "Table 5. Content of Fungal body (per cent) in Soy koji (wt. of fungal body/koji)×100 3 days koji 12.6 4 days koji 16.6 6 days koji 20.7 10 days koji 27.8",
+      "locator": "Table 5"
+    }
+  ],
+  "rejected": [
+    {
+      "what": "Total sugar 12.1% and reducing sugar 1.5% of the fungal mat",
+      "why": "Sugar after hydrolysis, calculated as glucose. It fits no key: it is neither free sugars nor total carbohydrate."
+    },
+    {
+      "what": "Glucosamine, 9.9% of the fungal mat",
+      "why": "No key for glucosamine, and it is not the same as chitin."
+    },
+    {
+      "what": "Amino acids of the soy koji (Table 2)",
+      "why": "The table gives mg/g and does not say whether the koji was dried."
+    }
+  ]
+}

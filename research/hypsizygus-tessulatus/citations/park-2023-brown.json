@@ -1,0 +1,16 @@
+{
+  "id": "park-2023-brown",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": true,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Crossref record for the DOI matches the source record on title, first author, year and author count; no update-to or updated-by in the record, and https://api.crossref.org/works?filter=updates:<doi> returns 0 works, so Crossref records no retraction, correction or concern. Crossref issued date 2023-06-30; Journal of the Korean Society of Food Science and Nutrition 52(6): 584-597; first author Park Jae-Seok. Crossref assertions record received 2023-02-16, revised 2023-05-23, accepted 2023-05-23.",
+    "Peer review: the journal site publishes a Peer Review Policy (https://www.e-jkfn.org/content/policy/peer_review_policy.html): \"Peer review is used to help ensure the highest possible quality in published manuscripts. Scientists with expertise in the subject matter will evaluate the manuscript...\". The article page at https://www.e-jkfn.org/journal/view.html?doi=10.3746/jkfn.2023.52.6.584 (the read_at URL) loads with HTTP 200 and shows the same policy menu and the dates above."
+  ]
+}

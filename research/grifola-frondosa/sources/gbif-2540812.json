@@ -1,0 +1,27 @@
+{
+ "source": {
+  "id": "gbif-2540812",
+  "kind": "taxonomy_db",
+  "authors": "GBIF Secretariat",
+  "year": 2023,
+  "title": "Grifola albicans Imazeki, GBIF Backbone Taxonomy",
+  "venue": "GBIF species record 2540812, interpreted 2023-08-22",
+  "doi": null,
+  "url": "https://www.gbif.org/species/2540812",
+  "access": "full_text",
+  "read_at": "https://api.gbif.org/v1/species/2540812",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "gbif-2540812/synonym",
+   "field": "synonym",
+   "value": "Grifola albicans Imazeki",
+   "record": {},
+   "quote": "\"accepted\":\"Grifola frondosa (Dicks.) Gray\",\"scientificName\":\"Grifola albicans Imazeki\"",
+   "locator": "Fields scientificName, accepted and taxonomicStatus"
+  }
+ ],
+ "rejected": []
+}

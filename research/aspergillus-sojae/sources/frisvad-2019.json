@@ -1,0 +1,72 @@
+{
+  "source": {
+    "id": "frisvad-2019",
+    "kind": "journal",
+    "authors": "Frisvad JC, Hubka V, Ezekiel CN, Hong SB, Nováková A, Chen AJ, Arzanlou M, Larsen TO, Sklenář F, Mahakarnchanakul W, Samson RA, Houbraken J",
+    "year": 2019,
+    "title": "Taxonomy of Aspergillus section Flavi and their production of aflatoxins, ochratoxins and other mycotoxins",
+    "venue": "Studies in Mycology 93: 1-63",
+    "doi": "10.1016/j.simyco.2018.06.001",
+    "url": "https://doi.org/10.1016/j.simyco.2018.06.001",
+    "access": "full_text",
+    "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6080641/fullTextXML",
+    "funding": "CAMS Innovation Fund for Medical Sciences and other Chinese grants, the Czech BIOCEV project, Novo Nordisk Foundation, Agilent, and others"
+  },
+  "sets": [],
+  "facts": [
+    {
+      "id": "frisvad-2019/sojae-name",
+      "field": "accepted_name",
+      "value": "Aspergillus sojae",
+      "record": {
+        "authority": "Sakag. & K. Yamada, J. Agric. Chem. Soc. Japan 20: 72. 1944"
+      },
+      "quote": "Aspergillus sojae Sakag. & K. Yamada, J. Agric. Chem. Soc. Japan 20: 72. 1944. [MB102834].",
+      "locator": "List of accepted species, entry Aspergillus sojae"
+    },
+    {
+      "id": "frisvad-2019/sojae-synonym",
+      "field": "synonym",
+      "value": "Aspergillus flavus subsp. parasiticus var. sojae",
+      "record": {},
+      "quote": "Synonym: Aspergillus flavus subsp. parasiticus var. sojae (Sakag. & K. Yamada ex Murak.) Kurtzman, M.J. Smiley, Robnett & Wicklow, Mycologia 78: 958. 1986.",
+      "locator": "List of accepted species, entry Aspergillus sojae"
+    },
+    {
+      "id": "frisvad-2019/sojae-domesticated",
+      "field": "lineage",
+      "value": "Flavi",
+      "record": {
+        "rank": "section"
+      },
+      "quote": "Aspergillus section Flavi is the only section in Aspergillus where domesticated species have been accepted as valid species. … Aspergillus sojae is the domesticated form of A. parasiticus, but these two species are morphologically and chemically very similar.",
+      "locator": "Discussion, paragraph on domesticated species"
+    },
+    {
+      "id": "frisvad-2019/sojae-toxins",
+      "field": "safety_note",
+      "value": "Does not produce aflatoxins, though one strain produced versicolorin, an aflatoxin precursor",
+      "record": {
+        "material": "cultures"
+      },
+      "quote": "Even though A. sojae does not produce aflatoxins, one strain was found to produce versicolorin, which is an aflatoxin precursor.",
+      "locator": "Discussion, paragraph on domesticated species"
+    },
+    {
+      "id": "frisvad-2019/sojae-identity",
+      "field": "safety_note",
+      "value": "The recommended DNA test cannot tell it from its wild form, A. parasiticus; a strain is told apart first by not making aflatoxins, then by where it came from",
+      "record": {
+        "material": "cultures"
+      },
+      "quote": "Partial calmodulin gene sequencing, the recommended method for identification of Aspergilli, can’t differentiate these domesticated forms from their wild types. Differentiation between A. oryzae/A. sojae and A. flavus/A. parasiticus is first of all based on the inability of the domesticated forms to produce aflatoxins. The second character for identification is the origin of the strain.",
+      "locator": "Introduction to the list of accepted species"
+    }
+  ],
+  "rejected": [
+    {
+      "what": "Kojic acid and other metabolites in Table 3",
+      "why": "Lists what the species or single strains can make in culture, with no amounts in food."
+    }
+  ]
+}

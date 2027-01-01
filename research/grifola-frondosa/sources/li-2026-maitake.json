@@ -1,0 +1,462 @@
+{
+ "source": {
+  "id": "li-2026-maitake",
+  "kind": "journal",
+  "authors": "Li Y, Wang K, Yi C, Mao Y, Wang Z, Fan X, Zhuang Y, Sun L",
+  "year": 2026,
+  "title": "Nutritional and Flavor Evaluation of a New Cultivar of Grifola frondosa and Physicochemical Characterization of Its Polysaccharides",
+  "venue": "Foods",
+  "doi": "10.3390/foods15224080",
+  "url": "https://doi.org/10.3390/foods15224080",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13804557/fullTextXML",
+  "funding": "Major Science and Technology Special Program of Yunnan Province (202602AE090062)"
+ },
+ "sets": [
+  {
+   "id": "li-2026-maitake/composition",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 1, row 'Maitake', columns in g/100 g DW",
+   "record": {
+    "strain_or_product": "New maitake cultivar from Yunnan, bought at a mushroom market in Kunming, August 2025",
+    "protein_method": "Kjeldahl, GB 5009.5–2025",
+    "nitrogen_factor": "6.25"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 28.34,
+     "unit": "g/100 g",
+     "sd": 0.35,
+     "quote": "Maitake | 90.15 ± 0.83 ^a | 28.34 ± 0.35 ^a | 7.22 ± 0.10 ^a | 7.40 ± 0.12 ^b | 34.68 ± 3.67 ^a | 10.74 ± 0.42 ^a | 0.38 ± 0.02 ^b |"
+    },
+    {
+     "key": "ash",
+     "value": 7.22,
+     "unit": "g/100 g",
+     "sd": 0.1,
+     "quote": "Maitake | 90.15 ± 0.83 ^a | 28.34 ± 0.35 ^a | 7.22 ± 0.10 ^a | 7.40 ± 0.12 ^b | 34.68 ± 3.67 ^a | 10.74 ± 0.42 ^a | 0.38 ± 0.02 ^b |"
+    },
+    {
+     "key": "fat",
+     "value": 7.4,
+     "unit": "g/100 g",
+     "sd": 0.12,
+     "quote": "Maitake | 90.15 ± 0.83 ^a | 28.34 ± 0.35 ^a | 7.22 ± 0.10 ^a | 7.40 ± 0.12 ^b | 34.68 ± 3.67 ^a | 10.74 ± 0.42 ^a | 0.38 ± 0.02 ^b |"
+    },
+    {
+     "key": "fibre",
+     "value": 34.68,
+     "unit": "g/100 g",
+     "sd": 3.67,
+     "quote": "Maitake | 90.15 ± 0.83 ^a | 28.34 ± 0.35 ^a | 7.22 ± 0.10 ^a | 7.40 ± 0.12 ^b | 34.68 ± 3.67 ^a | 10.74 ± 0.42 ^a | 0.38 ± 0.02 ^b |"
+    }
+   ]
+  },
+  {
+   "id": "li-2026-maitake/minerals",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 4",
+   "record": {
+    "strain_or_product": "New maitake cultivar from Yunnan, bought at a mushroom market in Kunming, August 2025",
+    "protein_method": "Kjeldahl, GB 5009.5–2025",
+    "nitrogen_factor": "6.25"
+   },
+   "rows": [
+    {
+     "key": "potassium",
+     "value": 38652.0,
+     "unit": "mg/kg",
+     "sd": 117.38,
+     "quote": "K | 38,652.00 ± 117.38 | Na | 83.05 ± 7.28 | Ca | 69.50 ± 0.57 |"
+    },
+    {
+     "key": "sodium",
+     "value": 83.05,
+     "unit": "mg/kg",
+     "sd": 7.28,
+     "quote": "K | 38,652.00 ± 117.38 | Na | 83.05 ± 7.28 | Ca | 69.50 ± 0.57 |"
+    },
+    {
+     "key": "calcium",
+     "value": 69.5,
+     "unit": "mg/kg",
+     "sd": 0.57,
+     "quote": "K | 38,652.00 ± 117.38 | Na | 83.05 ± 7.28 | Ca | 69.50 ± 0.57 |"
+    },
+    {
+     "key": "magnesium",
+     "value": 1246.5,
+     "unit": "mg/kg",
+     "sd": 6.36,
+     "quote": "Mg | 1246.50 ± 6.36 | Cu | 80.15 ± 0.64 | Mn | 10.15 ± 0.07 |"
+    },
+    {
+     "key": "zinc",
+     "value": 128.0,
+     "unit": "mg/kg",
+     "sd": 1.41,
+     "quote": "Zn | 128.00 ± 1.41 | Fe | 76.15 ± 0.07 | Se | 0.11 ± 0.01 |"
+    },
+    {
+     "key": "iron",
+     "value": 76.15,
+     "unit": "mg/kg",
+     "sd": 0.07,
+     "quote": "Zn | 128.00 ± 1.41 | Fe | 76.15 ± 0.07 | Se | 0.11 ± 0.01 |"
+    }
+   ]
+  },
+  {
+   "id": "li-2026-maitake/amino-acids",
+   "kind": "amino_acids",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 2",
+   "record": {
+    "strain_or_product": "New maitake cultivar from Yunnan, bought at a mushroom market in Kunming, August 2025",
+    "hydrolysis_method": "6 mol/L HCl at 110 °C for 22 h; tryptophan separately by alkaline hydrolysis"
+   },
+   "rows": [
+    {
+     "key": "glutamic_acid",
+     "value": 3.39,
+     "unit": "g/100 g",
+     "sd": 0.01,
+     "quote": "Glutamic acid | 3.39 ± 0.01 | Arginine | 1.4 ± 0.04 | Phenylalanine | 1.04 ± 0.01 | Total Amino Acids (TAA) | 25.25 ± 0.01 |"
+    },
+    {
+     "key": "methionine",
+     "value": 2.35,
+     "unit": "g/100 g",
+     "sd": 0.03,
+     "quote": "Methionine | 2.35 ± 0.03 | Valine | 1.38 ± 0.01 | Isoleucine | 0.98 ± 0.02 | Essential Amino Acids (EAA) | 10.54 ± 0.01 |"
+    },
+    {
+     "key": "aspartic_acid",
+     "value": 2.23,
+     "unit": "g/100 g",
+     "sd": 0.04,
+     "quote": "Aspartic acid | 2.23 ± 0.04 | Serine | 1.36 ± 0.01 | Tyrosine | 0.78 ± 0.01 | Non-Essential Amino Acids (NEAA) | 14.72 ± 0.02 |"
+    },
+    {
+     "key": "proline",
+     "value": 2.02,
+     "unit": "g/100 g",
+     "sd": 0.04,
+     "quote": "Proline | 2.02 ± 0.04 | Alanine | 1.36 ± 0.01 | Histidine | 0.59 ± 0.01 | EAA/NEAA | 0.72 |"
+    },
+    {
+     "key": "leucine",
+     "value": 1.73,
+     "unit": "g/100 g",
+     "sd": 0.01,
+     "quote": "Leucine | 1.73 ± 0.01 | Glycine | 1.27 ± 0.01 | Cysteine | 0.33 ± 0.07 | Taste-Active Amino Acids (TAAA) | 12.87 ± 0.01 |"
+    },
+    {
+     "key": "lysine",
+     "value": 1.47,
+     "unit": "g/100 g",
+     "sd": 0.02,
+     "quote": "Lysine | 1.47 ± 0.02 | Threonine | 1.25 ± 0.03 | Tryptophan | 0.34 ± 0.03 |"
+    },
+    {
+     "key": "arginine",
+     "value": 1.4,
+     "unit": "g/100 g",
+     "sd": 0.04,
+     "quote": "Glutamic acid | 3.39 ± 0.01 | Arginine | 1.4 ± 0.04 | Phenylalanine | 1.04 ± 0.01 | Total Amino Acids (TAA) | 25.25 ± 0.01 |"
+    },
+    {
+     "key": "valine",
+     "value": 1.38,
+     "unit": "g/100 g",
+     "sd": 0.01,
+     "quote": "Methionine | 2.35 ± 0.03 | Valine | 1.38 ± 0.01 | Isoleucine | 0.98 ± 0.02 | Essential Amino Acids (EAA) | 10.54 ± 0.01 |"
+    },
+    {
+     "key": "serine",
+     "value": 1.36,
+     "unit": "g/100 g",
+     "sd": 0.01,
+     "quote": "Aspartic acid | 2.23 ± 0.04 | Serine | 1.36 ± 0.01 | Tyrosine | 0.78 ± 0.01 | Non-Essential Amino Acids (NEAA) | 14.72 ± 0.02 |"
+    },
+    {
+     "key": "alanine",
+     "value": 1.36,
+     "unit": "g/100 g",
+     "sd": 0.01,
+     "quote": "Proline | 2.02 ± 0.04 | Alanine | 1.36 ± 0.01 | Histidine | 0.59 ± 0.01 | EAA/NEAA | 0.72 |"
+    },
+    {
+     "key": "glycine",
+     "value": 1.27,
+     "unit": "g/100 g",
+     "sd": 0.01,
+     "quote": "Leucine | 1.73 ± 0.01 | Glycine | 1.27 ± 0.01 | Cysteine | 0.33 ± 0.07 | Taste-Active Amino Acids (TAAA) | 12.87 ± 0.01 |"
+    },
+    {
+     "key": "threonine",
+     "value": 1.25,
+     "unit": "g/100 g",
+     "sd": 0.03,
+     "quote": "Lysine | 1.47 ± 0.02 | Threonine | 1.25 ± 0.03 | Tryptophan | 0.34 ± 0.03 |"
+    },
+    {
+     "key": "phenylalanine",
+     "value": 1.04,
+     "unit": "g/100 g",
+     "sd": 0.01,
+     "quote": "Glutamic acid | 3.39 ± 0.01 | Arginine | 1.4 ± 0.04 | Phenylalanine | 1.04 ± 0.01 | Total Amino Acids (TAA) | 25.25 ± 0.01 |"
+    },
+    {
+     "key": "isoleucine",
+     "value": 0.98,
+     "unit": "g/100 g",
+     "sd": 0.02,
+     "quote": "Methionine | 2.35 ± 0.03 | Valine | 1.38 ± 0.01 | Isoleucine | 0.98 ± 0.02 | Essential Amino Acids (EAA) | 10.54 ± 0.01 |"
+    },
+    {
+     "key": "tyrosine",
+     "value": 0.78,
+     "unit": "g/100 g",
+     "sd": 0.01,
+     "quote": "Aspartic acid | 2.23 ± 0.04 | Serine | 1.36 ± 0.01 | Tyrosine | 0.78 ± 0.01 | Non-Essential Amino Acids (NEAA) | 14.72 ± 0.02 |"
+    },
+    {
+     "key": "histidine",
+     "value": 0.59,
+     "unit": "g/100 g",
+     "sd": 0.01,
+     "quote": "Proline | 2.02 ± 0.04 | Alanine | 1.36 ± 0.01 | Histidine | 0.59 ± 0.01 | EAA/NEAA | 0.72 |"
+    },
+    {
+     "key": "cysteine",
+     "value": 0.33,
+     "unit": "g/100 g",
+     "sd": 0.07,
+     "quote": "Leucine | 1.73 ± 0.01 | Glycine | 1.27 ± 0.01 | Cysteine | 0.33 ± 0.07 | Taste-Active Amino Acids (TAAA) | 12.87 ± 0.01 |"
+    },
+    {
+     "key": "tryptophan",
+     "value": 0.34,
+     "unit": "g/100 g",
+     "sd": 0.03,
+     "quote": "Lysine | 1.47 ± 0.02 | Threonine | 1.25 ± 0.03 | Tryptophan | 0.34 ± 0.03 |"
+    },
+    {
+     "key": "total",
+     "value": 25.25,
+     "unit": "g/100 g",
+     "sd": 0.01,
+     "quote": "Glutamic acid | 3.39 ± 0.01 | Arginine | 1.4 ± 0.04 | Phenylalanine | 1.04 ± 0.01 | Total Amino Acids (TAA) | 25.25 ± 0.01 |"
+    },
+    {
+     "key": "total_essential",
+     "value": 10.54,
+     "unit": "g/100 g",
+     "sd": 0.01,
+     "quote": "Methionine | 2.35 ± 0.03 | Valine | 1.38 ± 0.01 | Isoleucine | 0.98 ± 0.02 | Essential Amino Acids (EAA) | 10.54 ± 0.01 |"
+    }
+   ]
+  },
+  {
+   "id": "li-2026-maitake/protein-quality",
+   "kind": "protein_quality",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 3, column 'Based on FAO/WHO Reference Pattern'; the amino acid score is the lowest one, isoleucine",
+   "record": {
+    "strain_or_product": "New maitake cultivar from Yunnan, bought at a mushroom market in Kunming, August 2025",
+    "reference_pattern": "FAO/WHO adult pattern",
+    "age_group": "adults",
+    "digestibility_method": "none; worked out from amino acids only",
+    "subjects": "none",
+    "funding": "Major Science and Technology Special Program of Yunnan Province"
+   },
+   "rows": [
+    {
+     "key": "amino_acid_score",
+     "value": 0.86,
+     "unit": "ratio",
+     "quote": "Isoleucine | 0.86 | 0.64 |"
+    },
+    {
+     "key": "essential_amino_acid_index",
+     "value": 114.5,
+     "unit": "%",
+     "quote": "Essential amino acid index (EAAI, %) | 114.50 | 82.40 |"
+    }
+   ]
+  },
+  {
+   "id": "li-2026-maitake/free-amino-acids",
+   "kind": "taste_compounds",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 5",
+   "record": {
+    "method": "amino acid analyser after extraction with 5% trichloroacetic acid"
+   },
+   "rows": [
+    {
+     "key": "free_glutamic_acid",
+     "value": 296.89,
+     "unit": "mg/100 g",
+     "sd": 8.06,
+     "quote": "Glutamic acid | 296.89 ± 8.06 | Phenylalanine | 55.36 ± 0.06 |"
+    },
+    {
+     "key": "free_aspartic_acid",
+     "value": 100.83,
+     "unit": "mg/100 g",
+     "sd": 0.1,
+     "quote": "Aspartic acid | 100.83 ± 0.10 | Others | 1296.92 ± 4.84 |"
+    },
+    {
+     "key": "free_lysine",
+     "value": 9.39,
+     "unit": "mg/100 g",
+     "sd": 0.15,
+     "quote": "Lysine | 9.39 ± 0.15 | Ornithine | 325.54 ± 7.83 |"
+    },
+    {
+     "key": "free_serine",
+     "value": 90.05,
+     "unit": "mg/100 g",
+     "sd": 0.21,
+     "quote": "Serine | 90.05 ± 0.21 | 1-Methylhistidine | 87.77 ± 0.60 |"
+    },
+    {
+     "key": "free_glycine",
+     "value": 69.72,
+     "unit": "mg/100 g",
+     "sd": 0.25,
+     "quote": "Glycine | 69.72 ± 0.25 | Phosphoserine | 76.38 ± 0.31 |"
+    },
+    {
+     "key": "free_threonine",
+     "value": 60.86,
+     "unit": "mg/100 g",
+     "sd": 0.33,
+     "quote": "Threonine | 60.86 ± 0.33 | Cystathionine | 70.77 ± 0.32 |"
+    },
+    {
+     "key": "free_alanine",
+     "value": 58.72,
+     "unit": "mg/100 g",
+     "sd": 0.11,
+     "quote": "Alanine | 58.72 ± 0.11 | Hydroxyproline | 67.61 ± 0.55 |"
+    },
+    {
+     "key": "free_proline",
+     "value": 57.75,
+     "unit": "mg/100 g",
+     "sd": 0.36,
+     "quote": "Proline | 57.75 ± 0.36 | Ethanolamine | 39.89 ± 0.30 |"
+    },
+    {
+     "key": "free_histidine",
+     "value": 43.18,
+     "unit": "mg/100 g",
+     "sd": 1.16,
+     "quote": "Histidine | 43.18 ± 1.16 | α-Aminoadipic acid | 32.82 ± 0.25 |"
+    },
+    {
+     "key": "free_arginine",
+     "value": 121.37,
+     "unit": "mg/100 g",
+     "sd": 1.32,
+     "quote": "Arginine | 121.37 ± 1.32 | γ-Aminobutyric acid  | 19.84 ± 0.37 |"
+    },
+    {
+     "key": "free_valine",
+     "value": 66.56,
+     "unit": "mg/100 g",
+     "sd": 0.62,
+     "quote": "Valine | 66.56 ± 0.62 | β-Alanine | 15.48 ± 0.17 |"
+    },
+    {
+     "key": "free_isoleucine",
+     "value": 50.52,
+     "unit": "mg/100 g",
+     "sd": 0.68,
+     "quote": "Isoleucine | 50.52 ± 0.68 | α-Aminobutyric acid | 9.22 ± 0.12 |"
+    },
+    {
+     "key": "free_leucine",
+     "value": 49.99,
+     "unit": "mg/100 g",
+     "sd": 0.16,
+     "quote": "Leucine | 49.99 ± 0.16 | Citrulline | 7.63 ± 0.10 |"
+    },
+    {
+     "key": "free_methionine",
+     "value": 17.98,
+     "unit": "mg/100 g",
+     "sd": 0.16,
+     "quote": "Methionine | 17.98 ± 0.16 | β-Aminobutyric acid | 6.94 ± 0.08 |"
+    },
+    {
+     "key": "free_cysteine",
+     "value": 84.97,
+     "unit": "mg/100 g",
+     "sd": 0.1,
+     "quote": "Cysteine | 84.97 ± 0.10 | Total free amino acids | 2612.52 ± 8.85 |"
+    },
+    {
+     "key": "free_tyrosine",
+     "value": 81.46,
+     "unit": "mg/100 g",
+     "sd": 0.06,
+     "quote": "Umami amino acids | 407.00 ± 8.49 | Tyrosine | 81.46 ± 0.06 |"
+    },
+    {
+     "key": "free_phenylalanine",
+     "value": 55.36,
+     "unit": "mg/100 g",
+     "sd": 0.06,
+     "quote": "Glutamic acid | 296.89 ± 8.06 | Phenylalanine | 55.36 ± 0.06 |"
+    },
+    {
+     "key": "total_free_amino_acids",
+     "value": 2612.52,
+     "unit": "mg/100 g",
+     "sd": 8.85,
+     "quote": "Cysteine | 84.97 ± 0.10 | Total free amino acids | 2612.52 ± 8.85 |"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "li-2026-maitake/limiting",
+   "field": "limiting_amino_acid",
+   "value": "Isoleucine",
+   "record": {
+    "reference_pattern": "FAO/WHO adult pattern",
+    "material": "fruiting_body"
+   },
+   "quote": "Isoleucine had the lowest AAS value and was therefore identified as the primary limiting amino acid.",
+   "locator": "Section 3.4.2 and Table 3"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Biological value 113.10%",
+   "why": "Worked out from the amino acid index by a formula, not measured in people or animals."
+  },
+  {
+   "what": "Diameter 8.38 cm and height 4.03 cm",
+   "why": "They describe a whole compact fruiting body of an unusual cultivar, not one cap."
+  },
+  {
+   "what": "Electronic nose and tongue",
+   "why": "Sensor signals, not tasting."
+  }
+ ]
+}

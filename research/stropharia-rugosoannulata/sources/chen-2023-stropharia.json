@@ -1,0 +1,335 @@
+{
+ "source": {
+  "id": "chen-2023-stropharia",
+  "kind": "journal",
+  "authors": "Chen W, Li W, Wu D, Zhang Z, Chen H, Li Z, Wang C, Yang Y",
+  "year": 2023,
+  "title": "Comprehensive Analysis and Evaluation of Flavor Quality of Dried Stropharia rugosoannulata Based on Component Profile Data (基于成分轮廓数据的大球盖菇干制风味品质综合分析评价)",
+  "venue": "Food Science (食品科学) 44(6), 311-319",
+  "doi": "10.7506/spkx1002-6630-20220513-174",
+  "url": "https://doi.org/10.7506/spkx1002-6630-20220513-174",
+  "access": "full_text",
+  "read_at": "https://www.sciopen.com/local/article_pdf/10.7506/spkx1002-6630-20220513-174.pdf",
+  "funding": "上海市科技兴农重点攻关项目（2020-02-08-00-12-F01484）；上海市青年科技启明星计划项目（20QB1400900）"
+ },
+ "sets": [
+  {
+   "id": "chen-2023-stropharia/fresh-panel",
+   "kind": "sensory_panel",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Section 2.3, sample 鲜品; panel, scale and preparation in section 1.3.3 and Table 1. Use the key overall_score",
+   "record": {
+    "preparation": "fresh; aroma judged on 1.0 g in 5 mL water, taste on 2.0 g boiled in 100 mL water for 10 min and cooled",
+    "panel_size": "10",
+    "panel_type": "trained assessors with a background in edible fungi research, samples coded at random",
+    "scale_min": "not stated for the overall score; aroma and taste were each scored from 1",
+    "scale_max": "not stated for the overall score; aroma and taste were each scored up to 5",
+    "scale_words": "1: no aroma, off-odour; no umami and poor taste. 5: strong aroma, no off-odour; strong umami and good taste",
+    "comparison_samples": "fresh, hot-air dried, freeze dried, microwave dried and naturally dried"
+   },
+   "rows": [
+    {
+     "key": "overall_score",
+     "value": 4.3,
+     "unit": "score",
+     "sd": 0.67,
+     "quote": "序 VFD（ 6.30±0.94）＞HAD（ 6.20±1.03）＞ ND（ 4.50±0.71）＞鲜品（4.30±0.67）＞MWD （3.30±0.95）"
+    }
+   ]
+  },
+  {
+   "id": "chen-2023-stropharia/fresh-umami",
+   "kind": "taste_compounds",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 4, last row (EUC), column 鲜品; definition and basis in section 1.3.4. Use the key equivalent_umami_concentration",
+   "record": {
+    "strain_or_product": "Qiugaigu No. 5 (球盖菇5号), fresh",
+    "method": "calculated from umami free amino acids and 5'-nucleotides, as g of MSG per 100 g of dry sample; not a taste test"
+   },
+   "rows": [
+    {
+     "key": "equivalent_umami_concentration",
+     "value": 402.26,
+     "unit": "g/100 g",
+     "sd": 40.21,
+     "quote": "EUC值/（g/100 g） 402.26±40.21c 490.92±40.32b 550.91±49.21a 394.21±33.5c 237.70±59.11d"
+    }
+   ]
+  },
+  {
+   "id": "chen-2023-stropharia/hot-air-panel",
+   "kind": "sensory_panel",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Section 2.3, sample HAD; panel, scale and preparation in section 1.3.3 and Table 1. Use the key overall_score",
+   "record": {
+    "preparation": "hot-air dried at 50 °C, below 10% water; aroma judged on 1.0 g in 5 mL water, taste on 2.0 g boiled in 100 mL water for 10 min and cooled",
+    "panel_size": "10",
+    "panel_type": "trained assessors with a background in edible fungi research, samples coded at random",
+    "scale_min": "not stated for the overall score; aroma and taste were each scored from 1",
+    "scale_max": "not stated for the overall score; aroma and taste were each scored up to 5",
+    "scale_words": "1: no aroma, off-odour; no umami and poor taste. 5: strong aroma, no off-odour; strong umami and good taste",
+    "comparison_samples": "fresh, hot-air dried, freeze dried, microwave dried and naturally dried"
+   },
+   "rows": [
+    {
+     "key": "overall_score",
+     "value": 6.2,
+     "unit": "score",
+     "sd": 1.03,
+     "quote": "序 VFD（ 6.30±0.94）＞HAD（ 6.20±1.03）＞ ND（ 4.50±0.71）＞鲜品（4.30±0.67）＞MWD （3.30±0.95）"
+    }
+   ]
+  },
+  {
+   "id": "chen-2023-stropharia/hot-air-umami",
+   "kind": "taste_compounds",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 4, last row (EUC), column HAD; definition and basis in section 1.3.4. Use the key equivalent_umami_concentration",
+   "record": {
+    "strain_or_product": "Qiugaigu No. 5 (球盖菇5号), hot-air dried at 50 °C, below 10% water",
+    "method": "calculated from umami free amino acids and 5'-nucleotides, as g of MSG per 100 g of dry sample; not a taste test"
+   },
+   "rows": [
+    {
+     "key": "equivalent_umami_concentration",
+     "value": 490.92,
+     "unit": "g/100 g",
+     "sd": 40.32,
+     "quote": "EUC值/（g/100 g） 402.26±40.21c 490.92±40.32b 550.91±49.21a 394.21±33.5c 237.70±59.11d"
+    }
+   ]
+  },
+  {
+   "id": "chen-2023-stropharia/freeze-dried-panel",
+   "kind": "sensory_panel",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Section 2.3, sample VFD; panel, scale and preparation in section 1.3.3 and Table 1. Use the key overall_score",
+   "record": {
+    "preparation": "vacuum freeze dried, below 10% water; aroma judged on 1.0 g in 5 mL water, taste on 2.0 g boiled in 100 mL water for 10 min and cooled",
+    "panel_size": "10",
+    "panel_type": "trained assessors with a background in edible fungi research, samples coded at random",
+    "scale_min": "not stated for the overall score; aroma and taste were each scored from 1",
+    "scale_max": "not stated for the overall score; aroma and taste were each scored up to 5",
+    "scale_words": "1: no aroma, off-odour; no umami and poor taste. 5: strong aroma, no off-odour; strong umami and good taste",
+    "comparison_samples": "fresh, hot-air dried, freeze dried, microwave dried and naturally dried"
+   },
+   "rows": [
+    {
+     "key": "overall_score",
+     "value": 6.3,
+     "unit": "score",
+     "sd": 0.94,
+     "quote": "序 VFD（ 6.30±0.94）＞HAD（ 6.20±1.03）＞ ND（ 4.50±0.71）＞鲜品（4.30±0.67）＞MWD （3.30±0.95）"
+    }
+   ]
+  },
+  {
+   "id": "chen-2023-stropharia/freeze-dried-umami",
+   "kind": "taste_compounds",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 4, last row (EUC), column VFD; definition and basis in section 1.3.4. Use the key equivalent_umami_concentration",
+   "record": {
+    "strain_or_product": "Qiugaigu No. 5 (球盖菇5号), vacuum freeze dried, below 10% water",
+    "method": "calculated from umami free amino acids and 5'-nucleotides, as g of MSG per 100 g of dry sample; not a taste test"
+   },
+   "rows": [
+    {
+     "key": "equivalent_umami_concentration",
+     "value": 550.91,
+     "unit": "g/100 g",
+     "sd": 49.21,
+     "quote": "EUC值/（g/100 g） 402.26±40.21c 490.92±40.32b 550.91±49.21a 394.21±33.5c 237.70±59.11d"
+    }
+   ]
+  },
+  {
+   "id": "chen-2023-stropharia/microwave-panel",
+   "kind": "sensory_panel",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Section 2.3, sample MWD; panel, scale and preparation in section 1.3.3 and Table 1. Use the key overall_score",
+   "record": {
+    "preparation": "microwave dried, below 10% water; aroma judged on 1.0 g in 5 mL water, taste on 2.0 g boiled in 100 mL water for 10 min and cooled",
+    "panel_size": "10",
+    "panel_type": "trained assessors with a background in edible fungi research, samples coded at random",
+    "scale_min": "not stated for the overall score; aroma and taste were each scored from 1",
+    "scale_max": "not stated for the overall score; aroma and taste were each scored up to 5",
+    "scale_words": "1: no aroma, off-odour; no umami and poor taste. 5: strong aroma, no off-odour; strong umami and good taste",
+    "comparison_samples": "fresh, hot-air dried, freeze dried, microwave dried and naturally dried"
+   },
+   "rows": [
+    {
+     "key": "overall_score",
+     "value": 3.3,
+     "unit": "score",
+     "sd": 0.95,
+     "quote": "序 VFD（ 6.30±0.94）＞HAD（ 6.20±1.03）＞ ND（ 4.50±0.71）＞鲜品（4.30±0.67）＞MWD （3.30±0.95）"
+    }
+   ]
+  },
+  {
+   "id": "chen-2023-stropharia/microwave-umami",
+   "kind": "taste_compounds",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 4, last row (EUC), column MWD; definition and basis in section 1.3.4. Use the key equivalent_umami_concentration",
+   "record": {
+    "strain_or_product": "Qiugaigu No. 5 (球盖菇5号), microwave dried, below 10% water",
+    "method": "calculated from umami free amino acids and 5'-nucleotides, as g of MSG per 100 g of dry sample; not a taste test"
+   },
+   "rows": [
+    {
+     "key": "equivalent_umami_concentration",
+     "value": 394.21,
+     "unit": "g/100 g",
+     "sd": 33.5,
+     "quote": "EUC值/（g/100 g） 402.26±40.21c 490.92±40.32b 550.91±49.21a 394.21±33.5c 237.70±59.11d"
+    }
+   ]
+  },
+  {
+   "id": "chen-2023-stropharia/air-dried-panel",
+   "kind": "sensory_panel",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Section 2.3, sample ND; panel, scale and preparation in section 1.3.3 and Table 1. Use the key overall_score",
+   "record": {
+    "preparation": "dried outdoors at about 20 °C, below 10% water; aroma judged on 1.0 g in 5 mL water, taste on 2.0 g boiled in 100 mL water for 10 min and cooled",
+    "panel_size": "10",
+    "panel_type": "trained assessors with a background in edible fungi research, samples coded at random",
+    "scale_min": "not stated for the overall score; aroma and taste were each scored from 1",
+    "scale_max": "not stated for the overall score; aroma and taste were each scored up to 5",
+    "scale_words": "1: no aroma, off-odour; no umami and poor taste. 5: strong aroma, no off-odour; strong umami and good taste",
+    "comparison_samples": "fresh, hot-air dried, freeze dried, microwave dried and naturally dried"
+   },
+   "rows": [
+    {
+     "key": "overall_score",
+     "value": 4.5,
+     "unit": "score",
+     "sd": 0.71,
+     "quote": "序 VFD（ 6.30±0.94）＞HAD（ 6.20±1.03）＞ ND（ 4.50±0.71）＞鲜品（4.30±0.67）＞MWD （3.30±0.95）"
+    }
+   ]
+  },
+  {
+   "id": "chen-2023-stropharia/air-dried-umami",
+   "kind": "taste_compounds",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 4, last row (EUC), column ND; definition and basis in section 1.3.4. Use the key equivalent_umami_concentration",
+   "record": {
+    "strain_or_product": "Qiugaigu No. 5 (球盖菇5号), dried outdoors at about 20 °C, below 10% water",
+    "method": "calculated from umami free amino acids and 5'-nucleotides, as g of MSG per 100 g of dry sample; not a taste test"
+   },
+   "rows": [
+    {
+     "key": "equivalent_umami_concentration",
+     "value": 237.7,
+     "unit": "g/100 g",
+     "sd": 59.11,
+     "quote": "EUC值/（g/100 g） 402.26±40.21c 490.92±40.32b 550.91±49.21a 394.21±33.5c 237.70±59.11d"
+    }
+   ]
+  },
+  {
+   "id": "chen-2023-stropharia/size",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Section 1.1",
+   "record": {
+    "strain_or_product": "Qiugaigu No. 5 (球盖菇5号)",
+    "conditions": "grown under trees on rice straw, second flush, April 2021",
+    "method": "not stated"
+   },
+   "rows": [
+    {
+     "key": "cap_diameter",
+     "value": 7.51,
+     "unit": "cm",
+     "quote": "子实体菌盖平均直径为7.51 cm， 菌柄平均长度为10.25 cm"
+    },
+    {
+     "key": "stem_length",
+     "value": 10.25,
+     "unit": "cm",
+     "quote": "子实体菌盖平均直径为7.51 cm， 菌柄平均长度为10.25 cm"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "chen-2023-stropharia/taste-fresh",
+   "field": "flavour",
+   "value": "Slightly grassy and earthy, with a moderate score for smell and taste",
+   "record": {
+    "material": "fresh fruiting body",
+    "how_judged": "10 trained assessors"
+   },
+   "quote": "鲜品的香气和滋味评分适中，轻微 的青草和土香味",
+   "locator": "Section 2.3"
+  },
+  {
+   "id": "chen-2023-stropharia/taste-hot-air",
+   "field": "flavour",
+   "value": "A light nutty smell, less grassy, with moderate umami",
+   "record": {
+    "material": "hot-air-dried fruiting body",
+    "how_judged": "10 trained assessors"
+   },
+   "quote": "HAD样品有清淡坚果香味，青草味有所降 低，鲜味亦比较适中",
+   "locator": "Section 2.3"
+  },
+  {
+   "id": "chen-2023-stropharia/taste-freeze-dried",
+   "field": "flavour",
+   "value": "Keeps a clear grassy smell, with obvious umami",
+   "record": {
+    "material": "freeze-dried fruiting body",
+    "how_judged": "10 trained assessors"
+   },
+   "quote": "VFD样品依旧保留较明显的青草 味，但鲜味明显",
+   "locator": "Section 2.3"
+  },
+  {
+   "id": "chen-2023-stropharia/taste-microwave",
+   "field": "flavour",
+   "value": "Slightly nutty, burnt and sulphurous",
+   "record": {
+    "material": "microwave-dried fruiting body",
+    "how_judged": "10 trained assessors"
+   },
+   "quote": "MWD样品评定员普遍反映有略微的坚 果、焦糊和臭硫味",
+   "locator": "Section 2.3"
+  },
+  {
+   "id": "chen-2023-stropharia/hexanal",
+   "field": "aroma_compound",
+   "value": "Hexanal (grassy): in the fresh mushroom, the most plentiful of the 19 aroma compounds found in all samples",
+   "record": {
+    "material": "fresh fruiting body",
+    "method": "SPME-GC-MS"
+   },
+   "quote": "以共有香气物质正己 醛（（1 076.55±75.36） μg/kg）最为突出",
+   "locator": "Section 2.1 and Table 2, no. 3"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Free amino acids, nucleotides and sugars in mg/g, Table 4",
+   "why": "The table does not say whether the fresh sample is given by fresh or dry weight."
+  },
+  {
+   "what": "Electronic tongue thresholds of umami peptides (doi 10.1016/j.ultsonch.2022.106206)",
+   "why": "Synthetic peptides read by an instrument, not the mushroom and not a human panel."
+  }
+ ]
+}

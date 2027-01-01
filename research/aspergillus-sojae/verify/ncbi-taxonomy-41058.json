@@ -1,0 +1,49 @@
+{
+  "reader": "verifier (fresh final reading of facts and set records, Claude, 2027-01-01); set rows read blind by an earlier verifier",
+  "read_at": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=taxonomy&id=41058&retmode=xml",
+  "sets": {},
+  "facts": {
+    "ncbi-taxonomy-41058/name": {
+      "found": true,
+      "value": "Aspergillus sojae Sakaguchi & K. Yamada ex Murakami, 1971",
+      "quote": "Aspergillus sojae Sakaguchi & K. Yamada ex Murakami, 1971",
+      "agrees": true
+    },
+    "ncbi-taxonomy-41058/kingdom": {
+      "found": true,
+      "value": "Fungi",
+      "quote": "<ScientificName>Fungi</ScientificName> <Rank>kingdom</Rank>",
+      "agrees": true
+    },
+    "ncbi-taxonomy-41058/phylum": {
+      "found": true,
+      "value": "Ascomycota",
+      "quote": "<ScientificName>Ascomycota</ScientificName> <Rank>phylum</Rank>",
+      "agrees": true
+    },
+    "ncbi-taxonomy-41058/class": {
+      "found": true,
+      "value": "Eurotiomycetes",
+      "quote": "<ScientificName>Eurotiomycetes</ScientificName> <Rank>class</Rank>",
+      "agrees": true
+    },
+    "ncbi-taxonomy-41058/order": {
+      "found": true,
+      "value": "Eurotiales",
+      "quote": "<ScientificName>Eurotiales</ScientificName> <Rank>order</Rank>",
+      "agrees": true
+    },
+    "ncbi-taxonomy-41058/family": {
+      "found": true,
+      "value": "Aspergillaceae",
+      "quote": "<ScientificName>Aspergillaceae</ScientificName> <Rank>family</Rank>",
+      "agrees": true
+    },
+    "ncbi-taxonomy-41058/genus": {
+      "found": true,
+      "value": "Aspergillus",
+      "quote": "<ScientificName>Aspergillus</ScientificName> <Rank>genus</Rank>",
+      "agrees": true
+    }
+  }
+}

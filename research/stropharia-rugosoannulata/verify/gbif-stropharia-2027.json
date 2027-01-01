@@ -1,0 +1,37 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://api.gbif.org/v1/species/2533347",
+  "sets": {},
+  "facts": {
+    "gbif-stropharia-2027/name": {
+      "found": true,
+      "value": "Stropharia rugosoannulata Farl. ex Murrill",
+      "quote": "\"scientificName\":\"Stropharia rugosoannulata Farl. ex Murrill\" ... \"taxonomicStatus\":\"ACCEPTED\"",
+      "record": {
+        "authority": "Farl. ex Murrill"
+      },
+      "agrees": true
+    },
+    "gbif-stropharia-2027/lineage": {
+      "found": true,
+      "value": "Fungi, Basidiomycota, Agaricomycetes, Agaricales, Strophariaceae, Stropharia",
+      "quote": "\"kingdom\":\"Fungi\",\"phylum\":\"Basidiomycota\",\"order\":\"Agaricales\",\"family\":\"Strophariaceae\",\"genus\":\"Stropharia\" ... \"class\":\"Agaricomycetes\"",
+      "record": {
+        "rank": "kingdom to genus (record rank SPECIES)"
+      },
+      "agrees": true
+    },
+    "gbif-stropharia-2027/synonym-ferrii": {
+      "found": true,
+      "value": "Stropharia ferrii Bres.",
+      "quote": "2533350: Stropharia ferrii Bres., taxonomicStatus SYNONYM, accepted Stropharia rugosoannulata Farl. ex Murrill",
+      "agrees": true
+    },
+    "gbif-stropharia-2027/synonym-psilocybe": {
+      "found": true,
+      "value": "Psilocybe rugosoannulata (Farl. ex Murrill) Noordel.",
+      "quote": "5242442: Psilocybe rugosoannulata (Farl. ex Murrill) Noordel., taxonomicStatus SYNONYM, accepted Stropharia rugosoannulata Farl. ex Murrill",
+      "agrees": true
+    }
+  }
+}

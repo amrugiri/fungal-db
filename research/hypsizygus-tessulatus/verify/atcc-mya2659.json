@@ -1,0 +1,18 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.atcc.org/products/mya-2659",
+  "sets": {},
+  "facts": {
+    "atcc-mya2659/strain": {
+      "found": true,
+      "value": "ATCC MYA-2659, strain designation KHM 941 [Yamabiko], Japan, isolated March 14, 1994, not a type strain",
+      "record": {
+        "collection": "ATCC",
+        "number": "MYA-2659",
+        "used_for": "Food production research"
+      },
+      "quote": "Strain designation KHM 941 [Yamabiko] Type strain No Isolation source Isolated March 14, 1994 Geographical isolation Japan Applications Food production research",
+      "agrees": true
+    }
+  }
+}

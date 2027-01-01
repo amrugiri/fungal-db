@@ -1,0 +1,543 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://edepot.wur.nl/711510",
+  "sets": {
+    "zwinkels-2026/mycelium-protein": {
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "record": {
+        "material": "mycelium",
+        "basis": "dry_weight",
+        "strain_or_product": "S. rugosoannulata CBS 288.85, mycelium grown in malt extract broth in shake flasks",
+        "protein_method": "DUMAS (FlashSmart N/PROTEIN Element analyser)",
+        "nitrogen_factor": "4.4"
+      },
+      "rows": {
+        "protein": {
+          "value": 35.0,
+          "unit": "g/100 g",
+          "quote": "Fig. 3, S. rugosoannulata, Mycelium: 35.0; axis: Crude protein (g/100 g DW)"
+        }
+      }
+    },
+    "zwinkels-2026/mycelium-amino-acids-dry": {
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "record": {
+        "material": "mycelium",
+        "basis": "dry_weight",
+        "strain_or_product": "S. rugosoannulata CBS 288.85, mycelium grown in malt extract broth in shake flasks",
+        "hydrolysis_method": "ISO 13903 and ISO 13904: acid hydrolysis for phenylalanine and tyrosine, alkaline hydrolysis for tryptophan, oxidation before hydrolysis for all others"
+      },
+      "rows": {
+        "alanine": {
+          "value": 26.03,
+          "unit": "mg/g",
+          "sd": 1.41,
+          "quote": "Alanine | S. rugoso-annulata Myc | 26,03 | 1,41"
+        },
+        "arginine": {
+          "value": 29.34,
+          "unit": "mg/g",
+          "sd": 0.56,
+          "quote": "Arginine | S. rugoso-annulata Myc | 29,34 | 0,56"
+        },
+        "aspartic_acid": {
+          "value": 38.49,
+          "unit": "mg/g",
+          "sd": 2.4,
+          "quote": "Aspartic acid | S. rugoso-annulata Myc | 38,49 | 2,4"
+        },
+        "cysteine": {
+          "value": 5.54,
+          "unit": "mg/g",
+          "sd": 0.35,
+          "quote": "Cysteine | S. rugoso-annulata Myc | 5,54 | 0,35"
+        },
+        "glutamic_acid": {
+          "value": 58.19,
+          "unit": "mg/g",
+          "sd": 3.18,
+          "quote": "Glutamic acid | S. rugoso-annulata Myc | 58,19 | 3,18"
+        },
+        "glycine": {
+          "value": 21.67,
+          "unit": "mg/g",
+          "sd": 0.61,
+          "quote": "Glycine | S. rugoso-annulata Myc | 21,67 | 0,61"
+        },
+        "histidine": {
+          "value": 10.65,
+          "unit": "mg/g",
+          "sd": 0.74,
+          "quote": "Histidine | S. rugoso-annulata Myc | 10,65 | 0,74"
+        },
+        "isoleucine": {
+          "value": 17.35,
+          "unit": "mg/g",
+          "sd": 1.1,
+          "quote": "Isoleucine | S. rugoso-annulata Myc | 17,35 | 1,1"
+        },
+        "leucine": {
+          "value": 27.64,
+          "unit": "mg/g",
+          "sd": 1.35,
+          "quote": "Leucine | S. rugoso-annulata Myc | 27,64 | 1,35"
+        },
+        "lysine": {
+          "value": 32.43,
+          "unit": "mg/g",
+          "sd": 3.93,
+          "quote": "Lysine | S. rugoso-annulata Myc | 32,43 | 3,93"
+        },
+        "methionine": {
+          "value": 5.46,
+          "unit": "mg/g",
+          "sd": 0.27,
+          "quote": "Methionine | S. rugoso-annulata Myc | 5,46 | 0,27"
+        },
+        "phenylalanine": {
+          "value": 14.27,
+          "unit": "mg/g",
+          "sd": 0.96,
+          "quote": "Phenylalanine | S. rugoso-annulata Myc | 14,27 | 0,96"
+        },
+        "proline": {
+          "value": 17.64,
+          "unit": "mg/g",
+          "sd": 0.2,
+          "quote": "Proline | S. rugoso-annulata Myc | 17,64 | 0,2"
+        },
+        "serine": {
+          "value": 21.9,
+          "unit": "mg/g",
+          "sd": 1.12,
+          "quote": "Serine | S. rugoso-annulata Myc | 21,9 | 1,12"
+        },
+        "threonine": {
+          "value": 19.42,
+          "unit": "mg/g",
+          "sd": 1.0,
+          "quote": "Threonine | S. rugoso-annulata Myc | 19,42 | 1"
+        },
+        "tryptophan": {
+          "value": 2.8,
+          "unit": "mg/g",
+          "sd": 0.16,
+          "quote": "Tryptophan | S. rugoso-annulata Myc | 2,8 | 0,16"
+        },
+        "tyrosine": {
+          "value": 7.21,
+          "unit": "mg/g",
+          "sd": 0.7,
+          "quote": "Tyrosine | S. rugoso-annulata Myc | 7,21 | 0,7"
+        },
+        "valine": {
+          "value": 20.87,
+          "unit": "mg/g",
+          "sd": 1.11,
+          "quote": "Valine | S. rugoso-annulata Myc | 20,87 | 1,11"
+        },
+        "total_essential": {
+          "value": 150.88,
+          "unit": "mg/g",
+          "sd": 10.19,
+          "quote": "IAAa | S. rugoso-annulata Myc | 150,88 | 10,19"
+        }
+      }
+    },
+    "zwinkels-2026/mycelium-amino-acids-protein": {
+      "material": "mycelium",
+      "basis": "per_g_protein",
+      "record": {
+        "material": "mycelium",
+        "basis": "per_g_protein",
+        "strain_or_product": "S. rugosoannulata CBS 288.85, mycelium grown in malt extract broth in shake flasks",
+        "hydrolysis_method": "ISO 13903 and ISO 13904: acid hydrolysis for phenylalanine and tyrosine, alkaline hydrolysis for tryptophan, oxidation before hydrolysis for all others"
+      },
+      "rows": {
+        "phenylalanine_tyrosine": {
+          "value": 61.4,
+          "unit": "mg/g",
+          "sd": 4.6,
+          "quote": "S. rugoso-annulata | Mycelium | 61,4 | 4,6 | 30,4 | 1,3 | 49,5 | 2,2 | 78,9 | 2,6 | 92,5 | 8,9 | 31,4 | 1,5 | 55,5 | 2,0 | 8,0 | 0,3 | 59,6 | 2,1"
+        },
+        "histidine": {
+          "value": 30.4,
+          "unit": "mg/g",
+          "sd": 1.3,
+          "quote": "S. rugoso-annulata | Mycelium | 61,4 | 4,6 | 30,4 | 1,3 | 49,5 | 2,2 | 78,9 | 2,6 | 92,5 | 8,9 | 31,4 | 1,5 | 55,5 | 2,0 | 8,0 | 0,3 | 59,6 | 2,1"
+        },
+        "isoleucine": {
+          "value": 49.5,
+          "unit": "mg/g",
+          "sd": 2.2,
+          "quote": "S. rugoso-annulata | Mycelium | 61,4 | 4,6 | 30,4 | 1,3 | 49,5 | 2,2 | 78,9 | 2,6 | 92,5 | 8,9 | 31,4 | 1,5 | 55,5 | 2,0 | 8,0 | 0,3 | 59,6 | 2,1"
+        },
+        "leucine": {
+          "value": 78.9,
+          "unit": "mg/g",
+          "sd": 2.6,
+          "quote": "S. rugoso-annulata | Mycelium | 61,4 | 4,6 | 30,4 | 1,3 | 49,5 | 2,2 | 78,9 | 2,6 | 92,5 | 8,9 | 31,4 | 1,5 | 55,5 | 2,0 | 8,0 | 0,3 | 59,6 | 2,1"
+        },
+        "lysine": {
+          "value": 92.5,
+          "unit": "mg/g",
+          "sd": 8.9,
+          "quote": "S. rugoso-annulata | Mycelium | 61,4 | 4,6 | 30,4 | 1,3 | 49,5 | 2,2 | 78,9 | 2,6 | 92,5 | 8,9 | 31,4 | 1,5 | 55,5 | 2,0 | 8,0 | 0,3 | 59,6 | 2,1"
+        },
+        "methionine_cysteine": {
+          "value": 31.4,
+          "unit": "mg/g",
+          "sd": 1.5,
+          "quote": "S. rugoso-annulata | Mycelium | 61,4 | 4,6 | 30,4 | 1,3 | 49,5 | 2,2 | 78,9 | 2,6 | 92,5 | 8,9 | 31,4 | 1,5 | 55,5 | 2,0 | 8,0 | 0,3 | 59,6 | 2,1"
+        },
+        "threonine": {
+          "value": 55.5,
+          "unit": "mg/g",
+          "sd": 2.0,
+          "quote": "S. rugoso-annulata | Mycelium | 61,4 | 4,6 | 30,4 | 1,3 | 49,5 | 2,2 | 78,9 | 2,6 | 92,5 | 8,9 | 31,4 | 1,5 | 55,5 | 2,0 | 8,0 | 0,3 | 59,6 | 2,1"
+        },
+        "tryptophan": {
+          "value": 8.0,
+          "unit": "mg/g",
+          "sd": 0.3,
+          "quote": "S. rugoso-annulata | Mycelium | 61,4 | 4,6 | 30,4 | 1,3 | 49,5 | 2,2 | 78,9 | 2,6 | 92,5 | 8,9 | 31,4 | 1,5 | 55,5 | 2,0 | 8,0 | 0,3 | 59,6 | 2,1"
+        },
+        "valine": {
+          "value": 59.6,
+          "unit": "mg/g",
+          "sd": 2.1,
+          "quote": "S. rugoso-annulata | Mycelium | 61,4 | 4,6 | 30,4 | 1,3 | 49,5 | 2,2 | 78,9 | 2,6 | 92,5 | 8,9 | 31,4 | 1,5 | 55,5 | 2,0 | 8,0 | 0,3 | 59,6 | 2,1"
+        }
+      }
+    },
+    "zwinkels-2026/mycelium-pdcaas": {
+      "material": "mycelium",
+      "basis": "not_applicable",
+      "record": {
+        "material": "mycelium",
+        "basis": "not_applicable",
+        "strain_or_product": "S. rugosoannulata CBS 288.85, mycelium grown in malt extract broth in shake flasks",
+        "reference_pattern": "FAO (2013), pre-school child (0.5–3 y); score not truncated at 1.0",
+        "age_group": "0.5–3 y",
+        "digestibility_method": "in vitro, Megazyme K-PDCAAS test kit with some adaptations (pepsin, then trypsin/chymotrypsin)",
+        "subjects": "none, in vitro",
+        "funding": "Good Food Institute, Alternative protein research grant, contract number 22-FM-NL-FCA-1-310"
+      },
+      "rows": {
+        "pdcaas": {
+          "value": 0.93,
+          "unit": "",
+          "quote": "Fig. 4, S. rugosoannulata, Mycelium: 0.93"
+        }
+      }
+    },
+    "zwinkels-2026/mycelium-digestibility": {
+      "material": "mycelium",
+      "basis": "not_applicable",
+      "record": {
+        "material": "mycelium",
+        "basis": "not_applicable",
+        "strain_or_product": "S. rugosoannulata CBS 288.85, mycelium grown in malt extract broth in shake flasks",
+        "reference_pattern": "not applicable",
+        "age_group": "not applicable",
+        "digestibility_method": "in vitro, Megazyme K-PDCAAS test kit with some adaptations (pepsin, then trypsin/chymotrypsin)",
+        "subjects": "none, in vitro",
+        "funding": "Good Food Institute, Alternative protein research grant, contract number 22-FM-NL-FCA-1-310"
+      },
+      "rows": {
+        "digestibility": {
+          "value": 99.0,
+          "unit": "%",
+          "quote": "Supplementary fig. 5, S. rugosoannulata, Myc: 99.0; axis: Protein digestibility (%)"
+        }
+      }
+    },
+    "zwinkels-2026/fruiting-body-protein": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "dry_weight",
+        "strain_or_product": "fresh wine cap mushrooms purchased from Dennenhoeve Biologisch Dynamisch (Hooghalen, The Netherlands); strain not stated",
+        "protein_method": "DUMAS (FlashSmart N/PROTEIN Element analyser)",
+        "nitrogen_factor": "4.4"
+      },
+      "rows": {
+        "protein": {
+          "value": 20.8,
+          "unit": "g/100 g",
+          "quote": "Fig. 3, S. rugosoannulata, Fruiting body: 20.8; axis: Crude protein (g/100 g DW)"
+        }
+      }
+    },
+    "zwinkels-2026/fruiting-body-amino-acids-dry": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "dry_weight",
+        "strain_or_product": "fresh wine cap mushrooms purchased from Dennenhoeve Biologisch Dynamisch (Hooghalen, The Netherlands); strain not stated",
+        "hydrolysis_method": "ISO 13903 and ISO 13904: acid hydrolysis for phenylalanine and tyrosine, alkaline hydrolysis for tryptophan, oxidation before hydrolysis for all others"
+      },
+      "rows": {
+        "alanine": {
+          "value": 10.74,
+          "unit": "mg/g",
+          "sd": 0.4,
+          "quote": "Alanine | S. rugoso-annulata FB | 10,74 | 0,4"
+        },
+        "arginine": {
+          "value": 6.06,
+          "unit": "mg/g",
+          "sd": 0.28,
+          "quote": "Arginine | S. rugoso-annulata FB | 6,06 | 0,28"
+        },
+        "aspartic_acid": {
+          "value": 13.9,
+          "unit": "mg/g",
+          "sd": 0.55,
+          "quote": "Aspartic acid | S. rugoso-annulata FB | 13,9 | 0,55"
+        },
+        "cysteine": {
+          "value": 2.02,
+          "unit": "mg/g",
+          "sd": 0.07,
+          "quote": "Cysteine | S. rugoso-annulata FB | 2,02 | 0,07"
+        },
+        "glutamic_acid": {
+          "value": 25.13,
+          "unit": "mg/g",
+          "sd": 1.01,
+          "quote": "Glutamic acid | S. rugoso-annulata FB | 25,13 | 1,01"
+        },
+        "glycine": {
+          "value": 7.87,
+          "unit": "mg/g",
+          "sd": 0.36,
+          "quote": "Glycine | S. rugoso-annulata FB | 7,87 | 0,36"
+        },
+        "histidine": {
+          "value": 4.18,
+          "unit": "mg/g",
+          "sd": 0.19,
+          "quote": "Histidine | S. rugoso-annulata FB | 4,18 | 0,19"
+        },
+        "isoleucine": {
+          "value": 6.81,
+          "unit": "mg/g",
+          "sd": 0.21,
+          "quote": "Isoleucine | S. rugoso-annulata FB | 6,81 | 0,21"
+        },
+        "leucine": {
+          "value": 11.24,
+          "unit": "mg/g",
+          "sd": 0.36,
+          "quote": "Leucine | S. rugoso-annulata FB | 11,24 | 0,36"
+        },
+        "lysine": {
+          "value": 9.86,
+          "unit": "mg/g",
+          "sd": 0.43,
+          "quote": "Lysine | S. rugoso-annulata FB | 9,86 | 0,43"
+        },
+        "methionine": {
+          "value": 2.21,
+          "unit": "mg/g",
+          "sd": 0.07,
+          "quote": "Methionine | S. rugoso-annulata FB | 2,21 | 0,07"
+        },
+        "phenylalanine": {
+          "value": 7.87,
+          "unit": "mg/g",
+          "sd": 0.19,
+          "quote": "Phenylalanine | S. rugoso-annulata FB | 7,87 | 0,19"
+        },
+        "proline": {
+          "value": 6.49,
+          "unit": "mg/g",
+          "sd": 0.26,
+          "quote": "Proline | S. rugoso-annulata FB | 6,49 | 0,26"
+        },
+        "serine": {
+          "value": 8.37,
+          "unit": "mg/g",
+          "sd": 0.37,
+          "quote": "Serine | S. rugoso-annulata FB | 8,37 | 0,37"
+        },
+        "threonine": {
+          "value": 8.47,
+          "unit": "mg/g",
+          "sd": 0.25,
+          "quote": "Threonine | S. rugoso-annulata FB | 8,47 | 0,25"
+        },
+        "tryptophan": {
+          "value": 1.61,
+          "unit": "mg/g",
+          "sd": 0.04,
+          "quote": "Tryptophan | S. rugoso-annulata FB | 1,61 | 0,04"
+        },
+        "tyrosine": {
+          "value": 3.2,
+          "unit": "mg/g",
+          "sd": 0.36,
+          "quote": "Tyrosine | S. rugoso-annulata FB | 3,2 | 0,36"
+        },
+        "valine": {
+          "value": 8.51,
+          "unit": "mg/g",
+          "sd": 0.37,
+          "quote": "Valine | S. rugoso-annulata FB | 8,51 | 0,37"
+        },
+        "total_essential": {
+          "value": 60.77,
+          "unit": "mg/g",
+          "sd": 1.75,
+          "quote": "IAAa | S. rugoso-annulata FB | 60,77 | 1,75"
+        }
+      }
+    },
+    "zwinkels-2026/fruiting-body-amino-acids-protein": {
+      "material": "fruiting_body",
+      "basis": "per_g_protein",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "per_g_protein",
+        "strain_or_product": "fresh wine cap mushrooms purchased from Dennenhoeve Biologisch Dynamisch (Hooghalen, The Netherlands); strain not stated",
+        "hydrolysis_method": "ISO 13903 and ISO 13904: acid hydrolysis for phenylalanine and tyrosine, alkaline hydrolysis for tryptophan, oxidation before hydrolysis for all others"
+      },
+      "rows": {
+        "phenylalanine_tyrosine": {
+          "value": 53.8,
+          "unit": "mg/g",
+          "sd": 5.1,
+          "quote": "S. rugoso-annulata | Fruiting body | 53,8 | 5,1 | 20,4 | 2,9 | 33,2 | 4,9 | 54,8 | 8,1 | 48,1 | 7,2 | 20,6 | 2,8 | 41,3 | 5,9 | 7,9 | 1,2 | 41,5 | 6,3"
+        },
+        "histidine": {
+          "value": 20.4,
+          "unit": "mg/g",
+          "sd": 2.9,
+          "quote": "S. rugoso-annulata | Fruiting body | 53,8 | 5,1 | 20,4 | 2,9 | 33,2 | 4,9 | 54,8 | 8,1 | 48,1 | 7,2 | 20,6 | 2,8 | 41,3 | 5,9 | 7,9 | 1,2 | 41,5 | 6,3"
+        },
+        "isoleucine": {
+          "value": 33.2,
+          "unit": "mg/g",
+          "sd": 4.9,
+          "quote": "S. rugoso-annulata | Fruiting body | 53,8 | 5,1 | 20,4 | 2,9 | 33,2 | 4,9 | 54,8 | 8,1 | 48,1 | 7,2 | 20,6 | 2,8 | 41,3 | 5,9 | 7,9 | 1,2 | 41,5 | 6,3"
+        },
+        "leucine": {
+          "value": 54.8,
+          "unit": "mg/g",
+          "sd": 8.1,
+          "quote": "S. rugoso-annulata | Fruiting body | 53,8 | 5,1 | 20,4 | 2,9 | 33,2 | 4,9 | 54,8 | 8,1 | 48,1 | 7,2 | 20,6 | 2,8 | 41,3 | 5,9 | 7,9 | 1,2 | 41,5 | 6,3"
+        },
+        "lysine": {
+          "value": 48.1,
+          "unit": "mg/g",
+          "sd": 7.2,
+          "quote": "S. rugoso-annulata | Fruiting body | 53,8 | 5,1 | 20,4 | 2,9 | 33,2 | 4,9 | 54,8 | 8,1 | 48,1 | 7,2 | 20,6 | 2,8 | 41,3 | 5,9 | 7,9 | 1,2 | 41,5 | 6,3"
+        },
+        "methionine_cysteine": {
+          "value": 20.6,
+          "unit": "mg/g",
+          "sd": 2.8,
+          "quote": "S. rugoso-annulata | Fruiting body | 53,8 | 5,1 | 20,4 | 2,9 | 33,2 | 4,9 | 54,8 | 8,1 | 48,1 | 7,2 | 20,6 | 2,8 | 41,3 | 5,9 | 7,9 | 1,2 | 41,5 | 6,3"
+        },
+        "threonine": {
+          "value": 41.3,
+          "unit": "mg/g",
+          "sd": 5.9,
+          "quote": "S. rugoso-annulata | Fruiting body | 53,8 | 5,1 | 20,4 | 2,9 | 33,2 | 4,9 | 54,8 | 8,1 | 48,1 | 7,2 | 20,6 | 2,8 | 41,3 | 5,9 | 7,9 | 1,2 | 41,5 | 6,3"
+        },
+        "tryptophan": {
+          "value": 7.9,
+          "unit": "mg/g",
+          "sd": 1.2,
+          "quote": "S. rugoso-annulata | Fruiting body | 53,8 | 5,1 | 20,4 | 2,9 | 33,2 | 4,9 | 54,8 | 8,1 | 48,1 | 7,2 | 20,6 | 2,8 | 41,3 | 5,9 | 7,9 | 1,2 | 41,5 | 6,3"
+        },
+        "valine": {
+          "value": 41.5,
+          "unit": "mg/g",
+          "sd": 6.3,
+          "quote": "S. rugoso-annulata | Fruiting body | 53,8 | 5,1 | 20,4 | 2,9 | 33,2 | 4,9 | 54,8 | 8,1 | 48,1 | 7,2 | 20,6 | 2,8 | 41,3 | 5,9 | 7,9 | 1,2 | 41,5 | 6,3"
+        }
+      }
+    },
+    "zwinkels-2026/fruiting-body-pdcaas": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "not_applicable",
+        "strain_or_product": "fresh wine cap mushrooms purchased from Dennenhoeve Biologisch Dynamisch (Hooghalen, The Netherlands); strain not stated",
+        "reference_pattern": "FAO (2013), pre-school child (0.5–3 y); score not truncated at 1.0",
+        "age_group": "0.5–3 y",
+        "digestibility_method": "in vitro, Megazyme K-PDCAAS test kit with some adaptations (pepsin, then trypsin/chymotrypsin)",
+        "subjects": "none, in vitro",
+        "funding": "Good Food Institute, Alternative protein research grant, contract number 22-FM-NL-FCA-1-310"
+      },
+      "rows": {
+        "pdcaas": {
+          "value": 0.67,
+          "unit": "",
+          "quote": "Fig. 4, S. rugosoannulata, Fruiting body: 0.67"
+        }
+      }
+    },
+    "zwinkels-2026/fruiting-body-digestibility": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "not_applicable",
+        "strain_or_product": "fresh wine cap mushrooms purchased from Dennenhoeve Biologisch Dynamisch (Hooghalen, The Netherlands); strain not stated",
+        "reference_pattern": "not applicable",
+        "age_group": "not applicable",
+        "digestibility_method": "in vitro, Megazyme K-PDCAAS test kit with some adaptations (pepsin, then trypsin/chymotrypsin)",
+        "subjects": "none, in vitro",
+        "funding": "Good Food Institute, Alternative protein research grant, contract number 22-FM-NL-FCA-1-310"
+      },
+      "rows": {
+        "digestibility": {
+          "value": 87.5,
+          "unit": "%",
+          "quote": "Supplementary fig. 5, S. rugosoannulata, FB: 87.5; axis: Protein digestibility (%)"
+        }
+      }
+    }
+  },
+  "facts": {
+    "zwinkels-2026/mycelium-limiting": {
+      "found": true,
+      "value": "Tryptophan",
+      "quote": "Six basidiomycetous mycelia contained complete amino acid profiles, except V. volvacea and S. rugosoannulata mycelia, which were deficient in SAA and tryptophan, respectively.",
+      "record": {
+        "reference_pattern": "FAO (2013), children 0.5–3 y",
+        "material": "mycelium"
+      },
+      "agrees": true
+    },
+    "zwinkels-2026/fruiting-body-limiting": {
+      "found": true,
+      "value": "Sulphur amino acids (methionine and cysteine)",
+      "quote": "Fig. 4: S. rugosoannulata Fruiting body bar 0.67 in the green of the printed key, Sulphur amino acids; Supplementary table 3: 20,6 against 27 for children (6m-3y)",
+      "record": {
+        "reference_pattern": "FAO (2013), children 0.5–3 y",
+        "material": "fruiting_body"
+      },
+      "agrees": true
+    },
+    "zwinkels-2026/strain": {
+      "found": true,
+      "value": "CBS 288.85",
+      "quote": "Stropharia rugosoannulata CBS 288.85 (Garden giant) ... were obtained from the public culture collection of Westerdijk Fungal Biodiversity Institute (Utrecht, The Netherlands).",
+      "record": {
+        "collection": "Westerdijk Fungal Biodiversity Institute (CBS)",
+        "number": "CBS 288.85",
+        "used_for": "growing the mycelium analysed in this study"
+      },
+      "agrees": true
+    }
+  }
+}

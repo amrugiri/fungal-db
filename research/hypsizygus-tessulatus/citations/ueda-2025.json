@@ -1,0 +1,20 @@
+{
+  "id": "ueda-2025",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": true,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "DOI: the source record now carries doi 10.60399/fafrc.11.0_43, which matches the J-STAGE article page (citation_doi in the page metadata); https://doi.org/10.60399/fafrc.11.0_43 resolves to that page with HTTP 200. https://doi.org/ra/10.60399/fafrc.11.0_43 gives RA = JaLC, and Crossref returns 404 for it, as expected for a JaLC DOI. Crossref has no record of the paper (a title search finds nothing).",
+    "Article page https://www.jstage.jst.go.jp/article/fafrc/11/0/11_7/_article/-char/en matches the source on title (Japanese title 高温耐性で良食味のブナシメジ品種「福おおき173号」の育成と特性 and English title Breeding Process and Characterization of the Thermotolerant and Tasty Hypsizygus marmoreus Strain 'Fukuoki173'), first author Keiko Ueda (上田 景子), twelve authors in the same order, Bulletin of the Fukuoka Agriculture and Forestry Research Center vol. 11 pp. 43-52, published 2025, online 2025-04-14. Crossref has no record of the paper (title search finds nothing).",
+    "Peer review evidence found. (1) J-STAGE's journal page (https://www.jstage.jst.go.jp/browse/fafrc/-char/en, and the Japanese page, where the label reads 査読) shows the label \"PEER REVIEWED\" next to \"RESEARCH REPORT / TECHNICAL REPORT\" and \"FREE ACCESS\". (2) The article page gives Received 2024-07-19 and Accepted 2024-10-22, 95 days apart, which is consistent with a review step; Revised is blank. (3) The centre's own contents page for No. 11 (https://www.farc.pref.fukuoka.jp/farc/kenpo/nourinkenpo-11/11mokuji.htm) lists the paper as item 7 of 9, as \"福岡農林試研報 11号 (2025)\", and the centre's report page (nourinkenpo2.html) describes the online versions as re-edited copies of the printed bulletin.",
+    "Peer review evidence NOT found: no submission rules (投稿規程), review rules or editorial policy could be read. The J-STAGE About page and the centre's pages do not describe them, the centre's report listing has no rules link, and the paper's PDF could not be read here (no PDF text tool; its text streams are compressed). So peer_reviewed is set true on the J-STAGE label plus the received and accepted dates, not on a published review policy. The label is supplied by the publisher to J-STAGE. A reader who needs more should ask the centre (kikakuka(at)farc.pref.fukuoka.jp, on the J-STAGE About page) for the submission rules.",
+    "Retraction: no erratum, correction or retraction notice on the English or Japanese article page. No registry with update relations covers this DOI.",
+    "Affiliations on the Japanese J-STAGE page confirm the conflict noted in the source: Omagari Emi (大曲 恵美) and Shimatani Yoritaka (嶋谷 頼毅, corresponding author with Mori) are at 株式会社 大木きのこ種菌研究所. The others are at the Fukuoka Agriculture and Forestry Research Center or Fukuoka prefectural offices."
+  ]
+}

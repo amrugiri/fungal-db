@@ -1,0 +1,159 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10647338/fullTextXML",
+  "sets": {
+    "lai-2023/small-dried": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "material": "fruiting_body",
+        "strain_or_product": "H. marmoreus by-products (HMB): small fruiting bodies below commodity size, Fujian Tongxing Mushroom Industry; heated vacuum freeze dried (H-VFD), final moisture 4.92%",
+        "protein_method": "Kjeldahl, GB 5009.5-2016",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "protein": {
+          "value": 24.6,
+          "unit": "%",
+          "quote": "The protein content of the UH-VFD (23.8%) and H-VFD (24.6%) was significantly lower than that of the HPD (26.1%) and HAD (26.0%)."
+        },
+        "fat": {
+          "value": 4.7,
+          "unit": "%",
+          "quote": "Fat | 4.70 | 2.80 | 167.86"
+        },
+        "ash": {
+          "value": 8.3,
+          "unit": "%",
+          "quote": "Ash | 8.30 | 6.80 | 122.06"
+        }
+      }
+    },
+    "lai-2023/small-dried-amino-acids": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "material": "fruiting_body",
+        "strain_or_product": "H. marmoreus by-products (HMB): small fruiting bodies below commodity size, Fujian Tongxing Mushroom Industry; heated vacuum freeze dried (H-VFD), final moisture 4.92%",
+        "hydrolysis_method": "6 mol/L hydrochloric acid, 110 ± 1 °C, 22 h, under nitrogen (GB 5009.124-2016); tryptophan not measured"
+      },
+      "rows": {
+        "total_essential": {
+          "value": 7.89,
+          "unit": "%",
+          "sd": 0.14,
+          "quote": "Essential amino acid (EAA) | H-VFD 7.89 ± 0.14 b"
+        },
+        "threonine": {
+          "value": 0.88,
+          "unit": "%",
+          "sd": 0.01,
+          "quote": "Threonine | H-VFD 0.88 ± 0.01 b"
+        },
+        "valine": {
+          "value": 0.88,
+          "unit": "%",
+          "sd": 0.01,
+          "quote": "Valine | H-VFD 0.88 ± 0.01 b"
+        },
+        "methionine": {
+          "value": 2.5,
+          "unit": "%",
+          "sd": 0.04,
+          "quote": "Methionine | H-VFD 2.5 ± 0.04 b"
+        },
+        "isoleucine": {
+          "value": 0.69,
+          "unit": "%",
+          "sd": 0.01,
+          "quote": "Isoleucine | H-VFD 0.69 ± 0.01 b"
+        },
+        "leucine": {
+          "value": 1.15,
+          "unit": "%",
+          "sd": 0.03,
+          "quote": "Leucine | H-VFD 1.15 ± 0.03 b"
+        },
+        "phenylalanine": {
+          "value": 0.81,
+          "unit": "%",
+          "sd": 0.04,
+          "quote": "Phenylalanine | H-VFD 0.81 ± 0.04 b"
+        },
+        "lysine": {
+          "value": 0.98,
+          "unit": "%",
+          "sd": 0.02,
+          "quote": "Lysine | H-VFD 0.98 ± 0.02 bc"
+        },
+        "aspartic_acid": {
+          "value": 1.6,
+          "unit": "%",
+          "sd": 0.02,
+          "quote": "Aspartic acid | H-VFD 1.6 ± 0.02 b"
+        },
+        "serine": {
+          "value": 0.92,
+          "unit": "%",
+          "sd": 0.03,
+          "quote": "Serine | H-VFD 0.92 ± 0.03 b"
+        },
+        "glutamic_acid": {
+          "value": 2.8,
+          "unit": "%",
+          "sd": 0.03,
+          "quote": "Glutamate | H-VFD 2.8 ± 0.03 c"
+        },
+        "glycine": {
+          "value": 0.85,
+          "unit": "%",
+          "sd": 0.04,
+          "quote": "Glycine | H-VFD 0.85 ± 0.04 b"
+        },
+        "alanine": {
+          "value": 1.16,
+          "unit": "%",
+          "sd": 0.02,
+          "quote": "Alanine | H-VFD 1.16 ± 0.02 c"
+        },
+        "cysteine": {
+          "value": 0.3,
+          "unit": "%",
+          "sd": 0.01,
+          "quote": "Cystine | H-VFD 0.3 ± 0.01 b"
+        },
+        "tyrosine": {
+          "value": 0.48,
+          "unit": "%",
+          "sd": 0.02,
+          "quote": "Tyrosine | H-VFD 0.48 ± 0.02 a"
+        },
+        "histidine": {
+          "value": 0.33,
+          "unit": "%",
+          "sd": 0.03,
+          "quote": "Histidine | H-VFD 0.33 ± 0.03 a"
+        },
+        "arginine": {
+          "value": 1.18,
+          "unit": "%",
+          "sd": 0.03,
+          "quote": "Arginine | H-VFD 1.18 ± 0.03 a"
+        },
+        "proline": {
+          "value": 0.71,
+          "unit": "%",
+          "sd": 0.02,
+          "quote": "Proline | H-VFD 0.71 ± 0.02 b"
+        },
+        "total": {
+          "value": 18.22,
+          "unit": "%",
+          "sd": 0.19,
+          "quote": "Total amino acids (TAA) | H-VFD 18.22 ± 0.19 b"
+        }
+      }
+    }
+  },
+  "facts": {}
+}

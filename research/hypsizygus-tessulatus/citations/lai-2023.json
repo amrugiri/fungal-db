@@ -1,0 +1,17 @@
+{
+  "id": "lai-2023",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": true,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Crossref record for the DOI matches the source record on title, first author, year and author count; no update-to or updated-by in the record, and https://api.crossref.org/works?filter=updates:<doi> returns 0 works, so Crossref records no retraction, correction or concern. Molecules 28(21): 7394, issued 2023-11-02, eight authors, first Lai Pufu. Crossref funder list names the Fujian Provincial People's Government-Chinese Academy of Agricultural Sciences project and the Fujian Science and Technology Department, as in the source.",
+    "Peer review: MDPI's Molecules page (https://www.mdpi.com/journal/molecules) says \"Molecules is a leading international, peer-reviewed, open access journal\"; DOAJ (ISSN 1420-3049) lists \"Single anonymous peer review\".",
+    "Same research group and funding as tang-2022-noodles (Lai, Tang, Wu, Weng, Chen, Li)."
+  ]
+}

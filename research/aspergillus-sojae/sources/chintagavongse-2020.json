@@ -1,0 +1,37 @@
+{
+  "source": {
+    "id": "chintagavongse-2020",
+    "kind": "journal",
+    "authors": "Chintagavongse N, Yoneda T, Ming-Hsuan C, Hayakawa T, Wakamatsu J, Tamano K, Kumura H",
+    "year": 2020,
+    "title": "Adjunctive application of solid-state culture products and its freeze-dried powder from Aspergillus sojae for semi-hard cheese",
+    "venue": "Journal of the Science of Food and Agriculture 100(13): 4834-4839",
+    "doi": "10.1002/jsfa.10543",
+    "url": "https://doi.org/10.1002/jsfa.10543",
+    "access": "full_text",
+    "read_at": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/81612/94855_Kumura%20(revised).pdf",
+    "funding": null
+  },
+  "sets": [],
+  "facts": [
+    {
+      "id": "chintagavongse-2020/cheese",
+      "field": "analogue_study",
+      "value": "Gouda-type cheese was ripened for 12 weeks with A. sojae grown on whey protein mixed into the curd",
+      "record": {
+        "product_type": "semi-hard cheese",
+        "form_used": "A. sojae RIB 1045 grown on whey protein concentrate and glucose, raw or freeze-dried",
+        "inclusion_level": "1% of the curd weight raw, or 0.26% freeze-dried",
+        "main_result": "Water-soluble nitrogen, a sign of protein breakdown, was 20.0% of total nitrogen with the raw culture and 21.1% with the freeze-dried one, against 13.3% in the control"
+      },
+      "quote": "Chemical analysis of the products showed 13.3% water-soluble nitrogen (WSN) in the control, which had received noncultured media, whereas 20.0% and 21.1% WSN were found in CP and FDP experimental cheese, respectively.",
+      "locator": "Abstract; cheese making on p. 7 and statistics on p. 8 of the manuscript; Table 2"
+    }
+  ],
+  "rejected": [
+    {
+      "what": "Water, protein and fat of the cheeses (Table 2)",
+      "why": "The table gives % without saying dry or fresh, and the cheese is milk, with 1% culture at most."
+    }
+  ]
+}

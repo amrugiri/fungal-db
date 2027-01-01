@@ -1,0 +1,88 @@
+{
+  "rejected": {},
+  "cautions": {
+    "harayama-1994/miso": {
+      "note": "Water and salt were set by the miso recipe, so these figures say nothing about the nutrition of the fungus.",
+      "ladder": false
+    },
+    "harayama-1994/hardness": {
+      "note": "The paper does not say how hardness was measured, so compare this only with the A. oryzae miso from the same table."
+    },
+    "harayama-1994/hardness-oryzae": {
+      "note": "This is the comparison miso, made with A. oryzae and not A. sojae, and the paper does not say how hardness was measured."
+    },
+    "harayama-1994/free-aa": {
+      "note": "These are free amino acids in miso made with a laboratory mutant of A. sojae, not the amino acid profile of the fungus."
+    },
+    "harayama-1994/free-aa-oryzae": {
+      "note": "This is the comparison miso, made with A. oryzae and not A. sojae."
+    },
+    "harayama-1994/miso-taste": {
+      "note": "The strain is a white mutant made with ultraviolet light, and the paper does not say how many people tasted the miso."
+    },
+    "matsumoto-1989/free-aa": {
+      "note": "These are free amino acids in soy sauce brewed from soybean and wheat, averaged over nine plants, not the amino acid profile of the fungus."
+    },
+    "matsumoto-1989/free-aa-oryzae": {
+      "note": "This is the comparison soy sauce, made with A. oryzae and not A. sojae."
+    },
+    "matsumoto-1989/raw": {
+      "note": "The preference shares count only tasters who could tell the two sauces apart, and all 28 tasters made soy sauce for a living."
+    },
+    "matsumoto-1989/pasteurized": {
+      "note": "The preference shares count only tasters who could tell the two sauces apart, and all 28 tasters made soy sauce for a living."
+    },
+    "matsumoto-1989/shoyu": {
+      "note": "Soy sauce is a seasoning brewed from soybean and wheat, not a protein food made of the fungus.",
+      "ladder": false
+    },
+    "chintagavongse-2020/cheese": {
+      "note": "This is a milk cheese with at most 1% of the culture added to help it ripen, and no tasting panel was run.",
+      "ladder": false
+    },
+    "chin-2025/sojae-aroma": {
+      "note": "No human panel smelled these samples, and the paper notes that this compound is often considered an off-flavour in soymilk."
+    },
+    "ito-2021/use": {
+      "note": "This describes Japanese brewing; A. sojae has also been found in meju, a Korean fermented soybean brick."
+    },
+    "efsa-fez-2026-dap/opinion": {
+      "note": "This covers an enzyme with the fungus removed, not the fungus as a food, and EFSA did not confirm that the strain is A. sojae.",
+      "ladder": false
+    },
+    "kozaki-1974/fungal-mat": {
+      "note": "The mat was grown on an extract of soy sauce koji and includes spores, and the paper does not give the factor used to turn nitrogen into protein."
+    },
+    "kozaki-1974/soy-koji": {
+      "note": "This koji is mostly soybean and wheat, so the figure is not the protein of the fungus.",
+      "ladder": false
+    },
+    "kozaki-1974/mat-amino-acids": {
+      "note": "The table leaves out histidine, cysteine, tyrosine and tryptophan, so it cannot show which amino acid is limiting."
+    },
+    "ushijima-1982/conidia": {
+      "note": "Several A. sojae strains in the same paper had rough stalks, so smooth stalks do not hold for every strain."
+    }
+  },
+  "notes": [
+    "Nothing was rejected. The sets made with A. oryzae are control samples from the same tables, are labelled as such, and stay for comparison.",
+    "Ladder: the only verified composition set is the water and salt of a miso, and the recipe fixed both (12% salt, 47% water). It does not prove the composition step. The only set that would is kozaki-1974, which stays draft because no evidence of peer review was found.",
+    "Ladder: the two food studies are a soy sauce and a cheese with at most 1% culture. Neither is a protein food built on the fungus, so the tested step is limited. There is no approval and no product on record.",
+    "Basis: matsumoto-1989 prints mg/100 ml of raw soy sauce and harayama-1994 prints mg/100 g of miso. Neither adds the word fresh, but both are amounts per 100 of the food itself, so fresh weight is right.",
+    "kozaki-1974, Table 2, does not print a basis for the amino acids. The methods say the fungal mat was dried at 105 °C before it was hydrolysed, so dry weight is supported for the mat. Table 1 prints 'dry basis'.",
+    "kozaki-1974 found 9.9% glucosamine in the dry mat. Kjeldahl nitrogen counts glucosamine nitrogen too, so the crude protein may overstate true protein.",
+    "Glutamic acid goes opposite ways in two foods. In soy sauce (matsumoto-1989) A. sojae gave more than A. oryzae, 1,520 against 1,305 mg/100 ml. In miso (harayama-1994) it gave less, 415.5 against 453.1 mg/100 g. Strains, food and ageing differ. Both stay.",
+    "harayama-1994 gives two figures for glutamic acid in the same A. sojae miso: 434 mg/100 g in Table 3 and 415.5 in Table 4. For the A. oryzae miso they are 452 and 453.1. The paper does not explain it. The Table 4 set stays because its rows and ammonia add up to the printed total.",
+    "matsumoto-1989: the nine plants varied widely. With A. sojae, arginine ran from 16 to 453 and glutamic acid from 1,205 to 1,787 mg/100 ml. The differences from A. oryzae in proline, alanine and tyrosine were not significant.",
+    "matsumoto-1989: the English abstract says the A. sojae soy sauce had 'scarcely any free amino acids, except' glutamic acid. Table 5 and the Japanese text show only that most were somewhat lower. The table is right.",
+    "matsumoto-1989 does not say whether the tasters knew which sauce was which. With A. sojae, total nitrogen was lower, 1.74 against 1.82%.",
+    "harayama-1994: strain No. 601 came from JCM 2260 by ultraviolet light. The authors call it a colour mutant with enzyme activities close to its parent, and say ordinary A. sojae is hardly used for miso because its green spores darken the paste. ito-2021 lists miso as a use, mostly behind soy sauce. Both stay.",
+    "kim-2017 says A. sojae is seldom used in Korean industry, although it was isolated from naturally moulded meju.",
+    "Name: frisvad-2019 cites Sakag. & K. Yamada 1944, NCBI cites Sakaguchi & K. Yamada ex Murakami 1971. Both accept the same species under the same name. Only the author citation differs, so readers get no caution.",
+    "One strain, several numbers: frisvad-2019 lists ATCC 42251, RIB 1045, IFO 30112, IAM 2669 and CBS 100928 as the same type strain. So the chin-2025 soybeans, the chintagavongse-2020 cheese, the kim-2017 type and ushijima-1982 ATCC 42251 all used it. They are not independent strains.",
+    "Spore size for that strain is 4.3-6.4 µm in kim-2017 (potato dextrose agar) and 5.0-6.0 µm in ushijima-1982 (usually Czapek agar). Across strains, kim-2017 reaches 7.5 µm (SMF 126) and ushijima-1982 7.7 µm (ATCC 20387, ATCC 20388). Both stay.",
+    "Toxins: frisvad-2019, ito-2021 and ushijima-1982 agree that A. sojae makes no aflatoxins. frisvad-2019 names it among six species with no known mycotoxins, yet lists kojic acid and aspergillic acid for it in Table 3 and versicolorins in strain CBS 100936. ushijima-1982 found kojic acid in three of its seven A. sojae strains.",
+    "ito-2021 was written by two Kikkoman employees, and two of the three ushijima-1982 authors worked there. Kikkoman makes soy sauce.",
+    "chin-2025 states that it had no human sensory panel. The mushroom-like smell is the authors' reading of the compound they measured. matsumoto-1989 reports a mushroom-like smell from koji independently."
+  ]
+}

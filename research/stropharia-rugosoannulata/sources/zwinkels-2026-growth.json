@@ -1,0 +1,35 @@
+{
+ "source": {
+  "id": "zwinkels-2026-growth",
+  "kind": "journal",
+  "authors": "Zwinkels J, van Oorschot S, van Mastrigt O, Smid EJ",
+  "year": 2026,
+  "title": "The potential of mycelium from mushroom-producing fungi in alternative protein production: a focus on fungal growth, metabolism, and nutrition",
+  "venue": "Current Research in Food Science 12, 101278",
+  "doi": "10.1016/j.crfs.2025.101278",
+  "url": "https://doi.org/10.1016/j.crfs.2025.101278",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12810349/fullTextXML",
+  "funding": "Good Food Institute, Alternative protein research grant 22-FM-NL-FCA-1-310"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "zwinkels-2026-growth/yield",
+   "field": "production",
+   "value": "In liquid malt extract culture, it had the lowest mycelial biomass yield of the fungi tested, 10.4%.",
+   "record": {
+    "form": "mycelium, CBS 288.85",
+    "process": "shaking flasks with malt extract broth"
+   },
+   "quote": "Mycelial biomass yield ranged from 10.4 % (S. rugosoannulata) to 30.7 % (P. pulmonarius), while R. microsporus produced the second highest yield with 27.5 %.",
+   "locator": "Section 3, text on Fig. 2"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Brewer's spent grain fermented with this species",
+   "why": "A fermented grain with no protein, taste or texture value printed for this species."
+  }
+ ]
+}

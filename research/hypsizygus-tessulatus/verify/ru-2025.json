@@ -1,0 +1,16 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12731242/fullTextXML",
+  "sets": {},
+  "facts": {
+    "ru-2025/allergy": {
+      "found": true,
+      "value": "A 17-year-old with mould allergy had 3 episodes of anaphylaxis after eating seafood mushrooms or fried mushrooms of unknown type",
+      "record": {
+        "material": "fruiting_body"
+      },
+      "quote": "experienced 3 episodes of anaphylaxis within 30 minutes to 1 hour after consuming seafood mushrooms or fried mushrooms (exact type unknown)",
+      "agrees": true
+    }
+  }
+}

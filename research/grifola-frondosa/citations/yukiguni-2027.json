@@ -1,0 +1,17 @@
+{
+  "id": "yukiguni-2027",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Page opened with a browser user agent (HTTP 200). Title 'キノコのお肉（お肉だけ）' matches the record; the publisher is ユキグニファクトリー株式会社 (Yukiguni Factory Co., Ltd.).",
+    "Ingredients on the page begin 'まいたけ水煮（国内製造）、米たんぱく、乳たんぱく、…', i.e. boiled maitake (made in Japan), rice protein, milk protein, matching the record's fact. The page text uses 乳たんぱく where the record says milk protein: same thing.",
+    "Year 2027 is the read date (2027-01-01); the page prints no publication year. Company product page, not peer-reviewed."
+  ]
+}

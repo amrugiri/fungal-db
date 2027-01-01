@@ -1,0 +1,18 @@
+{
+  "id": "aesan-2019-grifola",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "The link opens: it returns HTTP 200 with content-type application/pdf. The downloaded file (362628 bytes) is byte-identical (same SHA-256) to /tmp/grifola-work/pdf/aesan-2019-grifola.pdf.",
+    "The PDF is one page and carries 'Ref. Ares(2019)6700914 - 29/10/2019', matching the record's reference and date. Title reads 'Application for consultation to determine the status of a novel food, pursuant to Article 4(2) of the Regulation (EU) 2015/2283' for 'Grifola frondosa dehydrated mycelium powder', recipient Member State AESAN. The record's title is a paraphrase of this wording; the subject, article and issuer match.",
+    "The PDF states the status as Novel Food, and that the carpophore has a history of safe and significant consumption in the EU before May 15, 1997 but this is not valid for the mycelium. Regulatory document, not peer-reviewed. A HEAD request reported content-length 0; a GET delivers the full file.",
+    "Year 2019 comes from the Ares reference, not from a printed publication date of the letter."
+  ]
+}

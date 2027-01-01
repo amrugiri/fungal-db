@@ -1,0 +1,187 @@
+{
+ "source": {
+  "id": "chun-2020-lexicon",
+  "kind": "journal",
+  "authors": "Chun S, Chambers E, Han I",
+  "year": 2020,
+  "title": "Development of a Sensory Flavor Lexicon for Mushrooms and Subsequent Characterization of Fresh and Dried Mushrooms",
+  "venue": "Foods",
+  "doi": "10.3390/foods9080980",
+  "url": "https://doi.org/10.3390/foods9080980",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7466268/fullTextXML",
+  "funding": "U.S. Department of Agriculture, National Institute of Food and Agriculture (Hatch 1016242); Sunchon National University"
+ },
+ "sets": [
+  {
+   "id": "chun-2020-lexicon/maitake-dried-broth",
+   "kind": "sensory_panel",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Tables 3 and 4, row 'Dried | Maitake'",
+   "record": {
+    "preparation": "Broth from dried maitake: 30 g simmered in 1 L water, served at 71 °C",
+    "panel_size": "6",
+    "panel_type": "highly trained descriptive panel, Kansas State University",
+    "scale_min": "0",
+    "scale_max": "15",
+    "scale_words": "0 = none, 15 = extremely high",
+    "comparison_samples": "26 other fresh, dried and powdered mushroom samples"
+   },
+   "rows": [
+    {
+     "key": "musty_dusty_papery",
+     "value": 2.0,
+     "unit": "score",
+     "quote": "Dried | Maitake | 2.0 | 0.1 | 1.4 | 0.4 | 0.2 | 0.1 | 0.3 | 0.1 | 0.7 | 1.8 |"
+    },
+    {
+     "key": "musty_earthy_humus",
+     "value": 0.1,
+     "unit": "score",
+     "quote": "Dried | Maitake | 2.0 | 0.1 | 1.4 | 0.4 | 0.2 | 0.1 | 0.3 | 0.1 | 0.7 | 1.8 |"
+    },
+    {
+     "key": "musty_earthy_damp",
+     "value": 1.4,
+     "unit": "score",
+     "quote": "Dried | Maitake | 2.0 | 0.1 | 1.4 | 0.4 | 0.2 | 0.1 | 0.3 | 0.1 | 0.7 | 1.8 |"
+    },
+    {
+     "key": "musty_earthy_potato",
+     "value": 0.4,
+     "unit": "score",
+     "quote": "Dried | Maitake | 2.0 | 0.1 | 1.4 | 0.4 | 0.2 | 0.1 | 0.3 | 0.1 | 0.7 | 1.8 |"
+    },
+    {
+     "key": "musty_fermented",
+     "value": 0.2,
+     "unit": "score",
+     "quote": "Dried | Maitake | 2.0 | 0.1 | 1.4 | 0.4 | 0.2 | 0.1 | 0.3 | 0.1 | 0.7 | 1.8 |"
+    },
+    {
+     "key": "musty_leather_new",
+     "value": 0.1,
+     "unit": "score",
+     "quote": "Dried | Maitake | 2.0 | 0.1 | 1.4 | 0.4 | 0.2 | 0.1 | 0.3 | 0.1 | 0.7 | 1.8 |"
+    },
+    {
+     "key": "musty_leather_old",
+     "value": 0.3,
+     "unit": "score",
+     "quote": "Dried | Maitake | 2.0 | 0.1 | 1.4 | 0.4 | 0.2 | 0.1 | 0.3 | 0.1 | 0.7 | 1.8 |"
+    },
+    {
+     "key": "musty_moldy_cheesy",
+     "value": 0.1,
+     "unit": "score",
+     "quote": "Dried | Maitake | 2.0 | 0.1 | 1.4 | 0.4 | 0.2 | 0.1 | 0.3 | 0.1 | 0.7 | 1.8 |"
+    },
+    {
+     "key": "musty_moldy_damp",
+     "value": 0.7,
+     "unit": "score",
+     "quote": "Dried | Maitake | 2.0 | 0.1 | 1.4 | 0.4 | 0.2 | 0.1 | 0.3 | 0.1 | 0.7 | 1.8 |"
+    },
+    {
+     "key": "musty_mushroomy",
+     "value": 1.8,
+     "unit": "score",
+     "quote": "Dried | Maitake | 2.0 | 0.1 | 1.4 | 0.4 | 0.2 | 0.1 | 0.3 | 0.1 | 0.7 | 1.8 |"
+    },
+    {
+     "key": "fishy",
+     "value": 0.0,
+     "unit": "score",
+     "quote": "Dried | Maitake | 0.0 | 0.9 | 0.4 | 1.4 | 0.4 | 0.8 | 0.7 | 0.3 | 0.9 | 0.1 | 0.2 | 3.2 | 1.1 | 0.9 | 1.4 |"
+    },
+    {
+     "key": "woody",
+     "value": 0.9,
+     "unit": "score",
+     "quote": "Dried | Maitake | 0.0 | 0.9 | 0.4 | 1.4 | 0.4 | 0.8 | 0.7 | 0.3 | 0.9 | 0.1 | 0.2 | 3.2 | 1.1 | 0.9 | 1.4 |"
+    },
+    {
+     "key": "nutty",
+     "value": 0.4,
+     "unit": "score",
+     "quote": "Dried | Maitake | 0.0 | 0.9 | 0.4 | 1.4 | 0.4 | 0.8 | 0.7 | 0.3 | 0.9 | 0.1 | 0.2 | 3.2 | 1.1 | 0.9 | 1.4 |"
+    },
+    {
+     "key": "brown",
+     "value": 1.4,
+     "unit": "score",
+     "quote": "Dried | Maitake | 0.0 | 0.9 | 0.4 | 1.4 | 0.4 | 0.8 | 0.7 | 0.3 | 0.9 | 0.1 | 0.2 | 3.2 | 1.1 | 0.9 | 1.4 |"
+    },
+    {
+     "key": "green",
+     "value": 0.4,
+     "unit": "score",
+     "quote": "Dried | Maitake | 0.0 | 0.9 | 0.4 | 1.4 | 0.4 | 0.8 | 0.7 | 0.3 | 0.9 | 0.1 | 0.2 | 3.2 | 1.1 | 0.9 | 1.4 |"
+    },
+    {
+     "key": "cardboard",
+     "value": 0.8,
+     "unit": "score",
+     "quote": "Dried | Maitake | 0.0 | 0.9 | 0.4 | 1.4 | 0.4 | 0.8 | 0.7 | 0.3 | 0.9 | 0.1 | 0.2 | 3.2 | 1.1 | 0.9 | 1.4 |"
+    },
+    {
+     "key": "burnt_ashy",
+     "value": 0.7,
+     "unit": "score",
+     "quote": "Dried | Maitake | 0.0 | 0.9 | 0.4 | 1.4 | 0.4 | 0.8 | 0.7 | 0.3 | 0.9 | 0.1 | 0.2 | 3.2 | 1.1 | 0.9 | 1.4 |"
+    },
+    {
+     "key": "potato",
+     "value": 0.3,
+     "unit": "score",
+     "quote": "Dried | Maitake | 0.0 | 0.9 | 0.4 | 1.4 | 0.4 | 0.8 | 0.7 | 0.3 | 0.9 | 0.1 | 0.2 | 3.2 | 1.1 | 0.9 | 1.4 |"
+    },
+    {
+     "key": "umami",
+     "value": 0.9,
+     "unit": "score",
+     "quote": "Dried | Maitake | 0.0 | 0.9 | 0.4 | 1.4 | 0.4 | 0.8 | 0.7 | 0.3 | 0.9 | 0.1 | 0.2 | 3.2 | 1.1 | 0.9 | 1.4 |"
+    },
+    {
+     "key": "protein_vegetable",
+     "value": 0.1,
+     "unit": "score",
+     "quote": "Dried | Maitake | 0.0 | 0.9 | 0.4 | 1.4 | 0.4 | 0.8 | 0.7 | 0.3 | 0.9 | 0.1 | 0.2 | 3.2 | 1.1 | 0.9 | 1.4 |"
+    },
+    {
+     "key": "yeasty",
+     "value": 0.2,
+     "unit": "score",
+     "quote": "Dried | Maitake | 0.0 | 0.9 | 0.4 | 1.4 | 0.4 | 0.8 | 0.7 | 0.3 | 0.9 | 0.1 | 0.2 | 3.2 | 1.1 | 0.9 | 1.4 |"
+    },
+    {
+     "key": "bitter",
+     "value": 3.2,
+     "unit": "score",
+     "quote": "Dried | Maitake | 0.0 | 0.9 | 0.4 | 1.4 | 0.4 | 0.8 | 0.7 | 0.3 | 0.9 | 0.1 | 0.2 | 3.2 | 1.1 | 0.9 | 1.4 |"
+    },
+    {
+     "key": "sweet_aromatics",
+     "value": 1.1,
+     "unit": "score",
+     "quote": "Dried | Maitake | 0.0 | 0.9 | 0.4 | 1.4 | 0.4 | 0.8 | 0.7 | 0.3 | 0.9 | 0.1 | 0.2 | 3.2 | 1.1 | 0.9 | 1.4 |"
+    },
+    {
+     "key": "sour",
+     "value": 0.9,
+     "unit": "score",
+     "quote": "Dried | Maitake | 0.0 | 0.9 | 0.4 | 1.4 | 0.4 | 0.8 | 0.7 | 0.3 | 0.9 | 0.1 | 0.2 | 3.2 | 1.1 | 0.9 | 1.4 |"
+    },
+    {
+     "key": "astringent",
+     "value": 1.4,
+     "unit": "score",
+     "quote": "Dried | Maitake | 0.0 | 0.9 | 0.4 | 1.4 | 0.4 | 0.8 | 0.7 | 0.3 | 0.9 | 0.1 | 0.2 | 3.2 | 1.1 | 0.9 | 1.4 |"
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "rejected": []
+}

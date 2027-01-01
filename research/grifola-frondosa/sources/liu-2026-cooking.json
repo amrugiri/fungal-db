@@ -1,0 +1,74 @@
+{
+ "source": {
+  "id": "liu-2026-cooking",
+  "kind": "journal",
+  "authors": "Liu Z, Zhao J, Cheng Z, Zhang X, Pan M, Pang B, Zhang R, Wei P, Cheng X, Wang Y, Sun Y, Xu L",
+  "year": 2026,
+  "title": "Comparison of volatile compounds in Grifola frondosa under different cooking methods using HS-SPME-GC–MS and HS-GC-IMS",
+  "venue": "Food Chemistry: X",
+  "doi": "10.1016/j.fochx.2026.104025",
+  "url": "https://doi.org/10.1016/j.fochx.2026.104025",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13235474/fullTextXML",
+  "funding": "National Natural Science Foundation of China (32202083) and other Chinese public funds"
+ },
+ "sets": [
+  {
+   "id": "liu-2026-cooking/composition",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Section 2.1, Materials",
+   "record": {
+    "strain_or_product": "Maitake from Xi'an Baisite Biotechnology Co., Ltd., 2024",
+    "protein_method": "Kjeldahl, AOAC 978.04; carbohydrate by difference",
+    "nitrogen_factor": "not stated"
+   },
+   "rows": [
+    {
+     "key": "carbohydrate",
+     "value": 70.4,
+     "unit": "%",
+     "quote": "The main chemical components of the raw materials are: carbohydrate 70.4%, crude protein 18.6%, crude fat 4.5%, crude ash 6.5%. The final results of all components are expressed on a dry weight basis."
+    },
+    {
+     "key": "protein",
+     "value": 18.6,
+     "unit": "%",
+     "quote": "The main chemical components of the raw materials are: carbohydrate 70.4%, crude protein 18.6%, crude fat 4.5%, crude ash 6.5%. The final results of all components are expressed on a dry weight basis."
+    },
+    {
+     "key": "fat",
+     "value": 4.5,
+     "unit": "%",
+     "quote": "The main chemical components of the raw materials are: carbohydrate 70.4%, crude protein 18.6%, crude fat 4.5%, crude ash 6.5%. The final results of all components are expressed on a dry weight basis."
+    },
+    {
+     "key": "ash",
+     "value": 6.5,
+     "unit": "%",
+     "quote": "The main chemical components of the raw materials are: carbohydrate 70.4%, crude protein 18.6%, crude fat 4.5%, crude ash 6.5%. The final results of all components are expressed on a dry weight basis."
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "liu-2026-cooking/octenol",
+   "field": "aroma_compound",
+   "value": "1-Octen-3-ol, a mushroom and grassy smell, the main alcohol in uncooked maitake soaked in warm water",
+   "record": {
+    "material": "fruiting_body",
+    "method": "HS-SPME-GC–MS"
+   },
+   "quote": "Among the detected alcohols, 1-octen-3-ol, responsible for a strong mushroom and grassy odor, was a major contributor to mushroom aroma (Hiraide et al., 2004). In uncooked sample, the content of 1-octen-3-ol was the highest among the detected alcohols, at 1343.8 μg/kg, indicating it was the predominant alcohol in Grifola frondosa.",
+   "locator": "Section 3.2, alcohols"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Table 1, panel scores for cooked maitake",
+   "why": "Means of 9.06 and 9.05 lie above the end of the 0 to 9 scale, so the table cannot be right as printed."
+  }
+ ]
+}

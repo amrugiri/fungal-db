@@ -1,0 +1,76 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://api.gbif.org/v1/species/9015458",
+  "sets": {},
+  "facts": {
+    "gbif-9015458/name": {
+      "found": true,
+      "value": "Hypsizygus tessulatus (Bull.) Singer, accepted; published in Mycologia 39(1): 78, 1947",
+      "record": {
+        "authority": "(Bull.) Singer, (1947). Mycologia 39(1): 78."
+      },
+      "quote": "\"scientificName\":\"Hypsizygus tessulatus (Bull.) Singer\" … \"taxonomicStatus\":\"ACCEPTED\" … \"publishedIn\":\"(1947). Mycologia 39(1): 78.\"",
+      "agrees": true
+    },
+    "gbif-9015458/common-name": {
+      "found": true,
+      "value": "Beech Mushroom",
+      "quote": "\"vernacularName\":\"Beech Mushroom\"",
+      "agrees": true
+    },
+    "gbif-9015458/kingdom": {
+      "found": true,
+      "value": "Fungi",
+      "record": {
+        "rank": "kingdom"
+      },
+      "quote": "\"kingdom\":\"Fungi\"",
+      "agrees": true
+    },
+    "gbif-9015458/phylum": {
+      "found": true,
+      "value": "Basidiomycota",
+      "record": {
+        "rank": "phylum"
+      },
+      "quote": "\"phylum\":\"Basidiomycota\"",
+      "agrees": true
+    },
+    "gbif-9015458/class": {
+      "found": true,
+      "value": "Agaricomycetes",
+      "record": {
+        "rank": "class"
+      },
+      "quote": "\"class\":\"Agaricomycetes\"",
+      "agrees": true
+    },
+    "gbif-9015458/order": {
+      "found": true,
+      "value": "Agaricales",
+      "record": {
+        "rank": "order"
+      },
+      "quote": "\"order\":\"Agaricales\"",
+      "agrees": true
+    },
+    "gbif-9015458/family": {
+      "found": true,
+      "value": "Lyophyllaceae",
+      "record": {
+        "rank": "family"
+      },
+      "quote": "\"family\":\"Lyophyllaceae\"",
+      "agrees": true
+    },
+    "gbif-9015458/genus": {
+      "found": true,
+      "value": "Hypsizygus",
+      "record": {
+        "rank": "genus"
+      },
+      "quote": "\"genus\":\"Hypsizygus\"",
+      "agrees": true
+    }
+  }
+}

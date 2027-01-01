@@ -1,0 +1,234 @@
+{
+ "source": {
+  "id": "park-2023-brown",
+  "kind": "journal",
+  "authors": "Park JS, Park HJ, Cho YJ, Jung HY",
+  "year": 2023,
+  "title": "Physicochemical Cold Storage Characteristics of a Novel Brown Hypsizygus marmoreus Cultivar",
+  "venue": "Journal of the Korean Society of Food Science and Nutrition 52(6): 584-597",
+  "doi": "10.3746/jkfn.2023.52.6.584",
+  "url": "https://doi.org/10.3746/jkfn.2023.52.6.584",
+  "access": "full_text",
+  "read_at": "https://www.e-jkfn.org/journal/view.html?doi=10.3746/jkfn.2023.52.6.584",
+  "funding": null
+ },
+ "sets": [
+  {
+   "id": "park-2023-brown/cap-eg1113",
+   "kind": "texture",
+   "material": "cap",
+   "basis": "not_applicable",
+   "locator": "Table 3, day 0, EG1113 pileus",
+   "record": {
+    "instrument": "Compac-100 rheometer, Sun Science",
+    "test_settings": "cylinder probe No. 1, 20 mm across; table speed 120 mm/min; pieces 10 mm high and 15 mm wide; at least 10 tests",
+    "preparation": "raw, on the day storage began",
+    "comparison_samples": "EG1113, HSI and FKOK, three brown varieties",
+    "sample": "EG1113, a new brown Korean variety"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 20960.0,
+     "unit": "g/cm2",
+     "sd": 2883.84,
+     "quote": "Hardness(g/cm2) | Pileus | EG1113 | 20,960.00±2,883.84a1)2)"
+    },
+    {
+     "key": "springiness",
+     "value": 106.38,
+     "unit": "%",
+     "sd": 2.77,
+     "quote": "Springiness (%) | Pileus | EG1113 | 106.38±2.77a"
+    },
+    {
+     "key": "cohesiveness",
+     "value": 123.07,
+     "unit": "%",
+     "sd": 6.95,
+     "quote": "Cohesiveness (%) | Pileus | EG1113 | 123.07±6.95ab"
+    }
+   ]
+  },
+  {
+   "id": "park-2023-brown/cap-hsi",
+   "kind": "texture",
+   "material": "cap",
+   "basis": "not_applicable",
+   "locator": "Table 3, day 0, HSI pileus",
+   "record": {
+    "instrument": "Compac-100 rheometer, Sun Science",
+    "test_settings": "cylinder probe No. 1, 20 mm across; table speed 120 mm/min; pieces 10 mm high and 15 mm wide; at least 10 tests",
+    "preparation": "raw, on the day storage began",
+    "comparison_samples": "EG1113, HSI and FKOK, three brown varieties",
+    "sample": "HSI, brown Korean market variety"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 14197.0,
+     "unit": "g/cm2",
+     "sd": 2751.91,
+     "quote": "HSI | 14,197.00±2,751.91a | 16,978.75±2,065.99b"
+    },
+    {
+     "key": "springiness",
+     "value": 111.08,
+     "unit": "%",
+     "sd": 8.58,
+     "quote": "HSI | 111.08±8.58a | 111.34±7.09a"
+    },
+    {
+     "key": "cohesiveness",
+     "value": 108.03,
+     "unit": "%",
+     "sd": 10.35,
+     "quote": "HSI | 108.03±10.35a | 105.78±5.76a"
+    },
+    {
+     "key": "chewiness",
+     "value": 22749.42,
+     "unit": "g",
+     "sd": 2901.69,
+     "quote": "HSI | 22,749.42±2,901.69b | 21,494.89±1,944.47b"
+    }
+   ]
+  },
+  {
+   "id": "park-2023-brown/stem-eg1113",
+   "kind": "texture",
+   "material": "stem",
+   "basis": "not_applicable",
+   "locator": "Table 3, day 0, EG1113 stipe",
+   "record": {
+    "instrument": "Compac-100 rheometer, Sun Science",
+    "test_settings": "cylinder probe No. 1, 20 mm across; table speed 120 mm/min; pieces 10 mm high and 15 mm wide; at least 10 tests",
+    "preparation": "raw, on the day storage began",
+    "comparison_samples": "EG1113, HSI and FKOK, three brown varieties",
+    "sample": "EG1113, a new brown Korean variety"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 9131.63,
+     "unit": "g/cm2",
+     "sd": 1862.29,
+     "quote": "Stipe | EG1113 | 9,131.63±1,862.29a | 9,862.00±1,139.39a"
+    },
+    {
+     "key": "springiness",
+     "value": 105.41,
+     "unit": "%",
+     "sd": 1.61,
+     "quote": "Stipe | EG1113 | 105.41±1.61a | 106.97±1.30a"
+    },
+    {
+     "key": "cohesiveness",
+     "value": 123.07,
+     "unit": "%",
+     "sd": 8.18,
+     "quote": "Stipe | EG1113 | 123.07±8.18a | 124.62±9.45a"
+    },
+    {
+     "key": "chewiness",
+     "value": 9927.31,
+     "unit": "g",
+     "sd": 2720.69,
+     "quote": "Stipe | EG1113 | 9,927.31±2,720.69c | 8,276.25±1,157.35bc"
+    }
+   ]
+  },
+  {
+   "id": "park-2023-brown/stem-hsi",
+   "kind": "texture",
+   "material": "stem",
+   "basis": "not_applicable",
+   "locator": "Table 3, day 0, HSI stipe",
+   "record": {
+    "instrument": "Compac-100 rheometer, Sun Science",
+    "test_settings": "cylinder probe No. 1, 20 mm across; table speed 120 mm/min; pieces 10 mm high and 15 mm wide; at least 10 tests",
+    "preparation": "raw, on the day storage began",
+    "comparison_samples": "EG1113, HSI and FKOK, three brown varieties",
+    "sample": "HSI, brown Korean market variety"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 6400.0,
+     "unit": "g/cm2",
+     "sd": 2165.31,
+     "quote": "HSI | 6,400.00±2,165.31a | 13,738.88±2,707.55b"
+    },
+    {
+     "key": "springiness",
+     "value": 105.29,
+     "unit": "%",
+     "sd": 2.06,
+     "quote": "HSI | 105.29±2.06a | 106.75±2.66a"
+    },
+    {
+     "key": "cohesiveness",
+     "value": 149.14,
+     "unit": "%",
+     "sd": 17.71,
+     "quote": "HSI | 149.14±17.71a | 148.63±18.44a"
+    },
+    {
+     "key": "chewiness",
+     "value": 14470.43,
+     "unit": "g",
+     "sd": 2749.99,
+     "quote": "HSI | 14,470.43±2,749.99a | 15,574.00±3,811.67a"
+    }
+   ]
+  },
+  {
+   "id": "park-2023-brown/size-eg1113",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 2, day 0",
+   "record": {
+    "strain_or_product": "EG1113, brown",
+    "conditions": "grown in bottles, measured right after harvest",
+    "method": "calipers"
+   },
+   "rows": [
+    {
+     "key": "cap_diameter",
+     "value": 12.93,
+     "unit": "mm",
+     "sd": 1.77,
+     "quote": "0 | 12.93±1.77a1)2) | 84.00±8.79a"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "park-2023-brown/white-less-bitter",
+   "field": "flavour",
+   "value": "White varieties tend to be less bitter than brown ones",
+   "record": {
+    "material": "fruiting_body",
+    "how_judged": "stated in the introduction, citing a 2012 paper; not tested here"
+   },
+   "quote": "흰색 품종은 교배에 의해 육성된 품종으로 갈색 느티만가닥에 비해 쓴맛이 적은 편이다(Bolormaa 등, 2012)",
+   "locator": "Introduction"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Taste scores, Figure 5",
+   "why": "The text does not say whether they are for 1 or 2 minutes of blanching, and a high bitterness score could mean strong or pleasant"
+  },
+  {
+   "what": "Chewiness of the EG1113 cap",
+   "why": "Printed as \"25.415.44\", which is not a number"
+  },
+  {
+   "what": "β-glucan",
+   "why": "The paper does not print whether it is per dry or fresh weight"
+  }
+ ]
+}

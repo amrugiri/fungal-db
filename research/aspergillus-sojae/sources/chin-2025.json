@@ -1,0 +1,35 @@
+{
+  "source": {
+    "id": "chin-2025",
+    "kind": "journal",
+    "authors": "Chin XH, Soh R, Chan G, Ng P, Thong A, Elhalis H, Yoganathan K, Chow Y, Liu SQ",
+    "year": 2025,
+    "title": "Modulating the aroma and taste profile of soybean using novel strains for fermentation",
+    "venue": "Current Research in Food Science",
+    "doi": "10.1016/j.crfs.2024.100933",
+    "url": "https://doi.org/10.1016/j.crfs.2024.100933",
+    "access": "full_text",
+    "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11683219/fullTextXML",
+    "funding": "Agency for Science, Technology and Research (A*STAR), Singapore"
+  },
+  "sets": [],
+  "facts": [
+    {
+      "id": "chin-2025/sojae-aroma",
+      "field": "aroma_compound",
+      "value": "1-Octen-3-ol, which the authors link to mushroom-like and earthy odours in soybeans fermented with A. sojae",
+      "record": {
+        "material": "soaked, dehulled soybeans fermented for 72 h with A. sojae ATCC 42251",
+        "method": "GC-MS, headspace solid-phase microextraction"
+      },
+      "quote": "Fungi-fermented samples, such as those with AS and PN, exhibited mushroom-like and earthy odours due to the formation of 1-octen-3-ol from linoleic acid oxygenation.",
+      "locator": "Results, paragraph on 1-octen-3-ol; AS is A. sojae (Table 1)"
+    }
+  ],
+  "rejected": [
+    {
+      "what": "Free amino acids, umami and taste map for A. sojae",
+      "why": "Printed only as figures. Values are not read off graphs."
+    }
+  ]
+}

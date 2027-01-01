@@ -1,0 +1,350 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=8_08016_7",
+  "sets": {
+    "mext-08016/raw": {
+      "material": "fruiting_body",
+      "basis": "fresh_weight",
+      "record": {
+        "material": "fruiting_body",
+        "strain_or_product": "ぶなしめじ 生 (beech mushrooms, raw), food number 08016",
+        "protein_method": "not stated on the page (the page also gives protein from amino acid composition, 1.6 g)",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "energy": {
+          "value": 26,
+          "unit": "kcal/100 g",
+          "quote": "エネルギー | 26 | kcal"
+        },
+        "moisture": {
+          "value": 91.1,
+          "unit": "g/100 g",
+          "quote": "水分 | 91.1 | g"
+        },
+        "protein": {
+          "value": 2.7,
+          "unit": "g/100 g",
+          "quote": "たんぱく質 | 2.7 | g"
+        },
+        "fat": {
+          "value": 0.5,
+          "unit": "g/100 g",
+          "quote": "脂質 | 0.5 | g"
+        },
+        "cholesterol": {
+          "value": 0,
+          "unit": "mg/100 g",
+          "quote": "コレステロール | 0 | mg"
+        },
+        "carbohydrate": {
+          "value": 4.8,
+          "unit": "g/100 g",
+          "quote": "炭水化物 | 4.8 | g"
+        },
+        "fibre": {
+          "value": 3,
+          "unit": "g/100 g",
+          "quote": "食物繊維総量 | 3.0 | g"
+        },
+        "ash": {
+          "value": 0.9,
+          "unit": "g/100 g",
+          "quote": "灰分 | 0.9 | g"
+        },
+        "sodium": {
+          "value": 2,
+          "unit": "mg/100 g",
+          "quote": "ナトリウム | 2 | mg"
+        },
+        "potassium": {
+          "value": 370,
+          "unit": "mg/100 g",
+          "quote": "カリウム | 370 | mg"
+        },
+        "calcium": {
+          "value": 1,
+          "unit": "mg/100 g",
+          "quote": "カルシウム | 1 | mg"
+        },
+        "magnesium": {
+          "value": 11,
+          "unit": "mg/100 g",
+          "quote": "マグネシウム | 11 | mg"
+        },
+        "phosphorus": {
+          "value": 96,
+          "unit": "mg/100 g",
+          "quote": "リン | 96 | mg"
+        },
+        "iron": {
+          "value": 0.5,
+          "unit": "mg/100 g",
+          "quote": "鉄 | 0.5 | mg"
+        },
+        "zinc": {
+          "value": 0.5,
+          "unit": "mg/100 g",
+          "quote": "亜鉛 | 0.5 | mg"
+        },
+        "riboflavin": {
+          "value": 0.17,
+          "unit": "mg/100 g",
+          "quote": "ビタミンB2 | 0.17 | mg"
+        },
+        "niacin": {
+          "value": 6.1,
+          "unit": "mg/100 g",
+          "quote": "ナイアシン | 6.1 | mg"
+        },
+        "vitamin_b12": {
+          "value": 0.1,
+          "unit": "μg/100 g",
+          "quote": "ビタミンB12 | 0.1 | μg"
+        },
+        "folate": {
+          "value": 29,
+          "unit": "μg/100 g",
+          "quote": "葉酸 | 29 | μg"
+        },
+        "vitamin_c": {
+          "value": 0,
+          "unit": "mg/100 g",
+          "quote": "ビタミンC | 0 | mg"
+        }
+      }
+    },
+    "mext-08016/raw-amino-acids": {
+      "material": "fruiting_body",
+      "basis": "fresh_weight",
+      "record": {
+        "material": "fruiting_body",
+        "strain_or_product": "ぶなしめじ 生 (beech mushrooms, raw), food number 08016",
+        "hydrolysis_method": "not stated on the page"
+      },
+      "rows": {
+        "isoleucine": {
+          "value": 80,
+          "unit": "mg/100 g",
+          "quote": "イソロイシン | 80 | mg"
+        },
+        "leucine": {
+          "value": 130,
+          "unit": "mg/100 g",
+          "quote": "ロイシン | 130 | mg"
+        },
+        "lysine": {
+          "value": 120,
+          "unit": "mg/100 g",
+          "quote": "リシン (リジン) | 120 | mg"
+        },
+        "methionine": {
+          "value": 17,
+          "unit": "mg/100 g",
+          "quote": "メチオニン | 17 | mg"
+        },
+        "cysteine": {
+          "value": 25,
+          "unit": "mg/100 g",
+          "quote": "シスチン | 25 | mg"
+        },
+        "methionine_cysteine": {
+          "value": 41,
+          "unit": "mg/100 g",
+          "quote": "含硫アミノ酸 合計 | 41 | mg"
+        },
+        "phenylalanine": {
+          "value": 80,
+          "unit": "mg/100 g",
+          "quote": "フェニルアラニン | 80 | mg"
+        },
+        "tyrosine": {
+          "value": 61,
+          "unit": "mg/100 g",
+          "quote": "チロシン | 61 | mg"
+        },
+        "phenylalanine_tyrosine": {
+          "value": 140,
+          "unit": "mg/100 g",
+          "quote": "芳香族アミノ酸 合計 | 140 | mg"
+        },
+        "threonine": {
+          "value": 100,
+          "unit": "mg/100 g",
+          "quote": "トレオニン (スレオニン) | 100 | mg"
+        },
+        "tryptophan": {
+          "value": 19,
+          "unit": "mg/100 g",
+          "quote": "トリプトファン | 19 | mg"
+        },
+        "valine": {
+          "value": 100,
+          "unit": "mg/100 g",
+          "quote": "バリン | 100 | mg"
+        },
+        "histidine": {
+          "value": 50,
+          "unit": "mg/100 g",
+          "quote": "ヒスチジン | 50 | mg"
+        },
+        "arginine": {
+          "value": 150,
+          "unit": "mg/100 g",
+          "quote": "アルギニン | 150 | mg"
+        },
+        "alanine": {
+          "value": 150,
+          "unit": "mg/100 g",
+          "quote": "アラニン | 150 | mg"
+        },
+        "aspartic_acid": {
+          "value": 140,
+          "unit": "mg/100 g",
+          "quote": "アスパラギン酸 | 140 | mg"
+        },
+        "glutamic_acid": {
+          "value": 320,
+          "unit": "mg/100 g",
+          "quote": "グルタミン酸 | 320 | mg"
+        },
+        "glycine": {
+          "value": 93,
+          "unit": "mg/100 g",
+          "quote": "グリシン | 93 | mg"
+        },
+        "proline": {
+          "value": 82,
+          "unit": "mg/100 g",
+          "quote": "プロリン | 82 | mg"
+        },
+        "serine": {
+          "value": 110,
+          "unit": "mg/100 g",
+          "quote": "セリン | 110 | mg"
+        },
+        "total": {
+          "value": 1800,
+          "unit": "mg/100 g",
+          "quote": "アミノ酸組成計 | 1800 | mg"
+        }
+      }
+    },
+    "mext-08016/per-g-crude-protein": {
+      "material": "fruiting_body",
+      "basis": "per_g_protein",
+      "record": {
+        "strain_or_product": "ぶなしめじ 生 (beech mushrooms, raw), Hypsizygus marmoreus, food number 08016",
+        "hydrolysis_method": "not stated on this page"
+      },
+      "rows": {
+        "isoleucine": {
+          "value": 30,
+          "unit": "mg/g",
+          "quote": "イソロイシン 30 mg (基準窒素によるたんぱく質 1 g当たりの数値)"
+        },
+        "leucine": {
+          "value": 48,
+          "unit": "mg/g",
+          "quote": "ロイシン 48 mg (基準窒素によるたんぱく質 1 g当たりの数値)"
+        },
+        "lysine": {
+          "value": 44,
+          "unit": "mg/g",
+          "quote": "リシン(リジン) 44 mg (基準窒素によるたんぱく質 1 g当たりの数値)"
+        },
+        "methionine": {
+          "value": 6.2,
+          "unit": "mg/g",
+          "quote": "メチオニン 6.2 mg (基準窒素によるたんぱく質 1 g当たりの数値)"
+        },
+        "cysteine": {
+          "value": 9.3,
+          "unit": "mg/g",
+          "quote": "シスチン 9.3 mg (基準窒素によるたんぱく質 1 g当たりの数値)"
+        },
+        "methionine_cysteine": {
+          "value": 16,
+          "unit": "mg/g",
+          "quote": "含硫アミノ酸 合計 16 mg (基準窒素によるたんぱく質 1 g当たりの数値)"
+        },
+        "phenylalanine": {
+          "value": 30,
+          "unit": "mg/g",
+          "quote": "フェニルアラニン 30 mg (基準窒素によるたんぱく質 1 g当たりの数値)"
+        },
+        "tyrosine": {
+          "value": 23,
+          "unit": "mg/g",
+          "quote": "チロシン 23 mg (基準窒素によるたんぱく質 1 g当たりの数値)"
+        },
+        "phenylalanine_tyrosine": {
+          "value": 53,
+          "unit": "mg/g",
+          "quote": "芳香族アミノ酸 合計 53 mg (基準窒素によるたんぱく質 1 g当たりの数値)"
+        },
+        "threonine": {
+          "value": 38,
+          "unit": "mg/g",
+          "quote": "トレオニン(スレオニン) 38 mg (基準窒素によるたんぱく質 1 g当たりの数値)"
+        },
+        "tryptophan": {
+          "value": 7.1,
+          "unit": "mg/g",
+          "quote": "トリプトファン 7.1 mg (基準窒素によるたんぱく質 1 g当たりの数値)"
+        },
+        "valine": {
+          "value": 38,
+          "unit": "mg/g",
+          "quote": "バリン 38 mg (基準窒素によるたんぱく質 1 g当たりの数値)"
+        },
+        "histidine": {
+          "value": 19,
+          "unit": "mg/g",
+          "quote": "ヒスチジン 19 mg (基準窒素によるたんぱく質 1 g当たりの数値)"
+        },
+        "arginine": {
+          "value": 55,
+          "unit": "mg/g",
+          "quote": "アルギニン 55 mg (基準窒素によるたんぱく質 1 g当たりの数値)"
+        },
+        "alanine": {
+          "value": 58,
+          "unit": "mg/g",
+          "quote": "アラニン 58 mg (基準窒素によるたんぱく質 1 g当たりの数値)"
+        },
+        "aspartic_acid": {
+          "value": 51,
+          "unit": "mg/g",
+          "quote": "アスパラギン酸 51 mg (基準窒素によるたんぱく質 1 g当たりの数値)"
+        },
+        "glutamic_acid": {
+          "value": 120,
+          "unit": "mg/g",
+          "quote": "グルタミン酸 120 mg (基準窒素によるたんぱく質 1 g当たりの数値)"
+        },
+        "glycine": {
+          "value": 35,
+          "unit": "mg/g",
+          "quote": "グリシン 35 mg (基準窒素によるたんぱく質 1 g当たりの数値)"
+        },
+        "proline": {
+          "value": 31,
+          "unit": "mg/g",
+          "quote": "プロリン 31 mg (基準窒素によるたんぱく質 1 g当たりの数値)"
+        },
+        "serine": {
+          "value": 41,
+          "unit": "mg/g",
+          "quote": "セリン 41 mg (基準窒素によるたんぱく質 1 g当たりの数値)"
+        },
+        "total": {
+          "value": 680,
+          "unit": "mg/g",
+          "quote": "アミノ酸組成計 680 mg (基準窒素によるたんぱく質 1 g当たりの数値)"
+        }
+      }
+    }
+  },
+  "facts": {}
+}

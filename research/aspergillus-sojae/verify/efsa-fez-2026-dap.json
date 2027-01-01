@@ -1,0 +1,13 @@
+{
+  "reader": "verifier (fresh final reading of facts and set records, Claude, 2027-01-01); set rows read blind by an earlier verifier",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13643652/fullTextXML",
+  "sets": {},
+  "facts": {
+    "efsa-fez-2026-dap/opinion": {
+      "found": true,
+      "value": "EFSA's Panel on Food Enzymes concluded that a food enzyme (leucyl aminopeptidase and Xaa-Pro dipeptidyl-peptidase) from strain DAP 19-109 does not give rise to safety concerns under the intended conditions of use. The strain is deposited as A. sojae but EFSA reports it as Aspergillus sp., because the analyses could not tell the species apart. EU; EFSA-Q-2023-00247; adopted 8 September 2026.",
+      "quote": "Therefore, the strain is reported here as Aspergillus sp. … does not give rise to safety concerns under the intended conditions of use. … the solid biomass is removed from the suspension by centrifugation",
+      "agrees": true
+    }
+  }
+}

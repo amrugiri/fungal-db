@@ -1,0 +1,128 @@
+{
+  "reader": "verifier (blind second reading)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13044267/fullTextXML",
+  "sets": {
+    "kobus-2026/control": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "control gluten-free bread without maitake (50% rice flour, 40% corn flour, 10% potato starch), baked at 230 °C for 40 min",
+        "instrument": "universal testing machine Zwick/Roell Z0.5, 500 N measuring head, flat cylindrical probe 100 mm diameter",
+        "test_settings": "double-compression test (TPA) 4 h after baking; 30 × 30 × 10 mm cuboids compressed to 50% of original height at 50 mm/min, 25 °C; five replicates",
+        "comparison_samples": "gluten-free breads with 0, 5, 10, 15 and 20% maitake"
+      },
+      "rows": {
+        "hardness": {
+          "value": 17.62,
+          "unit": "N",
+          "sd": 0.97,
+          "quote": "0 | 17.62 ± 0.97 | 0.925 ± 0.026 | 0.465 ± 0.030 | 7.58 ± 0.81"
+        },
+        "springiness": {
+          "value": 0.925,
+          "unit": "ratio",
+          "sd": 0.026,
+          "quote": "0 | 17.62 ± 0.97 | 0.925 ± 0.026 | 0.465 ± 0.030 | 7.58 ± 0.81"
+        },
+        "cohesiveness": {
+          "value": 0.465,
+          "unit": "ratio",
+          "sd": 0.03,
+          "quote": "0 | 17.62 ± 0.97 | 0.925 ± 0.026 | 0.465 ± 0.030 | 7.58 ± 0.81"
+        },
+        "chewiness": {
+          "value": 7.58,
+          "unit": "N",
+          "sd": 0.81,
+          "quote": "0 | 17.62 ± 0.97 | 0.925 ± 0.026 | 0.465 ± 0.030 | 7.58 ± 0.81"
+        }
+      }
+    },
+    "kobus-2026/maitake-10": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "gluten-free bread with 10% dried ground maitake in place of rice flour, baked at 230 °C for 40 min",
+        "instrument": "universal testing machine Zwick/Roell Z0.5, 500 N measuring head, flat cylindrical probe 100 mm diameter",
+        "test_settings": "double-compression test (TPA) 4 h after baking; 30 × 30 × 10 mm cuboids compressed to 50% of original height at 50 mm/min, 25 °C; five replicates",
+        "comparison_samples": "gluten-free breads with 0, 5, 10, 15 and 20% maitake"
+      },
+      "rows": {
+        "hardness": {
+          "value": 18.58,
+          "unit": "N",
+          "sd": 0.54,
+          "quote": "10 | 18.58 ± 0.54 | 0.885 ± 0.020 | 0.484 ± 0.029 | 7.98 ± 0.70"
+        },
+        "springiness": {
+          "value": 0.885,
+          "unit": "ratio",
+          "sd": 0.02,
+          "quote": "10 | 18.58 ± 0.54 | 0.885 ± 0.020 | 0.484 ± 0.029 | 7.98 ± 0.70"
+        },
+        "cohesiveness": {
+          "value": 0.484,
+          "unit": "ratio",
+          "sd": 0.029,
+          "quote": "10 | 18.58 ± 0.54 | 0.885 ± 0.020 | 0.484 ± 0.029 | 7.98 ± 0.70"
+        },
+        "chewiness": {
+          "value": 7.98,
+          "unit": "N",
+          "sd": 0.7,
+          "quote": "10 | 18.58 ± 0.54 | 0.885 ± 0.020 | 0.484 ± 0.029 | 7.98 ± 0.70"
+        }
+      }
+    },
+    "kobus-2026/maitake-20": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "gluten-free bread with 20% dried ground maitake in place of rice flour, baked at 230 °C for 40 min",
+        "instrument": "universal testing machine Zwick/Roell Z0.5, 500 N measuring head, flat cylindrical probe 100 mm diameter",
+        "test_settings": "double-compression test (TPA) 4 h after baking; 30 × 30 × 10 mm cuboids compressed to 50% of original height at 50 mm/min, 25 °C; five replicates",
+        "comparison_samples": "gluten-free breads with 0, 5, 10, 15 and 20% maitake"
+      },
+      "rows": {
+        "hardness": {
+          "value": 19.3,
+          "unit": "N",
+          "sd": 0.91,
+          "quote": "20 | 19.30 ± 0.91 | 0.822 ± 0.054 | 0.468 ± 0.016 | 7.42 ± 0.53"
+        },
+        "springiness": {
+          "value": 0.822,
+          "unit": "ratio",
+          "sd": 0.054,
+          "quote": "20 | 19.30 ± 0.91 | 0.822 ± 0.054 | 0.468 ± 0.016 | 7.42 ± 0.53"
+        },
+        "cohesiveness": {
+          "value": 0.468,
+          "unit": "ratio",
+          "sd": 0.016,
+          "quote": "20 | 19.30 ± 0.91 | 0.822 ± 0.054 | 0.468 ± 0.016 | 7.42 ± 0.53"
+        },
+        "chewiness": {
+          "value": 7.42,
+          "unit": "N",
+          "sd": 0.53,
+          "quote": "20 | 19.30 ± 0.91 | 0.822 ± 0.054 | 0.468 ± 0.016 | 7.42 ± 0.53"
+        }
+      }
+    }
+  },
+  "facts": {
+    "kobus-2026/bread": {
+      "found": true,
+      "value": "Gluten-free bread with 5, 10, 15 or 20% ground dried maitake, the rice flour lowered by the same amount; 20 panelists gave overall acceptability on a 5-point scale: 4.5 for the control, 4.3 with 5% and 2.7 with 20%, where a bitter aftertaste lowered the score",
+      "quote": "Bread with mushroom addition was considered acceptable when the mean overall acceptability score was ≥ 3. The highest acceptability—besides the control sample (M0; 4.5 points, without mushrooms)—was recorded for bread with a 5% mushroom addition (M5; 4.3 points). The most highly rated features were external appearance, aroma, taste, and texture. As the level of maitake (Grifola frondosa) increased, panelists assigned progressively lower scores for individual sensory attributes. Bread containing 20% maitake was judged least palatable (2.2 points) and exhibited inadequate structure and texture (2.9 and 2.7 points, respectively). The low score likely resulted from a bitter aftertaste, which also reduced the overall acceptability rating to 2.7 points.",
+      "record": {
+        "product_type": "gluten-free bread",
+        "form_used": "dried maitake, ground and sieved (0.2 mm)",
+        "inclusion_level": "5, 10, 15 and 20% of total flour (replacing rice flour)",
+        "main_result": "overall acceptability 4.5 for the control, 4.3 with 5% maitake and 2.7 with 20%, on a 5-point scale; bitter aftertaste at 20%"
+      },
+      "agrees": true
+    }
+  }
+}

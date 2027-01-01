@@ -1,0 +1,45 @@
+{
+  "reader": "verifier (blind second reading)",
+  "read_at": "https://www.mdpi.com/2304-8158/14/21/3608 (copy of the PDF as published)",
+  "sets": {
+    "li-2025-maitake/untreated": {
+      "material": "protein_isolate",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "Grifola frondosa protein (GFP) extracted from fruiting bodies, untreated",
+        "reference_pattern": "not stated",
+        "age_group": "not stated",
+        "digestibility_method": "in vitro simulated gastrointestinal digestion; protein in the supernatant after 10% trichloroacetic acid precipitation as % of protein in the sample",
+        "subjects": "none (in vitro)",
+        "funding": "Postgraduate Innovation and Practice Programme of Shanxi Province (2024SJ139); Major Special Science and Technology Projects of Shanxi Province (202301140601015); National Key Research and Development Program, China (2024YFD2100801); Innovation and Entrepreneurship Training Program for College Students in Shanxi Province (S202410113035)"
+      },
+      "rows": {
+        "digestibility": {
+          "value": 46.71,
+          "unit": "%",
+          "quote": "gastrointestinal digestibility increased from 46.71% to 62.75%, 64.88%, 62.45%, 58.90%, and 54.26%"
+        }
+      }
+    },
+    "li-2025-maitake/two-freeze-thaws": {
+      "material": "protein_isolate",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "Grifola frondosa protein (GFP) extracted from fruiting bodies, after two freeze–thaw cycles",
+        "reference_pattern": "not stated",
+        "age_group": "not stated",
+        "digestibility_method": "in vitro simulated gastrointestinal digestion; protein in the supernatant after 10% trichloroacetic acid precipitation as % of protein in the sample",
+        "subjects": "none (in vitro)",
+        "funding": "Postgraduate Innovation and Practice Programme of Shanxi Province (2024SJ139); Major Special Science and Technology Projects of Shanxi Province (202301140601015); National Key Research and Development Program, China (2024YFD2100801); Innovation and Entrepreneurship Training Program for College Students in Shanxi Province (S202410113035)"
+      },
+      "rows": {
+        "digestibility": {
+          "value": 64.88,
+          "unit": "%",
+          "quote": "gastrointestinal digestibility increased from 46.71% to 62.75%, 64.88%, 62.45%, 58.90%, and 54.26%"
+        }
+      }
+    }
+  },
+  "facts": {}
+}

@@ -1,0 +1,20 @@
+{
+  "id": "usda-169403",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": false,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Bulk download copy: https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_json_2018-04.zip (HTTP 200, 13456312 bytes, 7793 foods). It holds exactly one food with fdcId 169403: description 'Mushrooms, maitake, raw', ndbNumber 11993, scientificName 'Grifola frondosa', dataType 'SR Legacy', publicationDate '4/1/2019'.",
+    "Saved API copy /tmp/grifola-work/pdf/usda-169403-api.json (fetched earlier today at 10:50 by the coordinator, not by me): the same fdcId, description, ndbNumber 11993, scientificName, dataType and publicationDate '4/1/2019'. Title, NDB number, data type and date therefore agree between the two copies and with the record (title 'Mushrooms, maitake, raw (FDC ID 169403, NDB 11993)', SR Legacy, year 2019).",
+    "Differences between the two copies: isHistoricalReference is false in the bulk copy and true in the API copy. The API copy has 132 nutrient entries and the bulk copy 125; the 7 extra API entries are section headings with no amount (ids 2045, 2039, 2043, 2046, 2044, 1283, 2042). Three amounts differ in precision: water (1051) 90.4 bulk vs 90.37 API; vitamin D IU (1110) 1120.0 vs 1123.0; niacin (1167) 6.58 vs 6.585. The nutrient values are not part of the citation check, but a verifier comparing against the bulk copy may see these as mismatches with the API copy.",
+    "The record's author, 'US Department of Agriculture, Agricultural Research Service', does not appear in either copy (neither has an author field), so first_author is set to false as not observed, not as a mismatch.",
+    "I did not read the live API or the fdc.nal.usda.gov web page: the API returned 429 for me and the page is script-rendered. The record's read_at points to the API with DEMO_KEY; the bulk file is from the 2018-04 release of SR Legacy, which carries the 2019 record date shown above.",
+    "Government database record, not peer-reviewed. Retraction is none only because the concept does not apply."
+  ]
+}

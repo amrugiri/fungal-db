@@ -1,0 +1,17 @@
+{
+  "id": "ncbi-taxonomy-41058",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Read the efetch XML named in read_at (https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=taxonomy&id=41058&retmode=xml, HTTP 200), and the browser page in the record's url also returned HTTP 200. Taxon 41058 is \"Aspergillus sojae\", rank species, authority \"Aspergillus sojae Sakaguchi & K. Yamada ex Murakami, 1971\". Lineage entries for Fungi, Ascomycota, Eurotiomycetes, Eurotiales, Aspergillaceae and Aspergillus are present as the seven facts quote them.",
+    "The record is a database entry, not a publication. The entry carries CreateDate 1995/07/03, UpdateDate 2020/07/15 and PubDate 1996/01/02; the record year 2027 is the read date. Not peer-reviewed.",
+    "Of the strains in the other records, the NCBI type-material list names ATCC 42251, CBS 100928 and IMI 191300; it does not list NBRC 4239 or CBS 100932."
+  ]
+}

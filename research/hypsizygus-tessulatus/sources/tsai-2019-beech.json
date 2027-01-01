@@ -1,0 +1,82 @@
+{
+ "source": {
+  "id": "tsai-2019-beech",
+  "kind": "journal",
+  "authors": "Tsai SY, Huang EW, Chen ZY",
+  "year": 2019,
+  "title": "Nutritional Qualities and Antioxidant Properties of Hypsizygus marmoreus as Affected by Light Source on Cultivation",
+  "venue": "Journal of Advanced Agricultural Technologies 6(1): 9-13",
+  "doi": "10.18178/joaat.6.1.9-13",
+  "url": "https://doi.org/10.18178/joaat.6.1.9-13",
+  "access": "full_text",
+  "read_at": "https://www.joaat.com/uploadfile/2020/0424/20200424103850427.pdf",
+  "funding": "Ministry of Science and Technology, Taiwan, MOST 106-2320-B-468-002 and 106-2221-E-468-012-MY2; two authors work for LeShroom Co."
+ },
+ "sets": [
+  {
+   "id": "tsai-2019-beech/fluorescent-light",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "fresh_weight",
+   "locator": "Table I, column CCFLs",
+   "record": {
+    "strain_or_product": "mushrooms from Dai-Yang Farm, Taiwan, grown under cold cathode fluorescent lamps; colour not stated in words",
+    "protein_method": "AOAC methods",
+    "nitrogen_factor": "4.38"
+   },
+   "rows": [
+    {
+     "key": "moisture",
+     "value": 91.69,
+     "unit": "g/100 g",
+     "quote": "Moisture 91.69 91.40 91.76 91.87"
+    },
+    {
+     "key": "protein",
+     "value": 2.35,
+     "unit": "g/100 g",
+     "quote": "Crude protein 2.35 2.46 2.36 2.18"
+    },
+    {
+     "key": "fat",
+     "value": 0.33,
+     "unit": "g/100 g",
+     "quote": "Crude fat 0.33 0.41 0.39 0.17"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 4.92,
+     "unit": "g/100 g",
+     "quote": "Carbohydrates 4.92 4.99 4.81 5.34"
+    },
+    {
+     "key": "ash",
+     "value": 0.71,
+     "unit": "g/100 g",
+     "quote": "Ash 0.71 0.74 0.67 0.44"
+    },
+    {
+     "key": "energy",
+     "value": 32.08,
+     "unit": "kcal/100 g",
+     "quote": "Energy 32.08 33.52 32.20 31.61"
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "rejected": [
+  {
+   "what": "Amino acids, Table II",
+   "why": "Tryptophan is printed as a third of all amino acids, which is not believable, and the mild acid step used would not break protein down"
+  },
+  {
+   "what": "The three LED columns in Table I",
+   "why": "Close to the kept column; protein ran from 2.18 to 2.46"
+  },
+  {
+   "what": "Crude fibre, 0.46 g",
+   "why": "Not the same as dietary fibre"
+  }
+ ]
+}

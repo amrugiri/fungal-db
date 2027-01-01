@@ -1,0 +1,39 @@
+{
+ "source": {
+  "id": "xu-2023-protein",
+  "kind": "journal",
+  "authors": "Xu D, Xing X, Chitrakar B, Li H, Hu L, Zhang J, Zhu X, Yao L, Hati S, Liu Z, Mo H",
+  "year": 2023,
+  "title": "Fabrication and 3D printing of Pickering emulsion gel based on Hypsizygus marmoreus by-products protein",
+  "venue": "Food Chemistry: X 19: 100849",
+  "doi": "10.1016/j.fochx.2023.100849",
+  "url": "https://doi.org/10.1016/j.fochx.2023.100849",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10534211/fullTextXML",
+  "funding": "National Key R&D Program of China 2021YFD1600400; National Natural Science Foundation of China 32101979; Shaanxi Province 2023-CX-TD-61"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "xu-2023-protein/extract",
+   "field": "production",
+   "value": "A powder with 62.79% protein was made in the lab from beech mushroom by-products",
+   "record": {
+    "form": "freeze-dried protein extract",
+    "process": "dissolved at pH 12.0, settled out at pH 3.8, washed and freeze-dried"
+   },
+   "quote": "the pH was changed to 12.0 with 1 mol/L NaOH, and they were then stirred at room temperature for 5 h and centrifuged at 8000 r/min for 20 min with the pH adjusted to 3.8 with 1 mol/L HCl for protein precipitation. […] The protein content was determined by the Kjeldahl method to be 62.79%±1.14%.",
+   "locator": "Section on protein extraction"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Amino acids of the extract, Table 1",
+   "why": "\"g/100 g\" does not say whether of extract or of protein, and the total (32.14) is half the protein content"
+  },
+  {
+   "what": "The printed gel as a food study",
+   "why": "An oil gel for cake decoration; nobody ate it"
+  }
+ ]
+}

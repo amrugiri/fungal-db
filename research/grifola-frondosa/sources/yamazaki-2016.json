@@ -1,0 +1,52 @@
+{
+ "source": {
+  "id": "yamazaki-2016",
+  "kind": "journal",
+  "authors": "Yamazaki T, Iwamori H, Ito N",
+  "year": 2016,
+  "title": "Hydrolysis of Myofibrillar Protein and resultant Tenderization of Beef by Maitake Extract (Grifola frondosa) Injection",
+  "venue": "Journal of Cookery Science of Japan (Nippon Chori Kagaku Kaishi) 49(6): 348–354, in Japanese",
+  "doi": "10.11402/cookeryscience.49.348",
+  "url": "https://doi.org/10.11402/cookeryscience.49.348",
+  "access": "full_text",
+  "read_at": "https://www.jstage.jst.go.jp/article/cookeryscience/49/6/49_348/_pdf",
+  "funding": "JSPS KAKENHI 23700889; Niigata University of Health and Welfare"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "yamazaki-2016/beef-softened",
+   "field": "texture_note",
+   "value": "A water extract of maitake softened beef: after injection and 6 hours of steaming at 70 °C, the beef broke at 1.24 ×10⁵ Pa, against 2.56 ×10⁵ Pa for beef steamed without it",
+   "record": {
+    "material": "test_product",
+    "how_judged": "rupture stress by instrument, 16 to 21 pieces; water extract of maitake, edible part"
+   },
+   "quote": "×10⁵ (Pa) 2 h 4 h 6 h nt 2.66±0.92aA 2.77±0.72aA 2.56±0.76aA mi 1.87±0.62bA 1.61±0.59bAB 1.24±0.53bB",
+   "locator": "Table 2, rows nt and mi, column 6 h"
+  },
+  {
+   "id": "yamazaki-2016/beef-sticky",
+   "field": "texture_note",
+   "value": "Beef vacuum-packed with a water extract of maitake became tender, but its surface was sticky; injecting the extract gave the same tenderness with less stickiness",
+   "record": {
+    "material": "test_product",
+    "how_judged": "panel of 10 students, four sessions"
+   },
+   "quote": "Sensory evaluation showed that beef cooked under vacuum with maitake extract (mvp) was tender, but the surface of the beef was sticky. The tenderness of beef injected with maitake extract and cooked was the same as that of beef cooked by mvp method, but it was less sticky.",
+   "locator": "Abstract; Fig. 1"
+  },
+  {
+   "id": "yamazaki-2016/protease",
+   "field": "production",
+   "value": "A protein-cutting enzyme (protease) in maitake appears to have broken down the muscle protein myosin in the beef",
+   "record": {
+    "form": "water extract of maitake, edible part",
+    "process": "injected into beef, then steamed at 70 °C"
+   },
+   "quote": "SDS-PAGE and western blotting indicated that protease in the maitake hydrolysed myosin.",
+   "locator": "Abstract; Figs. 2 and 3"
+  }
+ ],
+ "rejected": []
+}

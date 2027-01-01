@@ -1,0 +1,19 @@
+{
+  "id": "yamazaki-2016",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": true,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "DOI 10.11402/cookeryscience.49.348 is not in Crossref (404), as expected for a JaLC DOI. doi.org redirects to the J-STAGE article page (https://www.jstage.jst.go.jp/article/cookeryscience/49/6/49_348/_article/-char/ja/), whose citation_doi meta tag is the same DOI.",
+    "J-STAGE lists Journal of Cookery Science of Japan vol. 49 no. 6 (2016) pp. 348-354, type 報文 (original paper), received 2016/05/01, accepted 2016/09/08, published 2016/12/19. First author is 山﨑 貴子 (Yamazaki Takako), Niigata University of Health and Welfare; the record gives Yamazaki T.",
+    "The Japanese title on J-STAGE is マイタケ抽出液の注入による牛肉軟化とタンパク質の変化. The English title in the record appears on the J-STAGE English page (https://www.jstage.jst.go.jp/article/cookeryscience/49/6/49_348/_article/-char/en) as the parallel title and matches exactly.",
+    "Crossref filter=updates:<doi> returned 0; J-STAGE page shows no correction or retraction notice. Peer-reviewed on the basis of a society journal with received and accepted dates.",
+    "Crossref agreement on author and year was not possible, so those were read from J-STAGE."
+  ]
+}

@@ -1,0 +1,337 @@
+{
+ "source": {
+  "id": "park-2023-white",
+  "kind": "journal",
+  "authors": "Park JS, Park HJ, Kim JS, Jeong DE, Han CW, Lee SY, Jung HY, Cho YJ",
+  "year": 2023,
+  "title": "Physicochemical characteristics of new breed white Hypsizygus marmoreus for cold storage after harvest",
+  "venue": "Korean Journal of Food Preservation 30(2): 205-223",
+  "doi": "10.11002/kjfp.2023.30.2.205",
+  "url": "https://doi.org/10.11002/kjfp.2023.30.2.205",
+  "access": "full_text",
+  "read_at": "https://www.ekosfop.or.kr/archive/view_article?pid=kjfp-30-2-205",
+  "funding": "No funds are received for the completion of this manuscript"
+ },
+ "sets": [
+  {
+   "id": "park-2023-white/panel-eg2020",
+   "kind": "sensory_panel",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 6, column EG2020, 1 min",
+   "record": {
+    "preparation": "blanched in boiling water for 1 minute",
+    "panel_size": "30",
+    "panel_type": "food engineering students trained in sensory tests",
+    "scale_min": "1",
+    "scale_max": "7",
+    "scale_words": "1 dislike extremely, 4 neither like nor dislike, 7 like extremely",
+    "comparison_samples": "EG2020 and HKT, a white Japanese variety on sale in Korea",
+    "sample": "EG2020, a new white Korean variety"
+   },
+   "rows": [
+    {
+     "key": "overall_acceptability",
+     "value": 4.23,
+     "unit": "score",
+     "sd": 1.21,
+     "quote": "Overall acceptability | 4.23±1.212)a3) | 4.16±1.46a | 3.76±1.68a | 3.87±1.58a"
+    },
+    {
+     "key": "aroma",
+     "value": 4.42,
+     "unit": "score",
+     "sd": 1.04,
+     "quote": "Aroma | 4.42±1.04a | 4.23±1.01a | 4.10±0.98a | 4.10±1.23a"
+    },
+    {
+     "key": "odor",
+     "value": 3.29,
+     "unit": "score",
+     "sd": 1.44,
+     "quote": "Odor | 3.29±1.44a | 3.29±1.53a | 3.13±1.43a | 3.45±1.60a"
+    },
+    {
+     "key": "sourness",
+     "value": 3.32,
+     "unit": "score",
+     "sd": 1.87,
+     "quote": "Sourness | 3.32±1.87a | 2.90±1.59a | 3.45±1.62a | 3.06±1.87a"
+    },
+    {
+     "key": "bitterness",
+     "value": 3.58,
+     "unit": "score",
+     "sd": 2.11,
+     "quote": "Bitters | 3.58±2.11a | 3.45±1.76a | 3.48±1.95a | 3.48±2.18a"
+    },
+    {
+     "key": "sweetness",
+     "value": 3.97,
+     "unit": "score",
+     "sd": 1.62,
+     "quote": "Sweetness | 3.97±1.62a | 3.52±1.72a | 3.45±1.56a | 3.58±1.56a"
+    },
+    {
+     "key": "aftertaste",
+     "value": 4.32,
+     "unit": "score",
+     "sd": 1.51,
+     "quote": "After taste | 4.32±1.51a | 3.84±1.80a | 3.61±1.68a | 3.77±1.64a"
+    },
+    {
+     "key": "color",
+     "value": 5.42,
+     "unit": "score",
+     "sd": 1.36,
+     "quote": "Color | 5.42±1.36ab | 4.58±1.56b | 4.97±1.40a | 4.65±1.43ab"
+    },
+    {
+     "key": "shape",
+     "value": 4.87,
+     "unit": "score",
+     "sd": 1.56,
+     "quote": "Shape | 4.87±1.56a | 4.84±1.59a | 4.68±1.38a | 4.77±1.66a"
+    },
+    {
+     "key": "hardness",
+     "value": 3.26,
+     "unit": "score",
+     "sd": 1.48,
+     "quote": "Hardness | 3.26±1.48a | 3.65±1.56a | 3.55±1.19a | 3.90±1.38a"
+    },
+    {
+     "key": "chewiness",
+     "value": 3.9,
+     "unit": "score",
+     "sd": 1.78,
+     "quote": "Chewiness | 3.90±1.78a | 4.16±1.67a | 3.84±1.32a | 4.32±1.38a"
+    }
+   ]
+  },
+  {
+   "id": "park-2023-white/panel-hkt",
+   "kind": "sensory_panel",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 6, column HKT, 1 min",
+   "record": {
+    "preparation": "blanched in boiling water for 1 minute",
+    "panel_size": "30",
+    "panel_type": "food engineering students trained in sensory tests",
+    "scale_min": "1",
+    "scale_max": "7",
+    "scale_words": "1 dislike extremely, 4 neither like nor dislike, 7 like extremely",
+    "comparison_samples": "EG2020 and HKT, a white Japanese variety on sale in Korea",
+    "sample": "HKT, a white Japanese variety on sale in Korea"
+   },
+   "rows": [
+    {
+     "key": "overall_acceptability",
+     "value": 3.76,
+     "unit": "score",
+     "sd": 1.68,
+     "quote": "Overall acceptability | 4.23±1.212)a3) | 4.16±1.46a | 3.76±1.68a | 3.87±1.58a"
+    },
+    {
+     "key": "aroma",
+     "value": 4.1,
+     "unit": "score",
+     "sd": 0.98,
+     "quote": "Aroma | 4.42±1.04a | 4.23±1.01a | 4.10±0.98a | 4.10±1.23a"
+    },
+    {
+     "key": "odor",
+     "value": 3.13,
+     "unit": "score",
+     "sd": 1.43,
+     "quote": "Odor | 3.29±1.44a | 3.29±1.53a | 3.13±1.43a | 3.45±1.60a"
+    },
+    {
+     "key": "sourness",
+     "value": 3.45,
+     "unit": "score",
+     "sd": 1.62,
+     "quote": "Sourness | 3.32±1.87a | 2.90±1.59a | 3.45±1.62a | 3.06±1.87a"
+    },
+    {
+     "key": "bitterness",
+     "value": 3.48,
+     "unit": "score",
+     "sd": 1.95,
+     "quote": "Bitters | 3.58±2.11a | 3.45±1.76a | 3.48±1.95a | 3.48±2.18a"
+    },
+    {
+     "key": "sweetness",
+     "value": 3.45,
+     "unit": "score",
+     "sd": 1.56,
+     "quote": "Sweetness | 3.97±1.62a | 3.52±1.72a | 3.45±1.56a | 3.58±1.56a"
+    },
+    {
+     "key": "aftertaste",
+     "value": 3.61,
+     "unit": "score",
+     "sd": 1.68,
+     "quote": "After taste | 4.32±1.51a | 3.84±1.80a | 3.61±1.68a | 3.77±1.64a"
+    },
+    {
+     "key": "color",
+     "value": 4.97,
+     "unit": "score",
+     "sd": 1.4,
+     "quote": "Color | 5.42±1.36ab | 4.58±1.56b | 4.97±1.40a | 4.65±1.43ab"
+    },
+    {
+     "key": "shape",
+     "value": 4.68,
+     "unit": "score",
+     "sd": 1.38,
+     "quote": "Shape | 4.87±1.56a | 4.84±1.59a | 4.68±1.38a | 4.77±1.66a"
+    },
+    {
+     "key": "hardness",
+     "value": 3.55,
+     "unit": "score",
+     "sd": 1.19,
+     "quote": "Hardness | 3.26±1.48a | 3.65±1.56a | 3.55±1.19a | 3.90±1.38a"
+    },
+    {
+     "key": "chewiness",
+     "value": 3.84,
+     "unit": "score",
+     "sd": 1.32,
+     "quote": "Chewiness | 3.90±1.78a | 4.16±1.67a | 3.84±1.32a | 4.32±1.38a"
+    }
+   ]
+  },
+  {
+   "id": "park-2023-white/cap-eg2020",
+   "kind": "texture",
+   "material": "cap",
+   "basis": "not_applicable",
+   "locator": "Section 3.2, EG2020 pileus, day 0",
+   "record": {
+    "instrument": "Compac-100 rheometer, Sun Science",
+    "test_settings": "cylinder probe No. 1, 20 mm across; table speed 120 mm/min; pieces 10 mm high and 15 mm wide; at least 10 tests",
+    "preparation": "raw, on the day storage began",
+    "comparison_samples": "EG2020, H6 and HKT, three white varieties",
+    "sample": "EG2020, white"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 10950.56,
+     "unit": "g/cm2",
+     "sd": 1171.11,
+     "quote": "EG2020 actually showed a higher hardness on day 42 than on day 0, from 10,950.56±1,171.11 to 25,833.75±2,132.46 g/cm2, while the stipe hardness decreased from 23,383.75±2,222.82 to 15,468.75±2,645.74 g/cm2 during the same period."
+    }
+   ]
+  },
+  {
+   "id": "park-2023-white/stem-eg2020",
+   "kind": "texture",
+   "material": "stem",
+   "basis": "not_applicable",
+   "locator": "Section 3.2, EG2020 stipe, day 0",
+   "record": {
+    "instrument": "Compac-100 rheometer, Sun Science",
+    "test_settings": "cylinder probe No. 1, 20 mm across; table speed 120 mm/min; pieces 10 mm high and 15 mm wide; at least 10 tests",
+    "preparation": "raw, on the day storage began",
+    "comparison_samples": "EG2020, H6 and HKT, three white varieties",
+    "sample": "EG2020, white"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 23383.75,
+     "unit": "g/cm2",
+     "sd": 2222.82,
+     "quote": "EG2020 actually showed a higher hardness on day 42 than on day 0, from 10,950.56±1,171.11 to 25,833.75±2,132.46 g/cm2, while the stipe hardness decreased from 23,383.75±2,222.82 to 15,468.75±2,645.74 g/cm2 during the same period."
+    }
+   ]
+  },
+  {
+   "id": "park-2023-white/cap-h6",
+   "kind": "texture",
+   "material": "cap",
+   "basis": "not_applicable",
+   "locator": "Section 3.2, H6 pileus, day 0",
+   "record": {
+    "instrument": "Compac-100 rheometer, Sun Science",
+    "test_settings": "cylinder probe No. 1, 20 mm across; table speed 120 mm/min; pieces 10 mm high and 15 mm wide; at least 10 tests",
+    "preparation": "raw, on the day storage began",
+    "comparison_samples": "EG2020, H6 and HKT, three white varieties",
+    "sample": "H6, white Korean market variety"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 26245.71,
+     "unit": "g/cm2",
+     "sd": 4475.4,
+     "quote": "On day 0, H6 had the highest hardness in pileus and stipe (26,245.71±4,475.40 and 57,436.00±10,196.60 g/cm2, respectively)"
+    }
+   ]
+  },
+  {
+   "id": "park-2023-white/stem-h6",
+   "kind": "texture",
+   "material": "stem",
+   "basis": "not_applicable",
+   "locator": "Section 3.2, H6 stipe, day 0",
+   "record": {
+    "instrument": "Compac-100 rheometer, Sun Science",
+    "test_settings": "cylinder probe No. 1, 20 mm across; table speed 120 mm/min; pieces 10 mm high and 15 mm wide; at least 10 tests",
+    "preparation": "raw, on the day storage began",
+    "comparison_samples": "EG2020, H6 and HKT, three white varieties",
+    "sample": "H6, white Korean market variety"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 57436.0,
+     "unit": "g/cm2",
+     "sd": 10196.6,
+     "quote": "On day 0, H6 had the highest hardness in pileus and stipe (26,245.71±4,475.40 and 57,436.00±10,196.60 g/cm2, respectively)"
+    }
+   ]
+  },
+  {
+   "id": "park-2023-white/size-eg2020",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 2, day 0",
+   "record": {
+    "strain_or_product": "EG2020, white",
+    "conditions": "grown in bottles, measured on the day storage began",
+    "method": "calipers"
+   },
+   "rows": [
+    {
+     "key": "cap_diameter",
+     "value": 18.53,
+     "unit": "mm",
+     "sd": 3.93,
+     "quote": "0 | 18.53±3.931)b2) | 72.80±11.89a | 20.80±3.00b | 81.20±6.61a | 23.80±6.42a | 72.67±6.42b"
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "rejected": [
+  {
+   "what": "Stipe \"diameter\" of 72.80 mm in Table 2",
+   "why": "The methods say stem length was measured; the heading looks wrong"
+  },
+  {
+   "what": "β-glucan",
+   "why": "The text says it rose in storage but prints a fall from 28.53 to 6.28 g/100 g"
+  },
+  {
+   "what": "Free amino acids, Table 5",
+   "why": "Given in mg/mL of an extract, with no dry or fresh basis"
+  }
+ ]
+}

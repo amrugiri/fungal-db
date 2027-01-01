@@ -1,0 +1,281 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.sciopen.com/local/article_pdf/10.7506/spkx1002-6630-20220513-174.pdf",
+  "sets": {
+    "chen-2023-stropharia/fresh-panel": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "not_applicable",
+        "preparation": "fresh; aroma: 1.0 g in 5 mL water, sealed; taste: 2.0 g in 100 mL distilled water, boiled 10 min, cooled to room temperature",
+        "panel_size": "10",
+        "panel_type": "trained assessors with a background in edible fungi research (6 women, 4 men, aged 22 to 39)",
+        "scale_min": "1",
+        "scale_max": "5",
+        "scale_words": "aroma and taste each scored 1 to 5 (Table 1): 1 无香气有异味 / 无鲜味且滋味差; 5 香气浓郁且无异味 / 鲜味浓郁滋味良好; how the overall score is formed is not stated",
+        "comparison_samples": "HAD, VFD, MWD, ND"
+      },
+      "rows": {
+        "overall_score": {
+          "value": 4.3,
+          "unit": "score",
+          "sd": 0.67,
+          "quote": "样品整体评分排序 VFD（6.30±0.94）＞HAD（6.20±1.03）＞ND（4.50±0.71）＞鲜品（4.30±0.67）＞MWD（3.30±0.95）"
+        }
+      }
+    },
+    "chen-2023-stropharia/fresh-umami": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "dry_weight",
+        "method": "calculated from umami amino acids (Asp, Glu) and 5'-nucleotides measured by amino acid analyser and HPLC; EUC是指100 g干样品中，呈鲜物质的总量，常用谷氨酸钠含量表示"
+      },
+      "rows": {
+        "equivalent_umami_concentration": {
+          "value": 402.26,
+          "unit": "g/100 g",
+          "sd": 40.21,
+          "quote": "EUC值/（g/100 g） 402.26±40.21c 490.92±40.32b 550.91±49.21a 394.21±33.5c 237.70±59.11d"
+        }
+      }
+    },
+    "chen-2023-stropharia/hot-air-panel": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "not_applicable",
+        "preparation": "hot-air dried at (50±2) °C, to moisture below 10%, milled through 80 mesh; aroma: 1.0 g in 5 mL water, sealed; taste: 2.0 g in 100 mL distilled water, boiled 10 min, cooled to room temperature",
+        "panel_size": "10",
+        "panel_type": "trained assessors with a background in edible fungi research (6 women, 4 men, aged 22 to 39)",
+        "scale_min": "1",
+        "scale_max": "5",
+        "scale_words": "aroma and taste each scored 1 to 5 (Table 1): 1 无香气有异味 / 无鲜味且滋味差; 5 香气浓郁且无异味 / 鲜味浓郁滋味良好; how the overall score is formed is not stated",
+        "comparison_samples": "鲜品, VFD, MWD, ND"
+      },
+      "rows": {
+        "overall_score": {
+          "value": 6.2,
+          "unit": "score",
+          "sd": 1.03,
+          "quote": "样品整体评分排序 VFD（6.30±0.94）＞HAD（6.20±1.03）＞ND（4.50±0.71）＞鲜品（4.30±0.67）＞MWD（3.30±0.95）"
+        }
+      }
+    },
+    "chen-2023-stropharia/hot-air-umami": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "dry_weight",
+        "method": "calculated from umami amino acids (Asp, Glu) and 5'-nucleotides measured by amino acid analyser and HPLC; EUC是指100 g干样品中，呈鲜物质的总量，常用谷氨酸钠含量表示"
+      },
+      "rows": {
+        "equivalent_umami_concentration": {
+          "value": 490.92,
+          "unit": "g/100 g",
+          "sd": 40.32,
+          "quote": "EUC值/（g/100 g） 402.26±40.21c 490.92±40.32b 550.91±49.21a 394.21±33.5c 237.70±59.11d"
+        }
+      }
+    },
+    "chen-2023-stropharia/freeze-dried-panel": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "not_applicable",
+        "preparation": "vacuum freeze-dried, 50 Pa, to moisture below 10%, milled through 80 mesh; aroma: 1.0 g in 5 mL water, sealed; taste: 2.0 g in 100 mL distilled water, boiled 10 min, cooled to room temperature",
+        "panel_size": "10",
+        "panel_type": "trained assessors with a background in edible fungi research (6 women, 4 men, aged 22 to 39)",
+        "scale_min": "1",
+        "scale_max": "5",
+        "scale_words": "aroma and taste each scored 1 to 5 (Table 1): 1 无香气有异味 / 无鲜味且滋味差; 5 香气浓郁且无异味 / 鲜味浓郁滋味良好; how the overall score is formed is not stated",
+        "comparison_samples": "鲜品, HAD, MWD, ND"
+      },
+      "rows": {
+        "overall_score": {
+          "value": 6.3,
+          "unit": "score",
+          "sd": 0.94,
+          "quote": "样品整体评分排序 VFD（6.30±0.94）＞HAD（6.20±1.03）＞ND（4.50±0.71）＞鲜品（4.30±0.67）＞MWD（3.30±0.95）"
+        }
+      }
+    },
+    "chen-2023-stropharia/freeze-dried-umami": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "dry_weight",
+        "method": "calculated from umami amino acids (Asp, Glu) and 5'-nucleotides measured by amino acid analyser and HPLC; EUC是指100 g干样品中，呈鲜物质的总量，常用谷氨酸钠含量表示"
+      },
+      "rows": {
+        "equivalent_umami_concentration": {
+          "value": 550.91,
+          "unit": "g/100 g",
+          "sd": 49.21,
+          "quote": "EUC值/（g/100 g） 402.26±40.21c 490.92±40.32b 550.91±49.21a 394.21±33.5c 237.70±59.11d"
+        }
+      }
+    },
+    "chen-2023-stropharia/microwave-panel": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "not_applicable",
+        "preparation": "microwave dried, 25 kW, 915 MHz, 1 m/min, to moisture below 10%, milled through 80 mesh; aroma: 1.0 g in 5 mL water, sealed; taste: 2.0 g in 100 mL distilled water, boiled 10 min, cooled to room temperature",
+        "panel_size": "10",
+        "panel_type": "trained assessors with a background in edible fungi research (6 women, 4 men, aged 22 to 39)",
+        "scale_min": "1",
+        "scale_max": "5",
+        "scale_words": "aroma and taste each scored 1 to 5 (Table 1): 1 无香气有异味 / 无鲜味且滋味差; 5 香气浓郁且无异味 / 鲜味浓郁滋味良好; how the overall score is formed is not stated",
+        "comparison_samples": "鲜品, HAD, VFD, ND"
+      },
+      "rows": {
+        "overall_score": {
+          "value": 3.3,
+          "unit": "score",
+          "sd": 0.95,
+          "quote": "样品整体评分排序 VFD（6.30±0.94）＞HAD（6.20±1.03）＞ND（4.50±0.71）＞鲜品（4.30±0.67）＞MWD（3.30±0.95）"
+        }
+      }
+    },
+    "chen-2023-stropharia/microwave-umami": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "dry_weight",
+        "method": "calculated from umami amino acids (Asp, Glu) and 5'-nucleotides measured by amino acid analyser and HPLC; EUC是指100 g干样品中，呈鲜物质的总量，常用谷氨酸钠含量表示"
+      },
+      "rows": {
+        "equivalent_umami_concentration": {
+          "value": 394.21,
+          "unit": "g/100 g",
+          "sd": 33.5,
+          "quote": "EUC值/（g/100 g） 402.26±40.21c 490.92±40.32b 550.91±49.21a 394.21±33.5c 237.70±59.11d"
+        }
+      }
+    },
+    "chen-2023-stropharia/air-dried-panel": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "not_applicable",
+        "preparation": "naturally dried outdoors at (20±4) °C, to moisture below 10%, milled through 80 mesh; aroma: 1.0 g in 5 mL water, sealed; taste: 2.0 g in 100 mL distilled water, boiled 10 min, cooled to room temperature",
+        "panel_size": "10",
+        "panel_type": "trained assessors with a background in edible fungi research (6 women, 4 men, aged 22 to 39)",
+        "scale_min": "1",
+        "scale_max": "5",
+        "scale_words": "aroma and taste each scored 1 to 5 (Table 1): 1 无香气有异味 / 无鲜味且滋味差; 5 香气浓郁且无异味 / 鲜味浓郁滋味良好; how the overall score is formed is not stated",
+        "comparison_samples": "鲜品, HAD, VFD, MWD"
+      },
+      "rows": {
+        "overall_score": {
+          "value": 4.5,
+          "unit": "score",
+          "sd": 0.71,
+          "quote": "样品整体评分排序 VFD（6.30±0.94）＞HAD（6.20±1.03）＞ND（4.50±0.71）＞鲜品（4.30±0.67）＞MWD（3.30±0.95）"
+        }
+      }
+    },
+    "chen-2023-stropharia/air-dried-umami": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "dry_weight",
+        "method": "calculated from umami amino acids (Asp, Glu) and 5'-nucleotides measured by amino acid analyser and HPLC; EUC是指100 g干样品中，呈鲜物质的总量，常用谷氨酸钠含量表示"
+      },
+      "rows": {
+        "equivalent_umami_concentration": {
+          "value": 237.7,
+          "unit": "g/100 g",
+          "sd": 59.11,
+          "quote": "EUC值/（g/100 g） 402.26±40.21c 490.92±40.32b 550.91±49.21a 394.21±33.5c 237.70±59.11d"
+        }
+      }
+    },
+    "chen-2023-stropharia/size": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "not_applicable",
+        "strain_or_product": "球盖菇5号（沪农品认食用菌（2004）第062号）",
+        "conditions": "second flush, April 2021, grown under trees, main substrate rice straw",
+        "method": "not stated"
+      },
+      "rows": {
+        "cap_diameter": {
+          "value": 7.51,
+          "unit": "cm",
+          "quote": "子实体菌盖平均直径为7.51 cm，菌柄平均长度为10.25 cm"
+        },
+        "stem_length": {
+          "value": 10.25,
+          "unit": "cm",
+          "quote": "子实体菌盖平均直径为7.51 cm，菌柄平均长度为10.25 cm"
+        }
+      }
+    }
+  },
+  "facts": {
+    "chen-2023-stropharia/taste-fresh": {
+      "found": true,
+      "value": "Fresh: moderate aroma and taste scores, slight green-grass and earthy aroma.",
+      "quote": "鲜品的香气和滋味评分适中，轻微的青草和土香味",
+      "record": {
+        "material": "fruiting_body, fresh",
+        "how_judged": "described by a 10-person trained panel"
+      },
+      "agrees": true
+    },
+    "chen-2023-stropharia/taste-hot-air": {
+      "found": true,
+      "value": "Hot-air dried: light nutty aroma, grassy note reduced, umami fairly moderate.",
+      "quote": "HAD样品有清淡坚果香味，青草味有所降低，鲜味亦比较适中",
+      "record": {
+        "material": "fruiting_body, hot-air dried",
+        "how_judged": "described by a 10-person trained panel"
+      },
+      "agrees": true
+    },
+    "chen-2023-stropharia/taste-freeze-dried": {
+      "found": true,
+      "value": "Freeze-dried: still keeps a fairly clear grassy note, umami is pronounced.",
+      "quote": "VFD样品依旧保留较明显的青草味，但鲜味明显",
+      "record": {
+        "material": "fruiting_body, vacuum freeze-dried",
+        "how_judged": "described by a 10-person trained panel"
+      },
+      "agrees": true
+    },
+    "chen-2023-stropharia/taste-microwave": {
+      "found": true,
+      "value": "Microwave dried: assessors generally reported slight nutty, burnt and foul sulphur notes; taste scored somewhat low, possibly because of the smell.",
+      "quote": "MWD样品评定员普遍反映有略微的坚果、焦糊和臭硫味，可能受气味影响滋味有所偏低",
+      "record": {
+        "material": "fruiting_body, microwave dried",
+        "how_judged": "described by a 10-person trained panel"
+      },
+      "agrees": true
+    },
+    "chen-2023-stropharia/hexanal": {
+      "found": true,
+      "value": "Hexanal (n-hexanal), green-grass aroma; the most prominent shared volatile: 1 076.55±75.36 μg/kg in fresh, highest aldehyde in all samples.",
+      "quote": "以共有香气物质正己醛（（1 076.55±75.36） μg/kg）最为突出 ... 后者呈现青草和黄瓜清香味; Table 2: 3 1 078 正己醛 1 076.55±75.36b 1 039.44±41.58b 1 726.62±138.13a 1 010.64±80.85b 726.6±72.66c 青草味",
+      "record": {
+        "material": "fruiting_body, fresh and four dried samples",
+        "method": "SPME-GC-MS"
+      },
+      "agrees": true
+    }
+  }
+}

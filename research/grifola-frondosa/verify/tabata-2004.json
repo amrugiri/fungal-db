@@ -1,0 +1,396 @@
+{
+  "reader": "verifier (blind second reading)",
+  "read_at": "https://www.jstage.jst.go.jp/article/fstr/10/1/10_1_21/_pdf (copy of the PDF as published, tables read as images)",
+  "sets": {
+    "tabata-2004/sawdust-fresh": {
+      "material": "fruiting_body",
+      "basis": "fresh_weight",
+      "record": {
+        "strain_or_product": "strain bought from Onuki Kinjin Co., Utsunomiya-shi; sawdust mushroom, grown on oak sawdust and rice bran",
+        "protein_method": "conventional method (Sugahara, 1995), total nitrogen × 4.33",
+        "nitrogen_factor": "4.33"
+      },
+      "rows": {
+        "moisture": {
+          "value": 90.41,
+          "unit": "%",
+          "sd": 1.09,
+          "quote": "Moisture | 90.41±1.09"
+        },
+        "protein": {
+          "value": 1.78,
+          "unit": "%",
+          "sd": 0.05,
+          "quote": "Protein | 1.78±0.05 (18.56)"
+        },
+        "fat": {
+          "value": 0.23,
+          "unit": "%",
+          "sd": 0.09,
+          "quote": "Fat | 0.23±0.09 (2.40)"
+        },
+        "ash": {
+          "value": 0.68,
+          "unit": "%",
+          "sd": 0.06,
+          "quote": "Ash | 0.68±0.06 (7.08)"
+        },
+        "carbohydrate": {
+          "value": 6.9,
+          "unit": "%",
+          "sd": 0.32,
+          "quote": "Carbohydrate | 6.90±0.32 (71.95)"
+        }
+      }
+    },
+    "tabata-2004/sawdust-dry": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "strain bought from Onuki Kinjin Co., Utsunomiya-shi; sawdust mushroom, grown on oak sawdust and rice bran",
+        "protein_method": "conventional method (Sugahara, 1995), total nitrogen × 4.33",
+        "nitrogen_factor": "4.33"
+      },
+      "rows": {
+        "protein": {
+          "value": 18.56,
+          "unit": "%",
+          "quote": "Protein | 1.78±0.05 (18.56)"
+        },
+        "fat": {
+          "value": 2.4,
+          "unit": "%",
+          "quote": "Fat | 0.23±0.09 (2.40)"
+        },
+        "ash": {
+          "value": 7.08,
+          "unit": "%",
+          "quote": "Ash | 0.68±0.06 (7.08)"
+        },
+        "carbohydrate": {
+          "value": 71.95,
+          "unit": "%",
+          "quote": "Carbohydrate | 6.90±0.32 (71.95)"
+        }
+      }
+    },
+    "tabata-2004/log-fresh": {
+      "material": "fruiting_body",
+      "basis": "fresh_weight",
+      "record": {
+        "strain_or_product": "strain bought from Onuki Kinjin Co., Utsunomiya-shi; log mushroom, grown on Quercus acutissima logs",
+        "protein_method": "conventional method (Sugahara, 1995), total nitrogen × 4.33",
+        "nitrogen_factor": "4.33"
+      },
+      "rows": {
+        "moisture": {
+          "value": 92.47,
+          "unit": "%",
+          "sd": 0.87,
+          "quote": "Moisture | 92.47±0.87"
+        },
+        "protein": {
+          "value": 1.02,
+          "unit": "%",
+          "sd": 0.02,
+          "quote": "Protein | 1.02±0.02 (13.55)"
+        },
+        "fat": {
+          "value": 0.11,
+          "unit": "%",
+          "sd": 0.05,
+          "quote": "Fat | 0.11±0.05 (1.46)"
+        },
+        "ash": {
+          "value": 0.34,
+          "unit": "%",
+          "sd": 0.05,
+          "quote": "Ash | 0.34±0.05 (4.52)"
+        },
+        "carbohydrate": {
+          "value": 6.06,
+          "unit": "%",
+          "sd": 0.25,
+          "quote": "Carbohydrate | 6.06±0.25 (80.47)"
+        }
+      }
+    },
+    "tabata-2004/log-dry": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "strain bought from Onuki Kinjin Co., Utsunomiya-shi; log mushroom, grown on Quercus acutissima logs",
+        "protein_method": "conventional method (Sugahara, 1995), total nitrogen × 4.33",
+        "nitrogen_factor": "4.33"
+      },
+      "rows": {
+        "protein": {
+          "value": 13.55,
+          "unit": "%",
+          "quote": "Protein | 1.02±0.02 (13.55)"
+        },
+        "fat": {
+          "value": 1.46,
+          "unit": "%",
+          "quote": "Fat | 0.11±0.05 (1.46)"
+        },
+        "ash": {
+          "value": 4.52,
+          "unit": "%",
+          "quote": "Ash | 0.34±0.05 (4.52)"
+        },
+        "carbohydrate": {
+          "value": 80.47,
+          "unit": "%",
+          "quote": "Carbohydrate | 6.06±0.25 (80.47)"
+        }
+      }
+    },
+    "tabata-2004/sawdust-taste": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "method": "free amino acids: 10% sulfosalicylic acid extract, o-phthalaldehyde derivatives, HPLC with fluorescence; 5′-nucleotides: boiling water extract, HPLC with UV at 250 nm"
+      },
+      "rows": {
+        "free_alanine": {
+          "value": 2.15,
+          "unit": "mg/g",
+          "sd": 0.06,
+          "quote": "L-alanine | 2.15±0.06 | 3.13±0.08"
+        },
+        "free_arginine": {
+          "value": 3.02,
+          "unit": "mg/g",
+          "sd": 0.06,
+          "quote": "L-arginine | 3.02±0.06 | 3.21±0.09"
+        },
+        "free_aspartic_acid": {
+          "value": 1.61,
+          "unit": "mg/g",
+          "sd": 0.03,
+          "quote": "L-aspartic acid | 1.61±0.03 | 1.25±0.04"
+        },
+        "free_glutamic_acid": {
+          "value": 8.01,
+          "unit": "mg/g",
+          "sd": 0.08,
+          "quote": "L-glutamic acid | 8.01±0.08 | 9.10±0.12"
+        },
+        "free_glycine": {
+          "value": 1.53,
+          "unit": "mg/g",
+          "sd": 0.04,
+          "quote": "Glycine | 1.53±0.04 | 1.53±0.03"
+        },
+        "free_histidine": {
+          "value": 1.53,
+          "unit": "mg/g",
+          "sd": 0.02,
+          "quote": "L-histidine | 1.53±0.02 | 0.94±0.03"
+        },
+        "free_isoleucine": {
+          "value": 0.12,
+          "unit": "mg/g",
+          "sd": 0.007,
+          "quote": "L-isoleucine | 0.12±0.007 | 0.12±0.007"
+        },
+        "free_leucine": {
+          "value": 0.05,
+          "unit": "mg/g",
+          "sd": 0.007,
+          "quote": "L-leucine | 0.05±0.007 | 0.09±0.007"
+        },
+        "free_lysine": {
+          "value": 1.56,
+          "unit": "mg/g",
+          "sd": 0.06,
+          "quote": "L-lysine | 1.56±0.06 | 1.28±0.05"
+        },
+        "free_proline": {
+          "value": 2.35,
+          "unit": "mg/g",
+          "sd": 0.04,
+          "quote": "L-proline | 2.35±0.04 | 2.55±0.03"
+        },
+        "free_phenylalanine": {
+          "value": 0.26,
+          "unit": "mg/g",
+          "sd": 0.01,
+          "quote": "L-phenylalanine | 0.26±0.01 | 0.28±0.01"
+        },
+        "free_serine": {
+          "value": 2.91,
+          "unit": "mg/g",
+          "sd": 0.11,
+          "quote": "L-serine | 2.91±0.11 | 2.82±0.05"
+        },
+        "free_threonine": {
+          "value": 1.43,
+          "unit": "mg/g",
+          "sd": 0.03,
+          "quote": "L-threonine | 1.43±0.03 | 1.44±0.04"
+        },
+        "free_tyrosine": {
+          "value": 1.77,
+          "unit": "mg/g",
+          "sd": 0.02,
+          "quote": "L-tyrosine | 1.77±0.02 | 0.73±0.02"
+        },
+        "free_valine": {
+          "value": 0.96,
+          "unit": "mg/g",
+          "sd": 0.01,
+          "quote": "L-valine | 0.96±0.01 | 0.91±0.01"
+        },
+        "total_free_amino_acids": {
+          "value": 29.26,
+          "unit": "mg/g",
+          "sd": 0.58,
+          "quote": "Total | 29.26±0.58 | 29.38±0.61"
+        },
+        "gmp": {
+          "value": 0.42,
+          "unit": "mg/g",
+          "sd": 0.02,
+          "quote": "Sawdust mushroom | 0.35±0.02 | 0.42±0.02"
+        },
+        "amp": {
+          "value": 0.35,
+          "unit": "mg/g",
+          "sd": 0.02,
+          "quote": "Sawdust mushroom | 0.35±0.02 | 0.42±0.02"
+        }
+      }
+    },
+    "tabata-2004/log-taste": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "method": "free amino acids: 10% sulfosalicylic acid extract, o-phthalaldehyde derivatives, HPLC with fluorescence; 5′-nucleotides: boiling water extract, HPLC with UV at 250 nm"
+      },
+      "rows": {
+        "free_alanine": {
+          "value": 3.13,
+          "unit": "mg/g",
+          "sd": 0.08,
+          "quote": "L-alanine | 2.15±0.06 | 3.13±0.08"
+        },
+        "free_arginine": {
+          "value": 3.21,
+          "unit": "mg/g",
+          "sd": 0.09,
+          "quote": "L-arginine | 3.02±0.06 | 3.21±0.09"
+        },
+        "free_aspartic_acid": {
+          "value": 1.25,
+          "unit": "mg/g",
+          "sd": 0.04,
+          "quote": "L-aspartic acid | 1.61±0.03 | 1.25±0.04"
+        },
+        "free_glutamic_acid": {
+          "value": 9.1,
+          "unit": "mg/g",
+          "sd": 0.12,
+          "quote": "L-glutamic acid | 8.01±0.08 | 9.10±0.12"
+        },
+        "free_glycine": {
+          "value": 1.53,
+          "unit": "mg/g",
+          "sd": 0.03,
+          "quote": "Glycine | 1.53±0.04 | 1.53±0.03"
+        },
+        "free_histidine": {
+          "value": 0.94,
+          "unit": "mg/g",
+          "sd": 0.03,
+          "quote": "L-histidine | 1.53±0.02 | 0.94±0.03"
+        },
+        "free_isoleucine": {
+          "value": 0.12,
+          "unit": "mg/g",
+          "sd": 0.007,
+          "quote": "L-isoleucine | 0.12±0.007 | 0.12±0.007"
+        },
+        "free_leucine": {
+          "value": 0.09,
+          "unit": "mg/g",
+          "sd": 0.007,
+          "quote": "L-leucine | 0.05±0.007 | 0.09±0.007"
+        },
+        "free_lysine": {
+          "value": 1.28,
+          "unit": "mg/g",
+          "sd": 0.05,
+          "quote": "L-lysine | 1.56±0.06 | 1.28±0.05"
+        },
+        "free_proline": {
+          "value": 2.55,
+          "unit": "mg/g",
+          "sd": 0.03,
+          "quote": "L-proline | 2.35±0.04 | 2.55±0.03"
+        },
+        "free_phenylalanine": {
+          "value": 0.28,
+          "unit": "mg/g",
+          "sd": 0.01,
+          "quote": "L-phenylalanine | 0.26±0.01 | 0.28±0.01"
+        },
+        "free_serine": {
+          "value": 2.82,
+          "unit": "mg/g",
+          "sd": 0.05,
+          "quote": "L-serine | 2.91±0.11 | 2.82±0.05"
+        },
+        "free_threonine": {
+          "value": 1.44,
+          "unit": "mg/g",
+          "sd": 0.04,
+          "quote": "L-threonine | 1.43±0.03 | 1.44±0.04"
+        },
+        "free_tyrosine": {
+          "value": 0.73,
+          "unit": "mg/g",
+          "sd": 0.02,
+          "quote": "L-tyrosine | 1.77±0.02 | 0.73±0.02"
+        },
+        "free_valine": {
+          "value": 0.91,
+          "unit": "mg/g",
+          "sd": 0.01,
+          "quote": "L-valine | 0.96±0.01 | 0.91±0.01"
+        },
+        "total_free_amino_acids": {
+          "value": 29.38,
+          "unit": "mg/g",
+          "sd": 0.61,
+          "quote": "Total | 29.26±0.58 | 29.38±0.61"
+        },
+        "gmp": {
+          "value": 1.0,
+          "unit": "mg/g",
+          "sd": 0.03,
+          "quote": "Log mushroom | 0.25±0.02 | 1.00±0.03"
+        },
+        "amp": {
+          "value": 0.25,
+          "unit": "mg/g",
+          "sd": 0.02,
+          "quote": "Log mushroom | 0.25±0.02 | 1.00±0.03"
+        }
+      }
+    }
+  },
+  "facts": {
+    "tabata-2004/sawdust-growing": {
+      "found": true,
+      "value": "Bottles of 750 g hardwood sawdust and 250 g rice bran were incubated with spawn at 23 °C in the dark until the fungus had grown through, then the surface was scratched and the bottles were moved to 15 °C to start fruiting",
+      "quote": "The bottles were incubated at 23˚C in the dark. When the spawn had grown well throughout the medium, the cultures were subjected to the Kinkaki treatment (scratching away and removal of surface mycelia in the culture bottle). Cultures were then transferred to culture rooms maintained at 15˚C to initiate fruiting body formation.",
+      "record": {
+        "form": "fruiting body",
+        "process": "solid-state bottle cultivation on sawdust and rice bran"
+      },
+      "agrees": true
+    }
+  }
+}

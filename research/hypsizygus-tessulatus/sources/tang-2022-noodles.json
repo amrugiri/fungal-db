@@ -1,0 +1,82 @@
+{
+ "source": {
+  "id": "tang-2022-noodles",
+  "kind": "journal",
+  "authors": "Tang B, Wu L, Weng M, Chen J, Li Y, Lai P",
+  "year": 2022,
+  "title": "Effect of Hypsizygus marmoreus powder on cooking characteristics, color and texture of wheat noodles",
+  "venue": "Food Science and Technology 42",
+  "doi": "10.1590/fst.00622",
+  "url": "https://doi.org/10.1590/fst.00622",
+  "access": "full_text",
+  "read_at": "https://www.scielo.br/j/cta/a/7bnL9N6DWYbK4hh7mdtKN3Q/?lang=en",
+  "funding": "Fujian provincial government and Chinese Academy of Agricultural Sciences grants"
+ },
+ "sets": [
+  {
+   "id": "tang-2022-noodles/control",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 4, 0%",
+   "record": {
+    "preparation": "wheat noodles without mushroom",
+    "instrument": "texture analyser, A/LKB-F probe",
+    "test_settings": "trigger force 15 g; 1 mm/s before, 0.17 mm/s during, 10 mm/s after the test; 2 mm travel; 10 tests",
+    "comparison_samples": "noodles with 0, 4, 8, 12, 16 and 20% mushroom powder"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 4569.66,
+     "unit": "g",
+     "sd": 704.87,
+     "quote": "0 | 49.40 ± 4.52 a | 4569.66 ± 704.87 a | 2219.49 ± 300.23 c"
+    }
+   ]
+  },
+  {
+   "id": "tang-2022-noodles/p12",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 4, 12%",
+   "record": {
+    "preparation": "wheat noodles with 12% mushroom powder",
+    "instrument": "texture analyser, A/LKB-F probe",
+    "test_settings": "trigger force 15 g; 1 mm/s before, 0.17 mm/s during, 10 mm/s after the test; 2 mm travel; 10 tests",
+    "comparison_samples": "noodles with 0, 4, 8, 12, 16 and 20% mushroom powder"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 5373.92,
+     "unit": "g",
+     "sd": 359,
+     "quote": "12 | 38.24 ± 3.91 b | 5373.92 ± 359 a | 2611.15 ± 179.67 bc"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "tang-2022-noodles/noodles",
+   "field": "analogue_study",
+   "value": "Wheat noodles were made with 4 to 20% beech mushroom powder",
+   "record": {
+    "product_type": "wheat noodles",
+    "form_used": "powder of mushrooms dried at 50 °C",
+    "inclusion_level": "4 to 20%",
+    "main_result": "The taste panel's total score fell from 89.83 with no mushroom to 86.30 at 4% and 76.80 at 20%. Noodle hardness did not change significantly."
+   },
+   "quote": "The addition of 4% to 20% mass fraction of mushroom powder had no significant effect on the cooking time and hardness of the noodles. […] 0 | 9.07 ± 0.15 a | […] 89.83 ± 1.68 a | […] 4 | […] 86.30 ± 2.01 ab | […] 20 | […] 76.80 ± 3.01 d",
+   "locator": "Abstract and Table 5"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "The abstract's claim that 4% mushroom gave the best taste",
+   "why": "Table 5 gives the noodles without mushroom the highest score"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "park-2023-white",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": true,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Crossref record for the DOI matches the source record on title, first author, year and author count; no update-to or updated-by in the record, and https://api.crossref.org/works?filter=updates:<doi> returns 0 works, so Crossref records no retraction, correction or concern. Crossref issued 2023-04; Korean Journal of Food Preservation 30(2): 205-223; first author Park Jae-Seok; received 2023-02-10, accepted 2023-03-03.",
+    "Peer review: the journal site's Instruction for Reviewers page (https://www.ekosfop.or.kr/info/reviewer) says \"All contents of the journal, including commissioned manuscripts, are subject to peer review\" and \"Food Science and Preservation adopts double-blind reviews\". The journal has since been renamed Food Science and Preservation; the article page (read_at URL) loads with HTTP 200. The source's venue name, Korean Journal of Food Preservation, is the name Crossref holds for this paper.",
+    "The article page shows Received Feb 10, 2023; Revised and Accepted Mar 03, 2023; Published online Apr 30, 2023."
+  ]
+}

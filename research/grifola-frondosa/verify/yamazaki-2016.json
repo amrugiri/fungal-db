@@ -1,0 +1,37 @@
+{
+  "reader": "verifier (blind second reading)",
+  "read_at": "https://www.jstage.jst.go.jp/article/cookeryscience/49/6/49_348/_pdf (copy of the PDF as published)",
+  "sets": {},
+  "facts": {
+    "yamazaki-2016/beef-softened": {
+      "found": true,
+      "value": "Rupture stress after steaming at 70 °C for 6 h: 1.24±0.53 ×10⁵ Pa for beef injected with maitake water extract (mi), 2.56±0.76 ×10⁵ Pa for untreated beef (nt); mean±SD, n = 16–21, different column letters (b, a), so significantly different at p<0.05",
+      "quote": "Table 2. Ruputure stress of beef after cooking. ×10⁵ (Pa), 6 h: nt 2.56±0.76aA; mi 1.24±0.53bB. Each value is mean±SD (n=16-21). a, b: Different letters in the same column show significant difference (p<0.05)",
+      "record": {
+        "material": "Australian beef inside round (うちもも), 5×5 cm, 1 cm thick, injected with 1 ml of maitake water extract (0.1 ml at each of 10 points), steamed at 70 °C",
+        "how_judged": "rupture stress by instrument: Rheoner RE2-33005S (Yamaden), plunger No. 21, 200 N load cell, 1 mm/sec, cut along the fibres"
+      },
+      "agrees": true
+    },
+    "yamazaki-2016/beef-sticky": {
+      "found": true,
+      "value": "Beef vacuum-packed and cooked with maitake extract was tender but sticky on the surface; beef injected with the extract was as tender and less sticky, as judged by 10 students in four sessions",
+      "quote": "Sensory evaluation showed that beef cooked under vacuum with maitake extract (mvp) was tender, but the surface of the beef was sticky. The tenderness of beef injected with maitake extract and cooked was the same as that of beef cooked by mvp method, but it was less sticky.",
+      "record": {
+        "material": "beef cooked with maitake extract",
+        "how_judged": "sensory panel of 10 students, 7-step scale, repeated four times"
+      },
+      "agrees": true
+    },
+    "yamazaki-2016/protease": {
+      "found": true,
+      "value": "Gel and antibody tests indicated that protease in the maitake extract hydrolysed myosin in the injected, steamed beef",
+      "quote": "SDS-PAGE and western blotting indicated that protease in the maitake hydrolysed myosin.",
+      "record": {
+        "form": "water extract of maitake (mushroom homogenised with twice its weight of distilled water and filtered through gauze)",
+        "process": "injected into beef, then steamed at 70 °C"
+      },
+      "agrees": true
+    }
+  }
+}

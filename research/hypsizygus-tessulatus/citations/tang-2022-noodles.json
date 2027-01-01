@@ -1,0 +1,18 @@
+{
+  "id": "tang-2022-noodles",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": true,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Crossref record for the DOI matches the source record on title, first author, year and author count; no update-to or updated-by in the record, and https://api.crossref.org/works?filter=updates:<doi> returns 0 works, so Crossref records no retraction, correction or concern. Crossref has six authors, first Tang Baosha, issued 2022, Food Science and Technology vol. 42, ISSN 1678-457X.",
+    "Article page https://www.scielo.br/j/cta/a/7bnL9N6DWYbK4hh7mdtKN3Q/?lang=en (the read_at URL) carries the same DOI, title and authors, with History: Received 04 Dec 2021, Accepted 14 Jan 2022, published in the collection 14 Mar 2022. The Crossref primary resource URL points to the SciELO record.",
+    "Peer review is supported but not stated by the journal. Evidence: the received and accepted dates above; the article sits in the SciELO Brazil collection; the journal's society page (https://www.sbcta.org.br/revista-food-science-and-technology) says it is indexed by ISI since 2007 and has an editorial board and electronic submission, but does not use the words peer review. The SciELO About page (https://www.scielo.br/journal/cta/about/) showed no review policy text in the fetched HTML, and the journal is not listed in DOAJ (ISSN 1678-457X returns 0 results), so no review-process field could be read. peer_reviewed is set true on the dates, the SciELO collection and the indexing, not on a policy quotation.",
+    "Note: the SciELO About page says \"This journal was discontinued in the SciELO collection on 03/2023\" (after this 2022 paper). Crossref now lists the publisher as Zeppelini Editorial e Comunicacao. The article page and DOI still resolve."
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "source": {
+    "id": "efsa-fez-2026-dap",
+    "kind": "regulatory",
+    "authors": "EFSA Panel on Food Enzymes (FEZ)",
+    "year": 2026,
+    "title": "Safety evaluation of a food enzyme containing leucyl aminopeptidase and Xaa-Pro dipeptidyl-peptidase activities from the non-genetically modified Aspergillus sp. strain DAP 19-109",
+    "venue": "EFSA Journal 24(10): e10332",
+    "doi": "10.2903/j.efsa.2026.10332",
+    "url": "https://doi.org/10.2903/j.efsa.2026.10332",
+    "access": "full_text",
+    "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13643652/fullTextXML",
+    "funding": null
+  },
+  "sets": [],
+  "facts": [
+    {
+      "id": "efsa-fez-2026-dap/opinion",
+      "field": "regulatory_note",
+      "value": "EFSA found no safety concern for a food enzyme made with a strain deposited as A. sojae, but named the strain only as Aspergillus sp. because its identity could not be settled",
+      "record": {
+        "jurisdiction": "European Union",
+        "identifier": "EFSA-Q-2023-00247; EFSA Journal 2026;24(10):e10332",
+        "date": "Adopted 8 September 2026",
+        "outcome_words": "does not give rise to safety concerns under the intended conditions of use",
+        "strain_or_product": "food enzyme from strain DAP 19-109, Shin Nihon Chemical Co., Ltd.; the fungus is removed"
+      },
+      "quote": "The phylogenetic analyses provided for the identification of the production strain did not allow an unambiguous distinction among Aspergillus species. … Therefore, the strain is reported here as Aspergillus sp. … Based on the data provided and the derived margin of exposure, the Panel concluded that the food enzyme containing leucyl aminopeptidase and Xaa‐Pro dipeptidyl‐peptidase activities produced with the non‐genetically modified Aspergillus sp. strain DAP 19‐109 does not give rise to safety concerns under the intended conditions of use.",
+      "locator": "Section 3.1; Conclusions"
+    }
+  ],
+  "rejected": [
+    {
+      "what": "Three more 2026 EFSA opinions on enzymes from strains deposited as A. sojae (e10083, e10132, e10337)",
+      "why": "Same applicant and same naming outcome. One is enough."
+    }
+  ]
+}

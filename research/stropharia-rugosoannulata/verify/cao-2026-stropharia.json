@@ -1,0 +1,25 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13809970&rettype=xml",
+  "sets": {},
+  "facts": {
+    "cao-2026-stropharia/name": {
+      "found": true,
+      "value": "Stropharia rugosoannulata Farl. ex Murrill",
+      "quote": "S. rugosoannulata Farl. ex Murrill | ZRL20210016 (HMAS 288349) | no | Beijing",
+      "record": {
+        "authority": "Farl. ex Murrill"
+      },
+      "agrees": true
+    },
+    "cao-2026-stropharia/psilocybin": {
+      "found": true,
+      "value": "Psilocybin was not detected by HPLC-MS in the one dried specimen examined (ZRL20210016, Beijing). The authors say absence in a preserved specimen is not definitive evidence that the species cannot produce it.",
+      "quote": "S. rugosoannulata Farl. ex Murrill | ZRL20210016 (HMAS 288349) | no | Beijing; “no” indicates that psilocybin was not detected in the examined specimen.",
+      "record": {
+        "material": "fruiting_body (one dried herbarium specimen)"
+      },
+      "agrees": true
+    }
+  }
+}

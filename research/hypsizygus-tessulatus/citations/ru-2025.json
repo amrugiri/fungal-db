@@ -1,0 +1,16 @@
+{
+  "id": "ru-2025",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": true,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Crossref record for the DOI matches the source record on title, first author, year and author count; no update-to or updated-by in the record, and https://api.crossref.org/works?filter=updates:<doi> returns 0 works, so Crossref records no retraction, correction or concern. Journal of Asthma and Allergy vol. 18 pp. 1841-1845, issued 2025-12, eight authors, first Ru Yi. Article type is a case report.",
+    "Peer review: Dove Press's journal page (https://www.dovepress.com/journal-of-asthma-and-allergy-journal) says \"The Journal of Asthma and Allergy is an international, peer-reviewed journal\"; DOAJ (ISSN 1178-6965) lists \"Single anonymous peer review\". The paper is a single-patient case report, which is peer reviewed but is weak evidence by design; that is for the evidence reviewer."
+  ]
+}

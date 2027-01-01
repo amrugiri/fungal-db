@@ -1,0 +1,131 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.jstage.jst.go.jp/article/jjom/67/2/67_jjom.R8-69/_pdf",
+  "sets": {
+    "nakano-2026/wild-size": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "material": "fruiting_body",
+        "strain_or_product": "wild ブナシメジ; no strain named",
+        "conditions": "autumn, on standing or fallen trunks of broad-leaved trees, especially beech",
+        "method": "not stated; introduction citing 今関 1959, 今関・本郷 1987, 長沢・有田 1988, 今関ら 2011"
+      },
+      "rows": {
+        "cap_diameter": {
+          "min": 5,
+          "max": 8,
+          "unit": "cm",
+          "quote": "秋に落葉広葉樹，特にブナの立ち木や倒木の樹幹に，傘径 5～8 cm 程度の子実体が束生ときに単生する．"
+        }
+      }
+    },
+    "nakano-2026/spores-marmoreus": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "strains filed as Hypsizygus marmoreus (Japan and Canada)",
+        "conditions": "basidiospores from spore prints of fruiting bodies grown in bottles; 50 spores picked at random from photographs taken at 400x",
+        "method": "light microscope (Olympus BX53), lengths and widths measured with PhotoRuler 1.1"
+      },
+      "rows": {
+        "spore_length": {
+          "min": 2.9,
+          "max": 5.5,
+          "unit": "μm",
+          "quote": "Hypsizygus marmoreus の担子胞子の大きさは長さ 2.9－5.5 μm（平均値 4.1 μm）×幅 2.3－4.7 μm（平均値 3.6 μm）"
+        },
+        "spore_width": {
+          "min": 2.3,
+          "max": 4.7,
+          "unit": "μm",
+          "quote": "Hypsizygus marmoreus の担子胞子の大きさは長さ 2.9－5.5 μm（平均値 4.1 μm）×幅 2.3－4.7 μm（平均値 3.6 μm）"
+        }
+      }
+    },
+    "nakano-2026/spores-tessulatus": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "strains filed as Hypsizygus tessulatus (France, Sweden, Belgium)",
+        "conditions": "basidiospores from spore prints of fruiting bodies grown in bottles; 50 spores picked at random from photographs taken at 400x",
+        "method": "light microscope (Olympus BX53), lengths and widths measured with PhotoRuler 1.1"
+      },
+      "rows": {
+        "spore_length": {
+          "min": 3.6,
+          "max": 6.3,
+          "unit": "μm",
+          "quote": "Hypsizygus tessulatus の担子胞子の大きさは長さ 3.6－6.3 μm（平均値 4.5 μm）×幅 2.6－6.0 μm（平均値 4.0 μm）"
+        },
+        "spore_width": {
+          "min": 2.6,
+          "max": 6,
+          "unit": "μm",
+          "quote": "Hypsizygus tessulatus の担子胞子の大きさは長さ 3.6－6.3 μm（平均値 4.5 μm）×幅 2.6－6.0 μm（平均値 4.0 μm）"
+        }
+      }
+    }
+  },
+  "facts": {
+    "nakano-2026/name": {
+      "found": true,
+      "value": "Hypsizygus tessulatus should be adopted as the correct scientific name for Bunashimeji, a species commercially cultivated in Japan",
+      "record": {
+        "authority": "(Bull.) Singer, Mycologia 39: 78, 1947 (p. 79)"
+      },
+      "quote": "Accordingly, H. tessulatus, which has nomenclatural priority over H. marmoreus, should be adopted as the correct scientific name for Bunashimeji.",
+      "agrees": true
+    },
+    "nakano-2026/synonym": {
+      "found": true,
+      "value": "Hypsizygus marmoreus (Peck) H.E. Bigelow is treated as a synonym of H. tessulatus",
+      "quote": "ブナシメジの学名としては H. tessulatus（Bull.）Singer を採用し，H. marmoreus（Peck）H.E. Bigelow をその異名として取り扱うのが妥当であると判断した",
+      "agrees": true
+    },
+    "nakano-2026/common-name": {
+      "found": true,
+      "value": "Bunashimeji",
+      "quote": "Two scientific names, Hypsizygus marmoreus and H. tessulatus, have been applied to Bunashimeji, an agaric species commercially cultivated in Japan",
+      "agrees": true
+    },
+    "nakano-2026/cap": {
+      "found": true,
+      "value": "Dark spots that look wet with water, at the centre of the cap or sometimes over almost all of it",
+      "record": {
+        "structure": "cap"
+      },
+      "quote": "傘表面には中央または時にほぼ全面に水で湿ったような暗色の斑紋（Fig. 2A, B 矢印）が観察された",
+      "agrees": true
+    },
+    "nakano-2026/gills": {
+      "found": true,
+      "value": "Gills almost white and rather crowded; attached to the stem or deeply notched",
+      "record": {
+        "structure": "gills"
+      },
+      "quote": "ひだは柄に直生あるいは深く陥入して狭生し，ほぼ白色，配列はやや密であった",
+      "agrees": true
+    },
+    "nakano-2026/stem": {
+      "found": true,
+      "value": "When young the stem has a soft, cottony, pith-like tissue inside; it later gradually becomes hollow",
+      "record": {
+        "structure": "stem"
+      },
+      "quote": "柄は若い時，内部に菌糸が詰まった柔らかい綿質の髄のような組織をもち（Fig. 2A, B 矢尻），のちに次第に空洞化した",
+      "agrees": true
+    },
+    "nakano-2026/strain-nbrc": {
+      "found": true,
+      "value": "NBRC 114704, filed as Hypsizygus marmoreus, collected in 2017 in Nagano, Japan; collector not given, host unknown",
+      "record": {
+        "collection": "NBRC",
+        "number": "NBRC 114704",
+        "used_for": "mating tests (Table 2) and the ITS and tef1-α trees (Figs. 4, 5), besides morphology"
+      },
+      "quote": "NBRC 114704 2017 Japan, Nagano - Unknown LC868220 LC874192",
+      "agrees": true
+    }
+  }
+}

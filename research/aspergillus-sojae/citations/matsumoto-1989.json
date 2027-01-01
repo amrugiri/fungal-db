@@ -1,0 +1,20 @@
+{
+  "id": "matsumoto-1989",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": true,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Crossref record for the DOI matches the source record on title, first author and year; no update-to or updated-by, and filter=updates:<doi> returned 0 works, so Crossref records no retraction, correction or concern.",
+    "Crossref: Journal of the Brewing Society of Japan 84(8): 549-554, 1989; six authors, first MATSUMOTO (Isao). Matches the record. J-STAGE page (HTTP 200): Published 15 August 1989, Received 9 January 1989.",
+    "The J-STAGE article page does not state an article type. The first page of the J-STAGE PDF (HTTP 200) carries the header \"J. Brew. Soc. Japan. Vol. 84, No. 8, p.549-554 (1989)\" followed by \"研究報文\" (research report), received 9 January 1989 (平成元年1月9日 受理), with an English abstract.",
+    "Standard applied to all four J-STAGE papers of 1974-1994 (kozaki-1974, ushijima-1982, matsumoto-1989, harayama-1994): peer_reviewed is true only if J-STAGE marks the same title record as \"JOURNAL PEER REVIEWED\" on its \"About the journal\" page, or the article itself states that it was refereed. An article-type label and a received date are not enough, because they show only that a paper was submitted and classified. A mark on a successor title is not counted for the predecessor. Checked 2027-01-01 (all pages HTTP 200):",
+    "https://www.jstage.jst.go.jp/browse/jbrewsocjapan1988/_pubinfo/-char/en (Journal of the Brewing Society of Japan, Vol 83-119): marked JOURNAL PEER REVIEWED; the Japanese page shows 査読.",
+    "peer_reviewed is true for matsumoto-1989 because J-STAGE marks its title record (jbrewsocjapan1988, volume 84 is within Vol 83-119) as JOURNAL PEER REVIEWED, in addition to the 研究報文 (research report) label and the received date in the PDF. The mark describes the journal as it stands now; it is not a statement about 1989 or 1994 practice specifically, and no statement from that year was found."
+  ]
+}

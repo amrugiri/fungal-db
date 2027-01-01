@@ -1,0 +1,48 @@
+{
+  "reader": "verifier (blind, final reader)",
+  "read_at": "https://www.joaat.com/uploadfile/2020/0424/20200424103850427.pdf",
+  "sets": {
+    "tsai-2019-beech/fluorescent-light": {
+      "material": "fruiting_body",
+      "basis": "fresh_weight",
+      "record": {
+        "strain_or_product": "Hypsizygus marmoreus fruiting bodies (cap and stipe) grown under cold cathode fluorescent lamps (CCFLs), donated by Dai-Yang Farm Co. Ltd., Taichung, Taiwan; strain not stated",
+        "protein_method": "crude protein by AOAC methods",
+        "nitrogen_factor": "4.38"
+      },
+      "rows": {
+        "moisture": {
+          "value": 91.69,
+          "unit": "g/100 g",
+          "quote": "Moisture 91.69 (CCFLs column; Content (g/100g fw))"
+        },
+        "protein": {
+          "value": 2.35,
+          "unit": "g/100 g",
+          "quote": "Crude protein 2.35 (CCFLs column; Content (g/100g fw))"
+        },
+        "fat": {
+          "value": 0.33,
+          "unit": "g/100 g",
+          "quote": "Crude fat 0.33 (CCFLs column; Content (g/100g fw))"
+        },
+        "carbohydrate": {
+          "value": 4.92,
+          "unit": "g/100 g",
+          "quote": "Carbohydrates 4.92 (CCFLs column; Content (g/100g fw))"
+        },
+        "ash": {
+          "value": 0.71,
+          "unit": "g/100 g",
+          "quote": "Ash 0.71 (CCFLs column; Content (g/100g fw))"
+        },
+        "energy": {
+          "value": 32.08,
+          "unit": "kcal/100 g",
+          "quote": "Energy 32.08 (CCFLs column); Energy (Kcal)= 4 ×(g protein +g carbohydrate) + 9 ×(g fat)"
+        }
+      }
+    }
+  },
+  "facts": {}
+}

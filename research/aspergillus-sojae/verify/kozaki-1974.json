@@ -1,0 +1,117 @@
+{
+  "reader": "verifier (fresh final reading of facts and set records, Claude, 2027-01-01); set rows read blind by an earlier verifier",
+  "read_at": "https://www.jstage.jst.go.jp/article/nskkk1962/21/1/21_1_38/_pdf",
+  "sets": {
+    "kozaki-1974/fungal-mat": {
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "record": {
+        "material": "mycelium",
+        "basis": "dry_weight",
+        "strain_or_product": "Aspergillus sojae for soy sauce brewing, kept at the applied microbiology laboratory of Tokyo University of Agriculture, no strain number given; surface mat (mycelia plus conidia) grown one week at 28 °C on a filtered extract of 3-day soy koji, washed, dried at 105 °C",
+        "protein_method": "Kjeldahl (crude protein)",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "protein": {
+          "value": 28.5,
+          "unit": "%",
+          "quote": "Crude protein  44.1  11.9  37.2  28.5 (Defatted soy bean, Wheat, Soy koji, Fungal mat) (dry basis)"
+        }
+      }
+    },
+    "kozaki-1974/soy-koji": {
+      "material": "test_product",
+      "basis": "dry_weight",
+      "record": {
+        "material": "test_product",
+        "basis": "dry_weight",
+        "strain_or_product": "Aspergillus sojae for soy sauce brewing, kept at the applied microbiology laboratory of Tokyo University of Agriculture, no strain number given; 3-day soy koji on equal weights of defatted soybean and roasted cracked wheat",
+        "protein_method": "Kjeldahl (crude protein)",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "protein": {
+          "value": 37.2,
+          "unit": "%",
+          "quote": "Crude protein  44.1  11.9  37.2  28.5 (Defatted soy bean, Wheat, Soy koji, Fungal mat) (dry basis)"
+        }
+      }
+    },
+    "kozaki-1974/mat-amino-acids": {
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "record": {
+        "material": "mycelium",
+        "basis": "dry_weight",
+        "strain_or_product": "Aspergillus sojae for soy sauce brewing, kept at the applied microbiology laboratory of Tokyo University of Agriculture, no strain number given; surface mat (mycelia plus conidia) grown one week at 28 °C on a filtered extract of 3-day soy koji, washed, dried at 105 °C",
+        "hydrolysis_method": "30 volumes of 3 N HCl, 120 °C for 10 h under pressure, neutralised; microbiological assay, with an amino acid analyser run in parallel"
+      },
+      "rows": {
+        "lysine": {
+          "value": 17.8,
+          "unit": "mg/g",
+          "quote": "lysine  41.0  3.8  27.5  17.8"
+        },
+        "arginine": {
+          "value": 13.9,
+          "unit": "mg/g",
+          "quote": "arginine  38.8  5.4  25.0  13.9"
+        },
+        "aspartic_acid": {
+          "value": 23.4,
+          "unit": "mg/g",
+          "quote": "asp. acid  56.5  5.9  39.9  23.4"
+        },
+        "threonine": {
+          "value": 19.6,
+          "unit": "mg/g",
+          "quote": "threonine  27.0  4.4  22.7  19.6"
+        },
+        "serine": {
+          "value": 20.9,
+          "unit": "mg/g",
+          "quote": "serine  38.8  5.8  37.0  20.9"
+        },
+        "glutamic_acid": {
+          "value": 46.0,
+          "unit": "mg/g",
+          "quote": "glu. acid  110.8  27.9  100.0  46.0"
+        },
+        "valine": {
+          "value": 10.4,
+          "unit": "mg/g",
+          "quote": "valine  27.7  5.8  24.1  10.4"
+        },
+        "methionine": {
+          "value": 5.3,
+          "unit": "mg/g",
+          "quote": "methionine  10.0  1.9  8.8  5.3"
+        },
+        "isoleucine": {
+          "value": 13.3,
+          "unit": "mg/g",
+          "quote": "isoleucine  31.4  5.0  26.4  13.3"
+        },
+        "leucine": {
+          "value": 17.7,
+          "unit": "mg/g",
+          "quote": "leucine  41.5  7.8  36.8  17.7"
+        },
+        "phenylalanine": {
+          "value": 8.5,
+          "unit": "mg/g",
+          "quote": "phenylalanine  25.0  5.1  21.3  8.5"
+        }
+      }
+    }
+  },
+  "facts": {
+    "kozaki-1974/share": {
+      "found": true,
+      "value": "Fungal body made up 12.6% of 3-day soy koji, 16.6% at 4 days, 20.7% at 6 days and 27.8% at 10 days, calculated from glucosamine. Koji of defatted soybean and wheat in equal weights, grown at 28 °C in petri dishes.",
+      "quote": "Table 5. Content of Fungal body (per cent) in Soy koji; (wt. of fungal body/koji)×100; 3 days koji 12.6; 4 days koji 16.6; 6 days koji 20.7; 10 days koji 27.8",
+      "agrees": true
+    }
+  }
+}

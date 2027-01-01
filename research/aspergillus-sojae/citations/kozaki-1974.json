@@ -1,0 +1,23 @@
+{
+  "id": "kozaki-1974",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Crossref record for the DOI matches the source record on title, first author and year; no update-to or updated-by, and filter=updates:<doi> returned 0 works, so Crossref records no retraction, correction or concern.",
+    "Crossref: Nippon Shokuhin Kogyo Gakkaishi 21(1): 38-41, 1974; authors KOZAKI, KITAHARA. The J-STAGE page (HTTP 200) shows Published 15 January 1974, Received 6 May 1973, and gives the DOI 10.3136/nskkk1962.21.38, the same as the record.",
+    "Standard applied to all four J-STAGE papers of 1974-1994 (kozaki-1974, ushijima-1982, matsumoto-1989, harayama-1994): peer_reviewed is true only if J-STAGE marks the same title record as \"JOURNAL PEER REVIEWED\" on its \"About the journal\" page, or the article itself states that it was refereed. An article-type label and a received date are not enough, because they show only that a paper was submitted and classified. A mark on a successor title is not counted for the predecessor. Checked 2027-01-01 (all pages HTTP 200):",
+    "https://www.jstage.jst.go.jp/browse/jbrewsocjapan1988/_pubinfo/-char/en (Journal of the Brewing Society of Japan, Vol 83-119): marked JOURNAL PEER REVIEWED; the Japanese page shows 査読.",
+    "https://www.jstage.jst.go.jp/browse/nskkk1962/_pubinfo/-char/ja and /en (Nippon Shokuhin Kogyo Gakkaishi, Vol 9-41): no peer-review mark; no mention of peer review or 査読 in the page HTML.",
+    "https://www.jstage.jst.go.jp/browse/bbb1961/_pubinfo/-char/en and /ja (Agricultural and Biological Chemistry, Vol 25-55): no peer-review mark; no mention of peer review or 査読 in the page HTML.",
+    "Successor titles: https://www.jstage.jst.go.jp/browse/nskkk/_pubinfo/-char/en and https://www.jstage.jst.go.jp/browse/bbb/_pubinfo/-char/en are both marked JOURNAL PEER REVIEWED. Not counted, since the mark describes the current title, not the 1962-1994 or 1961-1991 one.",
+    "Other evidence sought for kozaki-1974: the J-STAGE article page and the issue contents pages for Vol 20 no. 1, Vol 21 no. 1 and no. 12, and Vol 22 no. 1 list research articles only; no submission rules, editorial note or back matter was found there, so nothing states the 1974 refereeing practice. The PDF first page has no article-type label, only the title, an English abstract and a received date (6 May 1973; the English abstract's OCR text prints \"1673\"). The printed submission rules in the paper volumes were not read, and are not online on the pages opened.",
+    "peer_reviewed is false because the evidence does not carry it. This is a lack of evidence, not proof that the paper was not refereed; a person who holds the 1974 volume's submission rules could change it."
+  ]
+}

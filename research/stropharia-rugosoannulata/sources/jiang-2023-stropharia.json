@@ -1,0 +1,331 @@
+{
+ "source": {
+  "id": "jiang-2023-stropharia",
+  "kind": "journal",
+  "authors": "Jiang Y, Zhao Q, Deng H, Li Y, Gong D, Huang X, Long D, Zhang Y",
+  "year": 2023,
+  "title": "The Nutrients and Volatile Compounds in Stropharia rugoso-annulata by Three Drying Treatments",
+  "venue": "Foods 12(10), 2077",
+  "doi": "10.3390/foods12102077",
+  "url": "https://doi.org/10.3390/foods12102077",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10217746/fullTextXML",
+  "funding": "Fundamental Research Funds for the Central Universities (Lanzhou, China), lzujbky-2021-ct20"
+ },
+ "sets": [
+  {
+   "id": "jiang-2023-stropharia/hot-air",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 1, column HAD; method and basis in section 2.3",
+   "record": {
+    "strain_or_product": "mushrooms with unopened caps from a farm in Linxia, Gansu, China, sliced and hot air dried at 65 °C for 10 h; strain not stated",
+    "protein_method": "Kjeldahl",
+    "nitrogen_factor": "4.38"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 17.99,
+     "unit": "%",
+     "sd": 0.6,
+     "quote": "Protein | 17.99 ± 0.60 c | 25.67 ± 0.07 a | 22.69 ± 0.21 b"
+    },
+    {
+     "key": "fat",
+     "value": 0.8,
+     "unit": "%",
+     "sd": 0.1,
+     "quote": "Fat | 0.80 ± 0.10 b | 1.12 ± 0.09 a | 1.05 ± 0.03 a"
+    },
+    {
+     "key": "ash",
+     "value": 7.16,
+     "unit": "%",
+     "sd": 0.07,
+     "quote": "Ash | 7.16 ± 0.07 c | 9.46 ± 0.02 b | 11.26 ± 0.10 a"
+    },
+    {
+     "key": "moisture",
+     "value": 9.26,
+     "unit": "%",
+     "sd": 0.11,
+     "quote": "Moisture | 9.26 ± 0.11 a | 6.73 ± 0.17 b | 9.13 ± 0.23 a"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 64.8,
+     "unit": "%",
+     "sd": 0.54,
+     "quote": "Total carbohydrate | 64.80 ± 0.54 a | 57.03 ± 0.19 b | 55.88 ± 0.02 c"
+    }
+   ]
+  },
+  {
+   "id": "jiang-2023-stropharia/hot-air-minerals",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 4, column HAD; basis in section 2.6",
+   "record": {
+    "strain_or_product": "mushrooms with unopened caps from a farm in Linxia, Gansu, China, sliced and hot air dried at 65 °C for 10 h; strain not stated",
+    "protein_method": "not applicable",
+    "nitrogen_factor": "not applicable"
+   },
+   "rows": [
+    {
+     "key": "potassium",
+     "value": 25084.07,
+     "unit": "mg/kg",
+     "sd": 1769.57,
+     "quote": "K | 25,084.07 ± 1769.57 b | 36,321.73 ± 2818.04 a | 34,510.85 ± 1242.98 a"
+    },
+    {
+     "key": "sodium",
+     "value": 260.2,
+     "unit": "mg/kg",
+     "sd": 43.25,
+     "quote": "Na | 260.20 ± 43.25 a | 340.88 ± 44.16 a | 340.72 ± 41.04 a"
+    },
+    {
+     "key": "calcium",
+     "value": 359.84,
+     "unit": "mg/kg",
+     "sd": 9.4,
+     "quote": "Ca | 359.84 ± 9.40 b | 459.37 ± 27.84 a | 495.92 ± 63.26 a"
+    },
+    {
+     "key": "magnesium",
+     "value": 752.35,
+     "unit": "mg/kg",
+     "sd": 13.43,
+     "quote": "Mg | 752.35 ± 13.43 c | 883.80 ± 36.40 b | 1049.52 ± 39.39 a"
+    },
+    {
+     "key": "iron",
+     "value": 130.94,
+     "unit": "mg/kg",
+     "sd": 4.01,
+     "quote": "Fe | 130.94 ± 4.01 c | 209.09 ± 14.44 b | 282.07 ± 57.96 a"
+    },
+    {
+     "key": "zinc",
+     "value": 16.15,
+     "unit": "mg/kg",
+     "sd": 0.98,
+     "quote": "Zn | 16.15 ± 0.98 b | 44.75 ± 2.39 a | 16.50 ± 0.46 b"
+    }
+   ]
+  },
+  {
+   "id": "jiang-2023-stropharia/freeze-dried",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 1, column VFD; method and basis in section 2.3",
+   "record": {
+    "strain_or_product": "mushrooms with unopened caps from a farm in Linxia, Gansu, China, sliced and vacuum freeze dried; strain not stated",
+    "protein_method": "Kjeldahl",
+    "nitrogen_factor": "4.38"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 25.67,
+     "unit": "%",
+     "sd": 0.07,
+     "quote": "Protein | 17.99 ± 0.60 c | 25.67 ± 0.07 a | 22.69 ± 0.21 b"
+    },
+    {
+     "key": "fat",
+     "value": 1.12,
+     "unit": "%",
+     "sd": 0.09,
+     "quote": "Fat | 0.80 ± 0.10 b | 1.12 ± 0.09 a | 1.05 ± 0.03 a"
+    },
+    {
+     "key": "ash",
+     "value": 9.46,
+     "unit": "%",
+     "sd": 0.02,
+     "quote": "Ash | 7.16 ± 0.07 c | 9.46 ± 0.02 b | 11.26 ± 0.10 a"
+    },
+    {
+     "key": "moisture",
+     "value": 6.73,
+     "unit": "%",
+     "sd": 0.17,
+     "quote": "Moisture | 9.26 ± 0.11 a | 6.73 ± 0.17 b | 9.13 ± 0.23 a"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 57.03,
+     "unit": "%",
+     "sd": 0.19,
+     "quote": "Total carbohydrate | 64.80 ± 0.54 a | 57.03 ± 0.19 b | 55.88 ± 0.02 c"
+    }
+   ]
+  },
+  {
+   "id": "jiang-2023-stropharia/air-dried",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 1, column NAD; method and basis in section 2.3",
+   "record": {
+    "strain_or_product": "mushrooms with unopened caps from a farm in Linxia, Gansu, China, sliced and dried in natural air (25-30 °C) for 72 h; strain not stated",
+    "protein_method": "Kjeldahl",
+    "nitrogen_factor": "4.38"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 22.69,
+     "unit": "%",
+     "sd": 0.21,
+     "quote": "Protein | 17.99 ± 0.60 c | 25.67 ± 0.07 a | 22.69 ± 0.21 b"
+    },
+    {
+     "key": "fat",
+     "value": 1.05,
+     "unit": "%",
+     "sd": 0.03,
+     "quote": "Fat | 0.80 ± 0.10 b | 1.12 ± 0.09 a | 1.05 ± 0.03 a"
+    },
+    {
+     "key": "ash",
+     "value": 11.26,
+     "unit": "%",
+     "sd": 0.1,
+     "quote": "Ash | 7.16 ± 0.07 c | 9.46 ± 0.02 b | 11.26 ± 0.10 a"
+    },
+    {
+     "key": "moisture",
+     "value": 9.13,
+     "unit": "%",
+     "sd": 0.23,
+     "quote": "Moisture | 9.26 ± 0.11 a | 6.73 ± 0.17 b | 9.13 ± 0.23 a"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 55.88,
+     "unit": "%",
+     "sd": 0.02,
+     "quote": "Total carbohydrate | 64.80 ± 0.54 a | 57.03 ± 0.19 b | 55.88 ± 0.02 c"
+    }
+   ]
+  },
+  {
+   "id": "jiang-2023-stropharia/air-dried-minerals",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 4, column NAD; basis in section 2.6",
+   "record": {
+    "strain_or_product": "mushrooms with unopened caps from a farm in Linxia, Gansu, China, sliced and dried in natural air (25-30 °C) for 72 h; strain not stated",
+    "protein_method": "not applicable",
+    "nitrogen_factor": "not applicable"
+   },
+   "rows": [
+    {
+     "key": "potassium",
+     "value": 34510.85,
+     "unit": "mg/kg",
+     "sd": 1242.98,
+     "quote": "K | 25,084.07 ± 1769.57 b | 36,321.73 ± 2818.04 a | 34,510.85 ± 1242.98 a"
+    },
+    {
+     "key": "sodium",
+     "value": 340.72,
+     "unit": "mg/kg",
+     "sd": 41.04,
+     "quote": "Na | 260.20 ± 43.25 a | 340.88 ± 44.16 a | 340.72 ± 41.04 a"
+    },
+    {
+     "key": "calcium",
+     "value": 495.92,
+     "unit": "mg/kg",
+     "sd": 63.26,
+     "quote": "Ca | 359.84 ± 9.40 b | 459.37 ± 27.84 a | 495.92 ± 63.26 a"
+    },
+    {
+     "key": "magnesium",
+     "value": 1049.52,
+     "unit": "mg/kg",
+     "sd": 39.39,
+     "quote": "Mg | 752.35 ± 13.43 c | 883.80 ± 36.40 b | 1049.52 ± 39.39 a"
+    },
+    {
+     "key": "iron",
+     "value": 282.07,
+     "unit": "mg/kg",
+     "sd": 57.96,
+     "quote": "Fe | 130.94 ± 4.01 c | 209.09 ± 14.44 b | 282.07 ± 57.96 a"
+    },
+    {
+     "key": "zinc",
+     "value": 16.5,
+     "unit": "mg/kg",
+     "sd": 0.46,
+     "quote": "Zn | 16.15 ± 0.98 b | 44.75 ± 2.39 a | 16.50 ± 0.46 b"
+    }
+   ]
+  },
+  {
+   "id": "jiang-2023-stropharia/fresh-moisture",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "fresh_weight",
+   "locator": "Section 3.1, first sentence",
+   "record": {
+    "strain_or_product": "fresh mushrooms with unopened caps from a farm in Linxia, Gansu, China; strain not stated",
+    "protein_method": "not applicable",
+    "nitrogen_factor": "not applicable"
+   },
+   "rows": [
+    {
+     "key": "moisture",
+     "value": 94.04,
+     "unit": "%",
+     "sd": 0.65,
+     "quote": "The moisture content of fresh S. rugoso-annulata was 94.04 ± 0.65%"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "jiang-2023-stropharia/arsenic",
+   "field": "safety_note",
+   "value": "Freeze-dried samples held 3.65 mg/kg arsenic, against 0.52 in hot-air-dried ones from the same harvest; the authors suspect contamination from the freeze dryer.",
+   "record": {
+    "material": "dried fruiting body, farm in Gansu, China"
+   },
+   "quote": "As | 0.52 ± 0.02 c | 3.65 ± 0.16 a | 1.04 ± 0.14 b [...] the high THQ values in the VFD group might be due to sample contamination by the vacuum freeze dryer",
+   "locator": "Table 4, last row (HAD, VFD, NAD), and section 3.4"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Amino acids, Table 2",
+   "why": "Headed free amino acids, but the method is acid hydrolysis, which gives total amino acids. Histidine (3.04 to 3.48 g/100 g) is far above zwinkels-2026 (4.18 mg/g) and arginine is low, so the two may be swapped."
+  },
+  {
+   "what": "Minerals of the freeze-dried sample",
+   "why": "The authors suspect the freeze dryer contaminated it."
+  },
+  {
+   "what": "Sensory scores, Fig. 4a",
+   "why": "Shown only as a radar chart without numbers."
+  },
+  {
+   "what": "Liu 2019 (doi 10.3390/foods8090397), protein 41.1 g/100 g and amino acids of S. rugosoannulata",
+   "why": "The factor is not stated, and its amino acids add up to about 13 g/kg, which cannot fit 41.1% protein."
+  },
+  {
+   "what": "Shen 2026 (doi 10.1515/biol-2025-1189), crude protein 2.61 to 3.03%",
+   "why": "The paper does not say whether this is fresh or dry weight."
+  }
+ ]
+}

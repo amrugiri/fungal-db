@@ -1,0 +1,19 @@
+{
+  "reader": "verifier (fresh final reading of facts and set records, Claude, 2027-01-01); set rows read blind by an earlier verifier",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8399179/fullTextXML",
+  "sets": {},
+  "facts": {
+    "ito-2021/use": {
+      "found": true,
+      "value": "Used as a koji mold only for miso and soy sauce, mostly soy sauce",
+      "quote": "A. sojae is only used in miso and soy sauce production (mostly in soy sauce)",
+      "agrees": true
+    },
+    "ito-2021/no-aflatoxin": {
+      "found": true,
+      "value": "A. oryzae and A. sojae do not produce aflatoxin. A. sojae has the aflatoxin gene cluster, but nonsense mutations in aflR and pksA stop it working.",
+      "quote": "A. oryzae and A. sojae do not produce the carcinogen aflatoxin (AF).",
+      "agrees": true
+    }
+  }
+}

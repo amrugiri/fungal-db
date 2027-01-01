@@ -1,0 +1,376 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.jstage.jst.go.jp/article/fafrc/11/0/11_7/_pdf",
+  "sets": {
+    "ueda-2025/panel-fukuoki173": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "material": "test_product",
+        "preparation": "grown at a production site, packed in sales film, kept 7 days at 15°C, not washed, base removed; fried 3 min in a pan with 10 mL rapeseed oil and 1 g salt per 160 g; cooled to room temperature",
+        "panel_size": "24",
+        "panel_type": "research centre staff, men and women aged 20s to 60s, including 4 of the authors; single-blind",
+        "scale_min": "-3",
+        "scale_max": "+3",
+        "scale_words": "compared with 大木 IB87: 非常に ±3, かなり ±2, 少し ±1, 同等 0; stronger is +, weaker is -",
+        "comparison_samples": "大木 IB87 (reference, 0), No.31, No.157, No.173 (福おおき173号), 大木Oh-494"
+      },
+      "rows": {
+        "texture_elasticity": {
+          "value": 0.88,
+          "unit": "score",
+          "quote": "No.173（福おおき173号） 0.88 0.00**2) ＋0.25**2)"
+        },
+        "bitterness": {
+          "value": 0,
+          "unit": "score",
+          "quote": "No.173（福おおき173号） 0.88 0.00**2) ＋0.25**2)"
+        },
+        "overall_tastiness": {
+          "value": 0.25,
+          "unit": "score",
+          "quote": "No.173（福おおき173号） 0.88 0.00**2) ＋0.25**2)"
+        }
+      }
+    },
+    "ueda-2025/panel-oh494": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "material": "test_product",
+        "preparation": "grown at a production site, packed in sales film, kept 7 days at 15°C, not washed, base removed; fried 3 min in a pan with 10 mL rapeseed oil and 1 g salt per 160 g; cooled to room temperature",
+        "panel_size": "24",
+        "panel_type": "research centre staff, men and women aged 20s to 60s, including 4 of the authors; single-blind",
+        "scale_min": "-3",
+        "scale_max": "+3",
+        "scale_words": "compared with 大木 IB87: 非常に ±3, かなり ±2, 少し ±1, 同等 0; stronger is +, weaker is -",
+        "comparison_samples": "大木 IB87 (reference, 0), No.31, No.157, No.173 (福おおき173号), 大木Oh-494"
+      },
+      "rows": {
+        "texture_elasticity": {
+          "value": 0.33,
+          "unit": "score",
+          "quote": "大木Oh-494 0.33 1.04 －1.04"
+        },
+        "bitterness": {
+          "value": 1.04,
+          "unit": "score",
+          "quote": "大木Oh-494 0.33 1.04 －1.04"
+        },
+        "overall_tastiness": {
+          "value": -1.04,
+          "unit": "score",
+          "quote": "大木Oh-494 0.33 1.04 －1.04"
+        }
+      }
+    },
+    "ueda-2025/free-amino-fukuoki173": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "material": "fruiting_body",
+        "strain_or_product": "福おおき173号",
+        "method": "grown at 22°C for 90 days, freeze-dried, ground; 250 mg in 50 mL ultrapure water, ultrasound 20 min, centrifuged, filtered; pre-column derivatised amino acid analysis by LC (LC-40 Nexera XR, Shim-pack Velox C18, fluorescence detector)"
+      },
+      "rows": {
+        "glutamic_acid": {
+          "value": 520,
+          "unit": "mg/100 g",
+          "quote": "グルタミン酸 520 672"
+        },
+        "aspartic_acid": {
+          "value": 454,
+          "unit": "mg/100 g",
+          "quote": "アスパラギン酸 454 392"
+        },
+        "arginine": {
+          "value": 1082,
+          "unit": "mg/100 g",
+          "quote": "アルギニン 1,082 1,320"
+        },
+        "leucine": {
+          "value": 643,
+          "unit": "mg/100 g",
+          "quote": "ロイシン 643 737"
+        },
+        "phenylalanine": {
+          "value": 439,
+          "unit": "mg/100 g",
+          "quote": "フェニルアラニン 439 509"
+        },
+        "valine": {
+          "value": 321,
+          "unit": "mg/100 g",
+          "quote": "バリン 321 356"
+        },
+        "isoleucine": {
+          "value": 300,
+          "unit": "mg/100 g",
+          "quote": "イソロイシン 300 340"
+        },
+        "histidine": {
+          "value": 210,
+          "unit": "mg/100 g",
+          "quote": "ヒスチジン 210 *2) 328"
+        },
+        "methionine": {
+          "value": 134,
+          "unit": "mg/100 g",
+          "quote": "メチオニン 134 143"
+        },
+        "tryptophan": {
+          "value": 101,
+          "unit": "mg/100 g",
+          "quote": "トリプトファン 101 137"
+        },
+        "alanine": {
+          "value": 469,
+          "unit": "mg/100 g",
+          "quote": "アラニン 469 610"
+        },
+        "serine": {
+          "value": 339,
+          "unit": "mg/100 g",
+          "quote": "セリン 339 370"
+        },
+        "threonine": {
+          "value": 247,
+          "unit": "mg/100 g",
+          "quote": "トレオニン 247 288"
+        },
+        "glycine": {
+          "value": 203,
+          "unit": "mg/100 g",
+          "quote": "グリシン 203 207"
+        },
+        "proline": {
+          "value": 141,
+          "unit": "mg/100 g",
+          "quote": "プロリン 141 133"
+        },
+        "ornithine": {
+          "value": 813,
+          "unit": "mg/100 g",
+          "quote": "オルニチン 813 **2) 1,223"
+        },
+        "gaba": {
+          "value": 60,
+          "unit": "mg/100 g",
+          "quote": "GABA（γアミノ酪酸） 60 86"
+        },
+        "glutamine": {
+          "value": 1732,
+          "unit": "mg/100 g",
+          "quote": "グルタミン 1,732 **2) 1,389"
+        },
+        "lysine": {
+          "value": 551,
+          "unit": "mg/100 g",
+          "quote": "リジン 551 710"
+        },
+        "tyrosine": {
+          "value": 235,
+          "unit": "mg/100 g",
+          "quote": "チロシン 235 304"
+        },
+        "asparagine": {
+          "value": 219,
+          "unit": "mg/100 g",
+          "quote": "アスパラギン 219 223"
+        },
+        "cystine": {
+          "value": 55,
+          "unit": "mg/100 g",
+          "quote": "シスチン 55 43"
+        }
+      }
+    },
+    "ueda-2025/free-amino-oh494": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "material": "fruiting_body",
+        "strain_or_product": "大木Oh-494",
+        "method": "grown at 22°C for 90 days, freeze-dried, ground; 250 mg in 50 mL ultrapure water, ultrasound 20 min, centrifuged, filtered; pre-column derivatised amino acid analysis by LC (LC-40 Nexera XR, Shim-pack Velox C18, fluorescence detector)"
+      },
+      "rows": {
+        "glutamic_acid": {
+          "value": 672,
+          "unit": "mg/100 g",
+          "quote": "グルタミン酸 520 672"
+        },
+        "aspartic_acid": {
+          "value": 392,
+          "unit": "mg/100 g",
+          "quote": "アスパラギン酸 454 392"
+        },
+        "arginine": {
+          "value": 1320,
+          "unit": "mg/100 g",
+          "quote": "アルギニン 1,082 1,320"
+        },
+        "leucine": {
+          "value": 737,
+          "unit": "mg/100 g",
+          "quote": "ロイシン 643 737"
+        },
+        "phenylalanine": {
+          "value": 509,
+          "unit": "mg/100 g",
+          "quote": "フェニルアラニン 439 509"
+        },
+        "valine": {
+          "value": 356,
+          "unit": "mg/100 g",
+          "quote": "バリン 321 356"
+        },
+        "isoleucine": {
+          "value": 340,
+          "unit": "mg/100 g",
+          "quote": "イソロイシン 300 340"
+        },
+        "histidine": {
+          "value": 328,
+          "unit": "mg/100 g",
+          "quote": "ヒスチジン 210 *2) 328"
+        },
+        "methionine": {
+          "value": 143,
+          "unit": "mg/100 g",
+          "quote": "メチオニン 134 143"
+        },
+        "tryptophan": {
+          "value": 137,
+          "unit": "mg/100 g",
+          "quote": "トリプトファン 101 137"
+        },
+        "alanine": {
+          "value": 610,
+          "unit": "mg/100 g",
+          "quote": "アラニン 469 610"
+        },
+        "serine": {
+          "value": 370,
+          "unit": "mg/100 g",
+          "quote": "セリン 339 370"
+        },
+        "threonine": {
+          "value": 288,
+          "unit": "mg/100 g",
+          "quote": "トレオニン 247 288"
+        },
+        "glycine": {
+          "value": 207,
+          "unit": "mg/100 g",
+          "quote": "グリシン 203 207"
+        },
+        "proline": {
+          "value": 133,
+          "unit": "mg/100 g",
+          "quote": "プロリン 141 133"
+        },
+        "ornithine": {
+          "value": 1223,
+          "unit": "mg/100 g",
+          "quote": "オルニチン 813 **2) 1,223"
+        },
+        "gaba": {
+          "value": 86,
+          "unit": "mg/100 g",
+          "quote": "GABA（γアミノ酪酸） 60 86"
+        },
+        "glutamine": {
+          "value": 1389,
+          "unit": "mg/100 g",
+          "quote": "グルタミン 1,732 **2) 1,389"
+        },
+        "lysine": {
+          "value": 710,
+          "unit": "mg/100 g",
+          "quote": "リジン 551 710"
+        },
+        "tyrosine": {
+          "value": 304,
+          "unit": "mg/100 g",
+          "quote": "チロシン 235 304"
+        },
+        "asparagine": {
+          "value": 223,
+          "unit": "mg/100 g",
+          "quote": "アスパラギン 219 223"
+        },
+        "cystine": {
+          "value": 43,
+          "unit": "mg/100 g",
+          "quote": "シスチン 55 43"
+        }
+      }
+    },
+    "ueda-2025/size-fukuoki173": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "material": "fruiting_body",
+        "strain_or_product": "福おおき173号",
+        "conditions": "grown at the research centre, 540 g medium per bottle, 22°C in the dark for 90 days, then 14 days dark and 500-1000 lux white LED",
+        "method": "calliper; one representative fruiting body per bottle, 20 bottles x 3 repeats, means; stem diameter is the largest diameter (最大径)"
+      },
+      "rows": {
+        "cap_diameter": {
+          "value": 21.3,
+          "unit": "mm",
+          "quote": "福おおき173号 丸山形 21.3 13.8*3) 0.54**3) 中 全体 明瞭 38.6*3) 8.5 21.9 直 中"
+        },
+        "cap_thickness": {
+          "value": 13.8,
+          "unit": "mm",
+          "quote": "福おおき173号 丸山形 21.3 13.8*3) 0.54**3) 中 全体 明瞭 38.6*3) 8.5 21.9 直 中"
+        },
+        "stem_length": {
+          "value": 68.4,
+          "unit": "mm",
+          "quote": "福おおき173号 68.4 6.8**3) 6.6 0.62**3) 53.0**3) 平滑 なし"
+        },
+        "stem_diameter": {
+          "value": 6.8,
+          "unit": "mm",
+          "quote": "福おおき173号 68.4 6.8**3) 6.6 0.62**3) 53.0**3) 平滑 なし"
+        }
+      }
+    }
+  },
+  "facts": {
+    "ueda-2025/strain": {
+      "found": true,
+      "value": "福おおき173号 (Fukuoki173), light greyish-brown cap, registered as a variety with the Japanese agriculture ministry on 19 August 2024, number 36729",
+      "record": {
+        "collection": "農林水産省 品種登録 (Japanese plant variety register)",
+        "number": "36729",
+        "used_for": "food; grown and sold as 博多ぶなしめじ"
+      },
+      "quote": "農林水産省に品種登録されたので（登録日 2024 年 8 月 19 日：登録番号第 36729 号）",
+      "agrees": true
+    },
+    "ueda-2025/product": {
+      "found": true,
+      "value": "Fukuoki173, on sale since September 2023 as the eighth variety of 博多ぶなしめじ (Hakata Bunashimeji)",
+      "record": {
+        "company": "the brand is produced by members of the JA福岡大城 (JA Fukuoka Oki) shimeji group",
+        "product_type": "fresh mushroom, packed in film for sale",
+        "date_read": "2027-01-01"
+      },
+      "quote": "2023 年 9 月から「博多ぶなしめじ」の第八代品種として市販されている",
+      "agrees": true
+    },
+    "ueda-2025/bitter-cause": {
+      "found": true,
+      "value": "All eight bitter amino acids were lower in Fukuoki173, which scored less bitter, than in the older Oh-494; of the eight only histidine is marked as significantly different (Table 10)",
+      "record": {
+        "material": "fruiting_body",
+        "how_judged": "single-blind panel of 24 tasters, and free amino acid analysis"
+      },
+      "quote": "子実体の遊離アミノ酸について，ヒスチジンをはじめとする苦味アミノ酸 8 種の含量はすべて「大木 Oh-494」を下回り […] 特にヒスチジンは有意に低かった",
+      "agrees": true
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "gbif-2540800",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Key 2540800: scientificName 'Grifola frondosa (Dicks.) Gray', taxonomicStatus ACCEPTED, Fungi > Basidiomycota > Agaricomycetes > Polyporales > Grifolaceae. The vernacularName is printed 'Hen of The Woods', while the record's common-name fact reads 'Hen of the woods' (capitalisation only).",
+    "Record read from https://api.gbif.org/v1/species/2540800 (HTTP 200); lastInterpreted 2023-08-22, matching the year 2023. Dataset d7dddbf4-2cf0-4f39-9b2a-bb099caae36c is 'GBIF Backbone Taxonomy'. Taxonomy database, not peer-reviewed. No retraction applies."
+  ]
+}

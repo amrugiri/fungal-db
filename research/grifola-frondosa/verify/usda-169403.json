@@ -1,0 +1,235 @@
+{
+  "reader": "third reader (independent blind reading)",
+  "read_at": "https://api.nal.usda.gov/fdc/v1/food/169403?api_key=DEMO_KEY",
+  "sets": {
+    "usda-169403/raw": {
+      "material": "fruiting_body",
+      "basis": "fresh_weight",
+      "record": {
+        "strain_or_product": "Mushrooms, maitake, raw",
+        "protein_method": "not stated",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": {
+        "moisture": {
+          "value": 90.37,
+          "unit": "g/100 g",
+          "quote": "\"name\": \"Water\" … \"unitName\": \"g\" … \"amount\": 90.37"
+        },
+        "energy": {
+          "value": 31.0,
+          "unit": "kcal/100 g",
+          "quote": "\"name\": \"Energy\" … \"unitName\": \"kcal\" … \"amount\": 31.0"
+        },
+        "protein": {
+          "value": 1.94,
+          "unit": "g/100 g",
+          "quote": "\"name\": \"Protein\" … \"unitName\": \"g\" … \"amount\": 1.94"
+        },
+        "fat": {
+          "value": 0.19,
+          "unit": "g/100 g",
+          "quote": "\"name\": \"Total lipid (fat)\" … \"unitName\": \"g\" … \"amount\": 0.19"
+        },
+        "saturated_fat": {
+          "value": 0.03,
+          "unit": "g/100 g",
+          "quote": "\"name\": \"Fatty acids, total saturated\" … \"unitName\": \"g\" … \"amount\": 0.03"
+        },
+        "carbohydrate": {
+          "value": 6.97,
+          "unit": "g/100 g",
+          "quote": "\"name\": \"Carbohydrate, by difference\" … \"unitName\": \"g\" … \"amount\": 6.97"
+        },
+        "sugars": {
+          "value": 2.07,
+          "unit": "g/100 g",
+          "quote": "\"name\": \"Total Sugars\" … \"unitName\": \"g\" … \"amount\": 2.07"
+        },
+        "fibre": {
+          "value": 2.7,
+          "unit": "g/100 g",
+          "quote": "\"name\": \"Fiber, total dietary\" … \"unitName\": \"g\" … \"amount\": 2.7"
+        },
+        "ash": {
+          "value": 0.53,
+          "unit": "g/100 g",
+          "quote": "\"name\": \"Ash\" … \"unitName\": \"g\" … \"amount\": 0.53"
+        },
+        "calcium": {
+          "value": 1.0,
+          "unit": "mg/100 g",
+          "quote": "\"name\": \"Calcium, Ca\" … \"unitName\": \"mg\" … \"amount\": 1.0"
+        },
+        "iron": {
+          "value": 0.3,
+          "unit": "mg/100 g",
+          "quote": "\"name\": \"Iron, Fe\" … \"unitName\": \"mg\" … \"amount\": 0.3"
+        },
+        "magnesium": {
+          "value": 10.0,
+          "unit": "mg/100 g",
+          "quote": "\"name\": \"Magnesium, Mg\" … \"unitName\": \"mg\" … \"amount\": 10.0"
+        },
+        "phosphorus": {
+          "value": 74.0,
+          "unit": "mg/100 g",
+          "quote": "\"name\": \"Phosphorus, P\" … \"unitName\": \"mg\" … \"amount\": 74.0"
+        },
+        "potassium": {
+          "value": 204.0,
+          "unit": "mg/100 g",
+          "quote": "\"name\": \"Potassium, K\" … \"unitName\": \"mg\" … \"amount\": 204.0"
+        },
+        "sodium": {
+          "value": 1.0,
+          "unit": "mg/100 g",
+          "quote": "\"name\": \"Sodium, Na\" … \"unitName\": \"mg\" … \"amount\": 1.0"
+        },
+        "zinc": {
+          "value": 0.75,
+          "unit": "mg/100 g",
+          "quote": "\"name\": \"Zinc, Zn\" … \"unitName\": \"mg\" … \"amount\": 0.75"
+        },
+        "vitamin_c": {
+          "value": 0.0,
+          "unit": "mg/100 g",
+          "quote": "\"name\": \"Vitamin C, total ascorbic acid\" … \"unitName\": \"mg\" … \"amount\": 0.0"
+        },
+        "riboflavin": {
+          "value": 0.242,
+          "unit": "mg/100 g",
+          "quote": "\"name\": \"Riboflavin\" … \"unitName\": \"mg\" … \"amount\": 0.242"
+        },
+        "niacin": {
+          "value": 6.585,
+          "unit": "mg/100 g",
+          "quote": "\"name\": \"Niacin\" … \"unitName\": \"mg\" … \"amount\": 6.585"
+        },
+        "folate": {
+          "value": 21.0,
+          "unit": "µg/100 g",
+          "quote": "\"name\": \"Folate, total\" … \"unitName\": \"µg\" … \"amount\": 21.0"
+        },
+        "vitamin_b12": {
+          "value": 0.0,
+          "unit": "µg/100 g",
+          "quote": "\"name\": \"Vitamin B-12\" … \"unitName\": \"µg\" … \"amount\": 0.0"
+        },
+        "vitamin_d2": {
+          "value": 28.1,
+          "unit": "µg/100 g",
+          "quote": "\"name\": \"Vitamin D2 (ergocalciferol)\" … \"unitName\": \"µg\" … \"amount\": 28.1"
+        }
+      }
+    },
+    "usda-169403/raw-amino-acids": {
+      "material": "fruiting_body",
+      "basis": "fresh_weight",
+      "record": {
+        "strain_or_product": "Mushrooms, maitake, raw",
+        "hydrolysis_method": "not stated"
+      },
+      "rows": {
+        "tryptophan": {
+          "value": 0.035,
+          "unit": "g/100 g",
+          "quote": "\"name\": \"Tryptophan\" … \"unitName\": \"g\" … \"amount\": 0.035"
+        },
+        "threonine": {
+          "value": 0.095,
+          "unit": "g/100 g",
+          "quote": "\"name\": \"Threonine\" … \"unitName\": \"g\" … \"amount\": 0.095"
+        },
+        "isoleucine": {
+          "value": 0.055,
+          "unit": "g/100 g",
+          "quote": "\"name\": \"Isoleucine\" … \"unitName\": \"g\" … \"amount\": 0.055"
+        },
+        "leucine": {
+          "value": 0.08,
+          "unit": "g/100 g",
+          "quote": "\"name\": \"Leucine\" … \"unitName\": \"g\" … \"amount\": 0.08"
+        },
+        "lysine": {
+          "value": 0.09,
+          "unit": "g/100 g",
+          "quote": "\"name\": \"Lysine\" … \"unitName\": \"g\" … \"amount\": 0.09"
+        },
+        "methionine": {
+          "value": 0.015,
+          "unit": "g/100 g",
+          "quote": "\"name\": \"Methionine\" … \"unitName\": \"g\" … \"amount\": 0.015"
+        },
+        "cysteine": {
+          "value": 0.025,
+          "unit": "g/100 g",
+          "quote": "\"name\": \"Cystine\" … \"unitName\": \"g\" … \"amount\": 0.025"
+        },
+        "phenylalanine": {
+          "value": 0.06,
+          "unit": "g/100 g",
+          "quote": "\"name\": \"Phenylalanine\" … \"unitName\": \"g\" … \"amount\": 0.06"
+        },
+        "tyrosine": {
+          "value": 0.07,
+          "unit": "g/100 g",
+          "quote": "\"name\": \"Tyrosine\" … \"unitName\": \"g\" … \"amount\": 0.07"
+        },
+        "valine": {
+          "value": 0.1,
+          "unit": "g/100 g",
+          "quote": "\"name\": \"Valine\" … \"unitName\": \"g\" … \"amount\": 0.1"
+        },
+        "arginine": {
+          "value": 0.1,
+          "unit": "g/100 g",
+          "quote": "\"name\": \"Arginine\" … \"unitName\": \"g\" … \"amount\": 0.1"
+        },
+        "histidine": {
+          "value": 0.045,
+          "unit": "g/100 g",
+          "quote": "\"name\": \"Histidine\" … \"unitName\": \"g\" … \"amount\": 0.045"
+        },
+        "alanine": {
+          "value": 0.124,
+          "unit": "g/100 g",
+          "quote": "\"name\": \"Alanine\" … \"unitName\": \"g\" … \"amount\": 0.124"
+        },
+        "aspartic_acid": {
+          "value": 0.205,
+          "unit": "g/100 g",
+          "quote": "\"name\": \"Aspartic acid\" … \"unitName\": \"g\" … \"amount\": 0.205"
+        },
+        "glutamic_acid": {
+          "value": 0.264,
+          "unit": "g/100 g",
+          "quote": "\"name\": \"Glutamic acid\" … \"unitName\": \"g\" … \"amount\": 0.264"
+        },
+        "glycine": {
+          "value": 0.09,
+          "unit": "g/100 g",
+          "quote": "\"name\": \"Glycine\" … \"unitName\": \"g\" … \"amount\": 0.09"
+        },
+        "proline": {
+          "value": 0.06,
+          "unit": "g/100 g",
+          "quote": "\"name\": \"Proline\" … \"unitName\": \"g\" … \"amount\": 0.06"
+        },
+        "serine": {
+          "value": 0.1,
+          "unit": "g/100 g",
+          "quote": "\"name\": \"Serine\" … \"unitName\": \"g\" … \"amount\": 0.1"
+        }
+      }
+    }
+  },
+  "facts": {
+    "usda-169403/common-name": {
+      "found": true,
+      "value": "The food is described as maitake mushrooms, raw, with the scientific name Grifola frondosa",
+      "quote": "\"description\":\"Mushrooms, maitake, raw\" [...] \"scientificName\":\"Grifola frondosa\"",
+      "agrees": true
+    }
+  }
+}

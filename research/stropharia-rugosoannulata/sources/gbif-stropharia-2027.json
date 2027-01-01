@@ -1,0 +1,55 @@
+{
+ "source": {
+  "id": "gbif-stropharia-2027",
+  "kind": "taxonomy_db",
+  "authors": "GBIF Secretariat",
+  "year": 2027,
+  "title": "Stropharia rugosoannulata Farl. ex Murrill, GBIF Backbone Taxonomy",
+  "venue": "GBIF",
+  "doi": null,
+  "url": "https://www.gbif.org/species/2533347",
+  "access": "full_text",
+  "read_at": "https://api.gbif.org/v1/species/2533347",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "gbif-stropharia-2027/name",
+   "field": "accepted_name",
+   "value": "Stropharia rugosoannulata Farl. ex Murrill",
+   "record": {
+    "authority": "Farl. ex Murrill"
+   },
+   "quote": "\"scientificName\":\"Stropharia rugosoannulata Farl. ex Murrill\" [...] \"taxonomicStatus\":\"ACCEPTED\"",
+   "locator": "record 2533347, scientificName and taxonomicStatus"
+  },
+  {
+   "id": "gbif-stropharia-2027/lineage",
+   "field": "lineage",
+   "value": "Fungi, Basidiomycota, Agaricomycetes, Agaricales, Strophariaceae, Stropharia",
+   "record": {
+    "rank": "species"
+   },
+   "quote": "\"kingdom\":\"Fungi\",\"phylum\":\"Basidiomycota\",\"order\":\"Agaricales\",\"family\":\"Strophariaceae\",\"genus\":\"Stropharia\" [...] \"class\":\"Agaricomycetes\"",
+   "locator": "record 2533347, kingdom to genus, and class"
+  },
+  {
+   "id": "gbif-stropharia-2027/synonym-ferrii",
+   "field": "synonym",
+   "value": "Stropharia ferrii Bres.",
+   "record": {},
+   "quote": "\"scientificName\":\"Stropharia ferrii Bres.\" [...] \"taxonomicStatus\":\"SYNONYM\"",
+   "locator": "https://api.gbif.org/v1/species/2533347/synonyms?limit=50, key 2533350"
+  },
+  {
+   "id": "gbif-stropharia-2027/synonym-psilocybe",
+   "field": "synonym",
+   "value": "Psilocybe rugosoannulata (Farl. ex Murrill) Noordel.",
+   "record": {},
+   "quote": "\"scientificName\":\"Psilocybe rugosoannulata (Farl. ex Murrill) Noordel.\" [...] \"taxonomicStatus\":\"SYNONYM\"",
+   "locator": "https://api.gbif.org/v1/species/2533347/synonyms?limit=50, key 5242442"
+  }
+ ],
+ "rejected": []
+}

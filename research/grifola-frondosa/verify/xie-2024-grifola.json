@@ -1,0 +1,91 @@
+{
+  "reader": "verifier (blind second reading)",
+  "read_at": "https://manu40.magtech.com.cn/Jwxb/CN/PDF/10.13346/j.mycosystema.230303 (copy of the PDF as published)",
+  "sets": {
+    "xie-2024-grifola/size": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "Grifola albicans f. huishuhua (East Asian maitake), holotype HBAU15778, strain HBAU LM502",
+        "conditions": "holotype: dried cultivated basidiomata, Qianxi County, Hebei, China, 2021",
+        "method": "macroscopic and microscopic description; spores and basidia measured, outliers in brackets"
+      },
+      "rows": {
+        "cap_diameter": {
+          "min": 40,
+          "max": 120,
+          "unit": "mm",
+          "quote": "Pileus nephroid, circularly flabellate, palmate to spathulate, 40–120 mm in width, 2–5 mm thick"
+        },
+        "cap_thickness": {
+          "min": 2,
+          "max": 5,
+          "unit": "mm",
+          "quote": "Pileus nephroid, circularly flabellate, palmate to spathulate, 40–120 mm in width, 2–5 mm thick"
+        },
+        "stem_length": {
+          "min": 10,
+          "max": 50,
+          "unit": "mm",
+          "quote": "Stipes lateral, ramulose, 10–50 mm in length, 8–25mm in width"
+        },
+        "stem_diameter": {
+          "min": 8,
+          "max": 25,
+          "unit": "mm",
+          "quote": "Stipes lateral, ramulose, 10–50 mm in length, 8–25mm in width"
+        },
+        "spore_length": {
+          "min": 4.9,
+          "max": 6.7,
+          "unit": "μm",
+          "quote": "(4.4)4.9–6.7(7.4)×(3.1)3.4–4.9(5.3) μm"
+        },
+        "spore_width": {
+          "min": 3.4,
+          "max": 4.9,
+          "unit": "μm",
+          "quote": "(4.4)4.9–6.7(7.4)×(3.1)3.4–4.9(5.3) μm"
+        },
+        "basidium_length": {
+          "min": 10.8,
+          "max": 20,
+          "unit": "μm",
+          "quote": "(10.5)10.8–20×(5.1)5.9–7.9 μm"
+        },
+        "basidium_width": {
+          "min": 5.9,
+          "max": 7.9,
+          "unit": "μm",
+          "quote": "(10.5)10.8–20×(5.1)5.9–7.9 μm"
+        }
+      }
+    }
+  },
+  "facts": {
+    "xie-2024-grifola/east-asian-name": {
+      "found": true,
+      "value": "The authors hold that East Asian maitake is a separate species whose correct name is Grifola albicans, a name once regarded as a synonym of G. frondosa; they name the dark form G. albicans f. huishuhua",
+      "quote": "All huishuhua strains isolated from China nested in the East Asian clade. The European and North American clade members are not yet found in China. The East Asian huishuhua was described in Japan as G. albicans, and this has been once regarded as a synonym of G. frondosa.",
+      "agrees": true
+    },
+    "xie-2024-grifola/whole-size": {
+      "found": true,
+      "value": "Fruiting bodies of East Asian maitake (G. albicans f. huishuhua) are 100–600 mm in diameter and 100–450 mm high, in clusters",
+      "quote": "Basidiomata 100–600 mm in diam., 100–450 mm in height, annual, fasciculate, stipitate to substipitate",
+      "record": {
+        "structure": "fruiting body (basidiomata)"
+      },
+      "agrees": true
+    },
+    "xie-2024-grifola/pores": {
+      "found": true,
+      "value": "The pore surface of East Asian maitake (G. albicans f. huishuhua) has 1–3 pores per mm, round to irregularly angular or narrowly fluted",
+      "quote": "pores round, subround, irregularly angular to narrowly fluted, 1–3 per mm, thin-walled, scissile.",
+      "record": {
+        "structure": "pores and tubes"
+      },
+      "agrees": true
+    }
+  }
+}

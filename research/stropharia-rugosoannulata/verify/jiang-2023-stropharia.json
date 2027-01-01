@@ -1,0 +1,263 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10217746/fullTextXML",
+  "sets": {
+    "jiang-2023-stropharia/hot-air": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "dry_weight",
+        "strain_or_product": "S. rugoso-annulata from a local farm in Linxia, Gansu, unopened cap, 5 mm slices, hot-air dried at 65 °C for 10 h (HAD); strain not stated",
+        "protein_method": "Kjeldahl",
+        "nitrogen_factor": "4.38"
+      },
+      "rows": {
+        "protein": {
+          "value": 17.99,
+          "unit": "%",
+          "sd": 0.6,
+          "quote": "Protein | 17.99 ± 0.60 c | 25.67 ± 0.07 a | 22.69 ± 0.21 b"
+        },
+        "fat": {
+          "value": 0.8,
+          "unit": "%",
+          "sd": 0.1,
+          "quote": "Fat | 0.80 ± 0.10 b | 1.12 ± 0.09 a | 1.05 ± 0.03 a"
+        },
+        "ash": {
+          "value": 7.16,
+          "unit": "%",
+          "sd": 0.07,
+          "quote": "Ash | 7.16 ± 0.07 c | 9.46 ± 0.02 b | 11.26 ± 0.10 a"
+        },
+        "moisture": {
+          "value": 9.26,
+          "unit": "%",
+          "sd": 0.11,
+          "quote": "Moisture | 9.26 ± 0.11 a | 6.73 ± 0.17 b | 9.13 ± 0.23 a"
+        },
+        "carbohydrate": {
+          "value": 64.8,
+          "unit": "%",
+          "sd": 0.54,
+          "quote": "Total carbohydrate | 64.80 ± 0.54 a | 57.03 ± 0.19 b | 55.88 ± 0.02 c"
+        }
+      }
+    },
+    "jiang-2023-stropharia/hot-air-minerals": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "dry_weight",
+        "strain_or_product": "S. rugoso-annulata from a local farm in Linxia, Gansu, unopened cap, 5 mm slices, hot-air dried at 65 °C for 10 h (HAD); strain not stated",
+        "protein_method": "not applicable",
+        "nitrogen_factor": "not applicable"
+      },
+      "rows": {
+        "potassium": {
+          "value": 25084.07,
+          "unit": "mg/kg",
+          "sd": 1769.57,
+          "quote": "K | 25,084.07 ± 1769.57 b | 36,321.73 ± 2818.04 a | 34,510.85 ± 1242.98 a"
+        },
+        "sodium": {
+          "value": 260.2,
+          "unit": "mg/kg",
+          "sd": 43.25,
+          "quote": "Na | 260.20 ± 43.25 a | 340.88 ± 44.16 a | 340.72 ± 41.04 a"
+        },
+        "calcium": {
+          "value": 359.84,
+          "unit": "mg/kg",
+          "sd": 9.4,
+          "quote": "Ca | 359.84 ± 9.40 b | 459.37 ± 27.84 a | 495.92 ± 63.26 a"
+        },
+        "magnesium": {
+          "value": 752.35,
+          "unit": "mg/kg",
+          "sd": 13.43,
+          "quote": "Mg | 752.35 ± 13.43 c | 883.80 ± 36.40 b | 1049.52 ± 39.39 a"
+        },
+        "iron": {
+          "value": 130.94,
+          "unit": "mg/kg",
+          "sd": 4.01,
+          "quote": "Fe | 130.94 ± 4.01 c | 209.09 ± 14.44 b | 282.07 ± 57.96 a"
+        },
+        "zinc": {
+          "value": 16.15,
+          "unit": "mg/kg",
+          "sd": 0.98,
+          "quote": "Zn | 16.15 ± 0.98 b | 44.75 ± 2.39 a | 16.50 ± 0.46 b"
+        }
+      }
+    },
+    "jiang-2023-stropharia/freeze-dried": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "dry_weight",
+        "strain_or_product": "S. rugoso-annulata from a local farm in Linxia, Gansu, unopened cap, 5 mm slices, vacuum freeze-dried for 48 h (VFD); strain not stated",
+        "protein_method": "Kjeldahl",
+        "nitrogen_factor": "4.38"
+      },
+      "rows": {
+        "protein": {
+          "value": 25.67,
+          "unit": "%",
+          "sd": 0.07,
+          "quote": "Protein | 17.99 ± 0.60 c | 25.67 ± 0.07 a | 22.69 ± 0.21 b"
+        },
+        "fat": {
+          "value": 1.12,
+          "unit": "%",
+          "sd": 0.09,
+          "quote": "Fat | 0.80 ± 0.10 b | 1.12 ± 0.09 a | 1.05 ± 0.03 a"
+        },
+        "ash": {
+          "value": 9.46,
+          "unit": "%",
+          "sd": 0.02,
+          "quote": "Ash | 7.16 ± 0.07 c | 9.46 ± 0.02 b | 11.26 ± 0.10 a"
+        },
+        "moisture": {
+          "value": 6.73,
+          "unit": "%",
+          "sd": 0.17,
+          "quote": "Moisture | 9.26 ± 0.11 a | 6.73 ± 0.17 b | 9.13 ± 0.23 a"
+        },
+        "carbohydrate": {
+          "value": 57.03,
+          "unit": "%",
+          "sd": 0.19,
+          "quote": "Total carbohydrate | 64.80 ± 0.54 a | 57.03 ± 0.19 b | 55.88 ± 0.02 c"
+        }
+      }
+    },
+    "jiang-2023-stropharia/air-dried": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "dry_weight",
+        "strain_or_product": "S. rugoso-annulata from a local farm in Linxia, Gansu, unopened cap, 5 mm slices, natural air dried at 25–30 °C for 72 h (NAD); strain not stated",
+        "protein_method": "Kjeldahl",
+        "nitrogen_factor": "4.38"
+      },
+      "rows": {
+        "protein": {
+          "value": 22.69,
+          "unit": "%",
+          "sd": 0.21,
+          "quote": "Protein | 17.99 ± 0.60 c | 25.67 ± 0.07 a | 22.69 ± 0.21 b"
+        },
+        "fat": {
+          "value": 1.05,
+          "unit": "%",
+          "sd": 0.03,
+          "quote": "Fat | 0.80 ± 0.10 b | 1.12 ± 0.09 a | 1.05 ± 0.03 a"
+        },
+        "ash": {
+          "value": 11.26,
+          "unit": "%",
+          "sd": 0.1,
+          "quote": "Ash | 7.16 ± 0.07 c | 9.46 ± 0.02 b | 11.26 ± 0.10 a"
+        },
+        "moisture": {
+          "value": 9.13,
+          "unit": "%",
+          "sd": 0.23,
+          "quote": "Moisture | 9.26 ± 0.11 a | 6.73 ± 0.17 b | 9.13 ± 0.23 a"
+        },
+        "carbohydrate": {
+          "value": 55.88,
+          "unit": "%",
+          "sd": 0.02,
+          "quote": "Total carbohydrate | 64.80 ± 0.54 a | 57.03 ± 0.19 b | 55.88 ± 0.02 c"
+        }
+      }
+    },
+    "jiang-2023-stropharia/air-dried-minerals": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "dry_weight",
+        "strain_or_product": "S. rugoso-annulata from a local farm in Linxia, Gansu, unopened cap, 5 mm slices, natural air dried at 25–30 °C for 72 h (NAD); strain not stated",
+        "protein_method": "not applicable",
+        "nitrogen_factor": "not applicable"
+      },
+      "rows": {
+        "potassium": {
+          "value": 34510.85,
+          "unit": "mg/kg",
+          "sd": 1242.98,
+          "quote": "K | 25,084.07 ± 1769.57 b | 36,321.73 ± 2818.04 a | 34,510.85 ± 1242.98 a"
+        },
+        "sodium": {
+          "value": 340.72,
+          "unit": "mg/kg",
+          "sd": 41.04,
+          "quote": "Na | 260.20 ± 43.25 a | 340.88 ± 44.16 a | 340.72 ± 41.04 a"
+        },
+        "calcium": {
+          "value": 495.92,
+          "unit": "mg/kg",
+          "sd": 63.26,
+          "quote": "Ca | 359.84 ± 9.40 b | 459.37 ± 27.84 a | 495.92 ± 63.26 a"
+        },
+        "magnesium": {
+          "value": 1049.52,
+          "unit": "mg/kg",
+          "sd": 39.39,
+          "quote": "Mg | 752.35 ± 13.43 c | 883.80 ± 36.40 b | 1049.52 ± 39.39 a"
+        },
+        "iron": {
+          "value": 282.07,
+          "unit": "mg/kg",
+          "sd": 57.96,
+          "quote": "Fe | 130.94 ± 4.01 c | 209.09 ± 14.44 b | 282.07 ± 57.96 a"
+        },
+        "zinc": {
+          "value": 16.5,
+          "unit": "mg/kg",
+          "sd": 0.46,
+          "quote": "Zn | 16.15 ± 0.98 b | 44.75 ± 2.39 a | 16.50 ± 0.46 b"
+        }
+      }
+    },
+    "jiang-2023-stropharia/fresh-moisture": {
+      "material": "fruiting_body",
+      "basis": "fresh_weight",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "fresh_weight",
+        "strain_or_product": "fresh S. rugoso-annulata from a local farm in Linxia, Gansu; strain not stated",
+        "protein_method": "not applicable",
+        "nitrogen_factor": "not applicable"
+      },
+      "rows": {
+        "moisture": {
+          "value": 94.04,
+          "unit": "%",
+          "sd": 0.65,
+          "quote": "The moisture content of fresh S. rugoso-annulata was 94.04 ± 0.65%"
+        }
+      }
+    }
+  },
+  "facts": {
+    "jiang-2023-stropharia/arsenic": {
+      "found": true,
+      "value": "Arsenic was 0.52 mg/kg (hot-air), 3.65 mg/kg (freeze-dried) and 1.04 mg/kg (air-dried), dry weight. The freeze-dried level took THQ and TI above 1, indicating possible adverse health effects; the authors suggest the freeze dryer may have contaminated the sample.",
+      "quote": "As | 0.52 ± 0.02 c | 3.65 ± 0.16 a | 1.04 ± 0.14 b; the high level of arsenic in the VFD group resulted in THQ and TI scores exceeding 1, indicating possible adverse health effects. ... the high THQ values in the VFD group might be due to sample contamination by the vacuum freeze dryer",
+      "record": {
+        "material": "fruiting_body, dried three ways"
+      },
+      "agrees": true
+    }
+  }
+}

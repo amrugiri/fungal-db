@@ -1,0 +1,441 @@
+{
+ "source": {
+  "id": "hu-2026-stropharia",
+  "kind": "journal",
+  "authors": "Hu X, Tang H, Wang J, Su X, Zou L, Xu B",
+  "year": 2026,
+  "title": "Effects of Curdlan on 3D-Printed Meat Analogs Based on Stropharia rugosoannulata Mycelium and Pea Protein Isolate: Printability, Rheology, and Texture",
+  "venue": "Foods 15(11), 1971",
+  "doi": "10.3390/foods15111971",
+  "url": "https://doi.org/10.3390/foods15111971",
+  "access": "full_text",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13256349/",
+  "funding": "Doctoral Research Start-up Fund of Fuyang Normal University (2025KYQD0078); National Key Research and Development Program of China (2024YFD2100204)"
+ },
+ "sets": [
+  {
+   "id": "hu-2026-stropharia/curdlan-0",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 2, row 50% MY-5% PPI; recipe in Table 1, method in sections 2.11 and 2.12",
+   "record": {
+    "preparation": "50% mycelium (wet, 75% water), 5% pea protein isolate, no curdlan, 45% water; 3D printed, steamed at 80 °C for 30 min",
+    "instrument": "TA-XT Plus texture analyser, P/36R cylindrical probe",
+    "test_settings": "texture profile analysis, 50% compression, 1.0 mm/s, 5 g trigger, 5 s between bites",
+    "comparison_samples": "0, 2, 4 and 6% curdlan; boiled chicken breast, pork tenderloin and beef tenderloin"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 1020.34,
+     "unit": "g",
+     "sd": 39.74,
+     "quote": "50% MY-5% PPI | 1020.34 ± 39.74 g | 0.435 ± 0.010 g | 0.396 ± 0.013 g | 404.56 ± 12.00 g | 175.26 ± 1.73 g | 0.131 ± 0.004 g"
+    },
+    {
+     "key": "springiness",
+     "value": 0.435,
+     "unit": "",
+     "sd": 0.01,
+     "quote": "50% MY-5% PPI | 1020.34 ± 39.74 g | 0.435 ± 0.010 g | 0.396 ± 0.013 g | 404.56 ± 12.00 g | 175.26 ± 1.73 g | 0.131 ± 0.004 g"
+    },
+    {
+     "key": "cohesiveness",
+     "value": 0.396,
+     "unit": "",
+     "sd": 0.013,
+     "quote": "50% MY-5% PPI | 1020.34 ± 39.74 g | 0.435 ± 0.010 g | 0.396 ± 0.013 g | 404.56 ± 12.00 g | 175.26 ± 1.73 g | 0.131 ± 0.004 g"
+    },
+    {
+     "key": "gumminess",
+     "value": 404.56,
+     "unit": "",
+     "sd": 12.0,
+     "quote": "50% MY-5% PPI | 1020.34 ± 39.74 g | 0.435 ± 0.010 g | 0.396 ± 0.013 g | 404.56 ± 12.00 g | 175.26 ± 1.73 g | 0.131 ± 0.004 g"
+    },
+    {
+     "key": "chewiness",
+     "value": 175.26,
+     "unit": "",
+     "sd": 1.73,
+     "quote": "50% MY-5% PPI | 1020.34 ± 39.74 g | 0.435 ± 0.010 g | 0.396 ± 0.013 g | 404.56 ± 12.00 g | 175.26 ± 1.73 g | 0.131 ± 0.004 g"
+    },
+    {
+     "key": "resilience",
+     "value": 0.131,
+     "unit": "",
+     "sd": 0.004,
+     "quote": "50% MY-5% PPI | 1020.34 ± 39.74 g | 0.435 ± 0.010 g | 0.396 ± 0.013 g | 404.56 ± 12.00 g | 175.26 ± 1.73 g | 0.131 ± 0.004 g"
+    }
+   ]
+  },
+  {
+   "id": "hu-2026-stropharia/curdlan-2",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 2, row 50% MY-5% PPI-2% CUR; recipe in Table 1, method in sections 2.11 and 2.12",
+   "record": {
+    "preparation": "50% mycelium (wet, 75% water), 5% pea protein isolate, 2% curdlan, 43% water; 3D printed, steamed at 80 °C for 30 min",
+    "instrument": "TA-XT Plus texture analyser, P/36R cylindrical probe",
+    "test_settings": "texture profile analysis, 50% compression, 1.0 mm/s, 5 g trigger, 5 s between bites",
+    "comparison_samples": "0, 2, 4 and 6% curdlan; boiled chicken breast, pork tenderloin and beef tenderloin"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 2101.23,
+     "unit": "g",
+     "sd": 48.3,
+     "quote": "50% MY-5% PPI-2% CUR | 2101.23 ± 48.30 f | 0.501 ± 0.013 f | 0.434 ± 0.010 f | 911.29 ± 22.84 f | 457.09 ± 25.82 f | 0.156 ± 0.006 f"
+    },
+    {
+     "key": "springiness",
+     "value": 0.501,
+     "unit": "",
+     "sd": 0.013,
+     "quote": "50% MY-5% PPI-2% CUR | 2101.23 ± 48.30 f | 0.501 ± 0.013 f | 0.434 ± 0.010 f | 911.29 ± 22.84 f | 457.09 ± 25.82 f | 0.156 ± 0.006 f"
+    },
+    {
+     "key": "cohesiveness",
+     "value": 0.434,
+     "unit": "",
+     "sd": 0.01,
+     "quote": "50% MY-5% PPI-2% CUR | 2101.23 ± 48.30 f | 0.501 ± 0.013 f | 0.434 ± 0.010 f | 911.29 ± 22.84 f | 457.09 ± 25.82 f | 0.156 ± 0.006 f"
+    },
+    {
+     "key": "gumminess",
+     "value": 911.29,
+     "unit": "",
+     "sd": 22.84,
+     "quote": "50% MY-5% PPI-2% CUR | 2101.23 ± 48.30 f | 0.501 ± 0.013 f | 0.434 ± 0.010 f | 911.29 ± 22.84 f | 457.09 ± 25.82 f | 0.156 ± 0.006 f"
+    },
+    {
+     "key": "chewiness",
+     "value": 457.09,
+     "unit": "",
+     "sd": 25.82,
+     "quote": "50% MY-5% PPI-2% CUR | 2101.23 ± 48.30 f | 0.501 ± 0.013 f | 0.434 ± 0.010 f | 911.29 ± 22.84 f | 457.09 ± 25.82 f | 0.156 ± 0.006 f"
+    },
+    {
+     "key": "resilience",
+     "value": 0.156,
+     "unit": "",
+     "sd": 0.006,
+     "quote": "50% MY-5% PPI-2% CUR | 2101.23 ± 48.30 f | 0.501 ± 0.013 f | 0.434 ± 0.010 f | 911.29 ± 22.84 f | 457.09 ± 25.82 f | 0.156 ± 0.006 f"
+    }
+   ]
+  },
+  {
+   "id": "hu-2026-stropharia/curdlan-4",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 2, row 50% MY-5% PPI-4% CUR; recipe in Table 1, method in sections 2.11 and 2.12",
+   "record": {
+    "preparation": "50% mycelium (wet, 75% water), 5% pea protein isolate, 4% curdlan, 41% water; 3D printed, steamed at 80 °C for 30 min",
+    "instrument": "TA-XT Plus texture analyser, P/36R cylindrical probe",
+    "test_settings": "texture profile analysis, 50% compression, 1.0 mm/s, 5 g trigger, 5 s between bites",
+    "comparison_samples": "0, 2, 4 and 6% curdlan; boiled chicken breast, pork tenderloin and beef tenderloin"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 3894.11,
+     "unit": "g",
+     "sd": 28.12,
+     "quote": "50% MY-5% PPI-4% CUR | 3894.11 ± 28.12 e | 0.556 ± 0.014 e | 0.453 ± 0.007 e | 1764.80 ± 62.23 e | 980.02 ± 64.32 e | 0.187 ± 0.003 e"
+    },
+    {
+     "key": "springiness",
+     "value": 0.556,
+     "unit": "",
+     "sd": 0.014,
+     "quote": "50% MY-5% PPI-4% CUR | 3894.11 ± 28.12 e | 0.556 ± 0.014 e | 0.453 ± 0.007 e | 1764.80 ± 62.23 e | 980.02 ± 64.32 e | 0.187 ± 0.003 e"
+    },
+    {
+     "key": "cohesiveness",
+     "value": 0.453,
+     "unit": "",
+     "sd": 0.007,
+     "quote": "50% MY-5% PPI-4% CUR | 3894.11 ± 28.12 e | 0.556 ± 0.014 e | 0.453 ± 0.007 e | 1764.80 ± 62.23 e | 980.02 ± 64.32 e | 0.187 ± 0.003 e"
+    },
+    {
+     "key": "gumminess",
+     "value": 1764.8,
+     "unit": "",
+     "sd": 62.23,
+     "quote": "50% MY-5% PPI-4% CUR | 3894.11 ± 28.12 e | 0.556 ± 0.014 e | 0.453 ± 0.007 e | 1764.80 ± 62.23 e | 980.02 ± 64.32 e | 0.187 ± 0.003 e"
+    },
+    {
+     "key": "chewiness",
+     "value": 980.02,
+     "unit": "",
+     "sd": 64.32,
+     "quote": "50% MY-5% PPI-4% CUR | 3894.11 ± 28.12 e | 0.556 ± 0.014 e | 0.453 ± 0.007 e | 1764.80 ± 62.23 e | 980.02 ± 64.32 e | 0.187 ± 0.003 e"
+    },
+    {
+     "key": "resilience",
+     "value": 0.187,
+     "unit": "",
+     "sd": 0.003,
+     "quote": "50% MY-5% PPI-4% CUR | 3894.11 ± 28.12 e | 0.556 ± 0.014 e | 0.453 ± 0.007 e | 1764.80 ± 62.23 e | 980.02 ± 64.32 e | 0.187 ± 0.003 e"
+    }
+   ]
+  },
+  {
+   "id": "hu-2026-stropharia/curdlan-6",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 2, row 50% MY-5% PPI-6% CUR; recipe in Table 1, method in sections 2.11 and 2.12",
+   "record": {
+    "preparation": "50% mycelium (wet, 75% water), 5% pea protein isolate, 6% curdlan, 39% water; 3D printed, steamed at 80 °C for 30 min",
+    "instrument": "TA-XT Plus texture analyser, P/36R cylindrical probe",
+    "test_settings": "texture profile analysis, 50% compression, 1.0 mm/s, 5 g trigger, 5 s between bites",
+    "comparison_samples": "0, 2, 4 and 6% curdlan; boiled chicken breast, pork tenderloin and beef tenderloin"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 4511.06,
+     "unit": "g",
+     "sd": 41.59,
+     "quote": "50% MY-5% PPI-6% CUR | 4511.06 ± 41.59 d | 0.648 ± 0.011 d | 0.479 ± 0.005 d | 2160.13 ± 82.54 d | 1406.00 ± 55.63 d | 0.195 ± 0.003 d"
+    },
+    {
+     "key": "springiness",
+     "value": 0.648,
+     "unit": "",
+     "sd": 0.011,
+     "quote": "50% MY-5% PPI-6% CUR | 4511.06 ± 41.59 d | 0.648 ± 0.011 d | 0.479 ± 0.005 d | 2160.13 ± 82.54 d | 1406.00 ± 55.63 d | 0.195 ± 0.003 d"
+    },
+    {
+     "key": "cohesiveness",
+     "value": 0.479,
+     "unit": "",
+     "sd": 0.005,
+     "quote": "50% MY-5% PPI-6% CUR | 4511.06 ± 41.59 d | 0.648 ± 0.011 d | 0.479 ± 0.005 d | 2160.13 ± 82.54 d | 1406.00 ± 55.63 d | 0.195 ± 0.003 d"
+    },
+    {
+     "key": "gumminess",
+     "value": 2160.13,
+     "unit": "",
+     "sd": 82.54,
+     "quote": "50% MY-5% PPI-6% CUR | 4511.06 ± 41.59 d | 0.648 ± 0.011 d | 0.479 ± 0.005 d | 2160.13 ± 82.54 d | 1406.00 ± 55.63 d | 0.195 ± 0.003 d"
+    },
+    {
+     "key": "chewiness",
+     "value": 1406.0,
+     "unit": "",
+     "sd": 55.63,
+     "quote": "50% MY-5% PPI-6% CUR | 4511.06 ± 41.59 d | 0.648 ± 0.011 d | 0.479 ± 0.005 d | 2160.13 ± 82.54 d | 1406.00 ± 55.63 d | 0.195 ± 0.003 d"
+    },
+    {
+     "key": "resilience",
+     "value": 0.195,
+     "unit": "",
+     "sd": 0.003,
+     "quote": "50% MY-5% PPI-6% CUR | 4511.06 ± 41.59 d | 0.648 ± 0.011 d | 0.479 ± 0.005 d | 2160.13 ± 82.54 d | 1406.00 ± 55.63 d | 0.195 ± 0.003 d"
+    }
+   ]
+  },
+  {
+   "id": "hu-2026-stropharia/chicken",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 2, row Boiled Chicken Breast; texture method in section 2.12; how the meat was cooked is not described",
+   "record": {
+    "preparation": "boiled chicken breast, no fungus",
+    "instrument": "TA-XT Plus texture analyser, P/36R cylindrical probe",
+    "test_settings": "texture profile analysis, 50% compression, 1.0 mm/s, 5 g trigger, 5 s between bites",
+    "comparison_samples": "0, 2, 4 and 6% curdlan; boiled chicken breast, pork tenderloin and beef tenderloin"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 4900.51,
+     "unit": "g",
+     "sd": 123.76,
+     "quote": "Boiled Chicken Breast | 4900.51 ± 123.76 c | 0.850 ± 0.010 a | 0.550 ± 0.010 a | 2718.91 ± 114.63 c | 2305.72 ± 132.84 c | 0.310 ± 0.010 c"
+    },
+    {
+     "key": "springiness",
+     "value": 0.85,
+     "unit": "",
+     "sd": 0.01,
+     "quote": "Boiled Chicken Breast | 4900.51 ± 123.76 c | 0.850 ± 0.010 a | 0.550 ± 0.010 a | 2718.91 ± 114.63 c | 2305.72 ± 132.84 c | 0.310 ± 0.010 c"
+    },
+    {
+     "key": "cohesiveness",
+     "value": 0.55,
+     "unit": "",
+     "sd": 0.01,
+     "quote": "Boiled Chicken Breast | 4900.51 ± 123.76 c | 0.850 ± 0.010 a | 0.550 ± 0.010 a | 2718.91 ± 114.63 c | 2305.72 ± 132.84 c | 0.310 ± 0.010 c"
+    },
+    {
+     "key": "gumminess",
+     "value": 2718.91,
+     "unit": "",
+     "sd": 114.63,
+     "quote": "Boiled Chicken Breast | 4900.51 ± 123.76 c | 0.850 ± 0.010 a | 0.550 ± 0.010 a | 2718.91 ± 114.63 c | 2305.72 ± 132.84 c | 0.310 ± 0.010 c"
+    },
+    {
+     "key": "chewiness",
+     "value": 2305.72,
+     "unit": "",
+     "sd": 132.84,
+     "quote": "Boiled Chicken Breast | 4900.51 ± 123.76 c | 0.850 ± 0.010 a | 0.550 ± 0.010 a | 2718.91 ± 114.63 c | 2305.72 ± 132.84 c | 0.310 ± 0.010 c"
+    },
+    {
+     "key": "resilience",
+     "value": 0.31,
+     "unit": "",
+     "sd": 0.01,
+     "quote": "Boiled Chicken Breast | 4900.51 ± 123.76 c | 0.850 ± 0.010 a | 0.550 ± 0.010 a | 2718.91 ± 114.63 c | 2305.72 ± 132.84 c | 0.310 ± 0.010 c"
+    }
+   ]
+  },
+  {
+   "id": "hu-2026-stropharia/pork",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 2, row Boiled Pork Tenderloin; texture method in section 2.12; how the meat was cooked is not described",
+   "record": {
+    "preparation": "boiled pork tenderloin, no fungus",
+    "instrument": "TA-XT Plus texture analyser, P/36R cylindrical probe",
+    "test_settings": "texture profile analysis, 50% compression, 1.0 mm/s, 5 g trigger, 5 s between bites",
+    "comparison_samples": "0, 2, 4 and 6% curdlan; boiled chicken breast, pork tenderloin and beef tenderloin"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 7133.01,
+     "unit": "g",
+     "sd": 96.91,
+     "quote": "Boiled Pork Tenderloin | 7133.01 ± 96.91 b | 0.820 ± 0.010 b | 0.530 ± 0.010 b | 3813.15 ± 23.70 b | 3140.85 ± 47.55 b | 0.330 ± 0.010 b"
+    },
+    {
+     "key": "springiness",
+     "value": 0.82,
+     "unit": "",
+     "sd": 0.01,
+     "quote": "Boiled Pork Tenderloin | 7133.01 ± 96.91 b | 0.820 ± 0.010 b | 0.530 ± 0.010 b | 3813.15 ± 23.70 b | 3140.85 ± 47.55 b | 0.330 ± 0.010 b"
+    },
+    {
+     "key": "cohesiveness",
+     "value": 0.53,
+     "unit": "",
+     "sd": 0.01,
+     "quote": "Boiled Pork Tenderloin | 7133.01 ± 96.91 b | 0.820 ± 0.010 b | 0.530 ± 0.010 b | 3813.15 ± 23.70 b | 3140.85 ± 47.55 b | 0.330 ± 0.010 b"
+    },
+    {
+     "key": "gumminess",
+     "value": 3813.15,
+     "unit": "",
+     "sd": 23.7,
+     "quote": "Boiled Pork Tenderloin | 7133.01 ± 96.91 b | 0.820 ± 0.010 b | 0.530 ± 0.010 b | 3813.15 ± 23.70 b | 3140.85 ± 47.55 b | 0.330 ± 0.010 b"
+    },
+    {
+     "key": "chewiness",
+     "value": 3140.85,
+     "unit": "",
+     "sd": 47.55,
+     "quote": "Boiled Pork Tenderloin | 7133.01 ± 96.91 b | 0.820 ± 0.010 b | 0.530 ± 0.010 b | 3813.15 ± 23.70 b | 3140.85 ± 47.55 b | 0.330 ± 0.010 b"
+    },
+    {
+     "key": "resilience",
+     "value": 0.33,
+     "unit": "",
+     "sd": 0.01,
+     "quote": "Boiled Pork Tenderloin | 7133.01 ± 96.91 b | 0.820 ± 0.010 b | 0.530 ± 0.010 b | 3813.15 ± 23.70 b | 3140.85 ± 47.55 b | 0.330 ± 0.010 b"
+    }
+   ]
+  },
+  {
+   "id": "hu-2026-stropharia/beef",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 2, row Boiled Beef tenderloin; texture method in section 2.12; how the meat was cooked is not described",
+   "record": {
+    "preparation": "boiled beef tenderloin, no fungus",
+    "instrument": "TA-XT Plus texture analyser, P/36R cylindrical probe",
+    "test_settings": "texture profile analysis, 50% compression, 1.0 mm/s, 5 g trigger, 5 s between bites",
+    "comparison_samples": "0, 2, 4 and 6% curdlan; boiled chicken breast, pork tenderloin and beef tenderloin"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 11100.29,
+     "unit": "g",
+     "sd": 436.6,
+     "quote": "Boiled Beef tenderloin | 11,100.29 ± 436.60 a | 0.800 ± 0.010 c | 0.500 ± 0.010 c | 5559.08 ± 162.19 a | 4474.15 ± 185.00 a | 0.360 ± 0.010 a"
+    },
+    {
+     "key": "springiness",
+     "value": 0.8,
+     "unit": "",
+     "sd": 0.01,
+     "quote": "Boiled Beef tenderloin | 11,100.29 ± 436.60 a | 0.800 ± 0.010 c | 0.500 ± 0.010 c | 5559.08 ± 162.19 a | 4474.15 ± 185.00 a | 0.360 ± 0.010 a"
+    },
+    {
+     "key": "cohesiveness",
+     "value": 0.5,
+     "unit": "",
+     "sd": 0.01,
+     "quote": "Boiled Beef tenderloin | 11,100.29 ± 436.60 a | 0.800 ± 0.010 c | 0.500 ± 0.010 c | 5559.08 ± 162.19 a | 4474.15 ± 185.00 a | 0.360 ± 0.010 a"
+    },
+    {
+     "key": "gumminess",
+     "value": 5559.08,
+     "unit": "",
+     "sd": 162.19,
+     "quote": "Boiled Beef tenderloin | 11,100.29 ± 436.60 a | 0.800 ± 0.010 c | 0.500 ± 0.010 c | 5559.08 ± 162.19 a | 4474.15 ± 185.00 a | 0.360 ± 0.010 a"
+    },
+    {
+     "key": "chewiness",
+     "value": 4474.15,
+     "unit": "",
+     "sd": 185.0,
+     "quote": "Boiled Beef tenderloin | 11,100.29 ± 436.60 a | 0.800 ± 0.010 c | 0.500 ± 0.010 c | 5559.08 ± 162.19 a | 4474.15 ± 185.00 a | 0.360 ± 0.010 a"
+    },
+    {
+     "key": "resilience",
+     "value": 0.36,
+     "unit": "",
+     "sd": 0.01,
+     "quote": "Boiled Beef tenderloin | 11,100.29 ± 436.60 a | 0.800 ± 0.010 c | 0.500 ± 0.010 c | 5559.08 ± 162.19 a | 4474.15 ± 185.00 a | 0.360 ± 0.010 a"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "hu-2026-stropharia/analogue",
+   "field": "analogue_study",
+   "value": "A 3D-printed meat analogue of mycelium, pea protein and curdlan",
+   "record": {
+    "product_type": "3D-printed meat analogue, steamed",
+    "form_used": "mycelium from liquid culture, heated to lower its nucleic acids, wet (75% water)",
+    "inclusion_level": "50% wet mycelium, with 5% pea protein isolate and 6% curdlan",
+    "main_result": "Of the three boiled meats compared, its texture was closest to chicken breast (72.3% overlap on a radar chart)."
+   },
+   "quote": "The meat analogs printed using 50% mycelium–5% PPI–6% CUR were compared with boiled chicken breast, pork tenderloin, and beef tenderloin [...] It showed the highest textural similarity to boiled chicken breast, with a radar-chart overlap of 72.3%",
+   "locator": "Section 3.8 and Table 1"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Chen 2025 (doi 10.1016/j.foodchem.2025.145915), extruded mushroom in pork protein gels",
+   "why": "No open full text, and it is a gel of purified pork protein."
+  },
+  {
+   "what": "Si 2026 (doi 10.1016/j.fochx.2026.104502), mushroom powder in dough",
+   "why": "A wheat dough study, not a protein food."
+  }
+ ]
+}

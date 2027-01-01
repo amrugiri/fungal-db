@@ -1,0 +1,17 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12810349/fullTextXML",
+  "sets": {},
+  "facts": {
+    "zwinkels-2026-growth/yield": {
+      "found": true,
+      "value": "Mycelial biomass yield 10.4 % of initial substrate dry weight, the lowest of the species tested, with relatively high dry matter loss, in malt extract broth in shaking flasks.",
+      "quote": "Mycelial biomass yield ranged from 10.4 % (S. rugosoannulata) to 30.7 % (P. pulmonarius)",
+      "record": {
+        "form": "mycelium",
+        "process": "liquid culture in malt extract broth in shaking flasks at 180 RPM until stationary phase (12 to 19 days depending on species)"
+      },
+      "agrees": true
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.blv.admin.ch/dam/de/sd-web/TE1Af6L8RQx3/informationsschreiben-2020-2.1-de.pdf",
+  "sets": {},
+  "facts": {
+    "blv-2025/listed": {
+      "found": true,
+      "value": "Listed in Part B (edible fungi that may be placed on the market in Switzerland), recommendation: only as a cultivated mushroom. The letter says the fungi it lists are not novel food in Switzerland and the EU; extracts, isolates, biomass and fungal parts that fall under the novel food definition are excluded.",
+      "quote": "Die in Teil B der Liste im Anhang aufgeführten Pilze sowie diejenigen in Anhang 4 VLpH sind in der Schweiz grundsätzlich als Lebensmittel verkehrsfähig. | Stropharia rugosoannulata Farl. ex Murrill. ... Nur als Zuchtpilz!",
+      "record": {
+        "jurisdiction": "Switzerland",
+        "identifier": "Informationsschreiben 2020/2.1, Anhang Teil B",
+        "date": "21.02.2025",
+        "outcome_words": "grundsätzlich als Lebensmittel verkehrsfähig; Nur als Zuchtpilz!",
+        "strain_or_product": "Stropharia rugosoannulata Farl. ex Murrill., cultivated mushroom only; no strain stated"
+      },
+      "agrees": true
+    },
+    "blv-2025/wild": {
+      "found": true,
+      "value": "Only as a cultivated mushroom; wild forms can cause gastrointestinal complaints.",
+      "quote": "Nur als Zuchtpilz! Wildformen können gastrointestinale Beschwerden verursachen",
+      "record": {
+        "material": "fruiting_body (wild forms of the mushroom)"
+      },
+      "agrees": true
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+ "source": {
+  "id": "ding-2026-stropharia",
+  "kind": "journal",
+  "authors": "Ding M, Shang N, Zhou L, Shu H, Liu D, Liang T, Ma Y, Gao W, Zhang Y",
+  "year": 2026,
+  "title": "Synergistic effects of crop straw formulations on Stropharia rugosoannulata cultivation and soil microecology in continuous cropping systems",
+  "venue": "Microbiology Spectrum 14(7), e02582-25",
+  "doi": "10.1128/spectrum.02582-25",
+  "url": "https://doi.org/10.1128/spectrum.02582-25",
+  "access": "full_text",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13340152/",
+  "funding": "National Natural Science Foundation of China (42467007); Guizhou Provincial Science and Technology Projects; Key Program for Science and Technology of CNTC (China National Tobacco Corporation), its Guizhou branch, and Hubei Xinye Tobacco Slice Development Co., Ltd."
+ },
+ "sets": [
+  {
+   "id": "ding-2026-stropharia/corn-straw",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Results, Agronomic traits (C group), and Discussion (cap diameter of the C group)",
+   "record": {
+    "strain_or_product": "not stated",
+    "conditions": "grown on corn straw, outdoor beds in Guizhou, China, picked March to April 2024",
+    "method": "vernier calipers"
+   },
+   "rows": [
+    {
+     "key": "cap_diameter",
+     "value": 40.67,
+     "unit": "mm",
+     "quote": "the C group exhibited superior performance in cap diameter (40.67 mm)"
+    },
+    {
+     "key": "stem_length",
+     "value": 76.85,
+     "unit": "mm",
+     "quote": "The cap thickness in the TC group (31.72 mm) was significantly greater than in all other groups. The R group recorded the longest stipes (108.86 mm), followed closely by the TC group (107.83 mm), while the C group had the shortest stipes (76.85 mm)."
+    }
+   ]
+  },
+  {
+   "id": "ding-2026-stropharia/rice-straw",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Results, Agronomic traits (R group)",
+   "record": {
+    "strain_or_product": "not stated",
+    "conditions": "grown on rice straw, outdoor beds in Guizhou, China, picked March to April 2024",
+    "method": "vernier calipers"
+   },
+   "rows": [
+    {
+     "key": "stem_length",
+     "value": 108.86,
+     "unit": "mm",
+     "quote": "The cap thickness in the TC group (31.72 mm) was significantly greater than in all other groups. The R group recorded the longest stipes (108.86 mm), followed closely by the TC group (107.83 mm), while the C group had the shortest stipes (76.85 mm)."
+    }
+   ]
+  },
+  {
+   "id": "ding-2026-stropharia/tobacco-corn",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Results, Agronomic traits (TC group)",
+   "record": {
+    "strain_or_product": "not stated",
+    "conditions": "grown on 10% tobacco stalk and 90% corn straw, outdoor beds in Guizhou, China, picked March to April 2024",
+    "method": "vernier calipers"
+   },
+   "rows": [
+    {
+     "key": "cap_thickness",
+     "value": 31.72,
+     "unit": "mm",
+     "quote": "The cap thickness in the TC group (31.72 mm) was significantly greater than in all other groups. The R group recorded the longest stipes (108.86 mm), followed closely by the TC group (107.83 mm), while the C group had the shortest stipes (76.85 mm)."
+    },
+    {
+     "key": "stem_length",
+     "value": 107.83,
+     "unit": "mm",
+     "quote": "The cap thickness in the TC group (31.72 mm) was significantly greater than in all other groups. The R group recorded the longest stipes (108.86 mm), followed closely by the TC group (107.83 mm), while the C group had the shortest stipes (76.85 mm)."
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "rejected": [
+  {
+   "what": "Crude protein 32.44% and other nutrition values",
+   "why": "The paper prints neither dry nor fresh weight, and no nitrogen factor."
+  }
+ ]
+}

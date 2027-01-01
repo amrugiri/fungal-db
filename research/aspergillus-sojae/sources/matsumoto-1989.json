@@ -1,0 +1,351 @@
+{
+  "source": {
+    "id": "matsumoto-1989",
+    "kind": "journal",
+    "authors": "Matsumoto I, Nakazawa S, Iwafuchi H, Ishihara K, Imai S, Honma N",
+    "year": 1989,
+    "title": "Comparison of Shoyu Koji and Shoyu Prepared by using Aspergillus sojae and Aspergillus oryzae",
+    "venue": "Journal of the Brewing Society of Japan 84(8): 549-554",
+    "doi": "10.6013/jbrewsocjapan1988.84.549",
+    "url": "https://doi.org/10.6013/jbrewsocjapan1988.84.549",
+    "access": "full_text",
+    "read_at": "https://www.jstage.jst.go.jp/article/jbrewsocjapan1988/84/8/84_8_549/_pdf",
+    "funding": null
+  },
+  "sets": [
+    {
+      "id": "matsumoto-1989/free-aa",
+      "kind": "taste_compounds",
+      "material": "test_product",
+      "basis": "fresh_weight",
+      "locator": "Table 5, A. sojae No. 9, Mean",
+      "record": {
+        "strain_or_product": "Raw shoyu (unheated soy sauce) aged 180 days, equal weights of defatted soybean and wheat, koji made with A. sojae No. 9",
+        "method": "amino acid analyser (Hitachi 835); raw shoyu diluted with water; mean of 9 soy sauce plants"
+      },
+      "rows": [
+        {
+          "key": "aspartic_acid",
+          "value": 440,
+          "unit": "mg/100 ml",
+          "quote": "Asp The Ser Glu Pro Gly Ala Val … A. sojae No. 9 … Mean 440 317 415 1,520 618 251 559 430"
+        },
+        {
+          "key": "threonine",
+          "value": 317,
+          "unit": "mg/100 ml",
+          "quote": "Asp The Ser Glu Pro Gly Ala Val … A. sojae No. 9 … Mean 440 317 415 1,520 618 251 559 430"
+        },
+        {
+          "key": "serine",
+          "value": 415,
+          "unit": "mg/100 ml",
+          "quote": "Asp The Ser Glu Pro Gly Ala Val … A. sojae No. 9 … Mean 440 317 415 1,520 618 251 559 430"
+        },
+        {
+          "key": "glutamic_acid",
+          "value": 1520,
+          "unit": "mg/100 ml",
+          "quote": "Asp The Ser Glu Pro Gly Ala Val … A. sojae No. 9 … Mean 440 317 415 1,520 618 251 559 430"
+        },
+        {
+          "key": "proline",
+          "value": 618,
+          "unit": "mg/100 ml",
+          "quote": "Asp The Ser Glu Pro Gly Ala Val … A. sojae No. 9 … Mean 440 317 415 1,520 618 251 559 430"
+        },
+        {
+          "key": "glycine",
+          "value": 251,
+          "unit": "mg/100 ml",
+          "quote": "Asp The Ser Glu Pro Gly Ala Val … A. sojae No. 9 … Mean 440 317 415 1,520 618 251 559 430"
+        },
+        {
+          "key": "alanine",
+          "value": 559,
+          "unit": "mg/100 ml",
+          "quote": "Asp The Ser Glu Pro Gly Ala Val … A. sojae No. 9 … Mean 440 317 415 1,520 618 251 559 430"
+        },
+        {
+          "key": "valine",
+          "value": 430,
+          "unit": "mg/100 ml",
+          "quote": "Asp The Ser Glu Pro Gly Ala Val … A. sojae No. 9 … Mean 440 317 415 1,520 618 251 559 430"
+        },
+        {
+          "key": "methionine",
+          "value": 197,
+          "unit": "mg/100 ml",
+          "quote": "Met Ile Leu Tyr Phe Lys His Arg … A. sojae No. 9 … Mean 197 433 640 21 362 423 82 137"
+        },
+        {
+          "key": "isoleucine",
+          "value": 433,
+          "unit": "mg/100 ml",
+          "quote": "Met Ile Leu Tyr Phe Lys His Arg … A. sojae No. 9 … Mean 197 433 640 21 362 423 82 137"
+        },
+        {
+          "key": "leucine",
+          "value": 640,
+          "unit": "mg/100 ml",
+          "quote": "Met Ile Leu Tyr Phe Lys His Arg … A. sojae No. 9 … Mean 197 433 640 21 362 423 82 137"
+        },
+        {
+          "key": "tyrosine",
+          "value": 21,
+          "unit": "mg/100 ml",
+          "quote": "Met Ile Leu Tyr Phe Lys His Arg … A. sojae No. 9 … Mean 197 433 640 21 362 423 82 137"
+        },
+        {
+          "key": "phenylalanine",
+          "value": 362,
+          "unit": "mg/100 ml",
+          "quote": "Met Ile Leu Tyr Phe Lys His Arg … A. sojae No. 9 … Mean 197 433 640 21 362 423 82 137"
+        },
+        {
+          "key": "lysine",
+          "value": 423,
+          "unit": "mg/100 ml",
+          "quote": "Met Ile Leu Tyr Phe Lys His Arg … A. sojae No. 9 … Mean 197 433 640 21 362 423 82 137"
+        },
+        {
+          "key": "histidine",
+          "value": 82,
+          "unit": "mg/100 ml",
+          "quote": "Met Ile Leu Tyr Phe Lys His Arg … A. sojae No. 9 … Mean 197 433 640 21 362 423 82 137"
+        },
+        {
+          "key": "arginine",
+          "value": 137,
+          "unit": "mg/100 ml",
+          "quote": "Met Ile Leu Tyr Phe Lys His Arg … A. sojae No. 9 … Mean 197 433 640 21 362 423 82 137"
+        }
+      ]
+    },
+    {
+      "id": "matsumoto-1989/free-aa-oryzae",
+      "kind": "taste_compounds",
+      "material": "test_product",
+      "basis": "fresh_weight",
+      "locator": "Table 5, A. oryzae S-03, Mean",
+      "record": {
+        "strain_or_product": "Comparison sample, no A. sojae: Raw shoyu (unheated soy sauce) aged 180 days, equal weights of defatted soybean and wheat, koji made with A. oryzae S-03",
+        "method": "amino acid analyser (Hitachi 835); raw shoyu diluted with water; mean of 9 soy sauce plants"
+      },
+      "rows": [
+        {
+          "key": "aspartic_acid",
+          "value": 612,
+          "unit": "mg/100 ml",
+          "quote": "Asp The Ser Glu Pro Gly Ala Val … A. oryzae S-03 … Mean 612 349 466 1,305 485 270 488 476"
+        },
+        {
+          "key": "threonine",
+          "value": 349,
+          "unit": "mg/100 ml",
+          "quote": "Asp The Ser Glu Pro Gly Ala Val … A. oryzae S-03 … Mean 612 349 466 1,305 485 270 488 476"
+        },
+        {
+          "key": "serine",
+          "value": 466,
+          "unit": "mg/100 ml",
+          "quote": "Asp The Ser Glu Pro Gly Ala Val … A. oryzae S-03 … Mean 612 349 466 1,305 485 270 488 476"
+        },
+        {
+          "key": "glutamic_acid",
+          "value": 1305,
+          "unit": "mg/100 ml",
+          "quote": "Asp The Ser Glu Pro Gly Ala Val … A. oryzae S-03 … Mean 612 349 466 1,305 485 270 488 476"
+        },
+        {
+          "key": "proline",
+          "value": 485,
+          "unit": "mg/100 ml",
+          "quote": "Asp The Ser Glu Pro Gly Ala Val … A. oryzae S-03 … Mean 612 349 466 1,305 485 270 488 476"
+        },
+        {
+          "key": "glycine",
+          "value": 270,
+          "unit": "mg/100 ml",
+          "quote": "Asp The Ser Glu Pro Gly Ala Val … A. oryzae S-03 … Mean 612 349 466 1,305 485 270 488 476"
+        },
+        {
+          "key": "alanine",
+          "value": 488,
+          "unit": "mg/100 ml",
+          "quote": "Asp The Ser Glu Pro Gly Ala Val … A. oryzae S-03 … Mean 612 349 466 1,305 485 270 488 476"
+        },
+        {
+          "key": "valine",
+          "value": 476,
+          "unit": "mg/100 ml",
+          "quote": "Asp The Ser Glu Pro Gly Ala Val … A. oryzae S-03 … Mean 612 349 466 1,305 485 270 488 476"
+        },
+        {
+          "key": "methionine",
+          "value": 217,
+          "unit": "mg/100 ml",
+          "quote": "Met Ile Leu Tyr Phe Lys His Arg … A. oryzae S-03 … Mean 217 471 687 31 386 457 134 331"
+        },
+        {
+          "key": "isoleucine",
+          "value": 471,
+          "unit": "mg/100 ml",
+          "quote": "Met Ile Leu Tyr Phe Lys His Arg … A. oryzae S-03 … Mean 217 471 687 31 386 457 134 331"
+        },
+        {
+          "key": "leucine",
+          "value": 687,
+          "unit": "mg/100 ml",
+          "quote": "Met Ile Leu Tyr Phe Lys His Arg … A. oryzae S-03 … Mean 217 471 687 31 386 457 134 331"
+        },
+        {
+          "key": "tyrosine",
+          "value": 31,
+          "unit": "mg/100 ml",
+          "quote": "Met Ile Leu Tyr Phe Lys His Arg … A. oryzae S-03 … Mean 217 471 687 31 386 457 134 331"
+        },
+        {
+          "key": "phenylalanine",
+          "value": 386,
+          "unit": "mg/100 ml",
+          "quote": "Met Ile Leu Tyr Phe Lys His Arg … A. oryzae S-03 … Mean 217 471 687 31 386 457 134 331"
+        },
+        {
+          "key": "lysine",
+          "value": 457,
+          "unit": "mg/100 ml",
+          "quote": "Met Ile Leu Tyr Phe Lys His Arg … A. oryzae S-03 … Mean 217 471 687 31 386 457 134 331"
+        },
+        {
+          "key": "histidine",
+          "value": 134,
+          "unit": "mg/100 ml",
+          "quote": "Met Ile Leu Tyr Phe Lys His Arg … A. oryzae S-03 … Mean 217 471 687 31 386 457 134 331"
+        },
+        {
+          "key": "arginine",
+          "value": 331,
+          "unit": "mg/100 ml",
+          "quote": "Met Ile Leu Tyr Phe Lys His Arg … A. oryzae S-03 … Mean 217 471 687 31 386 457 134 331"
+        }
+      ]
+    },
+    {
+      "id": "matsumoto-1989/raw",
+      "kind": "sensory_panel",
+      "material": "test_product",
+      "basis": "not_applicable",
+      "locator": "Table 6, column \"Raw shoyu\"",
+      "record": {
+        "preparation": "Raw shoyu: soy sauce made with A. sojae No. 9, tasted against one made with A. oryzae S-03; average of 9 plants",
+        "panel_size": "28",
+        "panel_type": "soy sauce production engineers in Niigata Prefecture",
+        "scale_min": "not applicable",
+        "scale_max": "not applicable",
+        "scale_words": "could_tell_apart is the share who could tell the pair apart; the three preference shares are of those who could",
+        "comparison_samples": "the same plant's soy sauce made with A. oryzae S-03"
+      },
+      "rows": [
+        {
+          "key": "could_tell_apart",
+          "value": 88.3,
+          "unit": "%",
+          "quote": "Distinguishable 88.3**"
+        },
+        {
+          "key": "preferred_a_sojae",
+          "value": 58.7,
+          "unit": "%",
+          "quote": "Preference for A. sojae No. 9 58.7%*"
+        },
+        {
+          "key": "preferred_a_oryzae",
+          "value": 25.4,
+          "unit": "%",
+          "quote": "Preference for A. oryzae S-03 25.4"
+        },
+        {
+          "key": "no_preference",
+          "value": 15.9,
+          "unit": "%",
+          "quote": "Either will do 15.9"
+        }
+      ]
+    },
+    {
+      "id": "matsumoto-1989/pasteurized",
+      "kind": "sensory_panel",
+      "material": "test_product",
+      "basis": "not_applicable",
+      "locator": "Table 6, column \"Pasteurized shoyu\"",
+      "record": {
+        "preparation": "Pasteurized shoyu: soy sauce made with A. sojae No. 9, tasted against one made with A. oryzae S-03; average of 9 plants",
+        "panel_size": "28",
+        "panel_type": "soy sauce production engineers in Niigata Prefecture",
+        "scale_min": "not applicable",
+        "scale_max": "not applicable",
+        "scale_words": "could_tell_apart is the share who could tell the pair apart; the three preference shares are of those who could",
+        "comparison_samples": "the same plant's soy sauce made with A. oryzae S-03"
+      },
+      "rows": [
+        {
+          "key": "could_tell_apart",
+          "value": 90.7,
+          "unit": "%",
+          "quote": "Distinguishable 90.7**"
+        },
+        {
+          "key": "preferred_a_sojae",
+          "value": 63.0,
+          "unit": "%",
+          "quote": "Preference for A. sojae No. 9 63.0%**"
+        },
+        {
+          "key": "preferred_a_oryzae",
+          "value": 24.6,
+          "unit": "%",
+          "quote": "Preference for A. oryzae S-03 24.6"
+        },
+        {
+          "key": "no_preference",
+          "value": 12.4,
+          "unit": "%",
+          "quote": "Either will do 12.4"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "matsumoto-1989/koji-smell",
+      "field": "flavour",
+      "value": "Soy sauce koji made with A. sojae No. 9 smelled like mushrooms; koji made with A. oryzae S-03 smelled like chestnuts",
+      "record": {
+        "material": "soy sauce koji (defatted soybean and wheat)",
+        "how_judged": "by smell; number of people not stated"
+      },
+      "quote": "なお，両麹の匂いは官能的に異なり，A. sojae No.9麹はキノコ様，A. oryzae S-03麹はクリ果実様であった。",
+      "locator": "p. 551, left column"
+    },
+    {
+      "id": "matsumoto-1989/shoyu",
+      "field": "analogue_study",
+      "value": "Soy sauce was brewed in nine plants with A. sojae and with A. oryzae, then analysed and tasted",
+      "record": {
+        "product_type": "soy sauce; not a meat analogue",
+        "form_used": "seed koji of A. sojae No. 9 grown on defatted soybean and wheat",
+        "inclusion_level": "not stated",
+        "main_result": "With A. sojae the soy sauce was paler and held more glutamic acid, and about 60% of the tasters who could tell the two apart preferred it"
+      },
+      "quote": "On sensory tests, approximately 90% of panelists could discriminate both of the raw shoyu and pasteurized shoyu of A. sojae No. 9 from those of A. oryzae S-03. Among those panelists, approximately 60% preferred the former ones to the latter.",
+      "locator": "English abstract; Tables 3, 5 and 6"
+    }
+  ],
+  "rejected": [
+    {
+      "what": "Total nitrogen and reducing sugar of the soy sauce (Table 3)",
+      "why": "No key for total nitrogen, and turning it into protein would be a conversion."
+    }
+  ]
+}

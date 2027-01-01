@@ -1,0 +1,90 @@
+{
+ "source": {
+  "id": "jeong-2024",
+  "kind": "journal",
+  "authors": "Jeong SW, Yeo HJ, Ha NI, Kim KJ, Seo KS, Jin SW, Koh YW, Jeong HG, Park CH, Im SB",
+  "year": 2024,
+  "title": "Metabolite Profiles and Biological Activities of Different Phenotypes of Beech Mushrooms (Hypsizygus marmoreus)",
+  "venue": "Foods 13(20): 3325",
+  "doi": "10.3390/foods13203325",
+  "url": "https://doi.org/10.3390/foods13203325",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11508092/fullTextXML",
+  "funding": "Jangheung Mushroom Industry Research, JMI 2024-01"
+ },
+ "sets": [
+  {
+   "id": "jeong-2024/white",
+   "kind": "taste_compounds",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 1, row White",
+   "record": {
+    "method": "80% methanol extract, HPLC",
+    "strain_or_product": "white, from Yooho Co., Cheongdo, South Korea"
+   },
+   "rows": [
+    {
+     "key": "epi_catechin",
+     "value": 0.033,
+     "unit": "mg/g",
+     "sd": 0.001,
+     "quote": "White beech mushroom | 0.024 ± 0.001 | 0.033 ± 0.001 | 0.056 ± 0.002"
+    },
+    {
+     "key": "gallic_acid",
+     "value": 0.024,
+     "unit": "mg/g",
+     "sd": 0.001,
+     "quote": "White beech mushroom | 0.024 ± 0.001 | 0.033 ± 0.001 | 0.056 ± 0.002"
+    }
+   ]
+  },
+  {
+   "id": "jeong-2024/brown",
+   "kind": "taste_compounds",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 1, row Brown",
+   "record": {
+    "method": "80% methanol extract, HPLC",
+    "strain_or_product": "brown, from Yooho Co., Cheongdo, South Korea"
+   },
+   "rows": [
+    {
+     "key": "epi_catechin",
+     "value": 0.039,
+     "unit": "mg/g",
+     "sd": 0.001,
+     "quote": "Brown beech mushroom | 0.064 ± 0.001 *** | 0.039 ± 0.001 ** | 0.102 ± 0.001 ***"
+    },
+    {
+     "key": "gallic_acid",
+     "value": 0.064,
+     "unit": "mg/g",
+     "sd": 0.001,
+     "quote": "Brown beech mushroom | 0.064 ± 0.001 *** | 0.039 ± 0.001 ** | 0.102 ± 0.001 ***"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "jeong-2024/brown-bitter",
+   "field": "flavour",
+   "value": "Brown beech mushrooms taste more bitter than white ones, perhaps because they hold more phenolic compounds",
+   "record": {
+    "material": "fruiting_body",
+    "how_judged": "the authors' statement; no tasters were used"
+   },
+   "quote": "Brown beech mushrooms have a bitter taste compared with white beech mushrooms, which might be due to the higher levels of phenolic compounds in brown mushrooms, as several phenolic compounds have a bitter taste.",
+   "locator": "Section 4, Discussion"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Antimicrobial and anti-inflammatory tests",
+   "why": "Medical, out of scope"
+  }
+ ]
+}

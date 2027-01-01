@@ -1,0 +1,178 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.e-jkfn.org/journal/view.html?doi=10.3746/jkfn.2023.52.6.584",
+  "sets": {
+    "park-2023-brown/cap-eg1113": {
+      "material": "cap",
+      "basis": "not_applicable",
+      "record": {
+        "material": "cap",
+        "preparation": "raw pileus, separated, 10 mm high and 15 mm wide, day 0 of cold storage",
+        "instrument": "rheometer (texture analyzer) Compac-100, Sun Science Co.",
+        "test_settings": "cylinder probe No. 1, 20 mm diameter, table speed 120 mm/min, at least 10 measurements",
+        "comparison_samples": "EG1113, HSI, FKOK (brown varieties)"
+      },
+      "rows": {
+        "hardness": {
+          "value": 20960,
+          "unit": "g/cm2",
+          "sd": 2883.84,
+          "quote": "Hardness(g/cm2) | Pileus | EG1113 | 20,960.00±2,883.84"
+        },
+        "springiness": {
+          "value": 106.38,
+          "unit": "%",
+          "sd": 2.77,
+          "quote": "Springiness (%) | Pileus | EG1113 | 106.38±2.77"
+        },
+        "cohesiveness": {
+          "value": 123.07,
+          "unit": "%",
+          "sd": 6.95,
+          "quote": "Cohesiveness (%) | Pileus | EG1113 | 123.07±6.95"
+        }
+      }
+    },
+    "park-2023-brown/cap-hsi": {
+      "material": "cap",
+      "basis": "not_applicable",
+      "record": {
+        "material": "cap",
+        "preparation": "raw pileus, separated, 10 mm high and 15 mm wide, day 0 of cold storage",
+        "instrument": "rheometer (texture analyzer) Compac-100, Sun Science Co.",
+        "test_settings": "cylinder probe No. 1, 20 mm diameter, table speed 120 mm/min, at least 10 measurements",
+        "comparison_samples": "EG1113, HSI, FKOK (brown varieties)"
+      },
+      "rows": {
+        "hardness": {
+          "value": 14197,
+          "unit": "g/cm2",
+          "sd": 2751.91,
+          "quote": "Hardness(g/cm2) | Pileus | HSI | 14,197.00±2,751.91"
+        },
+        "springiness": {
+          "value": 111.08,
+          "unit": "%",
+          "sd": 8.58,
+          "quote": "Springiness (%) | Pileus | HSI | 111.08±8.58"
+        },
+        "cohesiveness": {
+          "value": 108.03,
+          "unit": "%",
+          "sd": 10.35,
+          "quote": "Cohesiveness (%) | Pileus | HSI | 108.03±10.35"
+        },
+        "chewiness": {
+          "value": 22749.42,
+          "unit": "g",
+          "sd": 2901.69,
+          "quote": "Chewiness (g) | Pileus | HSI | 22,749.42±2,901.69"
+        }
+      }
+    },
+    "park-2023-brown/stem-eg1113": {
+      "material": "stem",
+      "basis": "not_applicable",
+      "record": {
+        "material": "stem",
+        "preparation": "raw stipe, separated, 10 mm high and 15 mm wide, day 0 of cold storage",
+        "instrument": "rheometer (texture analyzer) Compac-100, Sun Science Co.",
+        "test_settings": "cylinder probe No. 1, 20 mm diameter, table speed 120 mm/min, at least 10 measurements",
+        "comparison_samples": "EG1113, HSI, FKOK (brown varieties)"
+      },
+      "rows": {
+        "hardness": {
+          "value": 9131.63,
+          "unit": "g/cm2",
+          "sd": 1862.29,
+          "quote": "Hardness(g/cm2) | Stipe | EG1113 | 9,131.63±1,862.29"
+        },
+        "springiness": {
+          "value": 105.41,
+          "unit": "%",
+          "sd": 1.61,
+          "quote": "Springiness (%) | Stipe | EG1113 | 105.41±1.61"
+        },
+        "cohesiveness": {
+          "value": 123.07,
+          "unit": "%",
+          "sd": 8.18,
+          "quote": "Cohesiveness (%) | Stipe | EG1113 | 123.07±8.18"
+        },
+        "chewiness": {
+          "value": 9927.31,
+          "unit": "g",
+          "sd": 2720.69,
+          "quote": "Chewiness (g) | Stipe | EG1113 | 9,927.31±2,720.69"
+        }
+      }
+    },
+    "park-2023-brown/stem-hsi": {
+      "material": "stem",
+      "basis": "not_applicable",
+      "record": {
+        "material": "stem",
+        "preparation": "raw stipe, separated, 10 mm high and 15 mm wide, day 0 of cold storage",
+        "instrument": "rheometer (texture analyzer) Compac-100, Sun Science Co.",
+        "test_settings": "cylinder probe No. 1, 20 mm diameter, table speed 120 mm/min, at least 10 measurements",
+        "comparison_samples": "EG1113, HSI, FKOK (brown varieties)"
+      },
+      "rows": {
+        "hardness": {
+          "value": 6400,
+          "unit": "g/cm2",
+          "sd": 2165.31,
+          "quote": "Hardness(g/cm2) | Stipe | HSI | 6,400.00±2,165.31"
+        },
+        "springiness": {
+          "value": 105.29,
+          "unit": "%",
+          "sd": 2.06,
+          "quote": "Springiness (%) | Stipe | HSI | 105.29±2.06"
+        },
+        "cohesiveness": {
+          "value": 149.14,
+          "unit": "%",
+          "sd": 17.71,
+          "quote": "Cohesiveness (%) | Stipe | HSI | 149.14±17.71"
+        },
+        "chewiness": {
+          "value": 14470.43,
+          "unit": "g",
+          "sd": 2749.99,
+          "quote": "Chewiness (g) | Stipe | HSI | 14,470.43±2,749.99"
+        }
+      }
+    },
+    "park-2023-brown/size-eg1113": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "material": "fruiting_body",
+        "strain_or_product": "EG1113 (brown), Evergreen Farm, Cheongdo, Korea",
+        "conditions": "just after harvest, day 0 of storage",
+        "method": "not stated"
+      },
+      "rows": {
+        "cap_diameter": {
+          "value": 12.93,
+          "unit": "mm",
+          "sd": 1.77,
+          "quote": "EG1113은 12.93±1.77 mm에서 42일 차에 13.83±2.69 mm로 나타났다"
+        }
+      }
+    }
+  },
+  "facts": {
+    "park-2023-brown/white-less-bitter": {
+      "found": true,
+      "value": "White varieties, bred by crossing, are on the less bitter side compared with brown ones",
+      "record": {
+        "material": "fruiting_body",
+        "how_judged": "introduction, citing Bolormaa et al. 2012; this study tested brown varieties only"
+      },
+      "quote": "흰색 품종은 교배에 의해 육성된 품종으로 갈색 느티만가닥에 비해 쓴맛이 적은 편이다(Bolormaa 등, 2012)",
+      "agrees": true
+    }
+  }
+}

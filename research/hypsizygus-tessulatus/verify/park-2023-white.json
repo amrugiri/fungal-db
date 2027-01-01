@@ -1,0 +1,265 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.ekosfop.or.kr/archive/view_article?pid=kjfp-30-2-205",
+  "sets": {
+    "park-2023-white/panel-eg2020": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "material": "fruiting_body",
+        "preparation": "blanched in boiling water for 1 min, served as single servings",
+        "panel_size": "30",
+        "panel_type": "undergraduate and graduate food engineering students, Kyungpook National University, trained for sensory evaluation",
+        "scale_min": "1",
+        "scale_max": "7",
+        "scale_words": "1=dislike extremely, 4=neither like nor dislike, 7=like extremely (Table 6 note: 7 very good, 5 slightly good, 4 normal, 3 slightly bad, 1 very bad)",
+        "comparison_samples": "EG2020 and HKT, each blanched 1 and 2 min"
+      },
+      "rows": {
+        "overall_acceptability": {
+          "value": 4.23,
+          "unit": "score",
+          "sd": 1.21,
+          "quote": "Overall acceptability | EG2020, 1 min | 4.23±1.21"
+        },
+        "aroma": {
+          "value": 4.42,
+          "unit": "score",
+          "sd": 1.04,
+          "quote": "Flavor: Aroma | EG2020, 1 min | 4.42±1.04"
+        },
+        "odor": {
+          "value": 3.29,
+          "unit": "score",
+          "sd": 1.44,
+          "quote": "Flavor: Odor | EG2020, 1 min | 3.29±1.44"
+        },
+        "sourness": {
+          "value": 3.32,
+          "unit": "score",
+          "sd": 1.87,
+          "quote": "Taste: Sourness | EG2020, 1 min | 3.32±1.87"
+        },
+        "bitterness": {
+          "value": 3.58,
+          "unit": "score",
+          "sd": 2.11,
+          "quote": "Taste: Bitters | EG2020, 1 min | 3.58±2.11"
+        },
+        "sweetness": {
+          "value": 3.97,
+          "unit": "score",
+          "sd": 1.62,
+          "quote": "Taste: Sweetness | EG2020, 1 min | 3.97±1.62"
+        },
+        "aftertaste": {
+          "value": 4.32,
+          "unit": "score",
+          "sd": 1.51,
+          "quote": "Taste: After taste | EG2020, 1 min | 4.32±1.51"
+        },
+        "color": {
+          "value": 5.42,
+          "unit": "score",
+          "sd": 1.36,
+          "quote": "Appearance: Color | EG2020, 1 min | 5.42±1.36"
+        },
+        "shape": {
+          "value": 4.87,
+          "unit": "score",
+          "sd": 1.56,
+          "quote": "Appearance: Shape | EG2020, 1 min | 4.87±1.56"
+        },
+        "hardness": {
+          "value": 3.26,
+          "unit": "score",
+          "sd": 1.48,
+          "quote": "Texture: Hardness | EG2020, 1 min | 3.26±1.48"
+        },
+        "chewiness": {
+          "value": 3.9,
+          "unit": "score",
+          "sd": 1.78,
+          "quote": "Texture: Chewiness | EG2020, 1 min | 3.90±1.78"
+        }
+      }
+    },
+    "park-2023-white/panel-hkt": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "material": "fruiting_body",
+        "preparation": "blanched in boiling water for 1 min, served as single servings",
+        "panel_size": "30",
+        "panel_type": "undergraduate and graduate food engineering students, Kyungpook National University, trained for sensory evaluation",
+        "scale_min": "1",
+        "scale_max": "7",
+        "scale_words": "1=dislike extremely, 4=neither like nor dislike, 7=like extremely (Table 6 note: 7 very good, 5 slightly good, 4 normal, 3 slightly bad, 1 very bad)",
+        "comparison_samples": "EG2020 and HKT, each blanched 1 and 2 min"
+      },
+      "rows": {
+        "overall_acceptability": {
+          "value": 3.76,
+          "unit": "score",
+          "sd": 1.68,
+          "quote": "Overall acceptability | HKT, 1 min | 3.76±1.68"
+        },
+        "aroma": {
+          "value": 4.1,
+          "unit": "score",
+          "sd": 0.98,
+          "quote": "Flavor: Aroma | HKT, 1 min | 4.10±0.98"
+        },
+        "odor": {
+          "value": 3.13,
+          "unit": "score",
+          "sd": 1.43,
+          "quote": "Flavor: Odor | HKT, 1 min | 3.13±1.43"
+        },
+        "sourness": {
+          "value": 3.45,
+          "unit": "score",
+          "sd": 1.62,
+          "quote": "Taste: Sourness | HKT, 1 min | 3.45±1.62"
+        },
+        "bitterness": {
+          "value": 3.48,
+          "unit": "score",
+          "sd": 1.95,
+          "quote": "Taste: Bitters | HKT, 1 min | 3.48±1.95"
+        },
+        "sweetness": {
+          "value": 3.45,
+          "unit": "score",
+          "sd": 1.56,
+          "quote": "Taste: Sweetness | HKT, 1 min | 3.45±1.56"
+        },
+        "aftertaste": {
+          "value": 3.61,
+          "unit": "score",
+          "sd": 1.68,
+          "quote": "Taste: After taste | HKT, 1 min | 3.61±1.68"
+        },
+        "color": {
+          "value": 4.97,
+          "unit": "score",
+          "sd": 1.4,
+          "quote": "Appearance: Color | HKT, 1 min | 4.97±1.40"
+        },
+        "shape": {
+          "value": 4.68,
+          "unit": "score",
+          "sd": 1.38,
+          "quote": "Appearance: Shape | HKT, 1 min | 4.68±1.38"
+        },
+        "hardness": {
+          "value": 3.55,
+          "unit": "score",
+          "sd": 1.19,
+          "quote": "Texture: Hardness | HKT, 1 min | 3.55±1.19"
+        },
+        "chewiness": {
+          "value": 3.84,
+          "unit": "score",
+          "sd": 1.32,
+          "quote": "Texture: Chewiness | HKT, 1 min | 3.84±1.32"
+        }
+      }
+    },
+    "park-2023-white/cap-eg2020": {
+      "material": "cap",
+      "basis": "not_applicable",
+      "record": {
+        "material": "cap",
+        "preparation": "raw pileus, separated, 10 mm high and 15 mm wide, day 0 of cold storage",
+        "instrument": "rheometer (texture analyzer) Compac-100, Sun Science Co.",
+        "test_settings": "cylinder probe No. 1, 20 mm diameter, table speed 120 mm/min, at least 10 measurements",
+        "comparison_samples": "EG2020, H6, HKT (white varieties)"
+      },
+      "rows": {
+        "hardness": {
+          "value": 10950.56,
+          "unit": "g/cm2",
+          "sd": 1171.11,
+          "quote": "the pilei of EG2020 actually showed a higher hardness on day 42 than on day 0, from 10,950.56±1,171.11 to 25,833.75±2,132.46 g/cm2, while the stipe hardness decreased from 23,383.75±2,222.82 to 15,468.75±2,645.74 g/cm2 during the same period"
+        }
+      }
+    },
+    "park-2023-white/stem-eg2020": {
+      "material": "stem",
+      "basis": "not_applicable",
+      "record": {
+        "material": "stem",
+        "preparation": "raw stipe, separated, 10 mm high and 15 mm wide, day 0 of cold storage",
+        "instrument": "rheometer (texture analyzer) Compac-100, Sun Science Co.",
+        "test_settings": "cylinder probe No. 1, 20 mm diameter, table speed 120 mm/min, at least 10 measurements",
+        "comparison_samples": "EG2020, H6, HKT (white varieties)"
+      },
+      "rows": {
+        "hardness": {
+          "value": 23383.75,
+          "unit": "g/cm2",
+          "sd": 2222.82,
+          "quote": "the pilei of EG2020 actually showed a higher hardness on day 42 than on day 0, from 10,950.56±1,171.11 to 25,833.75±2,132.46 g/cm2, while the stipe hardness decreased from 23,383.75±2,222.82 to 15,468.75±2,645.74 g/cm2 during the same period"
+        }
+      }
+    },
+    "park-2023-white/cap-h6": {
+      "material": "cap",
+      "basis": "not_applicable",
+      "record": {
+        "material": "cap",
+        "preparation": "raw pileus, separated, 10 mm high and 15 mm wide, day 0 of cold storage",
+        "instrument": "rheometer (texture analyzer) Compac-100, Sun Science Co.",
+        "test_settings": "cylinder probe No. 1, 20 mm diameter, table speed 120 mm/min, at least 10 measurements",
+        "comparison_samples": "EG2020, H6, HKT (white varieties)"
+      },
+      "rows": {
+        "hardness": {
+          "value": 26245.71,
+          "unit": "g/cm2",
+          "sd": 4475.4,
+          "quote": "On day 0, H6 had the highest hardness in pileus and stipe (26,245.71±4,475.40 and 57,436.00±10,196.60 g/cm2, respectively)"
+        }
+      }
+    },
+    "park-2023-white/stem-h6": {
+      "material": "stem",
+      "basis": "not_applicable",
+      "record": {
+        "material": "stem",
+        "preparation": "raw stipe, separated, 10 mm high and 15 mm wide, day 0 of cold storage",
+        "instrument": "rheometer (texture analyzer) Compac-100, Sun Science Co.",
+        "test_settings": "cylinder probe No. 1, 20 mm diameter, table speed 120 mm/min, at least 10 measurements",
+        "comparison_samples": "EG2020, H6, HKT (white varieties)"
+      },
+      "rows": {
+        "hardness": {
+          "value": 57436.0,
+          "unit": "g/cm2",
+          "sd": 10196.6,
+          "quote": "On day 0, H6 had the highest hardness in pileus and stipe (26,245.71±4,475.40 and 57,436.00±10,196.60 g/cm2, respectively)"
+        }
+      }
+    },
+    "park-2023-white/size-eg2020": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "material": "fruiting_body",
+        "strain_or_product": "EG2020 (white), Evergreen Farm, Cheongdo, Korea",
+        "conditions": "just after harvest, day 0 of storage",
+        "method": "caliper"
+      },
+      "rows": {
+        "cap_diameter": {
+          "value": 18.53,
+          "unit": "mm",
+          "sd": 3.93,
+          "quote": "from 18.53±3.93 to 15.80±2.07 mm for EG2020"
+        }
+      }
+    }
+  },
+  "facts": {}
+}

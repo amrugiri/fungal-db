@@ -1,0 +1,115 @@
+{
+ "source": {
+  "id": "gargano-2020",
+  "kind": "journal",
+  "authors": "Gargano ML, Zervakis GI, Isikhuemhen OS, Venturella G, Calvo R, Giammanco A, Fasciana T, Ferraro V",
+  "year": 2020,
+  "title": "Ecology, Phylogeny, and Potential Nutritional and Medicinal Value of a Rare White “Maitake” Collected in a Mediterranean Forest",
+  "venue": "Diversity",
+  "doi": "10.3390/d12060230",
+  "url": "https://doi.org/10.3390/d12060230",
+  "access": "full_text",
+  "read_at": "https://www.mdpi.com/1424-2818/12/6/230",
+  "funding": "No external funding"
+ },
+ "sets": [
+  {
+   "id": "gargano-2020/size",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Section 3.1, Morphological Description",
+   "record": {
+    "strain_or_product": "One wild white (albino) specimen, Sicily, identified by ITS sequence",
+    "conditions": "Wild, at the base of a living oak (Quercus pubescens)",
+    "method": "fresh material for the large features; 3% potassium hydroxide and Congo red for the microscopic ones"
+   },
+   "rows": [
+    {
+     "key": "cap_diameter",
+     "min": 4,
+     "max": 10,
+     "unit": "cm",
+     "quote": "Individual pilei were found to be more or less fan-shaped or deltoid, entirely white and yellowing with age, and finely velvety or bald, with wavy margins, 4 to 10 cm wide and 5 to 10 mm thick."
+    },
+    {
+     "key": "cap_thickness",
+     "min": 5,
+     "max": 10,
+     "unit": "mm",
+     "quote": "Individual pilei were found to be more or less fan-shaped or deltoid, entirely white and yellowing with age, and finely velvety or bald, with wavy margins, 4 to 10 cm wide and 5 to 10 mm thick."
+    },
+    {
+     "key": "spore_length",
+     "min": 5.0,
+     "max": 7.0,
+     "unit": "µm",
+     "quote": "were found to be broadly ellipsoidal, smooth, 5.0–7.0 × 3.2–4.0 µm, slightly narrower than those of the brown maitake, and inamyloid. Basidia were 25–30 × 6–8 µm; clavate; and 4-sterigmata"
+    },
+    {
+     "key": "spore_width",
+     "min": 3.2,
+     "max": 4.0,
+     "unit": "µm",
+     "quote": "were found to be broadly ellipsoidal, smooth, 5.0–7.0 × 3.2–4.0 µm, slightly narrower than those of the brown maitake, and inamyloid. Basidia were 25–30 × 6–8 µm; clavate; and 4-sterigmata"
+    },
+    {
+     "key": "basidium_length",
+     "min": 25,
+     "max": 30,
+     "unit": "µm",
+     "quote": "were found to be broadly ellipsoidal, smooth, 5.0–7.0 × 3.2–4.0 µm, slightly narrower than those of the brown maitake, and inamyloid. Basidia were 25–30 × 6–8 µm; clavate; and 4-sterigmata"
+    },
+    {
+     "key": "basidium_width",
+     "min": 6,
+     "max": 8,
+     "unit": "µm",
+     "quote": "were found to be broadly ellipsoidal, smooth, 5.0–7.0 × 3.2–4.0 µm, slightly narrower than those of the brown maitake, and inamyloid. Basidia were 25–30 × 6–8 µm; clavate; and 4-sterigmata"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "gargano-2020/rosette",
+   "field": "morphology",
+   "value": "Many fan-shaped caps form a rosette on one shared, branched stem",
+   "record": {
+    "structure": "whole fruiting body"
+   },
+   "quote": "Basidioma is composed of multiple pilei in the form of a rosette, sharing a branched stem-like structure (Figure 1a).",
+   "locator": "Section 3.1"
+  },
+  {
+   "id": "gargano-2020/pores",
+   "field": "morphology",
+   "value": "The underside has pores, not gills: a white layer 2 to 3 mm deep, with round to elongated openings",
+   "record": {
+    "structure": "pore surface"
+   },
+   "quote": "The pore surface was shown to be white, staining yellowish when ripe, 2 to 3 mm deep, and irregular, and varying in shape from round to elongated (Figure 1b); it is slightly decurrent to the stipe.",
+   "locator": "Section 3.1"
+  },
+  {
+   "id": "gargano-2020/hyphae",
+   "field": "morphology",
+   "value": "The tissue is built from two kinds of hyphae (dimitic)",
+   "record": {
+    "structure": "hyphal system"
+   },
+   "quote": "The hyphal system is dimitic, and the spore print white.",
+   "locator": "Section 3.1"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Table 2, nutrition, minerals and vitamins",
+   "why": "The table does not say dry or fresh, and the protein, fat, carbohydrate and ash printed do not fit either one."
+  },
+  {
+   "what": "Table 1, sizes of the brown form",
+   "why": "Taken from two older books, not measured here."
+  }
+ ]
+}

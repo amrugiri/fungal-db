@@ -1,0 +1,108 @@
+{
+  "source": {
+    "id": "ushijima-1982",
+    "kind": "journal",
+    "authors": "Ushijima S, Hayashi K, Murakami H",
+    "year": 1982,
+    "title": "The Current Taxonomic Status of Aspergillus sojae Used in Shoyu Fermentation",
+    "venue": "Agricultural and Biological Chemistry 46(9): 2365-2367",
+    "doi": "10.1080/00021369.1982.10865438",
+    "url": "https://doi.org/10.1080/00021369.1982.10865438",
+    "access": "full_text",
+    "read_at": "https://www.jstage.jst.go.jp/article/bbb1961/46/9/46_9_2365/_pdf",
+    "funding": null
+  },
+  "sets": [
+    {
+      "id": "ushijima-1982/conidia-42251",
+      "kind": "dimensions",
+      "material": "mycelium",
+      "basis": "not_applicable",
+      "locator": "Table I, ATCC 42251, column \"Diameter\" under \"Conidia\"",
+      "record": {
+        "strain_or_product": "A. sojae ATCC 42251",
+        "conditions": "usually grown on Czapek agar",
+        "method": "microscope; how the diameter was measured is not stated"
+      },
+      "rows": [
+        {
+          "key": "conidium_diameter",
+          "min": 5.0,
+          "max": 6.0,
+          "unit": "µm",
+          "quote": "C 42251 B – – – – +++++ 5.0~6.0 – – – – – A. sojae"
+        }
+      ]
+    },
+    {
+      "id": "ushijima-1982/conidia-42249",
+      "kind": "dimensions",
+      "material": "mycelium",
+      "basis": "not_applicable",
+      "locator": "Table I, ATCC 42249, column \"Diameter\" under \"Conidia\"",
+      "record": {
+        "strain_or_product": "A. sojae ATCC 42249",
+        "conditions": "usually grown on Czapek agar",
+        "method": "microscope; how the diameter was measured is not stated"
+      },
+      "rows": [
+        {
+          "key": "conidium_diameter",
+          "min": 4.0,
+          "max": 5.0,
+          "unit": "µm",
+          "quote": "A 42249 B – ± – – ++++ 4.0~5.0 ++++ – – – – A. sojae"
+        }
+      ]
+    },
+    {
+      "id": "ushijima-1982/conidia-20387",
+      "kind": "dimensions",
+      "material": "mycelium",
+      "basis": "not_applicable",
+      "locator": "Table I, ATCC 20387, column \"Diameter\" under \"Conidia\"",
+      "record": {
+        "strain_or_product": "A. sojae ATCC 20387",
+        "conditions": "usually grown on Czapek agar",
+        "method": "microscope; how the diameter was measured is not stated"
+      },
+      "rows": [
+        {
+          "key": "conidium_diameter",
+          "min": 6.7,
+          "max": 7.7,
+          "unit": "µm",
+          "quote": "G 20387 B – ++ – – ++++ 6.7~7.7 – – – – – A. sojae"
+        }
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "ushijima-1982/conidia",
+      "field": "morphology",
+      "value": "First described, in 1944, by prominently spiny spores and smooth-walled stalks",
+      "record": {
+        "structure": "conidia and conidiophores"
+      },
+      "quote": "In 1944, Sakaguchi and Yamada isolated some characteristic yellow green Aspergillus strains, which produced prominently echinulate conidia and smooth-walled conidiophores, from koji used in the production of shoyu (Japanese fermented soy-sauce).",
+      "locator": "p. 2365, first paragraph"
+    },
+    {
+      "id": "ushijima-1982/no-aflatoxin",
+      "field": "safety_note",
+      "value": "None of eight strains deposited as A. sojae from Japan made aflatoxins; the authors kept seven of them as A. sojae",
+      "record": {
+        "material": "culture filtrate"
+      },
+      "quote": "However, none of the 8 strains (A~H) which had been deposited as A. sojae from Japan had this ability.",
+      "locator": "p. 2367; Table I"
+    }
+  ],
+  "rejected": [
+    {
+      "what": "ATCC 20235, deposited as A. sojae",
+      "why": "The authors identified it as A. oryzae var. brunneus. Later enzyme papers still call it A. sojae."
+    }
+  ]
+}

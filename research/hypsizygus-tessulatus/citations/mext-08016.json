@@ -1,0 +1,19 @@
+{
+  "id": "mext-08016",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Page read directly: https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=8_08016_7 returns HTTP 200. It carries its own record: 食品番号 08016, 食品群名/食品名 きのこ類/（しめじ類）/ぶなしめじ/生, English name \"MUSHROOMS/beech mushrooms, raw\", scientific name Hypsizygus marmoreus, and the source line 【出典：日本食品標準成分表（八訂）増補2023年】, the 8th revised edition with the 2023 supplement, as the source record says.",
+    "The page does not print the words MEXT or a publication date. The author MEXT rests on the host (fooddb.mext.go.jp); the year 2023 rests on the edition line.",
+    "Numbers spot-checked on the page as well: energy 26 kcal, water 91.1 g, protein 2.7 g (amino-acid protein 1.6 g), fat 0.5 g, carbohydrate 4.8 g, fibre 3.0 g, ash 0.9 g, sodium 2 mg, potassium 370 mg. The two amino acid sub-pages (MODE=1 and MODE=3) load, carry food number 08016, and show totals 1800 mg and 1200 mg. This is a presence check, not the verifier's reading.",
+    "Name caution: MEXT files this food under Hypsizygus marmoreus, not H. tessulatus. Retraction, correction and concern: none on the page; a government table has no registry for them.",
+    "peer_reviewed is false because this is a government reference table, not a peer-reviewed paper."
+  ]
+}

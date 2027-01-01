@@ -1,0 +1,445 @@
+{
+ "source": {
+  "id": "mext-08016",
+  "kind": "regulatory",
+  "authors": "Ministry of Education, Culture, Sports, Science and Technology (MEXT), Japan",
+  "year": 2023,
+  "title": "ぶなしめじ 生 (beech mushrooms, raw), food number 08016",
+  "venue": "Standard Tables of Food Composition in Japan, 8th revised edition, 2023 supplement",
+  "doi": null,
+  "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=8_08016_7",
+  "access": "full_text",
+  "read_at": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=8_08016_7",
+  "funding": null
+ },
+ "sets": [
+  {
+   "id": "mext-08016/raw",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "fresh_weight",
+   "locator": "Table 01, per 100 g edible part",
+   "record": {
+    "strain_or_product": "raw beech mushrooms, Hypsizygus marmoreus; colour not stated",
+    "protein_method": "not stated on the page",
+    "nitrogen_factor": "not stated",
+    "note": "The same page gives 1.6 g for protein counted from its amino acids"
+   },
+   "rows": [
+    {
+     "key": "energy",
+     "value": 26,
+     "unit": "kcal/100 g",
+     "quote": "エネルギー | 26 | kcal"
+    },
+    {
+     "key": "moisture",
+     "value": 91.1,
+     "unit": "g/100 g",
+     "quote": "水分 | 91.1 | g"
+    },
+    {
+     "key": "protein",
+     "value": 2.7,
+     "unit": "g/100 g",
+     "quote": "たんぱく質 | 2.7 | g"
+    },
+    {
+     "key": "fat",
+     "value": 0.5,
+     "unit": "g/100 g",
+     "quote": "脂質 | 0.5 | g"
+    },
+    {
+     "key": "cholesterol",
+     "value": 0,
+     "unit": "mg/100 g",
+     "quote": "コレステロール | 0 | mg"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 4.8,
+     "unit": "g/100 g",
+     "quote": "炭水化物 | 4.8 | g"
+    },
+    {
+     "key": "fibre",
+     "value": 3.0,
+     "unit": "g/100 g",
+     "quote": "食物繊維総量 | 3.0 | g"
+    },
+    {
+     "key": "ash",
+     "value": 0.9,
+     "unit": "g/100 g",
+     "quote": "灰分 | 0.9 | g"
+    },
+    {
+     "key": "sodium",
+     "value": 2,
+     "unit": "mg/100 g",
+     "quote": "ナトリウム | 2 | mg"
+    },
+    {
+     "key": "potassium",
+     "value": 370,
+     "unit": "mg/100 g",
+     "quote": "カリウム | 370 | mg"
+    },
+    {
+     "key": "calcium",
+     "value": 1,
+     "unit": "mg/100 g",
+     "quote": "カルシウム | 1 | mg"
+    },
+    {
+     "key": "magnesium",
+     "value": 11,
+     "unit": "mg/100 g",
+     "quote": "マグネシウム | 11 | mg"
+    },
+    {
+     "key": "phosphorus",
+     "value": 96,
+     "unit": "mg/100 g",
+     "quote": "リン | 96 | mg"
+    },
+    {
+     "key": "iron",
+     "value": 0.5,
+     "unit": "mg/100 g",
+     "quote": "鉄 | 0.5 | mg"
+    },
+    {
+     "key": "zinc",
+     "value": 0.5,
+     "unit": "mg/100 g",
+     "quote": "亜鉛 | 0.5 | mg"
+    },
+    {
+     "key": "riboflavin",
+     "value": 0.17,
+     "unit": "mg/100 g",
+     "quote": "ビタミンB2 | 0.17 | mg"
+    },
+    {
+     "key": "niacin",
+     "value": 6.1,
+     "unit": "mg/100 g",
+     "quote": "ナイアシン | 6.1 | mg"
+    },
+    {
+     "key": "vitamin_b12",
+     "value": 0.1,
+     "unit": "µg/100 g",
+     "quote": "ビタミンB12 | 0.1 | μg"
+    },
+    {
+     "key": "folate",
+     "value": 29,
+     "unit": "µg/100 g",
+     "quote": "葉酸 | 29 | μg"
+    },
+    {
+     "key": "vitamin_c",
+     "value": 0,
+     "unit": "mg/100 g",
+     "quote": "ビタミンC | 0 | mg"
+    }
+   ]
+  },
+  {
+   "id": "mext-08016/raw-amino-acids",
+   "kind": "amino_acids",
+   "material": "fruiting_body",
+   "basis": "fresh_weight",
+   "locator": "Table 02, per 100 g edible part (https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=8_08016_7&MODE=1)",
+   "record": {
+    "strain_or_product": "raw beech mushrooms, Hypsizygus marmoreus; colour not stated",
+    "hydrolysis_method": "not stated"
+   },
+   "rows": [
+    {
+     "key": "isoleucine",
+     "value": 80,
+     "unit": "mg/100 g",
+     "quote": "イソロイシン | 80 | mg"
+    },
+    {
+     "key": "leucine",
+     "value": 130,
+     "unit": "mg/100 g",
+     "quote": "ロイシン | 130 | mg"
+    },
+    {
+     "key": "lysine",
+     "value": 120,
+     "unit": "mg/100 g",
+     "quote": "リシン (リジン) | 120 | mg"
+    },
+    {
+     "key": "methionine",
+     "value": 17,
+     "unit": "mg/100 g",
+     "quote": "メチオニン | 17 | mg"
+    },
+    {
+     "key": "cysteine",
+     "value": 25,
+     "unit": "mg/100 g",
+     "quote": "シスチン | 25 | mg"
+    },
+    {
+     "key": "methionine_cysteine",
+     "value": 41,
+     "unit": "mg/100 g",
+     "quote": "含硫アミノ酸 […] 合計 | 41 | mg"
+    },
+    {
+     "key": "phenylalanine",
+     "value": 80,
+     "unit": "mg/100 g",
+     "quote": "フェニルアラニン | 80 | mg"
+    },
+    {
+     "key": "tyrosine",
+     "value": 61,
+     "unit": "mg/100 g",
+     "quote": "チロシン | 61 | mg"
+    },
+    {
+     "key": "phenylalanine_tyrosine",
+     "value": 140,
+     "unit": "mg/100 g",
+     "quote": "芳香族アミノ酸 […] 合計 | 140 | mg"
+    },
+    {
+     "key": "threonine",
+     "value": 100,
+     "unit": "mg/100 g",
+     "quote": "トレオニン (スレオニン) | 100 | mg"
+    },
+    {
+     "key": "tryptophan",
+     "value": 19,
+     "unit": "mg/100 g",
+     "quote": "トリプトファン | 19 | mg"
+    },
+    {
+     "key": "valine",
+     "value": 100,
+     "unit": "mg/100 g",
+     "quote": "バリン | 100 | mg"
+    },
+    {
+     "key": "histidine",
+     "value": 50,
+     "unit": "mg/100 g",
+     "quote": "ヒスチジン | 50 | mg"
+    },
+    {
+     "key": "arginine",
+     "value": 150,
+     "unit": "mg/100 g",
+     "quote": "アルギニン | 150 | mg"
+    },
+    {
+     "key": "alanine",
+     "value": 150,
+     "unit": "mg/100 g",
+     "quote": "アラニン | 150 | mg"
+    },
+    {
+     "key": "aspartic_acid",
+     "value": 140,
+     "unit": "mg/100 g",
+     "quote": "アスパラギン酸 | 140 | mg"
+    },
+    {
+     "key": "glutamic_acid",
+     "value": 320,
+     "unit": "mg/100 g",
+     "quote": "グルタミン酸 | 320 | mg"
+    },
+    {
+     "key": "glycine",
+     "value": 93,
+     "unit": "mg/100 g",
+     "quote": "グリシン | 93 | mg"
+    },
+    {
+     "key": "proline",
+     "value": 82,
+     "unit": "mg/100 g",
+     "quote": "プロリン | 82 | mg"
+    },
+    {
+     "key": "serine",
+     "value": 110,
+     "unit": "mg/100 g",
+     "quote": "セリン | 110 | mg"
+    },
+    {
+     "key": "total",
+     "value": 1800,
+     "unit": "mg/100 g",
+     "quote": "アミノ酸組成計 | 1800 | mg"
+    }
+   ]
+  },
+  {
+   "id": "mext-08016/per-g-crude-protein",
+   "kind": "amino_acids",
+   "material": "fruiting_body",
+   "basis": "per_g_protein",
+   "locator": "Table 05, per 1 g of protein counted from nitrogen (https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=8_08016_7&MODE=10)",
+   "record": {
+    "strain_or_product": "raw beech mushrooms, Hypsizygus marmoreus; colour not stated",
+    "hydrolysis_method": "not stated"
+   },
+   "rows": [
+    {
+     "key": "isoleucine",
+     "value": 30,
+     "unit": "mg/g",
+     "quote": "イソロイシン | 30 | mg"
+    },
+    {
+     "key": "leucine",
+     "value": 48,
+     "unit": "mg/g",
+     "quote": "ロイシン | 48 | mg"
+    },
+    {
+     "key": "lysine",
+     "value": 44,
+     "unit": "mg/g",
+     "quote": "リシン(リジン) | 44 | mg"
+    },
+    {
+     "key": "methionine",
+     "value": 6.2,
+     "unit": "mg/g",
+     "quote": "メチオニン | 6.2 | mg"
+    },
+    {
+     "key": "cysteine",
+     "value": 9.3,
+     "unit": "mg/g",
+     "quote": "シスチン | 9.3 | mg"
+    },
+    {
+     "key": "methionine_cysteine",
+     "value": 16,
+     "unit": "mg/g",
+     "quote": "含硫アミノ酸 […] 合計 | 16 | mg"
+    },
+    {
+     "key": "phenylalanine",
+     "value": 30,
+     "unit": "mg/g",
+     "quote": "フェニルアラニン | 30 | mg"
+    },
+    {
+     "key": "tyrosine",
+     "value": 23,
+     "unit": "mg/g",
+     "quote": "チロシン | 23 | mg"
+    },
+    {
+     "key": "phenylalanine_tyrosine",
+     "value": 53,
+     "unit": "mg/g",
+     "quote": "芳香族アミノ酸 […] 合計 | 53 | mg"
+    },
+    {
+     "key": "threonine",
+     "value": 38,
+     "unit": "mg/g",
+     "quote": "トレオニン(スレオニン) | 38 | mg"
+    },
+    {
+     "key": "tryptophan",
+     "value": 7.1,
+     "unit": "mg/g",
+     "quote": "トリプトファン | 7.1 | mg"
+    },
+    {
+     "key": "valine",
+     "value": 38,
+     "unit": "mg/g",
+     "quote": "バリン | 38 | mg"
+    },
+    {
+     "key": "histidine",
+     "value": 19,
+     "unit": "mg/g",
+     "quote": "ヒスチジン | 19 | mg"
+    },
+    {
+     "key": "arginine",
+     "value": 55,
+     "unit": "mg/g",
+     "quote": "アルギニン | 55 | mg"
+    },
+    {
+     "key": "alanine",
+     "value": 58,
+     "unit": "mg/g",
+     "quote": "アラニン | 58 | mg"
+    },
+    {
+     "key": "aspartic_acid",
+     "value": 51,
+     "unit": "mg/g",
+     "quote": "アスパラギン酸 | 51 | mg"
+    },
+    {
+     "key": "glutamic_acid",
+     "value": 120,
+     "unit": "mg/g",
+     "quote": "グルタミン酸 | 120 | mg"
+    },
+    {
+     "key": "glycine",
+     "value": 35,
+     "unit": "mg/g",
+     "quote": "グリシン | 35 | mg"
+    },
+    {
+     "key": "proline",
+     "value": 31,
+     "unit": "mg/g",
+     "quote": "プロリン | 31 | mg"
+    },
+    {
+     "key": "serine",
+     "value": 41,
+     "unit": "mg/g",
+     "quote": "セリン | 41 | mg"
+    },
+    {
+     "key": "total",
+     "value": 680,
+     "unit": "mg/g",
+     "quote": "アミノ酸組成計 | 680 | mg"
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "rejected": [
+  {
+   "what": "Table 04, amino acids per 1 g of protein counted from amino acids",
+   "why": "Reads higher than per gram of crude protein, which labels and most studies use; Table 05 is kept"
+  },
+  {
+   "what": "Vitamin D, 0.5 µg",
+   "why": "The page does not say which form"
+  },
+  {
+   "what": "Salt equivalent, 0 g",
+   "why": "Rounded from 2 mg of sodium, which is kept"
+  }
+ ]
+}
