@@ -49,8 +49,4 @@ Two or three species can be selected and compared side by side.
 
 ## Storage
 
-Research is kept as files in `research/`, so every change can be reviewed. Supabase holds the published copy that the site reads. Anyone can read published rows. Nobody can write from the site.
-
-## Pilot
-
-*Fusarium venenatum*, *Agaricus bisporus*, *Pleurotus ostreatus*. The list grows once a design is chosen.
+Research is kept as files in `research/`, so every change can be reviewed. Supabase holds the published copy that the site reads. Anyone can read published rows. Visitors can send a contribution, which only the owner can read; nothing on the site changes until it has passed the same checks as any other value.

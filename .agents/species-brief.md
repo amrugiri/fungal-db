@@ -15,6 +15,18 @@ Use your native Agent tool with the named agent types, each in a fresh context, 
 5. **morphologist**: real, openly licensed images and `shape.json`.
 6. **Last, after every wording change:** a fresh verifier re-reads all facts and set records against the final text. Change nothing after that. If you must, have it read again.
 
+## Less-studied species
+
+Used for the 28 species carried over from the first site. Every check stays; the scope is smaller.
+
+- 7 to 12 sources. Stop when two more searches turn up nothing better. Few values that hold are worth more than many.
+- Settle the accepted name first, from a taxonomic paper and a taxonomy database. Cultivated strains are often a different species from the name printed in food papers. Choose the slug from what you find, before creating any file, and say so in the reply.
+- The first site's references for the species may be in `/tmp/leads/`. Nobody checked them: use them only as places to look.
+- No `shape.json` this round. Still record sizes as `dimensions` sets, for a later 3D model.
+- The hero photograph is the first thing people see: landscape, sharp, at least 2000 px wide when one exists, the whole organism in view.
+- Food only: protein, amino acids, nutrition, taste, texture, foods, safety, approvals, strains. Health and medical claims are out of scope.
+- If an automated safety check stops a step, do not retry or reword it. Finish the rest and report which step stopped.
+
 ## What readers see
 
 Notes in `review.json` are for us. Readers see only values, facts and `cautions`. So the evidence-reviewer writes a caution, one plain sentence, wherever a value is right but would mislead alone: a food that is mostly soy or grain, tasters who knew what they ate, a score out of 100, a protein extract and not the fungus, a method that reads low, papers that disagree widely, a name under dispute. Mark `"ladder": false` on an approval or product that is not a protein food.

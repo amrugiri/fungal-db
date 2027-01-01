@@ -1,4 +1,23 @@
-// How the data is made. Rendered on the server; sends no code.
+// The parts of the home page that never change. Rendered on the server; they send no code.
+import Link from "next/link";
+
+/* What a species page holds, in six lines. */
+const IN: [string, string, number][] = [
+  ["Protein quality", "PDCAAS, DIAAS, amino acids and the limiting ones.", 48],
+  ["Taste and texture", "Panel scores, flavours and instrument readings.", 350],
+  ["Products and process", "What is on sale, how it is grown, and the foods it was tested in.", 100],
+  ["Safety and sourcing", "Known risks, regulator decisions, and which collections supply the strain.", 155],
+  ["3D models", "Turn a specimen around and cut it open to see its structure.", 215],
+  ["References", "Every number opens the sentence it came from, with a link to the paper.", 285],
+];
+export const Inside = () => <section aria-label="What you will find" className="side"><ul className="in">{IN.map(([t, d, h]) => <li key={t} style={{ "--i": h } as React.CSSProperties}><h2>{t}</h2><p>{d}</p></li>)}</ul></section>;
+export const Ask = () => (
+  <section id="contribute" className="sec">
+    <div className="sec-h"><h2>Contribute</h2></div>
+    <div className="sec-b"><div><p className="max-w-[60ch] text-lg">Know a paper, product, strain or measurement that is missing here? Send it with its source. Amrutha Girivasan reviews every submission before anything is added.</p><p className="mt-5"><Link className="go-on" href="/contribute">Contribute data</Link></p></div></div>
+  </section>
+);
+
 export function Methods({ values, sources }: { values: number; sources: number }) {
   return (
     <section id="methods" className="sec">

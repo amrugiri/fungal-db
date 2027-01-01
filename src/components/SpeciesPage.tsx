@@ -1,5 +1,6 @@
 "use client";
 // One layout for every species: photograph and name, the facts people come for, then the same sections in the same order.
+import Link from "next/link";
 import { useMemo } from "react";
 import { maker, refs } from "@/data/cite";
 import { cleared, decision, leading, tidy } from "@/data/notes";
@@ -10,6 +11,8 @@ import { AllData, Amino, Credits, Foods, hasNotes, Label, Limiting, MoreQuality,
 import { Contents } from "./Contents";
 import { FlavourWheel } from "./Flavour";
 import { Header } from "./Frame";
+import { hue, soft } from "@/data/hues";
+import { hasModel } from "@/specimen/basis";
 import { FactLine, Model, ModelNote, Num, Photo, Ref } from "./parts";
 import { FILLS, heroSizes, Pic } from "./Pic";
 import { Pick } from "./Picks";
@@ -43,19 +46,20 @@ function Glance({ s }: { s: Species }) {
 
 export function SpeciesPage({ s, kin }: { s: Species; kin: Kin[] }) {
   const h = hero(s), rest = s.images.filter((i) => i !== h), small = !!h && h.width < FILLS, F = (...f: string[]) => f.flatMap((x) => facts(s, x)), S = (...k: string[]): MSet[] => k.flatMap((x) => sets(s, x));
-  const panel = studies(s, "sensory_panel").length > 0, words = hasNotes(s, "flavour") || hasNotes(s, "aroma_compound"), texture = studies(s, "texture").length > 0;
-  const list = useMemo((): [string, string][] => [["model", "3D model"], ["protein", "Protein"], ["nutrition", "Nutrition"], ["taste", "Taste and texture"], ["foods", "Food use"], ["rules", "Regulation"], ["safety", "Safety"], ["strains", "Strains"], ["taxonomy", "Taxonomy"], ...(rest.length ? [["photos", "Photographs"] as [string, string]] : []), ["data", "All data"], ["sources", "Sources"]], [rest.length]);
+  const panel = studies(s, "sensory_panel").length > 0, words = hasNotes(s, "flavour") || hasNotes(s, "aroma_compound"), texture = studies(s, "texture").length > 0, solid = !!s.scans?.length || hasModel(s.slug);
+  const list = useMemo((): [string, string][] => [...(solid ? [["model", "3D model"] as [string, string]] : []), ["protein", "Protein"], ["nutrition", "Nutrition"], ["taste", "Taste and texture"], ["foods", "Food use"], ["rules", "Regulation"], ["safety", "Safety"], ["strains", "Strains"], ["taxonomy", "Taxonomy"], ...(rest.length ? [["photos", "Photographs"] as [string, string]] : []), ["data", "All data"], ["sources", "Sources"]], [rest.length, solid]);
   return <>
+    <style>{`:root{--hue:${hue(s.slug)};--soft:${soft(hue(s.slug))}}`}</style>
     <Header />
-    <main id="main" className="sp" data-slug={s.slug}>
+    <main id="main">
       <div className="sp-head" data-small={small ? "" : undefined}>
-        {h ? <figure className="sp-photo" style={{ "--w": `${Math.round(h.width / 1.5)}px`, "--h": `${Math.round(h.height / 1.5)}px`, "--ar": h.width / h.height } as React.CSSProperties}><Pic i={h} sizes={small ? heroSizes(h) : "100vw"} eager /><figcaption>Photo: <a href={h.source_page} target="_blank" rel="noreferrer">{maker(h)}</a>, <a href={h.licence_url} target="_blank" rel="noreferrer">{h.licence}</a></figcaption></figure> : null}
         <div className="sp-title"><p>{common(s) ?? (s.kind === "microscopic" ? "Microscopic fungus" : "Mushroom")}</p><h1><Name s={s} /></h1><Pick s={s} /></div>
+        {h ? <figure className="sp-photo" style={{ "--w": `${Math.round(h.width / 1.5)}px`, "--h": `${Math.round(h.height / 1.5)}px`, "--ar": h.width / h.height } as React.CSSProperties}><Pic i={h} sizes={small ? heroSizes(h) : "100vw"} eager /><figcaption>Photo: <a href={h.source_page} target="_blank" rel="noreferrer">{maker(h)}</a>, <a href={h.licence_url} target="_blank" rel="noreferrer">{h.licence}</a></figcaption></figure> : null}
       </div>
       <Glance s={s} />
       <Contents list={list} />
       <div className="secs">
-        <Sec id="model" t="3D model"><div className="stage"><Model s={s} className="stage-m" /><ModelNote s={s} /></div></Sec>
+        {solid ? <Sec id="model" t="3D model"><div className="stage"><Model s={s} className="stage-m" /><ModelNote s={s} /></div></Sec> : null}
         <Sec id="protein" t="Protein" side={<Sources s={s} of={[...S("protein_quality", "amino_acids"), ...S("composition").filter((x) => x.rows.some((r) => r.key === "protein")), ...F("limiting_amino_acid")]} />}>
           <Blk t="Protein content"><ProteinTable s={s} /></Blk>{best.pdcaas(s) || best.diaas(s) ? <><Blk t="PDCAAS"><QualityTable s={s} k="pdcaas" /></Blk><Blk t="DIAAS"><QualityTable s={s} k="diaas" /></Blk></> : <Blk t="PDCAAS and DIAAS"><p className="none">No peer-reviewed score found.</p></Blk>}
           <Blk t="Limiting amino acids"><Limiting s={s} /></Blk><Blk t="Amino acids"><Amino s={s} split /></Blk>
@@ -71,7 +75,7 @@ export function SpeciesPage({ s, kin }: { s: Species; kin: Kin[] }) {
         <Sec id="taxonomy" t="Taxonomy" side={<Sources s={s} of={F("lineage", "accepted_name", "synonym", "common_name")} />}><Blk><Taxonomy s={s} kin={kin} /></Blk>{hasNotes(s, "common_name") ? <Blk t="Common names"><ul className="flex flex-col gap-1">{facts(s, "common_name").map((f) => <li key={f.id}><FactLine s={s} f={f} /></li>)}</ul></Blk> : null}{hasNotes(s, "synonym") ? <Blk t="Synonyms"><Synonyms s={s} /></Blk> : null}</Sec>
         {rest.length ? <Sec id="photos" t="Photographs"><div className="photos">{rest.map((i) => <Photo key={i.file} i={i} />)}</div></Sec> : null}
         <Sec id="data" t="All data"><Blk><div className="mb-5"><SaveCsv s={s} /></div><AllData s={s} /></Blk></Sec>
-        <Sec id="sources" t="Sources"><Blk><div className="mb-8"><SaveBib s={s} /></div><Credits s={s} /></Blk></Sec>
+        <Sec id="sources" t="Sources"><Blk><div className="mb-8 flex flex-wrap items-center gap-x-6 gap-y-2"><SaveBib s={s} /><Link className="lk hit" href={`/contribute?species=${s.slug}`}>Add or correct something</Link></div><Credits s={s} /></Blk></Sec>
       </div>
     </main></>;
 }

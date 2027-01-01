@@ -29,6 +29,21 @@ await assert.rejects(load({ ...p, scans: [{ ...scan, creator: "" }] }), /scans_c
 await assert.rejects(as("anon", () => db.query("delete from public.scans")), /permission denied/);
 await load({ ...p, facts: [], sets: [] });
 assert.equal(await count("sources"), 0, "sources nobody cites are removed");
+// Contributions: visitors can send and nothing else; the admin needs the key.
+const sent = { name: "N", email: "n@x.org", species: "Test fungus", source: [["DOI", "10.1/x"]], entries: [{ t: "Nutrition", rows: [["Fat", "2"]] }], note: "" }, file = { name: "a.pdf", type: "application/pdf", data: Buffer.from("hello").toString("base64") };
+const call = (role, f, ...a) => as(role, async () => Object.values((await db.query(`select public.${f}(${a.map((_, i) => `$${i + 1}`).join()})`, a)).rows[0])[0]), send = (p = sent, files = [file]) => call("anon", "contribute", JSON.stringify(p), JSON.stringify(files));
+await db.query("insert into public.admin_key (hash) values (encode(sha256(convert_to('key', 'utf8')), 'hex'))");
+const id = await send(); assert.ok(id);
+for (const t of ["contributions", "contribution_files", "admin_key", "admin_tries"]) await assert.rejects(as("anon", () => db.query(`select * from public.${t}`)), /permission denied/);
+await assert.rejects(as("anon", () => db.query("insert into public.contributions (name, email, species) values ('a', 'a@b', 'c')")), /permission denied/);
+for (const a of [["admin_list", "wrong"], ["admin_delete", "wrong", id], ["admin_decide", "wrong", id, "accepted", ""], ["admin_try", "wrong", "x"]]) await assert.rejects(call("anon", ...a), /not allowed/);
+await assert.rejects(call("anon", "admin_check", "key"), /permission denied/);
+await assert.rejects(send({ ...sent, name: "" }), /contributions_name/); await assert.rejects(send(sent, [{ ...file, type: "text/html" }]), /contribution_files_type/); await assert.rejects(send(sent, Array(5).fill(file)), /too large/); await assert.rejects(send({ ...sent, note: "x".repeat(200001) }), /too large/);
+const [got] = await call("anon", "admin_list", "key"); assert.equal(got.entries[0].rows[0][1], "2"); assert.equal(Buffer.from((await call("anon", "admin_file", "key", got.files[0].id)).data, "base64").toString(), "hello");
+await call("anon", "admin_decide", "key", id, "accepted", "ok"); assert.equal((await call("anon", "admin_list", "key"))[0].status, "accepted");
+for (let i = 0; i < 10; i++) assert.equal(await call("anon", "admin_try", "key", "ip"), true); assert.equal(await call("anon", "admin_try", "key", "ip"), false, "the eleventh try waits"); assert.equal(await call("anon", "admin_try", "key", "other"), true);
+for (let i = 0; i < 39; i++) await send(sent, []); await assert.rejects(send(), /busy/, "floods are slowed");
+await call("anon", "admin_delete", "key", id); assert.equal(await count("contribution_files"), 0, "a deleted contribution takes its files with it");
 const real = new URL("../data/published.json", import.meta.url);
 if (existsSync(real)) for (const s of JSON.parse(readFileSync(real, "utf8"))) await load(s);
 console.log("database checks pass", existsSync(real) ? `(${await count("measurements")} real measurements loaded)` : "");

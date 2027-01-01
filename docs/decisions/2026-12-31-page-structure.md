@@ -10,4 +10,4 @@ Asked for by the owner on 2026-12-30: clear structure, less text, smaller taxono
 - **Removed from the home page:** the example record and the list of missing data. The species table shows gaps as "No data".
 - **Rewording a fact:** `check.mjs` drops it to draft. A second reader must read it again and record `reworded` in `verify/` before it is sealed.
 
-**Open:** which design. Four are on `src/looks/` behind a switcher that never ships to production: Night (the current one), Daylight, Market, Gill. When one is chosen, move its values into `globals.css` and delete `src/looks/`, its two imports in `layout.tsx` and the unused fonts.
+**Design:** chosen on 2027-01-01, see `2027-01-01-market.md`.

@@ -25,4 +25,5 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 Upgrade reminders emitted by this project's installed Next.js CLI during `next dev` or `next build` are part of the `experimental.agentUpgrade` workflow. Follow these reminders' instructions while respecting user instructions declining upgrades.
 
 <!-- END:nextjs-agent-upgrade -->
-- Design is Stage: see `docs/decisions/2026-12-23-stage.md`. The site reads Supabase through `src/data/db.ts`; until the first load, development falls back to `data/published.json` (`npm run bundle`).
+- Design is Market with Gill's serif: see `docs/decisions/2027-01-01-market.md`. The site reads Supabase through `src/data/db.ts`; until the first load, development falls back to `data/published.json` (`npm run bundle`).
+- Visitors can send data at `/contribute`; the owner reviews it at `/admin`. Accepting does not publish: an accepted value goes through research and verification like any other.
