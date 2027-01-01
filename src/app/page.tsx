@@ -8,5 +8,6 @@ import { hasModel } from "@/specimen/basis";
 export default async function Page() {
   const all = await allSpecies(), cards = all.map(card);
   const values = all.reduce((n, s) => n + s.facts.length + s.sets.reduce((m, x) => m + x.rows.length, 0), 0), sources = new Set(all.flatMap((s) => s.sources.map((x) => x.id))).size;
-  return <><Header /><main id="main"><Opening all={cards.filter((s) => s.scans?.length || hasModel(s.slug))} total={all.length} /><Inside /><div className="secs"><Find all={cards} /><Methods values={values} sources={sources} /><Ask /></div></main><Footer /></>;
+  const solid = cards.filter((s) => s.scans?.length || hasModel(s.slug));
+  return <><Header /><main id="main"><Opening all={solid} total={all.length} /><Inside models={solid.length} /><div className="secs"><Find all={cards} /><Methods values={values} sources={sources} /><Ask /></div></main><Footer /></>;
 }

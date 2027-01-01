@@ -2,7 +2,7 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { type Card, NEEDS } from "@/data/home";
-import { BASIS, best, common, hero } from "@/data/select";
+import { BASIS, best, common, hero, MATERIAL } from "@/data/select";
 import { Name } from "./blocks";
 import { Model, Num } from "./parts";
 import { Pic, warm } from "./Pic";
@@ -32,7 +32,7 @@ const Step = ({ d, on }: { d: 1 | -1; on: (d: number) => void }) => <button type
 export function Find({ all }: { all: Card[] }) {
   const [on, setOn] = useState<number[]>([]), [q, setQ] = useState(""), want = q.trim().toLowerCase();
   const list = all.filter((s) => on.every((i) => s.has[i]) && `${s.name.toLowerCase()} ${s.also}`.includes(want));
-  const N = ({ s, h, l }: { s: Card; h: ReturnType<typeof best.protein>; l: string }) => <td data-l={l}>{h ? <><Num s={s} x={h.set} r={h.row} />{h.row.key === "protein" && h.set.basis !== "dry_weight" ? <span className="mut block text-sm">{BASIS[h.set.basis]}</span> : null}</> : <span className="none">No data</span>}</td>;
+  const N = ({ s, h, l }: { s: Card; h: ReturnType<typeof best.protein>; l: string }) => <td data-l={l}>{h ? <><Num s={s} x={h.set} r={h.row} />{h.row.key !== "protein" ? <span className="mut block text-sm">{MATERIAL[h.set.material]}</span> : h.set.basis !== "dry_weight" || h.set.material !== "fruiting_body" ? <span className="mut block text-sm">{[h.set.material === "fruiting_body" ? "" : MATERIAL[h.set.material], h.set.basis === "dry_weight" ? "" : BASIS[h.set.basis]].filter(Boolean).join(", ")}</span> : null}</> : <span className="none">No data</span>}</td>;
   return (
     <section id="all" className="sec sec-wide">
       <div className="sec-h"><h2>All species</h2></div>
