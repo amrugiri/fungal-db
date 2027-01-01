@@ -1,0 +1,16 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5434161/fullTextXML",
+  "sets": {},
+  "facts": {
+    "falandysz-2017-mercury/hg": {
+      "found": true,
+      "value": "Mercury in chanterelles from unpolluted Polish sites averaged 0.017 to 0.041 mg/kg dry biomass; blanching fresh fruit bodies lowered it by 12 to 13%, and blanching deep-frozen ones by 33 to 36%",
+      "record": {
+        "material": "fruiting_body"
+      },
+      "quote": "Mercury concentrations in the composite samples of C. cibarius subjected for a household treatment were from 0.017 ± 0.003 to 0.041 ± 0.011 mg kg−1 dry biomass (db) on the average, and total range was 0.013–0.057 mg kg−1 db (Table 1). […] Fresh fruit bodies of C. cibarius when blanched for 5 or 15 min in potable or deionized water dropped Hg concentration by 12 ± 2 to 13 ± 5% (total range 8.0–22%).",
+      "agrees": true
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://hfpappexternal.fda.gov/scripts/fdcc/index.cfm?set=grasnotices&id=413",
+  "sets": {},
+  "facts": {
+    "fda-grn-413/beta-glucan": {
+      "found": true,
+      "value": "GRAS Notice 413, beta glucans derived from Ganoderma lucidum mycelium, as an ingredient in listed foods and drinks at 150 mg per serving. FDA's letter is listed as \"FDA has no questions\".",
+      "record": {
+        "jurisdiction": "United States",
+        "identifier": "GRN No. 413",
+        "date": "Aug 10, 2012 (date of closure)",
+        "outcome_words": "FDA has no questions",
+        "strain_or_product": "Beta glucans derived from Ganoderma lucidum mycelium; notifier Super Beta Glucan, Inc."
+      },
+      "quote": "at a level of 150 milligrams &beta;-glucans derived from G. lucidum mycelium per serving … Date of closure: Aug 10, 2012 … FDA's Letter: FDA has no questions",
+      "agrees": true
+    }
+  }
+}

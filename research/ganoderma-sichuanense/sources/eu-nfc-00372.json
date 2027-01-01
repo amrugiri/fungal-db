@@ -1,0 +1,47 @@
+{
+ "source": {
+  "id": "eu-nfc-00372",
+  "kind": "regulatory",
+  "authors": "European Commission",
+  "year": 2026,
+  "title": "Ganoderma lucidum (Fr.) P. Karst, entry POL-NF-00372",
+  "venue": "EU Novel Food status Catalogue, read 2027-01-01",
+  "doi": null,
+  "url": "https://ec.europa.eu/food/food-feed-portal/screen/novel-food-catalogue/search/details/POL-NF-00372",
+  "access": "full_text",
+  "read_at": "https://ec.europa.eu/food/food-feed-portal/backend/api/policy-items/POL-NF-00372",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "eu-nfc-00372/fruiting-body",
+   "field": "regulatory_note",
+   "value": "The EU lists the fruiting body of Ganoderma lucidum (reishi), and a powder of its water extract, as not novel",
+   "record": {
+    "jurisdiction": "European Union",
+    "identifier": "POL-NF-00372",
+    "date": "2026-10-06",
+    "outcome_words": "NOT_NOVEL_IN_FOOD",
+    "strain_or_product": "Fruiting body and aqueous extract powder"
+   },
+   "quote": "NFCItemPart : Fruiting body and aqueous extract powder … NFCStatusCode : NOT_NOVEL_IN_FOOD",
+   "locator": "Status fields; date is lastModificationDate"
+  },
+  {
+   "id": "eu-nfc-00372/mycelium",
+   "field": "regulatory_note",
+   "value": "The EU lists dried mycelium powder of Ganoderma lucidum (reishi) as a novel food that is not yet authorised",
+   "record": {
+    "jurisdiction": "European Union",
+    "identifier": "POL-NF-00372",
+    "date": "2026-10-06",
+    "outcome_words": "NOT_YET_AUTHORISED_NOVEL_FOOD",
+    "strain_or_product": "Dehydrated mycelium powder"
+   },
+   "quote": "NFCItemPart : Dehydrated mycelium powder … NFCStatusCode : NOT_YET_AUTHORISED_NOVEL_FOOD",
+   "locator": "Status fields; date is lastModificationDate"
+  }
+ ],
+ "rejected": []
+}

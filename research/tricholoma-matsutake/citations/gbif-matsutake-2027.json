@@ -1,0 +1,16 @@
+{
+  "id": "gbif-matsutake-2027",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "api.gbif.org/v1/species/5241820 returns key 5241820, scientificName 'Tricholoma matsutake (S.Ito & S.Imai) Singer', taxonomicStatus ACCEPTED, publishedIn '(1943). Annls Mycol. 41(1/3): 77.', lastInterpreted 2023-08-22, lastCrawled 2023-08-22. The record's year 2023 is the interpretation date.",
+    "The source id contains '2027' (the read year) while the record year is 2023; only the id is odd. The backbone entry is an aggregate of other datasets (datasetKey d7dddbf4-2cf0-4f39-9b2a-bb099caae36c, the GBIF Backbone Taxonomy); it is a taxonomy database, not peer reviewed. The record's facts list it as the GBIF authorship only."
+  ]
+}

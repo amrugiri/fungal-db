@@ -1,0 +1,13 @@
+{
+  "id": "gbif-calvatia-gigantea-2027",
+  "resolved": true,
+  "matches": { "title": true, "first_author": true, "year": true },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "https://api.gbif.org/v1/species/match?name=Calvatia%20gigantea&kingdom=Fungi returned key 2536058, 'Calvatia gigantea (Batsch) Lloyd', rank SPECIES, status ACCEPTED, matchType EXACT, Fungi / Basidiomycota / Agaricomycetes / Agaricales / Lycoperdaceae / Calvatia. https://api.gbif.org/v1/species/2536058 returns the same, with taxonomicStatus ACCEPTED and datasetKey d7dddbf4-2cf0-4f39-9b2a-bb099caae36c. This is the exact taxon and agrees with the record's quotes.",
+    "A live database record has no publication year. The record's year 2027 is the year of access (checked on 2027-01-01), not a publication year; GBIF's own 'lastInterpreted' for this taxon is 2023-08-22. The year match is marked true on that reading.",
+    "The author is the GBIF Secretariat (database owner, stated in the record); the API does not print it. Taxonomy database; not peer reviewed."
+  ]
+}

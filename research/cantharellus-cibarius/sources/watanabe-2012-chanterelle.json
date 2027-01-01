@@ -1,0 +1,66 @@
+{
+ "source": {
+  "id": "watanabe-2012-chanterelle",
+  "kind": "journal",
+  "authors": "Watanabe F., Schwarz J., Takenaka S., Miyamoto E., Ohishi N., Nelle E., Hochstrasser R., Yabuta Y.",
+  "year": 2012,
+  "title": "Characterization of Vitamin B12 Compounds in the Wild Edible Mushrooms Black Trumpet (Craterellus cornucopioides) and Golden Chanterelle (Cantharellus cibarius)",
+  "venue": "Journal of Nutritional Science and Vitaminology 58(6): 438-441",
+  "doi": "10.3177/jnsv.58.438",
+  "url": "https://doi.org/10.3177/jnsv.58.438",
+  "access": "full_text",
+  "read_at": "https://www.jstage.jst.go.jp/article/jnsv/58/6/58_438/_pdf",
+  "funding": null
+ },
+ "sets": [
+  {
+   "id": "watanabe-2012-chanterelle/france",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 1, Cantharellus cibarius (France), column Corrected B12",
+   "record": {
+    "strain_or_product": "dried golden chanterelles picked in France, bought in Germany or Japan",
+    "protein_method": "not applicable; only vitamin B12 measured",
+    "nitrogen_factor": "not stated"
+   },
+   "rows": [
+    {
+     "key": "vitamin_b12",
+     "value": 1.09,
+     "unit": "μg/100 g",
+     "sd": 0.27,
+     "quote": "(France) 1.32±0.32 0.23±0.07 1.09±0.27"
+    }
+   ]
+  },
+  {
+   "id": "watanabe-2012-chanterelle/bulgaria",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 1, Cantharellus cibarius (Bulgaria), column Corrected B12",
+   "record": {
+    "strain_or_product": "dried golden chanterelles picked in Bulgaria, bought in Germany or Japan",
+    "protein_method": "not applicable; only vitamin B12 measured",
+    "nitrogen_factor": "not stated"
+   },
+   "rows": [
+    {
+     "key": "vitamin_b12",
+     "value": 1.48,
+     "unit": "μg/100 g",
+     "sd": 0.55,
+     "quote": "(Bulgaria) 1.77±0.20 0.29±0.03 1.48±0.55"
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "rejected": [
+  {
+   "what": "Vitamin B12 in chanterelles from Germany, 1.82",
+   "why": "The table does not add up: 2.08 minus 0.70 is 1.38, not 1.82. The other two chanterelle rows do."
+  }
+ ]
+}

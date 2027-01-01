@@ -1,0 +1,120 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://dataportal.livsmedelsverket.se/livsmedel/api/v1/livsmedel/419/naringsvarden?sprak=2",
+  "sets": {
+    "livsmedelsverket-419/canned": {
+      "material": "commercial_product",
+      "basis": "as_sold",
+      "record": {
+        "material": "commercial_product",
+        "basis": "as_sold",
+        "strain_or_product": "Chanterelles canned w/o brine, Cantharellus cibarius Fr. var. cibarius, food number 419; food type Analysed; classified as salt added, sterilized by heat; no brand stated",
+        "protein_method": "not stated",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "energy": {
+          "value": 36,
+          "unit": "kcal/100 g",
+          "quote": "Energy (kcal) 36 kcal per 100 g edible portion"
+        },
+        "moisture": {
+          "value": 90.0,
+          "unit": "g/100 g",
+          "quote": "Water 90.0 g per 100 g edible portion"
+        },
+        "protein": {
+          "value": 1.4,
+          "unit": "g/100 g",
+          "quote": "Protein 1.4 g per 100 g edible portion"
+        },
+        "fat": {
+          "value": 0.7,
+          "unit": "g/100 g",
+          "quote": "Fat, total 0.7 g per 100 g edible portion"
+        },
+        "saturated_fat": {
+          "value": 0.2,
+          "unit": "g/100 g",
+          "quote": "Fatty acids, total saturated 0.2 g per 100 g edible portion"
+        },
+        "carbohydrate": {
+          "value": 4.8,
+          "unit": "g/100 g",
+          "quote": "Carbohydrates, available 4.8 g per 100 g edible portion"
+        },
+        "sugars": {
+          "value": 0.4,
+          "unit": "g/100 g",
+          "quote": "Sugar total 0.4 g per 100 g edible portion"
+        },
+        "fibre": {
+          "value": 2.3,
+          "unit": "g/100 g",
+          "quote": "Fibre 2.3 g per 100 g edible portion"
+        },
+        "ash": {
+          "value": 0.8,
+          "unit": "g/100 g",
+          "quote": "Ash 0.8 g per 100 g edible portion"
+        },
+        "sodium": {
+          "value": 165,
+          "unit": "mg/100 g",
+          "quote": "Sodium, Na 165 mg per 100 g edible portion"
+        },
+        "potassium": {
+          "value": 155,
+          "unit": "mg/100 g",
+          "quote": "Potassium, K 155 mg per 100 g edible portion"
+        },
+        "phosphorus": {
+          "value": 50,
+          "unit": "mg/100 g",
+          "quote": "Phosphorus, P 50 mg per 100 g edible portion"
+        },
+        "calcium": {
+          "value": 5,
+          "unit": "mg/100 g",
+          "quote": "Calcium, Ca 5 mg per 100 g edible portion"
+        },
+        "magnesium": {
+          "value": 6,
+          "unit": "mg/100 g",
+          "quote": "Magnesium, Mg 6 mg per 100 g edible portion"
+        },
+        "iron": {
+          "value": 1.0,
+          "unit": "mg/100 g",
+          "quote": "Iron, Fe 1.0 mg per 100 g edible portion"
+        },
+        "zinc": {
+          "value": 0.9,
+          "unit": "mg/100 g",
+          "quote": "Zinc, Zn 0.9 mg per 100 g edible portion"
+        },
+        "riboflavin": {
+          "value": 0.3,
+          "unit": "mg/100 g",
+          "quote": "Riboflavin 0.3 mg per 100 g edible portion"
+        },
+        "niacin": {
+          "value": 4.9,
+          "unit": "mg/100 g",
+          "quote": "Niacin 4.9 mg per 100 g edible portion"
+        },
+        "folate": {
+          "value": 12.0,
+          "unit": "µg/100 g",
+          "quote": "Folate, total 12.0 µg per 100 g edible portion"
+        },
+        "vitamin_c": {
+          "value": 3.0,
+          "unit": "mg/100 g",
+          "quote": "Vitamin C 3.0 mg per 100 g edible portion"
+        }
+      }
+    }
+  },
+  "facts": {}
+}

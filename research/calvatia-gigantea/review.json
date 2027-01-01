@@ -1,0 +1,84 @@
+{
+  "rejected": {},
+  "cautions": {
+    "gryndler-2008-calvatia/minerals": {
+      "note": "One mushroom from one Czech orchard, with no protein measured, and the paper does not say whether it was still white inside, the only stage at which it is eaten."
+    },
+    "gryndler-2008-calvatia/mercury": {
+      "note": "One mushroom only, of unstated ripeness; the soil nearby held 0.34 mg/kg, and the paper compares the result with no food limit, so test your own supply."
+    },
+    "gryndler-2008-calvatia/arsenic": {
+      "note": "One mushroom only, of unstated ripeness; this is total arsenic, and the paper does not say which forms of it were present."
+    },
+    "gryndler-2008-calvatia/cadmium": {
+      "note": "One mushroom only, of unstated ripeness, so it does not show what giant puffballs from other places contain."
+    },
+    "gryndler-2008-calvatia/lead": {
+      "note": "One mushroom only, of unstated ripeness, so it does not show what giant puffballs from other places contain."
+    },
+    "gryndler-2008-calvatia/selenium": {
+      "note": "One mushroom only, of unstated ripeness, so it does not show what giant puffballs from other places contain."
+    },
+    "gryndler-2008-calvatia/accumulates": {
+      "note": "The authors base this on one mushroom of their own and on earlier papers, and they do not say how much is safe to eat."
+    },
+    "gryndler-2008-calvatia/outdoor-trial": {
+      "note": "Three mushrooms in more than five years show that it can fruit where it is planted, not that it can be farmed."
+    },
+    "gryndler-2008-calvatia/ccbas-867": {
+      "note": "The collection's 2024 catalogue does not list this number, so ask the collection whether it still keeps the strain."
+    },
+    "gryndler-2008-calvatia/ccbas-866": {
+      "note": "The collection's 2024 catalogue does not list this number, so ask the collection whether it still keeps the strain."
+    },
+    "shi-2024-calvatia/cgmcc-5-9": {
+      "note": "This number comes from a research paper and not from the collection's own catalogue, so ask the collection whether it can be ordered."
+    },
+    "blv-2025-calvatia/listed": {
+      "note": "This is a general list for the mushroom itself, not a permit for a protein food; extracts, isolates and biomass may still need approval as novel foods, and the seller must check that the product may be sold."
+    },
+    "codex-b27-2024-calvatia/listed": {
+      "note": "This is a general list for the mushroom itself, not a permit for a product, and the code says that products made from mycelium are not listed."
+    },
+    "datcp-2026-calvatia/listed": {
+      "note": "This is state guidance on wild mushrooms sold in shops, not an approval of a product, and it does not say that only young ones, white inside, are edible."
+    },
+    "coetzee-2009-calvatia/edible-stage": {
+      "note": "A review repeating older books about the whole genus; it also mentions unconfirmed reports of severe stomach upsets, perhaps from mushrooms that had already begun to ripen."
+    },
+    "coetzee-2009-calvatia/not-farmed": {
+      "note": "This is about the whole genus, and the review does not mention the 2008 outdoor trial on this page, in which three giant puffballs grew."
+    },
+    "hussain-2023-calvatia/wild-food": {
+      "note": "One of the authors named the specimens with a guide to the plants of Pakistan, and no microscope or DNA check is reported, so another puffball cannot be ruled out."
+    },
+    "li-2011-calvatia/skin": {
+      "note": "Another paper on this page describes a very small sterile base, so expect little or none; the weight share was measured on one ripe, dry specimen."
+    },
+    "krakhmalnyi-2023-calvatia/look": {
+      "note": "Another paper on this page says there is no sterile base at all."
+    }
+  },
+  "notes": [
+    "METHOD: this review read the current sources, verify and citation files, and checked the quotes that matter against the text copies of gryndler-2008, li-2011, coetzee-2009, krakhmalnyi-2023, hussain-2023, shi-2024, the Swiss, Austrian and Wisconsin documents, and the CCBAS 2024 spreadsheet. Nothing was rejected.",
+    "MISMATCHES: coetzee-2009-calvatia (2), datcp-2026-calvatia (2), krakhmalnyi-2023-calvatia/family and li-2011-calvatia (edible-white, ripe-inside) were reworded after the blind reading. The current wording of all seven is supported by the quotes. They need the fresh reading before they count.",
+    "gryndler-2008, MATERIAL AND BASIS: Table 1 is headed 'fruitbody collected on September 1, 2007'. Page 235 says dried fungal tissue was analysed and page 237 speaks of 'fruitbody dry biomass', so dry weight is printed and not inferred. One fruiting body, no replicate and no spread. Nitrogen is blank for the fruiting body, so no protein can be derived.",
+    "gryndler-2008, RIPENESS: not stated. Page 237 says the last two mushrooms 'appeared on August 29 and September 1, 2007', and the table gives September 1 as the collection date. If it is the one that appeared that day it was probably young, but the paper does not say which one was analysed or what its inside looked like. Do not show this inference.",
+    "gryndler-2008, METALS AS safety_note: filed properly. fields.json has no composition key for mercury, cadmium, lead, arsenic or selenium, the paper itself raises mercury as a concern for eating, and each fact has its own row to check. Selenium is also a nutrient; it stays here because the authors name it among the accumulated elements and there is no key for it. Zinc is in the minerals set because it has a key. Copper (24.9 mg/kg) and silver (4.92 mg/kg) are in the table but not recorded.",
+    "gryndler-2008, FRUIT AGAINST SOIL A: mercury 6.36 against 0.34 mg/kg, selenium 8.6 against 0.4, silver 4.92 against 0.08; copper (24.9 against 18.8) and zinc (157 against 103) only slightly higher. Lead, arsenic and cadmium are lower in the mushroom than in the soil. The minerals table mixes % and mg/kg, as printed.",
+    "gryndler-2008, DID THE PLANTED STRAIN FRUIT: the three mushrooms shared one ITS sequence with features of both planted isolates. The authors suggest the two had fused in the soil and consider spread from a wild colony unlikely. The abstract says fruiting came 'after 4 years'; planting was on March 30, 2002 and the first mushroom was seen on September 9, 2006.",
+    "STRAINS: the CCBAS 2024 spreadsheet has one Calvatia row, CCBAS808, and no 866, 867 or 868; around there its numbers go from 861 to 901. The deposit is documented in the paper, so the two facts stay with a caution. Absence from the list does not prove that the strains are lost. The CGMCC page tried by the lead returned 'not found'.",
+    "SWITZERLAND, KEPT AS APPROVAL: as for blv-2025/listed in coprinus-comatus. The office lists the species under 'Speisepilze, die in den Verkehr gebracht werden können' and calls such mushrooms 'grundsätzlich als Lebensmittel verkehrsfähig', which is a positive statement about food use. Against this: it is an information letter, Swiss law has allowed all safe foods by default since 2017, and the seller must check and document that the product may be sold.",
+    "SWITZERLAND, LADDER: marked false because the listing covers the fresh mushroom and not a protein food, and the page prints this step as 'Cleared as a protein food'. The same kind of national list counts in full for coprinus-comatus, stropharia-rugosoannulata, cyclocybe-aegerita and laetiporus-sulphureus. The lead or owner should settle one rule for all of them.",
+    "AUSTRIA AND WISCONSIN, regulatory_note: right. The Austrian code names and describes edible mushrooms, and says that unlisted ones may also be sold if they are safe and not novel, so being on the list is not a clearance. Wisconsin is state guidance for shops buying wild mushrooms, tied to the forager's credentials and purchase records.",
+    "DISAGREEMENT, heavy metals: the Austrian list marks some species for strong uptake of metals (Agaricus arvensis for mercury) but has no remark for the giant puffball, while gryndler-2008 says its mercury should be monitored. An empty remark is not a finding of safety. Both stay.",
+    "DISAGREEMENT, sterile base: li-2011 says there is none; krakhmalnyi-2023 says 'rudimentary subgleba'. The difference is small and may be one of wording. Both stay, each with a caution. A 3D model should show no distinct base.",
+    "coetzee-2009, SCOPE: both facts are about the genus and say so. 'This one included' is fair because the sentence covers all Calvatia species, and li-2011 and the Swiss list say the same of this species. The review cites older books for it. The stomach upsets are reported for 'certain Calvatia species', without confirmation. The review also suggests that breathing in very large amounts of spores might cause symptoms in sensitive people; that is an expectation, not a finding for this species, and is not recorded.",
+    "coetzee-2009 and gryndler-2008 do not conflict: the first speaks of controlled environments, the second of an orchard.",
+    "hussain-2023, IDENTIFICATION: the methods say the corresponding author identified the vouchers 'according to Flora of Pakistan', and the results say W.H. did; this is the same person, Wahid Hussain. The voucher is M.T.224.GPGC.PCR. Names were standardised with Index Fungorum, which checks the name and not the specimen. The table prints the family as Agaricaceae, not Lycoperdaceae. The fact stays because it reports what the paper says. Only the Turis gather mushrooms; Hazaras and Khushis also use this one. The paper cites a retracted article, but is not itself retracted.",
+    "li-2011, DATES: the paper says the mushroom was spotted on 12 October 2011 and picked on 15 December 2010, which cannot both be right; it was published in September 2011. No date is recorded here, and the sizes and weights are not affected. The 298.4 g is the weight of a ripe, air-dried mushroom full of spores, not of an edible one.",
+    "PROTEIN: no value is recorded, and that is right. coetzee-2009 repeats 27.3% for the mushroom (Agrahar-Murugkar and Subbulakshmi 2005) and 13.69% and 17.5% for growth on brewery by-products (Shannon and Stevenson 1975), all with factor 6.25, which it says may be too high. The original papers were not read.",
+    "LADDER: composition has proof, but only for minerals in one mushroom; no protein, fat, fibre or amino acid value is on file. Tested has no proof. Approved is limited: the Swiss list covers the plain mushroom. On sale has no proof; the Swiss, Austrian and Wisconsin texts allow or describe sale but show no product.",
+    "SWITZERLAND, LADDER, SETTLED 2027-01-01: one rule for all species, a national list that names the species counts in full. The \"ladder\": false on blv-2025-calvatia/listed was removed; this replaces the note above that explains it."
+  ]
+}

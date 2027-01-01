@@ -1,0 +1,34 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10051598/fullTextXML",
+  "sets": {},
+  "facts": {
+    "du-2023-lingzhi/accepted-name": {
+      "found": true,
+      "value": "Ganoderma sichuanense is the correct name for the Ganoderma species widely cultivated in China (lingzhi).",
+      "record": {
+        "authority": "J.D. Zhao & X.Q. Zhang"
+      },
+      "quote": "the correct name for widely cultivated Ganoderma species in China was confirmed as G. sichuanense, and G. lingzhi should be a later synonym.",
+      "agrees": true
+    },
+    "du-2023-lingzhi/synonym": {
+      "found": true,
+      "value": "Ganoderma lingzhi S.H. Wu, Y. Cao & Y.C. Dai (2012), listed as a synonym of G. sichuanense.",
+      "quote": "Syn. Ganoderma lingzhi S.H. Wu, Y. Cao & Y.C. Dai, Fungal Divers. 56 (1): 54 (2012)",
+      "agrees": true
+    },
+    "du-2023-lingzhi/misused-name": {
+      "found": true,
+      "value": "Ganoderma lucidum, a name mistakenly applied to cultivated Chinese lingzhi for a long time; not a true synonym.",
+      "quote": "which has commonly been misidentified as Ganoderma lucidum for a long period of time. … G. lucidum is a name mistakenly applied to the widely cultivated Ganoderma species in China",
+      "agrees": true
+    },
+    "du-2023-lingzhi/common-name": {
+      "found": true,
+      "value": "Lingzhi",
+      "quote": "the scientific binomial for Lingzhi is G. sichuanense",
+      "agrees": true
+    }
+  }
+}

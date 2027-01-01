@@ -1,0 +1,19 @@
+{
+  "id": "iucn-76267712",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": false
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Year differs: the record says 2020, Crossref for the DOI gives issued 2019-03-29 (type dataset). The citation printed on the redlist.info page reads 'Brandrud, T.-E. 2020. Tricholoma matsutake (errata version published in 2022). The IUCN Red List of Threatened Species 2020: e.T76267712A223017164', which agrees with the record; 2019-03-29 is the assessment date shown on that page. The record follows the printed citation.",
+    "Title and author: Crossref's title is 'Tricholoma matsutake: Brandrud, T.-E.' and its author is 'IUCN'. The record's title is the page's printed citation. Assessor on the page is Tor-Erik Brandrud, so first_author is marked true.",
+    "DOI resolves in Crossref (10.2305/iucn.uk.2020-3.rlts.t76267712a223017164.en, primary URL https://www.iucnredlist.org/species/76267712/223017164). iucnredlist.org was not opened; the same text was read at redlist.info/iucn/species_view/307044 (status Published, category VU, criteria A2cde+3cde+4cde, assessment date 2019-03-29, reviewer Anders Dahlberg).",
+    "No update-to, updated-by or updates filter hit in Crossref. The 2022 errata version is named in the citation; this is a new version of the assessment, not a retraction. Whether the values cited come from the original or the errata version was not checked.",
+    "Marked peer_reviewed false: it is an assessment database entry. It does name an assessor and a reviewer."
+  ]
+}

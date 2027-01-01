@@ -1,0 +1,285 @@
+{
+ "source": {
+  "id": "frida-1100-chanterelle",
+  "kind": "regulatory",
+  "authors": "DTU National Food Institute, Technical University of Denmark",
+  "year": 2027,
+  "title": "Kantarel, rå (Chanterelle, raw), food 1100",
+  "venue": "Den Danske Fødevaredatabase (Frida), read 2027-01-01",
+  "doi": null,
+  "url": "https://fcdb.fooddata.dk/food/11/1100/professional",
+  "access": "full_text",
+  "read_at": "https://fcdb.fooddata.dk/food/11/1100/professional (opens only in a browser: choose necessary cookies, search for Kantarel, pick \"Kantarel, rå\", then the professional view, and open every section)",
+  "funding": null
+ },
+ "sets": [
+  {
+   "id": "frida-1100-chanterelle/raw",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "fresh_weight",
+   "locator": "Professional view, per 100 g: macronutrients, vitamins, minerals, sugars; factor under \"Faktorer m.m.\"",
+   "record": {
+    "strain_or_product": "raw chanterelles, Cantharellus cibarius; 8 samples bought on the Danish market, 2018-2019",
+    "protein_method": "calculated from nitrogen",
+    "nitrogen_factor": "6.25"
+   },
+   "rows": [
+    {
+     "key": "energy",
+     "value": 27.0,
+     "unit": "kcal/100 g",
+     "quote": "Energi (kcal) | 27 kcal"
+    },
+    {
+     "key": "moisture",
+     "value": 91.1,
+     "unit": "g/100 g",
+     "quote": "Vand | 91,1 g"
+    },
+    {
+     "key": "protein",
+     "value": 2.0,
+     "unit": "g/100 g",
+     "quote": "Protein | 2 g"
+    },
+    {
+     "key": "fat",
+     "value": 0.6,
+     "unit": "g/100 g",
+     "quote": "Fedt | 0,6 g"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 1.8,
+     "unit": "g/100 g",
+     "quote": "Tilgængelig kulhydrat | 1,8 g"
+    },
+    {
+     "key": "sugars",
+     "value": 0.525,
+     "unit": "g/100 g",
+     "quote": "Sum sukkerarter | 0,525 g"
+    },
+    {
+     "key": "fibre",
+     "value": 3.5,
+     "unit": "g/100 g",
+     "quote": "Kostfibre | 3,5 g"
+    },
+    {
+     "key": "ash",
+     "value": 1.1,
+     "unit": "g/100 g",
+     "quote": "Aske | 1,1 g"
+    },
+    {
+     "key": "potassium",
+     "value": 501.25,
+     "unit": "mg/100 g",
+     "quote": "Kalium | 501,25 mg"
+    },
+    {
+     "key": "phosphorus",
+     "value": 54.375,
+     "unit": "mg/100 g",
+     "quote": "Fosfor | 54,375 mg"
+    },
+    {
+     "key": "calcium",
+     "value": 3.862,
+     "unit": "mg/100 g",
+     "quote": "Calcium | 3,862 mg"
+    },
+    {
+     "key": "magnesium",
+     "value": 10.825,
+     "unit": "mg/100 g",
+     "quote": "Magnesium | 10,825 mg"
+    },
+    {
+     "key": "iron",
+     "value": 0.939,
+     "unit": "mg/100 g",
+     "quote": "Jern | 0,939 mg"
+    },
+    {
+     "key": "zinc",
+     "value": 0.945,
+     "unit": "mg/100 g",
+     "quote": "Zink | 0,945 mg"
+    },
+    {
+     "key": "vitamin_d2",
+     "value": 7.737,
+     "unit": "µg/100 g",
+     "quote": "- heraf D2-vitamin | 7,737 µg"
+    },
+    {
+     "key": "riboflavin",
+     "value": 0.276,
+     "unit": "mg/100 g",
+     "quote": "Riboflavin (B2-vitamin) | 0,276 mg"
+    },
+    {
+     "key": "niacin",
+     "value": 4.049,
+     "unit": "mg/100 g",
+     "quote": "- heraf Niacin | 4,049 mg"
+    },
+    {
+     "key": "folate",
+     "value": 9.696,
+     "unit": "µg/100 g",
+     "quote": "Folat | 9,696 µg"
+    }
+   ]
+  },
+  {
+   "id": "frida-1100-chanterelle/raw-amino-acids",
+   "kind": "amino_acids",
+   "material": "fruiting_body",
+   "basis": "fresh_weight",
+   "locator": "Professional view, section \"Aminosyrer og Nitrogen\", per 100 g",
+   "record": {
+    "strain_or_product": "raw chanterelles, Cantharellus cibarius; 8 samples bought on the Danish market, 2018-2019",
+    "hydrolysis_method": "not stated"
+   },
+   "rows": [
+    {
+     "key": "isoleucine",
+     "value": 53.013,
+     "unit": "mg/100 g",
+     "quote": "Isoleucin | 53,013 mg"
+    },
+    {
+     "key": "leucine",
+     "value": 87.913,
+     "unit": "mg/100 g",
+     "quote": "Leucin | 87,913 mg"
+    },
+    {
+     "key": "lysine",
+     "value": 62.387,
+     "unit": "mg/100 g",
+     "quote": "Lysin | 62,387 mg"
+    },
+    {
+     "key": "cysteine",
+     "value": 7.75,
+     "unit": "mg/100 g",
+     "quote": "Cystin | 7,75 mg"
+    },
+    {
+     "key": "phenylalanine",
+     "value": 51.675,
+     "unit": "mg/100 g",
+     "quote": "Phenylalanin | 51,675 mg"
+    },
+    {
+     "key": "tyrosine",
+     "value": 35.462,
+     "unit": "mg/100 g",
+     "quote": "Tyrosin | 35,462 mg"
+    },
+    {
+     "key": "threonine",
+     "value": 65.4,
+     "unit": "mg/100 g",
+     "quote": "Threonin | 65,4 mg"
+    },
+    {
+     "key": "tryptophan",
+     "value": 22.175,
+     "unit": "mg/100 g",
+     "quote": "Tryptofan | 22,175 mg"
+    },
+    {
+     "key": "valine",
+     "value": 61.438,
+     "unit": "mg/100 g",
+     "quote": "Valin | 61,438 mg"
+    },
+    {
+     "key": "arginine",
+     "value": 128.0,
+     "unit": "mg/100 g",
+     "quote": "Arginin | 128 mg"
+    },
+    {
+     "key": "histidine",
+     "value": 36.0,
+     "unit": "mg/100 g",
+     "quote": "Histidin | 36 mg"
+    },
+    {
+     "key": "alanine",
+     "value": 81.375,
+     "unit": "mg/100 g",
+     "quote": "Alanin | 81,375 mg"
+    },
+    {
+     "key": "aspartic_acid",
+     "value": 110.05,
+     "unit": "mg/100 g",
+     "quote": "Asparaginsyre | 110,05 mg"
+    },
+    {
+     "key": "glutamic_acid",
+     "value": 120.9,
+     "unit": "mg/100 g",
+     "quote": "Glutaminsyre | 120,9 mg"
+    },
+    {
+     "key": "glycine",
+     "value": 57.4,
+     "unit": "mg/100 g",
+     "quote": "Glycin | 57,4 mg"
+    },
+    {
+     "key": "proline",
+     "value": 56.65,
+     "unit": "mg/100 g",
+     "quote": "Prolin | 56,65 mg"
+    },
+    {
+     "key": "serine",
+     "value": 66.763,
+     "unit": "mg/100 g",
+     "quote": "Serin | 66,763 mg"
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "rejected": [
+  {
+   "what": "Cadmium, lead and mercury",
+   "why": "They rest on a 1993 report about canned mushrooms, so they are not raw chanterelles."
+  },
+  {
+   "what": "Sodium, 0.288 mg",
+   "why": "Five of the 8 samples were below the limit and were counted as 0."
+  },
+  {
+   "what": "Saturated fat, 0.1 g",
+   "why": "Borrowed from the Swiss food database, not measured in these samples."
+  },
+  {
+   "what": "Methionine, 0 mg",
+   "why": "Not a real zero: the detail page shows no value for any of the 8 measurements and a maximum of 24 mg."
+  },
+  {
+   "what": "Sum of essential amino acids, 440 mg",
+   "why": "Calculated with methionine counted as 0."
+  },
+  {
+   "what": "Vitamin B12 and cholesterol, both 0",
+   "why": "Entered as assumed zeros (reference 1655), not measured."
+  },
+  {
+   "what": "Protein from amino acids, 0.9 g",
+   "why": "There is no key for it, and it counts methionine as 0. It matters for a caution on the protein value."
+  }
+ ]
+}

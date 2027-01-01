@@ -1,0 +1,99 @@
+{
+ "source": {
+  "id": "fraile-fabero-2021",
+  "kind": "journal",
+  "authors": "Fraile-Fabero R, Ozcariz-Fermoselle MV, Oria-de-Rueda-Salgueiro JA, Garcia-Recio V, Cordoba-Diaz D, Jiménez-López MP, Girbés-Juan T",
+  "year": 2021,
+  "title": "Differences in Antioxidants, Polyphenols, Protein Digestibility and Nutritional Profile between Ganoderma lingzhi from Industrial Crops in Asia and Ganoderma lucidum from Cultivation and Iberian Origin",
+  "venue": "Foods 10:1750",
+  "doi": "10.3390/foods10081750",
+  "url": "https://doi.org/10.3390/foods10081750",
+  "access": "full_text",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8394434/",
+  "funding": "Junta de Castilla y León (GR106 and Consejería de Sanidad); UVa-GIR"
+ },
+ "sets": [
+  {
+   "id": "fraile-fabero-2021/composition",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 2, column G. lingzhi; caption of Table 4",
+   "record": {
+    "strain_or_product": "Ganoderma lingzhi (GZ), farmed in Shenzhen, China, species checked by DNA",
+    "protein_method": "Kjeldahl",
+    "nitrogen_factor": "4.38"
+   },
+   "rows": [
+    {
+     "key": "fibre",
+     "value": 76.81,
+     "unit": "%",
+     "sd": 3.46,
+     "quote": "Dietary fibre (%) | 76.81 ± 3.46 a | 69.35 ± 3.12 b"
+    },
+    {
+     "key": "protein",
+     "value": 7.47,
+     "unit": "%",
+     "sd": 0.22,
+     "quote": "Protein × 4.381 (%) | 7.47 ± 0.22 a | 11.70 ± 0.35 b"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 9.88,
+     "unit": "%",
+     "sd": 1.04,
+     "quote": "Carbohydrates (%) | 9.88 ± 1.04 a | 11.02 ± 1.16 a"
+    },
+    {
+     "key": "sugars",
+     "value": null,
+     "text": "<1.00",
+     "unit": "%",
+     "quote": "Total sugars (%) | <1.00 * | <1.00 *"
+    },
+    {
+     "key": "ash",
+     "value": 1.21,
+     "unit": "%",
+     "sd": 0.06,
+     "quote": "Ash (%) | 1.21 ± 0.06 a | 2.31 ± 0.12 b"
+    },
+    {
+     "key": "fat",
+     "value": 1.44,
+     "unit": "%",
+     "sd": 0.1,
+     "quote": "Total Gross Fat (%) | 1.44 ± 0.10 a | 1.26 ± 0.09 a"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "fraile-fabero-2021/resistant-protein",
+   "field": "safety_note",
+   "value": "In a test with artificial stomach fluid, a small protein (12 kDa) in this mushroom resisted digestion; the authors note that proteins like this may cause allergies",
+   "record": {
+    "material": "fruiting_body"
+   },
+   "quote": "GZ digestion has a very abundant 12 kDa resistant protein. … It is accepted that pepsin-resistant proteins may have allergenic effects",
+   "locator": "Discussion"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Table 2, column G. lucidum",
+   "why": "True Ganoderma lucidum from Madrid, a different species"
+  },
+  {
+   "what": "Sodium, 0.0050",
+   "why": "The table prints mg per 100 g, the text gives the same difference in g per 100 g, so the unit is uncertain"
+  },
+  {
+   "what": "Protein digestibility",
+   "why": "Shown only as bands on a gel; no number is given"
+  }
+ ]
+}

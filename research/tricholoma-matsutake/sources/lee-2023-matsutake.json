@@ -1,0 +1,37 @@
+{
+ "source": {
+  "id": "lee-2023-matsutake",
+  "kind": "journal",
+  "authors": "Lee HY, Cho KM, Joo OS",
+  "year": 2023,
+  "title": "Bioconversion of nutrient and phytoestrogen constituents during the solid-state fermentation of soybeans by mycelia of Tricholoma matsutake",
+  "venue": "Korean Journal of Food Preservation 30(6): 1012–1028",
+  "doi": "10.11002/kjfp.2023.30.6.1012",
+  "url": "https://doi.org/10.11002/kjfp.2023.30.6.1012",
+  "access": "full_text",
+  "read_at": "https://www.ekosfop.or.kr/journal/kjfp/kjfp-30-6/pdf/kjfp-30-6-1012.pdf",
+  "funding": "National Research Foundation of Korea"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "lee-2023-matsutake/soybeans",
+   "field": "analogue_study",
+   "value": "Cooked soybeans fermented with matsutake mycelium",
+   "record": {
+    "product_type": "fermented soybeans",
+    "form_used": "liquid mycelium starter",
+    "inclusion_level": "5% (v/w) starter on the soybeans",
+    "main_result": "Free amino acids rose from 9.5 to 80.49 mg/g in 12 days"
+   },
+   "quote": "121℃에서 15분간 살균 처리한 콩에 5%(v/w) 접종하여 살\n균된 스푼으로 고루 혼합하여 25℃에서 정치시켜 0, 3, 6, \n9 및 12일간 발효하였다. … Sum of amino acids 9.5 9.93 29.15 48.8 80.49",
+   "locator": "Section 2.2; Table 2, last rows"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Isoflavones, antioxidant and enzyme inhibition results",
+   "why": "Health claims are out of scope"
+  }
+ ]
+}

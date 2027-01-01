@@ -1,0 +1,66 @@
+{
+ "source": {
+  "id": "schlumpberger-2024",
+  "kind": "journal",
+  "authors": "Schlumpberger P, Steinhaus M",
+  "year": 2024,
+  "title": "Identification of Bis(methylsulfanyl)methane and Furan-2(5H)-one as Volatile Marker Compounds for the Differentiation of the White Truffle Species Tuber magnatum and Tuber borchii",
+  "venue": "Journal of Agricultural and Food Chemistry 72(17):10023-10030",
+  "doi": "10.1021/acs.jafc.4c00714",
+  "url": "https://doi.org/10.1021/acs.jafc.4c00714",
+  "access": "full_text",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11066859/",
+  "funding": "German Federal Ministry of Food and Agriculture, innovation support programme (grant no. 2816504314)"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "schlumpberger-2024/marker",
+   "field": "aroma_compound",
+   "value": "Furan-2(5H)-one marks this species: 1490 to 5010 μg/kg in six samples of confirmed identity, against 137 to 487 μg/kg in Tuber magnatum",
+   "record": {
+    "material": "fruiting body, shock-frozen",
+    "method": "GC-MS with isotopically substituted internal standards"
+   },
+   "quote": "Whereas the values in the T. borchii samples ranged from 1490 ± 80 to 5010 ± 160 μg/kg, the values in the T. magnatum samples ranged only from 137 ± 23 to 487 ± 25 μg/kg",
+   "locator": "Verification of the Marker Compounds by Exact Quantitation"
+  },
+  {
+   "id": "schlumpberger-2024/no-magnatum-marker",
+   "field": "aroma_compound",
+   "value": "Bis(methylsulfanyl)methane, found in Tuber magnatum, was not detectable in six samples of this species",
+   "record": {
+    "material": "fruiting body, shock-frozen",
+    "method": "GC-MS with isotopically substituted internal standards"
+   },
+   "quote": "By contrast, bis(methylsulfanyl)methane was undetectable in the six confirmed T. borchii samples.",
+   "locator": "Verification of the Marker Compounds by Exact Quantitation"
+  },
+  {
+   "id": "schlumpberger-2024/common-name",
+   "field": "common_name",
+   "value": "Bianchetto truffle",
+   "record": {},
+   "quote": "Tuber borchii Vittad., previously named Tuber albidum, yielding the Bianchetto truffle.",
+   "locator": "Introduction, first paragraph"
+  },
+  {
+   "id": "schlumpberger-2024/older-name",
+   "field": "synonym",
+   "value": "Tuber albidum",
+   "record": {},
+   "quote": "Tuber borchii Vittad., previously named Tuber albidum, yielding the Bianchetto truffle.",
+   "locator": "Introduction, first paragraph"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "bis(methylsulfanyl)methane 237 to 4360 μg/kg",
+   "why": "Measured in Tuber magnatum, another species"
+  },
+  {
+   "what": "Typical size 2–3 cm",
+   "why": "Repeated from another work"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "source": {
+  "id": "zhang-2024-matsutake",
+  "kind": "journal",
+  "authors": "Zhang F, Lu B, He X, Yu F",
+  "year": 2024,
+  "title": "Flavor Variations in Precious Tricholoma matsutake under Different Drying Processes as Detected with HS-SPME-GC-MS",
+  "venue": "Foods 13(13): 2123",
+  "doi": "10.3390/foods13132123",
+  "url": "https://doi.org/10.3390/foods13132123",
+  "access": "full_text",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11241261/",
+  "funding": "Yunnan Key Project of Science and Technology; Postdoctoral Directional Training Foundation of Yunnan Province; Postdoctoral Research Funding Projects of Yunnan Province"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "zhang-2024-matsutake/octenol-drying",
+   "field": "aroma_compound",
+   "value": "Drying lowers the share of 1-octen-3-ol: 68.67% of the volatile compounds detected in fresh mushrooms, 31.41% after freeze-drying and 0.77% after hot-air drying",
+   "record": {
+    "material": "fruiting_body",
+    "method": "headspace microextraction, gas chromatography and mass spectrometry, share of peak area"
+   },
+   "quote": "14 | 3391-86-4 | 1-Octen-3-ol | C8H16O | 128.2 | 8.79 | 31.41 | 0.77 | 68.67 |",
+   "locator": "Table 1, row 14 (columns VFD, HAD, FRESH)"
+  },
+  {
+   "id": "zhang-2024-matsutake/cinnamate-drying",
+   "field": "aroma_compound",
+   "value": "Drying raises the share of methyl cinnamate: 2.07% of the volatile compounds detected in fresh mushrooms, 19.93% after freeze-drying and 52.76% after hot-air drying",
+   "record": {
+    "material": "fruiting_body",
+    "method": "headspace microextraction, gas chromatography and mass spectrometry, share of peak area"
+   },
+   "quote": "31 | 103-26-4 | Methyl cinnamate | C10H10O2 | 162.2 | 22.45 | 19.93 | 52.76 | 2.07 |",
+   "locator": "Table 1, row 31 (columns VFD, HAD, FRESH)"
+  }
+ ],
+ "rejected": []
+}

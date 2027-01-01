@@ -1,0 +1,22 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6055023/fullTextXML",
+  "sets": {},
+  "facts": {
+    "loyd-2018/products-dna": {
+      "found": true,
+      "value": "Manufactured reishi products labelled G. lucidum (capsules, powders, tablet, coffee, tea): 93% of those sequenced were identified as G. lingzhi, none contained G. lucidum sensu stricto, and other Ganoderma species were also present.",
+      "record": {
+        "material": "twenty manufactured reishi products"
+      },
+      "quote": "None of the manufactured products tested contained G. lucidum sensu stricto, and it was detected in only one GYO kit. G. lingzhi was detected in most products, but other Ganoderma species were also present",
+      "agrees": true
+    },
+    "loyd-2018/common-name": {
+      "found": true,
+      "value": "Reishi (and lingzhi), names the authors say should properly go with G. lingzhi.",
+      "quote": "G. lingzhi is likely the species that should properly be associated with the common names “reishi” and “lingzhi,” used in Chinese medicine",
+      "agrees": true
+    }
+  }
+}

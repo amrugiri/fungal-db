@@ -1,0 +1,107 @@
+{
+  "rejected": {
+    "chiappetta-2026/fresh-aroma-flavour#aroma": "The scale is unclear: the methods describe a 9-point scale for aroma and flavour, but the note under the table says 1 to 5, so the same score could mean two different strengths.",
+    "chiappetta-2026/fresh-aroma-flavour#flavour": "The scale is unclear: the methods describe a 9-point scale for aroma and flavour, but the note under the table says 1 to 5, so the same score could mean two different strengths.",
+    "chiappetta-2026/rice-28d-aroma-flavour#aroma": "The scale is unclear: the methods describe a 9-point scale for aroma and flavour, but the note under the table says 1 to 5, so the same score could mean two different strengths.",
+    "chiappetta-2026/rice-28d-aroma-flavour#flavour": "The scale is unclear: the methods describe a 9-point scale for aroma and flavour, but the note under the table says 1 to 5, so the same score could mean two different strengths.",
+    "chiappetta-2026/vacuum-28d-aroma-flavour#aroma": "The scale is unclear: the methods describe a 9-point scale for aroma and flavour, but the note under the table says 1 to 5, so the same score could mean two different strengths.",
+    "chiappetta-2026/vacuum-28d-aroma-flavour#flavour": "The scale is unclear: the methods describe a 9-point scale for aroma and flavour, but the note under the table says 1 to 5, so the same score could mean two different strengths."
+  },
+  "cautions": {
+    "shah-2020-truffle/fatty-acids": {
+      "note": "This is the sum of the fatty acids found, not a full measure of fat, and it is given per gram of dried truffle. It says nothing about protein.",
+      "ladder": false
+    },
+    "chiappetta-2026/firmness-fresh": {
+      "note": "The force needed to push a 4 mm probe 5 mm into a raw truffle, so it does not show how the truffle feels when chewed. Compare it only with the other truffles in this study."
+    },
+    "chiappetta-2026/firmness-rice-28d": {
+      "note": "The force needed to push a 4 mm probe 5 mm into a raw truffle, so it does not show how the truffle feels when chewed. The gap between rice and vacuum packs on day 28 is about as large as the spread of the results."
+    },
+    "chiappetta-2026/firmness-vacuum-28d": {
+      "note": "The force needed to push a 4 mm probe 5 mm into a raw truffle, so it does not show how the truffle feels when chewed. The gap between rice and vacuum packs on day 28 is about as large as the spread of the results."
+    },
+    "chiappetta-2026/fresh-texture-score": {
+      "note": "Six judges pressed the raw truffle between their fingers; nobody chewed it for this score. A higher score means harder, and the paper gives the lowest score as 1 in one place and 0 in another."
+    },
+    "chiappetta-2026/rice-28d-texture-score": {
+      "note": "Six judges pressed the raw truffle between their fingers; nobody chewed it for this score. The authors call truffles unmarketable when aroma, flavour and texture scores are close to 5 or lower; this texture score is 5.1."
+    },
+    "chiappetta-2026/vacuum-28d-texture-score": {
+      "note": "Six judges pressed the raw truffle between their fingers; nobody chewed it for this score. A higher score means harder, and the paper gives the lowest score as 1 in one place and 0 in another."
+    },
+    "chiappetta-2026/fresh-aroma-flavour": {
+      "note": "All three kinds of truffle in this study got the top overall mark when fresh, so it does not show that this one is better. Only six judges took part."
+    },
+    "chiappetta-2026/rice-28d-aroma-flavour": {
+      "note": "An overall mark from six judges for raw truffle after four weeks in the cold. It does not show that truffles kept this long are safe to eat."
+    },
+    "chiappetta-2026/vacuum-28d-aroma-flavour": {
+      "note": "An overall mark from six judges for raw truffle after four weeks in the cold. It does not show that truffles kept this long are safe to eat."
+    },
+    "chiappetta-2026/smell": {
+      "note": "This is the authors' own description, not the result of a tasting panel."
+    },
+    "leonardi-2021-tuber/smell-taste": {
+      "note": "This is the authors' own description, not the result of a tasting panel."
+    },
+    "schlumpberger-2024/marker": {
+      "note": "The paper uses this compound to tell two white truffles apart. It did not test whether people can smell it in the truffle."
+    },
+    "schlumpberger-2024/no-magnatum-marker": {
+      "note": "Not detectable does not mean zero: the authors say up to about 56 μg/kg could have gone unseen."
+    },
+    "schlumpberger-2024/older-name": {
+      "note": "Do not rely on this older name alone: a 2021 study of truffle names says it has been used for several whitish truffles."
+    },
+    "vahdatzadeh-2015/bacteria": {
+      "note": "This comes from a review that reports an earlier experiment, and it covers only one group of smell compounds, not the whole smell."
+    },
+    "vahdatzadeh-2018/methionine": {
+      "note": "This is mycelium grown in a laboratory, not the truffle. Fourteen people smelled it and nobody tasted it."
+    },
+    "vahdatzadeh-2018/strains": {
+      "note": "This is mycelium grown in a laboratory, not the truffle. Fourteen people smelled it and nobody tasted it."
+    },
+    "chen-2023-tuber/liquid-culture": {
+      "note": "A small flask trial that took 28 days and used 80 g of sugar per litre. The study was mainly about polysaccharides, and no food was made."
+    },
+    "chen-2023-tuber/strain": {
+      "note": "The supplier sells this strain for laboratory research only, not for food."
+    },
+    "atcc-mya-1019/strain": {
+      "note": "The supplier says this strain is not for people or animals to eat."
+    },
+    "ori-2023/yield": {
+      "note": "This is one small plantation in decline, in an area where this truffle does not grow naturally, so do not take it as a normal harvest."
+    },
+    "italy-1985-law752/fresh": {
+      "note": "This is a general Italian list for fresh truffles, not a permit for a product. This entry does not cover mycelium or extracts."
+    },
+    "tartufi-e-sapori-bianchetto/whole": {
+      "note": "This is a seasoning for dishes such as pasta, not a protein food. It has added flavourings, so its taste is not that of the truffle alone.",
+      "ladder": false
+    },
+    "blv-2025/listed": {
+      "note": "This is a general list for the mushroom itself, not a permit for a product; extracts, isolates and biomass may still need approval as novel foods."
+    }
+  },
+  "notes": [
+    "SCALE, chiappetta-2026 Table 9: the methods (p. 235) give a 9-point scale for texture, aroma and flavour (aroma 9 = fully typical, 5 = moderate, 0 = none; flavour 9 to 1). The table footnote gives 1 to 5 for aroma and flavour. The footnote is probably right: the results text ties 'fully typical' to an aroma of 5.0 in T. mesentericum. But that is our inference, the results text does not settle flavour, and the limit for sale ('close to or lower than 5') only makes sense on nine points. Aroma and flavour are rejected in all three sets. If the authors confirm the footnote, they can return.",
+    "SCALE, what stays from Table 9: global judgement has one printed scale (1 to 5, with words), though the methods do not describe how it was scored. Texture has the same words at 3, 5, 7 and 9 in both places; only the bottom differs (0 or 1). The record of the three sets now gives the words for the global judgement only.",
+    "SHELF LIFE, chiappetta-2026: the paper sets a limit for sale at scores close to or below 5, yet says no truffle was unacceptable at day 28. Total bacterial counts for T. borchii at day 28 were about 1.2e8 CFU/g under vacuum and 2.7e9 under rice. The paper therefore does not support a 28-day shelf life as a safety claim.",
+    "FIRMNESS, chiappetta-2026 Table 2: kept in N. The table header, the results text and the definition (maximum force) all say N; only one sentence in the methods says N/mm. The day 0 mean is 21.67 in both rows but the SD is 0.56 (rice) and 1.64 (vacuum), unexplained; the set uses the rice row. The printed losses (34.98% and 30.64%) fit the means. The letters are printed along each row, so they do not test rice against vacuum.",
+    "IDENTITY, chiappetta-2026: morphology plus ITS, 98.63% similar to GenBank for T. borchii. The paper does not say which of the two proposed cryptic species it had. Spore length and width look swapped in the text and in the Figure 3 caption, and were rightly left out.",
+    "FAT, shah-2020-truffle: basis is sound ('mg/g, dwb'). Kept under 'fat' because the record names it as a sum of fatty acids. Ladder set to false: one fatty acid total is not proof of useful nutrition data for a protein food. The paper contrasts its oleic-rich profile with linoleic-rich T. borchii from China (Tang et al. 2011).",
+    "PROTEIN, tejedor-calvo-2020: agree with leaving out 13.41 g/100 g. The truffles were lyophilised, but Table 2 says only 'w/w', and no residual water is given. 'dw' is printed in the introduction for another work, not for these results. The Bradford dye test against bovine albumin is also not comparable with nitrogen-based protein. The text says 13% is similar to an earlier report (Saltarelli et al. 2008), which should be obtained. The same reason covers carbohydrate, beta-glucan, chitin and ergosterol.",
+    "NAME: schlumpberger-2024, the Italian law and the shop label treat T. albidum as the same truffle. leonardi-2021-tuber says T. albidum Picco (1788) may be an earlier synonym but is unavailable because of T. albidum Fr. (1823), a different species, and has been applied to T. maculatum, T. rapiodorum, T. dryophilum, T. puberulum and others. Kept as a synonym in use, with a caution.",
+    "CRYPTIC SPECIES: Bonuso et al. 2010, cited by leonardi-2021-tuber and ori-2023, proposed two species within Italian T. borchii. The epitype is haplotype 1 and the ori-2023 plantation is clade 1. The other food and aroma sources do not say which they had. No fact on the page records this; it would be worth adding from the 2010 paper.",
+    "DISAGREEMENT, size and spores: leonardi-2021-tuber gives truffles up to 7 cm and 1 to 4 spores per sac; chiappetta-2026 gives a few millimetres to 3-4 cm for Calabria. Different material; the typification paper is the better source for the species.",
+    "AROMA, schlumpberger-2024: the six samples came from one retailer and were confirmed by morphology, not DNA. Concentrations are for frozen material; dry or fresh basis is not stated in the fact. The paper does not discuss odour.",
+    "AROMA, vahdatzadeh-2015: the review states the bacterial origin plainly and cites its reference 14 (doi 10.1111/1462-2920.12521), which was not opened. One passage calls thiophene derivatives unique to T. borchii, another says they occur in one or two species; our fact does not claim uniqueness.",
+    "MYCELIUM: vahdatzadeh-2018 and chen-2023-tuber are correctly marked as mycelium. The smell test used 5 mM amino acids; both triangle tests were significant (p = 0.02 and 0.004). Neither paper reports protein in the mycelium.",
+    "LAW, italy-1985-law752: article 2 was opened again; the version in force dates from 9 June 1991 and item 7 reads as quoted. The act was last updated on 9 December 2026; those changes were reported to concern other articles and were not read here. The list names truffles that may be traded; it records no safety assessment.",
+    "PRODUCT, tartufi-e-sapori-bianchetto: the page prints 34 g fat and 327 kcal per 100 g, which cannot fit truffle in water and salt, so its nutrition panel looks wrong and must not be used. Its protein figure (3.4 g) was rightly not recorded.",
+    "LADDER: composition is limited (one fatty acid total). Tested has no proof. Approved has proof for the fresh truffle itself, from a national list, treated like italy-1995-dpr376 in cyclocybe-aegerita. On sale is limited: a preserved seasoning."
+  ]
+}

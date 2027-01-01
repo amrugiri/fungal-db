@@ -1,0 +1,89 @@
+{
+ "source": {
+  "id": "gbif-2549668",
+  "kind": "taxonomy_db",
+  "authors": "GBIF Secretariat",
+  "year": 2023,
+  "title": "Ganoderma sichuanense J.D.Zhao & X.Q.Zhang, GBIF Backbone Taxonomy",
+  "venue": "GBIF species record 2549668, interpreted 2023-08-22",
+  "doi": null,
+  "url": "https://www.gbif.org/species/2549668",
+  "access": "full_text",
+  "read_at": "https://api.gbif.org/v1/species/2549668",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "gbif-2549668/name",
+   "field": "accepted_name",
+   "value": "Ganoderma sichuanense J.D.Zhao & X.Q.Zhang",
+   "record": {
+    "authority": "J.D.Zhao & X.Q.Zhang"
+   },
+   "quote": "\"scientificName\":\"Ganoderma sichuanense J.D.Zhao & X.Q.Zhang\"",
+   "locator": "Fields scientificName, authorship and taxonomicStatus"
+  },
+  {
+   "id": "gbif-2549668/kingdom",
+   "field": "lineage",
+   "value": "Fungi",
+   "record": {
+    "rank": "kingdom"
+   },
+   "quote": "\"kingdom\":\"Fungi\"",
+   "locator": "Field kingdom"
+  },
+  {
+   "id": "gbif-2549668/phylum",
+   "field": "lineage",
+   "value": "Basidiomycota",
+   "record": {
+    "rank": "phylum"
+   },
+   "quote": "\"phylum\":\"Basidiomycota\"",
+   "locator": "Field phylum"
+  },
+  {
+   "id": "gbif-2549668/class",
+   "field": "lineage",
+   "value": "Agaricomycetes",
+   "record": {
+    "rank": "class"
+   },
+   "quote": "\"class\":\"Agaricomycetes\"",
+   "locator": "Field class"
+  },
+  {
+   "id": "gbif-2549668/order",
+   "field": "lineage",
+   "value": "Polyporales",
+   "record": {
+    "rank": "order"
+   },
+   "quote": "\"order\":\"Polyporales\"",
+   "locator": "Field order"
+  },
+  {
+   "id": "gbif-2549668/family",
+   "field": "lineage",
+   "value": "Polyporaceae",
+   "record": {
+    "rank": "family"
+   },
+   "quote": "\"family\":\"Polyporaceae\"",
+   "locator": "Field family"
+  },
+  {
+   "id": "gbif-2549668/genus",
+   "field": "lineage",
+   "value": "Ganoderma",
+   "record": {
+    "rank": "genus"
+   },
+   "quote": "\"genus\":\"Ganoderma\"",
+   "locator": "Field genus"
+  }
+ ],
+ "rejected": []
+}

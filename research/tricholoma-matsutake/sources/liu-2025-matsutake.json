@@ -1,0 +1,47 @@
+{
+ "source": {
+  "id": "liu-2025-matsutake",
+  "kind": "journal",
+  "authors": "Liu J, Wang Y, Zhong Z, Yu M, Zhou X, Luo H, Xiang Y, Xu M, Yi Z, Zhu X, Liu X, Jiang N",
+  "year": 2025,
+  "title": "Selenium‐Enriched Submerged Fermentation of Tricholoma matsutake and Antioxidant and Hypoglycemic Activities of Its Mycelial Polysaccharide",
+  "venue": "Food Science & Nutrition 13(11): e71224",
+  "doi": "10.1002/fsn3.71224",
+  "url": "https://doi.org/10.1002/fsn3.71224",
+  "access": "full_text",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12641104/",
+  "funding": "Education Development Foundation of Hubei Minzu University"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "liu-2025-matsutake/tank",
+   "field": "production",
+   "value": "The mycelium can be grown in a tank: 1.36 g of dry mycelium per 100 mL after 6 days in a 50 L fermenter, with selenium added",
+   "record": {
+    "form": "mycelium",
+    "process": "submerged fermentation at 23 °C, 35 L of starch and soybean flour medium"
+   },
+   "quote": "A 35 L submerged fermentation medium was prepared and transferred to a 50 L fermenter … temperature 23°C, dissolved oxygen 20%–80%, and incubation for 6 days. … the mycelium of T. matsutake achieved a dry weight of 1.36 g/100 mL.",
+   "locator": "Sections 2.2.1, 2.2.7 and 3.4"
+  },
+  {
+   "id": "liu-2025-matsutake/strain",
+   "field": "strain",
+   "value": "GDMCC 5.522, used to grow mycelium in liquid",
+   "record": {
+    "collection": "GDMCC (Guangdong, China)",
+    "number": "GDMCC 5.522",
+    "used_for": "submerged fermentation"
+   },
+   "quote": "T. matsutake strain was purchased from Guangdong Provincial Microbial Culture Preservation Center (GDMCC NO. 5.522)",
+   "locator": "Section 2.1"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Selenium content and polysaccharide activity",
+   "why": "A selenium supplement study with health claims, out of scope"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.nhc.gov.cn/cms-search/downFiles/afd501ee12ee480fb2ccb9e638e7ed90.pdf",
+  "sets": {},
+  "facts": {
+    "nhc-2023-9/food-and-medicine-list": {
+      "found": true,
+      "value": "灵芝 is one of nine substances added to the list of substances that are by tradition both food and Chinese medicine; part used: fruiting body of 赤芝 Ganoderma lucidum and 紫芝 Ganoderma sinense.",
+      "record": {
+        "jurisdiction": "China",
+        "identifier": "国家卫生健康委员会公告 2023年 第9号",
+        "date": "2023年11月9日",
+        "outcome_words": "纳入按照传统既是食品又是中药材的物质目录",
+        "strain_or_product": "灵芝, 子实体: 赤芝 Ganoderma lucidum (Leyss. ex Fr.) Karst.; 紫芝 Ganoderma sinense Zhao, Xu et Zhang"
+      },
+      "quote": "灵芝、山茱萸、天麻、杜仲叶等9种物质纳入按照传统既是食品又是中药材的物质目录。",
+      "agrees": true
+    },
+    "nhc-2023-9/limits": {
+      "found": true,
+      "value": "Safety limits for 灵芝 fruiting body, mg/kg, set on the dried product: lead ≤1.0, cadmium ≤0.5, arsenic ≤1.0, mercury ≤0.1.",
+      "record": {
+        "material": "灵芝 fruiting body (子实体), dried"
+      },
+      "quote": "铅（Pb）≤1.0 镉（Cd）≤0.5 砷（As）≤1.0 汞（Hg）≤0.1 … 限量值基于干品确定，鲜品根据干品按水分进行折算。",
+      "agrees": true
+    }
+  }
+}

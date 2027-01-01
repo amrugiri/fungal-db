@@ -1,0 +1,55 @@
+{
+  "reader": "second reader, blind (Claude agent); last reading of facts on 2027-01-01, not blind (Claude agent)",
+  "read_at": "https://api.gbif.org/v1/species/5241820",
+  "sets": {},
+  "facts": {
+    "gbif-matsutake-2027/name": {
+      "found": true,
+      "value": "Tricholoma matsutake (S.Ito & S.Imai) Singer, status accepted, published in Annls Mycol. 41(1/3): 77 (1943)",
+      "quote": "\"scientificName\":\"Tricholoma matsutake (S.Ito & S.Imai) Singer\" … \"authorship\":\"(S.Ito & S.Imai) Singer\" … \"taxonomicStatus\":\"ACCEPTED\" … \"publishedIn\":\"(1943). Annls Mycol. 41(1/3): 77.\"",
+      "agrees": true
+    },
+    "gbif-matsutake-2027/common-name": {
+      "found": true,
+      "value": "Matsutake",
+      "quote": "\"vernacularName\":\"Matsutake\"",
+      "agrees": true
+    },
+    "gbif-matsutake-2027/kingdom": {
+      "found": true,
+      "value": "Fungi",
+      "quote": "\"kingdom\":\"Fungi\"",
+      "agrees": true
+    },
+    "gbif-matsutake-2027/phylum": {
+      "found": true,
+      "value": "Basidiomycota",
+      "quote": "\"phylum\":\"Basidiomycota\"",
+      "agrees": true
+    },
+    "gbif-matsutake-2027/class": {
+      "found": true,
+      "value": "Agaricomycetes",
+      "quote": "\"class\":\"Agaricomycetes\"",
+      "agrees": true
+    },
+    "gbif-matsutake-2027/order": {
+      "found": true,
+      "value": "Agaricales",
+      "quote": "\"order\":\"Agaricales\"",
+      "agrees": true
+    },
+    "gbif-matsutake-2027/family": {
+      "found": true,
+      "value": "Tricholomataceae",
+      "quote": "\"family\":\"Tricholomataceae\"",
+      "agrees": true
+    },
+    "gbif-matsutake-2027/genus": {
+      "found": true,
+      "value": "Tricholoma",
+      "quote": "\"genus\":\"Tricholoma\"",
+      "agrees": true
+    }
+  }
+}

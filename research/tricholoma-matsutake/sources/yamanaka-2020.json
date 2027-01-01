@@ -1,0 +1,56 @@
+{
+ "source": {
+  "id": "yamanaka-2020",
+  "kind": "review",
+  "authors": "Yamanaka T, Yamada A, Furukawa H",
+  "year": 2020,
+  "title": "Advances in the cultivation of the highly-prized ectomycorrhizal mushroom Tricholoma matsutake",
+  "venue": "Mycoscience 61(2): 49–57",
+  "doi": "10.1016/j.myc.2020.01.001",
+  "url": "https://doi.org/10.1016/j.myc.2020.01.001",
+  "access": "full_text",
+  "read_at": "https://www.jstage.jst.go.jp/article/mycosci/61/2/61_MYC61049/_pdf/-char/en",
+  "funding": "Ministry of Agriculture, Forestry and Fisheries of Japan"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "yamanaka-2020/wild-only",
+   "field": "production",
+   "value": "Picked from the wild. It grows with the roots of living conifers, mainly Japanese red pine, and attempts to farm it have mostly failed",
+   "record": {
+    "form": "fruiting body",
+    "process": "wild harvest in conifer forests"
+   },
+   "quote": "In spite of vast research, the cultivation of matsutake has been mostly unsuccessful. Commercial\ndemand is therefore met by harvesting the fruiting bodies that naturally occur in forests of EM coniferous\ntrees, mainly Pinus densiﬂora.",
+   "locator": "Abstract"
+  },
+  {
+   "id": "yamanaka-2020/japan-harvest",
+   "field": "production",
+   "value": "Japan's harvest fell from about 12,000 tons a year in the early 1940s to less than 100 tons a year",
+   "record": {
+    "form": "fruiting body",
+    "process": "wild harvest in Japan"
+   },
+   "quote": "In the early 1940s, about\n12,000 tons of matsutake were harvested annually (Fig. 2).\nProduction has since decreased to less than 100 tons per y.",
+   "locator": "Section 1, Introduction, p. 49"
+  },
+  {
+   "id": "yamanaka-2020/name-kept",
+   "field": "accepted_name",
+   "value": "Tricholoma matsutake, kept as the official name although T. nauseosum is older",
+   "record": {
+    "authority": "conserved after a proposal by Ryman, Bergius and Danell (2000)"
+   },
+   "quote": "Under the rule of\npriority, the name of Tr. matsutake should be replaced with Tr.\nnauseosum, but the name of Tr. matsutake was conserved after the\nproposal by Ryman, Bergius, and Danell (2000) (Gams, McNeill,\nRedhead, & Wiersema, 2002).",
+   "locator": "p. 50, right column"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Share of Japan's imports by country",
+   "why": "The imports from Turkey, the USA and Canada are other species sold as matsutake"
+  }
+ ]
+}

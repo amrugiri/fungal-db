@@ -1,0 +1,139 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://naukaru.ru/temp/e59b1f7e4ad0c648d4002591aa2a46b9.pdf",
+  "sets": {
+    "bakaytis-2021/boiled-5-min": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "material": "test_product",
+        "basis": "not_applicable",
+        "preparation": "wild C. cibarius boiled in salt water for 5 min (food salt in the finished product 2.0–3.0%)",
+        "panel_size": "n = 5 (table caption; not said whether this is assessors or samples)",
+        "panel_type": "not stated",
+        "scale_min": "not stated",
+        "scale_max": 100,
+        "scale_words": "100-point scale; excellent (90–100 points), very good (80–89), good (60–79), fair (40–59), poor (≤ 39); weighting factors appearance 4, color 3, consistency 7, aroma 6",
+        "comparison_samples": "the same mushrooms boiled for 5, 10, 15 and 20 min"
+      },
+      "rows": {
+        "total_score": {
+          "value": 77.8,
+          "unit": "points",
+          "sd": 3.2,
+          "quote": "Total score 77.8 ± 3.2 69.2 ± 5.1 60.6 ± 3.5 45.4 ± 3.7"
+        }
+      }
+    },
+    "bakaytis-2021/boiled-10-min": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "material": "test_product",
+        "basis": "not_applicable",
+        "preparation": "wild C. cibarius boiled in salt water for 10 min (food salt in the finished product 2.0–3.0%)",
+        "panel_size": "n = 5 (table caption; not said whether this is assessors or samples)",
+        "panel_type": "not stated",
+        "scale_min": "not stated",
+        "scale_max": 100,
+        "scale_words": "100-point scale; excellent (90–100 points), very good (80–89), good (60–79), fair (40–59), poor (≤ 39); weighting factors appearance 4, color 3, consistency 7, aroma 6",
+        "comparison_samples": "the same mushrooms boiled for 5, 10, 15 and 20 min"
+      },
+      "rows": {
+        "total_score": {
+          "value": 69.2,
+          "unit": "points",
+          "sd": 5.1,
+          "quote": "Total score 77.8 ± 3.2 69.2 ± 5.1 60.6 ± 3.5 45.4 ± 3.7"
+        }
+      }
+    },
+    "bakaytis-2021/boiled-15-min": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "material": "test_product",
+        "basis": "not_applicable",
+        "preparation": "wild C. cibarius boiled in salt water for 15 min (food salt in the finished product 2.0–3.0%)",
+        "panel_size": "n = 5 (table caption; not said whether this is assessors or samples)",
+        "panel_type": "not stated",
+        "scale_min": "not stated",
+        "scale_max": 100,
+        "scale_words": "100-point scale; excellent (90–100 points), very good (80–89), good (60–79), fair (40–59), poor (≤ 39); weighting factors appearance 4, color 3, consistency 7, aroma 6",
+        "comparison_samples": "the same mushrooms boiled for 5, 10, 15 and 20 min"
+      },
+      "rows": {
+        "total_score": {
+          "value": 60.6,
+          "unit": "points",
+          "sd": 3.5,
+          "quote": "Total score 77.8 ± 3.2 69.2 ± 5.1 60.6 ± 3.5 45.4 ± 3.7"
+        }
+      }
+    },
+    "bakaytis-2021/boiled-20-min": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "material": "test_product",
+        "basis": "not_applicable",
+        "preparation": "wild C. cibarius boiled in salt water for 20 min (food salt in the finished product 2.0–3.0%)",
+        "panel_size": "n = 5 (table caption; not said whether this is assessors or samples)",
+        "panel_type": "not stated",
+        "scale_min": "not stated",
+        "scale_max": 100,
+        "scale_words": "100-point scale; excellent (90–100 points), very good (80–89), good (60–79), fair (40–59), poor (≤ 39); weighting factors appearance 4, color 3, consistency 7, aroma 6",
+        "comparison_samples": "the same mushrooms boiled for 5, 10, 15 and 20 min"
+      },
+      "rows": {
+        "total_score": {
+          "value": 45.4,
+          "unit": "points",
+          "sd": 3.7,
+          "quote": "Total score 77.8 ± 3.2 69.2 ± 5.1 60.6 ± 3.5 45.4 ± 3.7"
+        }
+      }
+    }
+  },
+  "facts": {
+    "bakaytis-2021/limiting": {
+      "found": true,
+      "value": "Tryptophan",
+      "record": {
+        "reference_pattern": "FAO/WHO scale (Figure 2); edition not stated",
+        "material": "fruiting_body"
+      },
+      "quote": "Figure 2 shows that tryptophan proved to be the limiting amino acid, while methionine + cystine appeared to be predominant.",
+      "agrees": true
+    },
+    "bakaytis-2021/trypsin-inhibitor": {
+      "found": true,
+      "value": "The chanterelle samples contained a trypsin inhibitor at 0.44-0.67 mg/g, which blocks digestive enzymes and reduces the absorption of protein; no trypsin-inhibiting activity was detected in the canned (salted) samples",
+      "record": {
+        "material": "fruiting_body"
+      },
+      "quote": "The samples also demonstrated a trypsin inhibitor in the amount of 0.44–0.67 mg/g, which blocks the activity of enzymes in the digestive tract and also reduces the absorption of protein compounds. […] No trypsin-inhibiting activity was detected in the canned samples.",
+      "agrees": true
+    },
+    "bakaytis-2021/texture": {
+      "found": true,
+      "value": "Boiled 5-10 min in salt water it kept its colour and aroma but not the required tough-elastic consistency; boiled for more than 15 min it became atypically rubbery, with atypical smell and browning",
+      "record": {
+        "material": "fruiting_body",
+        "how_judged": "sensory evaluation on a weighted 100-point scale (Table 3, n = 5)"
+      },
+      "quote": "After 5–10 min of boiling, the mushrooms maintained their typical color and aroma but did not retain the required tough-elastic consistency (Table 3). When the boiling time exceeded 15 min, the mushrooms developed atypical rubbery consistency, smell, and browning.",
+      "agrees": true
+    },
+    "bakaytis-2021/raw-taste": {
+      "found": true,
+      "value": "Fresh mushrooms have a sharp taste that disappears after boiling",
+      "record": {
+        "material": "fruiting_body",
+        "how_judged": "identification criteria listed in Figure 1; no tasting method given"
+      },
+      "quote": "fresh mushrooms have a sharp taste that disappears after boiling",
+      "agrees": true
+    }
+  }
+}

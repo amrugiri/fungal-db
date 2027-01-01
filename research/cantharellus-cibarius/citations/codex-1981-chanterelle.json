@@ -1,0 +1,18 @@
+{
+  "id": "codex-1981-chanterelle",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Document read directly: https://www.fao.org/input/download/standards/233/CXS_040e.pdf returns HTTP 200, application/pdf, 3 pages. Its own text carries the number and date: \"CODEX STAN 40-1981\", \"Formerly CAC/RS 40-1970. Adopted 1981.\", \"(European Regional Standard)\", and the heading \"CODEX STANDARD FOR FRESH FUNGUS \"CHANTERELLE\"\". This matches the source title, number and year 1981.",
+    "The three locators in the source are there word for word: section 1 \"This Standard applies to edible, wild growing fungi of the species Cantharellus cibarius, supplied fresh, after sorting and packing.\"; section 3.2 \"The diameter of the cap of fresh Chanterelles shall be not less than 10 mm and not more than 65 mm.\"; section 6.1 \"The product shall be designated both \"Chanterelle\" and \"Cantharellus cibarius\".\" (text extracted with a small script, because no PDF tool is installed; this is a presence check, not the verifier's reading).",
+    "The document names no author; \"Codex Alimentarius Commission\" rests on the Codex number. Retraction, correction and concern: none on the document; a standard has no registry for them, and it may have been revised since 1981 (only the adopted text was read).",
+    "peer_reviewed is false because this is a regulatory standard."
+  ]
+}

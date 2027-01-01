@@ -1,0 +1,33 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://ec.europa.eu/food/food-feed-portal/backend/api/policy-items/POL-NF-00372",
+  "sets": {},
+  "facts": {
+    "eu-nfc-00372/fruiting-body": {
+      "found": true,
+      "value": "Ganoderma lucidum (Fr.) P. Karst, common name Reishi: fruiting body and aqueous extract powder have the status not novel in food.",
+      "record": {
+        "jurisdiction": "European Union",
+        "identifier": "POL-NF-00372",
+        "date": "2026-10-06 (lastModificationDate)",
+        "outcome_words": "NOT_NOVEL_IN_FOOD",
+        "strain_or_product": "Fruiting body and aqueous extract powder"
+      },
+      "quote": "Fruiting body and aqueous extract powder (NFCItemPart) … NOT_NOVEL_IN_FOOD (NFCStatusCode)",
+      "agrees": true
+    },
+    "eu-nfc-00372/mycelium": {
+      "found": true,
+      "value": "Ganoderma lucidum (Fr.) P. Karst, common name Reishi: dehydrated mycelium powder has the status novel food not yet authorised.",
+      "record": {
+        "jurisdiction": "European Union",
+        "identifier": "POL-NF-00372",
+        "date": "2026-10-06 (lastModificationDate)",
+        "outcome_words": "NOT_YET_AUTHORISED_NOVEL_FOOD",
+        "strain_or_product": "Dehydrated mycelium powder"
+      },
+      "quote": "Dehydrated mycelium powder (NFCItemPart) … NOT_YET_AUTHORISED_NOVEL_FOOD (NFCStatusCode)",
+      "agrees": true
+    }
+  }
+}

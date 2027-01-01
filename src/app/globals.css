@@ -41,7 +41,7 @@ button { cursor: pointer; }
 /* Species page: name, then photograph */
 .sp-head { display: flex; flex-direction: column; max-width: var(--wrap); margin-inline: auto; padding-inline: var(--pad); }
 .sp-title { padding: 1rem 0 1.25rem; } .sp-title h1 { font-size: clamp(3rem, 8.6vw, 7.75rem); line-height: 0.95; padding-bottom: 0.12em; } .sp-title > p { font-size: 1.25rem; font-weight: 600; margin-bottom: 1rem; }
-.sp-photo { position: relative; height: 24rem; } .sp-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; background-position: 50% 30%; border-radius: var(--r); }
+.sp-photo { position: relative; height: 24rem; } .sp-photo img { width: 100%; height: 100%; object-fit: cover; object-position: var(--at, 50% 30%); background-position: var(--at, 50% 30%); border-radius: var(--r); }
 .sp-photo figcaption { position: absolute; right: 12px; bottom: 12px; z-index: 2; max-width: calc(100% - 24px); padding: 3px 8px; border-radius: 6px; background: var(--bg); font-size: 12px; } .sp-photo a { text-decoration: underline; text-underline-offset: 2px; }
 /* A picture too small to fill the width is shown at its own size, never stretched. */
 .sp-head[data-small] .sp-photo { display: grid; height: auto; justify-items: start; } .sp-head[data-small] img { width: auto; height: auto; max-width: min(100%, var(--w)); max-height: 26rem; object-fit: contain; } .sp-head[data-small] figcaption { right: auto; left: 12px; }

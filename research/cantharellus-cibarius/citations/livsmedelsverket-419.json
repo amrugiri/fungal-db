@@ -1,0 +1,18 @@
+{
+  "id": "livsmedelsverket-419",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Record read directly through the agency's open API. https://dataportal.livsmedelsverket.se/livsmedel/api/v1/livsmedel/419?sprak=2 returns HTTP 200: nummer 419, namn \"Chanterelles canned w/o brine\", vetenskapligtNamn \"Cantharellus cibarius Fr. var. cibarius\", livsmedelsTyp \"Analysed\", version 2026-06-29T00:30:22.733, projekt \"2023 Revision of iodine values\". With sprak=1 the Swedish name is \"Kantarell konserv. u. lag\", as in the source title. The public page https://soknaringsinnehall.livsmedelsverket.se/Home/FoodDetails/419 returns HTTP 200 but is a script-driven shell, so its values were not read there.",
+    "The nutrient endpoint (naringsvarden?sprak=2) returns 59 entries. All 20 rows in the source match their entry by EuroFIR code and value (0 differences). Protein 1.4 g per 100 g edible portion, with no method or nitrogen factor printed, as the source says. This is a presence check, not the verifier's reading.",
+    "The agency is the author by host; year 2026 is the version year. Retraction, correction and concern: none in the record; a food database has no registry for them. The source kind is regulatory; this is a government food composition database, not a regulation.",
+    "peer_reviewed is false because this is a government database record."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.fao.org/input/download/standards/233/CXS_040e.pdf",
+  "sets": {},
+  "facts": {
+    "codex-1981-chanterelle/standard": {
+      "found": true,
+      "value": "A European regional Codex standard covers edible, wild-growing Cantharellus cibarius supplied fresh after sorting and packing; cap diameter 10 to 65 mm; to be designated both \"Chanterelle\" and \"Cantharellus cibarius\"",
+      "record": {
+        "jurisdiction": "Codex Alimentarius, European Regional Standard",
+        "identifier": "CODEX STAN 40-1981",
+        "date": "Adopted 1981",
+        "outcome_words": "This Standard applies to edible, wild growing fungi of the species Cantharellus cibarius, supplied fresh, after sorting and packing.",
+        "strain_or_product": "Fresh fungus \"Chanterelle\", wild-growing Cantharellus cibarius"
+      },
+      "quote": "This Standard applies to edible, wild growing fungi of the species Cantharellus cibarius, supplied fresh, after sorting and packing. […] The diameter of the cap of fresh Chanterelles shall be not less than 10 mm and not more than 65 mm. […] The product shall be designated both \"Chanterelle\" and \"Cantharellus cibarius\".",
+      "agrees": true
+    }
+  }
+}

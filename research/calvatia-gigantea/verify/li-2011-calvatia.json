@@ -1,0 +1,59 @@
+{
+  "reader": "evidence-verifier, final reading",
+  "read_at": "https://web.archive.org/web/2020id_/http://www.mycosphere.org/pdfs/MC2_4_No7.pdf",
+  "sets": {},
+  "facts": {
+    "li-2011-calvatia/common": {
+      "found": true,
+      "value": "giant puffball",
+      "record": {},
+      "quote": "Calvatia gigantea (Batsch) Lloyd, commonly called giant puffball, is widespread in the temperate zone",
+      "agrees": true
+    },
+    "li-2011-calvatia/edible-white": {
+      "found": true,
+      "value": "Edible when its gleba (inner flesh) is still white",
+      "record": {
+        "material": "fruiting_body"
+      },
+      "quote": "It is edible when its gleba is still white.",
+      "agrees": true
+    },
+    "li-2011-calvatia/size": {
+      "found": true,
+      "value": "One mature, air-dried fruiting body measured 38.5 × 37 × 22.5 cm, with perimeters of 112, 97 and 90.5 cm",
+      "record": {
+        "structure": "whole fruiting body"
+      },
+      "quote": "The fruiting body was measured as 38.5 × 37 × 22.5 cm in size, and 112 cm, 97 cm, and 90.5 cm in perimeter along X, Y, Z axes.",
+      "agrees": true
+    },
+    "li-2011-calvatia/dry-mass": {
+      "found": true,
+      "value": "The same completely air-dried fruiting body weighed 298.4 g: peridium 19.8 g, gleba 278.6 g",
+      "record": {
+        "structure": "whole fruiting body, peridium and gleba"
+      },
+      "quote": "The whole fruiting body weighed 298.4 g. ... Thus, the whole peridium was 19.8 g. The gleba was olive in colour and weighed 278.6 g",
+      "agrees": true
+    },
+    "li-2011-calvatia/skin": {
+      "found": true,
+      "value": "The peridia are thin and light, less than 10% of the whole fruiting body weight; the exoperidium is only one layer; there is no sterile base",
+      "record": {
+        "structure": "peridium"
+      },
+      "quote": "This is the reason that peridia of C. gigantea are thin and light in weight, only taking less than 10% of the whole fruiting body weight. Also, it does not have a sterile base.",
+      "agrees": true
+    },
+    "li-2011-calvatia/ripe-inside": {
+      "found": true,
+      "value": "In the mature, air-dried fruiting body the gleba was olive in colour",
+      "record": {
+        "structure": "gleba"
+      },
+      "quote": "The gleba was olive in colour and weighed 278.6 g",
+      "agrees": true
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3401198/fullTextXML",
+  "sets": {
+    "wang-2012-lingzhi/dimensions": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "Ganoderma sichuanense, new full description; specimens examined are field collections and cultivated specimens from China, and one from Vietnam (Nghe An, HMAS 32875)",
+        "conditions": "field collections and commercially cultivated specimens; growing conditions not stated",
+        "method": "light microscope, mounted in 5% KOH; at least 30 basidiospores of each mature specimen measured, with and without the myxosporium; method for cap and stem not stated"
+      },
+      "rows": {
+        "cap_thickness": {
+          "min": 0.5,
+          "max": 2.5,
+          "unit": "cm",
+          "quote": "Pileus 3.0–14.5×6.0–15.5 cm, 0.5–2.5 cm thick"
+        },
+        "stem_length": {
+          "min": 2.0,
+          "max": 9.0,
+          "unit": "cm",
+          "quote": "Stipe 2.0–9.0 cm long, 1.0–4.0 cm thick"
+        },
+        "stem_diameter": {
+          "min": 1.0,
+          "max": 4.0,
+          "unit": "cm",
+          "quote": "Stipe 2.0–9.0 cm long, 1.0–4.0 cm thick"
+        },
+        "spore_length": {
+          "min": 9.0,
+          "max": 11.5,
+          "unit": "µm",
+          "quote": "(8.0–) 9.0–11.5 (–12.5)×(5.5–) 6.0–8.0 (–8.5) µm cum myxosp."
+        },
+        "spore_width": {
+          "min": 6.0,
+          "max": 8.0,
+          "unit": "µm",
+          "quote": "(8.0–) 9.0–11.5 (–12.5)×(5.5–) 6.0–8.0 (–8.5) µm cum myxosp."
+        }
+      }
+    }
+  },
+  "facts": {
+    "wang-2012-lingzhi/fruiting-body": {
+      "found": true,
+      "value": "Fruiting body annual, with a stem, corky to woody.",
+      "record": {
+        "structure": "basidiomata (fruiting body)"
+      },
+      "quote": "Basidomata annual, stipitate, corky to woody.",
+      "agrees": true
+    },
+    "wang-2012-lingzhi/cap": {
+      "found": true,
+      "value": "Cap 3.0–14.5×6.0–15.5 cm, half-round, kidney-shaped to nearly round; upper surface yellowish brown to bay, laccate.",
+      "record": {
+        "structure": "pileus (cap)"
+      },
+      "quote": "Pileus 3.0–14.5×6.0–15.5 cm, 0.5–2.5 cm thick, dimidiate, reniform to suborbicular, concave or convex; upper surface yellowish brown to bay, laccate",
+      "agrees": true
+    },
+    "wang-2012-lingzhi/pores": {
+      "found": true,
+      "value": "Pores 4–6 per mm, surface whitish to yellow brown, darker when bruised.",
+      "record": {
+        "structure": "pores, pore surface"
+      },
+      "quote": "Pore 4–6 per mm, suborbicular, rarely angular; surface whitish to yellow brown, darker when bruised",
+      "agrees": true
+    },
+    "wang-2012-lingzhi/cgmcc-5-65": {
+      "found": true,
+      "value": "Specimen HMAS 99391, cultivated from CGMCC 5.65 labelled as G. lucidum, is listed among the specimens examined under Ganoderma sichuanense.",
+      "record": {
+        "collection": "CGMCC",
+        "number": "5.65",
+        "used_for": "cultivated to give the specimen HMAS 99391"
+      },
+      "quote": "Huairou, cultivated from CGMCC 5.65 labeled as ‘G. lucidum’, Aug. 2003, X.L. Li & D.M. Wang, HMAS 99391",
+      "agrees": true
+    }
+  }
+}

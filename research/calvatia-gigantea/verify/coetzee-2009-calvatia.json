@@ -1,0 +1,26 @@
+{
+  "reader": "verifier, last reading, 2027-01-01",
+  "read_at": "https://academicjournals.org/article/article1380093888_Coetzee%20and%20Van%20Wyk.pdf",
+  "sets": {},
+  "facts": {
+    "coetzee-2009-calvatia/edible-stage": {
+      "found": true,
+      "value": "All Calvatia species are edible, but only when immature, before spore maturation begins and while the gleba is still firm and white. Said of the genus, citing other authors.",
+      "quote": "All Calvatia species are edible (Morris, 1987), but only in the immature state before the commencement of spore maturation and while the gleba is still firm and white",
+      "record": {
+        "material": "fruiting_body"
+      },
+      "agrees": true
+    },
+    "coetzee-2009-calvatia/not-farmed": {
+      "found": true,
+      "value": "Said of various Calvatia species, not of C. gigantea alone: cultivation is desirable and has been researched, but as of 2009 attempts at inducing fruiting body formation in controlled environments seem to have met with little success.",
+      "quote": "To date, however, attempts at inducing carpophore formation in controlled environments seem to have met with little success.",
+      "record": {
+        "form": "carpophore (fruiting body)",
+        "process": "attempted induction of carpophores in controlled environments"
+      },
+      "agrees": true
+    }
+  }
+}

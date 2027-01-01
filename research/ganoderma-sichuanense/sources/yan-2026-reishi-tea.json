@@ -1,0 +1,48 @@
+{
+ "source": {
+  "id": "yan-2026-reishi-tea",
+  "kind": "journal",
+  "authors": "Yan A, Kong W, Feng X, Tang N, Fan F, Chen P, Lou B, Chu Q, Zhang R",
+  "year": 2026,
+  "title": "Blend-Brewing Optimization of Ganoderma lucidum Yellow Tea: Improving Palatability by Regulating Compound Release and Nanoparticle Assembly",
+  "venue": "Foods 15:2876",
+  "doi": "10.3390/foods15162876",
+  "url": "https://doi.org/10.3390/foods15162876",
+  "access": "full_text",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13512221/",
+  "funding": "Zhejiang University Longquan Innovation Center (ZJDXLQCXZCJBGS20240011); Pioneer and Leading Goose R&D Program of Zhejiang (2025C04030); Huzhou Municipal Science and Technology Program (2025GY044)"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "yan-2026-reishi-tea/yellow-tea",
+   "field": "analogue_study",
+   "value": "A drink brewed from yellow tea and reishi",
+   "record": {
+    "product_type": "tea",
+    "form_used": "not stated",
+    "inclusion_level": "3 parts reishi to 2 parts yellow tea by weight",
+    "main_result": "This blend had the highest total score of the six, 86.00 out of 100, against 80.00 for yellow tea alone"
+   },
+   "quote": "GY-4 | 2:3 | 86.00 ± 0.33 a … YT | 1:0 | 80.00 ± 0.29 e",
+   "locator": "Table 1; section 2.3"
+  },
+  {
+   "id": "yan-2026-reishi-tea/plain-infusion",
+   "field": "flavour",
+   "value": "Brewed on its own, reishi gave a strong smell but a weak taste and a pasty mouthfeel",
+   "record": {
+    "material": "test_product",
+    "how_judged": "trained panel of 7"
+   },
+   "quote": "GL | 0:1 | - | Orange-yellow and bright | - | Strong G. lucidum aroma | - | Weak taste and pasty mouthfeel | -",
+   "locator": "Table 1, row GL"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Table 1 scores",
+   "why": "Scores of a tea blend out of 100; the best one is given in words"
+  }
+ ]
+}

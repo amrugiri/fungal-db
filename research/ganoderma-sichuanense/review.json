@@ -1,0 +1,149 @@
+{
+  "rejected": {
+    "yan-2019-lingzhi/amino-acids-anhui-1": "The amino acid table prints only g/kg, not dry or fresh weight. \"Dry\" is printed for another table in the paper, and the powder still held 5.97% water, so \"dry weight\" was inferred. Held back until the authors confirm the basis.",
+    "yan-2019-lingzhi/amino-acids-jilin-1": "The amino acid table prints only g/kg, not dry or fresh weight. \"Dry\" is printed for another table in the paper, and the powder still held 5.97% water, so \"dry weight\" was inferred. Held back until the authors confirm the basis.",
+    "yan-2019-lingzhi/amino-acids-jilin-2": "The amino acid table prints only g/kg, not dry or fresh weight. \"Dry\" is printed for another table in the paper, and the powder still held 6.36% water, so \"dry weight\" was inferred. Held back until the authors confirm the basis.",
+    "wannasawang-2023/composition-0064#carbohydrate": "Not believable: the paper works it out as 100 minus ash, fat, fibre and protein, so 4.02% would need about 29% ash, which the paper does not print and which is about twenty times the ash in two other papers on this mushroom.",
+    "wannasawang-2023/composition-0065#carbohydrate": "Not believable: the paper works it out as 100 minus ash, fat, fibre and protein, so 3.72% would need about 30% ash, which the paper does not print and which is about twenty times the ash in two other papers on this mushroom."
+  },
+  "notes": [
+    "SPECIES, the name: du-2023-lingzhi got nine ITS sequences from the holotype of G. sichuanense, and they group with the holotype of G. lingzhi, so the older name wins. GBIF agrees and lists G. lingzhi as a synonym (checked 2027-01-01), and the Japanese notice uses G. sichuanense. Others keep G. lingzhi because an earlier sequence said to come from the same holotype (JQ781877) falls near G. weberianum; loyd-2018 follows them. Du and wang-2012 come from the same group (Wang X-C and Yao Y-J), which also proposed the epitype. The dispute is about the name, not about which mushroom is meant, so papers printing G. lingzhi belong here.",
+    "SPECIES, sound: fraile-fabero-2021 (ITS, as G. lingzhi), wannasawang-2023 (ITS and LSU), wang-2012-lingzhi, du-2023-lingzhi, loyd-2018 (ITS, as G. lingzhi). In wannasawang-2023 two of the three reference sequences called G. sichuanense (Dai 3583 and Dai 12374) are called G. lingzhi in du-2023, so those strains belong here under either name.",
+    "SPECIES, printed as G. lucidum and accepted with a caution: yan-2019-lingzhi, yan-2026-reishi-tea and zheng-2026-mycelium (China), chuensun-2024 (Thailand). None reports a DNA test. Yan 2019 had its mushrooms identified by an institute in Tianjin, method not given; wang-2012 found farmed mushrooms from Jinzhai, the county of its Anhui sample, to be G. sichuanense. du-2023 says the widely farmed Chinese lingzhi was long misnamed G. lucidum, so the name alone is no reason to reject. But it is not proof either: Liang 2026 found 7 of 18 strains farmed in China to be G. sessile. The Thai sample is the weakest case, because no source here tests farmed Thai lingzhi.",
+    "SPECIES, official records: China lists 赤芝 as G. lucidum, the name long used there for the farmed mushroom, together with a second species, G. sinense. The EU entry says G. lucidum (Fr.) P. Karst., common name Reishi, and leaves its synonym field empty. FDA's page says G. lucidum mycelium and names no strain. Korea's entry is known only through lee-2024 and is called yeongji. All are kept because the trade name is the same, but only the Japanese notice names this species. Whether the EU entry covers G. sichuanense is a question for a national authority.",
+    "BASIS, yan-2019-lingzhi Table 1, KEPT: the title prints 干质量 and 'dry basis'. Protein, fat, carbohydrate, crude fibre, ash and moisture add up to 100.05 in all three columns, so the water is counted in and the label is loose. Same choice as renthlei-2024 (schizophyllum-commune) and jiang-2023-stropharia: keep the printed basis, with a caution. The energy figures follow from 17, 37 and 8 kJ per g, so carbohydrate does not include the crude fibre.",
+    "BASIS, yan-2019-lingzhi Table 2, REJECTED: title 'Amino acid contents', unit g/kg, nothing in the amino acid method (1.3.2). Section 1.1 says only that the mushrooms were dried at 80 °C, not to constant weight. Same choice as the amino acid sets of park-2025-insect and zhang-2022-drying in cordyceps-militaris. The printed totals and essential totals add up correctly, so the sets could return if the authors confirm the basis. They come to about 60%, 38% and 58% of the crude protein (Anhui 1, Jilin 1, Jilin 2); tryptophan was not measured, and histidine is not counted as essential.",
+    "BASIS, fraile-fabero-2021, KEPT as dry_weight: Table 2 says 'per 100 g of product', and the product was dried mushroom. Table 4 repeats the same analysis for G. lucidum (69.4 fibre, 11.7 protein, 11.0 carbohydrate, 2.3 ash, 1.3 fat) under the words 'the dry weight values found in our study'. Both species share Table 2, so the authors' own words give the basis. The parts add up to 96.81 (95.64 for G. lucidum); the paper does not explain the rest, which may be leftover water.",
+    "WANNASAWANG 2023, plausibility: 100 minus the printed parts leaves 28.87% (0064), 29.53% (0065) and 24.82% (G. orbiforme). By the paper's formula that would all be ash. yan-2019 has 1.3 to 1.5% ash and fraile-fabero 1.21%. Either the carbohydrate was miscalculated or something is missing from the table. Protein, fat and crude fibre were each measured directly and do not depend on the sum, and the abstract prints d.b., so they stay with a caution. If the authors say the samples really held that much ash, look at the whole set again.",
+    "DISAGREEMENT, protein: 4.98, 7.19 and 7.78% with factor 6.25 (yan-2019), 7.47% with 4.38 (fraile-fabero-2021), 12.80 and 13.74% with no factor stated (wannasawang-2023). Strain, growing material and factor all differ, so they are not directly comparable. All are low for a protein food.",
+    "DISAGREEMENT, fibre: 34.9 to 42.8% crude fibre (yan-2019, which describes no fibre method), 47.90 and 48.61% crude fibre (wannasawang-2023, Fibertherm bags) and 76.81% dietary fibre (fraile-fabero-2021, method not described). Crude fibre misses much of a mushroom's fibre, so most of the gap is likely the method. Carbohydrate moves with it: 40.8 to 48.3% in yan-2019 and 9.88% in fraile-fabero.",
+    "DISAGREEMENT, taste: yan-2026 found a weak taste when 3 g was brewed in 150 mL for 5 min; chuensun-2024 scored tea from dried lingzhi at 31 of 150 for bitterness and tea from the extract at 103. Different material, strength and panels.",
+    "CHUENSUN 2024, strengths: 2 g fresh, 0.67 g dried or 0.03 g extract per 100 mL. The paper does not say why. The amounts may have been chosen to stand for a similar amount of mushroom, but that is our guess and must not be shown. The three sets compare three drinks as made, not three forms gram for gram. Scores are kept because scale, panel and preparation are all printed. 84.293 for bitter aftertaste is as printed.",
+    "YAN 2026: the best blend (86.00, letter a) shares a letter with the 3:2 blend (85.60, letters ab), so the panel did not separate them. Samples were coded and in random order. The scoring is a tea-grading system: colour 15%, aroma 40%, taste 45%.",
+    "SIZES: wang-2012 and wannasawang-2023 agree on spores and pores. Stems are 2 to 9 cm in Chinese specimens and 1 to 3 cm in the two Thai strains. Liang 2026 gives 7 to 11 cm in the text, but 3.0 to 17.0 cm in its Table 4 for the same species.",
+    "FAMILY: GBIF files Ganoderma in Polyporaceae; du-2023 and wannasawang-2023 use Ganodermataceae.",
+    "SAFETY, lee-2024-yeongji: the seven trials gave capsules or tablets of extract, spores or polysaccharides, several of them to patients. The 19 reports cover 32 cases: 12 with loss of blood cells, 10 with liver injury, 8 with a raised tumour marker, one with raised eosinophils, one stomach ulcer. One person with loss of blood cells and one with liver injury died, and two had liver transplants. The authors note that no report confirmed which mushroom was eaten, that some products held other ingredients, and that the poisonous Podostroma cornu-damae is mistaken for reishi in Korea. The abstract also says the findings do not seem to support a safety risk as food. Neither half should be shown alone.",
+    "SAFETY, fraile-fabero-2021: the 12 kDa protein was seen on a gel. The authors think it could be Ling Zhi-8 but did not sequence it. No allergy test was done. The digestibility of the protein as a whole is not given as a number.",
+    "SAFETY, loyd-2018: 93% is 13 of the 14 products that gave a readable sequence, out of 20 bought online in the United States. A second method worked for 19: none held true G. lucidum, 16 held more than one Ganoderma species, and in 14 the others were under 5% of reads.",
+    "LADDER: composition is whole, because the values describe the mushroom itself (yan-2019, fraile-fabero-2021, wannasawang-2023); the step says nutrition data exists, not that it is a good protein source. Tested is limited: a tea. Approved is limited: China and Korea allow the mushroom in food, but it is too woody to eat and is used for tea and extracts, and the FDA letter covers a purified beta-glucan. On sale is limited: dried slices. cordyceps-militaris keeps a whole approved step because that mushroom is eaten whole.",
+    "REGULATORY: the EU, Japanese and Chinese limit entries prove no step. The EU status is not an authorisation; it means no novel food permit is needed for those forms.",
+    "LEFT OUT, checked: Ghobadi 2018 (10.4103/2277-9175.225595) put 0.5 or 1% 'G. lucidum' powder in beef sausage in Iran. The mushroom was picked wild from hornbeam trees in northern Iran and named from its appearance, so it is not shown to be this species and may well be another. At that level it would be a limited step anyway.",
+    "LEFT OUT, checked: Lysakowska 2024 (10.3390/foods13193101) replaced 3 to 12% of wheat flour in bread with a Polish retail powder (NatVita) sold as G. lucidum, with no species test found. Bread, so a limited step anyway.",
+    "LEFT OUT, checked: Bazyar 2025 (10.1002/fsn3.70676) put 5 to 20% 'G. lucidum' from a market in Tehran in chocolate, with no species test found. Its protein cannot be right: 0.43% without the mushroom and 13.0% with 20% of it would need a powder with well over 50% protein.",
+    "LEFT OUT, checked: Liang 2026 (10.1371/journal.pone.0360043) identified 11 of 18 strains from China as G. sichuanense and 7 as G. sessile by three DNA regions. It is good evidence about names and could be added as a fact later. Its sizes contradict each other (see SIZES), and we saw no protein or amino acids in it.",
+    "LEFT OUT, not checked by this review: Li 2022 (10.11937/bfyy.20214652), protein 5.10 to 13.40% and amino acids for eight Chinese strains, reported by the species lead to print no basis; the DOI did not resolve on 2027-01-01. Yu 2016 (10.3969/j.issn.1673-1689.2016.08.006), protein and amino acids of G. lingzhi fruiting body, mycelium and spores, only the abstract was readable. Yu is the paper most worth getting.",
+    "LEFT OUT, agreed: zheng-2026-mycelium Table 4 (crude protein 38.71 and 51.82%) prints no basis, and its amino acid total of 262.4 mg per 100 g cannot fit that protein. yan-2019 Table 6 (minerals) prints no basis and has impossible errors.",
+    "GAPS: no PDCAAS, DIAAS, digestibility figure or limiting amino acid; no amino acid profile that holds; no protein value for the mycelium that holds; no meat analogue or other protein food; no texture measurement; no nutrition values for the tea as drunk; no strain confirmed in a collection's own catalogue.",
+    "LAST READING, added by the species lead: the final reader found that the dimension records wrongly said the method was not stated for the spores, that one Wang 2012 specimen (HMAS 32875) is from Vietnam, and that Loyd 2018 does not say outright that the manufactured products were bought in the United States. Records and cautions were corrected and read again. Lee 2024: only cases where the natural mushroom was picked or bought are described as never having had the mushroom's identity confirmed.",
+    "LOYD 2018, added by the species lead: the text says 14 of 19 products had under 5% of reads from other Ganoderma species; its Table 3 gives 13. 'Most' holds either way."
+  ],
+  "cautions": {
+    "yan-2019-lingzhi/composition-anhui-1": {
+      "note": "Published as Ganoderma lucidum, with no DNA test reported. Listed as dry weight, but the figures add up to 100 only with the 5.97% water included, and crude fibre is a method that misses much of a mushroom's fibre."
+    },
+    "yan-2019-lingzhi/composition-jilin-1": {
+      "note": "Published as Ganoderma lucidum, with no DNA test reported. Listed as dry weight, but the figures add up to 100 only with the 5.97% water included, and crude fibre is a method that misses much of a mushroom's fibre."
+    },
+    "yan-2019-lingzhi/composition-jilin-2": {
+      "note": "Published as Ganoderma lucidum, with no DNA test reported. Listed as dry weight, but the figures add up to 100 only with the 6.36% water included, and crude fibre is a method that misses much of a mushroom's fibre."
+    },
+    "wannasawang-2023/composition-0064": {
+      "note": "The printed figures leave about 29% of the mushroom unexplained, so its carbohydrate value is left out. The nitrogen factor is not stated, and crude fibre is a method that misses much of a mushroom's fibre."
+    },
+    "wannasawang-2023/composition-0065": {
+      "note": "The printed figures leave about 30% of the mushroom unexplained, so its carbohydrate value is left out. The nitrogen factor is not stated, and crude fibre is a method that misses much of a mushroom's fibre."
+    },
+    "fraile-fabero-2021/composition": {
+      "note": "Published as Ganoderma lingzhi. Protein was counted as nitrogen × 4.38, which gives a lower figure than the common 6.25, and this is dietary fibre, which reads much higher than the crude fibre in other papers."
+    },
+    "fraile-fabero-2021/resistant-protein": {
+      "note": "This is a laboratory finding: the protein was not identified, nobody was tested for an allergy, and it does not show how often people react to reishi."
+    },
+    "chuensun-2024/fresh-tea": {
+      "note": "The three teas were made with very different amounts (2 g fresh, 0.67 g dried or 0.03 g extract per 100 mL), so the scores do not compare the forms gram for gram. Published as Ganoderma lucidum, species not tested."
+    },
+    "chuensun-2024/dried-tea": {
+      "note": "The three teas were made with very different amounts (2 g fresh, 0.67 g dried or 0.03 g extract per 100 mL), so the scores do not compare the forms gram for gram. Published as Ganoderma lucidum, species not tested."
+    },
+    "chuensun-2024/extract-tea": {
+      "note": "The three teas were made with very different amounts (2 g fresh, 0.67 g dried or 0.03 g extract per 100 mL), so the scores do not compare the forms gram for gram. Published as Ganoderma lucidum, species not tested."
+    },
+    "chuensun-2024/extract-bitterness": {
+      "note": "The teas were made with very different amounts: 0.03 g of extract or 0.67 g of dried mushroom per 100 mL. Published as Ganoderma lucidum, species not tested."
+    },
+    "chuensun-2024/not-eaten": {
+      "note": "This is about taste and toughness, not about safety."
+    },
+    "yan-2026-reishi-tea/yellow-tea": {
+      "note": "A tea, not a protein food. The panel did not clearly separate this blend from the next best one (85.60), and the reishi was bought as Ganoderma lucidum, species not tested.",
+      "ladder": false
+    },
+    "yan-2026-reishi-tea/plain-infusion": {
+      "note": "One bought sample, sold as Ganoderma lucidum and not tested for species, brewed for 5 minutes; another study found reishi tea bitter."
+    },
+    "zheng-2026-mycelium/liquid-culture": {
+      "note": "Grown in small laboratory flasks. Published as Ganoderma lucidum, with no DNA test reported."
+    },
+    "zheng-2026-mycelium/strain": {
+      "note": "Listed in the paper as Ganoderma lucidum, with no DNA test reported, so check the species before using it."
+    },
+    "wang-2012-lingzhi/cgmcc-5-65": {
+      "note": "Named in a 2012 paper, not checked in the collection's own list, so ask whether it can still be ordered."
+    },
+    "wannasawang-2023/dimensions": {
+      "note": "Measured on two strains from northern Thailand; specimens in another paper, nearly all from China, had stems up to 9 cm long."
+    },
+    "du-2023-lingzhi/accepted-name": {
+      "note": "The name is disputed: many papers and sellers call the same mushroom Ganoderma lingzhi, and others still call it Ganoderma lucidum."
+    },
+    "gbif-2549668/name": {
+      "note": "The name is disputed: many papers and sellers call the same mushroom Ganoderma lingzhi, and others still call it Ganoderma lucidum."
+    },
+    "du-2023-lingzhi/synonym": {
+      "note": "Some researchers keep Ganoderma lingzhi as the correct name for this mushroom."
+    },
+    "du-2023-lingzhi/misused-name": {
+      "note": "True Ganoderma lucidum is a different species, so a paper or label with that name may mean either one."
+    },
+    "gbif-2549668/family": {
+      "note": "Sources disagree: two papers used here place the genus in the family Ganodermataceae."
+    },
+    "nhc-2023-9/food-and-medicine-list": {
+      "note": "This covers the mushroom itself, which is too woody to eat and is used for tea and extracts, not a protein food. The list calls it Ganoderma lucidum and includes a second species, Ganoderma sinense.",
+      "ladder": false
+    },
+    "nhc-2023-9/limits": {
+      "note": "These are legal limits in China, not amounts measured in reishi, and the list calls the mushroom Ganoderma lucidum."
+    },
+    "lee-2024-yeongji/korea-food-ingredient": {
+      "note": "This comes from a research paper; we have not read the Korean list itself. It covers the mushroom, which is too woody to eat and is used for tea and extracts, not a protein food.",
+      "ladder": false
+    },
+    "lee-2024-yeongji/review-of-harm": {
+      "note": "This does not show that reishi is safe or that it caused the harm. The seven trials used capsules or tablets, not food; the case reports include liver injury, loss of blood cells and two deaths, and the authors say another mushroom or ingredient may have been to blame."
+    },
+    "fda-grn-413/beta-glucan": {
+      "note": "This covers one company's beta-glucan taken from the mycelium, not the mushroom, the whole mycelium or a protein food. FDA's page calls the fungus Ganoderma lucidum.",
+      "ladder": false
+    },
+    "eu-nfc-00372/fruiting-body": {
+      "note": "The EU entry is for Ganoderma lucidum, called reishi, and does not mention Ganoderma sichuanense or Ganoderma lingzhi, so ask a national authority whether it covers this species. Other extracts may still need approval."
+    },
+    "eu-nfc-00372/mycelium": {
+      "note": "The EU entry is for Ganoderma lucidum, called reishi, and does not mention Ganoderma sichuanense or Ganoderma lingzhi."
+    },
+    "mhlw-2026-0528/not-medicine": {
+      "note": "This decides only whether it counts as a medicine; it is not a food approval or a finding that it is safe."
+    },
+    "loyd-2018/products-dna": {
+      "note": "Twenty products bought online, of which 14 gave a clear result in the main test. The paper calls this species Ganoderma lingzhi. In a second test that worked for 19, other Ganoderma species made up under 5% of the DNA reads in most products."
+    },
+    "herb-stomp-2027-reishi/dried-slices": {
+      "note": "Plain dried slices of a woody mushroom, not a protein food. The shop calls it Ganoderma lingzhi.",
+      "ladder": false
+    },
+    "blv-2025/listed": {
+      "note": "This is a general list for the mushroom itself, not a permit for a product; extracts, isolates and biomass may still need approval as novel foods. It prints the European name Ganoderma lucidum beside the names Reishi and Ling Zhi, so it may not mean exactly this species."
+    }
+  }
+}

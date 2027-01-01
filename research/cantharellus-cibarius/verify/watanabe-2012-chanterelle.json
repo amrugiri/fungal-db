@@ -1,0 +1,45 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.jstage.jst.go.jp/article/jnsv/58/6/58_438/_pdf",
+  "sets": {
+    "watanabe-2012-chanterelle/france": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "dry_weight",
+        "strain_or_product": "dried golden chanterelle (Cantharellus cibarius), picked in France; purchased in Germany and Japan",
+        "protein_method": "not applicable, no protein value",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "vitamin_b12": {
+          "value": 1.09,
+          "unit": "μg/100 g",
+          "sd": 0.27,
+          "quote": "(France) 1.32±0.32 0.23±0.07 1.09±0.27"
+        }
+      }
+    },
+    "watanabe-2012-chanterelle/bulgaria": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "dry_weight",
+        "strain_or_product": "dried golden chanterelle (Cantharellus cibarius), picked in Bulgaria; purchased in Germany and Japan",
+        "protein_method": "not applicable, no protein value",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "vitamin_b12": {
+          "value": 1.48,
+          "unit": "μg/100 g",
+          "sd": 0.55,
+          "quote": "(Bulgaria) 1.77±0.20 0.29±0.03 1.48±0.55"
+        }
+      }
+    }
+  },
+  "facts": {}
+}

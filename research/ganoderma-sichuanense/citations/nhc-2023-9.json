@@ -1,0 +1,18 @@
+{
+  "id": "nhc-2023-9",
+  "resolved": true,
+  "matches": {
+    "title": false,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Downloaded and read the PDF: Gazette of the National Health Commission 2023 Issue 11 (Serial 240). The announcement is headed 国家卫生健康委员会公告 2023年第9号, dated 2023年11月9日, signed by the NHC and the State Administration for Market Regulation; it starts on page 16 and the annex continues on page 17. Number, date, issuing bodies and pages agree.",
+    "Title differs: the source file's Chinese title '关于党参等9种新增按照传统既是食品又是中药材的物质公告' is not printed. The printed heading is '国家卫生健康委员会公告 2023年第9号' and the annex is '党参等9种新增按照传统既是食品又是中药材的物质目录'. The source's title is a made-up description.",
+    "The annex lists 赤芝 Ganoderma lucidum (Leyss. ex Fr.) Karst. and 紫芝 Ganoderma sinense Zhao, Xu et Zhang, part 子实体, under 灵芝. It does not name G. sichuanense.",
+    "Regulatory notice, so peer_reviewed is false."
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "lee-2024-yeongji",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": true,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Resolved through Crossref (https://api.crossref.org/works/10.22246/jikm.2024.45.4.710); title, first author and year agree. No update-to or updated-by, and the filter updates:<doi> returns 0 works.",
+    "Crossref title is the English one and carries stray HTML (<italic>); the journal page gives the same title plus the Korean title. Volume 45, issue 4, pages 710-725, date 2024-09-30 all agree.",
+    "Author list: the source file writes the fourth author as 'Koo G'; Crossref and the journal page give 'Ku, Kibeom' (Korean 구기범). Differs only in romanisation. First author (Lee Seyeon) agrees.",
+    "Journal page (https://www.jikm.or.kr/journal/view.php?number=5281) shows received 2024-08-30, revised 2024-09-23, accepted 2024-09-23 and an editorial board, but no explicit peer-review statement was found on the article, About or Editorial pages. peer_reviewed is true on that basis; a person may want to confirm the journal's policy."
+  ]
+}

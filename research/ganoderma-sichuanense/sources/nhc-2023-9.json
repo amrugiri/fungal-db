@@ -1,0 +1,43 @@
+{
+ "source": {
+  "id": "nhc-2023-9",
+  "kind": "regulatory",
+  "authors": "National Health Commission and State Administration for Market Regulation of China",
+  "year": 2023,
+  "title": "国家卫生健康委员会公告 2023年 第9号 (Notice 2023 No. 9), with the annex 党参等9种新增按照传统既是食品又是中药材的物质目录 (nine substances added as both food and Chinese medicine)",
+  "venue": "National Health Commission Gazette 2023(11), pages 16-17",
+  "doi": null,
+  "url": "https://www.nhc.gov.cn/cms-search/downFiles/afd501ee12ee480fb2ccb9e638e7ed90.pdf",
+  "access": "full_text",
+  "read_at": "https://www.nhc.gov.cn/cms-search/downFiles/afd501ee12ee480fb2ccb9e638e7ed90.pdf",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "nhc-2023-9/food-and-medicine-list",
+   "field": "approval",
+   "value": "China added lingzhi fruiting bodies to its list of substances that are both food and traditional medicine",
+   "record": {
+    "jurisdiction": "China",
+    "identifier": "Notice 2023 No. 9",
+    "date": "2023-11-09",
+    "outcome_words": "纳入按照传统既是食品又是中药材的物质目录 (added to the list of substances that are by tradition both food and Chinese medicine)",
+    "strain_or_product": "Fruiting body, listed as Ganoderma lucidum (赤芝) and Ganoderma sinense (紫芝)"
+   },
+   "quote": "现将党参、肉苁蓉（荒漠）、铁皮石斛、西洋参、\n黄芪、灵芝、山茱萸、天麻、杜仲叶等9种物质纳入按照传统既是食品又是中药材的物质目录。 … 赤芝 Ganoderma lucidum(Leyss. ex Fr.)\nKarst. … 多孔菌科 子实体",
+   "locator": "Notice text, p. 16; annex, p. 17"
+  },
+  {
+   "id": "nhc-2023-9/limits",
+   "field": "safety_note",
+   "value": "China limits metals in the dried mushroom to 1.0 mg/kg lead, 0.5 mg/kg cadmium, 1.0 mg/kg arsenic and 0.1 mg/kg mercury",
+   "record": {
+    "material": "dried fruiting body"
+   },
+   "quote": "铅（Pb）≤1.0\n镉（Cd）≤0.5\n砷（As）≤1.0\n汞（Hg）≤0.1 … 安全限量值（mg/kg） … 限量值基于干品确定，鲜品根据干品按水分进行折算。",
+   "locator": "Annex, p. 17, entry 灵芝; note b"
+  }
+ ],
+ "rejected": []
+}

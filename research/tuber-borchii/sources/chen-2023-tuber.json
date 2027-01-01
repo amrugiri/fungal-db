@@ -1,0 +1,47 @@
+{
+ "source": {
+  "id": "chen-2023-tuber",
+  "kind": "journal",
+  "authors": "Chen CC, Nargotra P, Kuo CH, Liu YC",
+  "year": 2023,
+  "title": "High-Molecular-Weight Exopolysaccharides Production from Tuber borchii Cultivated by Submerged Fermentation",
+  "venue": "International Journal of Molecular Sciences 24(5):4875",
+  "doi": "10.3390/ijms24054875",
+  "url": "https://doi.org/10.3390/ijms24054875",
+  "access": "full_text",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10002917/",
+  "funding": "National Science and Technology Council of Taiwan (NSTC-111-2221-E-005-040 and NSTC-111-2221-E-992-005-MY3); Ministry of Education, Taiwan (ATU plan)"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "chen-2023-tuber/liquid-culture",
+   "field": "production",
+   "value": "The mycelium grows in liquid culture without a tree. With sucrose and yeast extract it reached 5.38 g of dry mycelium per litre",
+   "record": {
+    "form": "mycelium",
+    "process": "submerged fermentation in shake flasks, 25 °C, 28 days"
+   },
+   "quote": "The results showed that sucrose (80 g/L) and yeast extract (20 g/L) yielded maximum mycelial biomass (5.38 ± 0.01 g/L), EPS (0.70 ± 0.02 g/L), and IPS (1.76 ± 0.01 g/L).",
+   "locator": "Abstract; culture time and dry weight method in Materials and Methods"
+  },
+  {
+   "id": "chen-2023-tuber/strain",
+   "field": "strain",
+   "value": "ATCC MYA-1019, grown as mycelium in liquid culture",
+   "record": {
+    "collection": "ATCC",
+    "number": "MYA-1019",
+    "used_for": "submerged fermentation study"
+   },
+   "quote": "The truffle strain used in the present study was Tuber borchii (ATCC® MYA1019™), which was purchased from the American Type Culture Collection (ATCC, Manassas, VA, USA).",
+   "locator": "Materials and Methods, 3.1"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Polysaccharide yields per litre",
+   "why": "Amounts in the culture, not the make-up of the mycelium"
+  }
+ ]
+}

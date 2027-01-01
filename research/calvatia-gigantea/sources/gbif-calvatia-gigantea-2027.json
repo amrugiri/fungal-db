@@ -1,0 +1,39 @@
+{
+ "source": {
+  "id": "gbif-calvatia-gigantea-2027",
+  "kind": "taxonomy_db",
+  "authors": "GBIF Secretariat",
+  "year": 2027,
+  "title": "Calvatia gigantea (Batsch) Lloyd",
+  "venue": "GBIF Backbone Taxonomy",
+  "doi": null,
+  "url": "https://www.gbif.org/species/2536058",
+  "access": "full_text",
+  "read_at": "https://api.gbif.org/v1/species/match?name=Calvatia%20gigantea&kingdom=Fungi",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "gbif-calvatia-gigantea-2027/name",
+   "field": "accepted_name",
+   "value": "Calvatia gigantea",
+   "record": {
+    "authority": "(Batsch) Lloyd"
+   },
+   "quote": "\"scientificName\":\"Calvatia gigantea (Batsch) Lloyd\",\"canonicalName\":\"Calvatia gigantea\",\"rank\":\"SPECIES\",\"status\":\"ACCEPTED\"",
+   "locator": "whole record"
+  },
+  {
+   "id": "gbif-calvatia-gigantea-2027/lineage",
+   "field": "lineage",
+   "value": "Fungi, Basidiomycota, Agaricomycetes, Agaricales, Lycoperdaceae, Calvatia",
+   "record": {
+    "rank": "kingdom to genus"
+   },
+   "quote": "\"kingdom\":\"Fungi\",\"phylum\":\"Basidiomycota\",\"order\":\"Agaricales\",\"family\":\"Lycoperdaceae\",\"genus\":\"Calvatia\" [...] \"class\":\"Agaricomycetes\"",
+   "locator": "whole record"
+  }
+ ],
+ "rejected": []
+}

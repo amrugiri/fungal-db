@@ -1,0 +1,299 @@
+{
+ "source": {
+  "id": "chiappetta-2026",
+  "kind": "journal",
+  "authors": "Chiappetta A, Sicari V, Tundis R, Gattuso A, Pino R, Pellegrino M, Garofalo K, Muzzalupo I, Loizzo MR",
+  "year": 2026,
+  "title": "Integrated taxonomic characterization, postharvest quality evolution, and sustainable conservation of truffle species from Calabria (Southern Italy)",
+  "venue": "Italian Journal of Food Science 38(2):229-256",
+  "doi": "10.15586/ijfs.v38i2.3495",
+  "url": "https://doi.org/10.15586/ijfs.v38i2.3495",
+  "access": "full_text",
+  "read_at": "https://www.itjfs.com/index.php/ijfs/article/download/3495/1982",
+  "funding": "University of Calabria (ex-60% grant); MICROLIVE Project, PSR Calabria 2014-2020, Measure 16"
+ },
+ "sets": [
+  {
+   "id": "chiappetta-2026/firmness-fresh",
+   "kind": "texture",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 2, row TBUR, t0",
+   "record": {
+    "material": "fruiting_body",
+    "preparation": "raw, before storage (day 0)",
+    "instrument": "TA.TX2 texture analyser (Stable Microsystems) with a 4 mm cylinder probe (P/4)",
+    "test_settings": "puncture test, 5 mm deep; firmness is the maximum force",
+    "comparison_samples": "Tuber aestivum var. uncinatum and Tuber mesentericum, tested at the same times"
+   },
+   "rows": [
+    {
+     "key": "firmness",
+     "value": 21.67,
+     "sd": 0.56,
+     "unit": "N",
+     "quote": "TBUR 21.67 ± 0.56a 19.44 ± 0.86b 17.44 ± 0.87c 15.84 ± 0.82d 14.09 ± 1.02e **"
+    }
+   ]
+  },
+  {
+   "id": "chiappetta-2026/firmness-rice-28d",
+   "kind": "texture",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 2, row TBUR, t28",
+   "record": {
+    "material": "fruiting_body",
+    "preparation": "raw, after 28 days at 4°C under rice",
+    "instrument": "TA.TX2 texture analyser (Stable Microsystems) with a 4 mm cylinder probe (P/4)",
+    "test_settings": "puncture test, 5 mm deep; firmness is the maximum force",
+    "comparison_samples": "Tuber aestivum var. uncinatum and Tuber mesentericum, tested at the same times"
+   },
+   "rows": [
+    {
+     "key": "firmness",
+     "value": 14.09,
+     "sd": 1.02,
+     "unit": "N",
+     "quote": "TBUR 21.67 ± 0.56a 19.44 ± 0.86b 17.44 ± 0.87c 15.84 ± 0.82d 14.09 ± 1.02e **"
+    }
+   ]
+  },
+  {
+   "id": "chiappetta-2026/firmness-vacuum-28d",
+   "kind": "texture",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 2, row TBUV, t28",
+   "record": {
+    "material": "fruiting_body",
+    "preparation": "raw, after 28 days at 4°C in a vacuum pack",
+    "instrument": "TA.TX2 texture analyser (Stable Microsystems) with a 4 mm cylinder probe (P/4)",
+    "test_settings": "puncture test, 5 mm deep; firmness is the maximum force",
+    "comparison_samples": "Tuber aestivum var. uncinatum and Tuber mesentericum, tested at the same times"
+   },
+   "rows": [
+    {
+     "key": "firmness",
+     "value": 15.03,
+     "sd": 0.92,
+     "unit": "N",
+     "quote": "TBUV 21.67 ± 1.64a 20.12 ± 1.08b 18.78 ± 0.59c 16.89 ± 0.74d 15.03 ± 0.92e **"
+    }
+   ]
+  },
+  {
+   "id": "chiappetta-2026/fresh-texture-score",
+   "kind": "sensory_panel",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 9, parameter texture, row TBUR, day 0",
+   "record": {
+    "material": "fruiting_body",
+    "preparation": "raw, before storage (day 0)",
+    "panel_size": "6",
+    "panel_type": "trained judges from the CibusLab Association; median scores, each sample judged three times",
+    "comparison_samples": "Tuber aestivum var. uncinatum and Tuber mesentericum, tested at the same times",
+    "scale_min": "1",
+    "scale_max": "9",
+    "scale_words": "1 = unacceptable; 3 = soft; 5 = moderately soft; 7 = moderately hard; 9 = hard"
+   },
+   "rows": [
+    {
+     "key": "texture",
+     "value": 6.8,
+     "unit": "score",
+     "quote": "TBUR 6.8 6.1 6.0 5.9 5.1"
+    }
+   ]
+  },
+  {
+   "id": "chiappetta-2026/fresh-aroma-flavour",
+   "kind": "sensory_panel",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 9, parameters aroma, flavour and global judgement, row TBUR, day 0",
+   "record": {
+    "material": "fruiting_body",
+    "preparation": "raw, before storage (day 0)",
+    "panel_size": "6",
+    "panel_type": "trained judges from the CibusLab Association; median scores, each sample judged three times",
+    "comparison_samples": "Tuber aestivum var. uncinatum and Tuber mesentericum, tested at the same times",
+    "scale_min": "1",
+    "scale_max": "5",
+    "scale_words": "global judgement: 1 = unacceptable; 3 = moderately acceptable; 5 = excellent"
+   },
+   "rows": [
+    {
+     "key": "aroma",
+     "value": 4.9,
+     "unit": "score",
+     "quote": "TBUR 4.9 4.4 4.0 3.7 3.0"
+    },
+    {
+     "key": "flavour",
+     "value": 4.0,
+     "unit": "score",
+     "quote": "TBUR 4.0 3.9 3.6 3.3 2.8"
+    },
+    {
+     "key": "global_judgement",
+     "value": 5.0,
+     "unit": "score",
+     "quote": "TBUR 5.0 4.8 4.7 4.0 3.3"
+    }
+   ]
+  },
+  {
+   "id": "chiappetta-2026/rice-28d-texture-score",
+   "kind": "sensory_panel",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 9, parameter texture, row TBUR, day 28",
+   "record": {
+    "material": "fruiting_body",
+    "preparation": "raw, after 28 days at 4°C under rice",
+    "panel_size": "6",
+    "panel_type": "trained judges from the CibusLab Association; median scores, each sample judged three times",
+    "comparison_samples": "Tuber aestivum var. uncinatum and Tuber mesentericum, tested at the same times",
+    "scale_min": "1",
+    "scale_max": "9",
+    "scale_words": "1 = unacceptable; 3 = soft; 5 = moderately soft; 7 = moderately hard; 9 = hard"
+   },
+   "rows": [
+    {
+     "key": "texture",
+     "value": 5.1,
+     "unit": "score",
+     "quote": "TBUR 6.8 6.1 6.0 5.9 5.1"
+    }
+   ]
+  },
+  {
+   "id": "chiappetta-2026/rice-28d-aroma-flavour",
+   "kind": "sensory_panel",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 9, parameters aroma, flavour and global judgement, row TBUR, day 28",
+   "record": {
+    "material": "fruiting_body",
+    "preparation": "raw, after 28 days at 4°C under rice",
+    "panel_size": "6",
+    "panel_type": "trained judges from the CibusLab Association; median scores, each sample judged three times",
+    "comparison_samples": "Tuber aestivum var. uncinatum and Tuber mesentericum, tested at the same times",
+    "scale_min": "1",
+    "scale_max": "5",
+    "scale_words": "global judgement: 1 = unacceptable; 3 = moderately acceptable; 5 = excellent"
+   },
+   "rows": [
+    {
+     "key": "aroma",
+     "value": 3.0,
+     "unit": "score",
+     "quote": "TBUR 4.9 4.4 4.0 3.7 3.0"
+    },
+    {
+     "key": "flavour",
+     "value": 2.8,
+     "unit": "score",
+     "quote": "TBUR 4.0 3.9 3.6 3.3 2.8"
+    },
+    {
+     "key": "global_judgement",
+     "value": 3.3,
+     "unit": "score",
+     "quote": "TBUR 5.0 4.8 4.7 4.0 3.3"
+    }
+   ]
+  },
+  {
+   "id": "chiappetta-2026/vacuum-28d-texture-score",
+   "kind": "sensory_panel",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 9, parameter texture, row TBUV, day 28",
+   "record": {
+    "material": "fruiting_body",
+    "preparation": "raw, after 28 days at 4°C in a vacuum pack",
+    "panel_size": "6",
+    "panel_type": "trained judges from the CibusLab Association; median scores, each sample judged three times",
+    "comparison_samples": "Tuber aestivum var. uncinatum and Tuber mesentericum, tested at the same times",
+    "scale_min": "1",
+    "scale_max": "9",
+    "scale_words": "1 = unacceptable; 3 = soft; 5 = moderately soft; 7 = moderately hard; 9 = hard"
+   },
+   "rows": [
+    {
+     "key": "texture",
+     "value": 6.0,
+     "unit": "score",
+     "quote": "TBUV 6.8 6.6 6.4 6.2 6.0"
+    }
+   ]
+  },
+  {
+   "id": "chiappetta-2026/vacuum-28d-aroma-flavour",
+   "kind": "sensory_panel",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Table 9, parameters aroma, flavour and global judgement, row TBUV, day 28",
+   "record": {
+    "material": "fruiting_body",
+    "preparation": "raw, after 28 days at 4°C in a vacuum pack",
+    "panel_size": "6",
+    "panel_type": "trained judges from the CibusLab Association; median scores, each sample judged three times",
+    "comparison_samples": "Tuber aestivum var. uncinatum and Tuber mesentericum, tested at the same times",
+    "scale_min": "1",
+    "scale_max": "5",
+    "scale_words": "global judgement: 1 = unacceptable; 3 = moderately acceptable; 5 = excellent"
+   },
+   "rows": [
+    {
+     "key": "aroma",
+     "value": 3.3,
+     "unit": "score",
+     "quote": "TBUV 4.9 4.3 4.1 3.8 3.3"
+    },
+    {
+     "key": "flavour",
+     "value": 3.2,
+     "unit": "score",
+     "quote": "TBUV 4.0 4.0 3.8 3.5 3.2"
+    },
+    {
+     "key": "global_judgement",
+     "value": 3.2,
+     "unit": "score",
+     "quote": "TBUV 5.0 4.8 4.4 3.9 3.2"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "chiappetta-2026/smell",
+   "field": "flavour",
+   "value": "The smell is strong, slightly pungent and garlicky, and pleasant in small amounts",
+   "record": {
+    "material": "fruiting body",
+    "how_judged": "authors' species description; the paper does not say how it was judged"
+   },
+   "quote": "Aroma: It is strong, slightly pungent, garlicky, and pleasant in small amounts.",
+   "locator": "Morphological characterization, Tuber borchii, p. 236"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Ascospores 24–33 (L) × 30–45 (W) µm",
+   "why": "The printed length is smaller than the width, so the two look swapped. leonardi-2021-tuber is used instead"
+  },
+  {
+   "what": "Moisture of truffles, approximately 74%",
+   "why": "A general remark, not measured on this species here"
+  },
+  {
+   "what": "Weight loss in the text, −5.86 to −6.56%",
+   "why": "Does not match Table 1"
+  }
+ ]
+}

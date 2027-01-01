@@ -1,0 +1,16 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5393068/fullTextXML",
+  "sets": {},
+  "facts": {
+    "falandysz-2017-metals/cd-pb": {
+      "found": true,
+      "value": "Ten collections of C. cibarius in Poland: cadmium 0.23-1.6, lead 0.17-0.66 and arsenic 0.066-0.21 mg/kg dry biomass; one composite sample from Yuxi, Yunnan, China: cadmium 0.58, lead 1.1, arsenic 0.75",
+      "record": {
+        "material": "fruiting_body"
+      },
+      "quote": "Arsenic in C. cibarius from Poland was at 0.066 to 0.21 mg kg−1 db […] This metallic element occurred at 1.6 mg kg−1 db in C. cibarius from the Pieszków site in the Świętokrzyskie Mountains region, which could be considered as elevated compared to the range from 0.23 to 0.82 mg kg−1 db for other places in Poland in this study (Table 2). […] Lead in C. cibarius and C. tubaeformis from Poland was respectively at range 0.17–0.66 and 0.64–0.72 mg kg−1 db and similar to C. cibarius in Yunnan, i.e., at 1.1 mg kg−1 db.",
+      "agrees": true
+    }
+  }
+}

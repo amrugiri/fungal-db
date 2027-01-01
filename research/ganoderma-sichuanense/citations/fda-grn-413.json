@@ -1,0 +1,16 @@
+{
+  "id": "fda-grn-413",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Opened https://hfpappexternal.fda.gov/scripts/fdcc/index.cfm?set=grasnotices&id=413 (HTTP 200). It reads 'GRN No. 413 Beta glucans derived from Ganoderma lucidum mycelium', notifier Super Beta Glucan, Inc., filed Jan 11, 2012, closed Aug 10, 2012, 'FDA has no questions'. Year 2012 matches.",
+    "The subject is beta glucans from G. lucidum mycelium, not the whole mushroom and not G. sichuanense. Regulatory record, so peer_reviewed is false."
+  ]
+}

@@ -1,0 +1,108 @@
+{
+ "source": {
+  "id": "shao-2021-cibarius",
+  "kind": "journal",
+  "authors": "Shao S.-C., Liu P.-G., Wei T.-Z., Herrera M.",
+  "year": 2021,
+  "title": "New insights into the taxonomy of the genus Cantharellus in China: epityfication of C. yunnanensis W.F. Chiu and the first record of C. cibarius Fr.",
+  "venue": "Cryptogamie, Mycologie 42(3): 25-37",
+  "doi": "10.5252/cryptogamie-mycologie2021v42a3",
+  "url": "https://doi.org/10.5252/cryptogamie-mycologie2021v42a3",
+  "access": "full_text",
+  "read_at": "https://sciencepress.mnhn.fr/sites/default/files/articles/pdf/mycologie2021v42a3.pdf",
+  "funding": null
+ },
+ "sets": [
+  {
+   "id": "shao-2021-cibarius/china-microscopic",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "pp. 33-34, \"Description of the Chinese collection\"",
+   "record": {
+    "strain_or_product": "one collection from Changbai Mountain, Jilin, China (HKAS 58234)",
+    "conditions": "wild, August 2010",
+    "method": "light microscopy; spore print showed no color"
+   },
+   "rows": [
+    {
+     "key": "spore_length",
+     "min": 8,
+     "max": 10,
+     "unit": "μm",
+     "quote": "walled, 8-10 × 5-6 μm."
+    },
+    {
+     "key": "spore_width",
+     "min": 5,
+     "max": 6,
+     "unit": "μm",
+     "quote": "walled, 8-10 × 5-6 μm."
+    },
+    {
+     "key": "basidium_length",
+     "min": 80,
+     "max": 105,
+     "unit": "μm",
+     "quote": "80-105 × 7-9 (-10) μm, long and slender, 5-6 sterigmata."
+    },
+    {
+     "key": "basidium_width",
+     "min": 7,
+     "max": 9,
+     "unit": "μm",
+     "quote": "80-105 × 7-9 (-10) μm, long and slender, 5-6 sterigmata."
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "shao-2021-cibarius/name",
+   "field": "accepted_name",
+   "value": "Cantharellus cibarius Fr.",
+   "record": {
+    "authority": "Fries, Systema Mycologicum 1: 318 (1821)"
+   },
+   "quote": "Cantharellus cibarius Fr. (Figs 5-6) In Systema Mycologicum (Lundae) 1: 318 (1821).",
+   "locator": "p. 32"
+  },
+  {
+   "id": "shao-2021-cibarius/synonym-craterellus",
+   "field": "synonym",
+   "value": "Craterellus cibarius (Fr.) Quél.",
+   "record": {},
+   "quote": "Craterellus cibarius (Fr.: Fr.) Quél., Flore mycologique de la France et des pays limi­trophes: 37 (1888).",
+   "locator": "p. 32, list of synonyms"
+  },
+  {
+   "id": "shao-2021-cibarius/synonym-edulis",
+   "field": "synonym",
+   "value": "Cantharellus edulis Pers.",
+   "record": {},
+   "quote": "Cantharellus edulis Pers., Neues Magazin für die Botanik 1: 106 (1794) [nom. illeg. Art. 52.1].",
+   "locator": "p. 32, list of synonyms"
+  },
+  {
+   "id": "shao-2021-cibarius/folds",
+   "field": "morphology",
+   "value": "Gill-like folds, up to 3 mm, run down the stem; they fork and join only near the cap edge",
+   "record": {
+    "structure": "underside of the cap"
+   },
+   "quote": "With well-defined gill-like folds, up to 3 mm, decurrent, fork­ing and anastomosing only near the cap margin, pale yellow to light yellow (3A2, 3A3).",
+   "locator": "p. 33, \"Hymenophore\""
+  },
+  {
+   "id": "shao-2021-cibarius/cap",
+   "field": "morphology",
+   "value": "Cap rounded, then flat, orange-yellow with a bright yellow edge; stem solid, narrowing downwards",
+   "record": {
+    "structure": "cap and stem"
+   },
+   "quote": "Convex-planar, later becoming more or less planar with age; margin incurved or straight, regular or folded, smooth, thin; with surface smooth to minutely pubescent, orange-yellow (3A7, 3A8) to bright yellow at the margin (1A7, 2A6). […] Solid, subcylindrical tapering downwards",
+   "locator": "p. 33, \"Pileus\" and \"Stipe\""
+  }
+ ],
+ "rejected": []
+}

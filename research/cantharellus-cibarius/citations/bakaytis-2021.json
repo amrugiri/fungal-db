@@ -1,0 +1,17 @@
+{
+  "id": "bakaytis-2021",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": true,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Crossref record for the DOI matches the source on title, first author, year and author count. Foods and Raw Materials vol. 9 issue 2 pp. 234-243, issued 2021-11-09, three authors in the same order, first Bakaytis Valentina. no update-to or updated-by in the record, and https://api.crossref.org/works?filter=updates:<doi> returns 0 works, so Crossref records no retraction, correction or concern.",
+    "Author initials: Crossref gives only one given name (Valentina, Olga, Yuliya), while the source prints two initials (V.I., O.V., Yu.Yu.). The family names and the first initials agree; the second initials (likely patronymics) are not in Crossref and could not be checked. The article PDF could not be read here (its text is compressed).",
+    "Peer review NOT confirmed from the journal. DOAJ returns 0 results for ISSN 2308-4057 and 2310-9599, the journal's own site (jfrm.ru, fructodtech) did not answer from here, and the PDF gave no readable received/accepted dates. Crossref shows the journal as Foods and raw materials, publisher Kemerovo State University, 618 DOIs. peer_reviewed is set true because it is a research article in a scholarly journal, not on a quoted policy. A person should confirm."
+  ]
+}

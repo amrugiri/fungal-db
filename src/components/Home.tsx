@@ -31,7 +31,7 @@ const Step = ({ d, on }: { d: 1 | -1; on: (d: number) => void }) => <button type
 /* Every species on one table: the numbers people compare first. */
 export function Find({ all }: { all: Card[] }) {
   const [on, setOn] = useState<number[]>([]), [q, setQ] = useState(""), want = q.trim().toLowerCase();
-  const list = all.filter((s) => on.every((i) => s.has[i]) && `${s.name} ${common(s) ?? ""}`.toLowerCase().includes(want));
+  const list = all.filter((s) => on.every((i) => s.has[i]) && `${s.name.toLowerCase()} ${s.also}`.includes(want));
   const N = ({ s, h, l }: { s: Card; h: ReturnType<typeof best.protein>; l: string }) => <td data-l={l}>{h ? <><Num s={s} x={h.set} r={h.row} />{h.row.key === "protein" && h.set.basis !== "dry_weight" ? <span className="mut block text-sm">{BASIS[h.set.basis]}</span> : null}</> : <span className="none">No data</span>}</td>;
   return (
     <section id="all" className="sec sec-wide">

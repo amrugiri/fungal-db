@@ -1,0 +1,29 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13512221/fullTextXML",
+  "sets": {},
+  "facts": {
+    "yan-2026-reishi-tea/yellow-tea": {
+      "found": true,
+      "value": "Yellow tea and G. lucidum blended and brewed as a tea. Of six blends, yellow tea to G. lucidum 2:3 by mass had the highest total score, 86.00 on a 100-point system; yellow tea alone scored 80.00.",
+      "record": {
+        "product_type": "blended tea",
+        "form_used": "not stated",
+        "inclusion_level": "yellow tea to G. lucidum 2:3 (w/w)",
+        "main_result": "GY-4 86.00 ± 0.33 a; yellow tea alone 80.00 ± 0.29 e"
+      },
+      "quote": "Among all blends, GY-4 (YT:GL = 2:3) obtained the highest total score (86.0, Figure 1c)",
+      "agrees": true
+    },
+    "yan-2026-reishi-tea/plain-infusion": {
+      "found": true,
+      "value": "G. lucidum brewed alone: strong G. lucidum aroma, weak taste and pasty mouthfeel.",
+      "record": {
+        "material": "infusion of G. lucidum alone",
+        "how_judged": "seven trained panelists"
+      },
+      "quote": "GL | 0:1 | - | Orange-yellow and bright | - | Strong G. lucidum aroma | - | Weak taste and pasty mouthfeel | -",
+      "agrees": true
+    }
+  }
+}

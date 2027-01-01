@@ -1,0 +1,17 @@
+{
+  "id": "bak-2023",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "corrected",
+  "peer_reviewed": true,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Crossref record for the DOI matches the source on title, first author, year and author count. Food Chemistry Advances vol. 2, article 100193, issued 2023-10, five authors in the same order (Bak, Bauer, Rattner, Wagner, Ludewig), first Bak Kathrine H. Title difference is markup only: Crossref prints \"&amp;\" where the source has \"&\". Crossref lists no funder for this paper, so the City of Vienna grant in the source is not confirmed by Crossref (not checked further).",
+    "Correction: Crossref holds an update on this paper. updated-by lists 10.1016/j.focha.2023.100423, type erratum, dated 2023-12-01, and https://api.crossref.org/works?filter=updates:10.1016/j.focha.2023.100193 returns 1 work. The erratum's title is \"Erratum regarding Missing Ethical statements in previously published articles\"; it is a batch notice that updates eight Food Chemistry Advances papers at once. Its title points to an added ethics statement, not to a changed number, but the erratum page could not be read (doi.org redirects to linkinghub.elsevier.com, which returned only \"Redirecting\"), so that is inferred from the title. The verifier or a person should read the erratum before relying on any value from this paper.",
+    "Peer review: DOAJ (ISSN 2772-753X) lists Food Chemistry Advances with \"Single anonymous peer review\" (review process page https://www.sciencedirect.com/journal/food-chemistry-advances/publish/guide-for-authors)."
+  ]
+}

@@ -1,0 +1,41 @@
+{
+ "source": {
+  "id": "ori-2023",
+  "kind": "journal",
+  "authors": "Ori F, Leonardi M, Puliga F, Lancellotti E, Pacioni G, Iotti M, Zambonelli A",
+  "year": 2023,
+  "title": "Ectomycorrhizal Fungal Community and Ascoma Production in a Declining Tuber borchii Plantation",
+  "venue": "Journal of Fungi 9(6):678",
+  "doi": "10.3390/jof9060678",
+  "url": "https://doi.org/10.3390/jof9060678",
+  "access": "full_text",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10301055/",
+  "funding": "National Recovery and Resilience Plan (NRRP), National Biodiversity Future Center, CUP J33C22001190001"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "ori-2023/orchard",
+   "field": "production",
+   "value": "Farmed on tree roots: seedlings of pine, oak and hazel were given lab-grown mycelium and planted over about 530 m2",
+   "record": {
+    "form": "fruiting body",
+    "process": "truffle plantation; tree seedlings inoculated with mycelium of five strains"
+   },
+   "quote": "The seedlings of four ECM host species (Pinus pinea L., Quercus pubescens Willd., Q. robur L., and Corylus avellana L.) were inoculated with mycelium from five T. borchii strains and planted in autumn 2007 and 2008 in an area covering about 530 m2.",
+   "locator": "Materials and Methods, 2.1"
+  },
+  {
+   "id": "ori-2023/yield",
+   "field": "production",
+   "value": "That plantation gave 1330 g of truffles in six years. The harvest fell from 722 g in 2016 to none in 2021",
+   "record": {
+    "form": "fruiting body",
+    "process": "truffle plantation near Bologna, Italy, harvested 2016 to 2021"
+   },
+   "quote": "The production of T. borchii over 6 years was 249 ascomata with a total weight of 1330 g. It decreased steadily from 2016 (722 g) to 2020 (20 g), and in 2021, no T. borchii ascomata were found (Figure 1).",
+   "locator": "Results, 3.1. Ascoma Production"
+  }
+ ],
+ "rejected": []
+}

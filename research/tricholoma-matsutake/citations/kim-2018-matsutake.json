@@ -1,0 +1,18 @@
+{
+  "id": "kim-2018-matsutake",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": true,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "DOI 10.14480/JM.2018.16.3.208 is not in Crossref (api.crossref.org returns 404, title search finds no match). doi.org/doiRA reports the registration agency as KISTI. doi.org resolves it with a 302 to koreascience.or.kr/journal/view.jsp?kj=BSHGBD&py=2018&vnc=v16n3&sp=208, which lands on koreascience.or.kr/article/JAKO201831854884541.page.",
+    "PDF at read_at, first page: 'Journal of Mushrooms', Research Article, pages 208-212, DOI http://dx.doi.org/10.14480/JM.2018.16.3.208, Print ISSN 1738-0294 / Online ISSN 2288-8853, Korean Society of Mushroom Science, Received August 29 2018, Revised September 14 2018, Accepted September 28 2018. Title and first author Kyung-Je Kim as in the record. The page metadata gives the journal as 'Journal of Mushroom' (no s) and the PDF as 'Journal of Mushrooms'; the record follows the PDF.",
+    "Retraction status is 'none' only in the sense that no notice was found: Crossref cannot report updates for a KISTI DOI, and the koreascience page and PDF first page show no retraction or correction notice. No other registry was searched for one.",
+    "Peer review is inferred from the received/revised/accepted dates and the society journal; the journal's review policy was not read."
+  ]
+}

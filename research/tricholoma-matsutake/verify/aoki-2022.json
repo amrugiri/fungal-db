@@ -1,0 +1,114 @@
+{
+  "reader": "second reader, blind (Claude agent); last reading of facts and set records on 2027-01-01, not blind (Claude agent)",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10033251/",
+  "sets": {
+    "aoki-2022/mushroom-size": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "species description of Tricholoma matsutake; macroscopic characters cited from Kawamura (1955) and Imazeki and Hongo (1957) and the authors' own observations; epitype AY-2041007-002 (= TNS-F 82226), Nagano, Japan",
+        "conditions": "wild basidiomata",
+        "method": "not stated for cap and stipe size"
+      },
+      "rows": {
+        "cap_diameter": {
+          "min": 8,
+          "max": 20,
+          "unit": "cm",
+          "quote": "Pileus 8-20(-30) cm diam"
+        },
+        "stem_length": {
+          "min": 10,
+          "max": 20,
+          "unit": "cm",
+          "quote": "Stipe 10-20(-30) × 1.5-3(-5) cm length and width"
+        },
+        "stem_diameter": {
+          "min": 1.5,
+          "max": 3,
+          "unit": "cm",
+          "quote": "Stipe 10-20(-30) × 1.5-3(-5) cm length and width"
+        }
+      }
+    },
+    "aoki-2022/microscopic-size": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "epitype AY-2041007-002 and the other T. matsutake specimens examined (Japan, North Korea, Finland, Sweden, Ukraine, Bhutan, China)",
+        "conditions": "dried specimens; gills rehydrated in 5% KOH for 30 min, mounted in lactic acid",
+        "method": "differential interference contrast microscope, 100x oil-immersion objective, measured on micrographs with ImageJ; range given as minimum-average-maximum of the specimen means"
+      },
+      "rows": {
+        "spore_length": {
+          "min": 6.5,
+          "max": 7.9,
+          "unit": "µm",
+          "quote": "Basidiospores (5.8-)6.5-7.1-7.9(-10.3) × (4.1-)5.1-5.5-6.1(-9.6) µm length and width"
+        },
+        "spore_width": {
+          "min": 5.1,
+          "max": 6.1,
+          "unit": "µm",
+          "quote": "Basidiospores (5.8-)6.5-7.1-7.9(-10.3) × (4.1-)5.1-5.5-6.1(-9.6) µm length and width"
+        },
+        "basidium_length": {
+          "min": 32.9,
+          "max": 42.2,
+          "unit": "µm",
+          "quote": "Basidia (22.8-)32.9-38.1-42.2(-59.7) × (4.9-)6.9-7.5-8.0(-11.9), clavate"
+        },
+        "basidium_width": {
+          "min": 6.9,
+          "max": 8,
+          "unit": "µm",
+          "quote": "Basidia (22.8-)32.9-38.1-42.2(-59.7) × (4.9-)6.9-7.5-8.0(-11.9), clavate"
+        }
+      }
+    }
+  },
+  "facts": {
+    "aoki-2022/synonym-nauseosum": {
+      "found": true,
+      "value": "Tricholoma nauseosum (A. Blytt) Kytöv. (1988) is listed as a synonym of T. matsutake. Swedish matsutake had been identified under that name, and Scandinavian T. nauseosum is the same species as Japanese T. matsutake",
+      "quote": "= Tricholoma nauseosum (A. Blytt) Kytöv., Karstenia 28: 69, 1988. … Swedish matsutake that had been identified as Tricholoma nauseosum (A. Blytt) Kytöv. (Kytövuori, 1988) was shown phylogenetically to be conspecific with Japanese T. matsutake",
+      "agrees": true
+    },
+    "aoki-2022/synonym-armillaria": {
+      "found": true,
+      "value": "Armillaria matsutake S. Ito & S. Imai, 1925, listed with the sign for the same type (≡), so it is the name T. matsutake (1943) was based on",
+      "quote": "≡ Armillaria matsutake S. Ito & S. Imai, Bot Mag 39: 327, 1925.",
+      "agrees": true
+    },
+    "aoki-2022/traded-species": {
+      "found": true,
+      "value": "Traders have brought new matsutake populations to the Japanese market since the 1960s. Besides T. matsutake they are T. anatolicum (Mediterranean), T. magnivelare and T. murrillianum (North America), T. mesoamericanum (Mesoamerica), T. bakamatsutake and T. fulvocastaneum (Asia). The abstract calls matsutake edible wild mushrooms",
+      "quote": "These matsutake mushrooms are identified as Tricholoma matsutake (S. Ito & S. Imai) Singer from eastern Asia and northern Europe, T. anatolicum H.H. Doğan & Intini from the Mediterranean region, T. magnivelare (Peck) Redhead and T. murrillianum Singer from North America",
+      "agrees": true
+    },
+    "aoki-2022/smell": {
+      "found": true,
+      "value": "The flesh has a specific fragrance similar to cinnamon or the lumber of hinoki cypress; given in the species description, with no panel",
+      "quote": "Flesh white, dense, with specific fragrance similar to cinnamon or the lumber of hinoki cypress.",
+      "agrees": true
+    },
+    "aoki-2022/cap": {
+      "found": true,
+      "value": "Cap first convex, finally plane; pale yellowish brown to pale chestnut brown with appressed, rarely recurved, small scales; later darkish, sometimes with radial cracks; margin inrolled and joined to the stem by a cottony veil at first",
+      "quote": "first convex, later plano-convex, finally plane, surface with pale yellowish brown to pale chestnut brown, appressed squamulose (Fig. 8A) but rarely recurved squamulose (Fig. 8C) … margin inrolled and connected to stipe with a cottony veil at first",
+      "agrees": true
+    },
+    "aoki-2022/stem-ring": {
+      "found": true,
+      "value": "Stem solid, white to pale cream above the ring, with pale yellowish brown or chestnut brown scales below it; ring single, cottony, brown outside and whitish inside, permanent",
+      "quote": "solid, surface white to pale cream on the upper area than apical annuls, pale yellowish brown or chestnut brown appressed or incurved squamulose below the annuls, annuls single, cottony … permanent",
+      "agrees": true
+    },
+    "aoki-2022/gills": {
+      "found": true,
+      "value": "Gills white to pale cream, medium spaced to crowded, smooth edge, sinuate (notched at the stem)",
+      "quote": "Gills white to pale cream color, medium spaced to crowded, smooth edge, sinuate.",
+      "agrees": true
+    }
+  }
+}

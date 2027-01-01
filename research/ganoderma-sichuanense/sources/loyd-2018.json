@@ -1,0 +1,37 @@
+{
+ "source": {
+  "id": "loyd-2018",
+  "kind": "journal",
+  "authors": "Loyd AL, Richter BS, Jusino MA, Truong C, Smith ME, Blanchette RA, Smith JA",
+  "year": 2018,
+  "title": "Identifying the “Mushroom of Immortality”: Assessing the Ganoderma Species Composition in Commercial Reishi Products",
+  "venue": "Frontiers in Microbiology 9:1557",
+  "doi": "10.3389/fmicb.2018.01557",
+  "url": "https://doi.org/10.3389/fmicb.2018.01557",
+  "access": "full_text",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6055023/",
+  "funding": "National Institute of Food and Agriculture (FLA-PLP-005289)"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "loyd-2018/products-dna",
+   "field": "safety_note",
+   "value": "DNA tests of manufactured reishi products labelled Ganoderma lucidum, such as capsules and powders, found this species in most of them and true G. lucidum in none; other Ganoderma species were also present",
+   "record": {
+    "material": "commercial_product"
+   },
+   "quote": "The majority (93%) of the manufactured reishi products and almost half of the GYO kits were identified as Ganoderma lingzhi. … None of the manufactured products tested contained G. lucidum sensu stricto, and it was detected in only one GYO kit. G. lingzhi was detected in most products, but other Ganoderma species were also present",
+   "locator": "Abstract"
+  },
+  {
+   "id": "loyd-2018/common-name",
+   "field": "common_name",
+   "value": "Reishi",
+   "record": {},
+   "quote": "G. lingzhi is likely the species that should properly be associated with the common names “reishi” and “lingzhi,” used in Chinese medicine",
+   "locator": "Discussion"
+  }
+ ],
+ "rejected": []
+}

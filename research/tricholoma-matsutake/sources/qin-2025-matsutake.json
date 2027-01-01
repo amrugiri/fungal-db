@@ -1,0 +1,82 @@
+{
+ "source": {
+  "id": "qin-2025-matsutake",
+  "kind": "journal",
+  "authors": "Qin Y, Wang S, Chen H, Zhuang Y, Liu Q, Xiao S, Brennan C",
+  "year": 2025,
+  "title": "Effect of Tricholoma matsutake Powder and Colored Rice Flour on Baking Quality and Volatile Aroma Compound of Cookie",
+  "venue": "Foods 14(13): 2182",
+  "doi": "10.3390/foods14132182",
+  "url": "https://doi.org/10.3390/foods14132182",
+  "access": "full_text",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12248867/",
+  "funding": "Applied Basic Research Program of Yunnan Province; National Natural Science Foundation of China; Yunnan International Joint Laboratory of Green Food Processing, China"
+ },
+ "sets": [
+  {
+   "id": "qin-2025-matsutake/control-hardness",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Section 3.2, Texture, first paragraph",
+   "record": {
+    "preparation": "control cookie without mushroom (CON)",
+    "instrument": "TA-XT Plus texture analyser, P/2 probe",
+    "test_settings": "trigger force 5 g, compression distance 10 mm, 1 mm/s",
+    "comparison_samples": "cookie with 5% matsutake powder (T5), and nine cookies with mushroom and coloured rice"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 1602,
+     "unit": "g",
+     "sd": 147,
+     "quote": "The hardness of control sample (1602 ± 147 g) without substitution was the highest. With the replacement of 5% Tricholoma matsutake powder, the hardness of the cookies was significantly (p > 0.05) lowered (T5 sample: 1194 ± 74 g)."
+    }
+   ]
+  },
+  {
+   "id": "qin-2025-matsutake/matsutake-hardness",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Section 3.2, Texture, first paragraph",
+   "record": {
+    "preparation": "cookie with 5% matsutake powder in place of flour (T5)",
+    "instrument": "TA-XT Plus texture analyser, P/2 probe",
+    "test_settings": "trigger force 5 g, compression distance 10 mm, 1 mm/s",
+    "comparison_samples": "wheat cookie without mushroom (CON), and nine cookies with mushroom and coloured rice"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 1194,
+     "unit": "g",
+     "sd": 74,
+     "quote": "The hardness of control sample (1602 ± 147 g) without substitution was the highest. With the replacement of 5% Tricholoma matsutake powder, the hardness of the cookies was significantly (p > 0.05) lowered (T5 sample: 1194 ± 74 g)."
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "qin-2025-matsutake/cookie",
+   "field": "analogue_study",
+   "value": "Cookies with matsutake powder in place of 5% of the flour",
+   "record": {
+    "product_type": "cookie",
+    "form_used": "dried, milled mushroom",
+    "inclusion_level": "5% of the flour",
+    "main_result": "Softer than the control. The 16 trained tasters scored colour and odour lower, and appearance and texture higher"
+   },
+   "quote": "5% Tricholoma matsutake powder (T5) … When compared to the control sample, 5% Tricholoma matsutake powder replacement (T5 sample) led to a decrease in color and odor, and an increase in appearance and texture. … The hardness of control sample (1602 ± 147 g) without substitution was the highest. With the replacement of 5% Tricholoma matsutake powder, the hardness of the cookies was significantly (p > 0.05) lowered (T5 sample: 1194 ± 74 g).",
+   "locator": "Sections 2.2.1, 2.7, 3.2 and 3.4"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Tasting scores, Figure 3",
+   "why": "Given only as a graph"
+  }
+ ]
+}

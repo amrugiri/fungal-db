@@ -1,0 +1,46 @@
+{
+ "source": {
+  "id": "vahdatzadeh-2018",
+  "kind": "journal",
+  "authors": "Vahdatzadeh M, Splivallo R",
+  "year": 2018,
+  "title": "Improving truffle mycelium flavour through strain selection targeting volatiles of the Ehrlich pathway",
+  "venue": "Scientific Reports 8:9304",
+  "doi": "10.1038/s41598-018-27620-w",
+  "url": "https://doi.org/10.1038/s41598-018-27620-w",
+  "access": "full_text",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6006436/",
+  "funding": "LOEWE programme of the government of Hessen (Integrative Fungal Research Cluster); German Research Foundation (DFG) grant 1191/4-1"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "vahdatzadeh-2018/methionine",
+   "field": "flavour",
+   "value": "Fed with the amino acid methionine, the mycelium smelled more of sulphur and garlic. Without it, floral notes were highest",
+   "record": {
+    "material": "mycelium grown in liquid culture, strain 2",
+    "how_judged": "14 panellists smelled the samples; triangle test and aroma attributes"
+   },
+   "quote": "The marked sulfurous/garlicky notes reported by the panellists in the methionine supplemented sample, corresponded to the induction of sulfur volatiles, whereas the flowery notes of the unsupplemented sample corresponded to the induction of 2-phenylacetaldehyde and 2-phenylethan-1-ol.",
+   "locator": "Results, Induced sulfur containing volatiles are perceived by the human nose"
+  },
+  {
+   "id": "vahdatzadeh-2018/strains",
+   "field": "flavour",
+   "value": "When two strains were fed the same amino acid, phenylalanine, people could tell them apart by smell",
+   "record": {
+    "material": "mycelium grown in liquid culture, strains 3 and 9, fed with phenylalanine",
+    "how_judged": "14 panellists, triangle test"
+   },
+   "quote": "The triangle test results demonstrated that the human nose could differentiate between strains supplemented with phenylalanine (p = 0.004, one-sided binomial proportions test, α = 0.05).",
+   "locator": "Results, The human nose can differentiate among strains"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Aroma attribute and intensity scores",
+   "why": "Shown only as charts (Figure 6)"
+  }
+ ]
+}

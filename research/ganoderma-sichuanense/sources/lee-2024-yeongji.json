@@ -1,0 +1,43 @@
+{
+ "source": {
+  "id": "lee-2024-yeongji",
+  "kind": "review",
+  "authors": "Lee S, Yoon H, Kim H, Ku K, Kim M, Nam I, Han C (이세연, 윤한성, 김하은, 구기범, 김마리아, 남이랑, 한창우)",
+  "year": 2024,
+  "title": "영지(Ganoderma lucidum)의 안전성에 대한 주제범위 문헌고찰 (A Scoping Review on the Safety of Yeongji (Ganoderma lucidum))",
+  "venue": "The Journal of Internal Korean Medicine 45(4):710-725",
+  "doi": "10.22246/jikm.2024.45.4.710",
+  "url": "https://doi.org/10.22246/jikm.2024.45.4.710",
+  "access": "full_text",
+  "read_at": "https://www.jikm.or.kr/journal/view.php?number=5281",
+  "funding": "Pusan National University, 2-Year Research Grant"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "lee-2024-yeongji/korea-food-ingredient",
+   "field": "approval",
+   "value": "South Korea lists reishi (yeongji) as an ingredient that can be used in food",
+   "record": {
+    "jurisdiction": "South Korea",
+    "identifier": "Standards and Specifications for Foods (식품의 기준 및 규격), Ministry of Food and Drug Safety Notification No. 2024-35",
+    "date": "not stated",
+    "outcome_words": "식품에 사용할 수 있는 원료 (ingredient that can be used in food)",
+    "strain_or_product": "Yeongji mushroom (영지버섯)"
+   },
+   "quote": "영지버섯은 우리나라 ‘식품의 기준 및 규격’에서 ‘식품에 사용할 수 있는 원료’로 수록되어 있고 5",
+   "locator": "Introduction; reference 5"
+  },
+  {
+   "id": "lee-2024-yeongji/review-of-harm",
+   "field": "safety_note",
+   "value": "A review found no significant difference in side effects between people given reishi products and people given a placebo, but it also found 19 case reports of harm, and a link to reishi could not be fully ruled out in some cases",
+   "record": {
+    "material": "reishi and products made with it"
+   },
+   "quote": "of which 31 studies met the criteria and included in the final analysis (7 randomized controlled trials, 5 nonrandomized studies, and 19 case reports). … no statistically significant differences in the incidence of any adverse events were observed between the G. lucidum group and the placebo group ( p >0.05). … given the existence of some adverse events where a causal link to G. lucidum cannot be entirely ruled out, further research and ongoing monitoring are still warranted.",
+   "locator": "Abstract"
+  }
+ ],
+ "rejected": []
+}

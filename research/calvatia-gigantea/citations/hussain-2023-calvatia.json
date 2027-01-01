@@ -1,0 +1,14 @@
+{
+  "id": "hussain-2023-calvatia",
+  "resolved": true,
+  "matches": { "title": true, "first_author": true, "year": true },
+  "retraction": "none",
+  "peer_reviewed": true,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Crossref 10.1186/s13002-023-00607-2 resolves to the record's title, Journal of Ethnobiology and Ethnomedicine 19(1):35, issued 2023-09-01, first author Hussain Sayed Taufiq. The Europe PMC XML (PMC10472554) agrees: received 2023-04-18, accepted 2023-08-23.",
+    "Crossref has no update-to or updated-by, and works?filter=updates:10.1186/s13002-023-00607-2 returned 0 results. The Europe PMC record lists no comment or correction.",
+    "WATCH: the PMC XML for this paper carries <related-article related-article-type=\"retraction-forward\" xlink:href=\"PMC10479887\"/>. PMC10479887 is a PLOS ONE notice, 'Retraction: Ethnomedicinal and folklore inventory of wild plants used by rural communities of valley Samahni, District Bhimber Azad Jammu and Kashmir, Pakistan' (10.1371/journal.pone.0291161), which retracts 10.1371/journal.pone.0243151 (Bhatti et al. 2021). Hussain's own reference list cites that paper (10.1371/journal.pone.0243151). So the link flags a retracted reference, not a retraction of Hussain 2023. Marked 'none' on that reading. The XML also has no 'is-retracted: yes' flag for Hussain; I could not open the publisher page (it returned a 3 KB shell).",
+    "The record's mushroom fact comes from Table 2 of this paper. It is not known whether the retracted Bhatti paper is the source of that row; the row was not traced to the reference."
+  ]
+}

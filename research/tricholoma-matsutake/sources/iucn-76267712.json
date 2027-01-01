@@ -1,0 +1,46 @@
+{
+ "source": {
+  "id": "iucn-76267712",
+  "kind": "regulatory",
+  "authors": "Brandrud TE",
+  "year": 2020,
+  "title": "Tricholoma matsutake (errata version published in 2022), e.T76267712A223017164",
+  "venue": "The IUCN Red List of Threatened Species 2020, read through the Global Fungal Red List",
+  "doi": "10.2305/iucn.uk.2020-3.rlts.t76267712a223017164.en",
+  "url": "https://www.iucnredlist.org/species/76267712/223017164",
+  "access": "full_text",
+  "read_at": "https://redlist.info/iucn/species_view/307044/",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "iucn-76267712/status",
+   "field": "production",
+   "value": "Listed as Vulnerable on the IUCN Red List, with a falling population. The reason given is the loss of pine forest to disease and changed land use",
+   "record": {
+    "form": "fruiting body",
+    "process": "wild; assessed 2019-03-29 under criteria A2cde+3cde+4cde"
+   },
+   "quote": "It is globally Red Listed as Vulnerable due to an inferred decline of >30% during an evaluation period of 50 years, caused by a >30% decline in habitat quality and quantity (pine forest area) due to pine forest diseases, and altered land-use. … Population Trend: Decreasing",
+   "locator": "Justification; Population and Trends; header for date and criteria"
+  },
+  {
+   "id": "iucn-76267712/picking",
+   "field": "production",
+   "value": "In Japan, picking may have added to the decline, above all where litter and soil are raked away to reach young mushrooms",
+   "record": {
+    "form": "fruiting body",
+    "process": "wild harvest in Japan"
+   },
+   "quote": "Furthermore, the T. matsutake subpopulations of Japan may also have declined due to collection, in particular as a result of removing litter and soil to collect young specimens/ buttons.",
+   "locator": "Justification"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "iucnredlist.org page itself",
+   "why": "It refuses automated reading, so the same assessment was read on the Global Fungal Red List, which states that its text is fetched from the IUCN Red List"
+  }
+ ]
+}

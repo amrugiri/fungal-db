@@ -1,0 +1,16 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5591812/fullTextXML",
+  "sets": {},
+  "facts": {
+    "drewnowska-2017/cd-pickling": {
+      "found": true,
+      "value": "Blanching lowered cadmium in sliced fresh chanterelles by 11 to 36%; blanching followed by pickling in a diluted vinegar marinade lowered it by 72 to 91% in total. Poland, dry biomass basis",
+      "record": {
+        "material": "fruiting_body"
+      },
+      "quote": "Blanching of sliced fresh fruiting bodies of C. cibarius caused decrease of the Cd content by 11 ± 7 to 36 ± 7% and of sliced frozen fruiting bodies by 40 ± 6%. […] Total rate of Cd leaching from the blanched and further pickled C. cibarius was 72–91%, median values.",
+      "agrees": true
+    }
+  }
+}

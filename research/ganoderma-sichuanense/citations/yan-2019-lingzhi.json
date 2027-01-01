@@ -1,0 +1,18 @@
+{
+  "id": "yan-2019-lingzhi",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": true,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Not in Crossref (https://api.crossref.org/works/10.7506/spkx1002-6630-20180620-396 returns 404). Resolved through doi.org instead: the handle record points to spkx.net.cn, and https://www.spkx.net.cn/CN/10.7506/spkx1002-6630-20180620-396 returned 200.",
+    "Journal page metadata: DOI 10.7506/spkx1002-6630-20180620-396, volume 40, issue 6, first page 240, date 2019-03-25, first author YAN Zheng (闫征), Chinese title 3 种不同产地灵芝子实体主要化学成分比较. All agree with the source file.",
+    "The journal's own English title is 'Comparison of Main Chemical Constituents in Ganoderma lucidum Fruiting Bodies Collected from Three Producing Regions'; the source file's English is a different gloss ('Comparison of the main chemical components of lingzhi fruiting bodies from three places'). The Chinese title matches.",
+    "Retraction check could not use Crossref. The journal page shows no retraction, correction or concern notice. The page states no peer-review policy; peer_reviewed is true because it is a research article in a journal (Food Science), not confirmed from a policy statement."
+  ]
+}

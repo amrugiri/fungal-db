@@ -1,0 +1,129 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10532565/fullTextXML",
+  "sets": {
+    "wannasawang-2023/composition-0064": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Ganoderma sichuanense MFLUCC 22-0064, wild strain from Chiang Mai Province, Thailand",
+        "protein_method": "Kjeldahl",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "protein": {
+          "value": 12.8,
+          "sd": 0.15,
+          "unit": "%",
+          "quote": "MFLUCC 22-0064 | 12.80 ± 0.15 | 5.70 ± 0.56 | 48.61 ± 0.67 | 4.02 ± 0.11"
+        },
+        "fat": {
+          "value": 5.7,
+          "sd": 0.56,
+          "unit": "%",
+          "quote": "MFLUCC 22-0064 | 12.80 ± 0.15 | 5.70 ± 0.56 | 48.61 ± 0.67 | 4.02 ± 0.11"
+        },
+        "fibre": {
+          "value": 48.61,
+          "sd": 0.67,
+          "unit": "%",
+          "quote": "MFLUCC 22-0064 | 12.80 ± 0.15 | 5.70 ± 0.56 | 48.61 ± 0.67 | 4.02 ± 0.11"
+        },
+        "carbohydrate": {
+          "value": 4.02,
+          "sd": 0.11,
+          "unit": "%",
+          "quote": "MFLUCC 22-0064 | 12.80 ± 0.15 | 5.70 ± 0.56 | 48.61 ± 0.67 | 4.02 ± 0.11"
+        }
+      }
+    },
+    "wannasawang-2023/composition-0065": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Ganoderma sichuanense MFLUCC 22-0065, wild strain from Chiang Mai Province, Thailand",
+        "protein_method": "Kjeldahl",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "protein": {
+          "value": 13.74,
+          "sd": 0.48,
+          "unit": "%",
+          "quote": "MFLUCC 22-0065 | 13.74 ± 0.48 | 5.11 ± 0.11 | 47.90 ± 0.39 | 3.72 ± 0.31"
+        },
+        "fat": {
+          "value": 5.11,
+          "sd": 0.11,
+          "unit": "%",
+          "quote": "MFLUCC 22-0065 | 13.74 ± 0.48 | 5.11 ± 0.11 | 47.90 ± 0.39 | 3.72 ± 0.31"
+        },
+        "fibre": {
+          "value": 47.9,
+          "sd": 0.39,
+          "unit": "%",
+          "quote": "MFLUCC 22-0065 | 13.74 ± 0.48 | 5.11 ± 0.11 | 47.90 ± 0.39 | 3.72 ± 0.31"
+        },
+        "carbohydrate": {
+          "value": 3.72,
+          "sd": 0.31,
+          "unit": "%",
+          "quote": "MFLUCC 22-0065 | 13.74 ± 0.48 | 5.11 ± 0.11 | 47.90 ± 0.39 | 3.72 ± 0.31"
+        }
+      }
+    },
+    "wannasawang-2023/dimensions": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "Ganoderma sichuanense MFLUCC 22-0064 (MFLU22-0109) and MFLUCC 22-0065 (MFLU 22-0110)",
+        "conditions": "specimens examined: Chiang Mai Province, Thailand, 13 July 2017; the figure shows MFLUCC 22-0064 \"from the artificially cultivated\"; whether the sizes are from wild or cultivated fruiting bodies is not stated",
+        "method": "macromorphological characteristics examined using the Leica M125C digital microscope camera, how the stem was measured not stated; micromorphological characteristics observed using a compound Nikon Eclipse Ni-E microscope, slides in 5% potassium hydroxide (KOH) and Melzer's reagent, measured with the Tarosoft Image Framework programme; basidiospores n = 50, including myxosporium"
+      },
+      "rows": {
+        "stem_length": {
+          "min": 1,
+          "max": 3,
+          "unit": "cm",
+          "quote": "Stipe 1–3 cm, lateral, some sub-cylindrical to cylindrical, thick, short, laccate"
+        },
+        "spore_length": {
+          "min": 9.0,
+          "max": 10.4,
+          "unit": "μm",
+          "quote": "(7.9–) 9.0–10.4 (–11.4) × (5.6–) 6.1–7.0 (–7.5) μm (x¯ = 9.7 × 6.5 μm, n = 50) ... (including myxosporium)"
+        },
+        "spore_width": {
+          "min": 6.1,
+          "max": 7.0,
+          "unit": "μm",
+          "quote": "(7.9–) 9.0–10.4 (–11.4) × (5.6–) 6.1–7.0 (–7.5) μm (x¯ = 9.7 × 6.5 μm, n = 50) ... (including myxosporium)"
+        }
+      }
+    }
+  },
+  "facts": {
+    "wannasawang-2023/mflucc-0064": {
+      "found": true,
+      "value": "MFLUCC 22-0064, Ganoderma sichuanense, a wild strain collected in Chiang Mai Province, Thailand; fruited in bags with rubber sawdust as the main substrate, not in the field plot.",
+      "record": {
+        "collection": "Mae Fah Luang University Culture Collection (MFLUCC)",
+        "number": "22-0064",
+        "used_for": "mycelium growth tests, bag and field fruiting trials, proximate analysis, alpha-glucosidase test"
+      },
+      "quote": "The mycelium cultures were deposited at the Mae Fah Luang University Culture Collection (MFLUCC) as MFLUCC 22-0066 (G. orbiforme), MFLUCC 22-0064 and MFLUCC 22-0065 (G. sichuanense) … three strains of wild Thai Ganoderma, G. sichuanense (MFLUCC 22-0064 and MFLUCC 22-0065), and G. orbiforme (MFLUCC 22-0066) can be grown in rubber sawdust bags and artificially produce the fruiting bodies.",
+      "agrees": true
+    },
+    "wannasawang-2023/mflucc-0065": {
+      "found": true,
+      "value": "MFLUCC 22-0065, Ganoderma sichuanense, a wild strain collected in Chiang Mai Province, Thailand; fruited in bags with rubber sawdust as the main substrate, not in the field plot.",
+      "record": {
+        "collection": "Mae Fah Luang University Culture Collection (MFLUCC)",
+        "number": "22-0065",
+        "used_for": "mycelium growth tests, bag and field fruiting trials, proximate analysis, alpha-glucosidase test"
+      },
+      "quote": "The mycelium cultures were deposited at the Mae Fah Luang University Culture Collection (MFLUCC) as MFLUCC 22-0066 (G. orbiforme), MFLUCC 22-0064 and MFLUCC 22-0065 (G. sichuanense) … three strains of wild Thai Ganoderma, G. sichuanense (MFLUCC 22-0064 and MFLUCC 22-0065), and G. orbiforme (MFLUCC 22-0066) can be grown in rubber sawdust bags and artificially produce the fruiting bodies.",
+      "agrees": true
+    }
+  }
+}

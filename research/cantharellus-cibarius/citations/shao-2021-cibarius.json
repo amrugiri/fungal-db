@@ -1,0 +1,17 @@
+{
+  "id": "shao-2021-cibarius",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": true,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Crossref record for the DOI matches the source on title, first author, year and author count. Cryptogamie, Mycologie vol. 42 issue 3 pp. 25-37, issued 2021-03-19, four authors in the same order (Shao, Liu, Wei, Herrera), first Shao Shi-Cheng. Title difference is capitalisation only: Crossref prints title case (\"New Insights into the Taxonomy ... First Record of C. cibarius Fr.\"); wording, including the spelling \"epityfication\", is the same. The article PDF's metadata also reads \"Published on 19 March 2021\" and \"art. 42 (3)\". no update-to or updated-by in the record, and https://api.crossref.org/works?filter=updates:<doi> returns 0 works, so Crossref records no retraction, correction or concern.",
+    "Author initials: the source prints S.-C., P.-G., T.-Z.; Crossref has the full hyphenated given names (Shi-Cheng, Pei-Gui, Tie-Zheng). These agree.",
+    "Peer review NOT confirmed from the journal. DOAJ returns 0 results for ISSN 0181-1584 and 1776-100X; the BioOne article page (doi.org target) returned a bot-check script, which was not worked around; the publisher's sciencepress.mnhn.fr pages for the journal returned 404; and the article PDF text is compressed, so no received/accepted dates or review statement could be read. The only related text found was the publisher's instructions-to-authors search snippet for the Cryptogamie family of journals (\"Reviewers. Each author must suggest at ...\"), which names Cryptogamie, Algologie, not Mycologie. peer_reviewed is set true because this is a research article in a scholarly systematics journal, not on a quoted policy. A person should confirm."
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://phaidra.vetmeduni.ac.at/api/object/o:2899/download",
+  "sets": {
+    "bak-2023/market-dry": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "dry_weight",
+        "strain_or_product": "wild-grown chanterelle (Cantharellus cibarius) bought at Austrian markets, n = 41; stem and cap minced together",
+        "protein_method": "Kjeldahl total nitrogen minus chitin nitrogen, multiplied by 6.25",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": {
+        "protein": {
+          "value": 16.7,
+          "unit": "g/100 g",
+          "sd": 1.8,
+          "quote": "Chanterelle ( Cantharellus cibarius ) 41 10.1 ± 0.8 (7.7–11.9) 16.7 ± 1.8 (13.8–21.4) 0.5 ± 0.6 (0.0–3.0) 12.0 ± 1.4 (8.6–15.3)"
+        },
+        "chitin": {
+          "value": 10.1,
+          "unit": "g/100 g",
+          "sd": 0.8,
+          "quote": "Chanterelle ( Cantharellus cibarius ) 41 10.1 ± 0.8 (7.7–11.9) 16.7 ± 1.8 (13.8–21.4) 0.5 ± 0.6 (0.0–3.0) 12.0 ± 1.4 (8.6–15.3)"
+        },
+        "fat": {
+          "value": 0.5,
+          "unit": "g/100 g",
+          "sd": 0.6,
+          "quote": "Chanterelle ( Cantharellus cibarius ) 41 10.1 ± 0.8 (7.7–11.9) 16.7 ± 1.8 (13.8–21.4) 0.5 ± 0.6 (0.0–3.0) 12.0 ± 1.4 (8.6–15.3)"
+        },
+        "ash": {
+          "value": 12.0,
+          "unit": "g/100 g",
+          "sd": 1.4,
+          "quote": "Chanterelle ( Cantharellus cibarius ) 41 10.1 ± 0.8 (7.7–11.9) 16.7 ± 1.8 (13.8–21.4) 0.5 ± 0.6 (0.0–3.0) 12.0 ± 1.4 (8.6–15.3)"
+        }
+      }
+    }
+  },
+  "facts": {
+    "bak-2023/microbes": {
+      "found": true,
+      "value": "Every one of the 41 fresh chanterelle samples, which the paper describes as from Austrian local markets, exceeded the laboratory's own limit for aerobic mesophilic bacteria in fresh products (6.5 log cfu/g); no Salmonella and no Listeria was detected in any of the 81 chanterelle and porcini samples",
+      "record": {
+        "material": "fresh loose chanterelles bought in Austria, August to September 2020"
+      },
+      "quote": "In our study, in all chanterelle samples (100%) and only in 17.5% of porcini mushrooms, the values of AMC exceeded the limit of 6.5 log cfu/g ( Table 1 ). […] Salmonella spp., L. monocytogenes , and Listeria spp. were not detected in any mushroom samples ( n = 81).",
+      "agrees": true
+    }
+  }
+}

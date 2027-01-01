@@ -1,0 +1,28 @@
+{
+  "reader": "blind second reader; facts re-read in the last reading, 2027-01-01",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10002917/",
+  "sets": {},
+  "facts": {
+    "chen-2023-tuber/liquid-culture": {
+      "found": true,
+      "value": "The mycelium grows in liquid culture without a tree. With sucrose and yeast extract it reached 5.38 g of dry mycelium per litre",
+      "quote": "The results showed that sucrose (80 g/L) and yeast extract (20 g/L) yielded maximum mycelial biomass (5.38 ± 0.01 g/L), EPS (0.70 ± 0.02 g/L), and IPS (1.76 ± 0.01 g/L).",
+      "record": {
+        "form": "mycelium",
+        "process": "submerged fermentation in flasks; biomass dried at 60 °C to constant weight"
+      },
+      "agrees": true
+    },
+    "chen-2023-tuber/strain": {
+      "found": true,
+      "value": "ATCC MYA-1019, grown as mycelium in liquid culture",
+      "quote": "The truffle strain used in the present study was Tuber borchii (ATCC® MYA1019™), which was purchased from the American Type Culture Collection (ATCC, Manassas, VA, USA).",
+      "record": {
+        "collection": "ATCC",
+        "number": "MYA1019",
+        "used_for": "submerged fermentation for mycelial biomass and polysaccharides"
+      },
+      "agrees": true
+    }
+  }
+}

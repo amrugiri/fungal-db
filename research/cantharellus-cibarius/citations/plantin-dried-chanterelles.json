@@ -1,0 +1,17 @@
+{
+  "id": "plantin-dried-chanterelles",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Maker's page read directly: https://www.truffe-plantin.com/en/dried-chanterelles/104-dried-chanterelles-500-g.html returns HTTP 200. Page title \"Dried chanterelles - 500 g | PLANTIN\". The source quote is on the page: heading \"Dried chanterelles - 500 g\" and \"Ingredients Dried chanterelles (Cantharellus cibarius)\". The page also says the chanterelle is \"also known as girolle ( Cantharellus cibarius )\" and that \"10 grams of dried chanterelles are therefore equivalent to around 35 grams of fresh chanterelles\" (marketing text, not used by the source).",
+    "The page has no publication date; its footer reads \"© Copyright 2023 - PLANTIN Truffles\". The source year 2027 is the read date, as for other product pages. The page is a shop with a cart and sign-in; nothing was bought or logged into.",
+    "peer_reviewed is false because this is a maker's product page."
+  ]
+}

@@ -1,0 +1,36 @@
+{
+ "source": {
+  "id": "plantin-dried-chanterelles",
+  "kind": "product_page",
+  "authors": "Plantin",
+  "year": 2027,
+  "title": "Dried chanterelles - 500 g",
+  "venue": "Maker's product page, read 2027-01-01",
+  "doi": null,
+  "url": "https://www.truffe-plantin.com/en/dried-chanterelles/104-dried-chanterelles-500-g.html",
+  "access": "full_text",
+  "read_at": "https://www.truffe-plantin.com/en/dried-chanterelles/104-dried-chanterelles-500-g.html",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "plantin-dried-chanterelles/dried",
+   "field": "product",
+   "value": "Dried chanterelles, 500 g",
+   "record": {
+    "company": "Plantin",
+    "product_type": "dried mushroom",
+    "date_read": "2027-01-01"
+   },
+   "quote": "Dried chanterelles - 500 g […] Ingredients Dried chanterelles (Cantharellus cibarius)",
+   "locator": "Product name and key information"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Size of the mushroom given on the page",
+   "why": "Marketing text, not a measurement."
+  }
+ ]
+}

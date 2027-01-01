@@ -1,0 +1,17 @@
+{
+  "id": "eu-nfc-00754",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "The catalogue page is script-driven. The JSON at read_at is the same entry: policyItemCode POL-NF-00754, identifyingName 'Tricholoma matsutake', status PUBLISHED, NFCItemPart 'Fruiting body', NFCStatusCode NOT_NOVEL_IN_FOOD. It carries its own number and dates: creationDate 2008-03-07, lastModificationDate 2023-10-23.",
+    "Year 2023 in the record is the last-modified year; the entry was created in 2008. The record's fact date 2008-03-07 agrees with creationDate.",
+    "first_author is true in the sense that the publisher is the European Commission; there is no personal author. Not a peer-reviewed publication. The dated page has no retraction mechanism; none was seen."
+  ]
+}

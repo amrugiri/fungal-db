@@ -1,0 +1,53 @@
+{
+ "source": {
+  "id": "coetzee-2009-calvatia",
+  "kind": "review",
+  "authors": "Coetzee JC, van Wyk AE",
+  "year": 2009,
+  "title": "The genus Calvatia ('Gasteromycetes', Lycoperdaceae): A review of its ethnomycology and biotechnological potential",
+  "venue": "African Journal of Biotechnology 8(22):6007–6015",
+  "doi": "10.5897/ajb09.360",
+  "url": "https://academicjournals.org/article/article1380093888_Coetzee%20and%20Van%20Wyk.pdf",
+  "access": "full_text",
+  "read_at": "https://academicjournals.org/article/article1380093888_Coetzee%20and%20Van%20Wyk.pdf",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "coetzee-2009-calvatia/edible-stage",
+   "field": "safety_note",
+   "value": "Calvatia puffballs, this one included, are edible only when young, while the inside is firm and white and before the spores start to mature",
+   "record": {
+    "material": "fruiting_body"
+   },
+   "quote": "All Calvatia species are edible (Morris, 1987), but only in the immature state before the commencement of spore maturation and while the gleba is still firm and white",
+   "locator": "Food value, Culinary use, page 6009"
+  },
+  {
+   "id": "coetzee-2009-calvatia/not-farmed",
+   "field": "production",
+   "value": "By 2009, attempts to make Calvatia puffballs fruit under controlled conditions seemed to have met with little success",
+   "record": {
+    "form": "fruiting body",
+    "process": "controlled growing, for the genus Calvatia as a whole"
+   },
+   "quote": "To date, however, attempts at inducing carpophore formation in controlled environments seem to have met with little success.",
+   "locator": "Food value, Culinary use, page 6009"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Protein of 27.3%, 13.69% and 17.5%",
+   "why": "Repeated from Agrahar-Murugkar and Subbulakshmi (2005) and Shannon and Stevenson (1975), neither openly readable."
+  },
+  {
+   "what": "1-Octen-3-ol as 89% of the volatiles, and glutamic acid and 5'-GMP as taste compounds",
+   "why": "Repeated from Dijkstra (1976), not openly readable; the same page reports that Overton (1994) found no 1-octen-3-ol."
+  },
+  {
+   "what": "Calvacin, calvatic acid and other medical uses",
+   "why": "Health claims are out of scope."
+  }
+ ]
+}

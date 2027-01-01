@@ -1,0 +1,33 @@
+{
+  "reader": "verifier, last reading, 2027-01-01",
+  "read_at": "https://datcp.wi.gov/Documents2/WildHarvestedMushroomsRetail.pdf",
+  "sets": {},
+  "facts": {
+    "datcp-2026-calvatia/listed": {
+      "found": true,
+      "value": "Giant Puffball, Calvatia gigantea, is on the list of native Wisconsin wild harvested / foraged mushroom species that are considered safe to consume.",
+      "quote": "Native Wisconsin Wild Harvested / Foraged Mushroom Species that are Considered Safe to Consume ... Giant Puffball - Calvatia gigantea",
+      "record": {
+        "jurisdiction": "Wisconsin, USA",
+        "identifier": "P-DFRS0232",
+        "date": "rev. 02/2026",
+        "outcome_words": "Considered Safe to Consume",
+        "strain_or_product": "wild harvested / foraged mushrooms; no strain stated"
+      },
+      "agrees": true
+    },
+    "datcp-2026-calvatia/forager": {
+      "found": true,
+      "value": "For wild foraged mushrooms in general: when a retail establishment receives them, the forager must provide current credentials showing qualifications and knowledge of the species sold, by completing a mushroom identification course from an accredited college, university or mycological society.",
+      "quote": "When a retail establishment receives wild foraged mushrooms, the wild mushroom forager must provide current credentials to show their qualifications and knowledge of the wild mushroom species they are selling to the retail food establishment by completing a mushroom identification course from an accredited college, university, or mycological society.",
+      "record": {
+        "jurisdiction": "Wisconsin, USA",
+        "identifier": "P-DFRS0232; cites Chapter ATCP 75 Appendix 3-201.16",
+        "date": "rev. 02/2026",
+        "outcome_words": "must provide current credentials",
+        "strain_or_product": "wild foraged mushrooms; no strain stated"
+      },
+      "agrees": true
+    }
+  }
+}

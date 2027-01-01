@@ -1,0 +1,19 @@
+{
+  "reader": "second reader, blind (Claude agent); last reading of facts on 2027-01-01, not blind (Claude agent)",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12071240/",
+  "sets": {},
+  "facts": {
+    "yan-2025-matsutake/octenol-cooking": {
+      "found": true,
+      "value": "In soup cooked at 100 °C with 1 g of mushroom to 60 mL of water, the relative content of 1-octen-3-ol by HS-SPME-GC-MS, peak area normalisation, was 14.64% at 30 min and 3.17% at 120 min",
+      "quote": "1-Octen-3-ol | 15.643 | 14.64 ± 0.11 a | 4.73 ± 0.02 b | 3.38 ± 0.07 c | 3.17 ± 0.01 d … quantified using the peak area normalization method",
+      "agrees": true
+    },
+    "yan-2025-matsutake/cinnamate-cooking": {
+      "found": true,
+      "value": "In soup cooked at 100 °C with 1 g of mushroom to 60 mL of water, the relative content of methyl cinnamate by HS-SPME-GC-MS, peak area normalisation, was 14.29% at 30 min and 26.90% at 120 min",
+      "quote": "Methyl cinnamate | 21.856 | 14.29 ± 0.02 d | 16.39 ± 0.02 c | 18.50 ± 0.01 b | 26.90 ± 0.02 a … quantified using the peak area normalization method",
+      "agrees": true
+    }
+  }
+}

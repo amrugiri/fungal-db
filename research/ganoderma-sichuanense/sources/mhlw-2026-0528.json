@@ -1,0 +1,41 @@
+{
+ "source": {
+  "id": "mhlw-2026-0528",
+  "kind": "regulatory",
+  "authors": "Ministry of Health, Labour and Welfare of Japan",
+  "year": 2026,
+  "title": "「食薬区分における成分本質（原材料）の取扱いの例示」の一部改正について (Partial revision of the examples of how ingredients are classed as food or medicine)",
+  "venue": "医薬監麻発0528 notice of 28 May 2026, copy passed on by the Federation of Pharmaceutical Manufacturers’ Associations of Japan",
+  "doi": null,
+  "url": "https://www.toku-seiyakukyo.jp/data/drug_news/2026/1_17800171678913.pdf",
+  "access": "full_text",
+  "read_at": "https://www.toku-seiyakukyo.jp/data/drug_news/2026/1_17800171678913.pdf",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "mhlw-2026-0528/not-medicine",
+   "field": "regulatory_note",
+   "value": "Japan does not class the reishi fruiting body, spores included, as a medicine as long as it is sold without medical claims",
+   "record": {
+    "jurisdiction": "Japan",
+    "identifier": "医薬監麻発0528第1号",
+    "date": "2026-05-28",
+    "outcome_words": "医薬品的効能効果を標ぼうしない限り医薬品と判断しない成分本質（原材料）リスト (list of ingredients not judged to be medicines unless medical effects are claimed)",
+    "strain_or_product": "Fruiting body, including spores, of Ganoderma sichuanense"
+   },
+   "quote": "医薬品的効能効果を標ぼうしない限り医薬品と判断しない成分本質（原材料）リスト … マンネンタケ Ganoderma sichuanense J.D. Zhao et X.Q.\nレイシ（霊芝）/ロッカクレイシ 子実体（胞子を含",
+   "locator": "List of ingredients not judged to be medicines, entry マンネンタケ, PDF page 19"
+  },
+  {
+   "id": "mhlw-2026-0528/common-name",
+   "field": "common_name",
+   "value": "Mannentake",
+   "record": {},
+   "quote": "マンネンタケ Ganoderma sichuanense J.D. Zhao et X.Q.",
+   "locator": "Entry マンネンタケ, PDF page 19"
+  }
+ ],
+ "rejected": []
+}

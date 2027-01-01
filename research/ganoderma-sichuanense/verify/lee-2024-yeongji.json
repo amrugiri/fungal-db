@@ -1,0 +1,29 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.jikm.or.kr/journal/view.php?number=5281",
+  "sets": {},
+  "facts": {
+    "lee-2024-yeongji/korea-food-ingredient": {
+      "found": true,
+      "value": "The paper says yeongji mushroom is listed in Korea's Standards and Specifications for Foods as an ingredient that can be used in food.",
+      "record": {
+        "jurisdiction": "South Korea",
+        "identifier": "식품의 기준 및 규격; reference 5, Ministry of Food and Drug Safety Notification No. 2024-35",
+        "date": "not stated",
+        "outcome_words": "식품에 사용할 수 있는 원료",
+        "strain_or_product": "영지버섯 (yeongji mushroom)"
+      },
+      "quote": "영지버섯은 우리나라 ‘식품의 기준 및 규격’에서 ‘식품에 사용할 수 있는 원료’로 수록되어 있고",
+      "agrees": true
+    },
+    "lee-2024-yeongji/review-of-harm": {
+      "found": true,
+      "value": "31 studies reviewed (7 randomized trials, 5 nonrandomized studies, 19 case reports). No adverse event differed significantly in incidence between the G. lucidum and placebo groups; for some adverse events a causal link cannot be entirely ruled out. The abstract also says the findings do not seem to support a safety risk as food.",
+      "record": {
+        "material": "G. lucidum (yeongji) and products made with it, including capsules, tablets and decoctions"
+      },
+      "quote": "given the existence of some adverse events where a causal link to G. lucidum cannot be entirely ruled out",
+      "agrees": true
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "fogarasi-2018",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": true,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Crossref record for the DOI matches the source on title, first author, year and author count. Molecules vol. 23 issue 12, article 3272, issued 2018-12-11, seven authors in the same order, first Fogarasi Melinda. Crossref funder awards PN-III-P1-1.1-TE-2016-0973 and PN-III-P1-1.1-PD-2016-0869, as in the source. no update-to or updated-by in the record, and https://api.crossref.org/works?filter=updates:<doi> returns 0 works, so Crossref records no retraction, correction or concern.",
+    "Peer review: DOAJ (ISSN 1420-3049) lists Molecules with \"Single anonymous peer review\" (http://www.mdpi.com/journal/molecules/instructions#editorial_procedure)."
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "reader": "blind second reader; no facts to re-read, source opened again in the last reading, 2027-01-01",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7471242/",
+  "sets": {
+    "shah-2020-truffle/fatty-acids": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "T. borchii, mature ascocarps obtained from Italy, freeze dried and milled",
+        "protein_method": "not stated",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "fat": {
+          "value": 37.43,
+          "unit": "mg/g",
+          "sd": 2.48,
+          "quote": "T. borchii | 37.43 ± 2.48c | 12.69 ± 0.89c | 44.81 ± 0.58b | 42.50 ± 1.48c (column: Fatty acid content (mg/g, dwb))"
+        }
+      }
+    }
+  },
+  "facts": {}
+}

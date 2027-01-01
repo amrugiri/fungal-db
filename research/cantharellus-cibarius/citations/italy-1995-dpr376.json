@@ -1,0 +1,18 @@
+{
+  "id": "italy-1995-dpr376",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Normattiva page read directly: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1995-07-14;376 returns HTTP 200. It carries \"DECRETO DEL PRESIDENTE DELLA REPUBBLICA 14 luglio 1995, n. 376 - Regolamento concernente la disciplina della raccolta e della commercializzazione dei funghi epigei freschi e conservati\" and \"Entrata in vigore del decreto: 11/9/1995 (GU n.212 del 11-09-1995)\", the same number, date, title and Gazzetta Ufficiale issue as the source. The page loads only article 1; the annexes are opened from a list, so the cited articles were read in the plain copy the source names (https://www.ccpb.it/wp-content/uploads/documenti/DPR_1995_07_14_-_376.pdf, HTTP 200, 7 pages, header \"Decreto Presidente Repubblica n° 376 del 14/07/1995 ... Gazzetta Ufficiale Italiana n° 212 del 11/09/1995\").",
+    "In that copy: Art. 4 comma 1 \"E' consentita la commercializzazione delle specie di funghi freschi spontanei e coltivati, elencate all'allegato I\"; Allegato I no. 21 \"Cantharellus (tutte le specie escluse subcibarius, tubaeformis varietà lutescens e muscigenus)\"; Art. 5 comma 1 list item b) with the same Cantharellus wording; Art. 9 comma 1 \"I funghi delle specie elencate nell'allegato II possono essere conservati sott'olio, sott'aceto, in salamoia, congelati, surgelati o altrimenti preparati\"; Allegato II no. 14 with the same wording. Text was extracted with a small script (no PDF tool installed); this is a presence check. The Normattiva view was the \"vigente\" view; whether the decree was later amended was not checked.",
+    "The decree says \"all species except subcibarius, tubaeformis var. lutescens and muscigenus\", so the approval is for the genus with those exceptions, not for C. cibarius by name; that is for the evidence reviewer.",
+    "peer_reviewed is false because this is a government regulation."
+  ]
+}

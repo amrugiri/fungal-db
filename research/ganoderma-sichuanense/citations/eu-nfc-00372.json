@@ -1,0 +1,17 @@
+{
+  "id": "eu-nfc-00372",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Opened the record JSON at https://ec.europa.eu/food/food-feed-portal/backend/api/policy-items/POL-NF-00372 (HTTP 200). It carries policyItemCode POL-NF-00372, status PUBLISHED, created 2019-10-30, last modified 2026-10-06 (matches year 2026).",
+    "Entry is for Ganoderma lucidum (Fr.) P. Karst, not G. sichuanense or G. lingzhi. Parts listed: 'Dehydrated mycelium powder' = NOT_YET_AUTHORISED_NOVEL_FOOD; 'Fruiting body and aqueous extract powder' = NOT_NOVEL_IN_FOOD.",
+    "Source title adds ', entry POL-NF-00372' to the catalogue display name; the number is the record's own. Regulatory record, so peer_reviewed is false and no retraction mechanism applies."
+  ]
+}

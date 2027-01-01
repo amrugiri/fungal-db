@@ -1,0 +1,82 @@
+{
+ "source": {
+  "id": "li-2011-calvatia",
+  "kind": "journal",
+  "authors": "Li D-W",
+  "year": 2011,
+  "title": "Five trillion basidiospores in a fruiting body of Calvatia gigantea",
+  "venue": "Mycosphere 2(4):457–462",
+  "doi": null,
+  "url": "http://www.mycosphere.org/pdfs/MC2_4_No7.pdf",
+  "access": "full_text",
+  "read_at": "https://web.archive.org/web/2020id_/http://www.mycosphere.org/pdfs/MC2_4_No7.pdf",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "li-2011-calvatia/common",
+   "field": "common_name",
+   "value": "giant puffball",
+   "record": {},
+   "quote": "Calvatia gigantea (Batsch) Lloyd, commonly called giant puffball, is widespread in the temperate zone",
+   "locator": "Introduction, page 457"
+  },
+  {
+   "id": "li-2011-calvatia/edible-white",
+   "field": "safety_note",
+   "value": "It is edible while the inside is still white",
+   "record": {
+    "material": "fruiting_body"
+   },
+   "quote": "It is edible when its gleba is still white.",
+   "locator": "Introduction, page 457"
+  },
+  {
+   "id": "li-2011-calvatia/size",
+   "field": "morphology",
+   "value": "One ripe, air-dried specimen from Connecticut measured 38.5 × 37 × 22.5 cm",
+   "record": {
+    "structure": "whole fruiting body"
+   },
+   "quote": "The fruiting body was measured as 38.5 × 37 × 22.5 cm in size, and 112 cm, 97 cm, and 90.5 cm in perimeter along X, Y, Z axes.",
+   "locator": "Materials and Methods, page 458"
+  },
+  {
+   "id": "li-2011-calvatia/dry-mass",
+   "field": "morphology",
+   "value": "One ripe, air-dried specimen weighed 298.4 g, of which the outer skin was about 19.8 g, worked out from a quarter of it",
+   "record": {
+    "structure": "whole fruiting body and peridium (skin)"
+   },
+   "quote": "The whole fruiting body weighed 298.4 g. [...] The peridium was carefully peeled off from ¼ of the fruiting body and weighed 4.95 g. Thus, the whole peridium was 19.8 g.",
+   "locator": "Materials and Methods, page 458"
+  },
+  {
+   "id": "li-2011-calvatia/skin",
+   "field": "morphology",
+   "value": "The skin is thin and light, less than a tenth of the weight, and there is no sterile base",
+   "record": {
+    "structure": "peridium (skin) and base"
+   },
+   "quote": "peridia of C. gigantea are thin and light in weight, only taking less than 10% of the whole fruiting body weight. Also, it does not have a sterile base.",
+   "locator": "Discussion, page 460"
+  },
+  {
+   "id": "li-2011-calvatia/ripe-inside",
+   "field": "morphology",
+   "value": "One ripe, air-dried specimen was dark brown, with an olive inside",
+   "record": {
+    "structure": "whole fruiting body and gleba (inside), when ripe"
+   },
+   "quote": "it had become completely air-dried, dark brown in colour, but the peridium was still intact [...] The gleba was olive in colour",
+   "locator": "Materials and Methods, page 458"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Record sizes of 1.63 m and 22 kg",
+   "why": "The paper repeats them from other reports, and discusses how far each can be checked."
+  }
+ ]
+}

@@ -96,7 +96,7 @@ for (const slug of slugs) {
   // A reviewer's caution travels with the value. One marked "ladder": false is real but does not prove a protein food.
   const cautions = review.cautions ?? {}, all = [...pub.sets, ...pub.facts];
   for (const [k, c] of Object.entries(cautions)) { if (!ids.has(k) && ![...ids].some((i) => i.startsWith(`${k}#`))) err(`review.json caution for unknown id ${k}`); if (!c.note) err(`review.json caution for ${k} has no note`); }
-  for (const x of all) if (cautions[x.id]) x.record = { ...x.record, caution: cautions[x.id].note };
+  for (const x of all) if (cautions[x.id]) x.record = { ...x.record, caution: cautions[x.id].note, ...(cautions[x.id].ladder === false && { counts: "no" }) };
   const step = (t) => { const [a, b] = t.split(":"), hit = (a === "set" ? pub.sets.filter((x) => x.kind === b) : pub.facts.filter((x) => x.field === b)); return hit.some((x) => cautions[x.id]?.ladder !== false) ? true : hit.length ? "limited" : false; };
   pub.ladder = Object.fromEntries(Object.entries(DICT.ladder).map(([k, t]) => { const r = t.map(step); return [k, r.includes(true) ? true : r.includes("limited") ? "limited" : false]; }));
   // Only a finished, sealed species is ever published. Name it on the command line to preview it early.

@@ -1,0 +1,19 @@
+{
+  "reader": "second reader, blind (Claude agent); last reading of facts on 2027-01-01, not blind (Claude agent)",
+  "read_at": "https://ec.europa.eu/food/food-feed-portal/backend/api/policy-items/POL-NF-00754",
+  "sets": {},
+  "facts": {
+    "eu-nfc-00754/fruiting-body": {
+      "found": true,
+      "value": "Entry POL-NF-00754, created 2008-03-07: the fruiting body of T. matsutake has the status not novel in food",
+      "quote": "NFCItemPart: Fruiting body … NFCStatusCode: NOT_NOVEL_IN_FOOD … The entry concerns the fruiting body of Tricholoma matsutake (S. Ito & S. Imai) Singer.",
+      "agrees": true
+    },
+    "eu-nfc-00754/common-name": {
+      "found": true,
+      "value": "English common names: Matsutake, Pine mushroom",
+      "quote": "commonNames: Matsutake, Pine mushroom (EN)",
+      "agrees": true
+    }
+  }
+}

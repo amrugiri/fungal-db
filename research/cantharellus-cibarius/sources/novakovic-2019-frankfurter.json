@@ -1,0 +1,288 @@
+{
+ "source": {
+  "id": "novakovic-2019-frankfurter",
+  "kind": "journal",
+  "authors": "Novakovic S., Djekic I., Klaus A., Vunduk J., Djordjevic V., Tomović V., Šojić B., Kocić-Tanackov S., Lorenzo J.M., Barba F.J., Tomasevic I.",
+  "year": 2019,
+  "title": "The Effect of Cantharellus Cibarius Addition on Quality Characteristics of Frankfurter during Refrigerated Storage",
+  "venue": "Foods 8(12): 635",
+  "doi": "10.3390/foods8120635",
+  "url": "https://doi.org/10.3390/foods8120635",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6963641/fullTextXML",
+  "funding": "This research received no external funding"
+ },
+ "sets": [
+  {
+   "id": "novakovic-2019-frankfurter/texture-t1",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 5, storage day 1, column T1",
+   "record": {
+    "preparation": "frankfurter with 0.75% C. cibarius, added as a hot-water decoction frozen to ice; day 1",
+    "instrument": "TA.XT Plus Texture Analyzer, 5 kg load cell, P/25 cylindrical probe",
+    "test_settings": "cores 20 mm high and 12 mm across, compressed twice to 25% of their original height, test speed 60 mm/min, room temperature",
+    "comparison_samples": "T2 (1.5%), C (no mushroom)"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 1.99,
+     "unit": "N",
+     "sd": 0.28,
+     "quote": "Hardness (N) | 1 | 1.99 ± 0.28 a,A,B | 2.00 ± 0.21 a,A,C | 1.98 ± 0.32 a,A"
+    },
+    {
+     "key": "springiness",
+     "value": 0.96,
+     "unit": "",
+     "sd": 0.03,
+     "quote": "Springiness | 1 | 0.96 ± 0.03 | 0.95 ± 0.03 | 0.96 ± 0.02"
+    },
+    {
+     "key": "cohesiveness",
+     "value": 0.84,
+     "unit": "",
+     "sd": 0.02,
+     "quote": "Cohesiveness | 1 | 0.84 ± 0.02 A | 0.83 ± 0.02 A | 0.83 ± 0.02 A"
+    },
+    {
+     "key": "chewiness",
+     "value": 1.63,
+     "unit": "N",
+     "sd": 0.2,
+     "quote": "Chewiness (N) | 1 | 1.63 ± 0.20 a,A | 1.68 ± 0.24 a,A | 1.62 ± 0.25 a,A"
+    }
+   ]
+  },
+  {
+   "id": "novakovic-2019-frankfurter/panel-t1",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 7, storage day 1, column T1",
+   "record": {
+    "preparation": "frankfurter with 0.75% C. cibarius, added as a hot-water decoction frozen to ice; day 1",
+    "panel_size": "50",
+    "panel_type": "consumers from Belgrade",
+    "scale_min": "1",
+    "scale_max": "9",
+    "scale_words": "1 = dislike extremely, 5 = neither like nor dislike, 9 = like extremely",
+    "comparison_samples": "T2 (1.5%), C (no mushroom)"
+   },
+   "rows": [
+    {
+     "key": "odor",
+     "value": 6.1,
+     "unit": "",
+     "sd": 2.1,
+     "quote": "Odor | 1 | 6.1 ± 2.1 A,B | 6.3 ± 2.2 | 5.6 ± 2.4 A"
+    },
+    {
+     "key": "taste",
+     "value": 6.5,
+     "unit": "",
+     "sd": 2.1,
+     "quote": "Taste | 1 | 6.5 ± 2.1 A,C,D | 7.1 ± 2.1 A,B | 6.4 ± 2.2 A"
+    },
+    {
+     "key": "overall_quality",
+     "value": 6.5,
+     "unit": "",
+     "sd": 2.1,
+     "quote": "Overall quality | 1 | 6.5 ± 2.1 A,C | 6.9 ± 2.1 A | 6.2 ± 2.1 A"
+    }
+   ]
+  },
+  {
+   "id": "novakovic-2019-frankfurter/texture-t2",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 5, storage day 1, column T2",
+   "record": {
+    "preparation": "frankfurter with 1.5% C. cibarius, added as a hot-water decoction frozen to ice; day 1",
+    "instrument": "TA.XT Plus Texture Analyzer, 5 kg load cell, P/25 cylindrical probe",
+    "test_settings": "cores 20 mm high and 12 mm across, compressed twice to 25% of their original height, test speed 60 mm/min, room temperature",
+    "comparison_samples": "T1 (0.75%), C (no mushroom)"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 2.0,
+     "unit": "N",
+     "sd": 0.21,
+     "quote": "Hardness (N) | 1 | 1.99 ± 0.28 a,A,B | 2.00 ± 0.21 a,A,C | 1.98 ± 0.32 a,A"
+    },
+    {
+     "key": "springiness",
+     "value": 0.95,
+     "unit": "",
+     "sd": 0.03,
+     "quote": "Springiness | 1 | 0.96 ± 0.03 | 0.95 ± 0.03 | 0.96 ± 0.02"
+    },
+    {
+     "key": "cohesiveness",
+     "value": 0.83,
+     "unit": "",
+     "sd": 0.02,
+     "quote": "Cohesiveness | 1 | 0.84 ± 0.02 A | 0.83 ± 0.02 A | 0.83 ± 0.02 A"
+    },
+    {
+     "key": "chewiness",
+     "value": 1.68,
+     "unit": "N",
+     "sd": 0.24,
+     "quote": "Chewiness (N) | 1 | 1.63 ± 0.20 a,A | 1.68 ± 0.24 a,A | 1.62 ± 0.25 a,A"
+    }
+   ]
+  },
+  {
+   "id": "novakovic-2019-frankfurter/panel-t2",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 7, storage day 1, column T2",
+   "record": {
+    "preparation": "frankfurter with 1.5% C. cibarius, added as a hot-water decoction frozen to ice; day 1",
+    "panel_size": "50",
+    "panel_type": "consumers from Belgrade",
+    "scale_min": "1",
+    "scale_max": "9",
+    "scale_words": "1 = dislike extremely, 5 = neither like nor dislike, 9 = like extremely",
+    "comparison_samples": "T1 (0.75%), C (no mushroom)"
+   },
+   "rows": [
+    {
+     "key": "odor",
+     "value": 6.3,
+     "unit": "",
+     "sd": 2.2,
+     "quote": "Odor | 1 | 6.1 ± 2.1 A,B | 6.3 ± 2.2 | 5.6 ± 2.4 A"
+    },
+    {
+     "key": "taste",
+     "value": 7.1,
+     "unit": "",
+     "sd": 2.1,
+     "quote": "Taste | 1 | 6.5 ± 2.1 A,C,D | 7.1 ± 2.1 A,B | 6.4 ± 2.2 A"
+    },
+    {
+     "key": "overall_quality",
+     "value": 6.9,
+     "unit": "",
+     "sd": 2.1,
+     "quote": "Overall quality | 1 | 6.5 ± 2.1 A,C | 6.9 ± 2.1 A | 6.2 ± 2.1 A"
+    }
+   ]
+  },
+  {
+   "id": "novakovic-2019-frankfurter/texture-control",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 5, storage day 1, column C",
+   "record": {
+    "preparation": "control frankfurter with plain ice and no mushroom; day 1",
+    "instrument": "TA.XT Plus Texture Analyzer, 5 kg load cell, P/25 cylindrical probe",
+    "test_settings": "cores 20 mm high and 12 mm across, compressed twice to 25% of their original height, test speed 60 mm/min, room temperature",
+    "comparison_samples": "T1 (0.75%), T2 (1.5%)"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 1.98,
+     "unit": "N",
+     "sd": 0.32,
+     "quote": "Hardness (N) | 1 | 1.99 ± 0.28 a,A,B | 2.00 ± 0.21 a,A,C | 1.98 ± 0.32 a,A"
+    },
+    {
+     "key": "springiness",
+     "value": 0.96,
+     "unit": "",
+     "sd": 0.02,
+     "quote": "Springiness | 1 | 0.96 ± 0.03 | 0.95 ± 0.03 | 0.96 ± 0.02"
+    },
+    {
+     "key": "cohesiveness",
+     "value": 0.83,
+     "unit": "",
+     "sd": 0.02,
+     "quote": "Cohesiveness | 1 | 0.84 ± 0.02 A | 0.83 ± 0.02 A | 0.83 ± 0.02 A"
+    },
+    {
+     "key": "chewiness",
+     "value": 1.62,
+     "unit": "N",
+     "sd": 0.25,
+     "quote": "Chewiness (N) | 1 | 1.63 ± 0.20 a,A | 1.68 ± 0.24 a,A | 1.62 ± 0.25 a,A"
+    }
+   ]
+  },
+  {
+   "id": "novakovic-2019-frankfurter/panel-control",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 7, storage day 1, column C",
+   "record": {
+    "preparation": "control frankfurter with plain ice and no mushroom; day 1",
+    "panel_size": "50",
+    "panel_type": "consumers from Belgrade",
+    "scale_min": "1",
+    "scale_max": "9",
+    "scale_words": "1 = dislike extremely, 5 = neither like nor dislike, 9 = like extremely",
+    "comparison_samples": "T1 (0.75%), T2 (1.5%)"
+   },
+   "rows": [
+    {
+     "key": "odor",
+     "value": 5.6,
+     "unit": "",
+     "sd": 2.4,
+     "quote": "Odor | 1 | 6.1 ± 2.1 A,B | 6.3 ± 2.2 | 5.6 ± 2.4 A"
+    },
+    {
+     "key": "taste",
+     "value": 6.4,
+     "unit": "",
+     "sd": 2.2,
+     "quote": "Taste | 1 | 6.5 ± 2.1 A,C,D | 7.1 ± 2.1 A,B | 6.4 ± 2.2 A"
+    },
+    {
+     "key": "overall_quality",
+     "value": 6.2,
+     "unit": "",
+     "sd": 2.1,
+     "quote": "Overall quality | 1 | 6.5 ± 2.1 A,C | 6.9 ± 2.1 A | 6.2 ± 2.1 A"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "novakovic-2019-frankfurter/study",
+   "field": "analogue_study",
+   "value": "Pork frankfurters made with a hot-water decoction of chanterelle powder in place of the ice",
+   "record": {
+    "product_type": "pork frankfurter",
+    "form_used": "bought chanterelle powder, heated in water at 80 °C, then frozen to ice",
+    "inclusion_level": "0.75% or 1.5% of the batch",
+    "main_result": "On day 1, hardness, springiness, cohesiveness and chewiness did not differ from the control; odor, taste and overall quality did not differ at any time"
+   },
+   "quote": "On the first day after production, there was no difference (p > 0.05) in hardness, springiness, cohesiveness, and chewiness between the control group and C. cibarius frankfurters. […] However, no statistically significant difference (p > 0.05) between C and T1, T2 were found in the odor. […] There were no differences between C and T1, T2 in the taste (p > 0.05). […] There was also no statistically significant difference between C and T1, T2 for the overall quality (p > 0.05).",
+   "locator": "Sections 2.5, 3.4 and 3.6"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Protein, fat and moisture of the sausages, Table 3",
+   "why": "The table prints no unit or basis, and the protein is from pork."
+  },
+  {
+   "what": "Storage days 10 to 60",
+   "why": "Kept to day 1 to show the fresh product; the later days are in the paper."
+  }
+ ]
+}

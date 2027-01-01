@@ -1,0 +1,28 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12854441/fullTextXML",
+  "sets": {},
+  "facts": {
+    "zheng-2026-mycelium/liquid-culture": {
+      "found": true,
+      "value": "Mycelium grown in a food-grade liquid medium of potato extract (300 g/L potato), sucrose (25 g/L) and corn flour (7.5 g/L); the yield, weighed dry, was 7.51 g/L.",
+      "record": {
+        "form": "mycelium",
+        "process": "submerged culture in 250 mL flasks, 25°C, 150 rpm, 4 days"
+      },
+      "quote": "a food-grade medium was typically formulated using agricultural products and food ingredients … Using the optimized medium, the mycelial yield reached 7.51 g/L. … The weight of dry mycelia was measured on an electronic balance.",
+      "agrees": true
+    },
+    "zheng-2026-mycelium/strain": {
+      "found": true,
+      "value": "Ganoderma lucidum G10016, from the Mycological Research Centre of Fujian Agriculture and Forestry University.",
+      "record": {
+        "collection": "Mycological Research Centre of Fujian Agriculture and Forestry University",
+        "number": "G10016",
+        "used_for": "submerged culture of mycelium"
+      },
+      "quote": "Ganoderma lucidum G10016, obtained from the Mycological Research Centre of Fujian Agriculture and Forestry University (Fuzhou, China), was used throughout this study.",
+      "agrees": true
+    }
+  }
+}

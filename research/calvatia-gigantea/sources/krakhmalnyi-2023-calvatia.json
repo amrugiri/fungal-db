@@ -1,0 +1,80 @@
+{
+ "source": {
+  "id": "krakhmalnyi-2023-calvatia",
+  "kind": "journal",
+  "authors": "Krakhmalnyi M, Isikhuemhen OS, Jeppson M, Wasser SP, Nevo E",
+  "year": 2023,
+  "title": "Species Diversity of Lycoperdaceae (Agaricales) in Israel, with Some Insights into the Phylogenetic Structure of the Family",
+  "venue": "Journal of Fungi 9(10):1038",
+  "doi": "10.3390/jof9101038",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10608593/",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10608593/fullTextXML",
+  "funding": "The Graduate Studies Authority of the University of Haifa; government funding of the National Academy of Sciences of Ukraine"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "krakhmalnyi-2023-calvatia/name",
+   "field": "accepted_name",
+   "value": "Calvatia gigantea",
+   "record": {
+    "authority": "(Batsch) Lloyd, 1904"
+   },
+   "quote": "Calvatia gigantea (Batsch) Lloyd, Mycol. Writ. 1(16): 166 (1904)",
+   "locator": "Taxonomy, entry for Calvatia gigantea"
+  },
+  {
+   "id": "krakhmalnyi-2023-calvatia/langermannia",
+   "field": "synonym",
+   "value": "Langermannia gigantea",
+   "record": {},
+   "quote": "Langermannia gigantea (Batsch) Rostk., in Sturm, Deutschl. Fl., (Pilze Deutschl. 5–18) 3: 23 (1839)",
+   "locator": "Taxonomy, entry for Calvatia gigantea, synonyms"
+  },
+  {
+   "id": "krakhmalnyi-2023-calvatia/lycoperdon",
+   "field": "synonym",
+   "value": "Lycoperdon giganteum",
+   "record": {},
+   "quote": "Basionym: Lycoperdon giganteum Batsch, Elench. fung., cont. prim. (Halle): 237 (1786)",
+   "locator": "Taxonomy, entry for Calvatia gigantea, basionym"
+  },
+  {
+   "id": "krakhmalnyi-2023-calvatia/clade",
+   "field": "lineage",
+   "value": "DNA places the giant puffball, also called Langermannia gigantea, inside the genus Calvatia",
+   "record": {
+    "rank": "genus"
+   },
+   "quote": "Clade D accommodated members of the genus Calvatia, including C. gigantea (= Langermannia gigantea).",
+   "locator": "Discussion of the phylogenetic tree, Clade D"
+  },
+  {
+   "id": "krakhmalnyi-2023-calvatia/family",
+   "field": "morphology",
+   "value": "The largest member of its family, Lycoperdaceae",
+   "record": {
+    "structure": "whole fruiting body"
+   },
+   "quote": "It is the largest representative of the family Lycoperdaceae.",
+   "locator": "Taxonomy, entry for Calvatia gigantea, notes"
+  },
+  {
+   "id": "krakhmalnyi-2023-calvatia/look",
+   "field": "morphology",
+   "value": "Easy to recognise by its large size and ball shape, with almost no sterile base",
+   "record": {
+    "structure": "whole fruiting body"
+   },
+   "quote": "The species is easily recognizable due to its large size, ball-like appearance and rudimentary subgleba.",
+   "locator": "Taxonomy, entry for Calvatia gigantea, notes"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Weight above 20 kg",
+   "why": "The paper repeats it from Pegler et al., which was not read."
+  }
+ ]
+}

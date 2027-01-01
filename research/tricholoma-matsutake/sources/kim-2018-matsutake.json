@@ -1,0 +1,164 @@
+{
+ "source": {
+  "id": "kim-2018-matsutake",
+  "kind": "journal",
+  "authors": "Kim KJ, Im SB, Kim SM, Park J, Lee SH, Kim JB",
+  "year": 2018,
+  "title": "Comparison of the proximate composition and amino acid content of domestic and imported Tricholoma matsutake and Sarcodon aspratus",
+  "venue": "Journal of Mushrooms 16(3): 208–212",
+  "doi": "10.14480/JM.2018.16.3.208",
+  "url": "https://doi.org/10.14480/JM.2018.16.3.208",
+  "access": "full_text",
+  "read_at": "https://www.koreascience.or.kr/article/JAKO201831854884541.pdf",
+  "funding": null
+ },
+ "sets": [
+  {
+   "id": "kim-2018-matsutake/yangyang",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 2, Tricholoma matsutake, row Yangyang (n=30)",
+   "record": {
+    "strain_or_product": "matsutake from Yangyang, Korea, n=30",
+    "protein_method": "Kjeldahl (Buchi B-324), AOAC",
+    "nitrogen_factor": "not stated"
+   },
+   "rows": [
+    {
+     "key": "ash",
+     "value": 6.4,
+     "unit": "%",
+     "sd": 0.77,
+     "quote": "Korean  Yangyang (n=30)  6.40±0.77  1.19±0.19  20.10±1.19"
+    },
+    {
+     "key": "fat",
+     "value": 1.19,
+     "unit": "%",
+     "sd": 0.19,
+     "quote": "Korean  Yangyang (n=30)  6.40±0.77  1.19±0.19  20.10±1.19"
+    },
+    {
+     "key": "protein",
+     "value": 20.1,
+     "unit": "%",
+     "sd": 1.19,
+     "quote": "Korean  Yangyang (n=30)  6.40±0.77  1.19±0.19  20.10±1.19"
+    }
+   ]
+  },
+  {
+   "id": "kim-2018-matsutake/yunnan",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 2, Tricholoma matsutake, row Yunnan (n=40)",
+   "record": {
+    "strain_or_product": "matsutake from Yunnan, China, n=40, imported frozen",
+    "protein_method": "Kjeldahl (Buchi B-324), AOAC",
+    "nitrogen_factor": "not stated"
+   },
+   "rows": [
+    {
+     "key": "ash",
+     "value": 5.4,
+     "unit": "%",
+     "sd": 0.42,
+     "quote": "Yunnan (n=40)  5.40±0.42  1.47±0.36  17.70±0.99"
+    },
+    {
+     "key": "fat",
+     "value": 1.47,
+     "unit": "%",
+     "sd": 0.36,
+     "quote": "Yunnan (n=40)  5.40±0.42  1.47±0.36  17.70±0.99"
+    },
+    {
+     "key": "protein",
+     "value": 17.7,
+     "unit": "%",
+     "sd": 0.99,
+     "quote": "Yunnan (n=40)  5.40±0.42  1.47±0.36  17.70±0.99"
+    }
+   ]
+  },
+  {
+   "id": "kim-2018-matsutake/tibet",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 2, Tricholoma matsutake, row Tibet (n=40)",
+   "record": {
+    "strain_or_product": "matsutake from Tibet, China, n=40, imported frozen",
+    "protein_method": "Kjeldahl (Buchi B-324), AOAC",
+    "nitrogen_factor": "not stated"
+   },
+   "rows": [
+    {
+     "key": "ash",
+     "value": 5.52,
+     "unit": "%",
+     "sd": 0.78,
+     "quote": "Tibet (n=40)  5.52±0.78  1.54±0.32  16.83±1.04"
+    },
+    {
+     "key": "fat",
+     "value": 1.54,
+     "unit": "%",
+     "sd": 0.32,
+     "quote": "Tibet (n=40)  5.52±0.78  1.54±0.32  16.83±1.04"
+    },
+    {
+     "key": "protein",
+     "value": 16.83,
+     "unit": "%",
+     "sd": 1.04,
+     "quote": "Tibet (n=40)  5.52±0.78  1.54±0.32  16.83±1.04"
+    }
+   ]
+  },
+  {
+   "id": "kim-2018-matsutake/yanji",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 2, Tricholoma matsutake, row Yanji (n=40)",
+   "record": {
+    "strain_or_product": "matsutake from Yanji, China, n=40, imported frozen",
+    "protein_method": "Kjeldahl (Buchi B-324), AOAC",
+    "nitrogen_factor": "not stated"
+   },
+   "rows": [
+    {
+     "key": "ash",
+     "value": 6.95,
+     "unit": "%",
+     "sd": 0.55,
+     "quote": "Yanji (n=40)  6.95±0.55  1.45±0.41  20.59±1.20"
+    },
+    {
+     "key": "fat",
+     "value": 1.45,
+     "unit": "%",
+     "sd": 0.41,
+     "quote": "Yanji (n=40)  6.95±0.55  1.45±0.41  20.59±1.20"
+    },
+    {
+     "key": "protein",
+     "value": 20.59,
+     "unit": "%",
+     "sd": 1.2,
+     "quote": "Yanji (n=40)  6.95±0.55  1.45±0.41  20.59±1.20"
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "rejected": [
+  {
+   "what": "Amino acids, Table 3",
+   "why": "Not believable: methionine makes up about half of the total in the Yangyang, Yunnan and Tibet samples, lysine is missing from two of the four, and the totals are far below the protein in Table 2"
+  }
+ ]
+}

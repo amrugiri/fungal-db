@@ -1,0 +1,213 @@
+{
+  "reader": "second reader, blind (Claude agent); last reading of set records on 2027-01-01, not blind (Claude agent)",
+  "read_at": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=8_08034_7",
+  "sets": {
+    "mext-08034/raw": {
+      "material": "fruiting_body",
+      "basis": "fresh_weight",
+      "record": {
+        "strain_or_product": "まつたけ 生 (matsutake, raw), food number 08034, edible part",
+        "protein_method": "protein calculated from reference nitrogen (基準窒素); analytical method not on the page",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": {
+        "energy": {
+          "value": 32,
+          "unit": "kcal/100 g",
+          "quote": "エネルギー | 32 | kcal"
+        },
+        "moisture": {
+          "value": 88.3,
+          "unit": "g/100 g",
+          "quote": "水分 | 88.3 | g"
+        },
+        "protein": {
+          "value": 2,
+          "unit": "g/100 g",
+          "quote": "たんぱく質 | 2.0 | g"
+        },
+        "fat": {
+          "value": 0.6,
+          "unit": "g/100 g",
+          "quote": "脂質 | 0.6 | g"
+        },
+        "fibre": {
+          "value": 4.7,
+          "unit": "g/100 g",
+          "quote": "食物繊維総量 | 4.7 | g"
+        },
+        "carbohydrate": {
+          "value": 8.2,
+          "unit": "g/100 g",
+          "quote": "炭水化物 | 8.2 | g"
+        },
+        "ash": {
+          "value": 0.9,
+          "unit": "g/100 g",
+          "quote": "灰分 | 0.9 | g"
+        },
+        "sodium": {
+          "value": 2,
+          "unit": "mg/100 g",
+          "quote": "ナトリウム | 2 | mg"
+        },
+        "potassium": {
+          "value": 410,
+          "unit": "mg/100 g",
+          "quote": "カリウム | 410 | mg"
+        },
+        "calcium": {
+          "value": 6,
+          "unit": "mg/100 g",
+          "quote": "カルシウム | 6 | mg"
+        },
+        "magnesium": {
+          "value": 8,
+          "unit": "mg/100 g",
+          "quote": "マグネシウム | 8 | mg"
+        },
+        "phosphorus": {
+          "value": 40,
+          "unit": "mg/100 g",
+          "quote": "リン | 40 | mg"
+        },
+        "iron": {
+          "value": 1.3,
+          "unit": "mg/100 g",
+          "quote": "鉄 | 1.3 | mg"
+        },
+        "zinc": {
+          "value": 0.8,
+          "unit": "mg/100 g",
+          "quote": "亜鉛 | 0.8 | mg"
+        },
+        "riboflavin": {
+          "value": 0.1,
+          "unit": "mg/100 g",
+          "quote": "ビタミンB2 | 0.10 | mg"
+        },
+        "niacin": {
+          "value": 8,
+          "unit": "mg/100 g",
+          "quote": "ナイアシン | 8.0 | mg"
+        },
+        "folate": {
+          "value": 63,
+          "unit": "μg/100 g",
+          "quote": "葉酸 | 63 | μg"
+        },
+        "vitamin_c": {
+          "value": 0,
+          "unit": "mg/100 g",
+          "quote": "ビタミンC | 0 | mg"
+        }
+      }
+    },
+    "mext-08034/raw-amino-acids": {
+      "material": "fruiting_body",
+      "basis": "fresh_weight",
+      "record": {
+        "strain_or_product": "まつたけ 生 (matsutake, raw), food number 08034, edible part",
+        "hydrolysis_method": "not stated"
+      },
+      "rows": {
+        "isoleucine": {
+          "value": 56,
+          "unit": "mg/100 g",
+          "quote": "イソロイシン | 56 | mg"
+        },
+        "leucine": {
+          "value": 96,
+          "unit": "mg/100 g",
+          "quote": "ロイシン | 96 | mg"
+        },
+        "lysine": {
+          "value": 78,
+          "unit": "mg/100 g",
+          "quote": "リシン(リジン) | 78 | mg"
+        },
+        "methionine": {
+          "value": 15,
+          "unit": "mg/100 g",
+          "quote": "メチオニン | 15 | mg"
+        },
+        "cysteine": {
+          "value": 22,
+          "unit": "mg/100 g",
+          "quote": "シスチン | 22 | mg"
+        },
+        "phenylalanine": {
+          "value": 60,
+          "unit": "mg/100 g",
+          "quote": "フェニルアラニン | 60 | mg"
+        },
+        "tyrosine": {
+          "value": 47,
+          "unit": "mg/100 g",
+          "quote": "チロシン | 47 | mg"
+        },
+        "threonine": {
+          "value": 80,
+          "unit": "mg/100 g",
+          "quote": "トレオニン(スレオニン) | 80 | mg"
+        },
+        "tryptophan": {
+          "value": 17,
+          "unit": "mg/100 g",
+          "quote": "トリプトファン | 17 | mg"
+        },
+        "valine": {
+          "value": 70,
+          "unit": "mg/100 g",
+          "quote": "バリン | 70 | mg"
+        },
+        "histidine": {
+          "value": 38,
+          "unit": "mg/100 g",
+          "quote": "ヒスチジン | 38 | mg"
+        },
+        "arginine": {
+          "value": 72,
+          "unit": "mg/100 g",
+          "quote": "アルギニン | 72 | mg"
+        },
+        "alanine": {
+          "value": 120,
+          "unit": "mg/100 g",
+          "quote": "アラニン | 120 | mg"
+        },
+        "aspartic_acid": {
+          "value": 120,
+          "unit": "mg/100 g",
+          "quote": "アスパラギン酸 | 120 | mg"
+        },
+        "glutamic_acid": {
+          "value": 260,
+          "unit": "mg/100 g",
+          "quote": "グルタミン酸 | 260 | mg"
+        },
+        "glycine": {
+          "value": 68,
+          "unit": "mg/100 g",
+          "quote": "グリシン | 68 | mg"
+        },
+        "proline": {
+          "value": 66,
+          "unit": "mg/100 g",
+          "quote": "プロリン | 66 | mg"
+        },
+        "serine": {
+          "value": 78,
+          "unit": "mg/100 g",
+          "quote": "セリン | 78 | mg"
+        },
+        "total": {
+          "value": 1400,
+          "unit": "mg/100 g",
+          "quote": "アミノ酸組成計 | 1400 | mg"
+        }
+      }
+    }
+  },
+  "facts": {}
+}

@@ -1,0 +1,52 @@
+{
+  "reader": "verifier, third reading (blind)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12152021/fullTextXML",
+  "sets": {
+    "struminska-parulska-2025/size": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "material": "mature fruiting bodies of C. cibarius",
+        "strain_or_product": "C. cibarius sensu stricto; no strain stated (general species description)",
+        "conditions": "mature fruiting bodies; no growing conditions stated for the size",
+        "method": "not stated (description in Materials and methods; the paragraph cites Gumińska & Wojewoda, 1985)"
+      },
+      "rows": {
+        "cap_diameter": {
+          "min": 1,
+          "max": 12,
+          "unit": "cm",
+          "quote": "The mature fruiting bodies of C. cibarius are 3–10 cm high, with 1–12 cm wide caps, yellow to orange-yellow, with smooth, matte surfaces."
+        }
+      }
+    }
+  },
+  "facts": {
+    "struminska-parulska-2025/common-name": {
+      "found": true,
+      "value": "Golden chanterelle, common or yellow chanterelle, girolle",
+      "record": {},
+      "quote": "Cantharellus cibarius Fr. (common name golden chanterelle or common/yellow chanterelle or girolle)",
+      "agrees": true
+    },
+    "struminska-parulska-2025/wild": {
+      "found": true,
+      "value": "Collected from the wild; attempts to cultivate the species have so far been unsuccessful",
+      "record": {
+        "form": "fruiting_body",
+        "process": "wild harvest; no successful cultivation"
+      },
+      "quote": "So far, attempts to cultivate this species have been unsuccessful, so the product provided for sale must be collected from the wild.",
+      "agrees": true
+    },
+    "struminska-parulska-2025/cs137": {
+      "found": true,
+      "value": "Caesium-137 in chanterelles from Poland was 118 to 1647 Bq/kg dry weight; the authors calculate 0.77 to 10.7 μSv a year from it for someone eating 5 kg of fresh golden chanterelles a year, and call the overall hazard low",
+      "record": {
+        "material": "fruiting_body"
+      },
+      "quote": "The highest 137Cs activity concentrations were observed in chanterelles from Ciechocinek (1647 ± 12 Bq∙kg−1 dw), and the lowest were measured in samples from Tuszynki (118 ± 2 Bq∙kg−1 dw). […] Assuming the consumer uses only golden chanterelle, the ingestion may result in an annual effective dose of 0.77–10.7 μSv from 137Cs",
+      "agrees": true
+    }
+  }
+}

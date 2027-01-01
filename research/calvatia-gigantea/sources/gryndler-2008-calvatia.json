@@ -1,0 +1,190 @@
+{
+ "source": {
+  "id": "gryndler-2008-calvatia",
+  "kind": "journal",
+  "authors": "Gryndler M, Borovička J, Gryndlerová H, Gryndler E",
+  "year": 2008,
+  "title": "Fructification of Langermannia gigantea in artificially inoculated field soil",
+  "venue": "Czech Mycology 60(2):231–242",
+  "doi": "10.33585/cmy.60207",
+  "url": "https://czechmycology.org/_cm/CM60207.pdf",
+  "access": "full_text",
+  "read_at": "https://czechmycology.org/_cm/CM60207.pdf",
+  "funding": "Academy of Sciences of the Czech Republic (grant IAA600480801 and institutional research concepts); Grant Agency of the Charles University, project 247/2006/B-GEO/Prf"
+ },
+ "sets": [
+  {
+   "id": "gryndler-2008-calvatia/minerals",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 1, column Fruitbody; basis on pages 235 and 237",
+   "record": {
+    "strain_or_product": "one fruiting body of Langermannia gigantea from an orchard field trial at Soběnice, Czech Republic, found a few metres outside the inoculated area, collected on 1 September 2007",
+    "protein_method": "not stated",
+    "nitrogen_factor": "not stated"
+   },
+   "rows": [
+    {
+     "key": "potassium",
+     "value": 2.05,
+     "unit": "%",
+     "quote": "K 2.05 1.9 1.95 %"
+    },
+    {
+     "key": "phosphorus",
+     "value": 1.063,
+     "unit": "%",
+     "quote": "P 1.063 0.1312 0.1255 %"
+    },
+    {
+     "key": "sodium",
+     "value": 54.7,
+     "unit": "mg/kg",
+     "quote": "Na 54.7 4649 5211 mg / kg"
+    },
+    {
+     "key": "magnesium",
+     "value": 0.1109,
+     "unit": "%",
+     "quote": "Mg 0.1109 0.5264 0.6145 %"
+    },
+    {
+     "key": "calcium",
+     "value": 0.02,
+     "unit": "%",
+     "quote": "Ca 0.02 1.0 1.2 %"
+    },
+    {
+     "key": "iron",
+     "value": 0.0034,
+     "unit": "%",
+     "quote": "Fe 0.0034 1.3 3.1 %"
+    },
+    {
+     "key": "zinc",
+     "value": 157,
+     "unit": "mg/kg",
+     "quote": "Zn 157 103 108 mg / kg"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "gryndler-2008-calvatia/mercury",
+   "field": "safety_note",
+   "value": "Mercury: 6.36 mg/kg of dry weight in one fruiting body from a Czech orchard",
+   "record": {
+    "material": "fruiting_body"
+   },
+   "quote": "Hg 6.36 0.34 0.52 mg / kg",
+   "locator": "Table 1, column Fruitbody; dry biomass stated on page 237"
+  },
+  {
+   "id": "gryndler-2008-calvatia/cadmium",
+   "field": "safety_note",
+   "value": "Cadmium: 0.28 mg/kg of dry weight in one fruiting body from a Czech orchard",
+   "record": {
+    "material": "fruiting_body"
+   },
+   "quote": "Cd 0.28 0.34 0.30 mg / kg",
+   "locator": "Table 1, column Fruitbody; dry biomass stated on page 237"
+  },
+  {
+   "id": "gryndler-2008-calvatia/lead",
+   "field": "safety_note",
+   "value": "Lead: 0.16 mg/kg of dry weight in one fruiting body from a Czech orchard",
+   "record": {
+    "material": "fruiting_body"
+   },
+   "quote": "Pb 0.16 32.3 38.2 mg / kg",
+   "locator": "Table 1, column Fruitbody; dry biomass stated on page 237"
+  },
+  {
+   "id": "gryndler-2008-calvatia/arsenic",
+   "field": "safety_note",
+   "value": "Arsenic: 3.15 mg/kg of dry weight in one fruiting body from a Czech orchard",
+   "record": {
+    "material": "fruiting_body"
+   },
+   "quote": "As 3.15 10.9 11.6 mg / kg",
+   "locator": "Table 1, column Fruitbody; dry biomass stated on page 237"
+  },
+  {
+   "id": "gryndler-2008-calvatia/selenium",
+   "field": "safety_note",
+   "value": "Selenium: 8.6 mg/kg of dry weight in one fruiting body from a Czech orchard",
+   "record": {
+    "material": "fruiting_body"
+   },
+   "quote": "Se 8.6 0.4 0.4 mg / kg",
+   "locator": "Table 1, column Fruitbody; dry biomass stated on page 237"
+  },
+  {
+   "id": "gryndler-2008-calvatia/accumulates",
+   "field": "safety_note",
+   "value": "It takes up mercury, silver, copper, zinc and selenium from the soil, and the authors say mercury should be monitored if it is eaten",
+   "record": {
+    "material": "fruiting_body"
+   },
+   "quote": "the fungus accumulates some heavy metals (Ag, Cu, Hg, Zn) and selenium. Mainly the content of accumulated Hg may be of great importance and should be monitored particularly if the fruitbodies are used for human alimentation purposes.",
+   "locator": "page 237"
+  },
+  {
+   "id": "gryndler-2008-calvatia/outdoor-trial",
+   "field": "production",
+   "value": "An outdoor trial in an orchard gave three mushrooms in all, the first after four years; a second plot gave none",
+   "record": {
+    "form": "fruiting body",
+    "process": "soil spawn placed in an apple orchard, outdoors"
+   },
+   "quote": "The spawn of two isolates was placed into the soil in two field experimental plots. Fructification was first observed after 4 years in only one plot, where 3 normal fruitbodies were produced.",
+   "locator": "Abstract, page 231; orchard on page 234"
+  },
+  {
+   "id": "gryndler-2008-calvatia/trial-size",
+   "field": "morphology",
+   "value": "The three mushrooms from the orchard trial were 13, 14 and 16 cm across",
+   "record": {
+    "structure": "whole fruiting body"
+   },
+   "quote": "was 13 cm in diameter [...] Two other fruitbodies with diameters of 14 and 16 cm appeared on August 29 and September 1, 2007",
+   "locator": "pages 236–237"
+  },
+  {
+   "id": "gryndler-2008-calvatia/ccbas-867",
+   "field": "strain",
+   "value": "CCBAS 867 (isolate CG2)",
+   "record": {
+    "collection": "CCBAS",
+    "number": "CCBAS867",
+    "used_for": "spawn for the outdoor trial"
+   },
+   "quote": "The isolates CG2, CG11 and CG13 are deposited in the Collection of Basidiomycetes (Institute of Microbiology, Academy of Sciences of the Czech Republic, Prague) under the codes CCBAS867, CCBAS866 and CCBAS868, respectively.",
+   "locator": "page 235"
+  },
+  {
+   "id": "gryndler-2008-calvatia/ccbas-866",
+   "field": "strain",
+   "value": "CCBAS 866 (isolate CG11)",
+   "record": {
+    "collection": "CCBAS",
+    "number": "CCBAS866",
+    "used_for": "spawn for the outdoor trial"
+   },
+   "quote": "The isolates CG2, CG11 and CG13 are deposited in the Collection of Basidiomycetes (Institute of Microbiology, Academy of Sciences of the Czech Republic, Prague) under the codes CCBAS867, CCBAS866 and CCBAS868, respectively.",
+   "locator": "page 235"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "CCBAS 868",
+   "why": "Deposited with the other two, but it was only a DNA comparison; kept out to keep the list short."
+  },
+  {
+   "what": "Nitrogen and carbon",
+   "why": "Measured in the soil only; the fruiting body cells are blank."
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+  "reader": "blind second reader; facts re-read in the last reading, 2027-01-01",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6006436/",
+  "sets": {},
+  "facts": {
+    "vahdatzadeh-2018/methionine": {
+      "found": true,
+      "value": "Fed with the amino acid methionine, the mycelium smelled more of sulphur and garlic. Without it, floral notes were highest",
+      "quote": "The marked sulfurous/garlicky notes reported by the panellists in the methionine supplemented sample, corresponded to the induction of sulfur volatiles, whereas the flowery notes of the unsupplemented sample corresponded to the induction of 2-phenylacetaldehyde and 2-phenylethan-1-ol.",
+      "record": {
+        "material": "mycelium (axenic culture, strain 2)",
+        "how_judged": "triangle test and aroma attribute rating by smell, 14 panellists"
+      },
+      "agrees": true
+    },
+    "vahdatzadeh-2018/strains": {
+      "found": true,
+      "value": "When two strains were fed the same amino acid, phenylalanine, people could tell them apart by smell",
+      "quote": "The triangle test results demonstrated that the human nose could differentiate between strains supplemented with phenylalanine (p = 0.004, one-sided binomial proportions test, α = 0.05).",
+      "record": {
+        "material": "mycelium (axenic culture, strains 3 and 9)",
+        "how_judged": "triangle test and aroma attribute rating by smell, 14 panellists"
+      },
+      "agrees": true
+    }
+  }
+}

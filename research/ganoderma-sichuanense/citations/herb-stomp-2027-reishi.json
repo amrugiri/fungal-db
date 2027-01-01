@@ -1,0 +1,18 @@
+{
+  "id": "herb-stomp-2027-reishi",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": false
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Opened https://www.herbstomp.com/mushrooms/reishi/ (HTTP 200). Page title 'Buy Reishi Mushroom Slices Online | Herb Stomp', heading 'Buy Reishi Mushroom Slices Online'; the product name 'Reishi Mushroom Slices' matches.",
+    "The page names the species Ganoderma lingzhi ('Species Ganoderma lingzhi', origin Asia, dried slices), not G. sichuanense. No strain or batch is given.",
+    "The page shows no publication or update date; the only year in its visible text is 2027 (probably a footer notice). The source's year 2027 is the read date, so the year match is not confirmed.",
+    "Company product page, so peer_reviewed is false."
+  ]
+}

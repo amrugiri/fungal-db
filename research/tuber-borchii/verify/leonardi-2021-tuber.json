@@ -1,0 +1,77 @@
+{
+  "reader": "blind second reader; facts re-read in the last reading, 2027-01-01",
+  "read_at": "https://sciencepress.mnhn.fr/sites/default/files/articles/pdf/mycologie2021v42a9.pdf",
+  "sets": {
+    "leonardi-2021-tuber/spores": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "Tuber borchii Vittad. (description given with the lectotype and the epitype AQUI 10151)",
+        "conditions": "not stated in the description",
+        "method": "spore size excluding ornamentation; microscopy"
+      },
+      "rows": {
+        "spore_length": {
+          "min": 20,
+          "max": 55,
+          "unit": "μm",
+          "quote": "Subglobose to broadly ellipsoid, Q 1.06-1.46, 20-55 × 18-42 μm excluding ornamentation"
+        },
+        "spore_width": {
+          "min": 18,
+          "max": 42,
+          "unit": "μm",
+          "quote": "Subglobose to broadly ellipsoid, Q 1.06-1.46, 20-55 × 18-42 μm excluding ornamentation"
+        }
+      }
+    }
+  },
+  "facts": {
+    "leonardi-2021-tuber/fruit-body": {
+      "found": true,
+      "value": "A rounded, lobed or irregular underground truffle, up to 7 cm across and rarely larger",
+      "quote": "Hypogeous globose, lobate or irregular, up to 7 cm in diameter, rarely larger, sometimes with a flat base without excavation",
+      "record": {
+        "structure": "ascomata (fruiting body)"
+      },
+      "agrees": true
+    },
+    "leonardi-2021-tuber/flesh": {
+      "found": true,
+      "value": "The flesh is firm. It turns from whitish to ochre and then greyish or reddish brown as it ripens",
+      "quote": "Firm from whitish (D5DBdB light grayish green, EC7063 soft red, 797D7F dark grayish blue) to ocher with reddish hues, becoming greyish or reddish-brown by maturity",
+      "record": {
+        "structure": "gleba"
+      },
+      "agrees": true
+    },
+    "leonardi-2021-tuber/skin": {
+      "found": true,
+      "value": "The skin is 150 to 600 μm thick",
+      "quote": "150-600 μm thick, exoperidium pseudoparenchymatous",
+      "record": {
+        "structure": "peridium"
+      },
+      "agrees": true
+    },
+    "leonardi-2021-tuber/asci": {
+      "found": true,
+      "value": "The spore sacs are round or nearly round, 60-100 × 50-80 μm, and hold one to four spores",
+      "quote": "Globose to subglobose, 60-100 × 50-80 μm, with walls 1-1.5 μm to 5 μm thick, sessile or short stalked, croziered at the foot, containing 1-4 spores.",
+      "record": {
+        "structure": "asci"
+      },
+      "agrees": true
+    },
+    "leonardi-2021-tuber/smell-taste": {
+      "found": true,
+      "value": "Smells pleasant, then strongly of garlic and sulphur. Tastes strong",
+      "quote": "Pleasant, then strongly garlic sulfurous; taste strong.",
+      "record": {
+        "material": "fruiting_body",
+        "how_judged": "taxonomic description by the authors; no panel or method stated"
+      },
+      "agrees": true
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "li-2011-calvatia",
+  "resolved": true,
+  "matches": { "title": true, "first_author": true, "year": true },
+  "retraction": "none",
+  "peer_reviewed": true,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "The record has no DOI and Crossref does not list this paper: a title search and a search of the Mycosphere ISSN (2077-7019) returned other papers only. So it could not be checked against an index, and no retraction or correction lookup was possible there. No DOI is given here; none was taken from memory.",
+    "Read the PDF from the record's Web Archive address. It redirected to the snapshot web/20211008225914id_/https://mycosphere.org/pdfs/MC2_4_No7.pdf. The PDF prints 'Mycosphere', 'De-Wei Li. 2011 - Five trillion basidiospores in a fruiting body of Calvatia gigantea. Mycosphere 2(4), 457-462', received 8 June 2011, accepted 14 June 2011, published online 21 September 2011. Title, author and year agree with the record, so 'resolved' means the paper itself was found, not an index entry.",
+    "Retraction is 'none' only because no notice appears in the snapshot, which predates today by years. The live address http://www.mycosphere.org/pdfs/MC2_4_No7.pdf now redirects to https://www.maxapress.com/mycosphere, and a later notice on the publisher's site was not searched for. An OpenAlex check was refused (rate limit).",
+    "Mycosphere is a journal and the paper shows received and accepted dates; a short note of 6 pages. No statement of the review process was read."
+  ]
+}

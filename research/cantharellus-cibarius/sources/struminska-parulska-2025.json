@@ -1,0 +1,75 @@
+{
+ "source": {
+  "id": "struminska-parulska-2025",
+  "kind": "journal",
+  "authors": "Strumińska-Parulska D., Moniakowska A., Szymańska K., Falandysz J.",
+  "year": 2025,
+  "title": "Evaluation of radioactivity in chanterelle (Cantharellus cibarius) and health implications",
+  "venue": "Environmental Geochemistry and Health 47: 258",
+  "doi": "10.1007/s10653-025-02576-9",
+  "url": "https://doi.org/10.1007/s10653-025-02576-9",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12152021/fullTextXML",
+  "funding": "University of Gdańsk (BMN 539-T030-B143-24) and the Ministry of Education and Science of Poland (DS/531-T030-D841-24)"
+ },
+ "sets": [
+  {
+   "id": "struminska-parulska-2025/size",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Materials and methods, first paragraph",
+   "record": {
+    "strain_or_product": "mature fruiting bodies of the species",
+    "conditions": "general description of the species, not the Polish samples",
+    "method": "not stated"
+   },
+   "rows": [
+    {
+     "key": "cap_diameter",
+     "min": 1,
+     "max": 12,
+     "unit": "cm",
+     "quote": "The mature fruiting bodies of C. cibarius are 3–10 cm high, with 1–12 cm wide caps"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "struminska-parulska-2025/common-name",
+   "field": "common_name",
+   "value": "Golden chanterelle; also common or yellow chanterelle, or girolle",
+   "record": {},
+   "quote": "Cantharellus cibarius Fr. (common name golden chanterelle or common/yellow chanterelle or girolle)",
+   "locator": "Introduction"
+  },
+  {
+   "id": "struminska-parulska-2025/wild",
+   "field": "production",
+   "value": "Chanterelles on sale are picked wild, not farmed; the fungus lives in partnership with tree roots",
+   "record": {
+    "form": "wild fruiting bodies",
+    "process": "gathered in deciduous and coniferous forests"
+   },
+   "quote": "So far, attempts to cultivate this species have been unsuccessful, so the product provided for sale must be collected from the wild. […] C. cibarius sensu stricto is an ectomycorrhizal species restricted to Europe that grows in deciduous and coniferous forests.",
+   "locator": "Introduction; Materials and methods"
+  },
+  {
+   "id": "struminska-parulska-2025/cs137",
+   "field": "safety_note",
+   "value": "Caesium-137 in chanterelles from across Poland ranged from 118 to 1647 Bq/kg dry weight; the authors put a 100 g fresh meal at 1.18–16.5 Bq",
+   "record": {
+    "material": "wild fruiting bodies, Poland"
+   },
+   "quote": "The highest 137Cs activity concentrations were observed in chanterelles from Ciechocinek (1647 ± 12 Bq∙kg−1 dw), and the lowest were measured in samples from Tuszynki (118 ± 2 Bq∙kg−1 dw). […] the typical meal containing 100 g of fresh chanterelles would provide 1.18–16.5 Bq of 137Cs",
+   "locator": "Results, 137Cs activity concentrations; Annual effective radiation doses"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Radiation dose and cancer risk",
+   "why": "Health outcome, out of scope."
+  }
+ ]
+}

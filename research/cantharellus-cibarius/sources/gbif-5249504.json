@@ -1,0 +1,87 @@
+{
+ "source": {
+  "id": "gbif-5249504",
+  "kind": "taxonomy_db",
+  "authors": "GBIF Secretariat",
+  "year": 2023,
+  "title": "Cantharellus cibarius Fr., GBIF Backbone Taxonomy",
+  "venue": "GBIF species record 5249504, interpreted 2023-08-22",
+  "doi": null,
+  "url": "https://www.gbif.org/species/5249504",
+  "access": "full_text",
+  "read_at": "https://api.gbif.org/v1/species/5249504",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "gbif-5249504/common-name",
+   "field": "common_name",
+   "value": "Chanterelle",
+   "record": {},
+   "quote": "\"vernacularName\":\"Chanterelle\"",
+   "locator": "Field vernacularName"
+  },
+  {
+   "id": "gbif-5249504/kingdom",
+   "field": "lineage",
+   "value": "Fungi",
+   "record": {
+    "rank": "kingdom"
+   },
+   "quote": "\"kingdom\":\"Fungi\"",
+   "locator": "Field kingdom"
+  },
+  {
+   "id": "gbif-5249504/phylum",
+   "field": "lineage",
+   "value": "Basidiomycota",
+   "record": {
+    "rank": "phylum"
+   },
+   "quote": "\"phylum\":\"Basidiomycota\"",
+   "locator": "Field phylum"
+  },
+  {
+   "id": "gbif-5249504/class",
+   "field": "lineage",
+   "value": "Agaricomycetes",
+   "record": {
+    "rank": "class"
+   },
+   "quote": "\"class\":\"Agaricomycetes\"",
+   "locator": "Field class"
+  },
+  {
+   "id": "gbif-5249504/order",
+   "field": "lineage",
+   "value": "Cantharellales",
+   "record": {
+    "rank": "order"
+   },
+   "quote": "\"order\":\"Cantharellales\"",
+   "locator": "Field order"
+  },
+  {
+   "id": "gbif-5249504/family",
+   "field": "lineage",
+   "value": "Hydnaceae",
+   "record": {
+    "rank": "family"
+   },
+   "quote": "\"family\":\"Hydnaceae\"",
+   "locator": "Field family"
+  },
+  {
+   "id": "gbif-5249504/genus",
+   "field": "lineage",
+   "value": "Cantharellus",
+   "record": {
+    "rank": "genus"
+   },
+   "quote": "\"genus\":\"Cantharellus\"",
+   "locator": "Field genus"
+  }
+ ],
+ "rejected": []
+}

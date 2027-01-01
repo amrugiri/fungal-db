@@ -1,0 +1,111 @@
+{
+ "source": {
+  "id": "wang-2012-lingzhi",
+  "kind": "journal",
+  "authors": "Wang X-C, Xi R-J, Li Y, Wang D-M, Yao Y-J",
+  "year": 2012,
+  "title": "The Species Identity of the Widely Cultivated Ganoderma, 'G. lucidum' (Ling-zhi), in China",
+  "venue": "PLoS ONE 7:e40857",
+  "doi": "10.1371/journal.pone.0040857",
+  "url": "https://doi.org/10.1371/journal.pone.0040857",
+  "access": "full_text",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3401198/",
+  "funding": "National Natural Science Foundation of China (30970015, 30270006, 30025002); Chinese Academy of Sciences (KSCX2-YW-G-074-04, KSCX2-SW-101C); Introduction of Overseas Outstanding Talents scheme, Chinese Academy of Sciences; Science and Technology Planting Project of Guangdong Province (2010BO90300040)"
+ },
+ "sets": [
+  {
+   "id": "wang-2012-lingzhi/dimensions",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Taxonomy, full description of G. sichuanense; main ranges, without the extremes in brackets; spores with their outer coat",
+   "record": {
+    "strain_or_product": "Cultivated and wild specimens, nearly all from China",
+    "conditions": "not stated",
+    "method": "Spores: light microscope, in 5% KOH; cap and stem: not stated"
+   },
+   "rows": [
+    {
+     "key": "cap_thickness",
+     "min": 0.5,
+     "max": 2.5,
+     "unit": "cm",
+     "quote": "Pileus 3.0–14.5×6.0–15.5 cm, 0.5–2.5 cm thick, dimidiate, reniform to suborbicular, concave or convex"
+    },
+    {
+     "key": "stem_length",
+     "min": 2.0,
+     "max": 9.0,
+     "unit": "cm",
+     "quote": "Stipe 2.0–9.0 cm long, 1.0–4.0 cm thick, lateral to eccentric, cylindrical or flattened, bay to black, laccate."
+    },
+    {
+     "key": "stem_diameter",
+     "min": 1.0,
+     "max": 4.0,
+     "unit": "cm",
+     "quote": "Stipe 2.0–9.0 cm long, 1.0–4.0 cm thick, lateral to eccentric, cylindrical or flattened, bay to black, laccate."
+    },
+    {
+     "key": "spore_length",
+     "min": 9.0,
+     "max": 11.5,
+     "unit": "µm",
+     "quote": "(8.0–) 9.0–11.5 (–12.5)×(5.5–) 6.0–8.0 (–8.5) µm cum myxosp."
+    },
+    {
+     "key": "spore_width",
+     "min": 6.0,
+     "max": 8.0,
+     "unit": "µm",
+     "quote": "(8.0–) 9.0–11.5 (–12.5)×(5.5–) 6.0–8.0 (–8.5) µm cum myxosp."
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "wang-2012-lingzhi/fruiting-body",
+   "field": "morphology",
+   "value": "A corky to woody fruiting body that lives one year, with a stem",
+   "record": {
+    "structure": "fruiting body"
+   },
+   "quote": "Basidomata annual, stipitate, corky to woody.",
+   "locator": "Taxonomy, full description"
+  },
+  {
+   "id": "wang-2012-lingzhi/cap",
+   "field": "morphology",
+   "value": "Cap 3.0–14.5 cm by 6.0–15.5 cm, half-round, kidney-shaped or nearly round, with a yellowish brown to reddish brown lacquered top",
+   "record": {
+    "structure": "cap"
+   },
+   "quote": "Pileus 3.0–14.5×6.0–15.5 cm, 0.5–2.5 cm thick, dimidiate, reniform to suborbicular, concave or convex; upper surface yellowish brown to bay, laccate",
+   "locator": "Taxonomy, full description"
+  },
+  {
+   "id": "wang-2012-lingzhi/pores",
+   "field": "morphology",
+   "value": "Pores on the underside, 4–6 per mm, whitish to yellow brown and darker when bruised",
+   "record": {
+    "structure": "pore surface"
+   },
+   "quote": "Pore 4–6 per mm, suborbicular, rarely angular; surface whitish to yellow brown, darker when bruised",
+   "locator": "Taxonomy, full description"
+  },
+  {
+   "id": "wang-2012-lingzhi/cgmcc-5-65",
+   "field": "strain",
+   "value": "CGMCC 5.65, labelled G. lucidum; this study lists a mushroom grown from it as Ganoderma sichuanense",
+   "record": {
+    "collection": "CGMCC",
+    "number": "5.65",
+    "used_for": "grown to a fruiting body"
+   },
+   "quote": "Huairou, cultivated from CGMCC 5.65 labeled as ‘G. lucidum’, Aug. 2003, X.L. Li & D.M. Wang, HMAS 99391",
+   "locator": "Specimens Examined"
+  }
+ ],
+ "rejected": []
+}

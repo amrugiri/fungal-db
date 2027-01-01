@@ -1,0 +1,123 @@
+{
+  "reader": "second reader, blind (Claude agent); last reading of set records on 2027-01-01, not blind (Claude agent)",
+  "read_at": "https://www.koreascience.or.kr/article/JAKO201831854884541.pdf",
+  "sets": {
+    "kim-2018-matsutake/yangyang": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "T. matsutake collected at Yangyang, Gangwon, Korea, bought 2016 through a trading company; washed, dried, powdered; n=30",
+        "protein_method": "Kjeldahl, automatic protein analyser (Buchi B-324), AOAC 1996",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "ash": {
+          "value": 6.4,
+          "unit": "%",
+          "sd": 0.77,
+          "quote": "Yangyang (n=30) | 6.40±0.77 | 1.19±0.19 | 20.10±1.19"
+        },
+        "fat": {
+          "value": 1.19,
+          "unit": "%",
+          "sd": 0.19,
+          "quote": "Yangyang (n=30) | 6.40±0.77 | 1.19±0.19 | 20.10±1.19"
+        },
+        "protein": {
+          "value": 20.1,
+          "unit": "%",
+          "sd": 1.19,
+          "quote": "Yangyang (n=30) | 6.40±0.77 | 1.19±0.19 | 20.10±1.19"
+        }
+      }
+    },
+    "kim-2018-matsutake/yunnan": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "frozen T. matsutake imported from Yunnan, China, bought 2016 through a trading company; washed, dried, powdered; n=40",
+        "protein_method": "Kjeldahl, automatic protein analyser (Buchi B-324), AOAC 1996",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "ash": {
+          "value": 5.4,
+          "unit": "%",
+          "sd": 0.42,
+          "quote": "Yunnan (n=40) | 5.40±0.42 | 1.47±0.36 | 17.70±0.99"
+        },
+        "fat": {
+          "value": 1.47,
+          "unit": "%",
+          "sd": 0.36,
+          "quote": "Yunnan (n=40) | 5.40±0.42 | 1.47±0.36 | 17.70±0.99"
+        },
+        "protein": {
+          "value": 17.7,
+          "unit": "%",
+          "sd": 0.99,
+          "quote": "Yunnan (n=40) | 5.40±0.42 | 1.47±0.36 | 17.70±0.99"
+        }
+      }
+    },
+    "kim-2018-matsutake/tibet": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "frozen T. matsutake imported from Tibet, China, bought 2016 through a trading company; washed, dried, powdered; n=40",
+        "protein_method": "Kjeldahl, automatic protein analyser (Buchi B-324), AOAC 1996",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "ash": {
+          "value": 5.52,
+          "unit": "%",
+          "sd": 0.78,
+          "quote": "Tibet (n=40) | 5.52±0.78 | 1.54±0.32 | 16.83±1.04"
+        },
+        "fat": {
+          "value": 1.54,
+          "unit": "%",
+          "sd": 0.32,
+          "quote": "Tibet (n=40) | 5.52±0.78 | 1.54±0.32 | 16.83±1.04"
+        },
+        "protein": {
+          "value": 16.83,
+          "unit": "%",
+          "sd": 1.04,
+          "quote": "Tibet (n=40) | 5.52±0.78 | 1.54±0.32 | 16.83±1.04"
+        }
+      }
+    },
+    "kim-2018-matsutake/yanji": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "frozen T. matsutake imported from Yanji, China, bought 2016 through a trading company; washed, dried, powdered; n=40",
+        "protein_method": "Kjeldahl, automatic protein analyser (Buchi B-324), AOAC 1996",
+        "nitrogen_factor": "not stated"
+      },
+      "rows": {
+        "ash": {
+          "value": 6.95,
+          "unit": "%",
+          "sd": 0.55,
+          "quote": "Yanji (n=40) | 6.95±0.55 | 1.45±0.41 | 20.59±1.20"
+        },
+        "fat": {
+          "value": 1.45,
+          "unit": "%",
+          "sd": 0.41,
+          "quote": "Yanji (n=40) | 6.95±0.55 | 1.45±0.41 | 20.59±1.20"
+        },
+        "protein": {
+          "value": 20.59,
+          "unit": "%",
+          "sd": 1.2,
+          "quote": "Yanji (n=40) | 6.95±0.55 | 1.45±0.41 | 20.59±1.20"
+        }
+      }
+    }
+  },
+  "facts": {}
+}

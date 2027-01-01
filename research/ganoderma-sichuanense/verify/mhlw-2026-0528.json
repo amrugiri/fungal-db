@@ -1,0 +1,26 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.toku-seiyakukyo.jp/data/drug_news/2026/1_17800171678913.pdf",
+  "sets": {},
+  "facts": {
+    "mhlw-2026-0528/not-medicine": {
+      "found": true,
+      "value": "マンネンタケ, Ganoderma sichuanense, fruiting body including spores, is on the list of ingredients not judged to be medicines unless medical effects are claimed.",
+      "record": {
+        "jurisdiction": "Japan",
+        "identifier": "医薬監麻発 0528 第１号",
+        "date": "令和８年５月28日 (2026-05-28)",
+        "outcome_words": "医薬品的効能効果を標ぼうしない限り医薬品と判断しない成分本質（原材料）リスト",
+        "strain_or_product": "Ganoderma sichuanense, 子実体（胞子を含む）"
+      },
+      "quote": "医薬品的効能効果を標ぼうしない限り医薬品と判断しない成分本質（原材料）リスト … マンネンタケ Ganoderma sichuanense J.D. Zhao et X.Q. Zhang … 子実体（胞子を含む）",
+      "agrees": true
+    },
+    "mhlw-2026-0528/common-name": {
+      "found": true,
+      "value": "マンネンタケ (mannentake); other names レイシ（霊芝） and ロッカクレイシ",
+      "quote": "マンネンタケ Ganoderma sichuanense J.D. Zhao et X.Q. Zhang",
+      "agrees": true
+    }
+  }
+}

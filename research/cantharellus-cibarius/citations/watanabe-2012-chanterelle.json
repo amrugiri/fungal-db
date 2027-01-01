@@ -1,0 +1,17 @@
+{
+  "id": "watanabe-2012-chanterelle",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": true,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Crossref record for the DOI matches the source on title, first author, year and author count. Journal of Nutritional Science and Vitaminology vol. 58 issue 6 pp. 438-441, issued 2012, eight authors in the same order, first Watanabe Fumio. no update-to or updated-by in the record, and https://api.crossref.org/works?filter=updates:<doi> returns 0 works, so Crossref records no retraction, correction or concern.",
+    "Author difference: Crossref prints family names in capitals and gives the second author's given name as \"Joachi\" (source: Schwarz J.). The family name and initial agree; \"Joachi\" looks like a truncated given name in Crossref, and it is not corrected here.",
+    "Peer review: the J-STAGE journal page (https://www.jstage.jst.go.jp/browse/jnsv/-char/en) carries the label \"JOURNAL PEER REVIEWED\", with Scopus and PubMed indexing shown. The article page (https://www.jstage.jst.go.jp/article/jnsv/58/6/58_438/_article) shows Received July 26, 2012 and Released on J-STAGE February 19, 2013; Accepted and Revised are blank. So peer_reviewed rests on the J-STAGE label, not on a published review policy or an accepted date. The erratum/correction search covered Crossref only; J-STAGE has no update-relation service."
+  ]
+}

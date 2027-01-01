@@ -1,0 +1,20 @@
+{
+  "id": "frida-1100-chanterelle",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": false
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Record opened in a browser at https://fcdb.fooddata.dk/food/11/1100/professional. The detail page (https://fcdb.fooddata.dk/food/11/1100/detail) gives food 1100, Danish name \"Kantarel, rå\", English name \"Chanterelle, raw\", Latin name \"Cantharellus cibarius (Fr., 1821)\", as in the source title. The page is script-driven, so a plain request returns only a shell.",
+    "The publisher is DTU Fødevareinstituttet (National Food Institute, Technical University of Denmark), named on the site's introduction page as publisher of Den Danske Fødevaredatabase.",
+    "Year: no publication or data version year was found on the food, detail, introduction or application information pages (the last shows only application version 1.0.9). The record's 2027 is the year the page was read. The main underlying report, reference 2127, is dated 2020.",
+    "The entry draws on several references. Most analysed values cite 2127 (DTU, 2020, ISBN 978-87-93565-73-9, samples from the Danish market). The metals cadmium, lead, mercury and tin cite 1901 (Levnedsmiddelstyrelsen, 1993), whose summary describes canned mushrooms, including 2 samples of canned chanterelles. Saturated fat cites 2144 (Swiss Food Composition Database, 2019).",
+    "No DOI; a Crossref title search returned no matching record. Retraction, correction and concern: none seen in the record; a food database has no registry for them. The source kind is regulatory; this is a university food composition database, not a regulation.",
+    "peer_reviewed is false because this is a food composition database record."
+  ]
+}

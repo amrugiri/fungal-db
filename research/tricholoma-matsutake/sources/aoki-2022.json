@@ -1,0 +1,170 @@
+{
+ "source": {
+  "id": "aoki-2022",
+  "kind": "journal",
+  "authors": "Aoki W, Bergius N, Kozlan S, Fukuzawa F, Okuda H, Murata H, Ishida TA, Vaario LM, Kobayashi H, Kalmiş E, Fukiharu T, Gisusi S, Matsushima K, Terashima Y, Narimatsu M, Matsushita N, Ka KH, Yu F, Yamanaka T, Fukuda M, Yamada A",
+  "year": 2022,
+  "title": "New findings on the fungal species Tricholoma matsutake from Ukraine, and revision of its taxonomy and biogeography based on multilocus phylogenetic analyses",
+  "venue": "Mycoscience 63(5): 197–214",
+  "doi": "10.47371/mycosci.2022.07.004",
+  "url": "https://doi.org/10.47371/mycosci.2022.07.004",
+  "access": "full_text",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10033251/",
+  "funding": null
+ },
+ "sets": [
+  {
+   "id": "aoki-2022/mushroom-size",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Section 4, Taxonomy, Description. Copy the usual range, outside the brackets",
+   "record": {
+    "strain_or_product": "species description",
+    "conditions": "wild",
+    "method": "cited from Kawamura (1955) and Imazeki and Hongo (1957), and the authors' own observations"
+   },
+   "rows": [
+    {
+     "key": "cap_diameter",
+     "min": 8,
+     "max": 20,
+     "unit": "cm",
+     "quote": "Pileus 8-20(-30) cm diam, first convex, later plano-convex, finally plane, surface with pale yellowish brown to pale chestnut brown, appressed squamulose"
+    },
+    {
+     "key": "stem_length",
+     "min": 10,
+     "max": 20,
+     "unit": "cm",
+     "quote": "Stipe 10-20(-30) × 1.5-3(-5) cm length and width, equal to subclavate, sometimes slightly curved, solid"
+    },
+    {
+     "key": "stem_diameter",
+     "min": 1.5,
+     "max": 3,
+     "unit": "cm",
+     "quote": "Stipe 10-20(-30) × 1.5-3(-5) cm length and width, equal to subclavate, sometimes slightly curved, solid"
+    }
+   ]
+  },
+  {
+   "id": "aoki-2022/microscopic-size",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Section 4, Taxonomy, Description. Of the three middle numbers, copy the first as min and the last as max (the lowest and highest specimen means, see section 2.3)",
+   "record": {
+    "strain_or_product": "several specimens, including the epitype TNS-F 82226",
+    "conditions": "wild; dried gills soaked in 5% KOH",
+    "method": "differential interference contrast microscope, 100× oil lens, ImageJ"
+   },
+   "rows": [
+    {
+     "key": "spore_length",
+     "min": 6.5,
+     "max": 7.9,
+     "unit": "µm",
+     "quote": "Basidiospores (5.8-)6.5-7.1-7.9(-10.3) × (4.1-)5.1-5.5-6.1(-9.6) µm length and width"
+    },
+    {
+     "key": "spore_width",
+     "min": 5.1,
+     "max": 6.1,
+     "unit": "µm",
+     "quote": "Basidiospores (5.8-)6.5-7.1-7.9(-10.3) × (4.1-)5.1-5.5-6.1(-9.6) µm length and width"
+    },
+    {
+     "key": "basidium_length",
+     "min": 32.9,
+     "max": 42.2,
+     "unit": "µm",
+     "quote": "Basidia (22.8-)32.9-38.1-42.2(-59.7) × (4.9-)6.9-7.5-8.0(-11.9), clavate"
+    },
+    {
+     "key": "basidium_width",
+     "min": 6.9,
+     "max": 8.0,
+     "unit": "µm",
+     "quote": "Basidia (22.8-)32.9-38.1-42.2(-59.7) × (4.9-)6.9-7.5-8.0(-11.9), clavate"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "aoki-2022/synonym-nauseosum",
+   "field": "synonym",
+   "value": "Tricholoma nauseosum (A. Blytt) Kytöv., the name once used for Scandinavian matsutake",
+   "record": {},
+   "quote": "= Tricholoma nauseosum (A. Blytt) Kytöv., Karstenia 28: 69, 1988. … The finding that Scandinavian T. nauseosum is conspecific to the Japanese T. matsutake",
+   "locator": "Section 4, list of names; section 5, first paragraph"
+  },
+  {
+   "id": "aoki-2022/synonym-armillaria",
+   "field": "synonym",
+   "value": "Armillaria matsutake S. Ito & S. Imai, the original name",
+   "record": {},
+   "quote": "≡ Armillaria matsutake S. Ito & S. Imai, Bot Mag 39: 327, 1925.",
+   "locator": "Section 4, list of names"
+  },
+  {
+   "id": "aoki-2022/traded-species",
+   "field": "production",
+   "value": "Mushrooms traded as matsutake can be other species, such as T. magnivelare and T. murrillianum from North America and T. anatolicum from the Mediterranean",
+   "record": {
+    "form": "fruiting body",
+    "process": "wild mushrooms sold to the Japanese market"
+   },
+   "quote": "Mushroom traders have been searching for new sources of matsutake mushrooms worldwide since the 1960s and have introduced new matsutake populations to the Japanese market … These matsutake mushrooms are identified as Tricholoma matsutake (S. Ito & S. Imai) Singer from eastern Asia and northern Europe, T. anatolicum H.H. Doğan & Intini from the Mediterranean region, T. magnivelare (Peck) Redhead and T. murrillianum Singer from North America",
+   "locator": "Section 1, first paragraph"
+  },
+  {
+   "id": "aoki-2022/smell",
+   "field": "flavour",
+   "value": "The flesh has its own smell, similar to cinnamon or hinoki cypress wood",
+   "record": {
+    "material": "fruiting_body",
+    "how_judged": "species description, no tasting panel"
+   },
+   "quote": "Flesh white, dense, with specific fragrance similar to cinnamon or the lumber of hinoki cypress.",
+   "locator": "Section 4, Taxonomy, Description"
+  },
+  {
+   "id": "aoki-2022/cap",
+   "field": "morphology",
+   "value": "The cap opens from convex to flat. It is pale yellowish brown to pale chestnut brown, with small scales pressed flat, and a cottony veil first joins its edge to the stem",
+   "record": {
+    "structure": "cap"
+   },
+   "quote": "first convex, later plano-convex, finally plane, surface with pale yellowish brown to pale chestnut brown, appressed squamulose (Fig. 8A) but rarely recurved squamulose (Fig. 8C), lately darkish in color and sometimes radial cracks showing whitish flesh tissue, margin inrolled and connected to stipe with a cottony veil at first",
+   "locator": "Section 4, Taxonomy, Description"
+  },
+  {
+   "id": "aoki-2022/stem-ring",
+   "field": "morphology",
+   "value": "The stem is solid, white to pale cream above a single lasting, cottony ring, and covered in brown scales below it",
+   "record": {
+    "structure": "stem and ring"
+   },
+   "quote": "solid, surface white to pale cream on the upper area than apical annuls, pale yellowish brown or chestnut brown appressed or incurved squamulose below the annuls, annuls single, cottony with pale yellowish brown or chestnut brown in the outer side and whitish in the inner side, permanent",
+   "locator": "Section 4, Taxonomy, Description"
+  },
+  {
+   "id": "aoki-2022/gills",
+   "field": "morphology",
+   "value": "The gills are white to pale cream, medium spaced to crowded, smooth-edged and notched at the stem",
+   "record": {
+    "structure": "gills"
+   },
+   "quote": "Gills white to pale cream color, medium spaced to crowded, smooth edge, sinuate.",
+   "locator": "Section 4, Taxonomy, Description"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Size extremes in brackets, such as caps of 30 cm",
+   "why": "The usual range is recorded; the extremes stay in the quotes"
+  }
+ ]
+}

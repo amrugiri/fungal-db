@@ -1,0 +1,103 @@
+{
+ "source": {
+  "id": "fogarasi-2018",
+  "kind": "journal",
+  "authors": "Fogarasi M., Socaci S.A., Dulf F.V., Diaconeasa Z.M., Fărcaș A.C., Tofană M., Semeniuc C.A.",
+  "year": 2018,
+  "title": "Bioactive Compounds and Volatile Profiles of Five Transylvanian Wild Edible Mushrooms",
+  "venue": "Molecules 23(12): 3272",
+  "doi": "10.3390/molecules23123272",
+  "url": "https://doi.org/10.3390/molecules23123272",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6321188/fullTextXML",
+  "funding": "Ministry of Research and Innovation, Romania, CNCS-UEFISCDI (PN-III-P1-1.1-TE-2016-0973 and PN-III-P1-1.1-PD-2016-0869)"
+ },
+ "sets": [
+  {
+   "id": "fogarasi-2018/romania-dry",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 1, row C. cibarius; method in section 3.2",
+   "record": {
+    "strain_or_product": "wild, Meseș mountain, Sălaj county, Romania; dried at 25 °C and milled",
+    "protein_method": "Kjeldahl",
+    "nitrogen_factor": "4.38"
+   },
+   "rows": [
+    {
+     "key": "moisture",
+     "value": 2.17,
+     "unit": "g/100 g",
+     "sd": 0.02,
+     "quote": "C. cibarius | 2.17 ± 0.02 | 2.17 ± 0.04 | 21.03 ± 0.04 | 9.57 ± 0.08 | 65.06 ± 0.11 | 363.9 ± 0.66"
+    },
+    {
+     "key": "fat",
+     "value": 2.17,
+     "unit": "g/100 g",
+     "sd": 0.04,
+     "quote": "C. cibarius | 2.17 ± 0.02 | 2.17 ± 0.04 | 21.03 ± 0.04 | 9.57 ± 0.08 | 65.06 ± 0.11 | 363.9 ± 0.66"
+    },
+    {
+     "key": "protein",
+     "value": 21.03,
+     "unit": "g/100 g",
+     "sd": 0.04,
+     "quote": "C. cibarius | 2.17 ± 0.02 | 2.17 ± 0.04 | 21.03 ± 0.04 | 9.57 ± 0.08 | 65.06 ± 0.11 | 363.9 ± 0.66"
+    },
+    {
+     "key": "ash",
+     "value": 9.57,
+     "unit": "g/100 g",
+     "sd": 0.08,
+     "quote": "C. cibarius | 2.17 ± 0.02 | 2.17 ± 0.04 | 21.03 ± 0.04 | 9.57 ± 0.08 | 65.06 ± 0.11 | 363.9 ± 0.66"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 65.06,
+     "unit": "g/100 g",
+     "sd": 0.11,
+     "quote": "C. cibarius | 2.17 ± 0.02 | 2.17 ± 0.04 | 21.03 ± 0.04 | 9.57 ± 0.08 | 65.06 ± 0.11 | 363.9 ± 0.66"
+    },
+    {
+     "key": "energy",
+     "value": 363.9,
+     "unit": "kcal/100 g",
+     "sd": 0.66,
+     "quote": "C. cibarius | 2.17 ± 0.02 | 2.17 ± 0.04 | 21.03 ± 0.04 | 9.57 ± 0.08 | 65.06 ± 0.11 | 363.9 ± 0.66"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "fogarasi-2018/aroma-hexanal",
+   "field": "aroma_compound",
+   "value": "Hexanal, a green, grassy smell, was the largest peak: 55.48% of the total peak area",
+   "record": {
+    "material": "dried, milled wild fruiting bodies from Romania",
+    "method": "headspace in-tube extraction, GC-MS; share of total peak area, tentative identification"
+   },
+   "quote": "Hexanal | Green, grass, fat | 8.45 ± 0.25 | 19.12 ± 0.31 | 55.48 ± 0.29 | 11.13 ± 0.03 | 5.04 ± 0.68",
+   "locator": "Table 3, aldehydes, column C. cibarius"
+  },
+  {
+   "id": "fogarasi-2018/aroma-octenol",
+   "field": "aroma_compound",
+   "value": "1-Octen-3-ol, the typical mushroom smell, made up 1.36% of the total peak area",
+   "record": {
+    "material": "dried, milled wild fruiting bodies from Romania",
+    "method": "headspace in-tube extraction, GC-MS; share of total peak area, tentative identification"
+   },
+   "quote": "1-Octen-3-ol | mushroom | n.d. | n.d. | 1.36 ± 0.06 | 4.87 ± 0.07 | n.d.",
+   "locator": "Table 3, alcohols, column C. cibarius"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Phenolic compounds",
+   "why": "Antioxidant chemistry, out of scope."
+  }
+ ]
+}

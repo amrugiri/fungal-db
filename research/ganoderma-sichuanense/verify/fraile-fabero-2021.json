@@ -1,0 +1,64 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8394434/fullTextXML",
+  "sets": {
+    "fraile-fabero-2021/composition": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Ganoderma lingzhi (GZ) carpophores from industrial crops in Shenzhen (China); strain not stated",
+        "protein_method": "Kjeldahl, total nitrogen",
+        "nitrogen_factor": "4.38"
+      },
+      "rows": {
+        "fibre": {
+          "value": 76.81,
+          "sd": 3.46,
+          "unit": "%",
+          "quote": "Dietary fibre (%) | 76.81 ± 3.46 a | 69.35 ± 3.12 b"
+        },
+        "protein": {
+          "value": 7.47,
+          "sd": 0.22,
+          "unit": "%",
+          "quote": "Protein × 4.38 (%) | 7.47 ± 0.22 a | 11.70 ± 0.35 b"
+        },
+        "carbohydrate": {
+          "value": 9.88,
+          "sd": 1.04,
+          "unit": "%",
+          "quote": "Carbohydrates (%) | 9.88 ± 1.04 a | 11.02 ± 1.16 a"
+        },
+        "sugars": {
+          "value": null,
+          "text": "<1.00",
+          "unit": "%",
+          "quote": "Total sugars (%) | <1.00 * | <1.00 *; * Detection limit."
+        },
+        "ash": {
+          "value": 1.21,
+          "sd": 0.06,
+          "unit": "%",
+          "quote": "Ash (%) | 1.21 ± 0.06 a | 2.31 ± 0.12 b"
+        },
+        "fat": {
+          "value": 1.44,
+          "sd": 0.1,
+          "unit": "%",
+          "quote": "Total Gross Fat (%) | 1.44 ± 0.10 a | 1.26 ± 0.09 a"
+        }
+      }
+    }
+  },
+  "facts": {
+    "fraile-fabero-2021/resistant-protein": {
+      "found": true,
+      "value": "After digestion in simulated gastric fluid, G. lingzhi kept a very abundant 12 kDa protein. The authors say it is accepted that pepsin-resistant proteins may have allergenic effects. The protein was not sequenced.",
+      "record": {
+        "material": "protein extract of G. lingzhi carpophores (fruiting bodies)"
+      },
+      "quote": "It is accepted that pepsin-resistant proteins may have allergenic effects … GZ digestion has a very abundant 12 kDa resistant protein.",
+      "agrees": true
+    }
+  }
+}

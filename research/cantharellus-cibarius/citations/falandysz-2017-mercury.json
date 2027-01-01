@@ -1,0 +1,16 @@
+{
+  "id": "falandysz-2017-mercury",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": true,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Crossref record for the DOI matches the source on title, first author, year and author count. Environmental Science and Pollution Research vol. 24 issue 15 pp. 13352-13357, online 2017-04-06, print 2017-05, two authors in the same order, first Falandysz Jerzy. Funder Narodowe Centrum Nauki DEC-2012/05/N/NZ9/01561, as in the source. no update-to or updated-by in the record, and https://api.crossref.org/works?filter=updates:<doi> returns 0 works, so Crossref records no retraction, correction or concern.",
+    "Peer review: the Springer journal pages redirect to a cookie handshake that was not followed. Evidence found: Europe PMC full text (PMC5434161), article type research-article, received 2016-12-28, accepted 2017-03-23, which fits a review step. No policy text was read; a person should confirm if needed."
+  ]
+}

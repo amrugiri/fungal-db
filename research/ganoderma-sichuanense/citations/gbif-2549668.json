@@ -1,0 +1,16 @@
+{
+  "id": "gbif-2549668",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Opened https://api.gbif.org/v1/species/2549668 (HTTP 200): scientificName 'Ganoderma sichuanense J.D.Zhao & X.Q.Zhang', rank SPECIES, status ACCEPTED, lastInterpreted 2023-08-22, publishedIn '(1983). In Zhao, Xu & Zhang, Acta Mycol. Sin. 2(3): 159.'. Year 2023 matches the interpretation date, not the name's publication year.",
+    "Taxonomy database record, so peer_reviewed is false."
+  ]
+}

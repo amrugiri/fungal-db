@@ -1,0 +1,92 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://sciencepress.mnhn.fr/sites/default/files/articles/pdf/mycologie2021v42a3.pdf",
+  "sets": {
+    "shao-2021-cibarius/china-microscopic": {
+      "material": "fruiting_body",
+      "basis": "not_applicable",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "not_applicable",
+        "strain_or_product": "Chinese collection Wang XH2580 (HKAS 58234), Changbai Mountain Natural Reserve, Jilin Province, China, collected 7.VIII.2010",
+        "conditions": "wild collection; ectomycorrhizal with Pinus koraiensis or Quercus mongolica",
+        "method": "morphological description of the collection; microscopy of spores and basidia"
+      },
+      "rows": {
+        "gill_depth": {
+          "max": 3,
+          "unit": "mm",
+          "text": "up to 3 mm",
+          "quote": "With well-defined gill-like folds, up to 3 mm, decurrent, forking and anastomosing only near the cap margin, pale yellow to light yellow (3A2, 3A3)."
+        },
+        "spore_length": {
+          "min": 8,
+          "max": 10,
+          "unit": "μm",
+          "quote": "Oblong to reniform, smooth, colorless, and hyaline, thin-walled, 8-10 × 5-6 μm. Xm= 9.14 × 5.08 μm, Q = 1.60-2.0."
+        },
+        "spore_width": {
+          "min": 5,
+          "max": 6,
+          "unit": "μm",
+          "quote": "Oblong to reniform, smooth, colorless, and hyaline, thin-walled, 8-10 × 5-6 μm. Xm= 9.14 × 5.08 μm, Q = 1.60-2.0."
+        },
+        "basidium_length": {
+          "min": 80,
+          "max": 105,
+          "unit": "μm",
+          "quote": "80-105 × 7-9 (-10) μm, long and slender, 5-6 sterigmata."
+        },
+        "basidium_width": {
+          "min": 7,
+          "max": 9,
+          "unit": "μm",
+          "quote": "80-105 × 7-9 (-10) μm, long and slender, 5-6 sterigmata."
+        }
+      }
+    }
+  },
+  "facts": {
+    "shao-2021-cibarius/name": {
+      "found": true,
+      "value": "Cantharellus cibarius Fr.",
+      "record": {
+        "authority": "Fr., Systema Mycologicum 1: 318 (1821)"
+      },
+      "quote": "Cantharellus cibarius Fr. (Figs 5-6) In Systema Mycologicum (Lundae) 1: 318 (1821).",
+      "agrees": true
+    },
+    "shao-2021-cibarius/synonym-craterellus": {
+      "found": true,
+      "value": "Craterellus cibarius (Fr.: Fr.) Quél., 1888",
+      "record": {},
+      "quote": "Craterellus cibarius (Fr.: Fr.) Quél., Flore mycologique de la France et des pays limitrophes: 37 (1888).",
+      "agrees": true
+    },
+    "shao-2021-cibarius/synonym-edulis": {
+      "found": true,
+      "value": "Cantharellus edulis Pers., 1794, an illegitimate name",
+      "record": {},
+      "quote": "Cantharellus edulis Pers., Neues Magazin für die Botanik 1: 106 (1794) [nom. illeg. Art. 52.1].",
+      "agrees": true
+    },
+    "shao-2021-cibarius/folds": {
+      "found": true,
+      "value": "Well-defined gill-like folds up to 3 mm, running down the stem, forking and joining only near the cap margin, pale to light yellow; one Chinese collection",
+      "record": {
+        "structure": "hymenophore"
+      },
+      "quote": "With well-defined gill-like folds, up to 3 mm, decurrent, forking and anastomosing only near the cap margin, pale yellow to light yellow (3A2, 3A3).",
+      "agrees": true
+    },
+    "shao-2021-cibarius/cap": {
+      "found": true,
+      "value": "Cap convex to flat, more or less flat with age, smooth to minutely downy, orange-yellow to bright yellow at the margin; stem solid, nearly cylindrical, tapering downwards, coloured like the folds; one Chinese collection",
+      "record": {
+        "structure": "pileus and stipe"
+      },
+      "quote": "Convex-planar, later becoming more or less planar with age; margin incurved or straight, regular or folded, smooth, thin; with surface smooth to minutely pubescent, orange-yellow (3A7, 3A8) to bright yellow at the margin (1A7, 2A6). […] Solid, subcylindrical tapering downwards, concolorous with the hymenophore with a yellow tint (2A6).",
+      "agrees": true
+    }
+  }
+}

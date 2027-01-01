@@ -1,0 +1,239 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6963641/fullTextXML",
+  "sets": {
+    "novakovic-2019-frankfurter/texture-t1": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "material": "test_product",
+        "basis": "not_applicable",
+        "preparation": "frankfurter made with ice from C. cibarius decoction (60 g powder in 2 L water); 0.75% C. cibarius in the batch; 48% meat, 25% fat; storage day 1",
+        "instrument": "TA.XT Plus Texture Analyzer (Stable Micro Systems Ltd., Surrey, UK), 5 kg load cell, cylindrical aluminum probe P/25",
+        "test_settings": "TPA at room temperature; cores 20 mm high, 12 mm diameter, compressed twice to 25% of original height; pre-test and post-test speed 180 mm/min, test speed 60 mm/min",
+        "comparison_samples": "T1 (0.75% C. cibarius), T2 (1.5% C. cibarius) and C (control, no mushroom)"
+      },
+      "rows": {
+        "hardness": {
+          "value": 1.99,
+          "unit": "N",
+          "sd": 0.28,
+          "quote": "Hardness (N) | 1 | 1.99 ± 0.28 a,A,B | 2.00 ± 0.21 a,A,C | 1.98 ± 0.32 a,A"
+        },
+        "springiness": {
+          "value": 0.96,
+          "unit": "",
+          "sd": 0.03,
+          "quote": "Springiness | 1 | 0.96 ± 0.03 | 0.95 ± 0.03 | 0.96 ± 0.02"
+        },
+        "cohesiveness": {
+          "value": 0.84,
+          "unit": "",
+          "sd": 0.02,
+          "quote": "Cohesiveness | 1 | 0.84 ± 0.02 A | 0.83 ± 0.02 A | 0.83 ± 0.02 A"
+        },
+        "chewiness": {
+          "value": 1.63,
+          "unit": "N",
+          "sd": 0.2,
+          "quote": "Chewiness (N) | 1 | 1.63 ± 0.20 a,A | 1.68 ± 0.24 a,A | 1.62 ± 0.25 a,A"
+        }
+      }
+    },
+    "novakovic-2019-frankfurter/panel-t1": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "material": "test_product",
+        "basis": "not_applicable",
+        "preparation": "frankfurter made with ice from C. cibarius decoction (60 g powder in 2 L water); 0.75% C. cibarius in the batch; storage day 1",
+        "panel_size": 50,
+        "panel_type": "consumers from Belgrade, Serbia",
+        "scale_min": 1,
+        "scale_max": 9,
+        "scale_words": "1 = dislike extremely; 5 = neither like nor dislike; 9 = like extremely",
+        "comparison_samples": "T1 (0.75% C. cibarius), T2 (1.5% C. cibarius) and C (control, no mushroom)"
+      },
+      "rows": {
+        "odor": {
+          "value": 6.1,
+          "unit": "",
+          "sd": 2.1,
+          "quote": "Odor | 1 | 6.1 ± 2.1 A,B | 6.3 ± 2.2 | 5.6 ± 2.4 A"
+        },
+        "taste": {
+          "value": 6.5,
+          "unit": "",
+          "sd": 2.1,
+          "quote": "Taste | 1 | 6.5 ± 2.1 A,C,D | 7.1 ± 2.1 A,B | 6.4 ± 2.2 A"
+        },
+        "overall_quality": {
+          "value": 6.5,
+          "unit": "",
+          "sd": 2.1,
+          "quote": "Overall quality | 1 | 6.5 ± 2.1 A,C | 6.9 ± 2.1 A | 6.2 ± 2.1 A"
+        }
+      }
+    },
+    "novakovic-2019-frankfurter/texture-t2": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "material": "test_product",
+        "basis": "not_applicable",
+        "preparation": "frankfurter made with ice from C. cibarius decoction (120 g powder in 2 L water); 1.5% C. cibarius in the batch; 48% meat, 25% fat; storage day 1",
+        "instrument": "TA.XT Plus Texture Analyzer (Stable Micro Systems Ltd., Surrey, UK), 5 kg load cell, cylindrical aluminum probe P/25",
+        "test_settings": "TPA at room temperature; cores 20 mm high, 12 mm diameter, compressed twice to 25% of original height; pre-test and post-test speed 180 mm/min, test speed 60 mm/min",
+        "comparison_samples": "T1 (0.75% C. cibarius), T2 (1.5% C. cibarius) and C (control, no mushroom)"
+      },
+      "rows": {
+        "hardness": {
+          "value": 2.0,
+          "unit": "N",
+          "sd": 0.21,
+          "quote": "Hardness (N) | 1 | 1.99 ± 0.28 a,A,B | 2.00 ± 0.21 a,A,C | 1.98 ± 0.32 a,A"
+        },
+        "springiness": {
+          "value": 0.95,
+          "unit": "",
+          "sd": 0.03,
+          "quote": "Springiness | 1 | 0.96 ± 0.03 | 0.95 ± 0.03 | 0.96 ± 0.02"
+        },
+        "cohesiveness": {
+          "value": 0.83,
+          "unit": "",
+          "sd": 0.02,
+          "quote": "Cohesiveness | 1 | 0.84 ± 0.02 A | 0.83 ± 0.02 A | 0.83 ± 0.02 A"
+        },
+        "chewiness": {
+          "value": 1.68,
+          "unit": "N",
+          "sd": 0.24,
+          "quote": "Chewiness (N) | 1 | 1.63 ± 0.20 a,A | 1.68 ± 0.24 a,A | 1.62 ± 0.25 a,A"
+        }
+      }
+    },
+    "novakovic-2019-frankfurter/panel-t2": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "material": "test_product",
+        "basis": "not_applicable",
+        "preparation": "frankfurter made with ice from C. cibarius decoction (120 g powder in 2 L water); 1.5% C. cibarius in the batch; storage day 1",
+        "panel_size": 50,
+        "panel_type": "consumers from Belgrade, Serbia",
+        "scale_min": 1,
+        "scale_max": 9,
+        "scale_words": "1 = dislike extremely; 5 = neither like nor dislike; 9 = like extremely",
+        "comparison_samples": "T1 (0.75% C. cibarius), T2 (1.5% C. cibarius) and C (control, no mushroom)"
+      },
+      "rows": {
+        "odor": {
+          "value": 6.3,
+          "unit": "",
+          "sd": 2.2,
+          "quote": "Odor | 1 | 6.1 ± 2.1 A,B | 6.3 ± 2.2 | 5.6 ± 2.4 A"
+        },
+        "taste": {
+          "value": 7.1,
+          "unit": "",
+          "sd": 2.1,
+          "quote": "Taste | 1 | 6.5 ± 2.1 A,C,D | 7.1 ± 2.1 A,B | 6.4 ± 2.2 A"
+        },
+        "overall_quality": {
+          "value": 6.9,
+          "unit": "",
+          "sd": 2.1,
+          "quote": "Overall quality | 1 | 6.5 ± 2.1 A,C | 6.9 ± 2.1 A | 6.2 ± 2.1 A"
+        }
+      }
+    },
+    "novakovic-2019-frankfurter/texture-control": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "material": "test_product",
+        "basis": "not_applicable",
+        "preparation": "control frankfurter with plain ice, no mushroom; 48% meat, 25% fat; storage day 1",
+        "instrument": "TA.XT Plus Texture Analyzer (Stable Micro Systems Ltd., Surrey, UK), 5 kg load cell, cylindrical aluminum probe P/25",
+        "test_settings": "TPA at room temperature; cores 20 mm high, 12 mm diameter, compressed twice to 25% of original height; pre-test and post-test speed 180 mm/min, test speed 60 mm/min",
+        "comparison_samples": "T1 (0.75% C. cibarius), T2 (1.5% C. cibarius) and C (control, no mushroom)"
+      },
+      "rows": {
+        "hardness": {
+          "value": 1.98,
+          "unit": "N",
+          "sd": 0.32,
+          "quote": "Hardness (N) | 1 | 1.99 ± 0.28 a,A,B | 2.00 ± 0.21 a,A,C | 1.98 ± 0.32 a,A"
+        },
+        "springiness": {
+          "value": 0.96,
+          "unit": "",
+          "sd": 0.02,
+          "quote": "Springiness | 1 | 0.96 ± 0.03 | 0.95 ± 0.03 | 0.96 ± 0.02"
+        },
+        "cohesiveness": {
+          "value": 0.83,
+          "unit": "",
+          "sd": 0.02,
+          "quote": "Cohesiveness | 1 | 0.84 ± 0.02 A | 0.83 ± 0.02 A | 0.83 ± 0.02 A"
+        },
+        "chewiness": {
+          "value": 1.62,
+          "unit": "N",
+          "sd": 0.25,
+          "quote": "Chewiness (N) | 1 | 1.63 ± 0.20 a,A | 1.68 ± 0.24 a,A | 1.62 ± 0.25 a,A"
+        }
+      }
+    },
+    "novakovic-2019-frankfurter/panel-control": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "material": "test_product",
+        "basis": "not_applicable",
+        "preparation": "control frankfurter with plain ice, no mushroom; storage day 1",
+        "panel_size": 50,
+        "panel_type": "consumers from Belgrade, Serbia",
+        "scale_min": 1,
+        "scale_max": 9,
+        "scale_words": "1 = dislike extremely; 5 = neither like nor dislike; 9 = like extremely",
+        "comparison_samples": "T1 (0.75% C. cibarius), T2 (1.5% C. cibarius) and C (control, no mushroom)"
+      },
+      "rows": {
+        "odor": {
+          "value": 5.6,
+          "unit": "",
+          "sd": 2.4,
+          "quote": "Odor | 1 | 6.1 ± 2.1 A,B | 6.3 ± 2.2 | 5.6 ± 2.4 A"
+        },
+        "taste": {
+          "value": 6.4,
+          "unit": "",
+          "sd": 2.2,
+          "quote": "Taste | 1 | 6.5 ± 2.1 A,C,D | 7.1 ± 2.1 A,B | 6.4 ± 2.2 A"
+        },
+        "overall_quality": {
+          "value": 6.2,
+          "unit": "",
+          "sd": 2.1,
+          "quote": "Overall quality | 1 | 6.5 ± 2.1 A,C | 6.9 ± 2.1 A | 6.2 ± 2.1 A"
+        }
+      }
+    }
+  },
+  "facts": {
+    "novakovic-2019-frankfurter/study": {
+      "found": true,
+      "value": "Pork frankfurters in which the ice was replaced by a water decoction of dried C. cibarius powder; the meat was not replaced",
+      "record": {
+        "product_type": "cooked pork frankfurter",
+        "form_used": "decoction of commercial dried mushroom powder in water, frozen and used in place of ice",
+        "inclusion_level": "0.75% (T1) and 1.5% (T2) C. cibarius in the batch",
+        "main_result": "On day 1 no significant difference from the control in hardness, springiness, cohesiveness or chewiness, nor in liking of odor, taste or overall quality; later in storage the mushroom sausages were harder and chewier; total plate count was lower than the control on most days"
+      },
+      "quote": "On the first day after production, there was no difference (p > 0.05) in hardness, springiness, cohesiveness, and chewiness between the control group and C. cibarius frankfurters. […] There was also no statistically significant difference between C and T1, T2 for the overall quality (p > 0.05). […] The control formulation (C) was prepared with ice obtained from distilled water (without mushrooms).",
+      "agrees": true
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+ "source": {
+  "id": "falandysz-2017-mercury",
+  "kind": "journal",
+  "authors": "Falandysz J., Drewnowska M.",
+  "year": 2017,
+  "title": "Cooking can decrease mercury contamination of a mushroom meal: Cantharellus cibarius and Amanita fulva",
+  "venue": "Environmental Science and Pollution Research 24: 13352-13357",
+  "doi": "10.1007/s11356-017-8933-5",
+  "url": "https://doi.org/10.1007/s11356-017-8933-5",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5434161/fullTextXML",
+  "funding": "National Science Centre of Poland, PRELUDIUM (DEC-2012/05/N/NZ9/01561)"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "falandysz-2017-mercury/hg",
+   "field": "safety_note",
+   "value": "Mercury in chanterelles from unpolluted places in Poland ranged from 0.013 to 0.057 mg/kg dry weight; blanching fresh ones removed about 12–13% of it",
+   "record": {
+    "material": "wild fruiting bodies, north-central Poland"
+   },
+   "quote": "Mercury concentrations in the composite samples of C. cibarius subjected for a household treatment were from 0.017 ± 0.003 to 0.041 ± 0.011 mg kg−1 dry biomass (db) on the average, and total range was 0.013–0.057 mg kg−1 db (Table 1). […] Fresh fruit bodies of C. cibarius when blanched for 5 or 15 min in potable or deionized water dropped Hg concentration by 12 ± 2 to 13 ± 5% (total range 8.0–22%).",
+   "locator": "Results, Fresh mushrooms and Blanched mushrooms"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Mercury in Amanita fulva",
+   "why": "Another species."
+  }
+ ]
+}

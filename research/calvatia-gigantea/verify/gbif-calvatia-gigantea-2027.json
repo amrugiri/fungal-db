@@ -1,0 +1,25 @@
+{
+  "reader": "verifier, last reading, 2027-01-01",
+  "read_at": "https://api.gbif.org/v1/species/match?name=Calvatia%20gigantea&kingdom=Fungi",
+  "sets": {},
+  "facts": {
+    "gbif-calvatia-gigantea-2027/name": {
+      "found": true,
+      "value": "Calvatia gigantea (Batsch) Lloyd, rank species, status accepted",
+      "quote": "\"scientificName\":\"Calvatia gigantea (Batsch) Lloyd\",\"canonicalName\":\"Calvatia gigantea\",\"rank\":\"SPECIES\",\"status\":\"ACCEPTED\"",
+      "record": {
+        "authority": "(Batsch) Lloyd"
+      },
+      "agrees": true
+    },
+    "gbif-calvatia-gigantea-2027/lineage": {
+      "found": true,
+      "value": "Fungi, Basidiomycota, Agaricomycetes, Agaricales, Lycoperdaceae, Calvatia, Calvatia gigantea",
+      "quote": "\"kingdom\":\"Fungi\",\"phylum\":\"Basidiomycota\",\"order\":\"Agaricales\",\"family\":\"Lycoperdaceae\",\"genus\":\"Calvatia\",\"species\":\"Calvatia gigantea\" ... \"class\":\"Agaricomycetes\"",
+      "record": {
+        "rank": "kingdom to species"
+      },
+      "agrees": true
+    }
+  }
+}

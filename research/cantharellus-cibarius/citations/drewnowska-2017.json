@@ -1,0 +1,16 @@
+{
+  "id": "drewnowska-2017",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": true,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Crossref record for the DOI matches the source on title, first author, year and author count. Environmental Science and Pollution Research vol. 24 issue 27 pp. 21733-21738 (the source omits the issue), first published online 2017-08-01, print 2017-09, four authors in the same order, first Drewnowska Malgorzata. Crossref funder Narodowe Centrum Nauki, award DEC-2012/05/N/NZ9/01561, as in the source. no update-to or updated-by in the record, and https://api.crossref.org/works?filter=updates:<doi> returns 0 works, so Crossref records no retraction, correction or concern.",
+    "Peer review: the journal's Springer pages redirect to a cookie handshake (idp.springer.com), which was not followed, so no policy text was read. Evidence found instead: the article is a research-article in Europe PMC (PMC5591812), which carries no received/accepted dates for this paper. peer_reviewed is set true on the journal being a scholarly journal with a PMC full text, not on a quoted policy. A person should confirm."
+  ]
+}

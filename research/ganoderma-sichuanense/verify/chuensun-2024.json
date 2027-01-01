@@ -1,0 +1,227 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11570458/fullTextXML",
+  "sets": {
+    "chuensun-2024/fresh-tea": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "2 g of fresh lingzhi to 100 mL of purified boiling water for 5 min",
+        "panel_size": "10",
+        "panel_type": "trained panelists (nine females and one male), descriptive analysis, three replications",
+        "scale_min": "0",
+        "scale_max": "150",
+        "scale_words": "0 = none to 150 = extremely high (Table 3); 0 (no intensity) to 150 mm (extremely strong) (methods)",
+        "comparison_samples": "dried lingzhi tea, lingzhi extract tea; also the fresh, dried and extract samples not brewed"
+      },
+      "rows": {
+        "bitter": {
+          "value": 73.13,
+          "sd": 4.58,
+          "unit": "points",
+          "quote": "Bitter (Tea columns) | 73.13 ± 4.58 | 31.00 ± 2.24 | 103.13 ± 4.58"
+        },
+        "earthy_flavour": {
+          "value": 106.25,
+          "sd": 5.18,
+          "unit": "points",
+          "quote": "Earthy flavour (Tea columns) | 106.25 ± 5.18 | 52.86 ± 4.88 | 31.88 ± 2.59"
+        },
+        "mushroomy_flavour": {
+          "value": 77.14,
+          "sd": 4.88,
+          "unit": "points",
+          "quote": "Mushroomy flavour (Tea columns) | 77.14 ± 4.88 | 38.33 ± 2.58 | 52.86 ± 4.96"
+        },
+        "black_tea_flavour": {
+          "value": 35.0,
+          "sd": 0.01,
+          "unit": "points",
+          "quote": "Black tea flavour (Tea columns) | 35.00 ± 0.01 | 10.00 ± 0.01 | 3.00 ± 0.01"
+        },
+        "pungent": {
+          "value": 72.5,
+          "sd": 4.63,
+          "unit": "points",
+          "quote": "Pungent (Tea columns) | 72.50 ± 4.63 | 48.14 ± 4.74 | 65.63 ± 4.96"
+        },
+        "bitter_aftertaste": {
+          "value": 56.25,
+          "sd": 5.18,
+          "unit": "points",
+          "quote": "Bitter AT (Tea columns) | 56.25 ± 5.18 | 35.00 ± 0.01 | 84.293 ± 5.35"
+        },
+        "mushroomy_aftertaste": {
+          "value": 64.0,
+          "sd": 5.01,
+          "unit": "points",
+          "quote": "Mushroomy AT (Tea columns) | 64.00 ± 5.01 | 10.00 ± 0.01 | 10.00 ± 0.01"
+        },
+        "pungent_aftertaste": {
+          "value": 9.71,
+          "sd": 0.76,
+          "unit": "points",
+          "quote": "Pungent AT (Tea columns) | 9.71 ± 0.76 | 9.6 ± 0.890 | 50.63 ± 1.77"
+        }
+      }
+    },
+    "chuensun-2024/dried-tea": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "0.67 g of dried lingzhi per 100 mL of hot purified water; time not stated",
+        "panel_size": "10",
+        "panel_type": "trained panelists (nine females and one male), descriptive analysis, three replications",
+        "scale_min": "0",
+        "scale_max": "150",
+        "scale_words": "0 = none to 150 = extremely high (Table 3); 0 (no intensity) to 150 mm (extremely strong) (methods)",
+        "comparison_samples": "fresh lingzhi tea, lingzhi extract tea; also the fresh, dried and extract samples not brewed"
+      },
+      "rows": {
+        "bitter": {
+          "value": 31.0,
+          "sd": 2.24,
+          "unit": "points",
+          "quote": "Bitter (Tea columns) | 73.13 ± 4.58 | 31.00 ± 2.24 | 103.13 ± 4.58"
+        },
+        "earthy_flavour": {
+          "value": 52.86,
+          "sd": 4.88,
+          "unit": "points",
+          "quote": "Earthy flavour (Tea columns) | 106.25 ± 5.18 | 52.86 ± 4.88 | 31.88 ± 2.59"
+        },
+        "mushroomy_flavour": {
+          "value": 38.33,
+          "sd": 2.58,
+          "unit": "points",
+          "quote": "Mushroomy flavour (Tea columns) | 77.14 ± 4.88 | 38.33 ± 2.58 | 52.86 ± 4.96"
+        },
+        "black_tea_flavour": {
+          "value": 10.0,
+          "sd": 0.01,
+          "unit": "points",
+          "quote": "Black tea flavour (Tea columns) | 35.00 ± 0.01 | 10.00 ± 0.01 | 3.00 ± 0.01"
+        },
+        "pungent": {
+          "value": 48.14,
+          "sd": 4.74,
+          "unit": "points",
+          "quote": "Pungent (Tea columns) | 72.50 ± 4.63 | 48.14 ± 4.74 | 65.63 ± 4.96"
+        },
+        "bitter_aftertaste": {
+          "value": 35.0,
+          "sd": 0.01,
+          "unit": "points",
+          "quote": "Bitter AT (Tea columns) | 56.25 ± 5.18 | 35.00 ± 0.01 | 84.293 ± 5.35"
+        },
+        "mushroomy_aftertaste": {
+          "value": 10.0,
+          "sd": 0.01,
+          "unit": "points",
+          "quote": "Mushroomy AT (Tea columns) | 64.00 ± 5.01 | 10.00 ± 0.01 | 10.00 ± 0.01"
+        },
+        "pungent_aftertaste": {
+          "value": 9.6,
+          "sd": 0.89,
+          "unit": "points",
+          "quote": "Pungent AT (Tea columns) | 9.71 ± 0.76 | 9.6 ± 0.890 | 50.63 ± 1.77"
+        }
+      }
+    },
+    "chuensun-2024/extract-tea": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "0.03 g of freeze-dried lingzhi extract (65.35 % ethanol, microwave) per 100 mL of purified boiling water",
+        "panel_size": "10",
+        "panel_type": "trained panelists (nine females and one male), descriptive analysis, three replications",
+        "scale_min": "0",
+        "scale_max": "150",
+        "scale_words": "0 = none to 150 = extremely high (Table 3); 0 (no intensity) to 150 mm (extremely strong) (methods)",
+        "comparison_samples": "fresh lingzhi tea, dried lingzhi tea; also the fresh, dried and extract samples not brewed"
+      },
+      "rows": {
+        "bitter": {
+          "value": 103.13,
+          "sd": 4.58,
+          "unit": "points",
+          "quote": "Bitter (Tea columns) | 73.13 ± 4.58 | 31.00 ± 2.24 | 103.13 ± 4.58"
+        },
+        "earthy_flavour": {
+          "value": 31.88,
+          "sd": 2.59,
+          "unit": "points",
+          "quote": "Earthy flavour (Tea columns) | 106.25 ± 5.18 | 52.86 ± 4.88 | 31.88 ± 2.59"
+        },
+        "mushroomy_flavour": {
+          "value": 52.86,
+          "sd": 4.96,
+          "unit": "points",
+          "quote": "Mushroomy flavour (Tea columns) | 77.14 ± 4.88 | 38.33 ± 2.58 | 52.86 ± 4.96"
+        },
+        "black_tea_flavour": {
+          "value": 3.0,
+          "sd": 0.01,
+          "unit": "points",
+          "quote": "Black tea flavour (Tea columns) | 35.00 ± 0.01 | 10.00 ± 0.01 | 3.00 ± 0.01"
+        },
+        "pungent": {
+          "value": 65.63,
+          "sd": 4.96,
+          "unit": "points",
+          "quote": "Pungent (Tea columns) | 72.50 ± 4.63 | 48.14 ± 4.74 | 65.63 ± 4.96"
+        },
+        "bitter_aftertaste": {
+          "value": 84.293,
+          "sd": 5.35,
+          "unit": "points",
+          "quote": "Bitter AT (Tea columns) | 56.25 ± 5.18 | 35.00 ± 0.01 | 84.293 ± 5.35"
+        },
+        "mushroomy_aftertaste": {
+          "value": 10.0,
+          "sd": 0.01,
+          "unit": "points",
+          "quote": "Mushroomy AT (Tea columns) | 64.00 ± 5.01 | 10.00 ± 0.01 | 10.00 ± 0.01"
+        },
+        "pungent_aftertaste": {
+          "value": 50.63,
+          "sd": 1.77,
+          "unit": "points",
+          "quote": "Pungent AT (Tea columns) | 9.71 ± 0.76 | 9.6 ± 0.890 | 50.63 ± 1.77"
+        }
+      }
+    }
+  },
+  "facts": {
+    "chuensun-2024/not-eaten": {
+      "found": true,
+      "value": "The authors say fresh lingzhi has a woody texture that makes it unsuitable for direct consumption, and, citing another paper, that these species are not classed as edible mushrooms because of a bitter taste and hard texture.",
+      "record": {
+        "material": "fruiting bodies, fresh",
+        "how_judged": "stated by the authors, partly citing Hapuarachchi et al."
+      },
+      "quote": "Firstly, fresh Lingzhi has a glossy exterior and a woody texture, making it unsuitable for direct consumption. … This is because they possess a bitter taste and a hard texture in their fruiting bodies",
+      "agrees": true
+    },
+    "chuensun-2024/used-as-tea": {
+      "found": true,
+      "value": "Lingzhi is not consumed whole; it is cut into pieces and used for making tea. In this study dried lingzhi was added to hot water.",
+      "record": {
+        "form": "dried lingzhi, cut into pieces",
+        "process": "added to hot purified water"
+      },
+      "quote": "As a polypore mushroom, Lingzhi is not consumed whole but rather cut into pieces and used for making tea [13].",
+      "agrees": true
+    },
+    "chuensun-2024/extract-bitterness": {
+      "found": true,
+      "value": "Of the three teas the extract tea was the most bitter (103.13, against 73.13 fresh and 31.00 dried). Bitterness of the dried and extract teas was equivalent to 0.022 % and 0.073 % caffeine.",
+      "record": {
+        "material": "teas brewed from dried lingzhi and from lingzhi extract",
+        "how_judged": "ten trained panelists, 0–150 scale; compared with caffeine standards taken from a published study"
+      },
+      "quote": "It was found that the dried Lingzhi and Lingzhi extracts tea exhibited bitterness levels equivalent to 0.022 % and 0.073 % of the caffeine standards, respectively.",
+      "agrees": true
+    }
+  }
+}

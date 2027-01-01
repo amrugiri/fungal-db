@@ -1,0 +1,46 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1995-07-14;376 (articles 4, 5, 9 and both annexes; also the plain copy at ccpb.it)",
+  "sets": {},
+  "facts": {
+    "italy-1995-dpr376/fresh": {
+      "found": true,
+      "value": "Fresh wild or cultivated Cantharellus may be marketed in Italy; the list covers every species of the genus except three, so C. cibarius is included without being named",
+      "record": {
+        "jurisdiction": "Italy",
+        "identifier": "D.P.R. 14 luglio 1995, n. 376, Article 4(1) and Annex I, no. 21",
+        "date": "14 July 1995; Gazzetta Ufficiale n. 212, 11 September 1995",
+        "outcome_words": "E' consentita la commercializzazione",
+        "strain_or_product": "Cantharellus, all species except subcibarius, tubaeformis var. lutescens and muscigenus; C. cibarius is not named on its own"
+      },
+      "quote": "E' consentita la commercializzazione delle specie di funghi freschi spontanei e coltivati, elencate all'allegato I. […] 21) Cantharellus (tutte le specie escluse subcibarius, tubaeformis varietà lutescens e muscigenus);",
+      "agrees": true
+    },
+    "italy-1995-dpr376/dried": {
+      "found": true,
+      "value": "Cantharellus, every species except three, may be marketed in Italy as \"funghi secchi\" (dried mushrooms, moisture not above 12% + 2% m/m)",
+      "record": {
+        "jurisdiction": "Italy",
+        "identifier": "D.P.R. 14 luglio 1995, n. 376, Article 5(1)(b)",
+        "date": "14 July 1995; Gazzetta Ufficiale n. 212, 11 September 1995",
+        "outcome_words": "possono essere posti in commercio",
+        "strain_or_product": "Cantharellus, all species except subcibarius, tubaeformis var. lutescens and muscigenus; C. cibarius is not named on its own"
+      },
+      "quote": "e con tale denominazione possono essere posti in commercio funghi appartenenti alle seguenti specie: […] b) Cantharellus (tutte le specie escluse subcibarius, tubaeformis varietà lutescens e muscigenus);",
+      "agrees": true
+    },
+    "italy-1995-dpr376/preserved": {
+      "found": true,
+      "value": "Cantharellus, every species except three, may be preserved in oil, vinegar or brine, frozen, deep-frozen or otherwise prepared",
+      "record": {
+        "jurisdiction": "Italy",
+        "identifier": "D.P.R. 14 luglio 1995, n. 376, Article 9(1) and Annex II, no. 14",
+        "date": "14 July 1995; Gazzetta Ufficiale n. 212, 11 September 1995",
+        "outcome_words": "possono essere conservati",
+        "strain_or_product": "Cantharellus, all species except subcibarius, tubaeformis var. lutescens and muscigenus; C. cibarius is not named on its own"
+      },
+      "quote": "I funghi delle specie elencate nell'allegato II possono essere conservati sott'olio, sott'aceto, in salamoia, congelati, surgelati o altrimenti preparati. […] 14) Cantharellus (tutte le specie escluse subcibarius, tubaeformis varietà lutescens e muscigenus);",
+      "agrees": true
+    }
+  }
+}

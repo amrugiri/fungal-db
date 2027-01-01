@@ -1,0 +1,46 @@
+{
+ "source": {
+  "id": "yan-2025-matsutake",
+  "kind": "journal",
+  "authors": "Yan NN, Xu CJ, Xiong SL, Li X, Gu SY, Zhu ZY, Liu Y, Zhu N, Zhou Y, Xiao H",
+  "year": 2025,
+  "title": "Comprehensive Characterization and Comparison of Aroma Profiles of Tricholoma matsutake Soup During the Cooking Process by HS-GC-IMS and HS-SPME-GC-MS",
+  "venue": "Foods 14(9): 1478",
+  "doi": "10.3390/foods14091478",
+  "url": "https://doi.org/10.3390/foods14091478",
+  "access": "full_text",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12071240/",
+  "funding": "Sichuan Science and Technology Department Regional Innovation Cooperation Project; Sichuan Cuisine Artificial Intelligence Sichuan Key Laboratory Open Fund Project; Sichuan Tourism University; Key Research and Development Projects in Sichuan Province"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "yan-2025-matsutake/octenol-cooking",
+   "field": "aroma_compound",
+   "value": "In matsutake soup, 1-octen-3-ol fell from 14.64% of the volatile compounds detected after 30 minutes of boiling to 3.17% after 120 minutes",
+   "record": {
+    "material": "test_product",
+    "method": "soup of 1 g mushroom to 60 mL water; headspace microextraction, gas chromatography and mass spectrometry, relative content"
+   },
+   "quote": "1-Octen-3-ol | 15.643 | 14.64 ± 0.11 a | 4.73 ± 0.02 b | 3.38 ± 0.07 c | 3.17 ± 0.01 d |",
+   "locator": "Table 3, columns A (30 min) and D (120 min)"
+  },
+  {
+   "id": "yan-2025-matsutake/cinnamate-cooking",
+   "field": "aroma_compound",
+   "value": "In matsutake soup, methyl cinnamate rose from 14.29% of the volatile compounds detected after 30 minutes of boiling to 26.90% after 120 minutes",
+   "record": {
+    "material": "test_product",
+    "method": "soup of 1 g mushroom to 60 mL water; headspace microextraction, gas chromatography and mass spectrometry, relative content"
+   },
+   "quote": "Methyl cinnamate | 21.856 | 14.29 ± 0.02 d | 16.39 ± 0.02 c | 18.50 ± 0.01 b | 26.90 ± 0.02 a |",
+   "locator": "Table 3, columns A (30 min) and D (120 min)"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Relative odour activity values, Table 4",
+   "why": "Calculated from relative contents and thresholds taken from other work; no one smelled the soup"
+  }
+ ]
+}

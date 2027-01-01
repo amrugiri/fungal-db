@@ -1,0 +1,18 @@
+{
+  "reader": "verifier, last reading, 2027-01-01",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10868229/fullTextXML",
+  "sets": {},
+  "facts": {
+    "shi-2024-calvatia/cgmcc-5-9": {
+      "found": true,
+      "value": "Strain CGMCC5.9, obtained from the China General Microbiological Culture Collection Center; its draft genome was sequenced and assembled",
+      "quote": "we presented a high-quality draft genome assembly of Calvatia gigantea CGMCC5.9 obtained from the China General Microbiological Culture Collection Center (CGMCC) as a reference for future studies of this fungus.",
+      "record": {
+        "collection": "China General Microbiological Culture Collection Center (CGMCC)",
+        "number": "CGMCC5.9",
+        "used_for": "draft genome assembly, as a reference for future studies"
+      },
+      "agrees": true
+    }
+  }
+}

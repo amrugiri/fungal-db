@@ -1,0 +1,41 @@
+{
+ "source": {
+  "id": "eu-nfc-00754",
+  "kind": "regulatory",
+  "authors": "European Commission",
+  "year": 2023,
+  "title": "Tricholoma matsutake (S. Ito & S. Imai) Singer, entry POL-NF-00754",
+  "venue": "EU Novel Food status Catalogue, read 2027-01-01",
+  "doi": null,
+  "url": "https://ec.europa.eu/food/food-feed-portal/screen/novel-food-catalogue/search/details/POL-NF-00754",
+  "access": "full_text",
+  "read_at": "https://ec.europa.eu/food/food-feed-portal/backend/api/policy-items/POL-NF-00754",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "eu-nfc-00754/fruiting-body",
+   "field": "regulatory_note",
+   "value": "The mushroom itself is not a novel food in the EU",
+   "record": {
+    "jurisdiction": "European Union",
+    "identifier": "POL-NF-00754",
+    "date": "2008-03-07",
+    "outcome_words": "NOT_NOVEL_IN_FOOD",
+    "strain_or_product": "Fruiting body"
+   },
+   "quote": "NFCItemPart: Fruiting body … NFCStatusCode: NOT_NOVEL_IN_FOOD",
+   "locator": "Status fields; date is creationDate"
+  },
+  {
+   "id": "eu-nfc-00754/common-name",
+   "field": "common_name",
+   "value": "Matsutake, pine mushroom",
+   "record": {},
+   "quote": "commonNames: Matsutake, Pine mushroom (EN)",
+   "locator": "Field commonNames"
+  }
+ ],
+ "rejected": []
+}

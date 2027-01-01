@@ -1,0 +1,16 @@
+{
+  "id": "novakovic-2019-frankfurter",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": true,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Crossref record for the DOI matches the source on title, first author, year and author count. Foods vol. 8 issue 12, article 635, issued 2019-12-03, eleven authors in the same order, first Novakovic Sasa (Crossref drops the diacritic). Crossref lists no funder, consistent with the source's \"no external funding\" statement. no update-to or updated-by in the record, and https://api.crossref.org/works?filter=updates:<doi> returns 0 works, so Crossref records no retraction, correction or concern.",
+    "Peer review: DOAJ (ISSN 2304-8158) lists Foods with \"Single anonymous peer review\" (http://www.mdpi.com/journal/foods/instructions#editorial_procedure)."
+  ]
+}

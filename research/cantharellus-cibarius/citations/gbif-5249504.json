@@ -1,0 +1,17 @@
+{
+  "id": "gbif-5249504",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Record read directly at https://api.gbif.org/v1/species/5249504 (HTTP 200): key 5249504, scientificName \"Cantharellus cibarius Fr.\", taxonomicStatus ACCEPTED, rank SPECIES, publishedIn \"(1821). Syst. Mycol. (Lundae) 1: 318.\", vernacularName \"Chanterelle\", kingdom Fungi, phylum Basidiomycota, class Agaricomycetes, order Cantharellales, family Hydnaceae, genus Cantharellus, lastInterpreted 2023-08-22T22:59:52Z, issues empty. All seven facts in the source match these fields; year 2023 is the interpreted date. Dataset d7dddbf4-2cf0-4f39-9b2a-bb099caae36c is titled \"GBIF Backbone Taxonomy\".",
+    "The record prints no author; \"GBIF Secretariat\" rests on the dataset being the GBIF Backbone. The dataset was modified 2026-12-25, after the 2023 interpretation date in the source, so a fresh read may differ.",
+    "peer_reviewed is false because this is a taxonomy database record."
+  ]
+}

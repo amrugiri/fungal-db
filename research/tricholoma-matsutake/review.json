@@ -1,0 +1,118 @@
+{
+  "rejected": {},
+  "cautions": {
+    "li-2016-matsutake/dechang-amino-acids": {
+      "note": "The method describes only a mild acid soak, which would not break protein down, so how these totals were reached is unclear; tryptophan is missing. Histidine is far higher than at the other two places. The table says “fresh”, but dried tissue was weighed, so we file it as dry weight."
+    },
+    "li-2016-matsutake/daofu-amino-acids": {
+      "note": "The method describes only a mild acid soak, which would not break protein down, so how these totals were reached is unclear; tryptophan is missing. The printed total is 0.64 points higher than its own rows add up to. The table says “fresh”, but dried tissue was weighed, so we file it as dry weight."
+    },
+    "li-2016-matsutake/maerkang-amino-acids": {
+      "note": "The method describes only a mild acid soak, which would not break protein down, so how these totals were reached is unclear; tryptophan is missing. The table says “fresh”, but dried tissue was weighed, so we file it as dry weight."
+    },
+    "li-2016-matsutake/dechang-minerals": {
+      "note": "Iron ranged from about 480 to 2,900 mg/kg between the three places; the paper points to soil and surroundings, and does not rule out soil left on the mushrooms."
+    },
+    "li-2016-matsutake/daofu-minerals": {
+      "note": "Iron ranged from about 480 to 2,900 mg/kg between the three places; the paper points to soil and surroundings, and does not rule out soil left on the mushrooms."
+    },
+    "li-2016-matsutake/maerkang-minerals": {
+      "note": "Iron ranged from about 480 to 2,900 mg/kg between the three places; the paper points to soil and surroundings, and does not rule out soil left on the mushrooms."
+    },
+    "li-2016-matsutake/maerkang": {
+      "note": "Ash is nearly twice that of the other two places in this study, and the paper does not explain it; soil left on the mushrooms is not ruled out."
+    },
+    "li-2016-matsutake/cinnamate-age": {
+      "note": "A relative amount, not a concentration; the paper does not say what it is a share of, and no panel scored the smell."
+    },
+    "li-2016-matsutake/octenol-age": {
+      "note": "A relative amount, not a concentration; the paper does not say what it is a share of, and no panel scored the smell."
+    },
+    "li-2016-matsutake/cadmium": {
+      "note": "From three places in one season; cadmium varied almost five-fold between them, so test your own supply."
+    },
+    "kim-2018-matsutake/yangyang": {
+      "note": "The paper does not say which nitrogen factor its protein figure uses, so do not compare it directly with figures that state one."
+    },
+    "kim-2018-matsutake/yunnan": {
+      "note": "The paper does not say which nitrogen factor its protein figure uses, so do not compare it directly with figures that state one."
+    },
+    "kim-2018-matsutake/tibet": {
+      "note": "The paper does not say which nitrogen factor its protein figure uses, so do not compare it directly with figures that state one."
+    },
+    "kim-2018-matsutake/yanji": {
+      "note": "The paper does not say which nitrogen factor its protein figure uses, so do not compare it directly with figures that state one."
+    },
+    "mext-08034/raw": {
+      "note": "Protein is nitrogen × 6.25; counted from its amino acids, the same table gives only 1.2 g."
+    },
+    "lee-2023-matsutake/soybeans": {
+      "note": "Almost all soybean: the fungus went in as a 5% liquid starter, and the paper does not say how its identity was checked. The amino acids were measured in dried powder.",
+      "ladder": false
+    },
+    "qin-2025-matsutake/cookie": {
+      "note": "Only 7.5 g of mushroom powder in a dough of wheat flour, butter and sugar, so not a protein food. The tasting scores appear only as a graph, and the paper does not say whether tasters knew which cookie they had.",
+      "ladder": false
+    },
+    "qin-2025-matsutake/matsutake-hardness": {
+      "note": "The text calls the drop from the control significant but prints “p > 0.05”; the letters in the paper's own table mark the two cookies as different."
+    },
+    "liu-2025-matsutake/tank": {
+      "note": "The medium held soybean flour and the harvest was only sieved and washed, so leftover medium may be part of the weight; the paper did not check."
+    },
+    "liu-2025-matsutake/strain": {
+      "note": "The species name is the supplier's; the paper reports no check of its own."
+    },
+    "detan-matsutake/frozen": {
+      "note": "Plain frozen mushrooms sold in bulk, not a protein food; the species name is the seller's own, and related species are also traded as matsutake.",
+      "ladder": false
+    },
+    "yan-2025-matsutake/octenol-cooking": {
+      "note": "A share of the volatile compounds detected, not an amount, and no panel smelled the soup; a second method in the same paper shows a much smaller fall."
+    },
+    "yan-2025-matsutake/cinnamate-cooking": {
+      "note": "A share of the volatile compounds detected, not an amount, so it can rise because others fall; no panel smelled the soup."
+    },
+    "zhang-2024-matsutake/octenol-drying": {
+      "note": "A share of the volatile compounds detected, not an amount, so one can rise because others fall; no panel smelled the mushrooms."
+    },
+    "zhang-2024-matsutake/cinnamate-drying": {
+      "note": "A share of the volatile compounds detected, not an amount, so one can rise because others fall; no panel smelled the mushrooms."
+    },
+    "aoki-2022/smell": {
+      "note": "From a species description, not a tasting panel."
+    },
+    "aoki-2022/microscopic-size": {
+      "note": "The range covers the averages of whole specimens; single spores and cells vary more."
+    },
+    "eu-nfc-00754/fruiting-body": {
+      "note": "The entry covers only the mushroom, not mycelium, and it is a status listing, not a safety approval."
+    },
+    "ichikawa-2006/allergy": {
+      "note": "One patient; the paper calls a severe reaction to matsutake rare, even in Japan."
+    },
+    "blv-2025/listed": {
+      "note": "This is a general list for the mushroom itself, not a permit for a product; extracts, isolates and biomass may still need approval as novel foods."
+    }
+  },
+  "notes": [
+    "NAME: accepted as T. matsutake. GBIF, the EU catalogue, yamanaka-2020 and aoki-2022 agree. T. nauseosum is older, but T. matsutake was conserved.",
+    "BASIS, li-2016 amino acids: accepted as dry_weight although the table title says fresh. Freeze-dried tissue was weighed, and a raw mushroom with 2.0 g protein and 88.3 g water per 100 g (mext-08034) cannot hold 14% amino acids.",
+    "METHOD, li-2016 amino acids: kept with a caution, not rejected. Shaking in 0.1 N HCl at 25 °C for 45 minutes extracts free amino acids, and OPA does not react with proline, yet the table gives proline and a total of about 14%. The numbers fit a full hydrolysis that was left out of the text: put on a dry basis for this check only, the Japanese table gives about 0.82% leucine, 0.67% lysine, 0.60% valine and 0.13% methionine, close to li-2016. Histidine does not fit: about 0.32% against 0.77 to 1.28%.",
+    "li-2016 amino acid sums: the rows add up to 13.51 (Dechang, printed 13.53), 13.19 (Daofu, printed 13.83) and 14.02 (Maerkang, printed 14.02). One Daofu row or its total is probably misprinted.",
+    "DISAGREEMENT, iron: li-2016 gives 480 to 2,900 mg/kg dry. The Japanese table's 1.3 mg per 100 g fresh is about 111 mg/kg dry by our own sum. Potassium, magnesium and zinc agree well between the two, so iron is the odd one out. Soil is a likely cause, but the paper does not test it.",
+    "DISAGREEMENT, ash: 15.82% at Maerkang against 8.65 and 8.74% at the other li-2016 sites and 5.40 to 6.95% in kim-2018. All stay.",
+    "DISAGREEMENT, protein of the dried mushroom: 18.63 to 19.86% (li-2016, factor 6.25) and 16.83 to 20.59% (kim-2018, factor not stated). They overlap. The site leads with a value that states its factor, which is right here.",
+    "li-2016-matsutake/cadmium: the paper's advice on how much to eat contradicts itself (200 to 400 g a day in one place, up to 2,500 g a day in another) and is not recorded.",
+    "AROMA: all six facts are relative amounts. Zhang and Yan used peak area normalisation. In li-2016 the printed columns add up to about 80 to 93%, not 100. Li-2016 did use a sniffing port to identify key odorants, so its caution says no panel scored the smell, not that nobody smelled anything.",
+    "DISAGREEMENT, 1-octen-3-ol in fresh mushrooms: 68.67% of volatiles in zhang-2024 (headspace fibre) against 1.07 to 17.74% in li-2016 (solvent extract). The methods catch different compounds, so the shares cannot be compared.",
+    "DISAGREEMENT inside yan-2025: by HS-SPME-GC-MS 1-octen-3-ol falls from 14.64 to 3.17%; by HS-GC-IMS its main signal goes from 9.56 to 8.46%, not a significant change, and its second signal from 2.17 to 1.20%.",
+    "qin-2025: in Table 2 the control carries the letter d and the 5% cookie c, so the difference is significant at 0.05 and “p > 0.05” in the text is most likely a misprint. Table 1 gives 7.5 g of powder to 142.5 g of flour, which is 5% of the flour, as the fact says. The test settings give 10 mm of compression for dough cut 8 mm thick; the paper does not explain this.",
+    "lee-2023: a real food experiment, so it stays as a limited study. The mycelium came from a university laboratory, with no strain number or identity check, and was grown in a rice medium. Table 2 prints mg/g without a basis; section 2.5 says dried powder was analysed.",
+    "liu-2025/tank: the medium held 2.1% corn starch and 3.9% soybean flour. The broth went through a 60-mesh sieve and the mycelium was rinsed and freeze-dried. A parallel run without selenium was made, but its yield is not in our fact. The paper cites 1.79 g/100 mL after 14 days from other work.",
+    "kim-2018: the dry basis is printed in Table 2. Its amino acids were rightly left out by the researcher.",
+    "LADDER: composition has proof. Tested is limited: fermented soybeans and a cookie with a little powder. Approved has none: the EU entry is a status listing. On sale is limited: plain frozen mushrooms from a bulk seller.",
+    "aoki-2022/traded-species was first filed as a common name and rejected there, because src/data/select.ts would have printed it above the species title. It is now a production fact. After this review the lead also reworded the zhang-2024 and yan-2025 aroma facts to say “volatile compounds detected”, and the EU common name to “Matsutake, pine mushroom”, all as the reviewer suggested.",
+    "LAST READING: the reader refused “of the volatile compounds detected” for the two li-2016 aroma facts, because that paper prints only “relative amount %” and never says of what. Both facts and their cautions were changed to the paper's own words and read again."
+  ]
+}

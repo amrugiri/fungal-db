@@ -1,0 +1,108 @@
+{
+ "source": {
+  "id": "leonardi-2021-tuber",
+  "kind": "journal",
+  "authors": "Leonardi M, Iotti M, Mello A, Vizzini A, Paz-Conde A, Trappe J, Pacioni G",
+  "year": 2021,
+  "title": "Typification of the Four Most Investigated and Valuable Truffles: Tuber aestivum Vittad., T. borchii Vittad., T. magnatum Picco and T. melanosporum Vittad.",
+  "venue": "Cryptogamie, Mycologie 42(9):149-170",
+  "doi": "10.5252/cryptogamie-mycologie2021v42a9",
+  "url": "https://doi.org/10.5252/cryptogamie-mycologie2021v42a9",
+  "access": "full_text",
+  "read_at": "https://sciencepress.mnhn.fr/sites/default/files/articles/pdf/mycologie2021v42a9.pdf",
+  "funding": null
+ },
+ "sets": [
+  {
+   "id": "leonardi-2021-tuber/spores",
+   "kind": "dimensions",
+   "material": "fruiting_body",
+   "basis": "not_applicable",
+   "locator": "Tuber borchii, Description, Ascospore, p. 158",
+   "record": {
+    "strain_or_product": "Tuber borchii, species description; epitype AQUI 10151, Varzi, Lombardy, Italy",
+    "conditions": "ornamentation excluded; spores are smaller when an ascus holds more of them",
+    "method": "light microscopy (Leica DM 2500 microscope with a DFC 450 digital camera)"
+   },
+   "rows": [
+    {
+     "key": "spore_length",
+     "min": 20,
+     "max": 55,
+     "unit": "μm",
+     "quote": "Subglobose to broadly ellipsoid, Q 1.06-1.46, 20-55 × 18-42 μm excluding ornamentation, inversely proportional in size to the number of spores in the ascus"
+    },
+    {
+     "key": "spore_width",
+     "min": 18,
+     "max": 42,
+     "unit": "μm",
+     "quote": "Subglobose to broadly ellipsoid, Q 1.06-1.46, 20-55 × 18-42 μm excluding ornamentation, inversely proportional in size to the number of spores in the ascus"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "leonardi-2021-tuber/fruit-body",
+   "field": "morphology",
+   "value": "A rounded, lobed or irregular underground truffle, up to 7 cm across and rarely larger",
+   "record": {
+    "structure": "whole fruiting body"
+   },
+   "quote": "Hypogeous globose, lobate or irregular, up to 7 cm in diameter, rarely larger, sometimes with a flat base without excavation",
+   "locator": "Description, Ascomata, p. 158"
+  },
+  {
+   "id": "leonardi-2021-tuber/flesh",
+   "field": "morphology",
+   "value": "The flesh is firm. It turns from whitish to ochre and then greyish or reddish brown as it ripens",
+   "record": {
+    "structure": "flesh (gleba)"
+   },
+   "quote": "Firm from whitish (D5DBdB light grayish green, EC7063 soft red, 797D7F dark grayish blue) to ocher with reddish hues, becoming greyish or reddish-brown by maturity",
+   "locator": "Description, Gleba, p. 158"
+  },
+  {
+   "id": "leonardi-2021-tuber/skin",
+   "field": "morphology",
+   "value": "The skin is 150 to 600 μm thick",
+   "record": {
+    "structure": "skin (peridium)"
+   },
+   "quote": "150-600 μm thick, exoperidium pseudoparenchymatous",
+   "locator": "Description, Peridium, p. 158"
+  },
+  {
+   "id": "leonardi-2021-tuber/asci",
+   "field": "morphology",
+   "value": "The spore sacs are round or nearly round, 60-100 × 50-80 μm, and hold one to four spores",
+   "record": {
+    "structure": "spore sacs (asci)"
+   },
+   "quote": "Globose to subglobose, 60-100 × 50-80 μm, with walls 1-1.5 μm to 5 μm thick, sessile or short stalked, croziered at the foot, containing 1-4 spores.",
+   "locator": "Description, Asci, p. 158"
+  },
+  {
+   "id": "leonardi-2021-tuber/smell-taste",
+   "field": "flavour",
+   "value": "Smells pleasant, then strongly of garlic and sulphur. Tastes strong",
+   "record": {
+    "material": "fruiting body",
+    "how_judged": "authors' species description; the paper does not say how it was judged"
+   },
+   "quote": "Pleasant, then strongly garlic sulfurous; taste strong.",
+   "locator": "Description, Odor, p. 158"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Tuber albidum Picco as a plain synonym",
+   "why": "The paper says this name is unavailable and has been used for several whitish truffles"
+  },
+  {
+   "what": "Hyphae of the flesh, 4-10 × 20-32 μm",
+   "why": "Size of short cells; the paper does not say which figure is the diameter"
+  }
+ ]
+}

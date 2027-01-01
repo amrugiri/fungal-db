@@ -1,0 +1,77 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6321188/fullTextXML",
+  "sets": {
+    "fogarasi-2018/romania-dry": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "material": "fruiting_body",
+        "basis": "dry_weight",
+        "strain_or_product": "wild C. cibarius fruiting bodies, Meseș mountain, Sălaj county, Transylvania, Romania; sliced, dried at 25 °C for 24 h, milled",
+        "protein_method": "Kjeldahl",
+        "nitrogen_factor": "4.38"
+      },
+      "rows": {
+        "moisture": {
+          "value": 2.17,
+          "unit": "g/100 g",
+          "sd": 0.02,
+          "quote": "C. cibarius | 2.17 ± 0.02 | 2.17 ± 0.04 | 21.03 ± 0.04 | 9.57 ± 0.08 | 65.06 ± 0.11 | 363.9 ± 0.66"
+        },
+        "fat": {
+          "value": 2.17,
+          "unit": "g/100 g",
+          "sd": 0.04,
+          "quote": "C. cibarius | 2.17 ± 0.02 | 2.17 ± 0.04 | 21.03 ± 0.04 | 9.57 ± 0.08 | 65.06 ± 0.11 | 363.9 ± 0.66"
+        },
+        "protein": {
+          "value": 21.03,
+          "unit": "g/100 g",
+          "sd": 0.04,
+          "quote": "C. cibarius | 2.17 ± 0.02 | 2.17 ± 0.04 | 21.03 ± 0.04 | 9.57 ± 0.08 | 65.06 ± 0.11 | 363.9 ± 0.66"
+        },
+        "ash": {
+          "value": 9.57,
+          "unit": "g/100 g",
+          "sd": 0.08,
+          "quote": "C. cibarius | 2.17 ± 0.02 | 2.17 ± 0.04 | 21.03 ± 0.04 | 9.57 ± 0.08 | 65.06 ± 0.11 | 363.9 ± 0.66"
+        },
+        "carbohydrate": {
+          "value": 65.06,
+          "unit": "g/100 g",
+          "sd": 0.11,
+          "quote": "C. cibarius | 2.17 ± 0.02 | 2.17 ± 0.04 | 21.03 ± 0.04 | 9.57 ± 0.08 | 65.06 ± 0.11 | 363.9 ± 0.66"
+        },
+        "energy": {
+          "value": 363.9,
+          "unit": "kcal/100 g",
+          "sd": 0.66,
+          "quote": "C. cibarius | 2.17 ± 0.02 | 2.17 ± 0.04 | 21.03 ± 0.04 | 9.57 ± 0.08 | 65.06 ± 0.11 | 363.9 ± 0.66"
+        }
+      }
+    }
+  },
+  "facts": {
+    "fogarasi-2018/aroma-hexanal": {
+      "found": true,
+      "value": "Hexanal (green, grass, fat), 55.48 ± 0.29% of total peak area in dried C. cibarius, the largest volatile peak",
+      "record": {
+        "material": "fruiting_body",
+        "method": "HS-ITEX/GC-MS, relative peak area, tentative identification"
+      },
+      "quote": "Hexanal | Green, grass, fat | 8.45 ± 0.25 | 19.12 ± 0.31 | 55.48 ± 0.29 | 11.13 ± 0.03 | 5.04 ± 0.68",
+      "agrees": true
+    },
+    "fogarasi-2018/aroma-octenol": {
+      "found": true,
+      "value": "1-Octen-3-ol (mushroom), 1.36 ± 0.06% of total peak area in dried C. cibarius",
+      "record": {
+        "material": "fruiting_body",
+        "method": "HS-ITEX/GC-MS, relative peak area, tentative identification"
+      },
+      "quote": "1-Octen-3-ol | mushroom | n.d. | n.d. | 1.36 ± 0.06 | 4.87 ± 0.07 | n.d.",
+      "agrees": true
+    }
+  }
+}

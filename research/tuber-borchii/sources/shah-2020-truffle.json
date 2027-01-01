@@ -1,0 +1,49 @@
+{
+ "source": {
+  "id": "shah-2020-truffle",
+  "kind": "journal",
+  "authors": "Shah NN, Hokkanen S, Pastinen O, Eljamil A, Shamekh S",
+  "year": 2020,
+  "title": "A study on the fatty acid composition of lipids in truffles selected from Europe and Africa",
+  "venue": "3 Biotech 10(10):415",
+  "doi": "10.1007/s13205-020-02414-y",
+  "url": "https://doi.org/10.1007/s13205-020-02414-y",
+  "access": "full_text",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7471242/",
+  "funding": "No funding statement; the acknowledgements thank Juvatruf, Truffle Centre, Finland, for financial assistance"
+ },
+ "sets": [
+  {
+   "id": "shah-2020-truffle/fatty-acids",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 1, row T. borchii, column Fatty acid content",
+   "record": {
+    "strain_or_product": "Tuber borchii, mature truffles obtained from Italy; sum of the fatty acids found, not total fat",
+    "protein_method": "not applicable",
+    "nitrogen_factor": "not applicable"
+   },
+   "rows": [
+    {
+     "key": "fat",
+     "value": 37.43,
+     "sd": 2.48,
+     "unit": "mg/g",
+     "quote": "T. borchii | 37.43 ± 2.48c | 12.69 ± 0.89c | 44.81 ± 0.58b | 42.50 ± 1.48c"
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "rejected": [
+  {
+   "what": "Saturated, monounsaturated and polyunsaturated shares (12.69, 44.81 and 42.50%)",
+   "why": "Shares of the fatty acids, not amounts in the truffle; no field for them"
+  },
+  {
+   "what": "Rows for the four other truffles",
+   "why": "Other species"
+  }
+ ]
+}

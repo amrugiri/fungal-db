@@ -1,0 +1,180 @@
+{
+ "source": {
+  "id": "bakaytis-2021",
+  "kind": "journal",
+  "authors": "Bakaytis V.I., Golub O.V., Miller Yu.Yu.",
+  "year": 2021,
+  "title": "Fresh and processed wild Cantharellus cibarius L. growing in West Siberia: food value",
+  "venue": "Foods and Raw Materials 9(2): 234-243",
+  "doi": "10.21603/2308-4057-2021-2-234-243",
+  "url": "https://doi.org/10.21603/2308-4057-2021-2-234-243",
+  "access": "full_text",
+  "read_at": "https://naukaru.ru/temp/e59b1f7e4ad0c648d4002591aa2a46b9.pdf",
+  "funding": null
+ },
+ "sets": [
+  {
+   "id": "bakaytis-2021/boiled-5-min",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 3, column 5 min, row Total score; scale in \"Study objects and methods\"",
+   "record": {
+    "preparation": "boiled in salt water for 5 min",
+    "panel_size": "5 (printed only as n = 5)",
+    "panel_type": "not stated",
+    "scale_min": "not stated",
+    "scale_max": "100",
+    "scale_words": "90–100 excellent, 80–89 very good, 60–79 good, 40–59 fair, 39 or less poor",
+    "comparison_samples": "the same mushrooms boiled for 5, 10, 15 and 20 min"
+   },
+   "rows": [
+    {
+     "key": "total_score",
+     "value": 77.8,
+     "unit": "points",
+     "sd": 3.2,
+     "quote": "Total score 77.8 ± 3.2 69.2 ± 5.1 60.6 ± 3.5 45.4 ± 3.7"
+    }
+   ]
+  },
+  {
+   "id": "bakaytis-2021/boiled-10-min",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 3, column 10 min, row Total score; scale in \"Study objects and methods\"",
+   "record": {
+    "preparation": "boiled in salt water for 10 min",
+    "panel_size": "5 (printed only as n = 5)",
+    "panel_type": "not stated",
+    "scale_min": "not stated",
+    "scale_max": "100",
+    "scale_words": "90–100 excellent, 80–89 very good, 60–79 good, 40–59 fair, 39 or less poor",
+    "comparison_samples": "the same mushrooms boiled for 5, 10, 15 and 20 min"
+   },
+   "rows": [
+    {
+     "key": "total_score",
+     "value": 69.2,
+     "unit": "points",
+     "sd": 5.1,
+     "quote": "Total score 77.8 ± 3.2 69.2 ± 5.1 60.6 ± 3.5 45.4 ± 3.7"
+    }
+   ]
+  },
+  {
+   "id": "bakaytis-2021/boiled-15-min",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 3, column 15 min, row Total score; scale in \"Study objects and methods\"",
+   "record": {
+    "preparation": "boiled in salt water for 15 min",
+    "panel_size": "5 (printed only as n = 5)",
+    "panel_type": "not stated",
+    "scale_min": "not stated",
+    "scale_max": "100",
+    "scale_words": "90–100 excellent, 80–89 very good, 60–79 good, 40–59 fair, 39 or less poor",
+    "comparison_samples": "the same mushrooms boiled for 5, 10, 15 and 20 min"
+   },
+   "rows": [
+    {
+     "key": "total_score",
+     "value": 60.6,
+     "unit": "points",
+     "sd": 3.5,
+     "quote": "Total score 77.8 ± 3.2 69.2 ± 5.1 60.6 ± 3.5 45.4 ± 3.7"
+    }
+   ]
+  },
+  {
+   "id": "bakaytis-2021/boiled-20-min",
+   "kind": "sensory_panel",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 3, column 20 min, row Total score; scale in \"Study objects and methods\"",
+   "record": {
+    "preparation": "boiled in salt water for 20 min",
+    "panel_size": "5 (printed only as n = 5)",
+    "panel_type": "not stated",
+    "scale_min": "not stated",
+    "scale_max": "100",
+    "scale_words": "90–100 excellent, 80–89 very good, 60–79 good, 40–59 fair, 39 or less poor",
+    "comparison_samples": "the same mushrooms boiled for 5, 10, 15 and 20 min"
+   },
+   "rows": [
+    {
+     "key": "total_score",
+     "value": 45.4,
+     "unit": "points",
+     "sd": 3.7,
+     "quote": "Total score 77.8 ± 3.2 69.2 ± 5.1 60.6 ± 3.5 45.4 ± 3.7"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "bakaytis-2021/limiting",
+   "field": "limiting_amino_acid",
+   "value": "Tryptophan",
+   "record": {
+    "reference_pattern": "FAO/WHO scale; edition not stated",
+    "material": "fresh wild mushrooms, Novosibirsk region"
+   },
+   "quote": "Figure 2 shows that tryptophan proved to be the limiting amino acid, while methionine + cystine appeared to be predominant.",
+   "locator": "Results, p. 237"
+  },
+  {
+   "id": "bakaytis-2021/trypsin-inhibitor",
+   "field": "safety_note",
+   "value": "Fresh chanterelles held 0.44–0.67 mg/g of a trypsin inhibitor, which lowers the uptake of protein; none was detected in the canned samples",
+   "record": {
+    "material": "fresh and canned wild mushrooms, Novosibirsk region"
+   },
+   "quote": "The samples also demonstrated a trypsin inhibitor in the amount of 0.44–0.67 mg/g, which blocks the activity of enzymes in the digestive tract and also reduces the absorption of protein compounds. […] No trypsin-inhibiting activity was detected in the canned samples.",
+   "locator": "pp. 238 and 241"
+  },
+  {
+   "id": "bakaytis-2021/texture",
+   "field": "texture_note",
+   "value": "Boiled for more than 15 minutes, chanterelles turned rubbery and brown",
+   "record": {
+    "material": "fresh wild mushrooms boiled in salt water",
+    "how_judged": "sensory scoring, n = 5"
+   },
+   "quote": "When the boiling time exceeded 15 min, the mushrooms developed atypical rubbery consistency, smell, and browning.",
+   "locator": "p. 239"
+  },
+  {
+   "id": "bakaytis-2021/raw-taste",
+   "field": "flavour",
+   "value": "Raw, it has a sharp taste that disappears after boiling",
+   "record": {
+    "material": "fresh and boiled mushrooms",
+    "how_judged": "identification criteria used by the authors; no panel described"
+   },
+   "quote": "fresh mushrooms have a sharp taste that disappears after boiling",
+   "locator": "Figure 1, Flesh"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Nutrients: protein 3.6%, carbohydrate 3.9%, lipids 0.7%, ash 1.2%",
+   "why": "The paper never prints whether these are fresh or dry, protein was measured with a dye, and the text also gives 3.6 g of lipids."
+  },
+  {
+   "what": "Table 4, amino acids in μg/g, fresh and boiled",
+   "why": "No dry or fresh basis is printed, isoleucine is listed twice and leucine is missing, and the total of 2023.8 μg/g is far too small to be all the protein."
+  },
+  {
+   "what": "Amino acid scores from 107% to 147%",
+   "why": "The score of the limiting amino acid, tryptophan, is shown only in a graph, so the lowest score is not printed."
+  },
+  {
+   "what": "Shelf life at 0–2 °C",
+   "why": "The abstract says 5 days and the results say 25 days."
+  }
+ ]
+}

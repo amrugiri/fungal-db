@@ -1,0 +1,70 @@
+{
+  "reader": "second reader, blind (Claude agent)",
+  "read_at": "https://api.gbif.org/v1/species/2549668",
+  "sets": {},
+  "facts": {
+    "gbif-2549668/name": {
+      "found": true,
+      "value": "Ganoderma sichuanense J.D.Zhao & X.Q.Zhang, status accepted",
+      "record": {
+        "authority": "J.D.Zhao & X.Q.Zhang"
+      },
+      "quote": "\"scientificName\":\"Ganoderma sichuanense J.D.Zhao & X.Q.Zhang\" … \"taxonomicStatus\":\"ACCEPTED\"",
+      "agrees": true
+    },
+    "gbif-2549668/kingdom": {
+      "found": true,
+      "value": "Fungi",
+      "record": {
+        "rank": "kingdom"
+      },
+      "quote": "\"kingdom\":\"Fungi\"",
+      "agrees": true
+    },
+    "gbif-2549668/phylum": {
+      "found": true,
+      "value": "Basidiomycota",
+      "record": {
+        "rank": "phylum"
+      },
+      "quote": "\"phylum\":\"Basidiomycota\"",
+      "agrees": true
+    },
+    "gbif-2549668/class": {
+      "found": true,
+      "value": "Agaricomycetes",
+      "record": {
+        "rank": "class"
+      },
+      "quote": "\"class\":\"Agaricomycetes\"",
+      "agrees": true
+    },
+    "gbif-2549668/order": {
+      "found": true,
+      "value": "Polyporales",
+      "record": {
+        "rank": "order"
+      },
+      "quote": "\"order\":\"Polyporales\"",
+      "agrees": true
+    },
+    "gbif-2549668/family": {
+      "found": true,
+      "value": "Polyporaceae",
+      "record": {
+        "rank": "family"
+      },
+      "quote": "\"family\":\"Polyporaceae\"",
+      "agrees": true
+    },
+    "gbif-2549668/genus": {
+      "found": true,
+      "value": "Ganoderma",
+      "record": {
+        "rank": "genus"
+      },
+      "quote": "\"genus\":\"Ganoderma\"",
+      "agrees": true
+    }
+  }
+}

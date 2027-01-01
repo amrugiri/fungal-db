@@ -1,0 +1,598 @@
+{
+ "source": {
+  "id": "yan-2019-lingzhi",
+  "kind": "journal",
+  "authors": "Yan Z, Hao L, Zhang L, Kang C, Ma T, Cui Y, Zheng Z (闫征, 郝利民, 张黎明, 康彩彩, 马天娇, 崔燕, 郑志强)",
+  "year": 2019,
+  "title": "3 种不同产地灵芝子实体主要化学成分比较 (Comparison of the main chemical components of lingzhi fruiting bodies from three places)",
+  "venue": "食品科学 (Food Science) 40(6):240",
+  "doi": "10.7506/spkx1002-6630-20180620-396",
+  "url": "https://www.spkx.net.cn/CN/10.7506/spkx1002-6630-20180620-396",
+  "access": "full_text",
+  "read_at": "https://www.spkx.net.cn/fileup/HTML/2019-40-6-035.shtml",
+  "funding": "National Key R&D Program of China (2017YFD0400505-1); military research projects (AX110C002, BX115C007); Beijing Municipal Education Commission (KM201710858002)"
+ },
+ "sets": [
+  {
+   "id": "yan-2019-lingzhi/composition-anhui-1",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 1, column 1; title of the table",
+   "record": {
+    "strain_or_product": "Anhui No. 1 (安徽1号), farmed in Jinzhai, Anhui, China",
+    "protein_method": "Kjeldahl",
+    "nitrogen_factor": "6.25"
+   },
+   "rows": [
+    {
+     "key": "energy",
+     "value": 1299.0,
+     "unit": "kJ/100 g",
+     "sd": 1.3,
+     "quote": "能量/（kJ/100 g） 1 299.00±1.30 1 260.00±1.11 1 210.00±1.14"
+    },
+    {
+     "key": "protein",
+     "value": 7.78,
+     "unit": "%",
+     "sd": 0.09,
+     "quote": "粗蛋白质量分数/% 7.78±0.09 4.98±0.10 7.19±0.07"
+    },
+    {
+     "key": "fat",
+     "value": 1.8,
+     "unit": "%",
+     "sd": 0.15,
+     "quote": "粗脂肪质量分数/% 1.80±0.15 2.50±0.13 1.40±0.10"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 48.3,
+     "unit": "%",
+     "sd": 0.1,
+     "quote": "碳水化合物质量分数/% 48.30±0.10 44.50±0.09 40.80±0.13"
+    },
+    {
+     "key": "fibre",
+     "value": 34.9,
+     "unit": "%",
+     "sd": 0.54,
+     "quote": "粗纤维质量分数/% 34.90±0.54 40.80±0.46 42.80±0.56"
+    },
+    {
+     "key": "ash",
+     "value": 1.3,
+     "unit": "%",
+     "sd": 0.33,
+     "quote": "灰分质量分数/% 1.30±0.33 1.30±0.34 1.50±0.43"
+    },
+    {
+     "key": "moisture",
+     "value": 5.97,
+     "unit": "%",
+     "sd": 0.14,
+     "quote": "水分质量分数/% 5.97±0.14 5.97±0.13 6.36±0.11"
+    }
+   ]
+  },
+  {
+   "id": "yan-2019-lingzhi/composition-jilin-1",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 1, column 2; title of the table",
+   "record": {
+    "strain_or_product": "Jilin No. 1 (吉林1号), farmed in Tonghua, Jilin, China",
+    "protein_method": "Kjeldahl",
+    "nitrogen_factor": "6.25"
+   },
+   "rows": [
+    {
+     "key": "energy",
+     "value": 1260.0,
+     "unit": "kJ/100 g",
+     "sd": 1.11,
+     "quote": "能量/（kJ/100 g） 1 299.00±1.30 1 260.00±1.11 1 210.00±1.14"
+    },
+    {
+     "key": "protein",
+     "value": 4.98,
+     "unit": "%",
+     "sd": 0.1,
+     "quote": "粗蛋白质量分数/% 7.78±0.09 4.98±0.10 7.19±0.07"
+    },
+    {
+     "key": "fat",
+     "value": 2.5,
+     "unit": "%",
+     "sd": 0.13,
+     "quote": "粗脂肪质量分数/% 1.80±0.15 2.50±0.13 1.40±0.10"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 44.5,
+     "unit": "%",
+     "sd": 0.09,
+     "quote": "碳水化合物质量分数/% 48.30±0.10 44.50±0.09 40.80±0.13"
+    },
+    {
+     "key": "fibre",
+     "value": 40.8,
+     "unit": "%",
+     "sd": 0.46,
+     "quote": "粗纤维质量分数/% 34.90±0.54 40.80±0.46 42.80±0.56"
+    },
+    {
+     "key": "ash",
+     "value": 1.3,
+     "unit": "%",
+     "sd": 0.34,
+     "quote": "灰分质量分数/% 1.30±0.33 1.30±0.34 1.50±0.43"
+    },
+    {
+     "key": "moisture",
+     "value": 5.97,
+     "unit": "%",
+     "sd": 0.13,
+     "quote": "水分质量分数/% 5.97±0.14 5.97±0.13 6.36±0.11"
+    }
+   ]
+  },
+  {
+   "id": "yan-2019-lingzhi/composition-jilin-2",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 1, column 3; title of the table",
+   "record": {
+    "strain_or_product": "Jilin No. 2 (吉林2号), farmed in Jiaohe, Jilin, China",
+    "protein_method": "Kjeldahl",
+    "nitrogen_factor": "6.25"
+   },
+   "rows": [
+    {
+     "key": "energy",
+     "value": 1210.0,
+     "unit": "kJ/100 g",
+     "sd": 1.14,
+     "quote": "能量/（kJ/100 g） 1 299.00±1.30 1 260.00±1.11 1 210.00±1.14"
+    },
+    {
+     "key": "protein",
+     "value": 7.19,
+     "unit": "%",
+     "sd": 0.07,
+     "quote": "粗蛋白质量分数/% 7.78±0.09 4.98±0.10 7.19±0.07"
+    },
+    {
+     "key": "fat",
+     "value": 1.4,
+     "unit": "%",
+     "sd": 0.1,
+     "quote": "粗脂肪质量分数/% 1.80±0.15 2.50±0.13 1.40±0.10"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 40.8,
+     "unit": "%",
+     "sd": 0.13,
+     "quote": "碳水化合物质量分数/% 48.30±0.10 44.50±0.09 40.80±0.13"
+    },
+    {
+     "key": "fibre",
+     "value": 42.8,
+     "unit": "%",
+     "sd": 0.56,
+     "quote": "粗纤维质量分数/% 34.90±0.54 40.80±0.46 42.80±0.56"
+    },
+    {
+     "key": "ash",
+     "value": 1.5,
+     "unit": "%",
+     "sd": 0.43,
+     "quote": "灰分质量分数/% 1.30±0.33 1.30±0.34 1.50±0.43"
+    },
+    {
+     "key": "moisture",
+     "value": 6.36,
+     "unit": "%",
+     "sd": 0.11,
+     "quote": "水分质量分数/% 5.97±0.14 5.97±0.13 6.36±0.11"
+    }
+   ]
+  },
+  {
+   "id": "yan-2019-lingzhi/amino-acids-anhui-1",
+   "kind": "amino_acids",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 2, column 1; section 1.1; title of Table 1",
+   "record": {
+    "strain_or_product": "Anhui No. 1 (安徽1号), farmed in Jinzhai, Anhui, China",
+    "hydrolysis_method": "6 mol/L HCl, 110 °C, 22 h"
+   },
+   "rows": [
+    {
+     "key": "lysine",
+     "value": 2.12,
+     "unit": "g/kg",
+     "quote": "赖氨酸* 2.12 0.56 2.10"
+    },
+    {
+     "key": "phenylalanine",
+     "value": 2.15,
+     "unit": "g/kg",
+     "quote": "苯丙氨酸* 2.15 0.93 2.04"
+    },
+    {
+     "key": "methionine",
+     "value": 0.82,
+     "unit": "g/kg",
+     "quote": "蛋氨酸* 0.82 0.19 0.64"
+    },
+    {
+     "key": "threonine",
+     "value": 2.12,
+     "unit": "g/kg",
+     "quote": "苏氨酸* 2.12 1.03 1.95"
+    },
+    {
+     "key": "isoleucine",
+     "value": 2.25,
+     "unit": "g/kg",
+     "quote": "异亮氨酸* 2.25 0.94 1.91"
+    },
+    {
+     "key": "leucine",
+     "value": 4.2,
+     "unit": "g/kg",
+     "quote": "亮氨酸* 4.20 1.67 3.83"
+    },
+    {
+     "key": "valine",
+     "value": 3.4,
+     "unit": "g/kg",
+     "quote": "缬氨酸* 3.40 1.45 2.87"
+    },
+    {
+     "key": "aspartic_acid",
+     "value": 6.35,
+     "unit": "g/kg",
+     "quote": "天冬氨酸 6.35 2.87 5.53"
+    },
+    {
+     "key": "serine",
+     "value": 0.71,
+     "unit": "g/kg",
+     "quote": "丝氨酸 0.71 0.37 0.83"
+    },
+    {
+     "key": "glutamic_acid",
+     "value": 6.76,
+     "unit": "g/kg",
+     "quote": "谷氨酸 6.76 2.37 6.57"
+    },
+    {
+     "key": "glycine",
+     "value": 3.71,
+     "unit": "g/kg",
+     "quote": "甘氨酸 3.71 1.56 3.19"
+    },
+    {
+     "key": "alanine",
+     "value": 3.65,
+     "unit": "g/kg",
+     "quote": "丙氨酸 3.65 1.51 3.29"
+    },
+    {
+     "key": "cysteine",
+     "value": 0.91,
+     "unit": "g/kg",
+     "quote": "胱氨酸 0.91 0.67 0.83"
+    },
+    {
+     "key": "tyrosine",
+     "value": 1.25,
+     "unit": "g/kg",
+     "quote": "酪氨酸 1.25 0.89 1.31"
+    },
+    {
+     "key": "histidine",
+     "value": 1.12,
+     "unit": "g/kg",
+     "quote": "组氨酸 1.12 0.53 1.05"
+    },
+    {
+     "key": "arginine",
+     "value": 2.32,
+     "unit": "g/kg",
+     "quote": "精氨酸 2.32 0.52 1.51"
+    },
+    {
+     "key": "proline",
+     "value": 2.51,
+     "unit": "g/kg",
+     "quote": "脯氨酸 2.51 1.10 2.27"
+    },
+    {
+     "key": "total_essential",
+     "value": 17.06,
+     "unit": "g/kg",
+     "quote": "必需氨基酸总量 17.06 6.77 15.34"
+    },
+    {
+     "key": "total",
+     "value": 46.35,
+     "unit": "g/kg",
+     "quote": "氨基酸总量 46.35 19.16 41.72"
+    }
+   ]
+  },
+  {
+   "id": "yan-2019-lingzhi/amino-acids-jilin-1",
+   "kind": "amino_acids",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 2, column 2; section 1.1; title of Table 1",
+   "record": {
+    "strain_or_product": "Jilin No. 1 (吉林1号), farmed in Tonghua, Jilin, China",
+    "hydrolysis_method": "6 mol/L HCl, 110 °C, 22 h"
+   },
+   "rows": [
+    {
+     "key": "lysine",
+     "value": 0.56,
+     "unit": "g/kg",
+     "quote": "赖氨酸* 2.12 0.56 2.10"
+    },
+    {
+     "key": "phenylalanine",
+     "value": 0.93,
+     "unit": "g/kg",
+     "quote": "苯丙氨酸* 2.15 0.93 2.04"
+    },
+    {
+     "key": "methionine",
+     "value": 0.19,
+     "unit": "g/kg",
+     "quote": "蛋氨酸* 0.82 0.19 0.64"
+    },
+    {
+     "key": "threonine",
+     "value": 1.03,
+     "unit": "g/kg",
+     "quote": "苏氨酸* 2.12 1.03 1.95"
+    },
+    {
+     "key": "isoleucine",
+     "value": 0.94,
+     "unit": "g/kg",
+     "quote": "异亮氨酸* 2.25 0.94 1.91"
+    },
+    {
+     "key": "leucine",
+     "value": 1.67,
+     "unit": "g/kg",
+     "quote": "亮氨酸* 4.20 1.67 3.83"
+    },
+    {
+     "key": "valine",
+     "value": 1.45,
+     "unit": "g/kg",
+     "quote": "缬氨酸* 3.40 1.45 2.87"
+    },
+    {
+     "key": "aspartic_acid",
+     "value": 2.87,
+     "unit": "g/kg",
+     "quote": "天冬氨酸 6.35 2.87 5.53"
+    },
+    {
+     "key": "serine",
+     "value": 0.37,
+     "unit": "g/kg",
+     "quote": "丝氨酸 0.71 0.37 0.83"
+    },
+    {
+     "key": "glutamic_acid",
+     "value": 2.37,
+     "unit": "g/kg",
+     "quote": "谷氨酸 6.76 2.37 6.57"
+    },
+    {
+     "key": "glycine",
+     "value": 1.56,
+     "unit": "g/kg",
+     "quote": "甘氨酸 3.71 1.56 3.19"
+    },
+    {
+     "key": "alanine",
+     "value": 1.51,
+     "unit": "g/kg",
+     "quote": "丙氨酸 3.65 1.51 3.29"
+    },
+    {
+     "key": "cysteine",
+     "value": 0.67,
+     "unit": "g/kg",
+     "quote": "胱氨酸 0.91 0.67 0.83"
+    },
+    {
+     "key": "tyrosine",
+     "value": 0.89,
+     "unit": "g/kg",
+     "quote": "酪氨酸 1.25 0.89 1.31"
+    },
+    {
+     "key": "histidine",
+     "value": 0.53,
+     "unit": "g/kg",
+     "quote": "组氨酸 1.12 0.53 1.05"
+    },
+    {
+     "key": "arginine",
+     "value": 0.52,
+     "unit": "g/kg",
+     "quote": "精氨酸 2.32 0.52 1.51"
+    },
+    {
+     "key": "proline",
+     "value": 1.1,
+     "unit": "g/kg",
+     "quote": "脯氨酸 2.51 1.10 2.27"
+    },
+    {
+     "key": "total_essential",
+     "value": 6.77,
+     "unit": "g/kg",
+     "quote": "必需氨基酸总量 17.06 6.77 15.34"
+    },
+    {
+     "key": "total",
+     "value": 19.16,
+     "unit": "g/kg",
+     "quote": "氨基酸总量 46.35 19.16 41.72"
+    }
+   ]
+  },
+  {
+   "id": "yan-2019-lingzhi/amino-acids-jilin-2",
+   "kind": "amino_acids",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 2, column 3; section 1.1; title of Table 1",
+   "record": {
+    "strain_or_product": "Jilin No. 2 (吉林2号), farmed in Jiaohe, Jilin, China",
+    "hydrolysis_method": "6 mol/L HCl, 110 °C, 22 h"
+   },
+   "rows": [
+    {
+     "key": "lysine",
+     "value": 2.1,
+     "unit": "g/kg",
+     "quote": "赖氨酸* 2.12 0.56 2.10"
+    },
+    {
+     "key": "phenylalanine",
+     "value": 2.04,
+     "unit": "g/kg",
+     "quote": "苯丙氨酸* 2.15 0.93 2.04"
+    },
+    {
+     "key": "methionine",
+     "value": 0.64,
+     "unit": "g/kg",
+     "quote": "蛋氨酸* 0.82 0.19 0.64"
+    },
+    {
+     "key": "threonine",
+     "value": 1.95,
+     "unit": "g/kg",
+     "quote": "苏氨酸* 2.12 1.03 1.95"
+    },
+    {
+     "key": "isoleucine",
+     "value": 1.91,
+     "unit": "g/kg",
+     "quote": "异亮氨酸* 2.25 0.94 1.91"
+    },
+    {
+     "key": "leucine",
+     "value": 3.83,
+     "unit": "g/kg",
+     "quote": "亮氨酸* 4.20 1.67 3.83"
+    },
+    {
+     "key": "valine",
+     "value": 2.87,
+     "unit": "g/kg",
+     "quote": "缬氨酸* 3.40 1.45 2.87"
+    },
+    {
+     "key": "aspartic_acid",
+     "value": 5.53,
+     "unit": "g/kg",
+     "quote": "天冬氨酸 6.35 2.87 5.53"
+    },
+    {
+     "key": "serine",
+     "value": 0.83,
+     "unit": "g/kg",
+     "quote": "丝氨酸 0.71 0.37 0.83"
+    },
+    {
+     "key": "glutamic_acid",
+     "value": 6.57,
+     "unit": "g/kg",
+     "quote": "谷氨酸 6.76 2.37 6.57"
+    },
+    {
+     "key": "glycine",
+     "value": 3.19,
+     "unit": "g/kg",
+     "quote": "甘氨酸 3.71 1.56 3.19"
+    },
+    {
+     "key": "alanine",
+     "value": 3.29,
+     "unit": "g/kg",
+     "quote": "丙氨酸 3.65 1.51 3.29"
+    },
+    {
+     "key": "cysteine",
+     "value": 0.83,
+     "unit": "g/kg",
+     "quote": "胱氨酸 0.91 0.67 0.83"
+    },
+    {
+     "key": "tyrosine",
+     "value": 1.31,
+     "unit": "g/kg",
+     "quote": "酪氨酸 1.25 0.89 1.31"
+    },
+    {
+     "key": "histidine",
+     "value": 1.05,
+     "unit": "g/kg",
+     "quote": "组氨酸 1.12 0.53 1.05"
+    },
+    {
+     "key": "arginine",
+     "value": 1.51,
+     "unit": "g/kg",
+     "quote": "精氨酸 2.32 0.52 1.51"
+    },
+    {
+     "key": "proline",
+     "value": 2.27,
+     "unit": "g/kg",
+     "quote": "脯氨酸 2.51 1.10 2.27"
+    },
+    {
+     "key": "total_essential",
+     "value": 15.34,
+     "unit": "g/kg",
+     "quote": "必需氨基酸总量 17.06 6.77 15.34"
+    },
+    {
+     "key": "total",
+     "value": 41.72,
+     "unit": "g/kg",
+     "quote": "氨基酸总量 46.35 19.16 41.72"
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "rejected": [
+  {
+   "what": "Table 6, minerals",
+   "why": "No basis is printed, and several printed errors cannot be right (calcium 2 251.53±0.05 mg/kg beside iron 377.05±77.0 and chromium 0.90±0.90)"
+  },
+  {
+   "what": "Table 2, essential amino acids as a share of the total",
+   "why": "A ratio, which has no field"
+  }
+ ]
+}

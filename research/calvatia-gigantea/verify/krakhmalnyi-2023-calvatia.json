@@ -1,0 +1,55 @@
+{
+  "reader": "verifier, last reading, 2027-01-01",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10608593/fullTextXML",
+  "sets": {},
+  "facts": {
+    "krakhmalnyi-2023-calvatia/name": {
+      "found": true,
+      "value": "Calvatia gigantea (Batsch) Lloyd",
+      "quote": "Calvatia gigantea (Batsch) Lloyd, Mycol. Writ. 1(16): 166 (1904)",
+      "record": {
+        "authority": "(Batsch) Lloyd"
+      },
+      "agrees": true
+    },
+    "krakhmalnyi-2023-calvatia/langermannia": {
+      "found": true,
+      "value": "Langermannia gigantea (Batsch) Rostk. is listed as a synonym",
+      "quote": "Langermannia gigantea (Batsch) Rostk., in Sturm, Deutschl. Fl., (Pilze Deutschl. 5–18) 3: 23 (1839)",
+      "agrees": true
+    },
+    "krakhmalnyi-2023-calvatia/lycoperdon": {
+      "found": true,
+      "value": "Lycoperdon giganteum Batsch is the basionym",
+      "quote": "Basionym: Lycoperdon giganteum Batsch, Elench. fung., cont. prim. (Halle): 237 (1786)",
+      "agrees": true
+    },
+    "krakhmalnyi-2023-calvatia/clade": {
+      "found": true,
+      "value": "In the family tree of Lycoperdaceae, C. gigantea falls in Clade D with other members of the genus Calvatia; within it, in subclade D2 with C. bicolor",
+      "quote": "Clade D accommodated members of the genus Calvatia, including C. gigantea (= Langermannia gigantea).",
+      "record": {
+        "rank": "genus (Calvatia), within the family Lycoperdaceae"
+      },
+      "agrees": true
+    },
+    "krakhmalnyi-2023-calvatia/family": {
+      "found": true,
+      "value": "It is the largest representative of the family Lycoperdaceae; specimens exceeding 20 kg are mentioned, citing Pegler et al.",
+      "quote": "It is the largest representative of the family Lycoperdaceae. Pegler et al. mentioned specimens exceeding 20 kg in weight [5].",
+      "record": {
+        "structure": "whole fruiting body (gasterocarp)"
+      },
+      "agrees": true
+    },
+    "krakhmalnyi-2023-calvatia/look": {
+      "found": true,
+      "value": "Easily recognizable by its large size, ball-like appearance and rudimentary subgleba",
+      "quote": "The species is easily recognizable due to its large size, ball-like appearance and rudimentary subgleba.",
+      "record": {
+        "structure": "whole fruiting body (gasterocarp) and subgleba"
+      },
+      "agrees": true
+    }
+  }
+}

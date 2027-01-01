@@ -1,0 +1,70 @@
+{
+  "reader": "blind second reader; facts re-read in the last reading, 2027-01-01",
+  "read_at": "https://api.gbif.org/v1/species/5258463",
+  "sets": {},
+  "facts": {
+    "gbif-5258463/name": {
+      "found": true,
+      "value": "Tuber borchii Vittad.",
+      "quote": "\"scientificName\":\"Tuber borchii Vittad.\" … \"taxonomicStatus\":\"ACCEPTED\"",
+      "record": {
+        "authority": "Vittad."
+      },
+      "agrees": true
+    },
+    "gbif-5258463/kingdom": {
+      "found": true,
+      "value": "Fungi",
+      "quote": "\"kingdom\":\"Fungi\"",
+      "record": {
+        "rank": "kingdom"
+      },
+      "agrees": true
+    },
+    "gbif-5258463/phylum": {
+      "found": true,
+      "value": "Ascomycota",
+      "quote": "\"phylum\":\"Ascomycota\"",
+      "record": {
+        "rank": "phylum"
+      },
+      "agrees": true
+    },
+    "gbif-5258463/order": {
+      "found": true,
+      "value": "Pezizales",
+      "quote": "\"order\":\"Pezizales\"",
+      "record": {
+        "rank": "order"
+      },
+      "agrees": true
+    },
+    "gbif-5258463/family": {
+      "found": true,
+      "value": "Tuberaceae",
+      "quote": "\"family\":\"Tuberaceae\"",
+      "record": {
+        "rank": "family"
+      },
+      "agrees": true
+    },
+    "gbif-5258463/genus": {
+      "found": true,
+      "value": "Tuber",
+      "quote": "\"genus\":\"Tuber\"",
+      "record": {
+        "rank": "genus"
+      },
+      "agrees": true
+    },
+    "gbif-5258463/class": {
+      "found": true,
+      "value": "Pezizomycetes",
+      "quote": "\"class\":\"Pezizomycetes\"",
+      "record": {
+        "rank": "class"
+      },
+      "agrees": true
+    }
+  }
+}

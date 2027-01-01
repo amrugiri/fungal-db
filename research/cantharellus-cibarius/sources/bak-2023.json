@@ -1,0 +1,81 @@
+{
+ "source": {
+  "id": "bak-2023",
+  "kind": "journal",
+  "authors": "Bak K.H., Bauer S., Rattner J., Wagner M., Ludewig M.",
+  "year": 2023,
+  "title": "Nutritional properties, microbial and sensory quality, and formation of biogenic amines in wild-grown mushrooms (Cantharellus cibarius & Boletus edulis) from Austrian local markets",
+  "venue": "Food Chemistry Advances 2: 100193",
+  "doi": "10.1016/j.focha.2023.100193",
+  "url": "https://doi.org/10.1016/j.focha.2023.100193",
+  "access": "full_text",
+  "read_at": "https://phaidra.vetmeduni.ac.at/api/object/o:2899/download",
+  "funding": "City of Vienna, program \"Hochschuljubiläumsstiftung\" (grant H-293585/2019)"
+ },
+ "sets": [
+  {
+   "id": "bak-2023/market-dry",
+   "kind": "composition",
+   "material": "fruiting_body",
+   "basis": "dry_weight",
+   "locator": "Table 2, row Chanterelle; method in section 2.4",
+   "record": {
+    "strain_or_product": "41 samples of fresh chanterelles bought in Austria, 2020",
+    "protein_method": "Kjeldahl nitrogen minus chitin nitrogen",
+    "nitrogen_factor": "6.25, after subtracting the nitrogen in chitin"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 16.7,
+     "unit": "g/100 g",
+     "sd": 1.8,
+     "quote": "Chanterelle ( Cantharellus cibarius ) 41 10.1 ± 0.8 (7.7–11.9) 16.7 ± 1.8 (13.8–21.4) 0.5 ± 0.6 (0.0–3.0) 12.0 ± 1.4 (8.6–15.3)"
+    },
+    {
+     "key": "chitin",
+     "value": 10.1,
+     "unit": "g/100 g",
+     "sd": 0.8,
+     "quote": "Chanterelle ( Cantharellus cibarius ) 41 10.1 ± 0.8 (7.7–11.9) 16.7 ± 1.8 (13.8–21.4) 0.5 ± 0.6 (0.0–3.0) 12.0 ± 1.4 (8.6–15.3)"
+    },
+    {
+     "key": "fat",
+     "value": 0.5,
+     "unit": "g/100 g",
+     "sd": 0.6,
+     "quote": "Chanterelle ( Cantharellus cibarius ) 41 10.1 ± 0.8 (7.7–11.9) 16.7 ± 1.8 (13.8–21.4) 0.5 ± 0.6 (0.0–3.0) 12.0 ± 1.4 (8.6–15.3)"
+    },
+    {
+     "key": "ash",
+     "value": 12.0,
+     "unit": "g/100 g",
+     "sd": 1.4,
+     "quote": "Chanterelle ( Cantharellus cibarius ) 41 10.1 ± 0.8 (7.7–11.9) 16.7 ± 1.8 (13.8–21.4) 0.5 ± 0.6 (0.0–3.0) 12.0 ± 1.4 (8.6–15.3)"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "bak-2023/microbes",
+   "field": "safety_note",
+   "value": "All 41 fresh market samples held more bacteria than the laboratory’s own limit for fresh products; no Salmonella or Listeria was found",
+   "record": {
+    "material": "fresh chanterelles bought in Austria"
+   },
+   "quote": "In our study, in all chanterelle samples (100%) and only in 17.5% of porcini mushrooms, the values of AMC exceeded the limit of 6.5 log cfu/g ( Table 1 ). […] Salmonella spp., L. monocytogenes , and Listeria spp. were not detected in any mushroom samples ( n = 81).",
+   "locator": "Section 3.1, p. 4"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Energy, 140 kJ/100 g fresh matter",
+   "why": "Calculated by the authors by counting fibre and chitin as digestible carbohydrate."
+  },
+  {
+   "what": "Sensory quality score, 3.4 of 5",
+   "why": "Scores freshness and damage at the market, not taste or texture of the food."
+  }
+ ]
+}

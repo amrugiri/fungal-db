@@ -30,7 +30,7 @@ export function Evidence({ children }: { children: React.ReactNode }) {
             <div className="flex items-start justify-between gap-4"><p className="font-medium">{e.what}</p><button type="button" className="hit -my-2 -mr-1" onClick={close} autoFocus>Close</button></div>
             <blockquote className="border-l-2 border-[var(--acc)] pl-3 text-[0.95em] leading-6">{e.quote}</blockquote>
             <p className="leading-5"><a className="lk" href={link(src)} target="_blank" rel="noreferrer">{cite(src)}</a>. {src.title}.{src.venue ? ` ${src.venue}.` : ""} {e.locator ? <span className="mut">{e.locator}.</span> : null}</p>
-            {e.record && Object.keys(e.record).length ? <dl className="grid grid-cols-[auto_1fr] gap-x-3 gap-y-1 text-[0.86em] leading-5">{e.basis ? <><dt className="mut">Basis</dt><dd>{e.basis}</dd></> : null}{Object.entries(e.record).filter(([k]) => !/^scale_m/.test(k)).map(([k, v]) => <div key={k} className="contents"><dt className="mut">{label(k)}</dt><dd>{String(v)}</dd></div>)}</dl> : null}
+            {e.record && Object.keys(e.record).length ? <dl className="grid grid-cols-[auto_1fr] gap-x-3 gap-y-1 text-[0.86em] leading-5">{e.basis ? <><dt className="mut">Basis</dt><dd>{e.basis}</dd></> : null}{Object.entries(e.record).filter(([k]) => !/^(scale_m|counts$)/.test(k)).map(([k, v]) => <div key={k} className="contents"><dt className="mut">{label(k)}</dt><dd>{String(v)}</dd></div>)}</dl> : null}
             {KIND[src.kind] || src.funding ? <p className="mut text-[0.86em]">{[KIND[src.kind], src.funding && src.funding !== "not stated" && !e.record?.funding ? `Funding: ${src.funding}` : ""].filter(Boolean).join(" ")}</p> : null}
           </div>
         ) : null}

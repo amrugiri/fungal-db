@@ -1,0 +1,97 @@
+{
+ "source": {
+  "id": "gbif-matsutake-2027",
+  "kind": "taxonomy_db",
+  "authors": "GBIF Secretariat",
+  "year": 2023,
+  "title": "Tricholoma matsutake (S.Ito & S.Imai) Singer, GBIF Backbone Taxonomy",
+  "venue": "GBIF species record 5241820, interpreted 2023-08-22",
+  "doi": null,
+  "url": "https://www.gbif.org/species/5241820",
+  "access": "full_text",
+  "read_at": "https://api.gbif.org/v1/species/5241820",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "gbif-matsutake-2027/name",
+   "field": "accepted_name",
+   "value": "Tricholoma matsutake (S.Ito & S.Imai) Singer",
+   "record": {
+    "authority": "(S.Ito & S.Imai) Singer, published in Annls Mycol. 41(1/3): 77 (1943)"
+   },
+   "quote": "\"scientificName\":\"Tricholoma matsutake (S.Ito & S.Imai) Singer\" … \"authorship\":\"(S.Ito & S.Imai) Singer\" … \"taxonomicStatus\":\"ACCEPTED\" … \"publishedIn\":\"(1943). Annls Mycol. 41(1/3): 77.\"",
+   "locator": "Fields scientificName, authorship, taxonomicStatus and publishedIn"
+  },
+  {
+   "id": "gbif-matsutake-2027/common-name",
+   "field": "common_name",
+   "value": "Matsutake",
+   "record": {},
+   "quote": "\"vernacularName\":\"Matsutake\"",
+   "locator": "Field vernacularName"
+  },
+  {
+   "id": "gbif-matsutake-2027/kingdom",
+   "field": "lineage",
+   "value": "Fungi",
+   "record": {
+    "rank": "kingdom"
+   },
+   "quote": "\"kingdom\":\"Fungi\"",
+   "locator": "Field kingdom"
+  },
+  {
+   "id": "gbif-matsutake-2027/phylum",
+   "field": "lineage",
+   "value": "Basidiomycota",
+   "record": {
+    "rank": "phylum"
+   },
+   "quote": "\"phylum\":\"Basidiomycota\"",
+   "locator": "Field phylum"
+  },
+  {
+   "id": "gbif-matsutake-2027/class",
+   "field": "lineage",
+   "value": "Agaricomycetes",
+   "record": {
+    "rank": "class"
+   },
+   "quote": "\"class\":\"Agaricomycetes\"",
+   "locator": "Field class"
+  },
+  {
+   "id": "gbif-matsutake-2027/order",
+   "field": "lineage",
+   "value": "Agaricales",
+   "record": {
+    "rank": "order"
+   },
+   "quote": "\"order\":\"Agaricales\"",
+   "locator": "Field order"
+  },
+  {
+   "id": "gbif-matsutake-2027/family",
+   "field": "lineage",
+   "value": "Tricholomataceae",
+   "record": {
+    "rank": "family"
+   },
+   "quote": "\"family\":\"Tricholomataceae\"",
+   "locator": "Field family"
+  },
+  {
+   "id": "gbif-matsutake-2027/genus",
+   "field": "lineage",
+   "value": "Tricholoma",
+   "record": {
+    "rank": "genus"
+   },
+   "quote": "\"genus\":\"Tricholoma\"",
+   "locator": "Field genus"
+  }
+ ],
+ "rejected": []
+}

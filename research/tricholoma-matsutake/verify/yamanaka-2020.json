@@ -1,0 +1,25 @@
+{
+  "reader": "second reader, blind (Claude agent); last reading of facts on 2027-01-01, not blind (Claude agent)",
+  "read_at": "https://www.jstage.jst.go.jp/article/mycosci/61/2/61_MYC61049/_pdf/-char/en",
+  "sets": {},
+  "facts": {
+    "yamanaka-2020/wild-only": {
+      "found": true,
+      "value": "Cultivation has been mostly unsuccessful, so demand is met by harvesting fruiting bodies that occur naturally in forests of conifers, mainly Pinus densiflora (Japanese red pine), with whose roots the fungus lives",
+      "quote": "In spite of vast research, the cultivation of matsutake has been mostly unsuccessful. Commercial demand is therefore met by harvesting the fruiting bodies that naturally occur in forests of EM coniferous trees, mainly Pinus densiflora.",
+      "agrees": true
+    },
+    "yamanaka-2020/japan-harvest": {
+      "found": true,
+      "value": "About 12,000 tons a year were harvested in Japan in the early 1940s; production has since decreased to less than 100 tons a year",
+      "quote": "In the early 1940s, about 12,000 tons of matsutake were harvested annually (Fig. 2). Production has since decreased to less than 100 tons per y.",
+      "agrees": true
+    },
+    "yamanaka-2020/name-kept": {
+      "found": true,
+      "value": "By the rule of priority T. nauseosum should replace T. matsutake, but T. matsutake was conserved after the proposal by Ryman, Bergius and Danell (2000)",
+      "quote": "Under the rule of priority, the name of Tr. matsutake should be replaced with Tr. nauseosum, but the name of Tr. matsutake was conserved after the proposal by Ryman, Bergius, and Danell (2000) (Gams, McNeill, Redhead, & Wiersema, 2002).",
+      "agrees": true
+    }
+  }
+}

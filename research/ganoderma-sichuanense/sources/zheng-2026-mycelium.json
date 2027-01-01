@@ -1,0 +1,51 @@
+{
+ "source": {
+  "id": "zheng-2026-mycelium",
+  "kind": "journal",
+  "authors": "Zheng S, Zhang L, Yang Y, Liu S, Wei Q, Huang Q, Zhang W",
+  "year": 2026,
+  "title": "Optimization of a natural fermentative medium for submerged mycelial culture of Ganoderma lucidum and the nutritional and bioactive composition of the cultured food-grade mycelia",
+  "venue": "PLOS One 21:e0337539",
+  "doi": "10.1371/journal.pone.0337539",
+  "url": "https://doi.org/10.1371/journal.pone.0337539",
+  "access": "full_text",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12854441/",
+  "funding": "Fujian Provincial Department of Science and Technology (2021I0046)"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "zheng-2026-mycelium/liquid-culture",
+   "field": "production",
+   "value": "Mycelium was grown in liquid made only from food ingredients (potato extract, sucrose and corn flour) and gave 7.51 g of dry mycelium per litre",
+   "record": {
+    "form": "mycelium",
+    "process": "shaken liquid culture in flasks, 25 °C"
+   },
+   "quote": "an optimal medium comprising of 300 g/L potato (use its extract), 25 g/L sucrose, and 7.5 g/L corn flour. Using the optimized medium, the mycelial yield reached 7.51 g/L. … The weight of dry mycelia was measured on an electronic balance.",
+   "locator": "Abstract; sections Submerged culture and Measurement of biomass"
+  },
+  {
+   "id": "zheng-2026-mycelium/strain",
+   "field": "strain",
+   "value": "G10016, from Fujian Agriculture and Forestry University",
+   "record": {
+    "collection": "Mycological Research Centre of Fujian Agriculture and Forestry University",
+    "number": "G10016",
+    "used_for": "growing mycelium in liquid"
+   },
+   "quote": "Ganoderma lucidum G10016, obtained from the Mycological Research Centre of Fujian Agriculture and Forestry University (Fuzhou, China), was used throughout this study.",
+   "locator": "Mushroom strain"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Table 4, composition (crude protein 38.71% and 51.82%)",
+   "why": "The paper does not print whether the values are for dry or fresh weight"
+  },
+  {
+   "what": "Table 5, amino acids",
+   "why": "No basis is printed, and a total of 262.4 mg per 100 g cannot be right beside 38.71% protein"
+  }
+ ]
+}

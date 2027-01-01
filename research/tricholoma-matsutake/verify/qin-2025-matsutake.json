@@ -1,0 +1,50 @@
+{
+  "reader": "second reader, blind (Claude agent); last reading of facts and set records on 2027-01-01, not blind (Claude agent)",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12248867/",
+  "sets": {
+    "qin-2025-matsutake/control-hardness": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "control cookie without substitution (CON), 20 mm × 20 mm × 8 mm, baked at 175 C for 15 min",
+        "instrument": "texture analyzer TA-XT Plus (Stable Micro Systems)",
+        "test_settings": "P/2 probe, 5 g trigger force, 10 mm compression distance, 2 mm/s pre-test, 1 mm/s test, 2 mm/s post-test, at least six tests per sample",
+        "comparison_samples": "T5 (5% matsutake powder) and nine cookies with matsutake powder and black, purple or red rice flour"
+      },
+      "rows": {
+        "hardness": {
+          "value": 1602,
+          "unit": "g",
+          "sd": 147,
+          "quote": "The hardness of control sample (1602 ± 147 g) without substitution was the highest."
+        }
+      }
+    },
+    "qin-2025-matsutake/matsutake-hardness": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "preparation": "cookie with 5% T. matsutake powder in place of wheat flour (T5; 7.5 g powder), 20 mm × 20 mm × 8 mm, baked at 175 C for 15 min",
+        "instrument": "texture analyzer TA-XT Plus (Stable Micro Systems)",
+        "test_settings": "P/2 probe, 5 g trigger force, 10 mm compression distance, 2 mm/s pre-test, 1 mm/s test, 2 mm/s post-test, at least six tests per sample",
+        "comparison_samples": "control cookie (CON) and nine cookies with matsutake powder and black, purple or red rice flour"
+      },
+      "rows": {
+        "hardness": {
+          "value": 1194,
+          "unit": "g",
+          "sd": 74,
+          "quote": "With the replacement of 5% Tricholoma matsutake powder, the hardness of the cookies was significantly (p > 0.05) lowered (T5 sample: 1194 ± 74 g)."
+        }
+      }
+    }
+  },
+  "facts": {
+    "qin-2025-matsutake/cookie": {
+      "found": true,
+      "value": "Cookie T5: dried, milled and sieved matsutake replaced 5% of the flour (7.5 g powder with 142.5 g wheat flour; the control had 150 g wheat flour). Hardness was 1194 ± 74 g against 1602 ± 147 g for the control, marked as different in Table 2. A trained panel of 16 rated how much they liked each cookie: colour and odour were lower than the control, appearance and texture higher",
+      "quote": "The dried Tricholoma matsutake mushroom and colored rice were milled and then sieved … T5 denotes cookie with 5% Tricholoma matsutake powder substitution … a trained panel of 16 assessors … When compared to the control sample, 5% Tricholoma matsutake powder replacement (T5 sample) led to a decrease in color and odor, and an increase in appearance and texture. … With the replacement of 5% Tricholoma matsutake powder, the hardness of the cookies was significantly (p > 0.05) lowered (T5 sample: 1194 ± 74 g).",
+      "agrees": true
+    }
+  }
+}

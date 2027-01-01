@@ -1,0 +1,39 @@
+{
+  "reader": "blind second reader; facts re-read in the last reading, 2027-01-01",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11066859/",
+  "sets": {},
+  "facts": {
+    "schlumpberger-2024/marker": {
+      "found": true,
+      "value": "Furan-2(5H)-one marks this species: 1490 to 5010 μg/kg in six samples of confirmed identity, against 137 to 487 μg/kg in Tuber magnatum",
+      "quote": "Whereas the values in the T. borchii samples ranged from 1490 ± 80 to 5010 ± 160 μg/kg, the values in the T. magnatum samples ranged only from 137 ± 23 to 487 ± 25 μg/kg",
+      "record": {
+        "material": "fruiting_body",
+        "method": "GC–MS with stable isotopologues as internal standards, after solvent extraction and aSAFE; triplicate workup"
+      },
+      "agrees": true
+    },
+    "schlumpberger-2024/no-magnatum-marker": {
+      "found": true,
+      "value": "Bis(methylsulfanyl)methane, found in Tuber magnatum, was not detectable in six samples of this species",
+      "quote": "By contrast, bis(methylsulfanyl)methane was undetectable in the six confirmed T. borchii samples.",
+      "record": {
+        "material": "fruiting_body",
+        "method": "GC–MS with stable isotopologues as internal standards, after solvent extraction and aSAFE; triplicate workup"
+      },
+      "agrees": true
+    },
+    "schlumpberger-2024/common-name": {
+      "found": true,
+      "value": "Bianchetto truffle",
+      "quote": "Tuber borchii Vittad., previously named Tuber albidum, yielding the Bianchetto truffle.",
+      "agrees": true
+    },
+    "schlumpberger-2024/older-name": {
+      "found": true,
+      "value": "Tuber albidum",
+      "quote": "Tuber borchii Vittad., previously named Tuber albidum, yielding the Bianchetto truffle.",
+      "agrees": true
+    }
+  }
+}

@@ -1,0 +1,572 @@
+{
+  "reader": "second reader, blind (Claude agent); last reading of facts and set records on 2027-01-01, not blind (Claude agent)",
+  "read_at": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6049343/pdf/10068_2016_Article_10.pdf",
+  "sets": {
+    "li-2016-matsutake/dechang": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "wild T. matsutake fruiting bodies, Dechang County, Sichuan, China, July 2014",
+        "protein_method": "Kjeldahl, AOAC, on a dry basis",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": {
+        "protein": {
+          "value": 19.86,
+          "unit": "%",
+          "sd": 0.1,
+          "quote": "Protein (%) | 19.86±0.1 | 18.63±0.1 | 19.72±0.0"
+        },
+        "fat": {
+          "value": 1.9,
+          "unit": "%",
+          "sd": 0,
+          "quote": "Crude oil (%) | 1.9±0.0 | 2.3±0.1 | 2.2±0.0"
+        },
+        "ash": {
+          "value": 8.65,
+          "unit": "%",
+          "sd": 0.9,
+          "quote": "Ash (%) | 8.65±0.9 | 8.74±0.8 | 15.82±1.2"
+        }
+      }
+    },
+    "li-2016-matsutake/dechang-minerals": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "wild T. matsutake fruiting bodies, Dechang County, Sichuan, China, July 2014",
+        "protein_method": "not applicable (minerals by atomic absorption spectrophotometer)",
+        "nitrogen_factor": "not applicable"
+      },
+      "rows": {
+        "potassium": {
+          "value": 27895.63,
+          "unit": "mg kg−1",
+          "sd": 31.2,
+          "quote": "K (mg kg−1) | 27895.63±31.20 | 30322.40±23.87 | 32213.79±30.29"
+        },
+        "magnesium": {
+          "value": 708.61,
+          "unit": "mg kg−1",
+          "sd": 5.16,
+          "quote": "Mg (mg kg−1) | 708.61±5.16 | 756.64±3.22 | 1107.19±5.29"
+        },
+        "zinc": {
+          "value": 85.12,
+          "unit": "mg kg−1",
+          "sd": 2.02,
+          "quote": "Zn (mg kg−1) | 85.12±2.02 | 80.80±2.02 | 85.41±2.34"
+        },
+        "iron": {
+          "value": 2254.19,
+          "unit": "mg kg−1",
+          "sd": 12.15,
+          "quote": "Fe (mg kg−1) | 2254.19±12.15 | 479.95±3.96 | 2899.80±9.68"
+        }
+      }
+    },
+    "li-2016-matsutake/dechang-amino-acids": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "wild T. matsutake fruiting bodies, Dechang County, Sichuan, China, July 2014",
+        "hydrolysis_method": "no separate hydrolysis described: 500 mg freeze-dried tissue shaken with 50 mL 0.1 N HCl for 45 min at 25 C, filtered, OPA derivatives, HPLC with fluorescence detection"
+      },
+      "rows": {
+        "aspartic_acid": {
+          "value": 1.14,
+          "unit": "%",
+          "sd": 0.02,
+          "quote": "Asp (%) | 1.14±0.02 | 1.32±0.02 | 1.38±0.02"
+        },
+        "threonine": {
+          "value": 0.6,
+          "unit": "%",
+          "sd": 0.02,
+          "quote": "Thr (%) | 0.60±0.02 | 0.59±0.01 | 0.64±0.02"
+        },
+        "serine": {
+          "value": 0.7,
+          "unit": "%",
+          "sd": 0.01,
+          "quote": "Ser (%) | 0.70±0.01 | 0.67±0.01 | 0.68±0.01"
+        },
+        "glutamic_acid": {
+          "value": 3.24,
+          "unit": "%",
+          "sd": 0.02,
+          "quote": "Glu (%) | 3.24±0.02 | 2.85±0.03 | 3.10±0.03"
+        },
+        "glycine": {
+          "value": 0.58,
+          "unit": "%",
+          "sd": 0.03,
+          "quote": "Gly (%) | 0.58±0.03 | 0.63±0.01 | 0.70±0.02"
+        },
+        "alanine": {
+          "value": 0.91,
+          "unit": "%",
+          "sd": 0.04,
+          "quote": "Ala (%) | 0.91±0.04 | 0.88±0.01 | 0.96±0.02"
+        },
+        "cysteine": {
+          "value": 0.08,
+          "unit": "%",
+          "sd": 0.01,
+          "quote": "Cys (%) | 0.08±0.01 | 0.12±0.01 | 0.13±0.02"
+        },
+        "valine": {
+          "value": 0.61,
+          "unit": "%",
+          "sd": 0.01,
+          "quote": "Val (%) | 0.61±0.01 | 0.65±0.01 | 0.71±0.01"
+        },
+        "methionine": {
+          "value": 0.11,
+          "unit": "%",
+          "sd": 0.01,
+          "quote": "Met (%) | 0.11±0.01 | 0.19±0.01 | 0.16±0.02"
+        },
+        "isoleucine": {
+          "value": 0.47,
+          "unit": "%",
+          "sd": 0.02,
+          "quote": "Ile (%) | 0.47±0.02 | 0.53±0.03 | 0.56±0.01"
+        },
+        "leucine": {
+          "value": 0.89,
+          "unit": "%",
+          "sd": 0.03,
+          "quote": "Leu (%) | 0.89±0.03 | 0.94±0.02 | 0.99±0.02"
+        },
+        "tyrosine": {
+          "value": 0.26,
+          "unit": "%",
+          "sd": 0.01,
+          "quote": "Tyr (%) | 0.26±0.01 | 0.31±0.01 | 0.34±0.01"
+        },
+        "phenylalanine": {
+          "value": 0.55,
+          "unit": "%",
+          "sd": 0.01,
+          "quote": "Phe (%) | 0.55±0.01 | 0.59±0.01 | 0.63±0.01"
+        },
+        "lysine": {
+          "value": 0.72,
+          "unit": "%",
+          "sd": 0.02,
+          "quote": "Lys (%) | 0.72±0.02 | 0.77±0.02 | 0.75±0.02"
+        },
+        "histidine": {
+          "value": 1.28,
+          "unit": "%",
+          "sd": 0.03,
+          "quote": "His (%) | 1.28±0.03 | 0.77±0.02 | 0.82±0.01"
+        },
+        "arginine": {
+          "value": 0.9,
+          "unit": "%",
+          "sd": 0.02,
+          "quote": "Arg (%) | 0.90±0.02 | 0.78±0.01 | 0.81±0.02"
+        },
+        "proline": {
+          "value": 0.47,
+          "unit": "%",
+          "sd": 0.02,
+          "quote": "Pro (%) | 0.47±0.02 | 0.60±0.02 | 0.66±0.01"
+        },
+        "total": {
+          "value": 13.53,
+          "unit": "%",
+          "sd": 0.05,
+          "quote": "TAA (%) | 13.53±0.05 | 13.83±0.06 | 14.02±0.05"
+        }
+      }
+    },
+    "li-2016-matsutake/daofu": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "wild T. matsutake fruiting bodies, Daofu County, Sichuan, China, July 2014",
+        "protein_method": "Kjeldahl, AOAC, on a dry basis",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": {
+        "protein": {
+          "value": 18.63,
+          "unit": "%",
+          "sd": 0.1,
+          "quote": "Protein (%) | 19.86±0.1 | 18.63±0.1 | 19.72±0.0"
+        },
+        "fat": {
+          "value": 2.3,
+          "unit": "%",
+          "sd": 0.1,
+          "quote": "Crude oil (%) | 1.9±0.0 | 2.3±0.1 | 2.2±0.0"
+        },
+        "ash": {
+          "value": 8.74,
+          "unit": "%",
+          "sd": 0.8,
+          "quote": "Ash (%) | 8.65±0.9 | 8.74±0.8 | 15.82±1.2"
+        }
+      }
+    },
+    "li-2016-matsutake/daofu-minerals": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "wild T. matsutake fruiting bodies, Daofu County, Sichuan, China, July 2014",
+        "protein_method": "not applicable (minerals by atomic absorption spectrophotometer)",
+        "nitrogen_factor": "not applicable"
+      },
+      "rows": {
+        "potassium": {
+          "value": 30322.4,
+          "unit": "mg kg−1",
+          "sd": 23.87,
+          "quote": "K (mg kg−1) | 27895.63±31.20 | 30322.40±23.87 | 32213.79±30.29"
+        },
+        "magnesium": {
+          "value": 756.64,
+          "unit": "mg kg−1",
+          "sd": 3.22,
+          "quote": "Mg (mg kg−1) | 708.61±5.16 | 756.64±3.22 | 1107.19±5.29"
+        },
+        "zinc": {
+          "value": 80.8,
+          "unit": "mg kg−1",
+          "sd": 2.02,
+          "quote": "Zn (mg kg−1) | 85.12±2.02 | 80.80±2.02 | 85.41±2.34"
+        },
+        "iron": {
+          "value": 479.95,
+          "unit": "mg kg−1",
+          "sd": 3.96,
+          "quote": "Fe (mg kg−1) | 2254.19±12.15 | 479.95±3.96 | 2899.80±9.68"
+        }
+      }
+    },
+    "li-2016-matsutake/daofu-amino-acids": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "wild T. matsutake fruiting bodies, Daofu County, Sichuan, China, July 2014",
+        "hydrolysis_method": "no separate hydrolysis described: 500 mg freeze-dried tissue shaken with 50 mL 0.1 N HCl for 45 min at 25 C, filtered, OPA derivatives, HPLC with fluorescence detection"
+      },
+      "rows": {
+        "aspartic_acid": {
+          "value": 1.32,
+          "unit": "%",
+          "sd": 0.02,
+          "quote": "Asp (%) | 1.14±0.02 | 1.32±0.02 | 1.38±0.02"
+        },
+        "threonine": {
+          "value": 0.59,
+          "unit": "%",
+          "sd": 0.01,
+          "quote": "Thr (%) | 0.60±0.02 | 0.59±0.01 | 0.64±0.02"
+        },
+        "serine": {
+          "value": 0.67,
+          "unit": "%",
+          "sd": 0.01,
+          "quote": "Ser (%) | 0.70±0.01 | 0.67±0.01 | 0.68±0.01"
+        },
+        "glutamic_acid": {
+          "value": 2.85,
+          "unit": "%",
+          "sd": 0.03,
+          "quote": "Glu (%) | 3.24±0.02 | 2.85±0.03 | 3.10±0.03"
+        },
+        "glycine": {
+          "value": 0.63,
+          "unit": "%",
+          "sd": 0.01,
+          "quote": "Gly (%) | 0.58±0.03 | 0.63±0.01 | 0.70±0.02"
+        },
+        "alanine": {
+          "value": 0.88,
+          "unit": "%",
+          "sd": 0.01,
+          "quote": "Ala (%) | 0.91±0.04 | 0.88±0.01 | 0.96±0.02"
+        },
+        "cysteine": {
+          "value": 0.12,
+          "unit": "%",
+          "sd": 0.01,
+          "quote": "Cys (%) | 0.08±0.01 | 0.12±0.01 | 0.13±0.02"
+        },
+        "valine": {
+          "value": 0.65,
+          "unit": "%",
+          "sd": 0.01,
+          "quote": "Val (%) | 0.61±0.01 | 0.65±0.01 | 0.71±0.01"
+        },
+        "methionine": {
+          "value": 0.19,
+          "unit": "%",
+          "sd": 0.01,
+          "quote": "Met (%) | 0.11±0.01 | 0.19±0.01 | 0.16±0.02"
+        },
+        "isoleucine": {
+          "value": 0.53,
+          "unit": "%",
+          "sd": 0.03,
+          "quote": "Ile (%) | 0.47±0.02 | 0.53±0.03 | 0.56±0.01"
+        },
+        "leucine": {
+          "value": 0.94,
+          "unit": "%",
+          "sd": 0.02,
+          "quote": "Leu (%) | 0.89±0.03 | 0.94±0.02 | 0.99±0.02"
+        },
+        "tyrosine": {
+          "value": 0.31,
+          "unit": "%",
+          "sd": 0.01,
+          "quote": "Tyr (%) | 0.26±0.01 | 0.31±0.01 | 0.34±0.01"
+        },
+        "phenylalanine": {
+          "value": 0.59,
+          "unit": "%",
+          "sd": 0.01,
+          "quote": "Phe (%) | 0.55±0.01 | 0.59±0.01 | 0.63±0.01"
+        },
+        "lysine": {
+          "value": 0.77,
+          "unit": "%",
+          "sd": 0.02,
+          "quote": "Lys (%) | 0.72±0.02 | 0.77±0.02 | 0.75±0.02"
+        },
+        "histidine": {
+          "value": 0.77,
+          "unit": "%",
+          "sd": 0.02,
+          "quote": "His (%) | 1.28±0.03 | 0.77±0.02 | 0.82±0.01"
+        },
+        "arginine": {
+          "value": 0.78,
+          "unit": "%",
+          "sd": 0.01,
+          "quote": "Arg (%) | 0.90±0.02 | 0.78±0.01 | 0.81±0.02"
+        },
+        "proline": {
+          "value": 0.6,
+          "unit": "%",
+          "sd": 0.02,
+          "quote": "Pro (%) | 0.47±0.02 | 0.60±0.02 | 0.66±0.01"
+        },
+        "total": {
+          "value": 13.83,
+          "unit": "%",
+          "sd": 0.06,
+          "quote": "TAA (%) | 13.53±0.05 | 13.83±0.06 | 14.02±0.05"
+        }
+      }
+    },
+    "li-2016-matsutake/maerkang": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "wild T. matsutake fruiting bodies, Maerkang County, Sichuan, China, July 2014",
+        "protein_method": "Kjeldahl, AOAC, on a dry basis",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": {
+        "protein": {
+          "value": 19.72,
+          "unit": "%",
+          "sd": 0,
+          "quote": "Protein (%) | 19.86±0.1 | 18.63±0.1 | 19.72±0.0"
+        },
+        "fat": {
+          "value": 2.2,
+          "unit": "%",
+          "sd": 0,
+          "quote": "Crude oil (%) | 1.9±0.0 | 2.3±0.1 | 2.2±0.0"
+        },
+        "ash": {
+          "value": 15.82,
+          "unit": "%",
+          "sd": 1.2,
+          "quote": "Ash (%) | 8.65±0.9 | 8.74±0.8 | 15.82±1.2"
+        }
+      }
+    },
+    "li-2016-matsutake/maerkang-minerals": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "wild T. matsutake fruiting bodies, Maerkang County, Sichuan, China, July 2014",
+        "protein_method": "not applicable (minerals by atomic absorption spectrophotometer)",
+        "nitrogen_factor": "not applicable"
+      },
+      "rows": {
+        "potassium": {
+          "value": 32213.79,
+          "unit": "mg kg−1",
+          "sd": 30.29,
+          "quote": "K (mg kg−1) | 27895.63±31.20 | 30322.40±23.87 | 32213.79±30.29"
+        },
+        "magnesium": {
+          "value": 1107.19,
+          "unit": "mg kg−1",
+          "sd": 5.29,
+          "quote": "Mg (mg kg−1) | 708.61±5.16 | 756.64±3.22 | 1107.19±5.29"
+        },
+        "zinc": {
+          "value": 85.41,
+          "unit": "mg kg−1",
+          "sd": 2.34,
+          "quote": "Zn (mg kg−1) | 85.12±2.02 | 80.80±2.02 | 85.41±2.34"
+        },
+        "iron": {
+          "value": 2899.8,
+          "unit": "mg kg−1",
+          "sd": 9.68,
+          "quote": "Fe (mg kg−1) | 2254.19±12.15 | 479.95±3.96 | 2899.80±9.68"
+        }
+      }
+    },
+    "li-2016-matsutake/maerkang-amino-acids": {
+      "material": "fruiting_body",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "wild T. matsutake fruiting bodies, Maerkang County, Sichuan, China, July 2014",
+        "hydrolysis_method": "no separate hydrolysis described: 500 mg freeze-dried tissue shaken with 50 mL 0.1 N HCl for 45 min at 25 C, filtered, OPA derivatives, HPLC with fluorescence detection"
+      },
+      "rows": {
+        "aspartic_acid": {
+          "value": 1.38,
+          "unit": "%",
+          "sd": 0.02,
+          "quote": "Asp (%) | 1.14±0.02 | 1.32±0.02 | 1.38±0.02"
+        },
+        "threonine": {
+          "value": 0.64,
+          "unit": "%",
+          "sd": 0.02,
+          "quote": "Thr (%) | 0.60±0.02 | 0.59±0.01 | 0.64±0.02"
+        },
+        "serine": {
+          "value": 0.68,
+          "unit": "%",
+          "sd": 0.01,
+          "quote": "Ser (%) | 0.70±0.01 | 0.67±0.01 | 0.68±0.01"
+        },
+        "glutamic_acid": {
+          "value": 3.1,
+          "unit": "%",
+          "sd": 0.03,
+          "quote": "Glu (%) | 3.24±0.02 | 2.85±0.03 | 3.10±0.03"
+        },
+        "glycine": {
+          "value": 0.7,
+          "unit": "%",
+          "sd": 0.02,
+          "quote": "Gly (%) | 0.58±0.03 | 0.63±0.01 | 0.70±0.02"
+        },
+        "alanine": {
+          "value": 0.96,
+          "unit": "%",
+          "sd": 0.02,
+          "quote": "Ala (%) | 0.91±0.04 | 0.88±0.01 | 0.96±0.02"
+        },
+        "cysteine": {
+          "value": 0.13,
+          "unit": "%",
+          "sd": 0.02,
+          "quote": "Cys (%) | 0.08±0.01 | 0.12±0.01 | 0.13±0.02"
+        },
+        "valine": {
+          "value": 0.71,
+          "unit": "%",
+          "sd": 0.01,
+          "quote": "Val (%) | 0.61±0.01 | 0.65±0.01 | 0.71±0.01"
+        },
+        "methionine": {
+          "value": 0.16,
+          "unit": "%",
+          "sd": 0.02,
+          "quote": "Met (%) | 0.11±0.01 | 0.19±0.01 | 0.16±0.02"
+        },
+        "isoleucine": {
+          "value": 0.56,
+          "unit": "%",
+          "sd": 0.01,
+          "quote": "Ile (%) | 0.47±0.02 | 0.53±0.03 | 0.56±0.01"
+        },
+        "leucine": {
+          "value": 0.99,
+          "unit": "%",
+          "sd": 0.02,
+          "quote": "Leu (%) | 0.89±0.03 | 0.94±0.02 | 0.99±0.02"
+        },
+        "tyrosine": {
+          "value": 0.34,
+          "unit": "%",
+          "sd": 0.01,
+          "quote": "Tyr (%) | 0.26±0.01 | 0.31±0.01 | 0.34±0.01"
+        },
+        "phenylalanine": {
+          "value": 0.63,
+          "unit": "%",
+          "sd": 0.01,
+          "quote": "Phe (%) | 0.55±0.01 | 0.59±0.01 | 0.63±0.01"
+        },
+        "lysine": {
+          "value": 0.75,
+          "unit": "%",
+          "sd": 0.02,
+          "quote": "Lys (%) | 0.72±0.02 | 0.77±0.02 | 0.75±0.02"
+        },
+        "histidine": {
+          "value": 0.82,
+          "unit": "%",
+          "sd": 0.01,
+          "quote": "His (%) | 1.28±0.03 | 0.77±0.02 | 0.82±0.01"
+        },
+        "arginine": {
+          "value": 0.81,
+          "unit": "%",
+          "sd": 0.02,
+          "quote": "Arg (%) | 0.90±0.02 | 0.78±0.01 | 0.81±0.02"
+        },
+        "proline": {
+          "value": 0.66,
+          "unit": "%",
+          "sd": 0.01,
+          "quote": "Pro (%) | 0.47±0.02 | 0.60±0.02 | 0.66±0.01"
+        },
+        "total": {
+          "value": 14.02,
+          "unit": "%",
+          "sd": 0.05,
+          "quote": "TAA (%) | 13.53±0.05 | 13.83±0.06 | 14.02±0.05"
+        }
+      }
+    }
+  },
+  "facts": {
+    "li-2016-matsutake/cinnamate-age": {
+      "found": true,
+      "value": "Methyl cinnamate, printed as \"Relative amount %\", declines as the mushroom ages. Stage 1 (egg and bell shaped): 12.3 Dechang, 14.3 Daofu, 23.18 Maerkang. Stage 2 (volva broken or stipe elongated): 7.89, 4.03, 13.28. Stage 3 (cap opened): 5.43, 2.97, 7.19. So 12.3 to 23.18 across the three counties at stage 1 and 2.97 to 7.19 at stage 3. The paper describes young mushrooms as having an unopened pileus. Dichloromethane extract, GC-MS",
+      "quote": "Relative amount % … Methyl cinnamate 12.3±0.12d 7.89±0.06e 5.43±0.56g 14.3±0.32b 4.03±0.05h 2.97±0.04i 23.18±1.56a 13.28±0.39c 7.19±0.86f … Stage 1, egg and bell shaped; Stage 2, volva broken or stipe elongated; Stage 3, cap opened. … As the fruiting bodies aged, levels of methyl cinnamate and 1-octen-3-ol gradually declined. … T. matsutake of a young age with an unopened pileus",
+      "agrees": true
+    },
+    "li-2016-matsutake/octenol-age": {
+      "found": true,
+      "value": "1-Octen-3-ol, known as mushroom alcohol, printed as \"Relative amount %\", declines as the mushroom ages. Stage 1 (egg and bell shaped): 14.89 Dechang, 17.74 Daofu, 9.98 Maerkang. Stage 2 (volva broken or stipe elongated): 7.79, 8.76, 3.34. Stage 3 (cap opened): 2.32, 3.52, 1.07. So 9.98 to 17.74 across the three counties at stage 1 and 1.07 to 3.52 at stage 3. The paper describes young mushrooms as having an unopened pileus. Dichloromethane extract, GC-MS",
+      "quote": "Relative amount % … 1-Octen-3-ol 14.89±0.37b 7.79±0.68e 2.32±0.13h 17.74±0.38a 8.76±0.57d 3.52±0.32f 9.98±0.12c 3.34±0.25g 1.07±0.26i … Stage 1, egg and bell shaped; Stage 2, volva broken or stipe elongated; Stage 3, cap opened. … As the fruiting bodies aged, levels of methyl cinnamate and 1-octen-3-ol gradually declined. … T. matsutake of a young age with an unopened pileus … 1-octen-3-ol is known as mushroom alcohol",
+      "agrees": true
+    },
+    "li-2016-matsutake/cadmium": {
+      "found": true,
+      "value": "Cadmium in fruiting bodies collected in three Sichuan counties was 0.75 to 3.54 mg/kg dry weight (Maerkang 0.75, Daofu 1.68, Dechang 3.54)",
+      "quote": "The cadmium content ranged from 0.75 to 3.54 mg kg−1 of DW.",
+      "agrees": true
+    }
+  }
+}

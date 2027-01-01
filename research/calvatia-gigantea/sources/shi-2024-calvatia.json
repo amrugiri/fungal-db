@@ -1,0 +1,31 @@
+{
+ "source": {
+  "id": "shi-2024-calvatia",
+  "kind": "journal",
+  "authors": "Shi Y, Chu J, Lin W, Li J, Hou D, Li L",
+  "year": 2024,
+  "title": "Genome sequence of a traditional medicinal edible fungus Calvatia gigantea CGMCC5.9",
+  "venue": "Microbiology Resource Announcements 13(2):e01036-23",
+  "doi": "10.1128/mra.01036-23",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10868229/",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10868229/fullTextXML",
+  "funding": "Weifang science and technology development project (No. 2022ZJ1061); Doctoral Fund of Weifang Medical University (No. 02181701)"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "shi-2024-calvatia/cgmcc-5-9",
+   "field": "strain",
+   "value": "CGMCC 5.9, a strain with a published genome",
+   "record": {
+    "collection": "CGMCC",
+    "number": "CGMCC5.9",
+    "used_for": "genome sequencing"
+   },
+   "quote": "a high-quality draft genome assembly of Calvatia gigantea CGMCC5.9 obtained from the China General Microbiological Culture Collection Center (CGMCC)",
+   "locator": "Announcement, first paragraph"
+  }
+ ],
+ "rejected": []
+}
