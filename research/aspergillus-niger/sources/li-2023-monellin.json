@@ -1,0 +1,30 @@
+{
+ "source": {
+  "id": "li-2023-monellin",
+  "kind": "journal",
+  "authors": "Li K, Zheng J, Yu L, Wang B, Pan L",
+  "year": 2023,
+  "title": "Exploration of the Strategy for Improving the Expression of Heterologous Sweet Protein Monellin in Aspergillus niger",
+  "venue": "Journal of Fungi 9(5): 528",
+  "doi": "10.3390/jof9050528",
+  "url": "https://doi.org/10.3390/jof9050528",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10218968/fullTextXML",
+  "funding": "National Key Research and Development Program of China (2021YFC2100200) and National Natural Science Foundation of China (31871736)"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "li-2023-monellin/monellin",
+   "field": "production",
+   "value": "An engineered A. niger made monellin, a sweet protein from a West African plant, at 0.284 mg/L",
+   "record": {
+    "form": "a plant protein released into the culture liquid, not the mould",
+    "process": "engineered strain in shake flasks"
+   },
+   "quote": "Using medium optimization, we finally obtained 0.284 mg/L of monellin in the supernatant of the shake flask. This is the first time recombinant monellin has been expressed in A. niger",
+   "locator": "Abstract"
+  }
+ ],
+ "rejected": []
+}

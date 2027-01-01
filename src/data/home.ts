@@ -4,6 +4,7 @@ import { best, facts, hero, type Hit, sets, source, studies } from "./select";
 import type { MSet, Species } from "./types";
 
 export const NEEDS: [string, (s: Species) => boolean][] = [
+  ["Mushrooms", (s) => s.kind === "macroscopic"], ["Microscopic", (s) => s.kind === "microscopic"],
   ["PDCAAS or DIAAS", (s) => !!best.pdcaas(s) || !!best.diaas(s)], ["Sensory panel", (s) => studies(s, "sensory_panel").length > 0], ["On sale", (s) => s.ladder.on_sale === true], ["Strain in a public collection", (s) => facts(s, "strain").length > 0], ["Mycelium data", (s) => sets(s, "composition", (x) => ["mycelium", "biomass_ingredient"].includes(x.material)).length > 0],
 ];
 

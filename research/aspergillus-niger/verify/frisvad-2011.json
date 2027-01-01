@@ -1,0 +1,34 @@
+{
+  "reader": "verifier (second reader, blind)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3154942/fullTextXML",
+  "sets": {},
+  "facts": {
+    "frisvad-2011/industrial-toxins": {
+      "found": true,
+      "value": "Of 69 industrial A. niger strains, 83% produced fumonisin B2 and 33% ochratoxin A, on laboratory agar",
+      "quote": "Among the industrial strains (n  =  69) of A. niger, 83% produced fumonisin B2, 33% produced OTA and 26% produced both toxins",
+      "record": {
+        "material": "69 industrial A. niger strains grown as pure cultures on laboratory agar"
+      },
+      "agrees": true
+    },
+    "frisvad-2011/popular-strains": {
+      "found": true,
+      "value": "Three of the most popular industrial strains, NRRL 337, 3112 and 3122, produced both fumonisin B2 and ochratoxin A in culture",
+      "quote": "Three of the most popular industrial strains (NRRL 337, 3112, and 3122) produced both mycotoxins.",
+      "record": {
+        "material": "strains NRRL 337, 3112 and 3122 as pure cultures on laboratory agar"
+      },
+      "agrees": true
+    },
+    "frisvad-2011/misnamed": {
+      "found": true,
+      "value": "25% of the industrial strains called A. niger were misidentified and belong to other black Aspergillus species",
+      "quote": "Thus 25% of the industrial strains called A. niger were misidentified according to the most recent taxonomy",
+      "record": {
+        "material": "industrial strains called A. niger"
+      },
+      "agrees": true
+    }
+  }
+}

@@ -1,0 +1,161 @@
+{
+ "source": {
+  "id": "doyle-2025",
+  "kind": "journal",
+  "authors": "Doyle L, Talukdar S, Xiong YL, Adedeji A, Barzee TJ",
+  "year": 2025,
+  "title": "Evaluation of the Gelation Characteristics and Printability of Edible Filamentous Fungi Flours and Protein Extracts",
+  "venue": "Foods 14(6): 923",
+  "doi": "10.3390/foods14060923",
+  "url": "https://doi.org/10.3390/foods14060923",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11941529/fullTextXML",
+  "funding": "US Department of Agriculture, National Institute of Food and Agriculture (2023-67017-40744) and Hatch-Multistate projects (1018315, 7006742)"
+ },
+ "sets": [
+  {
+   "id": "doyle-2025/flour",
+   "kind": "composition",
+   "material": "mycelium",
+   "basis": "dry_weight",
+   "locator": "Table 2, A. awamori, row \"Flour\", column \"% Protein\"; strain in Methods 2.1, protein method in Methods 2.3",
+   "record": {
+    "strain_or_product": "Flour of A. awamori ATCC 22342, grown in potato dextrose broth",
+    "protein_method": "Dumas combustion",
+    "nitrogen_factor": "6.25"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 29.3,
+     "unit": "%",
+     "sd": 0.3,
+     "quote": "Flour | 45.3 ± 0.2 | 4.7 ± 0.0 | 29.3 ± 0.3"
+    }
+   ]
+  },
+  {
+   "id": "doyle-2025/extract",
+   "kind": "composition",
+   "material": "protein_isolate",
+   "basis": "dry_weight",
+   "locator": "Table 2, A. awamori, row \"Protein extract\", column \"% Protein\"",
+   "record": {
+    "strain_or_product": "Protein extract of A. awamori ATCC 22342 (alkaline extraction, isoelectric precipitation)",
+    "protein_method": "Dumas combustion",
+    "nitrogen_factor": "6.25"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 59.0,
+     "unit": "%",
+     "sd": 0.4,
+     "quote": "Protein extract | 50.8 ± 0.1 | 9.4 ± 0.1 | 59.0 ± 0.4"
+    }
+   ]
+  },
+  {
+   "id": "doyle-2025/flour-gel",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Section 3.8, text on hardness and resilience; the A. awamori flour gel at 25%",
+   "record": {
+    "preparation": "Flour and water gel, 25% flour, heated to 70 °C, chilled and 3D-printed",
+    "instrument": "TA XT plus Texture Analyzer, acrylic cylindrical probe 1 mm in diameter",
+    "test_settings": "two compressions, 26% compression (1 mm), 1 mm/s, 5 g trigger, 25 °C; n = 2",
+    "comparison_samples": "Pleurotus ostreatus flour and protein extract gels"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 41.2,
+     "unit": "g",
+     "quote": "The A. awamori flour had the highest hardness at 41.2 g at 25% inclusion rate"
+    },
+    {
+     "key": "resilience",
+     "value": 23.2,
+     "unit": "%",
+     "quote": "with A. awamori flour performing very similarly to its protein extract counterpart at 25% with 23.2% and 22.7% resilience, respectively"
+    }
+   ]
+  },
+  {
+   "id": "doyle-2025/extract-gel",
+   "kind": "texture",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Section 3.8, text on hardness and resilience; the A. awamori protein extract gel at 25%",
+   "record": {
+    "preparation": "Protein extract and water gel, 25% extract, heated to 70 °C, chilled and 3D-printed",
+    "instrument": "TA XT plus Texture Analyzer, acrylic cylindrical probe 1 mm in diameter",
+    "test_settings": "two compressions, 26% compression (1 mm), 1 mm/s, 5 g trigger, 25 °C; n = 2",
+    "comparison_samples": "Pleurotus ostreatus flour and protein extract gels"
+   },
+   "rows": [
+    {
+     "key": "hardness",
+     "value": 25.9,
+     "unit": "g",
+     "quote": "with its protein extract counterpart having a hardness of 25.9 g at the same inclusion amount"
+    },
+    {
+     "key": "resilience",
+     "value": 22.7,
+     "unit": "%",
+     "quote": "with A. awamori flour performing very similarly to its protein extract counterpart at 25% with 23.2% and 22.7% resilience, respectively"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "doyle-2025/printed-gel",
+   "field": "analogue_study",
+   "value": "A gel of water and 25% A. awamori protein extract held its shape when 3D-printed; a gel of 25% whole flour did not print cleanly",
+   "record": {
+    "product_type": "3D-printed gel, a base for structured foods",
+    "form_used": "protein extract, and flour of whole mycelium",
+    "inclusion_level": "25% of the wet weight",
+    "main_result": "the protein extract printed successfully at 25%; the flour was harder but did not"
+   },
+   "quote": "At a 25% inclusion rate, every sample except A. awamori flour printed the structure successfully with the best resolution being obtained with P. ostreatus protein extract.",
+   "locator": "Section 3.7"
+  },
+  {
+   "id": "doyle-2025/strain",
+   "field": "strain",
+   "value": "ATCC 22342, named Aspergillus awamori in the paper, used to make fungal flour and protein extract",
+   "record": {
+    "collection": "ATCC",
+    "number": "22342",
+    "used_for": "fungal flour and protein extract"
+   },
+   "quote": "Aspergillus awamori (ATCC 22342) was cultivated according to published methods for spore cultivation and inoculation",
+   "locator": "Methods 2.1"
+  },
+  {
+   "id": "doyle-2025/recovery",
+   "field": "production",
+   "value": "Alkaline extraction recovered 32.2% of the protein in the flour",
+   "record": {
+    "form": "protein extract",
+    "process": "alkaline extraction and isoelectric precipitation"
+   },
+   "quote": "Overall, the total protein recovery (protein content in the extract divided by the protein content in the fungal flour) was 32.2% and 18.4% for A. awamori and P. ostreatus, respectively.",
+   "locator": "Section 3.1, text before Table 2"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Cohesiveness and gumminess",
+   "why": "Shown only as bars in Figure 7."
+  },
+  {
+   "what": "Gels at 15 and 20%",
+   "why": "Their texture values are only in Figure 7."
+  }
+ ]
+}

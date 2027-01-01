@@ -1,0 +1,205 @@
+{
+ "source": {
+  "id": "el-aasar-2006",
+  "kind": "journal",
+  "authors": "El-Aasar SA",
+  "year": 2006,
+  "title": "Submerged Fermentation of Cheese Whey and Molasses for Citric acid Production by Aspergillus niger",
+  "venue": "International Journal of Agriculture & Biology 8(4): 463-467",
+  "doi": null,
+  "url": "https://api.fspublishers.org/viewPaper/43950_..pdf",
+  "access": "full_text",
+  "read_at": "https://api.fspublishers.org/viewPaper/43950_..pdf",
+  "funding": null
+ },
+ "sets": [
+  {
+   "id": "el-aasar-2006/mycelium-dry",
+   "kind": "composition",
+   "material": "mycelium",
+   "basis": "dry_weight",
+   "locator": "Table IV, p. 466; RNA is the first number of \"Nucleic acids (RNA/DNA)\"; units in the abstract; protein method in Methods, \"Analytical methods\"",
+   "record": {
+    "strain_or_product": "A. niger isolated from sugar cane and beet bagasse, grown on cheese whey and beet molasses; no strain number",
+    "protein_method": "Lowry et al., 1951",
+    "nitrogen_factor": "not applicable: protein measured by the Lowry method, not from nitrogen"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 29.04,
+     "unit": "%",
+     "quote": "Crude protein 29.04"
+    },
+    {
+     "key": "carbohydrate",
+     "value": 45.18,
+     "unit": "%",
+     "quote": "Carbohydrates 45.18"
+    },
+    {
+     "key": "fat",
+     "value": 6.37,
+     "unit": "%",
+     "quote": "Crude lipids 6.37"
+    },
+    {
+     "key": "ash",
+     "value": 14.06,
+     "unit": "%",
+     "quote": "Ash content 14.06"
+    },
+    {
+     "key": "rna",
+     "value": 4.46,
+     "unit": "%",
+     "quote": "Nucleic acids (RNA/DNA) 4.46/0.83"
+    }
+   ]
+  },
+  {
+   "id": "el-aasar-2006/amino-acids",
+   "kind": "amino_acids",
+   "material": "mycelium",
+   "basis": "per_100g_protein",
+   "locator": "Table V, column \"Aspergillus niger\", p. 466 (not the FAO column)",
+   "record": {
+    "strain_or_product": "A. niger isolated from sugar cane and beet bagasse, grown on cheese whey and beet molasses; no strain number",
+    "hydrolysis_method": "not stated"
+   },
+   "rows": [
+    {
+     "key": "alanine",
+     "value": 1.06,
+     "unit": "g/100 g protein",
+     "quote": "DL-Alanine - 1.06"
+    },
+    {
+     "key": "arginine",
+     "value": 6.83,
+     "unit": "g/100 g protein",
+     "quote": "L-Arginine monohydrochloride - 6.83"
+    },
+    {
+     "key": "aspartic_acid",
+     "value": 15.91,
+     "unit": "g/100 g protein",
+     "quote": "DL-Aspartic - 15.91"
+    },
+    {
+     "key": "glutamic_acid",
+     "value": 2.12,
+     "unit": "g/100 g protein",
+     "quote": "L-Glutamic - 2.12"
+    },
+    {
+     "key": "glycine",
+     "value": 6.36,
+     "unit": "g/100 g protein",
+     "quote": "GLycine - 6.36"
+    },
+    {
+     "key": "leucine",
+     "value": 4.84,
+     "unit": "g/100 g protein",
+     "quote": "L-Leucine 4.8 4.84"
+    },
+    {
+     "key": "isoleucine",
+     "value": 8.75,
+     "unit": "g/100 g protein",
+     "quote": "DL-Iso-Leucine 4.2 8.75"
+    },
+    {
+     "key": "lysine",
+     "value": 5.39,
+     "unit": "g/100 g protein",
+     "quote": "L-Lysine monohydrochloride 4.2 5.39"
+    },
+    {
+     "key": "methionine",
+     "value": 5.88,
+     "unit": "g/100 g protein",
+     "quote": "DL-Methionine 2.2 5.88"
+    },
+    {
+     "key": "phenylalanine",
+     "value": 2.27,
+     "unit": "g/100 g protein",
+     "quote": "DL-B-Phenylalanine 2.8 2.27"
+    },
+    {
+     "key": "proline",
+     "value": 7.08,
+     "unit": "g/100 g protein",
+     "quote": "L-Proline - 7.08"
+    },
+    {
+     "key": "threonine",
+     "value": 5.93,
+     "unit": "g/100 g protein",
+     "quote": "DL-Threonine 2.8 5.93"
+    },
+    {
+     "key": "tryptophan",
+     "value": 2.72,
+     "unit": "g/100 g protein",
+     "quote": "DL-Tryptophan 1.4 2.72"
+    },
+    {
+     "key": "tyrosine",
+     "value": 5.63,
+     "unit": "g/100 g protein",
+     "quote": "L-Tyrosine 2.8 5.63"
+    },
+    {
+     "key": "valine",
+     "value": 6.24,
+     "unit": "g/100 g protein",
+     "quote": "Valine 4.2 6.24"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "el-aasar-2006/aflatoxin",
+   "field": "safety_note",
+   "value": "No aflatoxin B1, B2, G1 or G2 was found in this mycelium; the paper gives no results for ochratoxin A or fumonisins",
+   "record": {
+    "material": "mycelium"
+   },
+   "quote": "toxigenic activity of A. niger using TLC for qualitative analysis of aflatoxins B1, B2, G1 and G2 were carried out, which produced no mycotoxin under the condition used in this study.",
+   "locator": "p. 466, and \"Mycotoxins\" in Table IV"
+  },
+  {
+   "id": "el-aasar-2006/byproduct",
+   "field": "production",
+   "value": "Protein-rich A. niger mycelium was grown together with citric acid on cheese whey and molasses; the paper proposes it for animal feed",
+   "record": {
+    "form": "mycelium",
+    "process": "submerged culture on cheese whey and molasses, 6 days at 30 ºC"
+   },
+   "quote": "Main objectives of the current study were the utilization of cheese whey and cane molasses as the basic constituents in the fermentation media for economical large–scale citric acid production by protein–enriched A. niger for animal feeding.",
+   "locator": "Introduction, pp. 463-464; conditions in Methods and Results"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "L-Cysteine hydrochloride 8.36 and L-Cystine 2.47 (Table V)",
+   "why": "The table prints two rows for one amino acid, one of them as a salt. We have one field for it, and adding them would be our own sum."
+  },
+  {
+   "what": "Water content 16.11%",
+   "why": "It is listed among values on dry weight, so it is not clear what it is a share of."
+  },
+  {
+   "what": "Protein of 45.8% and other values from single growth tests",
+   "why": "They are from medium trials; Table IV is the full analysis."
+  },
+  {
+   "what": "Uric acid 0.43",
+   "why": "No field for it."
+  }
+ ]
+}

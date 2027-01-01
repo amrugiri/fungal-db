@@ -1,0 +1,89 @@
+{
+ "source": {
+  "id": "ncbi-taxonomy-5061",
+  "kind": "taxonomy_db",
+  "authors": "NCBI Taxonomy",
+  "year": 2027,
+  "title": "Aspergillus niger (taxon 5061)",
+  "venue": "US National Library of Medicine, read 2027-01-01",
+  "doi": null,
+  "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=5061",
+  "access": "full_text",
+  "read_at": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=taxonomy&id=5061&retmode=xml",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "ncbi-taxonomy-5061/name",
+   "field": "accepted_name",
+   "value": "Aspergillus niger",
+   "record": {
+    "authority": "Tieghem, 1867"
+   },
+   "quote": "<DispName>Aspergillus niger Tieghem, 1867</DispName>",
+   "locator": "OtherNames, authority"
+  },
+  {
+   "id": "ncbi-taxonomy-5061/kingdom",
+   "field": "lineage",
+   "value": "Fungi",
+   "record": {
+    "rank": "kingdom"
+   },
+   "quote": "<ScientificName>Fungi</ScientificName> <Rank>kingdom</Rank>",
+   "locator": "LineageEx, rank \"kingdom\""
+  },
+  {
+   "id": "ncbi-taxonomy-5061/phylum",
+   "field": "lineage",
+   "value": "Ascomycota",
+   "record": {
+    "rank": "phylum"
+   },
+   "quote": "<ScientificName>Ascomycota</ScientificName> <Rank>phylum</Rank>",
+   "locator": "LineageEx, rank \"phylum\""
+  },
+  {
+   "id": "ncbi-taxonomy-5061/class",
+   "field": "lineage",
+   "value": "Eurotiomycetes",
+   "record": {
+    "rank": "class"
+   },
+   "quote": "<ScientificName>Eurotiomycetes</ScientificName> <Rank>class</Rank>",
+   "locator": "LineageEx, rank \"class\""
+  },
+  {
+   "id": "ncbi-taxonomy-5061/order",
+   "field": "lineage",
+   "value": "Eurotiales",
+   "record": {
+    "rank": "order"
+   },
+   "quote": "<ScientificName>Eurotiales</ScientificName> <Rank>order</Rank>",
+   "locator": "LineageEx, rank \"order\""
+  },
+  {
+   "id": "ncbi-taxonomy-5061/family",
+   "field": "lineage",
+   "value": "Aspergillaceae",
+   "record": {
+    "rank": "family"
+   },
+   "quote": "<ScientificName>Aspergillaceae</ScientificName> <Rank>family</Rank>",
+   "locator": "LineageEx, rank \"family\""
+  },
+  {
+   "id": "ncbi-taxonomy-5061/genus",
+   "field": "lineage",
+   "value": "Aspergillus",
+   "record": {
+    "rank": "genus"
+   },
+   "quote": "<ScientificName>Aspergillus</ScientificName> <Rank>genus</Rank>",
+   "locator": "LineageEx, rank \"genus\""
+  }
+ ],
+ "rejected": []
+}

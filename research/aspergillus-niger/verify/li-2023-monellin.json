@@ -1,0 +1,17 @@
+{
+  "reader": "verifier (second reader, blind)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10218968/fullTextXML",
+  "sets": {},
+  "facts": {
+    "li-2023-monellin/monellin": {
+      "found": true,
+      "value": "An engineered A. niger secreted monellin, a sweet protein from a West African plant, at 0.284 mg/L in the shake-flask supernatant",
+      "quote": "Using medium optimization, we finally obtained 0.284 mg/L of monellin in the supernatant of the shake flask. This is the first time recombinant monellin has been expressed in A. niger",
+      "record": {
+        "form": "recombinant plant protein (fused to a HiBiT tag) in the culture supernatant",
+        "process": "engineered A. niger strain grown in shake flasks with an optimized medium"
+      },
+      "agrees": true
+    }
+  }
+}

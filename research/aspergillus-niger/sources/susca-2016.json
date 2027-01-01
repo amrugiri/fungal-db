@@ -1,0 +1,39 @@
+{
+ "source": {
+  "id": "susca-2016",
+  "kind": "journal",
+  "authors": "Susca A, Proctor RH, Morelli M, et al.",
+  "year": 2016,
+  "title": "Variation in Fumonisin and Ochratoxin Production Associated with Differences in Biosynthetic Gene Content in Aspergillus niger and A. welwitschiae Isolates from Multiple Crop and Geographic Origins",
+  "venue": "Frontiers in Microbiology 7: 1412",
+  "doi": "10.3389/fmicb.2016.01412",
+  "url": "https://doi.org/10.3389/fmicb.2016.01412",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5016791/fullTextXML",
+  "funding": "European Union Horizon 2020 (MycoKey, 678781)"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "susca-2016/crop-toxins",
+   "field": "safety_note",
+   "value": "Among the A. niger strains in this study, 74% made fumonisin B2 and 4% made ochratoxin A in laboratory culture",
+   "record": {
+    "material": "A. niger isolates from crops, and two reference strains, in laboratory culture"
+   },
+   "quote": "That is, a majority of A. niger isolates (74%) produced FB2, but a minority of A. welwitschiae isolates (16%) produced FB2 (Table 2). In contrast, a minority of isolates of both species produced OTA: 4% of A. niger isolates and 25% of A. welwitschiae isolates.",
+   "locator": "Results, paragraph on FB2 and OTA levels"
+  },
+  {
+   "id": "susca-2016/no-ota-genes",
+   "field": "safety_note",
+   "value": "Isolates that made no ochratoxin A lacked the genes for it",
+   "record": {
+    "material": "isolates of A. niger and A. welwitschiae"
+   },
+   "quote": "OTA-nonproducing isolates of both species lacked the ochratoxin A biosynthetic gene (ota) cluster.",
+   "locator": "Abstract"
+  }
+ ],
+ "rejected": []
+}

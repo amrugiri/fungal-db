@@ -1,0 +1,17 @@
+{
+  "reader": "verifier (second reader, blind)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5287159/fullTextXML",
+  "sets": {},
+  "facts": {
+    "mageswari-2016/meju": {
+      "found": true,
+      "value": "A. niger was among the black Aspergillus species isolated from Meju, the fermented soybean starting material for traditional Korean soy sauce and soybean paste",
+      "quote": "black koji molds (A. luchuensis, Aspergillus niger, and Aspergillus tubingensis) and in Aspergillus welwitschiae isolated from Meju, a fermented soybean starting material for traditional soy sauce and soybean paste in Korea.",
+      "record": {
+        "form": "one of several black Aspergillus moulds isolated from Meju",
+        "process": "Korean traditional fermentation of soybean"
+      },
+      "agrees": true
+    }
+  }
+}

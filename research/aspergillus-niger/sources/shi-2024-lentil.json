@@ -1,0 +1,176 @@
+{
+ "source": {
+  "id": "shi-2024-lentil",
+  "kind": "journal",
+  "authors": "Shi D, Stone AK, Jafarian Z, et al.",
+  "year": 2024,
+  "title": "Submerged fermentation of lentil protein isolate and its impact on protein functionality, nutrition, and volatile profiles",
+  "venue": "Journal of Food Science",
+  "doi": "10.1111/1750-3841.17111",
+  "url": "https://doi.org/10.1111/1750-3841.17111",
+  "access": "full_text",
+  "read_at": "https://nrc-publications.canada.ca/eng/view/accepted/?id=95e32fb5-a703-41d3-b46e-69a42a58a1bf",
+  "funding": "National Research Council Canada (Sustainable Protein Production program) and the Saskatchewan Ministry of Agriculture"
+ },
+ "sets": [
+  {
+   "id": "shi-2024-lentil/fermented",
+   "kind": "composition",
+   "material": "test_product",
+   "basis": "dry_weight",
+   "locator": "Table 1, row \"48-h Aspergillus niger, 30 ◦C\", column \"Protein (%) (d.b.)\"; method in section 2.3, last sentence",
+   "record": {
+    "strain_or_product": "Lentil protein isolate: 48-h Aspergillus niger, 30 ◦C",
+    "protein_method": "AOAC 920.87",
+    "nitrogen_factor": "6.25"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 88.8,
+     "unit": "%",
+     "sd": 0.6,
+     "quote": "48-h Aspergillus niger 30 10.6 ± 0.6a 5.3 ± 0.3a 88.8 ± 0.6b"
+    }
+   ]
+  },
+  {
+   "id": "shi-2024-lentil/fermented-digestibility",
+   "kind": "protein_quality",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 3, row \"48-h Aspergillus niger, 30 ◦C\", column \"In vitro protein digestibility (%)\"; method in section 2.8.4",
+   "record": {
+    "strain_or_product": "Lentil protein isolate: 48-h Aspergillus niger, 30 ◦C",
+    "reference_pattern": "not applicable: digestibility only",
+    "age_group": "not applicable: laboratory test",
+    "digestibility_method": "in vitro, with chymotrypsin, trypsin and Streptomyces griseus protease (Tinus et al., 2012)",
+    "subjects": "none: laboratory test",
+    "funding": "National Research Council Canada and the Saskatchewan Ministry of Agriculture"
+   },
+   "rows": [
+    {
+     "key": "digestibility",
+     "value": 77.6,
+     "unit": "%",
+     "sd": 0.8,
+     "quote": "30 1.8 ± 0.2a 1.3 ± 0.2a 61.2 ± 5.6ab 77.6 ± 0.8d"
+    }
+   ]
+  },
+  {
+   "id": "shi-2024-lentil/control-48h",
+   "kind": "composition",
+   "material": "test_product",
+   "basis": "dry_weight",
+   "locator": "Table 1, row \"48-h control, 30 ◦C (no mould added)\", column \"Protein (%) (d.b.)\"; method in section 2.3, last sentence",
+   "record": {
+    "strain_or_product": "Lentil protein isolate: 48-h control, 30 ◦C (no mould added)",
+    "protein_method": "AOAC 920.87",
+    "nitrogen_factor": "6.25"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 88.7,
+     "unit": "%",
+     "sd": 0.5,
+     "quote": "48-h control 30 9.2 ± 0.3bc 3.8 ± 0.2b 88.7 ± 0.5b"
+    }
+   ]
+  },
+  {
+   "id": "shi-2024-lentil/control-48h-digestibility",
+   "kind": "protein_quality",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 3, row \"48-h control, 30 ◦C (no mould added)\", column \"In vitro protein digestibility (%)\"; method in section 2.8.4",
+   "record": {
+    "strain_or_product": "Lentil protein isolate: 48-h control, 30 ◦C (no mould added)",
+    "reference_pattern": "not applicable: digestibility only",
+    "age_group": "not applicable: laboratory test",
+    "digestibility_method": "in vitro, with chymotrypsin, trypsin and Streptomyces griseus protease (Tinus et al., 2012)",
+    "subjects": "none: laboratory test",
+    "funding": "National Research Council Canada and the Saskatchewan Ministry of Agriculture"
+   },
+   "rows": [
+    {
+     "key": "digestibility",
+     "value": 80.1,
+     "unit": "%",
+     "sd": 0.6,
+     "quote": "48-h control 30 1.7 ± 0.2a 1.1 ± 0.1ab 48.6 ± 7.5c 80.1 ± 0.6bc"
+    }
+   ]
+  },
+  {
+   "id": "shi-2024-lentil/control-0h",
+   "kind": "composition",
+   "material": "test_product",
+   "basis": "dry_weight",
+   "locator": "Table 1, row \"0-h control (not fermented)\", column \"Protein (%) (d.b.)\"; method in section 2.3, last sentence",
+   "record": {
+    "strain_or_product": "Lentil protein isolate: 0-h control (not fermented)",
+    "protein_method": "AOAC 920.87",
+    "nitrogen_factor": "6.25"
+   },
+   "rows": [
+    {
+     "key": "protein",
+     "value": 85.5,
+     "unit": "%",
+     "sd": 0.3,
+     "quote": "0-h control - 0.7 ± 0.0d 2.9 ± 0.1c 85.5 ± 0.3c"
+    }
+   ]
+  },
+  {
+   "id": "shi-2024-lentil/control-0h-digestibility",
+   "kind": "protein_quality",
+   "material": "test_product",
+   "basis": "not_applicable",
+   "locator": "Table 3, row \"0-h control (not fermented)\", column \"In vitro protein digestibility (%)\"; method in section 2.8.4",
+   "record": {
+    "strain_or_product": "Lentil protein isolate: 0-h control (not fermented)",
+    "reference_pattern": "not applicable: digestibility only",
+    "age_group": "not applicable: laboratory test",
+    "digestibility_method": "in vitro, with chymotrypsin, trypsin and Streptomyces griseus protease (Tinus et al., 2012)",
+    "subjects": "none: laboratory test",
+    "funding": "National Research Council Canada and the Saskatchewan Ministry of Agriculture"
+   },
+   "rows": [
+    {
+     "key": "digestibility",
+     "value": 89.6,
+     "unit": "%",
+     "sd": 0.9,
+     "quote": "0-h control - 1.7 ± 0.1a 0.5 ± 0.0c 42.7 ± 5.0c 89.6 ± 0.9a"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "shi-2024-lentil/strain",
+   "field": "strain",
+   "value": "NRRL 334, used to ferment lentil protein isolate",
+   "record": {
+    "collection": "NRRL (ARS Culture Collection)",
+    "number": "NRRL 334",
+    "used_for": "fermenting lentil protein isolate"
+   },
+   "quote": "The strains A. oryzae NRRL 5590, A. niger NRRL 334, and L. plantarum NRRL B-4496 were subcultures of the original cultures from the Agricultural Research Service (ARS) Culture Collection (Peoria, IL, USA).",
+   "locator": "Section 2.1"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Moisture 5.3%",
+   "why": "The protein column is on dry basis and the moisture column is not; only protein was kept."
+  },
+  {
+   "what": "As a tested food (analogue_study)",
+   "why": "The paper made an ingredient and no food, and had no tasting panel."
+  }
+ ]
+}

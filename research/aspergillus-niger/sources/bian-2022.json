@@ -1,0 +1,65 @@
+{
+ "source": {
+  "id": "bian-2022",
+  "kind": "journal",
+  "authors": "Bian C, Kusuya Y, Sklenář F, et al.",
+  "year": 2022,
+  "title": "Reducing the number of accepted species in Aspergillus series Nigri",
+  "venue": "Studies in Mycology 102: 95-132",
+  "doi": "10.3114/sim.2022.102.03",
+  "url": "https://doi.org/10.3114/sim.2022.102.03",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9903907/fullTextXML",
+  "funding": "Czech Ministry of Health, Charles University, Czech Academy of Sciences, JST SPRING and the Foundational Biodiversity Information Programme"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "bian-2022/name",
+   "field": "accepted_name",
+   "value": "Aspergillus niger",
+   "record": {
+    "authority": "Tiegh., 1867"
+   },
+   "quote": "4. Aspergillus niger Tiegh., Ann. Sci. Nat., Bot. ser. 5, 8: 240. 1867. MycoBank MB 284309. Nomen conservandum",
+   "locator": "\"Accepted species and their synonyms\", entry 4"
+  },
+  {
+   "id": "bian-2022/welwitschiae",
+   "field": "synonym",
+   "value": "Aspergillus welwitschiae, merged into A. niger in 2022",
+   "record": {},
+   "quote": "we propose that the revised series Nigri includes six species: A. brasiliensis, A. eucalypticola, A. luchuensis (syn. A. piperis), A. niger (syn. A. vinaceus and A. welwitschiae), A. tubingensis",
+   "locator": "Abstract"
+  },
+  {
+   "id": "bian-2022/foetidus",
+   "field": "synonym",
+   "value": "Aspergillus foetidus",
+   "record": {},
+   "quote": "Synonym: Aspergillus foetidus Thom & Raper, A manual of the Aspergilli: 219. 1945. [Mycobank MB 284300]. Synonymized by Varga et al. (2011).",
+   "locator": "\"Accepted species and their synonyms\", entry 4, A. niger"
+  },
+  {
+   "id": "bian-2022/awamori",
+   "field": "synonym",
+   "value": "The original Aspergillus awamori is now A. luchuensis, not A. niger",
+   "record": {},
+   "quote": "Synonym: Aspergillus awamori Nakaz., Rep. Govt. Res. Inst. Formosa: 1. 1907. [MycoBank MB 119955]. Synonymized by Hong et al. (2014). Culture ex-type: JCM 2261 = IAM 2112 = KACC 47234.",
+   "locator": "\"Accepted species and their synonyms\", entry 3, A. luchuensis"
+  },
+  {
+   "id": "bian-2022/type-strain",
+   "field": "strain",
+   "value": "CBS 554.65, the type strain, also ATCC 16888 and NRRL 326",
+   "record": {
+    "collection": "CBS",
+    "number": "CBS 554.65",
+    "used_for": "reference strain for the species"
+   },
+   "quote": "Ex-type: CBS 554.65 = NRRL 326 = ATCC 16888 = IFO 33023 = IHEM 3415",
+   "locator": "\"Accepted species and their synonyms\", entry 4, A. niger"
+  }
+ ],
+ "rejected": []
+}

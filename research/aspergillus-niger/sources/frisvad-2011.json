@@ -1,0 +1,54 @@
+{
+ "source": {
+  "id": "frisvad-2011",
+  "kind": "journal",
+  "authors": "Frisvad JC, Larsen TO, Thrane U, et al.",
+  "year": 2011,
+  "title": "Fumonisin and ochratoxin production in industrial Aspergillus niger strains",
+  "venue": "PLoS ONE 6(8): e23496",
+  "doi": "10.1371/journal.pone.0023496",
+  "url": "https://doi.org/10.1371/journal.pone.0023496",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3154942/fullTextXML",
+  "funding": "Danish Research Council for Production and Technology Sciences and the Danish Food Industry Agency"
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "frisvad-2011/industrial-toxins",
+   "field": "safety_note",
+   "value": "In laboratory culture, 83% of 69 industrial A. niger strains made fumonisin B2 and 33% made ochratoxin A",
+   "record": {
+    "material": "69 industrial strains grown in laboratory culture"
+   },
+   "quote": "Among the industrial strains (n = 69) of A. niger, 83% produced fumonisin B2, 33% produced OTA and 26% produced both toxins (Table 1; Table S1), again showing no correlation between the production of the two toxins.",
+   "locator": "Results, text after Table 1"
+  },
+  {
+   "id": "frisvad-2011/popular-strains",
+   "field": "safety_note",
+   "value": "Three widely used industrial strains, NRRL 337, NRRL 3112 and NRRL 3122, made both toxins in laboratory culture",
+   "record": {
+    "material": "strains NRRL 337, 3112 and 3122 in laboratory culture"
+   },
+   "quote": "Three of the most popular industrial strains (NRRL 337, 3112, and 3122) produced both mycotoxins.",
+   "locator": "Results, text after Table 1"
+  },
+  {
+   "id": "frisvad-2011/misnamed",
+   "field": "safety_note",
+   "value": "About a quarter of the industrial strains called A. niger belonged to other species",
+   "record": {
+    "material": "industrial strains named A. niger"
+   },
+   "quote": "Thus 25% of the industrial strains called A. niger were misidentified according to the most recent taxonomy [34].",
+   "locator": "Results, text after Table 1"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Growth media and toxin amounts",
+   "why": "Out of scope: no methods."
+  }
+ ]
+}

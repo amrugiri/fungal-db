@@ -1,0 +1,45 @@
+{
+  "reader": "verifier (second reader, blind)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9903907/fullTextXML",
+  "sets": {},
+  "facts": {
+    "bian-2022/name": {
+      "found": true,
+      "value": "Aspergillus niger Tiegh., 1867, a conserved name",
+      "quote": "4. Aspergillus niger Tiegh., Ann. Sci. Nat., Bot. ser. 5, 8: 240. 1867. MycoBank MB 284309. Nomen conservandum",
+      "record": {
+        "authority": "Tiegh., 1867"
+      },
+      "agrees": true
+    },
+    "bian-2022/welwitschiae": {
+      "found": true,
+      "value": "Aspergillus welwitschiae is proposed as a synonym of A. niger",
+      "quote": "A. niger (syn. A. vinaceus and A. welwitschiae)",
+      "agrees": true
+    },
+    "bian-2022/foetidus": {
+      "found": true,
+      "value": "Aspergillus foetidus Thom & Raper is listed as a synonym under A. niger",
+      "quote": "Synonym: Aspergillus foetidus Thom & Raper, A manual of the Aspergilli: 219. 1945. [Mycobank MB 284300]. Synonymized by Varga et al. (2011).",
+      "agrees": true
+    },
+    "bian-2022/awamori": {
+      "found": true,
+      "value": "Aspergillus awamori Nakaz. (1907) is listed as a synonym under A. luchuensis, not under A. niger",
+      "quote": "Synonym: Aspergillus awamori Nakaz., Rep. Govt. Res. Inst. Formosa: 1. 1907. [MycoBank MB 119955]. Synonymized by Hong et al. (2014). Culture ex-type: JCM 2261 = IAM 2112 = KACC 47234.",
+      "agrees": true
+    },
+    "bian-2022/type-strain": {
+      "found": true,
+      "value": "CBS 554.65 is the type and ex-type of A. niger, equal to NRRL 326 and ATCC 16888",
+      "quote": "Type: CBS 554.65. Ex-type: CBS 554.65 = NRRL 326 = ATCC 16888 = IFO 33023 = IHEM 3415",
+      "record": {
+        "collection": "CBS",
+        "number": "CBS 554.65",
+        "used_for": "type (ex-type) strain of A. niger"
+      },
+      "agrees": true
+    }
+  }
+}

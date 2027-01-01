@@ -1,0 +1,47 @@
+{
+ "source": {
+  "id": "colin-2013",
+  "kind": "journal",
+  "authors": "Colin VL, Baigorí MD, Pera LM",
+  "year": 2013,
+  "title": "Tailoring fungal morphology of Aspergillus niger MYA 135 by altering the hyphal morphology and the conidia adhesion capacity: biotechnological applications",
+  "venue": "AMB Express 3: 27",
+  "doi": "10.1186/2191-0855-3-27",
+  "url": "https://doi.org/10.1186/2191-0855-3-27",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3679960/fullTextXML",
+  "funding": "FONCyT (PICT 2011-2158), CIUNT (26/D409) and CONICET (PIP 297)"
+ },
+ "sets": [
+  {
+   "id": "colin-2013/hyphae",
+   "kind": "dimensions",
+   "material": "mycelium",
+   "basis": "not_applicable",
+   "locator": "Results, paragraph on lHGU and average hyphal diameter under reference conditions",
+   "record": {
+    "strain_or_product": "A. niger ATCC MYA-135",
+    "conditions": "basic medium in shake flasks, 30 °C, initial pH 5, 72 h",
+    "method": "microscopy with image software"
+   },
+   "rows": [
+    {
+     "key": "hypha_diameter",
+     "value": 3.5,
+     "unit": "μm",
+     "sd": 0.2,
+     "quote": "under reference conditions (BM at 30°C and initial pH 5) were 108 ± 14 μm and 3.5 ± 0.2 μm, respectively"
+    },
+    {
+     "key": "hyphal_growth_unit",
+     "value": 108,
+     "unit": "μm",
+     "sd": 14,
+     "quote": "under reference conditions (BM at 30°C and initial pH 5) were 108 ± 14 μm and 3.5 ± 0.2 μm, respectively"
+    }
+   ]
+  }
+ ],
+ "facts": [],
+ "rejected": []
+}

@@ -1,0 +1,22 @@
+{
+  "reader": "verifier (second reader, blind)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5016791/fullTextXML",
+  "sets": {},
+  "facts": {
+    "susca-2016/crop-toxins": {
+      "found": true,
+      "value": "Among isolates from food crops grown on agar in the laboratory, 74% of A. niger isolates produced fumonisin B2 and 4% produced ochratoxin A; 13% produced neither. All A. niger isolates from cashews and raisins produced FB2, most from grape and maize did not. The A. niger isolates measured gave 0.1 to 41.7 μg/g FB2 (Table 2); the printed range 0.1–44.4 μg/g covers both A. niger and A. welwitschiae. The only A. niger strain marked positive for OTA in Table 2 is a reference strain reported in the literature. Material: cultures of isolates on CY20S agar (FB2) and YES agar (OTA), not a food.",
+      "quote": "That is, a majority of A. niger isolates (74%) produced FB2, but a minority of A. welwitschiae isolates (16%) produced FB2 (Table 2). In contrast, a minority of isolates of both species produced OTA: 4% of A. niger isolates and 25% of A. welwitschiae isolates.",
+      "agrees": true
+    },
+    "susca-2016/no-ota-genes": {
+      "found": true,
+      "value": "Isolates of A. niger and A. welwitschiae that did not make ochratoxin A lacked the gene cluster for it",
+      "quote": "OTA-nonproducing isolates of both species lacked the ochratoxin A biosynthetic gene (ota) cluster.",
+      "record": {
+        "material": "isolates of A. niger and A. welwitschiae"
+      },
+      "agrees": true
+    }
+  }
+}

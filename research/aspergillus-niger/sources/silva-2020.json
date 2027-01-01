@@ -1,0 +1,67 @@
+{
+ "source": {
+  "id": "silva-2020",
+  "kind": "journal",
+  "authors": "Silva JJD, Iamanaka BT, Ferranti LS, et al.",
+  "year": 2020,
+  "title": "Diversity within Aspergillus niger Clade and Description of a New Species: Aspergillus vinaceus sp. nov.",
+  "venue": "Journal of Fungi 6(4): 371",
+  "doi": "10.3390/jof6040371",
+  "url": "https://doi.org/10.3390/jof6040371",
+  "access": "full_text",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7767288/fullTextXML",
+  "funding": "CNPq, CAPES, FAPESP and CAPES/COFECUB (Brazil)"
+ },
+ "sets": [
+  {
+   "id": "silva-2020/conidial-head",
+   "kind": "dimensions",
+   "material": "mycelium",
+   "basis": "not_applicable",
+   "locator": "Table 2, last column, PS4 (A. niger), rows \"Vesicle size\" and \"Conidial size\"; unit in the table note; method in the paragraph on micromorphological observations",
+   "record": {
+    "strain_or_product": "A. niger strains (group PS4 of the paper)",
+    "conditions": "malt extract agar, 7 days at 25 °C",
+    "method": "light microscopy with image software"
+   },
+   "rows": [
+    {
+     "key": "vesicle_diameter",
+     "value": 41.7,
+     "unit": "μm",
+     "sd": 3.2,
+     "quote": "Vesicle size | 40.5 ± 5.2 | 45.8 ± 4.1 | 68.2 ± 8.8 | 41.7 ± 3.2"
+    },
+    {
+     "key": "conidium_diameter",
+     "value": 3.8,
+     "unit": "μm",
+     "sd": 0.5,
+     "quote": "Conidial size | 4.1 ± 0.6 | 4 ± 0.6 | 4.6 ± 0.6 | 3.8 ± 0.5"
+    }
+   ]
+  }
+ ],
+ "facts": [
+  {
+   "id": "silva-2020/heads",
+   "field": "morphology",
+   "value": "The spores are black, and the vesicle is round to nearly round",
+   "record": {
+    "structure": "conidia and vesicle"
+   },
+   "quote": "Conidia colour | Black | Black | Black | Black … Vesicle shape | Globose to sub-globose | Globose to sub-globose | Globose to sub-globose | Globose to sub-globose",
+   "locator": "Table 2, last column, PS4 (A. niger)"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Conidiophore size 82.2 ± 12.8 μm",
+   "why": "The paper does not say whether this is a length or the width of the head."
+  },
+  {
+   "what": "Stipe width 12.4 ± 0.8 μm",
+   "why": "No field for it."
+  }
+ ]
+}

@@ -1,0 +1,131 @@
+{
+  "rejected": {
+    "frisvad-2011/industrial-toxins": "Held back, not judged wrong: an automated safety check stopped the evidence review of this fact. A person has to review it before it is shown.",
+    "frisvad-2011/popular-strains": "Held back, not judged wrong: an automated safety check stopped the evidence review of this fact. A person has to review it before it is shown.",
+    "susca-2016/no-ota-genes": "The abstract says this, but the paper's own Table 2 shows the type strain with the genes present and no ochratoxin A found."
+  },
+  "cautions": {
+    "atcc-22342/strain": {
+      "note": "The catalogue sells this strain under the name Aspergillus awamori; it is filed here as A. niger because Frisvad et al. 2011 re-identified NRRL 3112 as A. niger."
+    },
+    "doyle-2025/strain": {
+      "note": "The paper calls this strain Aspergillus awamori; the same strain, NRRL 3112, was re-identified as A. niger by Frisvad et al. 2011, and the species A. awamori as originally described is now A. luchuensis."
+    },
+    "doyle-2025/flour": {
+      "note": "Mycelium grown in potato dextrose broth in a laboratory fermenter, under the name A. awamori."
+    },
+    "doyle-2025/extract": {
+      "note": "This is an alkaline extract of the mycelium, not the fungus itself, and the authors call its purity low beside soy and pea isolates."
+    },
+    "doyle-2025/flour-gel": {
+      "note": "A gel of flour and water only, measured on two printed samples. The same paper says this flour sputtered and did not print the shape cleanly."
+    },
+    "doyle-2025/extract-gel": {
+      "note": "A gel of protein extract and water only, measured on two printed samples."
+    },
+    "doyle-2025/printed-gel": {
+      "note": "The only thing made was a laboratory gel of the fungus in water, printed into a star shape and measured by instrument; no food was formulated and nobody tasted it.",
+      "ladder": false
+    },
+    "doyle-2025/recovery": {
+      "note": "About two thirds of the protein in the flour did not end up in the extract."
+    },
+    "el-aasar-2006/mycelium-dry": {
+      "note": "Protein here was measured by the Lowry colour test, not from nitrogen, so it cannot be compared directly with crude protein figures that carry a nitrogen factor."
+    },
+    "el-aasar-2006/amino-acids": {
+      "note": "Treat this profile as doubtful: the paper gives no hydrolysis method, lists some amino acids as laboratory salts, prints two cysteine rows that we left out, and has no histidine, so it cannot show which amino acid is limiting."
+    },
+    "el-aasar-2006/aflatoxin": {
+      "note": "The paper reports only aflatoxins. It gives no result for fumonisin B2 or ochratoxin A, the toxins that other studies found in some A. niger strains."
+    },
+    "el-aasar-2006/byproduct": {
+      "note": "The mycelium was grown along with citric acid, and the paper proposes it as animal feed, not as a human food.",
+      "ladder": false
+    },
+    "cfr-173-280/citric-acid": {
+      "note": "This clears a way of recovering citric acid from the fermentation liquor, an acidulant made by the fungus, and says nothing about eating the fungus.",
+      "ladder": false
+    },
+    "eu-2011-76/chitin-glucan": {
+      "note": "Chitin-glucan is an extract of the mycelium allowed in food supplements, not the fungus as a protein food.",
+      "ladder": false
+    },
+    "eu-2011-76/what-it-is": {
+      "note": "This describes a powder taken from the mycelium, not the mycelium itself.",
+      "ladder": false
+    },
+    "fda-grn-412/chitin-glucan": {
+      "note": "This covers an extract used while making alcoholic drinks, not a protein food.",
+      "ladder": false
+    },
+    "li-2023-monellin/monellin": {
+      "note": "Monellin is a plant protein made by an engineered strain and released into the broth; it is a product of that strain, not a protein of the fungus.",
+      "ladder": false
+    },
+    "mageswari-2016/meju": {
+      "note": "Meju is fermented soybean, and the paper reports finding A. niger in it among other black moulds, not adding it as a starter.",
+      "ladder": false
+    },
+    "shi-2024-lentil/fermented": {
+      "note": "This is lentil protein isolate fermented with the mould, not the fungus alone, and the 48-hour control without the mould had nearly the same protein, 88.7%.",
+      "ladder": false
+    },
+    "shi-2024-lentil/fermented-digestibility": {
+      "note": "A laboratory test on lentil protein isolate, not a PDCAAS and not the fungus alone. The unfermented isolate scored 89.6%, and the 48-hour control without the mould 80.1%.",
+      "ladder": false
+    },
+    "shi-2024-lentil/control-48h": {
+      "note": "This is the control: lentil protein isolate left to ferment on its own for 48 hours, with no mould added.",
+      "ladder": false
+    },
+    "shi-2024-lentil/control-48h-digestibility": {
+      "note": "This is the control: lentil protein isolate left to ferment on its own for 48 hours, with no mould added.",
+      "ladder": false
+    },
+    "shi-2024-lentil/control-0h": {
+      "note": "This is the starting lentil protein isolate, not fermented.",
+      "ladder": false
+    },
+    "shi-2024-lentil/control-0h-digestibility": {
+      "note": "This is the starting lentil protein isolate, not fermented, and it digested best of all the samples.",
+      "ladder": false
+    },
+    "shi-2024-lentil/strain": {
+      "note": "NRRL 334 was used to ferment a lentil protein isolate, not to grow fungal biomass."
+    },
+    "bian-2022/welwitschiae": {
+      "note": "The merger is not accepted everywhere: NCBI Taxonomy still lists A. welwitschiae as its own species, and in Susca et al. 2016 the two differed in how often they made fumonisin B2 and ochratoxin A."
+    },
+    "susca-2016/crop-toxins": {
+      "note": "These are shares of a small collection grown on laboratory agar, two reference strains included, so they say nothing about a food made from the fungus."
+    },
+    "colin-2013/hyphae": {
+      "note": "One set of culture conditions: in the same paper, temperature and metal ions changed these sizes."
+    },
+    "silva-2020/conidial-head": {
+      "note": "Measured on several A. niger strains grown on malt extract agar; the paper found no morphological difference between A. niger and A. welwitschiae."
+    },
+    "silva-2020/heads": {
+      "note": "The same description fits A. welwitschiae and the other species of the A. niger clade in this paper, so it does not identify the species."
+    }
+  },
+  "notes": [
+    "Nothing was rejected. Everything filed is copied from the right column, on a printed basis, and filed to the right material; what is wrong with this species is not misfiling but that almost every value is about a product of a strain rather than about a protein food.",
+    "Strain identity, doyle-2025 and atcc-22342. Filing ATCC 22342 under A. niger is sound, but only on the strain and not on the name. bian-2022 places the original A. awamori (ex-type JCM 2261 = IAM 2112) in A. luchuensis, so \"A. awamori\" as a species name is not A. niger. The strain is a different question: frisvad-2011 Table S1 lists \"NRRL 3112 = ATCC 22342 = CBS 115988 = IBT 23540 ... (originally identified as A. awamori)\" under the heading \"Aspergillus niger (and A. awamori)\", and Table S4 lists NRRL 3112 under A. niger, with the identity of every strain confirmed by beta-tubulin and calmodulin sequencing. The ATCC page itself names the organism A. awamori and lists A. luchuensis and A. usamii among its synonyms, so the catalogue alone would not settle it. Both items carry a caution.",
+    "frisvad-2011 adds a caveat to its own heading: it says that if the A. awamori clade were accepted as a species, some of the best fumonisin producers would fall in it. It did not accept that clade, and bian-2022 does not either.",
+    "doyle-2025/printed-gel and the tested step. The paper made gels of 25% fungus flour or protein extract in deionised water, printed a six-pointed star and measured texture. That is a food precursor, not a food: no recipe, no other ingredient, no tasting, and the authors call it a \"structured food precursor material\" and a \"potential future food additive\". It also proves the step only weakly in its own terms, because Section 3.8 says texture was measured on successfully printed samples while Section 3.7 says the A. awamori flour was the one sample that did not print successfully, and Table 1 records it sputtering at 138 kPa. So the fact stays, with \"ladder\": false.",
+    "Ladder. Composition is proved: doyle-2025/flour is whole mycelium on a dry basis with its factor, and el-aasar-2006 is a second independent mycelium analysis. Tested has no whole proof: the three candidates are the printed water gel, a lentil protein isolate that is almost all lentil, and meju, which is fermented soybean. Approved has two real approvals, but one is a way of recovering citric acid and the other a cell wall powder for supplements and for clarifying drinks, so the step is limited and should read that way. Nothing is on sale on the record.",
+    "el-aasar-2006 protein. Table IV prints \"on dry weight bases\" and its rows add to 99.9 with the nucleic acids, which supports the basis. The figure of 29.04% is the full analysis after six days; the higher figures in the paper (45.8% at pH 5.5, 44.0%, 41.9%) are from single medium and pH trials and were rightly left out. The method is Lowry, a colour test against a standard protein, so there is no nitrogen factor to record; the record should say so in those words rather than \"none\". Lowry also tends to read differently from Kjeldahl or Dumas, which is why the set carries a caution.",
+    "el-aasar-2006 amino acids. The column is the right one, the basis is printed, and the reading is correct, so there is no ground to reject. But the table is weak evidence: row names are reagent names (L-arginine monohydrochloride, DL-aspartic, DL-iso-leucine), D forms cannot come out of a protein hydrolysate, no hydrolysis or analysis method is given, histidine is absent although the text claims 17 amino acids with 9 essential, and the order is unlike any other fungal profile, with aspartic acid at 15.91 and glutamic acid at 2.12. The two rows for cysteine (L-cysteine hydrochloride 8.36, L-cystine 2.47) were correctly left unsummed. The fifteen kept rows plus those two come to 97.8, which is why the table looks complete while histidine is missing. No limiting amino acid should ever be read from it.",
+    "bian-2022 against susca-2016, silva-2020 and NCBI on A. welwitschiae. All four stay. bian-2022 merges A. welwitschiae into A. niger on genome-scale data; susca-2016 and silva-2020 treat them as separate and measure them separately, and NCBI still lists A. welwitschiae. This matters for a product developer, not only for nomenclature: susca-2016 reports fumonisin B2 in 74% of A. niger but 16% of A. welwitschiae, and ochratoxin A in 4% against 25%. If the two are one species, those shares are one population; if not, the toxin risk depends on which of the two a strain is. mageswari-2016 lists A. niger and A. welwitschiae as separate finds in meju. The caution sits on the synonym fact.",
+    "frisvad-2011 gives two figures for misidentification: 23% of biotechnological isolates in the Results, and 25% of industrial strains called A. niger in the paragraph after Table 1. The filed value follows the second, as its locator says.",
+    "shi-2024-lentil. The fungus changed almost nothing in the isolate: protein 88.8% with the mould against 88.7% in the 48-hour control, and digestibility fell from 80.1% in that control and 89.6% unfermented to 77.6%. The three sets and their controls belong together, and the study had no tasting panel.",
+    "silva-2020 measured PS4, which the paper identifies as A. niger and to which it assigns the ex-type NRRL 326; the last column of Table 2 is the right one. The paper found no morphological difference between A. niger, A. welwitschiae and its unnamed PS2, so these sizes cannot identify the species.",
+    "The five facts that check.mjs shows as mismatch were all read the same way by both readers in substance; the differences are in record wording, not in meaning. On the present text I see one wording worth changing (el-aasar-2006 nitrogen_factor) and three optional ones, listed to the lead; all are for the lead to make before the final reading, not for me.",
+    "The lead reworded five cautions after the review (el-aasar-2006/amino-acids, el-aasar-2006/aflatoxin, doyle-2025/recovery, bian-2022/welwitschiae, eu-2011-76/chitin-glucan), because they claimed a little more than the sources show. No decision changed.",
+    "doyle-2025 gel sets: the first reader filed them as mycelium and protein_isolate, the second as test_product. A third blind reader also chose test_product, so the draft was changed to that.",
+    "After the last full reading the lead corrected susca-2016/crop-toxins (the shares include two reference strains; the only A. niger marked as an ochratoxin A maker in its Table 2 is the reference strain CBS 513.88), silva-2020/heads and doyle-2025/printed-gel, and the cautions that reading found too strong. A fresh verifier then read the changed facts again.",
+    "susca-2016/no-ota-genes follows the abstract, but the paper's Table 2 shows the type strain ITEM 4501 with no ochratoxin A detected and the tested genes present."
+  ]
+}

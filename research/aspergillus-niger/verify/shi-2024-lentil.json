@@ -1,0 +1,130 @@
+{
+  "reader": "verifier (second reader, blind)",
+  "read_at": "https://nrc-publications.canada.ca/eng/view/accepted/?id=95e32fb5-a703-41d3-b46e-69a42a58a1bf",
+  "sets": {
+    "shi-2024-lentil/fermented": {
+      "material": "test_product",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Lentil protein isolate, fermented 48 h at 30 ◦C with A. niger NRRL 334",
+        "protein_method": "AOAC 920.87",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": {
+        "protein": {
+          "value": 88.8,
+          "unit": "%",
+          "quote": "48-h Aspergillus niger 30 10.6 ± 0.6a 5.3 ± 0.3a 88.8 ± 0.6b",
+          "sd": 0.6
+        }
+      }
+    },
+    "shi-2024-lentil/fermented-digestibility": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "Lentil protein isolate, fermented 48 h at 30 ◦C with A. niger NRRL 334",
+        "reference_pattern": "not applicable: digestibility only",
+        "age_group": "not applicable: laboratory test",
+        "digestibility_method": "in vitro pH-drop with chymotrypsin, trypsin and Streptomyces griseus protease (Tinus et al., 2012)",
+        "subjects": "none: laboratory test",
+        "funding": "National Research Council Canada (Sustainable Protein Production program) and the Saskatchewan Ministry of Agriculture"
+      },
+      "rows": {
+        "digestibility": {
+          "value": 77.6,
+          "unit": "%",
+          "quote": "48-h Aspergillus 30 1.8 ± 0.2a 1.3 ± 0.2a 61.2 ± 5.6ab 77.6 ± 0.8d",
+          "sd": 0.8
+        }
+      }
+    },
+    "shi-2024-lentil/control-48h": {
+      "material": "test_product",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Lentil protein isolate, 48-h control at 30 ◦C, no strain added (the paper calls it spontaneous fermented)",
+        "protein_method": "AOAC 920.87",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": {
+        "protein": {
+          "value": 88.7,
+          "unit": "%",
+          "quote": "48-h control 30 9.2 ± 0.3bc 3.8 ± 0.2b 88.7 ± 0.5b",
+          "sd": 0.5
+        }
+      }
+    },
+    "shi-2024-lentil/control-48h-digestibility": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "Lentil protein isolate, 48-h control at 30 ◦C, no strain added (the paper calls it spontaneous fermented)",
+        "reference_pattern": "not applicable: digestibility only",
+        "age_group": "not applicable: laboratory test",
+        "digestibility_method": "in vitro pH-drop with chymotrypsin, trypsin and Streptomyces griseus protease (Tinus et al., 2012)",
+        "subjects": "none: laboratory test",
+        "funding": "National Research Council Canada (Sustainable Protein Production program) and the Saskatchewan Ministry of Agriculture"
+      },
+      "rows": {
+        "digestibility": {
+          "value": 80.1,
+          "unit": "%",
+          "quote": "48-h control 30 1.7 ± 0.2a 1.1 ± 0.1ab 48.6 ± 7.5c 80.1 ± 0.6bc",
+          "sd": 0.6
+        }
+      }
+    },
+    "shi-2024-lentil/control-0h": {
+      "material": "test_product",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "Lentil protein isolate, 0-h control, not fermented",
+        "protein_method": "AOAC 920.87",
+        "nitrogen_factor": "6.25"
+      },
+      "rows": {
+        "protein": {
+          "value": 85.5,
+          "unit": "%",
+          "quote": "0-h control - 0.7 ± 0.0d 2.9 ± 0.1c 85.5 ± 0.3c",
+          "sd": 0.3
+        }
+      }
+    },
+    "shi-2024-lentil/control-0h-digestibility": {
+      "material": "test_product",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "Lentil protein isolate, 0-h control, not fermented",
+        "reference_pattern": "not applicable: digestibility only",
+        "age_group": "not applicable: laboratory test",
+        "digestibility_method": "in vitro pH-drop with chymotrypsin, trypsin and Streptomyces griseus protease (Tinus et al., 2012)",
+        "subjects": "none: laboratory test",
+        "funding": "National Research Council Canada (Sustainable Protein Production program) and the Saskatchewan Ministry of Agriculture"
+      },
+      "rows": {
+        "digestibility": {
+          "value": 89.6,
+          "unit": "%",
+          "quote": "0-h control - 1.7 ± 0.1a 0.5 ± 0.0c 42.7 ± 5.0c 89.6 ± 0.9a",
+          "sd": 0.9
+        }
+      }
+    }
+  },
+  "facts": {
+    "shi-2024-lentil/strain": {
+      "found": true,
+      "value": "A. niger NRRL 334, used to ferment lentil protein isolate",
+      "quote": "The strains A. oryzae NRRL 5590, A. niger NRRL 334, and L. plantarum NRRL B-4496 were subcultures of the original cultures from the Agricultural Research Service (ARS) Culture Collection (Peoria, IL, USA).",
+      "record": {
+        "collection": "NRRL (ARS Culture Collection)",
+        "number": "NRRL 334",
+        "used_for": "submerged fermentation of lentil protein isolate"
+      },
+      "agrees": true
+    }
+  }
+}

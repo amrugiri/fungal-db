@@ -1,0 +1,18 @@
+{
+  "reader": "verifier (second reader, blind)",
+  "read_at": "https://www.atcc.org/products/22342",
+  "sets": {},
+  "facts": {
+    "atcc-22342/strain": {
+      "found": true,
+      "value": "ATCC 22342, strain designation NRRL 3112, isolated from bran and catalogued as Aspergillus awamori Nakazawa",
+      "quote": "Aspergillus awamori Nakazawa 22342 … Strain designation NRRL 3112 … Isolation source Bran … Produces glucoamylase",
+      "record": {
+        "collection": "ATCC",
+        "number": "22342",
+        "used_for": "produces glucoamylase, extracellular alpha-amylase, beta-glucuronidase and ethanol; transformation host; potential pigment producer"
+      },
+      "agrees": true
+    }
+  }
+}

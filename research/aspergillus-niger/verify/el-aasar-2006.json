@@ -1,0 +1,148 @@
+{
+  "reader": "verifier (second reader, blind)",
+  "read_at": "https://api.fspublishers.org/viewPaper/43950_..pdf",
+  "sets": {
+    "el-aasar-2006/mycelium-dry": {
+      "material": "mycelium",
+      "basis": "dry_weight",
+      "record": {
+        "strain_or_product": "A. niger isolated from sugar cane and beet bagasse, grown on cheese whey and beet molasses; no strain number given",
+        "protein_method": "Lowry et al., 1951",
+        "nitrogen_factor": "not applicable: protein measured by the Lowry method; no factor is given"
+      },
+      "rows": {
+        "protein": {
+          "value": 29.04,
+          "unit": "%",
+          "quote": "Crude protein 29.04"
+        },
+        "carbohydrate": {
+          "value": 45.18,
+          "unit": "%",
+          "quote": "Carbohydrates 45.18"
+        },
+        "fat": {
+          "value": 6.37,
+          "unit": "%",
+          "quote": "Crude lipids 6.37"
+        },
+        "ash": {
+          "value": 14.06,
+          "unit": "%",
+          "quote": "Ash content 14.06"
+        },
+        "rna": {
+          "value": 4.46,
+          "unit": "%",
+          "quote": "Nucleic acids (RNA/DNA) 4.46/0.83"
+        }
+      }
+    },
+    "el-aasar-2006/amino-acids": {
+      "material": "mycelium",
+      "basis": "per_100g_protein",
+      "record": {
+        "strain_or_product": "A. niger isolated from sugar cane and beet bagasse, grown on cheese whey and beet molasses; no strain number given",
+        "hydrolysis_method": "not stated"
+      },
+      "rows": {
+        "alanine": {
+          "value": 1.06,
+          "unit": "g/100 g protein",
+          "quote": "DL-Alanine - 1.06"
+        },
+        "arginine": {
+          "value": 6.83,
+          "unit": "g/100 g protein",
+          "quote": "L-Arginine monohydrochloride - 6.83"
+        },
+        "aspartic_acid": {
+          "value": 15.91,
+          "unit": "g/100 g protein",
+          "quote": "DL-Aspartic - 15.91"
+        },
+        "glutamic_acid": {
+          "value": 2.12,
+          "unit": "g/100 g protein",
+          "quote": "L-Glutamic - 2.12"
+        },
+        "glycine": {
+          "value": 6.36,
+          "unit": "g/100 g protein",
+          "quote": "GLycine - 6.36"
+        },
+        "leucine": {
+          "value": 4.84,
+          "unit": "g/100 g protein",
+          "quote": "L-Leucine 4.8 4.84"
+        },
+        "isoleucine": {
+          "value": 8.75,
+          "unit": "g/100 g protein",
+          "quote": "DL-Iso-Leucine 4.2 8.75"
+        },
+        "lysine": {
+          "value": 5.39,
+          "unit": "g/100 g protein",
+          "quote": "L-Lysine monohydrochloride 4.2 5.39"
+        },
+        "methionine": {
+          "value": 5.88,
+          "unit": "g/100 g protein",
+          "quote": "DL-Methionine 2.2 5.88"
+        },
+        "phenylalanine": {
+          "value": 2.27,
+          "unit": "g/100 g protein",
+          "quote": "DL-B-Phenylalanine 2.8 2.27"
+        },
+        "proline": {
+          "value": 7.08,
+          "unit": "g/100 g protein",
+          "quote": "L-Proline - 7.08"
+        },
+        "threonine": {
+          "value": 5.93,
+          "unit": "g/100 g protein",
+          "quote": "DL-Threonine 2.8 5.93"
+        },
+        "tryptophan": {
+          "value": 2.72,
+          "unit": "g/100 g protein",
+          "quote": "DL-Tryptophan 1.4 2.72"
+        },
+        "tyrosine": {
+          "value": 5.63,
+          "unit": "g/100 g protein",
+          "quote": "L-Tyrosine 2.8 5.63"
+        },
+        "valine": {
+          "value": 6.24,
+          "unit": "g/100 g protein",
+          "quote": "Valine 4.2 6.24"
+        }
+      }
+    }
+  },
+  "facts": {
+    "el-aasar-2006/aflatoxin": {
+      "found": true,
+      "value": "No aflatoxin B1, B2, G1 or G2 was found by TLC; the paper reports no result for ochratoxin A or fumonisins",
+      "quote": "toxigenic activity of A. niger using TLC for qualitative analysis of aflatoxins B1, B2, G1 and G2 were carried out, which produced no mycotoxin under the condition used in this study.",
+      "record": {
+        "material": "mycelium"
+      },
+      "agrees": true
+    },
+    "el-aasar-2006/byproduct": {
+      "found": true,
+      "value": "Protein-enriched A. niger mycelium was produced along with citric acid on cheese whey and molasses, and is proposed for animal feeding",
+      "quote": "Main objectives of the current study were the utilization of cheese whey and cane molasses as the basic constituents in the fermentation media for economical large–scale citric acid production by protein–enriched A. niger for animal feeding.",
+      "record": {
+        "form": "mycelium",
+        "process": "submerged culture on cheese whey and molasses, 6 days at 30ºC, 200 rpm"
+      },
+      "agrees": true
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "atcc-22342",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "Page https://www.atcc.org/products/22342 opened. Title 'Aspergillus awamori Nakazawa - 22342'. Page shows strain designation NRRL 3112, isolation source Bran, 'Produces glucoamylase', and history 'Deposited as Aspergillus awamori Nakazawa'. Exact strain matches the source record.",
+    "The catalogue names the organism Aspergillus awamori, not A. niger. The only A. niger wording on the page is the synonym 'Aspergillus niger var. fusca Blochwitz'. Whether this strain counts as A. niger depends on the taxonomy sources, not this page.",
+    "Year 2027 in the source record is the date it was read; the catalogue page gives no publication year, so 'year' is true only in that sense. A catalogue page is not peer-reviewed."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "reader": "verifier (second reader, blind)",
+  "read_at": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-28/title-21.xml?part=173&section=173.280",
+  "sets": {},
+  "facts": {
+    "cfr-173-280/citric-acid": {
+      "found": true,
+      "value": "A solvent extraction process may be used to recover food-grade citric acid from A. niger fermentation liquor, under set conditions",
+      "quote": "A solvent extraction process for recovery of citric acid from conventional Aspergillus niger fermentation liquor may be safely used to produce food-grade citric acid in accordance with the following conditions:",
+      "record": {
+        "jurisdiction": "United States",
+        "identifier": "21 CFR 173.280",
+        "date": "Mar. 15, 1977 (42 FR 14491), last amended Mar. 24, 2023 (88 FR 17722)",
+        "outcome_words": "may be safely used to produce food-grade citric acid",
+        "strain_or_product": "citric acid from conventional Aspergillus niger fermentation liquor"
+      },
+      "agrees": true
+    }
+  }
+}

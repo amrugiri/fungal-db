@@ -1,0 +1,20 @@
+{
+  "reader": "verifier (second reader, blind)",
+  "read_at": "https://hfpappexternal.fda.gov/scripts/fdcc/index.cfm?set=GRASNotices&id=412",
+  "sets": {},
+  "facts": {
+    "fda-grn-412/chitin-glucan": {
+      "found": true,
+      "value": "FDA had no questions about the GRAS notice for chitin-glucan from A. niger, for microbial stabilization, removal of contaminants and/or clarification in making alcoholic beverages",
+      "quote": "Intended Use: Use in microbial stabilization, removal of contaminants, and/or clarification in alcoholic beverage production at levels between 10 and 500 grams per hectoliter … Date of closure: Jun 18, 2012 FDA's Letter: FDA has no questions",
+      "record": {
+        "jurisdiction": "United States",
+        "identifier": "GRN No. 412",
+        "date": "Jun 18, 2012 (date of closure)",
+        "outcome_words": "FDA has no questions",
+        "strain_or_product": "Chitin-glucan from Aspergillus niger; notifier KitoZyme sa"
+      },
+      "agrees": true
+    }
+  }
+}

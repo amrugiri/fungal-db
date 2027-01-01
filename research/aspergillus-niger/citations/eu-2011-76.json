@@ -1,0 +1,18 @@
+{
+  "id": "eu-2011-76",
+  "resolved": true,
+  "matches": {
+    "title": true,
+    "first_author": true,
+    "year": true
+  },
+  "retraction": "none",
+  "peer_reviewed": false,
+  "checked_at": "2027-01-01",
+  "findings": [
+    "eur-lex.europa.eu returned an empty AWS WAF challenge page (HTTP 202) to every request, so the recorded read_at could not be opened. The same decision was read through the Publications Office resolver (publications.europa.eu/resource/celex/32011D0076, cellar ca12e3cc-11a6-42a4-89ea-6feb754bd8ce, OJ L 29/34, 3.2.2011): 'Commission Decision of 2 February 2011 ... (2011/76/EU)'. CELEX 32011D0076; date 2011-02-02.",
+    "Both quoted sentences are in that text: 'may be placed on the market in the Union as a novel food ingredient to be used in food supplements with a maximum dose of 5 g per day' and 'obtained from the mycelium of Aspergillus'.",
+    "Title difference: the source title ends '... as a novel food ingredient (2011/76/EU)'. The official title continues 'under Regulation (EC) No 258/97 of the European Parliament and of the Council (notified under document C(2011) 480) (Only the French text is authentic)'. The source title is a shortened form; nothing is contradicted.",
+    "The metadata extract showed no amending, correcting or repealing act, but that extract is not a full consolidated-legislation check. Regulation, not peer-reviewed."
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "reader": "verifier (second reader, blind)",
+  "read_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7767288/fullTextXML",
+  "sets": {
+    "silva-2020/conidial-head": {
+      "material": "mycelium",
+      "basis": "not_applicable",
+      "record": {
+        "strain_or_product": "A. niger strains, phylogenetic species PS4",
+        "conditions": "malt extract agar, 7 days at 25 °C",
+        "method": "optical microscopy of mounts in lactic acid, measured with AxioVision software"
+      },
+      "rows": {
+        "vesicle_diameter": {
+          "value": 41.7,
+          "unit": "μm",
+          "quote": "40.5 ± 5.2 | 45.8 ± 4.1 | 68.2 ± 8.8 | 41.7 ± 3.2",
+          "sd": 3.2
+        },
+        "conidium_diameter": {
+          "value": 3.8,
+          "unit": "μm",
+          "quote": "4.1 ± 0.6 | 4 ± 0.6 | 4.6 ± 0.6 | 3.8 ± 0.5",
+          "sd": 0.5
+        }
+      }
+    }
+  },
+  "facts": {
+    "silva-2020/heads": {
+      "found": true,
+      "value": "PS4 (A. niger), on MEA: vesicles globose to sub-globose, 41.7 ± 3.2 μm; conidia smooth to finely roughened, 3.8 ± 0.5 μm; conidia colour black; conidiophore size 82.2 ± 12.8 μm; stipe width 12.4 ± 0.8 μm; sclerotia absent. Structure: conidial head (vesicle, conidia, conidiophore, stipe).",
+      "quote": "Vesicle shape | Globose to sub-globose; Conidial ornamentation | Smooth to finely roughened; Conidia colour | Black; Sclerotia | Absent (Table 2, column PS4 (A. niger))",
+      "agrees": true
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "reader": "verifier (second reader, blind)",
+  "read_at": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=taxonomy&id=5061&retmode=xml",
+  "sets": {},
+  "facts": {
+    "ncbi-taxonomy-5061/name": {
+      "found": true,
+      "value": "Aspergillus niger",
+      "quote": "<DispName>Aspergillus niger Tieghem, 1867</DispName>",
+      "record": {
+        "authority": "Tieghem, 1867 (also listed as Tiegh.)"
+      },
+      "agrees": true
+    },
+    "ncbi-taxonomy-5061/kingdom": {
+      "found": true,
+      "value": "Fungi",
+      "quote": "<ScientificName>Fungi</ScientificName> <Rank>kingdom</Rank>",
+      "record": {
+        "rank": "kingdom"
+      },
+      "agrees": true
+    },
+    "ncbi-taxonomy-5061/phylum": {
+      "found": true,
+      "value": "Ascomycota",
+      "quote": "<ScientificName>Ascomycota</ScientificName> <Rank>phylum</Rank>",
+      "record": {
+        "rank": "phylum"
+      },
+      "agrees": true
+    },
+    "ncbi-taxonomy-5061/class": {
+      "found": true,
+      "value": "Eurotiomycetes",
+      "quote": "<ScientificName>Eurotiomycetes</ScientificName> <Rank>class</Rank>",
+      "record": {
+        "rank": "class"
+      },
+      "agrees": true
+    },
+    "ncbi-taxonomy-5061/order": {
+      "found": true,
+      "value": "Eurotiales",
+      "quote": "<ScientificName>Eurotiales</ScientificName> <Rank>order</Rank>",
+      "record": {
+        "rank": "order"
+      },
+      "agrees": true
+    },
+    "ncbi-taxonomy-5061/family": {
+      "found": true,
+      "value": "Aspergillaceae",
+      "quote": "<ScientificName>Aspergillaceae</ScientificName> <Rank>family</Rank>",
+      "record": {
+        "rank": "family"
+      },
+      "agrees": true
+    },
+    "ncbi-taxonomy-5061/genus": {
+      "found": true,
+      "value": "Aspergillus",
+      "quote": "<ScientificName>Aspergillus</ScientificName> <Rank>genus</Rank>",
+      "record": {
+        "rank": "genus"
+      },
+      "agrees": true
+    }
+  }
+}

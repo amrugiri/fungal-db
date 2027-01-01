@@ -1,0 +1,49 @@
+{
+ "source": {
+  "id": "eu-2011-76",
+  "kind": "regulatory",
+  "authors": "European Commission",
+  "year": 2011,
+  "title": "Commission Decision of 2 February 2011 authorising the placing on the market of a chitin-glucan from Aspergillus niger as a novel food ingredient (2011/76/EU)",
+  "venue": "Official Journal of the European Union L 29, p. 34",
+  "doi": null,
+  "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32011D0076",
+  "access": "full_text",
+  "read_at": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32011D0076",
+  "funding": null
+ },
+ "sets": [],
+ "facts": [
+  {
+   "id": "eu-2011-76/chitin-glucan",
+   "field": "approval",
+   "value": "The EU authorised chitin-glucan from A. niger mycelium as a novel food ingredient in food supplements, up to 5 g a day",
+   "record": {
+    "jurisdiction": "European Union",
+    "identifier": "2011/76/EU",
+    "date": "2011-02-02",
+    "outcome_words": "may be placed on the market in the Union as a novel food ingredient to be used in food supplements with a maximum dose of 5 g per day",
+    "strain_or_product": "chitin-glucan from A. niger, Kitozyme SA"
+   },
+   "quote": "Chitin-glucan from Aspergillus niger as specified in the Annex may be placed on the market in the Union as a novel food ingredient to be used in food supplements with a maximum dose of 5 g per day.",
+   "locator": "Article 1"
+  },
+  {
+   "id": "eu-2011-76/what-it-is",
+   "field": "production",
+   "value": "Chitin-glucan is taken from A. niger mycelium as a slightly yellow, odourless powder",
+   "record": {
+    "form": "powder made largely of chitin and beta(1,3)-glucan",
+    "process": "obtained from the mycelium; steps not stated"
+   },
+   "quote": "Chitin-glucan is obtained from the mycelium of Aspergillus niger , it is a slightly yellow, odourless, free-flowing powder.",
+   "locator": "Annex, Description"
+  }
+ ],
+ "rejected": [
+  {
+   "what": "Chitin-glucan ≥ 90%, proteins ≤ 6%, lipids ≤ 1%, ash ≤ 3%",
+   "why": "Specification limits, not measurements."
+  }
+ ]
+}
